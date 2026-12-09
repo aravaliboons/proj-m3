@@ -11,6 +11,7 @@ import {CellTonicity, OsmosisTank, Particles} from './OsmosisScenes';
 import {DaniellCell, SHECell, ZincPot} from './ElectroScenes';
 import {Corrosion, Electrolysis, FuelCell, LambdaGraph, LeadBattery} from './ElectroScenes2';
 import {Collision, ConcTime, EnergyProfile, HalfLife, LinePlot, Maxwell} from './KineticsScenes';
+import {DBox, Ladder, Lattice, Oxoanion, Swatch, Titration} from './BlockScenes';
 
 // Register every scene type here. A script's scene "type" must match a key.
 export const SCENES: Record<string, React.FC<SceneProps>> = {
@@ -47,4 +48,10 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
   energy: EnergyProfile,
   maxwell: Maxwell,
   collision: Collision,
+  dbox: DBox,
+  swatch: Swatch,
+  titration: Titration,
+  lattice: Lattice,
+  ladder: Ladder,
+  oxoanion: Oxoanion,
 };
