@@ -219,9 +219,11 @@ export const Ring: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const s = useStage();
   const v = s.vertical;
   const d = scene.data ?? {};
-  type St = {d: number[]; subDouble?: boolean; neg?: number[]; hi?: number[]; caption?: string; line?: number};
+  type St = {d: number[]; subDouble?: boolean; neg?: number[]; hi?: number[]; caption?: string; line?: number;
+    sub?: string; subNeg?: boolean; subPlus?: boolean; pairs?: number; plus?: boolean; groups?: {v: number; text: string; line?: number}[]};
   const sts = (d.structures as St[]) ?? [];
-  const sub = (d.sub as string) ?? 'Cl';
+  const sub0 = (d.sub as string) ?? 'Cl';
+  const subColor = (d.subColor as string) ?? C.cl;
   const n = Math.max(sts.length, 1);
   const titleH = scene.title ? 110 : 0;
   const noteH = d.note ? 80 : 0;
@@ -248,6 +250,10 @@ export const Ring: React.FC<SceneProps> = ({scene, lineStarts}) => {
           });
           const sx = cx, sy = cy - R * 1.95;
           const fs = R * 0.42;
+          const sub = st.sub ?? sub0;
+          const wide = sub.length > 1 && !'⁻⁺'.includes(sub[1]);
+          const chX = wide ? sx + fs * (0.42 + 0.68 * sub.length) : sx + fs * 1.5;
+          const pairPos = (st.subDouble ? ['top', 'r'] : wide ? ['top', 'l', 'r'] : ['top', 'l', 'r']) as string[];
           const dots = (x: number, y: number, key: string) => (
             <g key={key} fill={C.text}><circle cx={x - 7} cy={y} r={4.5} /><circle cx={x + 7} cy={y} r={4.5} /></g>
           );
@@ -268,24 +274,39 @@ export const Ring: React.FC<SceneProps> = ({scene, lineStarts}) => {
               })}
               <line x1={P[0][0]} y1={P[0][1]} x2={sx} y2={sy + fs * 0.75} stroke={C.text} strokeWidth={6} />
               {st.subDouble ? <line x1={P[0][0] + 13} y1={P[0][1] - 6} x2={sx + 13} y2={sy + fs * 0.8} stroke={C.text} strokeWidth={6} /> : null}
-              <text x={sx} y={sy + fs * 0.35} fontSize={fs * 1.15} fontWeight={800} fill={C.cl} textAnchor="middle">{sub}</text>
-              {dots(sx, sy - fs * 0.85, 'top')}
-              {st.subDouble ? null : (
-                <g transform={`rotate(90 ${sx - fs * 1.0} ${sy})`}>{dots(sx - fs * 1.0, sy, 'l')}</g>
-              )}
-              <g transform={`rotate(90 ${sx + fs * 1.0} ${sy})`}>{dots(sx + fs * 1.0, sy, 'r')}</g>
-              {st.subDouble ? (
-                <text x={sx + fs * 1.45} y={sy - fs * 0.5} fontSize={fs * 0.9} fontWeight={800} fill={C.accent} textAnchor="middle">+</text>
+              <text x={wide ? sx - fs * 0.42 : sx} y={sy + fs * 0.35} fontSize={fs * 1.15} fontWeight={800} fill={subColor}
+                textAnchor={wide ? 'start' : 'middle'}>{sub}</text>
+              {pairPos.slice(0, st.pairs ?? (st.subDouble ? 2 : 3)).map((pp) =>
+                pp === 'top' ? dots(sx, sy - fs * 0.85, 'top')
+                  : <g key={pp} transform={`rotate(90 ${sx + (pp === 'l' ? -fs : fs)} ${sy})`}>{dots(sx + (pp === 'l' ? -fs : fs), sy, pp)}</g>)}
+              {(st.groups ?? []).map((g, gi) => {
+                const go = interpolate(frame - when(lineStarts, g.line ?? st.line ?? k) - 8, [0, 15], [0, 1], clamp);
+                const [vx, vy] = P[g.v];
+                const ux = (vx - cx) / R, uy = (vy - cy) / R;
+                const ex = vx + ux * R * 0.55, ey = vy + uy * R * 0.55;
+                const tx = vx + ux * R * 0.62 + ux * fs * 0.25 * g.text.length, ty = vy + uy * R * 0.95;
+                return (
+                  <g key={`g${gi}`} opacity={go}>
+                    <line x1={vx} y1={vy} x2={ex} y2={ey} stroke={C.text} strokeWidth={6} />
+                    <text x={tx} y={ty + fs * 0.35} fontSize={fs * 0.95} fontWeight={800} fill={C.accent} textAnchor="middle">{g.text}</text>
+                  </g>
+                );
+              })}
+              {st.subNeg ? (
+                <text x={chX} y={sy - fs * 0.5} fontSize={fs * 0.95} fontWeight={800} fill={C.danger} textAnchor="middle">⊖</text>
+              ) : null}
+              {(st.plus ?? (st.subDouble || st.subPlus)) ? (
+                <text x={chX} y={sy - fs * 0.5} fontSize={fs * 0.9} fontWeight={800} fill={C.accent} textAnchor="middle">+</text>
               ) : null}
               {(st.neg ?? []).map((i) => {
                 const x = cx + (P[i][0] - cx) * 1.32, y = cy + (P[i][1] - cy) * 1.32;
                 return <text key={`n${i}`} x={x} y={y + fs * 0.35} fontSize={fs * 1.05} fontWeight={800} fill={C.danger} textAnchor="middle">⊖</text>;
               })}
               {st.caption ? (
-                <text x={cx} y={cy + R * 2.05} fontSize={v ? 38 : 36} fontWeight={800} fill={C.cyan} textAnchor="middle">{st.caption}</text>
+                <text x={cx} y={cy + R * ((st.groups ?? []).some((g) => g.v === 3) ? 2.7 : 2.05)} fontSize={v ? 38 : 36} fontWeight={800} fill={C.cyan} textAnchor="middle">{st.caption}</text>
               ) : null}
               {arrows && k > 0 && col > 0 ? (
-                <text x={cx - cw / 2} y={cy + 14} fontSize={v ? 54 : 50} fontWeight={800} fill={C.sub} textAnchor="middle">⟷</text>
+                <text x={cx - cw / 2} y={cy + 14} fontSize={v ? 54 : 50} fontWeight={800} fill={C.sub} textAnchor="middle">{(d.arrowSym as string) ?? '⟷'}</text>
               ) : null}
             </g>
           );
@@ -504,6 +525,205 @@ export const GasFlask: React.FC<SceneProps> = ({scene, lineStarts}) => {
             opacity={interpolate(frame - when(lineStarts, (d.captionLine as number) ?? rv[1]), [0, 15], [0, 1], clamp)}>{d.caption as string}</text>
         ) : null}
       </svg>
+    </>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Test tubes that turn cloudy (e.g. Lucas test). Each tube appears with its line; turbidity then builds over
+// `secs` seconds (cloud 0 = stays clear).
+// data: {tubes: [{label, name?, cloud?: 0..1, secs?: number, line?}], liquid?: colour}
+export const Tubes: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = useStage();
+  const v = s.vertical;
+  type T = {label: string; name?: string; cloud?: number; secs?: number; line?: number};
+  const tubes = (scene.data?.tubes as T[]) ?? [];
+  const n = Math.max(tubes.length, 1);
+  const titleH = scene.title ? 110 : 0;
+  const cw = s.w / n;
+  const tw = Math.min(cw * 0.4, v ? 130 : 120);
+  const th = Math.min((s.h - titleH) * 0.58, v ? 520 : 470);
+  const y0 = s.y + titleH + (s.h - titleH - th) * 0.38;
+  return (
+    <>
+      <Title text={scene.title} />
+      <svg style={{position: 'absolute', left: 0, top: 0}} width="100%" height="100%" fontFamily={FONT}>
+        {tubes.map((t, i) => {
+          const cx = s.x + cw * i + cw / 2;
+          const t0 = when(lineStarts, t.line ?? 0);
+          const p = spring({frame: frame - t0, fps, config: {damping: 14}});
+          const cl = (t.cloud ?? 0) * interpolate(frame - t0 - 15, [0, Math.max(1, (t.secs ?? 1) * fps)], [0, 1], clamp);
+          const path = `M ${cx - tw / 2} ${y0} L ${cx - tw / 2} ${y0 + th - tw / 2} A ${tw / 2} ${tw / 2} 0 0 0 ${cx + tw / 2} ${y0 + th - tw / 2} L ${cx + tw / 2} ${y0}`;
+          const lq = th * 0.7;
+          const done = (t.cloud ?? 0) === 0 ? interpolate(frame - t0 - 30, [0, 15], [0, 1], clamp) : cl > 0.6 * (t.cloud ?? 0) ? 1 : 0;
+          return (
+            <g key={i} opacity={p}>
+              <text x={cx} y={y0 - 24} fontSize={v ? 54 : 50} fontWeight={800} fill={C.text} textAnchor="middle">{t.label}</text>
+              <clipPath id={`lt${i}`}><path d={path + ' Z'} /></clipPath>
+              <rect clipPath={`url(#lt${i})`} x={cx - tw / 2} y={y0 + th - lq} width={tw} height={lq}
+                fill={(scene.data?.liquid as string) ?? '#4fa8ff33'} />
+              <g clipPath={`url(#lt${i})`} opacity={cl}>
+                <rect x={cx - tw / 2} y={y0 + th - lq} width={tw} height={lq} fill="#f1f5f9" opacity={0.85} />
+                {Array.from({length: 14}).map((_, k) => (
+                  <circle key={k} cx={cx - tw / 2 + ((k * 37) % 100) / 100 * tw} cy={y0 + th - lq + ((k * 53) % 100) / 100 * lq}
+                    r={tw * 0.12} fill="#ffffff" opacity={0.6} />
+                ))}
+              </g>
+              <path d={path} fill="none" stroke="#ffffffcc" strokeWidth={5} />
+              <line x1={cx - tw / 2 - 12} y1={y0} x2={cx + tw / 2 + 12} y2={y0} stroke="#ffffffcc" strokeWidth={5} />
+              {t.name ? (
+                <text x={cx} y={y0 + th + 64} fontSize={v ? 40 : 38} fontWeight={800} fill={(t.cloud ?? 0) > 0 ? C.accent : C.sub}
+                  textAnchor="middle" opacity={done}>{t.name}</text>
+              ) : null}
+            </g>
+          );
+        })}
+      </svg>
+    </>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Hydrogen bonds between an –OH compound and water molecules. Each panel: alkyl block (width grows with `tail`),
+// the O–H end, water molecules joined by dashed H-bonds.
+// data: {panels: [{group: 'C₂H₅', tail?: 1..4, waters?: number, caption?, good?: bool, line?}]}
+export const HBond: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = useStage();
+  const v = s.vertical;
+  type P = {group: string; tail?: number; waters?: number; caption?: string; good?: boolean; line?: number};
+  const panels = (scene.data?.panels as P[]) ?? [];
+  const n = Math.max(panels.length, 1);
+  const titleH = scene.title ? 110 : 0;
+  const rows = v ? n : 1, cols = v ? 1 : n;
+  const cw = s.w / cols, ch = (s.h - titleH) / rows;
+  const r = Math.min(cw / 12, ch / (v ? 8.5 : 7.5), v ? 60 : 70);
+  return (
+    <>
+      <Title text={scene.title} />
+      <svg style={{position: 'absolute', left: 0, top: 0}} width="100%" height="100%" fontFamily={FONT}>
+        {panels.map((pn, i) => {
+          const col = i % cols, row = Math.floor(i / cols);
+          const pcx = s.x + cw * col + cw / 2;
+          const pcy = s.y + titleH + ch * row + ch * (v ? 0.41 : 0.4);
+          const t0 = when(lineStarts, pn.line ?? i);
+          const o = spring({frame: frame - t0, fps, config: {damping: 15}});
+          const hb = interpolate(frame - t0 - 20, [0, 25], [0, 1], clamp);
+          const tail = pn.tail ?? 1;
+          const tw = r * (1.6 + tail * 1.3);
+          const ox = pcx + tw / 2 - r * 1.2, oy = pcy;
+          const tx0 = ox - r * 1.1 - tw;
+          const hx = ox + r * 1.05, hy = oy + r * 0.95;
+          const nw = pn.waters ?? 3;
+          const spots = [
+            {a: -60, d: 3.0}, {a: 30, d: 3.1}, {a: 100, d: 3.0}, {a: -120, d: 3.0},
+          ].slice(0, nw);
+          return (
+            <g key={i} opacity={o}>
+              <rect x={tx0} y={oy - r * 0.85} width={tw} height={r * 1.7} rx={r * 0.85} fill="#6b7280" stroke="#ffffff88" strokeWidth={3} />
+              <text x={tx0 + tw / 2} y={oy + r * 0.32} fontSize={r * 0.9} fontWeight={800} fill="#fff" textAnchor="middle">{pn.group}</text>
+              <line x1={tx0 + tw} y1={oy} x2={ox - r} y2={oy} stroke="#ffffffcc" strokeWidth={6} />
+              <line x1={ox} y1={oy} x2={hx} y2={hy} stroke="#ffffffcc" strokeWidth={6} />
+              <circle cx={ox} cy={oy} r={r} fill={C.danger} stroke="#ffffffaa" strokeWidth={3} />
+              <text x={ox} y={oy + r * 0.36} fontSize={r} fontWeight={800} fill="#0b1026" textAnchor="middle">O</text>
+              <circle cx={hx} cy={hy} r={r * 0.55} fill={C.hydrogen} />
+              <text x={hx} y={hy + r * 0.2} fontSize={r * 0.6} fontWeight={800} fill="#0b1026" textAnchor="middle">H</text>
+              {spots.map((sp, k) => {
+                const a = (sp.a * Math.PI) / 180;
+                // water sits near O (k even) or near the alcohol H (k odd)
+                const ax = k === 1 ? hx : ox, ay = k === 1 ? hy : oy;
+                const wx = ax + Math.cos(a) * r * sp.d, wy = ay + Math.sin(a) * r * sp.d;
+                const wo = interpolate(frame - t0 - 8 - k * 5, [0, 15], [0, 1], clamp);
+                const toA = Math.atan2(ay - wy, ax - wx);
+                const h1x = wx + Math.cos(toA) * r * 1.05, h1y = wy + Math.sin(toA) * r * 1.05;
+                const h2x = wx + Math.cos(toA + 1.85) * r * 1.05, h2y = wy + Math.sin(toA + 1.85) * r * 1.05;
+                const fromX = k === 1 ? wx : h1x, fromY = k === 1 ? wy : h1y;
+                return (
+                  <g key={k} opacity={wo}>
+                    <line x1={fromX} y1={fromY} x2={ax + (fromX - ax) * 0.3} y2={ay + (fromY - ay) * 0.3} stroke={C.accent} strokeWidth={6}
+                      strokeDasharray="9 8" opacity={hb} />
+                    {k === 1 ? null : <line x1={wx} y1={wy} x2={h1x} y2={h1y} stroke="#ffffffaa" strokeWidth={4} />}
+                    <line x1={wx} y1={wy} x2={h2x} y2={h2y} stroke="#ffffffaa" strokeWidth={4} />
+                    {k === 1 ? <line x1={wx} y1={wy} x2={wx + Math.cos(toA - 1.85) * r * 1.05} y2={wy + Math.sin(toA - 1.85) * r * 1.05} stroke="#ffffffaa" strokeWidth={4} /> : null}
+                    <circle cx={wx} cy={wy} r={r * 0.75} fill={C.water} stroke="#ffffffaa" strokeWidth={2} />
+                    <text x={wx} y={wy + r * 0.26} fontSize={r * 0.7} fontWeight={800} fill="#0b1026" textAnchor="middle">O</text>
+                    {k === 1 ? null : <circle cx={h1x} cy={h1y} r={r * 0.4} fill={C.hydrogen} />}
+                    <circle cx={h2x} cy={h2y} r={r * 0.4} fill={C.hydrogen} />
+                    {k === 1 ? <circle cx={wx + Math.cos(toA - 1.85) * r * 1.05} cy={wy + Math.sin(toA - 1.85) * r * 1.05} r={r * 0.4} fill={C.hydrogen} /> : null}
+                  </g>
+                );
+              })}
+              {pn.caption ? (
+                <text x={pcx} y={pcy + r * (v ? 4.6 : 5.0)} fontSize={v ? 42 : 40} fontWeight={800} fill={pn.good === false ? C.danger : C.cl}
+                  textAnchor="middle" opacity={hb}>{pn.caption}</text>
+              ) : null}
+            </g>
+          );
+        })}
+      </svg>
+    </>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Step-by-step pathway: boxes joined by arrows, each box revealed with its line; the arrow into a box can carry a
+// reagent label. Horizontal in 16:9, vertical in 9:16.
+// data: {steps: [{text, via?: string, line?, tone?: 'good'|'bad'}], note?, noteLine?}
+export const Pathway: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = useStage();
+  const v = s.vertical;
+  const d = scene.data ?? {};
+  type St = {text: string; via?: string; line?: number; tone?: string};
+  const steps = (d.steps as St[]) ?? [];
+  const n = Math.max(steps.length, 1);
+  const titleH = scene.title ? 110 : 0;
+  const noteH = d.note ? 90 : 0;
+  const areaH = s.h - titleH - noteH;
+  const gap = v ? Math.min(areaH / n * 0.42, 130) : Math.min(s.w / n * 0.5, 230);
+  const bw = v ? s.w * 0.78 : (s.w - gap * (n - 1)) / n;
+  const bh = v ? (areaH - gap * (n - 1)) / n : Math.min(areaH * 0.42, 240);
+  const fs = v ? Math.min(54, bh * 0.36) : Math.min(46, bw * 0.14);
+  const top = s.y + titleH + (v ? 0 : (areaH - bh) / 2);
+  const col = (t?: string) => (t === 'good' ? C.cl : t === 'bad' ? C.danger : C.cyan);
+  return (
+    <>
+      <Title text={scene.title} />
+      {steps.map((st, i) => {
+        const t0 = when(lineStarts, st.line ?? i);
+        const o = spring({frame: frame - t0, fps, config: {damping: 15}});
+        const x = v ? s.x + (s.w - bw) / 2 : s.x + i * (bw + gap);
+        const y = v ? top + i * (bh + gap) : top;
+        return (
+          <React.Fragment key={i}>
+            <div style={{position: 'absolute', left: x, top: y, width: bw, height: bh, boxSizing: 'border-box', borderRadius: 22,
+              border: `4px solid ${col(st.tone)}`, background: '#ffffff10', display: 'flex', alignItems: 'center', justifyContent: 'center',
+              textAlign: 'center', padding: 14, fontFamily: FONT, fontSize: fs, fontWeight: 800, color: C.text, lineHeight: 1.15,
+              opacity: o, transform: `scale(${0.85 + 0.15 * o})`}}>
+              {rich(st.text)}
+            </div>
+            {i > 0 ? (
+              <div style={{position: 'absolute', fontFamily: FONT, opacity: o, textAlign: 'center',
+                ...(v ? {left: s.x, width: s.w, top: y - gap, height: gap} : {left: x - gap, width: gap, top: y, height: bh}),
+                display: 'flex', flexDirection: v ? 'row' : 'column', alignItems: 'center', justifyContent: 'center', gap: v ? 18 : 4}}>
+                <span style={{fontSize: v ? 60 : 64, fontWeight: 800, color: C.accent, lineHeight: 1}}>{v ? '↓' : '→'}</span>
+                {st.via ? <span style={{fontSize: v ? 36 : 30, fontWeight: 700, color: C.sub, lineHeight: 1.1}}>{rich(st.via)}</span> : null}
+              </div>
+            ) : null}
+          </React.Fragment>
+        );
+      })}
+      {d.note ? (
+        <div style={{position: 'absolute', left: s.x, width: s.w, top: s.y + s.h - noteH + 10, textAlign: 'center', fontFamily: FONT,
+          fontSize: v ? 42 : 40, fontWeight: 800, color: C.accent,
+          opacity: interpolate(frame - when(lineStarts, (d.noteLine as number) ?? lineStarts.length - 1), [0, 15], [0, 1], clamp)}}>
+          {rich(d.note as string)}
+        </div>
+      ) : null}
     </>
   );
 };
