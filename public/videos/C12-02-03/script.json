@@ -1,0 +1,329 @@
+{
+  "id": "C12-02-03",
+  "format": "long",
+  "title": "Conductance, Molar Conductivity & Kohlrausch's Law | Class 12 Chemistry Ch 2 Electrochemistry",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 2 Electrochemistry (Reprint 2026-27): section 2.4 Conductance of Electrolytic Solutions (R = ρ l/A eq. 2.17, G = 1/R = κA/l, units; Table 2.2 aqueous solutions at 298.15 K; conductors, insulators, semiconductors, superconductors; electronic vs electrolytic conductance and their factors); section 2.4.1 Measurement of Conductivity (AC source, conductivity cell with platinised Pt electrodes, cell constant G* = l/A = Rκ, Table 2.3 KCl, Λm = κ/c eq. 2.21, unit relations); Examples 2.4, 2.5; section 2.4.2 Variation with concentration (κ decreases on dilution, Λm = κV increases, Λ°m, Fig. 2.6, Λm = Λ°m − A c½ eq. 2.23, 1-1, 2-1, 2-2 electrolytes); Kohlrausch law (differences 23.4 and 1.8 S cm² mol⁻¹, eq. 2.24, 2.25, Table 2.4); weak electrolytes (α = Λm/Λ°m eq. 2.26, Ka eq. 2.27); Examples 2.7, 2.8, 2.9 (NCERT prints the unit of Λm in Example 2.9 as S cm³ mol⁻¹, a typo for S cm² mol⁻¹)."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Paani mein namak, bijli chalu!",
+      "data": {"emoji": "⚡"},
+      "lines": [
+        {"say": "Pure पानी, बिजली बहुत कम conduct करता है। लेकिन उसमें कोई electrolyte घोलते ही conductivity बढ़ जाती है। क्यों, और कितनी?",
+         "show": "Electrolyte ghola → *conductivity ↑*", "tone": "question"},
+        {"say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज पढ़ेंगे conductance, molar conductivity, और Kohlrausch's law।",
+         "show": "Today: *Conductance & Kohlrausch*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Aaj kya padhenge?",
+      "data": {"bullets": ["Resistance, resistivity, conductance, conductivity", "2.4.1 Measuring conductivity: cell constant", "Molar conductivity Λm = κ/c", "2.4.2 Variation with concentration", "Kohlrausch's law and its applications"]},
+      "lines": [
+        {"say": "पहले कुछ terms, फिर conductivity कैसे measure करते हैं, molar conductivity, dilution का effect, और Kohlrausch's law, NCERT examples के साथ।",
+         "show": "Terms → measurement → *Kohlrausch*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Resistance & resistivity",
+      "data": {"bullets": ["R ∝ l/A  →  R = ρ l/A", "R in ohm (Ω); measured with a Wheatstone bridge", "ρ = resistivity (specific resistance), unit Ω m", "1 Ω m = 100 Ω cm"]},
+      "lines": [
+        {"say": "किसी object का electrical resistance R, उसकी length के directly proportional, और area of cross section के inversely proportional होता है।",
+         "show": "*R = ρ l/A*", "tone": "key"},
+        {"say": "R ohm में measure होता है, Wheatstone bridge से। Proportionality constant rho है resistivity, यानी specific resistance।",
+         "show": "ρ = *resistivity*"},
+        {"say": "Resistivity की SI unit है ohm metre, और one ohm metre बराबर hundred ohm centimetre। Physically, resistivity उस substance का resistance है, जब वह one metre लंबा हो और cross section one square metre।",
+         "show": "1 Ω m = *100 Ω cm*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Conductance & conductivity",
+      "data": {"bullets": ["G = 1/R  (siemens, S = Ω⁻¹ = mho)", "κ = 1/ρ = conductivity (specific conductance)", "G = κ A/l", "κ in S m⁻¹;  1 S cm⁻¹ = 100 S m⁻¹"]},
+      "lines": [
+        {"say": "Resistance का inverse है conductance, G। इसकी SI unit है siemens, जो ohm inverse या mho के बराबर है।",
+         "show": "*G = 1/R* (siemens)", "tone": "key"},
+        {"say": "Resistivity का inverse है conductivity, यानी specific conductance, जिसे kappa से दिखाते हैं। तो G बराबर kappa into A by l।",
+         "show": "*κ = 1/ρ*,  G = κA/l", "tone": "key"},
+        {"say": "Conductivity की SI unit siemens per metre है, और one siemens per centimetre बराबर hundred siemens per metre। IUPAC, specific conductance की जगह conductivity term recommend करता है।",
+         "show": "1 S cm⁻¹ = *100 S m⁻¹*"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Conductivity at 298.15 K (NCERT Table 2.2, solutions)",
+      "data": {
+        "headers": ["Material", "κ / S m⁻¹"],
+        "rows": [
+          ["Pure water", "3.5 × 10⁻⁵"],
+          ["0.1 M HCl", "3.91"],
+          ["0.01 M KCl", "0.14"],
+          ["0.01 M NaCl", "0.12"],
+          ["0.1 M acetic acid", "0.047"],
+          ["0.01 M acetic acid", "0.016"]
+        ],
+        "rowLines": [0, 1, 1, 1, 1, 1]
+      },
+      "lines": [
+        {"say": "NCERT की table दो point दो से कुछ values। Pure पानी की conductivity बहुत कम, three point five into ten to the power minus five siemens per metre, क्योंकि उसमें hydrogen और hydroxyl ions बहुत कम होते हैं।",
+         "show": "Pure water: *3.5 × 10⁻⁵ S m⁻¹*"},
+        {"say": "Electrolyte घोलने पर उसके ions से conductivity बढ़ जाती है। Material बदलने पर conductivity बहुत बदलती है।",
+         "show": "Electrolyte adds ions → *κ ↑*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Types of materials",
+      "data": {"bullets": ["Conductors: metals & alloys (very large κ)", "Electronic non-metals: carbon black, graphite, some polymers", "Insulators: glass, ceramics (very low κ)", "Semiconductors: Si, doped Si, GaAs", "Superconductors: zero resistivity"]},
+      "lines": [
+        {"say": "Conductivity के हिसाब से materials: metals और alloys conductors हैं। Carbon black, graphite और कुछ organic polymers भी electronically conducting हैं।",
+         "show": "*Conductors*: metals, graphite"},
+        {"say": "Glass और ceramics insulators हैं। Silicon, doped silicon, gallium arsenide semiconductors हैं।",
+         "show": "*Insulators* vs *semiconductors*"},
+        {"say": "और superconductors की resistivity zero होती है। पहले ये सिर्फ बहुत कम temperature पर metals में मिलते थे, अब कुछ ceramic materials और mixed oxides, one fifty kelvin तक superconductivity दिखाते हैं।",
+         "show": "Superconductors: *zero resistivity*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Electronic vs electrolytic conductance",
+      "data": {
+        "headers": ["", "Electronic (metallic)", "Electrolytic (ionic)"],
+        "rows": [
+          ["Carriers", "Electrons", "Ions"],
+          ["Depends on", "Metal nature, valence e⁻", "Electrolyte, ion size, solvent, conc."],
+          ["Temperature ↑", "Decreases", "Increases"]
+        ],
+        "rowLines": [0, 1, 2]
+      },
+      "lines": [
+        {"say": "Metals में conductance electrons की movement से होता है: इसे electronic conductance कहते हैं। यह metal की nature, valence electrons, और temperature पर depend करता है।",
+         "show": "Metals: *electrons* carry current"},
+        {"say": "Solutions में ions से conductance होता है: electrolytic या ionic conductance। यह electrolyte की nature, ions के size और solvation, solvent की viscosity, और concentration पर depend करता है।",
+         "show": "Solutions: *ions* carry current"},
+        {"say": "Temperature बढ़ाने पर electronic conductance घटता है, लेकिन electrolytic conductance बढ़ता है।",
+         "show": "T ↑: metal *↓*, solution *↑*", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "2.4.1 Measuring conductivity of a solution",
+      "data": {"bullets": ["Problem 1: DC changes the solution → use AC", "Problem 2: can't connect a solution like a wire → conductivity cell", "Cell: two Pt electrodes coated with platinum black", "Cell constant G* = l/A = R κ (found with KCl solution)", "Then κ = G*/R"]},
+      "lines": [
+        {"say": "Solution का resistance, Wheatstone bridge से measure करने में दो problems हैं। पहली: direct current, solution की composition बदल देता है। इसलिए alternating current use करते हैं।",
+         "show": "DC changes the solution → *use AC*"},
+        {"say": "दूसरी: solution को wire की तरह bridge से नहीं जोड़ सकते। इसके लिए conductivity cell use होता है, जिसमें platinum black से coated दो platinum electrodes होते हैं।",
+         "show": "*Conductivity cell*: platinised Pt"},
+        {"say": "Electrodes के बीच distance l और area A है। l by A को cell constant, G star कहते हैं। इसे known conductivity वाले potassium chloride solution से निकालते हैं: G star बराबर R into kappa।",
+         "show": "*G* = l/A = R κ*", "tone": "key"},
+        {"say": "एक बार cell constant पता हो, तो किसी भी solution की conductivity, kappa बराबर G star by R।",
+         "show": "κ = *G*/R*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Molar conductivity",
+      "data": {"formula": "Λm = κ / c", "terms": [["SI units", "κ: S m⁻¹, c: mol m⁻³ → Λm: S m² mol⁻¹"], ["Λm (S cm² mol⁻¹)", "κ (S cm⁻¹) × 1000 / molarity"], ["1 S m² mol⁻¹", "10⁴ S cm² mol⁻¹"]]},
+      "lines": [
+        {"say": "अलग-अलग electrolytes की तुलना के लिए, एक ज़्यादा meaningful quantity है: molar conductivity, lambda m, जो kappa divided by concentration c है।",
+         "show": "*Λm = κ/c*", "tone": "key"},
+        {"say": "अगर kappa siemens per centimetre में है, तो lambda m बराबर kappa into thousand divided by molarity, unit siemens centimetre square per mole।",
+         "show": "Λm = *κ × 1000 / M*", "tone": "emph"},
+        {"say": "और one siemens metre square per mole, बराबर ten to the power four siemens centimetre square per mole।",
+         "show": "1 S m² mol⁻¹ = *10⁴ S cm² mol⁻¹*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.4",
+      "data": {"bullets": ["0.1 M KCl: R = 100 Ω, κ = 1.29 S m⁻¹  →  G* = 129 m⁻¹", "0.02 M KCl: R = 520 Ω  →  κ = 129/520 = 0.248 S m⁻¹", "c = 0.02 mol L⁻¹ = 20 mol m⁻³", "Λm = 0.248/20 = 124 × 10⁻⁴ S m² mol⁻¹ (= 124 S cm² mol⁻¹)"]},
+      "lines": [
+        {"say": "Example two point four। Zero point one molar potassium chloride से भरे cell का resistance hundred ohm है, और उसकी conductivity one point two nine siemens per metre। तो cell constant, one point two nine into hundred, यानी one twenty nine per metre।",
+         "show": "G* = *129 m⁻¹*"},
+        {"say": "Same cell में zero point zero two molar potassium chloride का resistance five twenty ohm। तो kappa बराबर one twenty nine by five twenty, यानी zero point two four eight siemens per metre।",
+         "show": "κ = *0.248 S m⁻¹*"},
+        {"say": "Concentration zero point zero two mole per litre, यानी twenty mole per metre cube।",
+         "show": "c = *20 mol m⁻³*"},
+        {"say": "Lambda m बराबर zero point two four eight by twenty, यानी one twenty four into ten to the minus four siemens metre square per mole, या one twenty four siemens centimetre square per mole।",
+         "show": "Λm = *124 S cm² mol⁻¹*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.5",
+      "data": {"bullets": ["0.05 M NaOH column: d = 1 cm, l = 50 cm, R = 5.55 × 10³ Ω", "A = π r² = 3.14 × (0.5)² = 0.785 cm²", "ρ = RA/l = 87.135 Ω cm;  κ = 1/ρ = 0.01148 S cm⁻¹", "Λm = 0.01148 × 1000 / 0.05 = 229.6 S cm² mol⁻¹"]},
+      "lines": [
+        {"say": "Example two point five। Zero point zero five molar sodium hydroxide का column, diameter one centimetre, length fifty centimetre, resistance five point five five into ten to the power three ohm।",
+         "show": "NaOH: d = 1 cm, *l = 50 cm*"},
+        {"say": "Area, pi r square, यानी three point one four into zero point five का square, बराबर zero point seven eight five centimetre square।",
+         "show": "A = *0.785 cm²*"},
+        {"say": "Resistivity, R A by l, यानी eighty seven point one three five ohm centimetre, और conductivity इसका inverse, zero point zero one one four eight siemens per centimetre।",
+         "show": "ρ = 87.135 Ω cm, *κ = 0.01148 S cm⁻¹*"},
+        {"say": "Molar conductivity, kappa into thousand by zero point zero five, यानी two twenty nine point six siemens centimetre square per mole।",
+         "show": "Λm = *229.6 S cm² mol⁻¹*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "2.4.2 Effect of dilution",
+      "data": {"bullets": ["κ decreases on dilution (strong & weak)", "Reason: fewer ions per unit volume", "Λm = κ V  (V = volume containing 1 mol)", "Λm increases on dilution: V grows more than κ falls", "c → 0: limiting molar conductivity Λ°m"]},
+      "lines": [
+        {"say": "Dilution करने पर conductivity हमेशा घटती है, weak और strong दोनों electrolytes के लिए, क्योंकि unit volume में current carry करने वाले ions कम हो जाते हैं।",
+         "show": "Dilution → *κ ↓* (fewer ions per volume)", "tone": "key"},
+        {"say": "लेकिन molar conductivity, lambda m बराबर kappa into V, जहाँ V उस solution का volume है जिसमें one mole electrolyte है।",
+         "show": "*Λm = κ V*"},
+        {"say": "Dilution पर V बढ़ता है, और यह बढ़ोतरी, kappa की कमी से ज़्यादा होती है। इसलिए molar conductivity बढ़ती है।",
+         "show": "Dilution → *Λm ↑*", "tone": "emph"},
+        {"say": "जब concentration zero की तरफ जाता है, तो molar conductivity को limiting molar conductivity, lambda naught m कहते हैं।",
+         "show": "c → 0: *Λ°m*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "lambda",
+      "data": {"reveal": [0, 2, 1]},
+      "lines": [
+        {"say": "Strong electrolytes, जैसे potassium chloride, के लिए lambda m dilution पर धीरे-धीरे बढ़ता है। Lambda m को square root of c के against plot करें, तो लगभग straight line मिलती है।",
+         "show": "Strong (KCl): *straight line*"},
+        {"say": "इस line को zero concentration तक extrapolate करके, intercept से lambda naught m मिलता है।",
+         "show": "Intercept = *Λ°m*", "tone": "key"},
+        {"say": "लेकिन weak electrolytes, जैसे acetic acid, में lambda m, कम concentration पर बहुत तेज़ी से बढ़ता है, क्योंकि dissociation बढ़ जाता है। इसलिए इनका lambda naught m, extrapolation से नहीं निकल सकता।",
+         "show": "Weak (acetic acid): *steep rise*", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Strong electrolytes",
+      "data": {"formula": "Λm = Λ°m − A c½", "terms": [["Λ°m", "intercept (c → 0)"], ["−A", "slope"], ["A", "depends on type: NaCl 1-1, CaCl₂ 2-1, MgSO₄ 2-2"]]},
+      "lines": [
+        {"say": "Strong electrolytes के लिए: lambda m बराबर lambda naught m minus A into c to the power half। Intercept lambda naught m, और slope minus A।",
+         "show": "*Λm = Λ°m − A c½*", "tone": "key"},
+        {"say": "Constant A, electrolyte के type पर depend करता है, यानी cation और anion के charges पर। Sodium chloride one-one, calcium chloride two-one, और magnesium sulphate two-two electrolyte है। एक type के सभी electrolytes का A same होता है।",
+         "show": "A depends on *electrolyte type*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Kohlrausch's observation (298 K)",
+      "data": {"bullets": ["Λ°(KCl) − Λ°(NaCl) = Λ°(KBr) − Λ°(NaBr) = Λ°(KI) − Λ°(NaI) ≃ 23.4", "Λ°(NaBr) − Λ°(NaCl) = Λ°(KBr) − Λ°(KCl) ≃ 1.8", "(values in S cm² mol⁻¹)", "Each ion contributes a fixed amount"]},
+      "lines": [
+        {"say": "Kohlrausch ने देखा: potassium और sodium के किसी भी same anion वाले salts में, lambda naught का difference लगभग constant है, twenty three point four siemens centimetre square per mole।",
+         "show": "K⁺ vs Na⁺: always *≈ 23.4*"},
+        {"say": "इसी तरह bromide और chloride का difference, लगभग one point eight।",
+         "show": "Br⁻ vs Cl⁻: always *≈ 1.8*"},
+        {"say": "मतलब, हर ion का अपना एक fixed contribution है, चाहे वह किसी भी salt में हो।",
+         "show": "Each ion: *fixed contribution*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Kohlrausch law of independent migration of ions",
+      "data": {"formula": "Λ°m = ν₊ λ°₊ + ν₋ λ°₋", "terms": [["λ°₊, λ°₋", "limiting molar conductivities of cation, anion"], ["ν₊, ν₋", "number of cations, anions per formula unit"], ["Λ°m(NaCl)", "λ°(Na⁺) + λ°(Cl⁻)"]]},
+      "lines": [
+        {"say": "Kohlrausch law of independent migration of ions: किसी electrolyte की limiting molar conductivity, उसके cation और anion के individual contributions का sum है।",
+         "show": "Λ°m = *sum of ion contributions*", "tone": "key"},
+        {"say": "General रूप में, lambda naught m बराबर, nu plus into lambda naught plus, plus nu minus into lambda naught minus। जैसे sodium chloride के लिए, sodium ion और chloride ion के lambda naught का sum।",
+         "show": "*Λ°m = ν₊λ°₊ + ν₋λ°₋*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "λ° of some ions in water, 298 K (NCERT Table 2.4)",
+      "data": {
+        "headers": ["Ion", "λ°", "Ion", "λ°"],
+        "rows": [
+          ["H⁺", "349.6", "OH⁻", "199.1"],
+          ["Na⁺", "50.1", "Cl⁻", "76.3"],
+          ["K⁺", "73.5", "Br⁻", "78.1"],
+          ["Ca²⁺", "119.0", "CH₃COO⁻", "40.9"],
+          ["Mg²⁺", "106.0", "SO₄²⁻", "160.0"]
+        ],
+        "rowLines": [0, 0, 0, 0, 0],
+        "footer": "λ° in S cm² mol⁻¹",
+        "footerLine": 0
+      },
+      "lines": [
+        {"say": "NCERT की table दो point चार में कुछ ions के lambda naught values हैं। Hydrogen ion का सबसे ज़्यादा, three forty nine point six।",
+         "show": "H⁺: *349.6* (highest)"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.7",
+      "data": {"bullets": ["Λ°(CaCl₂) = λ°(Ca²⁺) + 2 λ°(Cl⁻)", "= 119.0 + 2(76.3) = 271.6 S cm² mol⁻¹", "Λ°(MgSO₄) = λ°(Mg²⁺) + λ°(SO₄²⁻)", "= 106.0 + 160.0 = 266 S cm² mol⁻¹"]},
+      "lines": [
+        {"say": "Example two point seven। Calcium chloride का lambda naught: calcium ion plus two chloride ions। यानी one nineteen plus two into seventy six point three,",
+         "show": "CaCl₂: 119.0 + *2* × 76.3"},
+        {"say": "बराबर two seventy one point six siemens centimetre square per mole।",
+         "show": "Λ°(CaCl₂) = *271.6*", "tone": "key"},
+        {"say": "Magnesium sulphate: one zero six plus one sixty, यानी two sixty six।",
+         "show": "Λ°(MgSO₄) = *266*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Weak electrolytes & Kohlrausch",
+      "data": {"bullets": ["Λ°m of weak electrolytes: not by extrapolation", "Use Kohlrausch law instead", "Degree of dissociation α = Λm / Λ°m", "Ka = c α² / (1 − α)"]},
+      "lines": [
+        {"say": "Weak electrolytes का lambda naught m, Kohlrausch law से निकाला जाता है। Infinite dilution पर ये पूरी तरह dissociate होते हैं, लेकिन तब conductivity इतनी कम होती है, कि accurately measure नहीं होती।",
+         "show": "Weak: Λ°m from *Kohlrausch law*"},
+        {"say": "किसी concentration c पर degree of dissociation, alpha, लगभग lambda m by lambda naught m है।",
+         "show": "*α = Λm / Λ°m*", "tone": "key"},
+        {"say": "और acetic acid जैसे weak electrolyte का dissociation constant, K a बराबर c alpha square by one minus alpha।",
+         "show": "*Ka = cα² / (1 − α)*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.8: Λ° of acetic acid",
+      "data": {"bullets": ["Λ°: NaCl 126.4, HCl 425.9, NaAc 91.0 S cm² mol⁻¹", "Λ°(HAc) = λ°(H⁺) + λ°(Ac⁻)", "= Λ°(HCl) + Λ°(NaAc) − Λ°(NaCl)", "= 425.9 + 91.0 − 126.4 = 390.5 S cm² mol⁻¹"]},
+      "lines": [
+        {"say": "Example two point eight। Sodium chloride, hydrochloric acid, और sodium acetate के lambda naught दिए हैं: one twenty six point four, four twenty five point nine, और ninety one।",
+         "show": "NaCl *126.4*, HCl *425.9*, NaAc *91.0*"},
+        {"say": "Acetic acid का lambda naught, hydrogen ion और acetate ion का sum है। इसे बनाने के लिए, hydrochloric acid plus sodium acetate, minus sodium chloride लीजिए: sodium और chloride cancel हो जाते हैं।",
+         "show": "HCl + NaAc − NaCl", "tone": "key"},
+        {"say": "Four twenty five point nine plus ninety one minus one twenty six point four, बराबर three ninety point five siemens centimetre square per mole।",
+         "show": "Λ°(acetic acid) = *390.5*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.9: Ka of acetic acid",
+      "data": {"bullets": ["c = 0.001028 mol L⁻¹;  κ = 4.95 × 10⁻⁵ S cm⁻¹;  Λ°m = 390.5", "Λm = κ × 1000/c = 48.15 S cm² mol⁻¹", "α = 48.15/390.5 = 0.1233", "Ka = cα²/(1 − α) = 1.78 × 10⁻⁵ mol L⁻¹"]},
+      "lines": [
+        {"say": "Example two point nine। Zero point zero zero one zero two eight molar acetic acid की conductivity, four point nine five into ten to the minus five siemens per centimetre। Lambda naught m, three ninety point five। Dissociation constant निकालिए।",
+         "show": "κ = *4.95 × 10⁻⁵ S cm⁻¹*"},
+        {"say": "Lambda m बराबर kappa into thousand by c, यानी forty eight point one five siemens centimetre square per mole।",
+         "show": "Λm = *48.15*"},
+        {"say": "Alpha बराबर forty eight point one five by three ninety point five, यानी zero point one two three three।",
+         "show": "α = *0.1233*"},
+        {"say": "और K a बराबर c alpha square by one minus alpha, यानी one point seven eight into ten to the power minus five mole per litre।",
+         "show": "Ka = *1.78 × 10⁻⁵ mol L⁻¹*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick revision",
+      "data": {"bullets": ["R = ρl/A;  G = 1/R;  κ = 1/ρ;  G* = l/A = Rκ", "Λm = κ/c  (κ × 1000/M in S cm² mol⁻¹)", "Dilution: κ ↓, Λm ↑", "Strong: Λm = Λ°m − A c½;  weak: steep rise", "Kohlrausch: Λ°m = ν₊λ°₊ + ν₋λ°₋;  α = Λm/Λ°m"]},
+      "lines": [
+        {"say": "Quick revision। R बराबर rho l by A, G बराबर one by R, kappa बराबर one by rho, और cell constant l by A।", "show": "R, G, κ, *G**", "tone": "quick"},
+        {"say": "Lambda m बराबर kappa by c।", "show": "*Λm = κ/c*", "tone": "quick"},
+        {"say": "Dilution पर kappa घटता है, lambda m बढ़ता है।", "show": "*κ ↓, Λm ↑*", "tone": "quick"},
+        {"say": "Strong electrolytes के लिए straight line, weak के लिए steep rise।", "show": "Strong vs *weak*", "tone": "quick"},
+        {"say": "और Kohlrausch law: ions के contributions का sum।", "show": "*Kohlrausch law*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Next: Electrolysis & Faraday's Laws",
+      "lines": [
+        {"say": "अगले video में: electrolytic cells, Faraday's laws, और products of electrolysis। CollegeLancer dot com पर visit कीजिए, और channel को subscribe ज़रूर कीजिए!",
+         "show": "Next: *Electrolysis & Faraday's laws*"}
+      ]
+    }
+  ]
+}

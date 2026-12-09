@@ -1,0 +1,68 @@
+# Make small copies (under 10 MB) of videos that were already rendered.
+# The source videos are put in a temporary release "tmp-src" (tools\compress_online.ps1 does this);
+# each video is encoded on its own computer, the small copy becomes an artifact "small-<id>",
+# and the temporary release is deleted at the end. We download the artifacts and delete them straight away.
+name: Compress videos
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Video ids, separated by spaces
+        required: true
+      height:
+        description: Output height (blank = keep the original size)
+        default: ''
+
+permissions:
+  contents: write # lets the last job delete the temporary release
+  actions: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - id: p
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          echo "matrix=$(printf '%s\n' $IDS | jq -R . | jq -cs '{id: .}')" | tee -a "$GITHUB_OUTPUT"
+
+  compress:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 30 # a stuck machine (seen once at the ffmpeg install) stops instead of hanging
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Get source video
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download tmp-src --repo "$GITHUB_REPOSITORY" --pattern "${{ matrix.id }}.mp4" --dir src
+      - name: Encode ${{ matrix.id }}
+        env:
+          HEIGHT: ${{ inputs.height }}
+        run: |
+          mkdir -p small
+          python3 tools/compress.py --file "src/${{ matrix.id }}.mp4" "small/${{ matrix.id }}.mp4" --height "${HEIGHT:-0}"
+          ls -l small
+      - uses: actions/upload-artifact@v4
+        with:
+          name: small-${{ matrix.id }}
+          path: small/*.mp4
+          retention-days: 1
+          compression-level: 0
+
+  cleanup:
+    needs: compress
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release delete tmp-src --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag || true

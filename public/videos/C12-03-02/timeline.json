@@ -1,0 +1,763 @@
+{
+  "id": "C12-03-02",
+  "format": "long",
+  "title": "Integrated Rate Equations & Half-Life | Zero & First Order Reactions | Chemical Kinetics",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 3 Chemical Kinetics (Reprint 2026-27), section 3.3: why integrate; 3.3.1 zero order eq 3.5-3.7, Fig 3.3, examples (enzyme, metal surfaces, NH3 on Pt at 1130 K high pressure, HI on gold) and surface saturation; 3.3.2 first order eq 3.8-3.15, Figs 3.4, 3.5, examples (hydrogenation of ethene, radioactive decay Ra-226, N2O5, N2O); Example 3.5 (k = 0.0304 min-1); gas-phase eq 3.16 and Example 3.6 (computed here as 4.92e-4 s-1, shown as about 4.9e-4); 3.3.3 half-life (zero: [R]0/2k; first: 0.693/k), Example 3.7 (1.26e13 s), Example 3.8 (99.9% = 10 half-lives), Table 3.4; pseudo first order (ethyl acetate 0.01 mol + 10 mol water; inversion of cane sugar); Intext 3.5 (444 s) and 3.6 (1.925e-4 s-1)."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Aadha reactant kab khatam hoga?",
+      "data": {
+        "emoji": "⏳"
+      },
+      "lines": [
+        {
+          "say": "अगर rate constant पता हो, तो क्या बता सकते हैं कि कितनी देर में आधा reactant खत्म हो जाएगा? हाँ, integrated rate equation से!",
+          "show": "Kitni der mein *aadha* khatam?",
+          "tone": "question",
+          "audio": "videos/C12-03-02/audio/s00_l00.mp3",
+          "seconds": 10.584
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज पढ़ेंगे zero और first order reactions के integrated rate equations, उनके graphs, half-life, और pseudo first order reactions।",
+          "show": "Today: *integrated rate laws & half-life*",
+          "audio": "videos/C12-03-02/audio/s00_l01.mp3",
+          "seconds": 14.664
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Integrate kyun karein?",
+      "data": {
+        "bullets": [
+          "Differential rate law needs instantaneous rate",
+          "Instantaneous rate = slope of tangent: hard to measure",
+          "Integrate → relation between [R], t and k",
+          "Different equation for each order"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Differential rate equation में instantaneous rate चाहिए।",
+          "show": "Differential law: needs *instantaneous rate*",
+          "audio": "videos/C12-03-02/audio/s01_l00.mp3",
+          "seconds": 4.488
+        },
+        {
+          "say": "लेकिन instantaneous rate निकालने के लिए हर बार concentration-time graph पर tangent खींचकर slope निकालना पड़ता है, जो convenient नहीं है।",
+          "show": "Tangent every time: *difficult*",
+          "audio": "videos/C12-03-02/audio/s01_l01.mp3",
+          "seconds": 11.184
+        },
+        {
+          "say": "इसलिए differential equation को integrate करते हैं। इससे directly measured data, यानी अलग-अलग time पर concentration, और rate constant के बीच relation मिल जाता है।",
+          "show": "Integrate → *[R], t and k* linked",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s01_l02.mp3",
+          "seconds": 15.216
+        },
+        {
+          "say": "हर order के लिए integrated equation अलग होती है। हम zero और first order के equations निकालेंगे।",
+          "show": "Zero & first order",
+          "tone": "quick",
+          "audio": "videos/C12-03-02/audio/s01_l03.mp3",
+          "seconds": 8.4
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Zero order reaction (R → P)",
+      "data": {
+        "formula": "[R] = −kt + [R]₀",
+        "terms": [
+          [
+            "Rate",
+            "−d[R]/dt = k[R]⁰ = k"
+          ],
+          [
+            "Integrate",
+            "[R] = −kt + I;  at t = 0, I = [R]₀"
+          ],
+          [
+            "So",
+            "k = ([R]₀ − [R]) / t"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Zero order में rate, concentration की power zero के proportional है। कोई भी quantity की power zero, one होती है, इसलिए minus d R by d t बराबर k।",
+          "show": "*−d[R]/dt = k*",
+          "audio": "videos/C12-03-02/audio/s02_l00.mp3",
+          "seconds": 13.2
+        },
+        {
+          "say": "तो d R बराबर minus k d t। Integrate करने पर R बराबर minus k t plus I, जहाँ I integration constant है। Time zero पर concentration R naught है, तो I बराबर R naught।",
+          "show": "t = 0 → *I = [R]₀*",
+          "audio": "videos/C12-03-02/audio/s02_l01.mp3",
+          "seconds": 15.696
+        },
+        {
+          "say": "इसलिए zero order का integrated equation: R बराबर minus k t plus R naught। और k बराबर R naught minus R, divided by t।",
+          "show": "*k = ([R]₀ − [R]) / t*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s02_l02.mp3",
+          "seconds": 12.648
+        }
+      ]
+    },
+    {
+      "type": "lineplot",
+      "data": {
+        "mode": "zero",
+        "reveal": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "यह equation, straight line y बराबर m x plus c जैसी है। तो concentration R को time के against plot करें, तो straight line मिलती है।",
+          "show": "[R] vs t: *straight line*",
+          "audio": "videos/C12-03-02/audio/s03_l00.mp3",
+          "seconds": 11.952
+        },
+        {
+          "say": "इसका slope बराबर minus k, और intercept बराबर R naught।",
+          "show": "Slope = *−k*, intercept = [R]₀",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s03_l01.mp3",
+          "seconds": 5.832
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Zero order examples",
+      "data": {
+        "bullets": [
+          "Relatively uncommon; occur under special conditions",
+          "Some enzyme-catalysed reactions; reactions on metal surfaces",
+          "2NH₃ → N₂ + 3H₂ on hot Pt (1130 K), high pressure: Rate = k",
+          "Why? Pt surface saturated with gas molecules",
+          "Thermal decomposition of HI on gold surface"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Zero order reactions कम मिलती हैं, और special conditions में होती हैं। कुछ enzyme-catalysed reactions, और metal surfaces पर होने वाली reactions, इसके examples हैं।",
+          "show": "Enzymes, *metal surfaces*",
+          "audio": "videos/C12-03-02/audio/s04_l00.mp3",
+          "seconds": 13.944
+        },
+        {
+          "say": "जैसे, high pressure पर गर्म platinum surface पर ammonia का decomposition, nitrogen और hydrogen में। Rate बराबर k।",
+          "show": "NH₃ on hot Pt: *Rate = k*",
+          "audio": "videos/C12-03-02/audio/s04_l01.mp3",
+          "seconds": 9.96
+        },
+        {
+          "say": "क्यों? High pressure पर platinum की surface gas molecules से saturate हो जाती है। अब conditions बदलने से surface पर ammonia की मात्रा नहीं बदलती, इसलिए rate, concentration पर depend नहीं करता। Gold surface पर hydrogen iodide का thermal decomposition भी zero order है।",
+          "show": "Surface *saturated* → rate independent of [NH₃]",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s04_l02.mp3",
+          "seconds": 24.96
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "First order reaction (R → P)",
+      "data": {
+        "formula": "k = (2.303/t) log([R]₀/[R])",
+        "size": 104,
+        "terms": [
+          [
+            "Rate",
+            "−d[R]/dt = k[R]"
+          ],
+          [
+            "Integrate",
+            "ln[R] = −kt + ln[R]₀"
+          ],
+          [
+            "Also",
+            "[R] = [R]₀ e⁻ᵏᵗ"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "First order में rate, reactant के concentration की first power के proportional है: minus d R by d t बराबर k R। यानी d R by R बराबर minus k d t।",
+          "show": "*−d[R]/dt = k[R]*",
+          "audio": "videos/C12-03-02/audio/s05_l00.mp3",
+          "seconds": 13.584
+        },
+        {
+          "say": "Integrate करने पर: natural log R बराबर minus k t plus I। Time zero पर I बराबर natural log R naught। तो natural log R बराबर minus k t plus natural log R naught।",
+          "show": "*ln[R] = −kt + ln[R]₀*",
+          "audio": "videos/C12-03-02/audio/s05_l01.mp3",
+          "seconds": 14.736
+        },
+        {
+          "say": "Rearrange करने पर k बराबर one by t, natural log R naught by R। Common log में: k बराबर two point three zero three by t, log R naught by R।",
+          "show": "*k = (2.303/t) log([R]₀/[R])*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s05_l02.mp3",
+          "seconds": 13.368
+        },
+        {
+          "say": "Antilog लेने पर R बराबर R naught into e की power minus k t। यानी concentration exponentially घटता है।",
+          "show": "[R] = [R]₀ e⁻ᵏᵗ",
+          "tone": "quick",
+          "audio": "videos/C12-03-02/audio/s05_l03.mp3",
+          "seconds": 9.192
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Two different times",
+      "data": {
+        "formula": "k = 2.303/(t₂ − t₁) × log([R]₁/[R]₂)",
+        "size": 84,
+        "terms": [
+          [
+            "[R]₁",
+            "concentration at t₁"
+          ],
+          [
+            "[R]₂",
+            "concentration at t₂"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर दो अलग-अलग times, t one और t two, पर concentrations पता हों, तो दोनों equations को subtract करते हैं।",
+          "show": "Concentrations at *t₁ and t₂*",
+          "audio": "videos/C12-03-02/audio/s06_l00.mp3",
+          "seconds": 8.976
+        },
+        {
+          "say": "तब k बराबर two point three zero three divided by t two minus t one, into log R one by R two।",
+          "show": "*k = 2.303/(t₂ − t₁) · log([R]₁/[R]₂)*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s06_l01.mp3",
+          "seconds": 8.496
+        }
+      ]
+    },
+    {
+      "type": "lineplot",
+      "data": {
+        "mode": "first",
+        "reveal": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "First order में natural log R को time के against plot करें, तो straight line मिलती है।",
+          "show": "ln[R] vs t: *straight line*",
+          "audio": "videos/C12-03-02/audio/s07_l00.mp3",
+          "seconds": 7.032
+        },
+        {
+          "say": "Slope बराबर minus k, और intercept बराबर natural log R naught।",
+          "show": "Slope = *−k*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s07_l01.mp3",
+          "seconds": 6.288
+        }
+      ]
+    },
+    {
+      "type": "lineplot",
+      "data": {
+        "mode": "log",
+        "reveal": [
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "और log R naught by R को time के against plot करें, तो origin से जाती हुई straight line मिलती है, जिसका slope k by two point three zero three है।",
+          "show": "log([R]₀/[R]) vs t: slope = *k/2.303*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s08_l00.mp3",
+          "seconds": 12.36
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "First order examples",
+      "data": {
+        "bullets": [
+          "Hydrogenation of ethene: C₂H₄ + H₂ → C₂H₆, Rate = k[C₂H₄]",
+          "All radioactive decay: ²²⁶Ra → ²²²Rn + ⁴He, Rate = k[Ra]",
+          "Decomposition of N₂O₅ and N₂O"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Ethene का hydrogenation first order है: rate बराबर k into ethene।",
+          "show": "Rate = *k[C₂H₄]*",
+          "audio": "videos/C12-03-02/audio/s09_l00.mp3",
+          "seconds": 5.976
+        },
+        {
+          "say": "सभी natural और artificial radioactive decay, first order kinetics follow करते हैं। जैसे radium two twenty six से radon two twenty two और helium।",
+          "show": "Radioactive decay: *first order*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s09_l01.mp3",
+          "seconds": 13.32
+        },
+        {
+          "say": "Dinitrogen pentoxide और nitrous oxide का decomposition भी first order है।",
+          "show": "N₂O₅, N₂O decomposition",
+          "tone": "quick",
+          "audio": "videos/C12-03-02/audio/s09_l02.mp3",
+          "seconds": 6.264
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Solved example: rate constant",
+      "data": {
+        "bullets": [
+          "N₂O₅ → 2NO₂ + ½O₂ (first order, 318 K)",
+          "[R]₀ = 1.24 × 10⁻² mol L⁻¹;  after 60 min: 0.20 × 10⁻² mol L⁻¹",
+          "k = (2.303/60 min) log(1.24/0.20) = (2.303/60) log 6.2",
+          "k = 0.0304 min⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक solved example। Dinitrogen pentoxide का first order decomposition, three eighteen kelvin पर। Initial concentration one point two four into ten to the power minus two, और sixty minutes बाद zero point two zero into ten to the power minus two mole per litre।",
+          "show": "1.24 × 10⁻² → *0.20 × 10⁻²* in 60 min",
+          "audio": "videos/C12-03-02/audio/s10_l00.mp3",
+          "seconds": 19.56
+        },
+        {
+          "say": "k बराबर two point three zero three by sixty minutes, into log one point two four by zero point two zero, यानी log six point two।",
+          "show": "k = (2.303/60) *log 6.2*",
+          "audio": "videos/C12-03-02/audio/s10_l01.mp3",
+          "seconds": 9.816
+        },
+        {
+          "say": "Answer: k बराबर zero point zero three zero four per minute।",
+          "show": "*k = 0.0304 min⁻¹*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s10_l02.mp3",
+          "seconds": 5.616
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Gas phase: A(g) → B(g) + C(g)",
+      "data": {
+        "formula": "k = (2.303/t) log[pᵢ / (2pᵢ − pₜ)]",
+        "size": 92,
+        "terms": [
+          [
+            "At time t",
+            "A = pᵢ − x,  B = x,  C = x"
+          ],
+          [
+            "Total",
+            "pₜ = pᵢ + x  →  pA = 2pᵢ − pₜ"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Gas phase की first order reaction, A से B plus C, में concentration की जगह pressure measure करते हैं। Initial pressure p i है, और time t पर total pressure p t।",
+          "show": "Measure *pressure*: pᵢ and pₜ",
+          "audio": "videos/C12-03-02/audio/s11_l00.mp3",
+          "seconds": 13.536
+        },
+        {
+          "say": "अगर A का pressure x घटा, तो B और C का pressure x-x बढ़ा। Total pressure p t बराबर p i plus x, इसलिए A का pressure बराबर two p i minus p t।",
+          "show": "*pA = 2pᵢ − pₜ*",
+          "audio": "videos/C12-03-02/audio/s11_l01.mp3",
+          "seconds": 13.248
+        },
+        {
+          "say": "तब k बराबर two point three zero three by t, into log p i divided by two p i minus p t।",
+          "show": "k = (2.303/t) log[pᵢ/(2pᵢ − pₜ)]",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s11_l02.mp3",
+          "seconds": 8.664
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Solved example: from pressure",
+      "data": {
+        "bullets": [
+          "2N₂O₅(g) → 2N₂O₄(g) + O₂(g), constant volume",
+          "t = 0: 0.5 atm;  t = 100 s: total 0.512 atm",
+          "pₜ = (0.5 − 2x) + 2x + x = 0.5 + x",
+          "p(N₂O₅) = 0.5 − 2x = 1.5 − 2pₜ = 0.476 atm",
+          "k = (2.303/100 s) log(0.5/0.476) ≈ 4.9 × 10⁻⁴ s⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: constant volume पर dinitrogen pentoxide decompose होकर dinitrogen tetroxide और oxygen देता है। Start में pressure zero point five atmosphere, और hundred seconds बाद total pressure zero point five one two।",
+          "show": "0.5 atm → *0.512 atm* in 100 s",
+          "audio": "videos/C12-03-02/audio/s12_l00.mp3",
+          "seconds": 17.16
+        },
+        {
+          "say": "अगर dinitrogen pentoxide का pressure two x घटे, तो dinitrogen tetroxide का two x और oxygen का x बढ़ेगा। Total pressure बराबर zero point five plus x।",
+          "show": "pₜ = *0.5 + x*",
+          "audio": "videos/C12-03-02/audio/s12_l01.mp3",
+          "seconds": 12.696
+        },
+        {
+          "say": "तो dinitrogen pentoxide का pressure बराबर one point five minus two p t, यानी zero point four seven six atmosphere।",
+          "show": "p(N₂O₅) = *0.476 atm*",
+          "audio": "videos/C12-03-02/audio/s12_l02.mp3",
+          "seconds": 9.144
+        },
+        {
+          "say": "k बराबर two point three zero three by hundred, into log zero point five by zero point four seven six। Answer लगभग four point nine into ten to the power minus four per second।",
+          "show": "*k ≈ 4.9 × 10⁻⁴ s⁻¹*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s12_l03.mp3",
+          "seconds": 14.856
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Half-life (t½)",
+      "data": {
+        "formula": "First order: t½ = 0.693 / k",
+        "size": 100,
+        "terms": [
+          [
+            "Definition",
+            "time for [R] to fall to half of [R]₀"
+          ],
+          [
+            "Zero order",
+            "t½ = [R]₀ / 2k  (∝ [R]₀)"
+          ],
+          [
+            "First order",
+            "independent of [R]₀"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Half-life: वह time जिसमें reactant का concentration, initial concentration का आधा रह जाए। इसे t half लिखते हैं।",
+          "show": "*t½*: [R] becomes [R]₀/2",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s13_l00.mp3",
+          "seconds": 11.16
+        },
+        {
+          "say": "Zero order में, R बराबर R naught by two रखें, तो t half बराबर R naught by two k। यानी zero order की half-life, initial concentration के directly proportional है।",
+          "show": "Zero order: *t½ = [R]₀/2k*",
+          "audio": "videos/C12-03-02/audio/s13_l01.mp3",
+          "seconds": 13.68
+        },
+        {
+          "say": "First order में, k बराबर two point three zero three by t half, into log two। Log two, zero point three zero one है, तो t half बराबर zero point six nine three by k।",
+          "show": "First order: *t½ = 0.693/k*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s13_l02.mp3",
+          "seconds": 14.76
+        },
+        {
+          "say": "ध्यान दीजिए: first order reaction की half-life constant होती है, initial concentration पर depend नहीं करती।",
+          "show": "First order t½: *independent of [R]₀*",
+          "tone": "emph",
+          "audio": "videos/C12-03-02/audio/s13_l03.mp3",
+          "seconds": 8.832
+        }
+      ]
+    },
+    {
+      "type": "halflife",
+      "data": {
+        "reveal": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "First order में हर half-life के बाद, जो बचा है उसका आधा खत्म हो जाता है।",
+          "show": "Every t½: *half* of what is left",
+          "audio": "videos/C12-03-02/audio/s14_l00.mp3",
+          "seconds": 6.744
+        },
+        {
+          "say": "एक half-life में fifty percent बचता है, दो में twenty five percent, और तीन में twelve point five percent।",
+          "show": "100% → 50% → 25% → *12.5%*",
+          "audio": "videos/C12-03-02/audio/s14_l01.mp3",
+          "seconds": 7.8
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Solved examples: half-life",
+      "data": {
+        "bullets": [
+          "k = 5.5 × 10⁻¹⁴ s⁻¹ → t½ = 0.693/k = 1.26 × 10¹³ s",
+          "99.9% complete: t = (2.303/k) log(1000) = 6.909/k",
+          "t / t½ = 6.909/0.693 ≈ 10 → ten half-lives"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहला: first order rate constant five point five into ten to the power minus fourteen per second। Half-life बराबर zero point six nine three by k, यानी one point two six into ten to the power thirteen seconds।",
+          "show": "t½ = *1.26 × 10¹³ s*",
+          "audio": "videos/C12-03-02/audio/s15_l00.mp3",
+          "seconds": 15.624
+        },
+        {
+          "say": "दूसरा: दिखाइए कि ninety nine point nine percent completion में, half-life का दस गुना time लगता है। तब बचा हुआ R, R naught का zero point zero zero one है, तो t बराबर two point three zero three by k, log thousand, यानी six point nine zero nine by k।",
+          "show": "99.9%: t = *6.909/k*",
+          "audio": "videos/C12-03-02/audio/s15_l01.mp3",
+          "seconds": 19.872
+        },
+        {
+          "say": "इसे t half, यानी zero point six nine three by k, से divide करें, तो लगभग दस। यानी दस half-lives।",
+          "show": "t = *10 × t½*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s15_l02.mp3",
+          "seconds": 10.272
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Zero vs first order: summary",
+      "data": {
+        "headers": [
+          "",
+          "Zero order",
+          "First order"
+        ],
+        "rows": [
+          [
+            "Differential",
+            "d[R]/dt = −k",
+            "d[R]/dt = −k[R]"
+          ],
+          [
+            "Integrated",
+            "kt = [R]₀ − [R]",
+            "[R] = [R]₀ e⁻ᵏᵗ"
+          ],
+          [
+            "Straight line",
+            "[R] vs t",
+            "ln[R] vs t"
+          ],
+          [
+            "Half-life",
+            "[R]₀ / 2k",
+            "ln 2 / k"
+          ],
+          [
+            "Units of k",
+            "mol L⁻¹ s⁻¹",
+            "s⁻¹"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Summary: zero order में minus d R by d t बराबर k, first order में k into R। Integrated forms: k t बराबर R naught minus R, और R बराबर R naught e की power minus k t।",
+          "show": "Differential & *integrated* forms",
+          "audio": "videos/C12-03-02/audio/s16_l00.mp3",
+          "seconds": 15.528
+        },
+        {
+          "say": "Straight line: zero order में R versus t, first order में natural log R versus t। Half-life: R naught by two k, और natural log two by k।",
+          "show": "Plots & *half-life*",
+          "audio": "videos/C12-03-02/audio/s16_l01.mp3",
+          "seconds": 12.192
+        },
+        {
+          "say": "और k की units: zero order में mole per litre per second, first order में per second।",
+          "show": "Units of k",
+          "tone": "quick",
+          "audio": "videos/C12-03-02/audio/s16_l02.mp3",
+          "seconds": 6.312
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Pseudo first order reactions",
+      "data": {
+        "bullets": [
+          "CH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH (acid)",
+          "0.01 mol ester + 10 mol water → water left: 9.99 mol",
+          "[H₂O] almost constant → Rate = k[ester]",
+          "Inversion of cane sugar: Rate = k[C₁₂H₂₂O₁₁]"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "कभी-कभी conditions से order बदल जाता है। Ethyl acetate का hydrolysis असल में second order है, ethyl acetate और water दोनों के concentration rate पर असर डालते हैं।",
+          "show": "Actually *second order*",
+          "audio": "videos/C12-03-02/audio/s17_l00.mp3",
+          "seconds": 14.568
+        },
+        {
+          "say": "लेकिन water बहुत excess में लिया जाता है। Zero point zero one mole ethyl acetate को ten mole water से hydrolyse करें, तो reaction पूरी होने पर भी water nine point nine nine mole बचता है।",
+          "show": "Water: 10 → *9.99* mol",
+          "audio": "videos/C12-03-02/audio/s17_l01.mp3",
+          "seconds": 15.528
+        },
+        {
+          "say": "Water का concentration लगभग नहीं बदलता, इसलिए rate सिर्फ ethyl acetate पर depend करता है, और reaction first order जैसा behave करता है। ऐसी reactions को pseudo first order reactions कहते हैं।",
+          "show": "*Pseudo first order*",
+          "tone": "key",
+          "audio": "videos/C12-03-02/audio/s17_l02.mp3",
+          "seconds": 17.664
+        },
+        {
+          "say": "Cane sugar का inversion, जिसमें glucose और fructose बनते हैं, भी pseudo first order reaction है।",
+          "show": "Cane sugar inversion",
+          "tone": "quick",
+          "audio": "videos/C12-03-02/audio/s17_l03.mp3",
+          "seconds": 7.608
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick check",
+      "data": {
+        "bullets": [
+          "k = 1.15 × 10⁻³ s⁻¹; 5 g → 3 g: t = (2.303/k) log(5/3) = 444 s",
+          "First order, t½ = 60 min: k = 0.693/60 = 1.155 × 10⁻² min⁻¹ = 1.925 × 10⁻⁴ s⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick check: first order rate constant one point one five into ten to the power minus three per second। Five gram से three gram होने में time? t बराबर two point three zero three by k, log five by three, यानी लगभग four forty four seconds।",
+          "show": "t = *444 s*",
+          "audio": "videos/C12-03-02/audio/s18_l00.mp3",
+          "seconds": 18.648
+        },
+        {
+          "say": "दूसरा: sulphuryl chloride का first order decomposition, half-life sixty minutes। k बराबर zero point six nine three by sixty, यानी one point nine two five into ten to the power minus four per second।",
+          "show": "k = *1.925 × 10⁻⁴ s⁻¹*",
+          "audio": "videos/C12-03-02/audio/s18_l01.mp3",
+          "seconds": 15.216
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick revision",
+      "data": {
+        "bullets": [
+          "Zero order: [R] = [R]₀ − kt; [R] vs t is a straight line",
+          "First order: k = (2.303/t) log([R]₀/[R])",
+          "ln[R] vs t: straight line, slope −k",
+          "t½: zero order [R]₀/2k; first order 0.693/k",
+          "Pseudo first order: one reactant in large excess"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Revision: zero order में R बराबर R naught minus k t; first order में k बराबर two point three zero three by t, log R naught by R। First order की half-life zero point six nine three by k, concentration से independent। और pseudo first order में एक reactant बहुत excess में होता है।",
+          "show": "Integrated laws, *t½*, pseudo first order",
+          "tone": "quick",
+          "audio": "videos/C12-03-02/audio/s19_l00.mp3",
+          "seconds": 21.624
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Next: Temperature, Arrhenius & collision theory",
+      "lines": [
+        {
+          "say": "अगले video में: temperature का effect, Arrhenius equation, catalyst, और collision theory। CollegeLancer dot com पर visit कीजिए, और channel को subscribe ज़रूर कीजिए!",
+          "show": "Next: *Arrhenius & collision theory*",
+          "audio": "videos/C12-03-02/audio/s20_l00.mp3",
+          "seconds": 13.008
+        }
+      ]
+    }
+  ]
+}

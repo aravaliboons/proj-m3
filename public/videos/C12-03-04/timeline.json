@@ -1,0 +1,791 @@
+{
+  "id": "C12-03-04",
+  "format": "long",
+  "title": "Chemical Kinetics Numericals: Rate Law, Half-Life & Arrhenius | Practice Questions Solved",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 3 Chemical Kinetics (Reprint 2026-27), Exercises 3.1 (i, iii, iv), 3.2, 3.3, 3.6, 3.8, 3.9, 3.10, 3.11, 3.13, 3.14, 3.16, 3.17, 3.18, 3.19, 3.25, 3.26, 3.28, 3.30. Formulas from sections 3.2-3.4 (rate law, units of k, eq 3.15 and 3.17 first order, eq 3.18-3.22 Arrhenius). All answers computed with these formulas (R = 8.314 J K-1 mol-1); exercise 3.3 rate constant used in mol L-1 s-1, the units of a zero order rate constant."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Kinetics numericals: step by step",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "Rate law, half-life, carbon dating, और Arrhenius: chemical kinetics के numericals डराते हैं? आज सब step by step solve करेंगे।",
+          "show": "Kinetics numericals: *step by step*",
+          "tone": "question",
+          "audio": "videos/C12-03-04/audio/s00_l00.mp3",
+          "seconds": 11.136
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। Pen और copy ले लीजिए, हर सवाल पर video pause करके पहले खुद try कीजिए।",
+          "show": "Pause → try → *check*",
+          "audio": "videos/C12-03-04/audio/s00_l01.mp3",
+          "seconds": 11.088
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Formulas you need",
+      "data": {
+        "bullets": [
+          "Rate = k[A]ˣ[B]ʸ; order = x + y; units of k: (mol L⁻¹)¹⁻ⁿ s⁻¹",
+          "First order: k = (2.303/t) log([R]₀/[R]); t½ = 0.693/k",
+          "Amount left after n half-lives = (½)ⁿ",
+          "log(k₂/k₁) = Ea/2.303R · (T₂ − T₁)/(T₁T₂)"
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये चार formulas चाहिए: rate law और units of k; first order का integrated equation और half-life; n half-lives के बाद half की power n बचता है; और दो temperatures वाला Arrhenius equation।",
+          "show": "Four formulas: *rate law, first order, t½, Arrhenius*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s01_l00.mp3",
+          "seconds": 16.176
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Q1: Order and units of k",
+      "data": {
+        "headers": [
+          "Rate law",
+          "Order",
+          "Units of k"
+        ],
+        "rows": [
+          [
+            "k[NO]²  (3NO → N₂O)",
+            "2",
+            "L mol⁻¹ s⁻¹"
+          ],
+          [
+            "k[H₂O₂][I⁻]",
+            "1 + 1 = 2",
+            "L mol⁻¹ s⁻¹"
+          ],
+          [
+            "k[CH₃CHO]^3/2",
+            "3/2",
+            "L^½ mol^−½ s⁻¹"
+          ],
+          [
+            "k[C₂H₅Cl]",
+            "1",
+            "s⁻¹"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Rate expressions से order और k की units बताइए। Nitric oxide का square: second order, units litre per mole per second। Hydrogen peroxide into iodide: one plus one, यानी second order, same units।",
+          "show": "Order 2 → *L mol⁻¹ s⁻¹*",
+          "audio": "videos/C12-03-04/audio/s02_l00.mp3",
+          "seconds": 17.28
+        },
+        {
+          "say": "Acetaldehyde की power three by two: order three by two, और units mole per litre की power one minus three by two, यानी litre की power half, mole की power minus half, per second। Ethyl chloride: first order, per second।",
+          "show": "Order 3/2 → *L^½ mol^−½ s⁻¹*;  order 1 → s⁻¹",
+          "audio": "videos/C12-03-04/audio/s02_l01.mp3",
+          "seconds": 17.088
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q2: Rate before and after",
+      "data": {
+        "bullets": [
+          "2A + B → A₂B;  Rate = k[A][B]²,  k = 2.0 × 10⁻⁶ mol⁻² L² s⁻¹",
+          "Initial: [A] = 0.1, [B] = 0.2 → Rate = 2.0 × 10⁻⁶ × 0.1 × 0.04 = 8.0 × 10⁻⁹ mol L⁻¹ s⁻¹",
+          "[A]: 0.1 → 0.06 (0.04 used) → B used = 0.02 → [B] = 0.18",
+          "Rate = 2.0 × 10⁻⁶ × 0.06 × (0.18)² ≈ 3.89 × 10⁻⁹ mol L⁻¹ s⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Two A plus B से A two B। Rate बराबर k into A into B का square, और k बराबर two point zero into ten to the power minus six।",
+          "show": "*Rate = k[A][B]²*",
+          "audio": "videos/C12-03-04/audio/s03_l00.mp3",
+          "seconds": 10.536
+        },
+        {
+          "say": "Initial rate: A zero point one, B zero point two। Rate बराबर two into ten to the power minus six, into zero point one, into zero point zero four, यानी eight point zero into ten to the power minus nine mole per litre per second।",
+          "show": "Initial rate = *8.0 × 10⁻⁹*",
+          "audio": "videos/C12-03-04/audio/s03_l01.mp3",
+          "seconds": 17.208
+        },
+        {
+          "say": "अब A zero point zero six रह गया, यानी zero point zero four use हुआ। Equation में A और B का ratio two is to one है, तो B, zero point zero two use हुआ, और बचा zero point one eight।",
+          "show": "Trap: *[B] also falls* → 0.18",
+          "tone": "emph",
+          "audio": "videos/C12-03-04/audio/s03_l02.mp3",
+          "seconds": 15.768
+        },
+        {
+          "say": "नया rate: two into ten to the power minus six, into zero point zero six, into zero point one eight का square। Answer लगभग three point eight nine into ten to the power minus nine।",
+          "show": "New rate ≈ *3.89 × 10⁻⁹* mol L⁻¹ s⁻¹",
+          "audio": "videos/C12-03-04/audio/s03_l03.mp3",
+          "seconds": 13.704
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q3: Zero order, rates of products",
+      "data": {
+        "bullets": [
+          "2NH₃ → N₂ + 3H₂ on Pt; zero order, k = 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹",
+          "Rate = −½ d[NH₃]/dt = d[N₂]/dt = ⅓ d[H₂]/dt = k",
+          "d[N₂]/dt = 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹",
+          "d[H₂]/dt = 3 × 2.5 × 10⁻⁴ = 7.5 × 10⁻⁴ mol L⁻¹ s⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Platinum surface पर ammonia का decomposition zero order है, और k two point five into ten to the power minus four। Nitrogen और hydrogen बनने के rates?",
+          "show": "Zero order: *Rate = k*",
+          "audio": "videos/C12-03-04/audio/s04_l00.mp3",
+          "seconds": 11.928
+        },
+        {
+          "say": "Rate बराबर minus half d ammonia by d t, बराबर d nitrogen by d t, बराबर one third d hydrogen by d t, और zero order में यह सब k के बराबर।",
+          "show": "Divide by *coefficients*",
+          "audio": "videos/C12-03-04/audio/s04_l01.mp3",
+          "seconds": 12.24
+        },
+        {
+          "say": "तो nitrogen का rate two point five into ten to the power minus four, और hydrogen का तीन गुना, seven point five into ten to the power minus four mole per litre per second।",
+          "show": "N₂: *2.5 × 10⁻⁴*;  H₂: *7.5 × 10⁻⁴*",
+          "audio": "videos/C12-03-04/audio/s04_l02.mp3",
+          "seconds": 11.904
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q4: Changing concentrations",
+      "data": {
+        "bullets": [
+          "Second order in a reactant: [R] × 2 → rate × 4;  [R] × ½ → rate × ¼",
+          "First order in A, second in B: Rate = k[A][B]²",
+          "[B] × 3 → rate × 9",
+          "[A] and [B] both × 2 → rate × 2 × 4 = 8"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक reactant के respect में second order reaction। Concentration double करें, तो rate two square, यानी चार गुना। आधा करें, तो rate एक चौथाई।",
+          "show": "×2 → *×4*;  ×½ → *×¼*",
+          "audio": "videos/C12-03-04/audio/s05_l00.mp3",
+          "seconds": 12.312
+        },
+        {
+          "say": "अब reaction A में first order और B में second order है। Differential rate equation: minus d R by d t बराबर k into A into B का square।",
+          "show": "*Rate = k[A][B]²*",
+          "audio": "videos/C12-03-04/audio/s05_l01.mp3",
+          "seconds": 12.24
+        },
+        {
+          "say": "B तीन गुना करें, तो rate नौ गुना।",
+          "show": "[B] ×3 → *×9*",
+          "tone": "quick",
+          "audio": "videos/C12-03-04/audio/s05_l02.mp3",
+          "seconds": 3.216
+        },
+        {
+          "say": "और A और B दोनों double करें, तो rate two into four, यानी आठ गुना।",
+          "show": "Both ×2 → *×8*",
+          "audio": "videos/C12-03-04/audio/s05_l03.mp3",
+          "seconds": 5.664
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Q5: Average rate from data",
+      "data": {
+        "headers": [
+          "t / s",
+          "0",
+          "30",
+          "60",
+          "90"
+        ],
+        "rows": [
+          [
+            "[A] / mol L⁻¹",
+            "0.55",
+            "0.31",
+            "0.17",
+            "0.085"
+          ]
+        ],
+        "rowLines": [
+          0
+        ],
+        "footer": "rav (30–60 s) = (0.31 − 0.17)/30 = 4.67 × 10⁻³ mol L⁻¹ s⁻¹",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "पानी में एक pseudo first order reaction का data दिया है। Thirty से sixty seconds के बीच average rate निकालिए।",
+          "show": "Average rate, *30–60 s*",
+          "audio": "videos/C12-03-04/audio/s06_l00.mp3",
+          "seconds": 9.456
+        },
+        {
+          "say": "Average rate बराबर minus delta A by delta t: zero point three one minus zero point one seven, यानी zero point one four, divided by thirty। Answer: four point six seven into ten to the power minus three mole per litre per second।",
+          "show": "rav = *4.67 × 10⁻³* mol L⁻¹ s⁻¹",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s06_l01.mp3",
+          "seconds": 20.304
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Q6: Order from initial rates",
+      "data": {
+        "headers": [
+          "[A] / mol L⁻¹",
+          "[B] / mol L⁻¹",
+          "r₀ / mol L⁻¹ s⁻¹"
+        ],
+        "rows": [
+          [
+            "0.20",
+            "0.30",
+            "5.07 × 10⁻⁵"
+          ],
+          [
+            "0.20",
+            "0.10",
+            "5.07 × 10⁻⁵"
+          ],
+          [
+            "0.40",
+            "0.05",
+            "1.43 × 10⁻⁴"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ],
+        "footer": "Order w.r.t. A ≈ 1.5;  w.r.t. B = 0",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "पहले दो rows में A same है, और B zero point three से zero point one हुआ, लेकिन rate नहीं बदला। तो B के respect में order zero।",
+          "show": "[B] changes, rate same → *order in B = 0*",
+          "audio": "videos/C12-03-04/audio/s07_l00.mp3",
+          "seconds": 10.728
+        },
+        {
+          "say": "तीसरी row में A double हुआ, और B का कोई असर नहीं। Rate five point zero seven से one point four three into ten to the power minus four, यानी two point eight two गुना।",
+          "show": "[A] ×2 → rate *×2.82*",
+          "audio": "videos/C12-03-04/audio/s07_l01.mp3",
+          "seconds": 12.84
+        },
+        {
+          "say": "Two की power x बराबर two point eight two, तो x लगभग one point five। यानी A के respect में order one point five।",
+          "show": "2ˣ = 2.82 → *x ≈ 1.5*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s07_l02.mp3",
+          "seconds": 10.44
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Q7: Rate law and rate constant",
+      "data": {
+        "headers": [
+          "Exp.",
+          "[A] / mol L⁻¹",
+          "[B] / mol L⁻¹",
+          "Rate of D / mol L⁻¹ min⁻¹"
+        ],
+        "rows": [
+          [
+            "I",
+            "0.1",
+            "0.1",
+            "6.0 × 10⁻³"
+          ],
+          [
+            "II",
+            "0.3",
+            "0.2",
+            "7.2 × 10⁻²"
+          ],
+          [
+            "III",
+            "0.3",
+            "0.4",
+            "2.88 × 10⁻¹"
+          ],
+          [
+            "IV",
+            "0.4",
+            "0.1",
+            "2.40 × 10⁻²"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "footer": "Rate = k[A][B]²;  k = 6.0 mol⁻² L² min⁻¹",
+        "footerLine": 3
+      },
+      "lines": [
+        {
+          "say": "Two A plus B से C plus D। Experiment one और four compare कीजिए: B same, A zero point one से zero point four, यानी चार गुना, और rate भी चार गुना। तो A में first order।",
+          "show": "I vs IV: [A] ×4, rate ×4 → *order 1 in A*",
+          "audio": "videos/C12-03-04/audio/s08_l00.mp3",
+          "seconds": 14.808
+        },
+        {
+          "say": "Experiment two और three: A same, B double, और rate zero point zero seven two से zero point two eight eight, यानी चार गुना। तो B में second order।",
+          "show": "II vs III: [B] ×2, rate ×4 → *order 2 in B*",
+          "audio": "videos/C12-03-04/audio/s08_l01.mp3",
+          "seconds": 11.52
+        },
+        {
+          "say": "Rate law: rate बराबर k into A into B का square। Experiment one से k बराबर six into ten to the power minus three, divided by zero point one into zero point zero one।",
+          "show": "*Rate = k[A][B]²*",
+          "audio": "videos/C12-03-04/audio/s08_l02.mp3",
+          "seconds": 13.632
+        },
+        {
+          "say": "k बराबर six point zero mole की power minus two, litre square, per minute।",
+          "show": "*k = 6.0 mol⁻² L² min⁻¹*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s08_l03.mp3",
+          "seconds": 6.624
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q8: Half-life from k (first order)",
+      "data": {
+        "bullets": [
+          "t½ = 0.693/k",
+          "k = 200 s⁻¹ → t½ = 3.47 × 10⁻³ s",
+          "k = 2 min⁻¹ → t½ = 0.35 min",
+          "k = 4 years⁻¹ → t½ = 0.173 years"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "First order में t half बराबर zero point six nine three by k।",
+          "show": "*t½ = 0.693/k*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s09_l00.mp3",
+          "seconds": 6.024
+        },
+        {
+          "say": "k two hundred per second हो, तो t half three point four seven into ten to the power minus three seconds। Two per minute हो, तो zero point three five minute। और four per year हो, तो zero point one seven three year।",
+          "show": "3.47 × 10⁻³ s;  0.35 min;  *0.173 y*",
+          "tone": "quick",
+          "audio": "videos/C12-03-04/audio/s09_l01.mp3",
+          "seconds": 14.76
+        }
+      ]
+    },
+    {
+      "type": "halflife",
+      "title": "Q9: Carbon dating",
+      "data": {
+        "tlabel": "5730 y",
+        "mark": 0.8,
+        "markLabel": "80% left → ≈ 1845 years",
+        "reveal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Carbon fourteen की radioactive half-life five thousand seven hundred thirty years है। एक archaeological लकड़ी के sample में, living tree का सिर्फ eighty percent carbon fourteen बचा है। Sample की age?",
+          "show": "C-14: t½ = 5730 y;  *80% left*",
+          "audio": "videos/C12-03-04/audio/s10_l00.mp3",
+          "seconds": 16.368
+        },
+        {
+          "say": "Radioactive decay first order है। k बराबर zero point six nine three by five seven three zero। फिर t बराबर two point three zero three by k, into log hundred by eighty। Answer: लगभग one thousand eight hundred forty five years।",
+          "show": "Age ≈ *1845 years*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s10_l01.mp3",
+          "seconds": 21.768
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q10: Time to fall to 1/16",
+      "data": {
+        "bullets": [
+          "First order, k = 60 s⁻¹",
+          "1/16 = (½)⁴ → 4 half-lives",
+          "t = (2.303/60) log 16 = 4.62 × 10⁻² s"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "First order reaction, k बराबर sixty per second। Concentration को initial का one sixteenth होने में कितना time?",
+          "show": "[R] → *[R]₀/16*",
+          "audio": "videos/C12-03-04/audio/s11_l00.mp3",
+          "seconds": 8.904
+        },
+        {
+          "say": "Shortcut: one sixteenth बराबर half की power four, यानी चार half-lives।",
+          "show": "1/16 = (½)⁴ → *4 half-lives*",
+          "tone": "emph",
+          "audio": "videos/C12-03-04/audio/s11_l01.mp3",
+          "seconds": 6.192
+        },
+        {
+          "say": "Formula से: t बराबर two point three zero three by sixty, into log sixteen, यानी four point six two into ten to the power minus two seconds।",
+          "show": "t = *4.62 × 10⁻² s*",
+          "audio": "videos/C12-03-04/audio/s11_l02.mp3",
+          "seconds": 10.248
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q11: Strontium-90 in bones",
+      "data": {
+        "bullets": [
+          "⁹⁰Sr: t½ = 28.1 years; 1 mg absorbed",
+          "Left = 1 mg × (½)^(t/28.1)",
+          "After 10 years: ≈ 0.781 mg",
+          "After 60 years: ≈ 0.228 mg"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Nuclear explosion में बनने वाले strontium ninety की half-life twenty eight point one years है। One milligram, newborn baby की bones में calcium की जगह absorb हो जाए, और metabolically न निकले, तो कितना बचेगा?",
+          "show": "⁹⁰Sr: t½ = *28.1 y*, 1 mg",
+          "audio": "videos/C12-03-04/audio/s12_l00.mp3",
+          "seconds": 16.392
+        },
+        {
+          "say": "बचा हुआ amount बराबर one milligram into half की power t by twenty eight point one।",
+          "show": "Left = 1 mg × *(½)^(t/28.1)*",
+          "audio": "videos/C12-03-04/audio/s12_l01.mp3",
+          "seconds": 6.768
+        },
+        {
+          "say": "दस साल बाद लगभग zero point seven eight one milligram, और sixty साल बाद लगभग zero point two two eight milligram।",
+          "show": "10 y: *0.781 mg*;  60 y: *0.228 mg*",
+          "audio": "videos/C12-03-04/audio/s12_l02.mp3",
+          "seconds": 9.0
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q12: 99% vs 90% completion",
+      "data": {
+        "bullets": [
+          "99%: t = (2.303/k) log(100/1) = 2 × 2.303/k",
+          "90%: t = (2.303/k) log(100/10) = 2.303/k",
+          "t(99%) = 2 × t(90%)"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "First order में दिखाइए कि ninety nine percent completion का time, ninety percent का दोगुना है। Ninety nine percent पर एक percent बचता है: t बराबर two point three zero three by k, into log hundred, यानी two into two point three zero three by k।",
+          "show": "99%: t = *2 × 2.303/k*",
+          "audio": "videos/C12-03-04/audio/s13_l00.mp3",
+          "seconds": 18.792
+        },
+        {
+          "say": "Ninety percent पर दस percent बचता है: t बराबर two point three zero three by k, into log ten, यानी two point three zero three by k।",
+          "show": "90%: t = *2.303/k*",
+          "audio": "videos/C12-03-04/audio/s13_l01.mp3",
+          "seconds": 10.416
+        },
+        {
+          "say": "तो ninety nine percent का time, ninety percent का exactly दोगुना। Proved!",
+          "show": "t(99%) = *2 × t(90%)*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s13_l02.mp3",
+          "seconds": 7.416
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q13: Half-life from % decomposed",
+      "data": {
+        "bullets": [
+          "First order: 30% decomposed in 40 min → 70% left",
+          "k = (2.303/40) log(100/70) ≈ 8.92 × 10⁻³ min⁻¹",
+          "t½ = 0.693/k ≈ 77.7 min"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक first order reaction में चालीस minute में thirty percent decompose होता है। यानी seventy percent बचता है।",
+          "show": "30% gone → *70% left*",
+          "audio": "videos/C12-03-04/audio/s14_l00.mp3",
+          "seconds": 10.032
+        },
+        {
+          "say": "k बराबर two point three zero three by forty, into log hundred by seventy, लगभग eight point nine two into ten to the power minus three per minute।",
+          "show": "k ≈ *8.92 × 10⁻³ min⁻¹*",
+          "audio": "videos/C12-03-04/audio/s14_l01.mp3",
+          "seconds": 10.608
+        },
+        {
+          "say": "t half बराबर zero point six nine three by k, यानी लगभग seventy seven point seven minutes।",
+          "show": "*t½ ≈ 77.7 min*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s14_l02.mp3",
+          "seconds": 8.256
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q14: Sucrose left after 8 hours",
+      "data": {
+        "bullets": [
+          "Sucrose → glucose + fructose (acid), first order, t½ = 3.00 h",
+          "8 h = 8/3 half-lives",
+          "Fraction left = (½)^(8/3) ≈ 0.157"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Acid solution में sucrose, glucose और fructose में first order rate law से decompose होता है, half-life three hours। Eight hours बाद कितना fraction बचेगा?",
+          "show": "t½ = 3 h;  t = *8 h*",
+          "audio": "videos/C12-03-04/audio/s15_l00.mp3",
+          "seconds": 12.264
+        },
+        {
+          "say": "Eight hours, यानी eight by three half-lives। Fraction बराबर half की power eight by three, लगभग zero point one five seven, यानी लगभग sixteen percent।",
+          "show": "(½)^(8/3) ≈ *0.157*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s15_l01.mp3",
+          "seconds": 13.392
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q15: Ea from an Arrhenius expression",
+      "data": {
+        "bullets": [
+          "k = (4.5 × 10¹¹ s⁻¹) e^(−28000 K/T)",
+          "Compare with k = A e^(−Ea/RT) → Ea/R = 28000 K",
+          "Ea = 28000 × 8.314 ≈ 232.8 kJ mol⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक hydrocarbon के decomposition के लिए k बराबर four point five into ten to the power eleven, into e की power minus twenty eight thousand kelvin by T। E a?",
+          "show": "k = 4.5 × 10¹¹ *e^(−28000/T)*",
+          "audio": "videos/C12-03-04/audio/s16_l00.mp3",
+          "seconds": 12.384
+        },
+        {
+          "say": "Arrhenius equation से compare करें: E a by R बराबर twenty eight thousand kelvin। तो E a बराबर twenty eight thousand into eight point three one four, लगभग two hundred thirty two point eight kilojoule per mole।",
+          "show": "*Ea ≈ 232.8 kJ mol⁻¹*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s16_l01.mp3",
+          "seconds": 17.256
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q16: Ea when rate quadruples",
+      "data": {
+        "bullets": [
+          "Rate × 4 from 293 K to 313 K",
+          "log 4 = Ea/(2.303 × 8.314) × (20/(293 × 313))",
+          "Ea ≈ 52.9 kJ mol⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Temperature two ninety three से three thirteen kelvin होने पर rate चार गुना हो जाता है। E a, assume करें कि temperature से नहीं बदलता।",
+          "show": "293 → 313 K: rate *×4*",
+          "audio": "videos/C12-03-04/audio/s17_l00.mp3",
+          "seconds": 10.776
+        },
+        {
+          "say": "Log four बराबर E a by two point three zero three R, into twenty divided by two ninety three into three thirteen।",
+          "show": "log 4 = Ea/2.303R · 20/(293 × 313)",
+          "audio": "videos/C12-03-04/audio/s17_l01.mp3",
+          "seconds": 8.784
+        },
+        {
+          "say": "Solve करने पर E a लगभग fifty two point nine kilojoule per mole।",
+          "show": "*Ea ≈ 52.9 kJ mol⁻¹*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s17_l02.mp3",
+          "seconds": 5.88
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q17: Temperature for a new k",
+      "data": {
+        "bullets": [
+          "k₁ = 4.5 × 10³ s⁻¹ at 10°C (283 K); Ea = 60 kJ mol⁻¹",
+          "k₂ = 1.5 × 10⁴ s⁻¹ → T₂ = ?",
+          "log(1.5 × 10⁴ / 4.5 × 10³) = 0.523 = (60000/19.15)(1/283 − 1/T₂)",
+          "T₂ ≈ 297 K (about 24°C)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Ten degree celsius, यानी two eighty three kelvin, पर k four point five into ten to the power three per second है, और activation energy sixty kilojoule per mole। किस temperature पर k one point five into ten to the power four होगा?",
+          "show": "283 K → T₂ for k = *1.5 × 10⁴*",
+          "audio": "videos/C12-03-04/audio/s18_l00.mp3",
+          "seconds": 16.512
+        },
+        {
+          "say": "Log k two by k one, यानी log three point three three, बराबर zero point five two three। यह बराबर sixty thousand by nineteen point one five, into one by two eighty three minus one by T two।",
+          "show": "0.523 = (60000/19.15)(1/283 − 1/T₂)",
+          "audio": "videos/C12-03-04/audio/s18_l01.mp3",
+          "seconds": 15.192
+        },
+        {
+          "say": "Solve करने पर T two लगभग two ninety seven kelvin, यानी लगभग twenty four degree celsius।",
+          "show": "*T₂ ≈ 297 K*",
+          "tone": "key",
+          "audio": "videos/C12-03-04/audio/s18_l02.mp3",
+          "seconds": 7.8
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Exam tips",
+      "data": {
+        "bullets": [
+          "Divide rates by stoichiometric coefficients",
+          "When one reactant is used, the other falls too (by ratio)",
+          "Use (½)ⁿ shortcut for whole half-lives",
+          "Always use T in kelvin in Arrhenius",
+          "Keep units of k consistent with time unit"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Exam tips: rates को coefficients से divide कीजिए; एक reactant use हो तो दूसरा भी ratio में घटता है; पूरी half-lives हों तो half की power n का shortcut; Arrhenius में temperature हमेशा kelvin में; और k की unit, time की unit से match कीजिए।",
+          "show": "Coefficients, *kelvin*, units",
+          "tone": "emph",
+          "audio": "videos/C12-03-04/audio/s19_l00.mp3",
+          "seconds": 18.456
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Chemical Kinetics: complete!",
+      "lines": [
+        {
+          "say": "Chemical kinetics complete! Revision के लिए पिछले videos देखिए। CollegeLancer dot com पर visit कीजिए, और channel को subscribe ज़रूर कीजिए!",
+          "show": "Chemical Kinetics *complete* ✔",
+          "audio": "videos/C12-03-04/audio/s20_l00.mp3",
+          "seconds": 11.88
+        }
+      ]
+    }
+  ]
+}

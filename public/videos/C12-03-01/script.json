@@ -1,0 +1,303 @@
+{
+  "id": "C12-03-01",
+  "format": "long",
+  "title": "Rate of Reaction, Rate Law, Order & Molecularity | Chemical Kinetics Explained",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 3 Chemical Kinetics (Reprint 2026-27), intro and sections 3.1-3.2.4: diamond-graphite example; kinesis = movement; fast/slow/moderate examples; eq. 3.1-3.3 average and instantaneous rate, units; Example 3.1 and Table 3.1 butyl chloride (first six rows), r_inst at 600 s = 5.12e-5; Hg + Cl2, 2HI and stoichiometry rule; Example 3.2 N2O5 (6.79e-4 mol L-1 min-1, 4.07e-2 /h, 1.13e-5 /s, NO2 2.72e-3); 3.2.1 factors; 3.2.2 rate law eq 3.4, Table 3.2 NO + O2, CHCl3 + Cl2 and ethyl acetate rate laws; 3.2.3 order, Example 3.3, units Table 3.3, Example 3.4; elementary/complex, consecutive (ethane oxidation) and side (phenol nitration) reactions; 3.2.4 molecularity examples, KClO3 + FeSO4 example, relay race, H2O2/I- mechanism, conclusions (i)-(iii); Intext 3.3 (order 2.5) and 3.4 (9 times)."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Diamond is forever?",
+      "data": {"emoji": "💎"},
+      "lines": [
+        {"say": "Thermodynamics के हिसाब से diamond को graphite में बदल जाना चाहिए। फिर भी diamond सालों-साल वैसा ही रहता है। ऐसा क्यों?",
+         "show": "Diamond → graphite: *feasible*... phir bhi nahi badalta?", "tone": "question"},
+        {"say": "क्योंकि यह conversion इतना slow है, कि change दिखता ही नहीं। Reaction कितनी तेज़ चलेगी, यह chemical kinetics बताता है।",
+         "show": "Speed of reaction = *Chemical Kinetics*", "tone": "key"},
+        {"say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज पढ़ेंगे rate of reaction, rate law, order, और molecularity।",
+         "show": "Today: *rate, rate law, order, molecularity*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Aaj kya padhenge?",
+      "data": {"bullets": ["Rate of reaction: average & instantaneous", "Factors affecting rate", "Rate law and rate constant", "Order of reaction & units of k", "Elementary vs complex reactions", "Molecularity & rate determining step"]},
+      "lines": [
+        {"say": "पहले rate की definition, फिर rate law और order, units of rate constant, और आखिर में molecularity और rate determining step।",
+         "show": "Rate → rate law → order → *molecularity*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Har reaction ke teen sawaal",
+      "data": {"bullets": ["Feasible? → thermodynamics (ΔG < 0)", "How far? → chemical equilibrium", "How fast? → chemical kinetics", "'kinesis' (Greek) = movement"], "bulletLines": [0, 1, 1, 2]},
+      "lines": [
+        {"say": "किसी भी reaction के लिए chemists तीन बातें जानना चाहते हैं। पहली, reaction feasible है या नहीं। यह thermodynamics बताता है: constant temperature और pressure पर, delta G negative हो, तो reaction feasible है।",
+         "show": "Feasible? *ΔG < 0*"},
+        {"say": "दूसरी, reaction कितनी दूर तक जाएगा, यह chemical equilibrium से पता चलता है। और तीसरी, reaction की speed, यानी equilibrium तक पहुँचने में कितना समय लगेगा।",
+         "show": "Extent → equilibrium, *speed → kinetics*"},
+        {"say": "Reaction rates और उनके mechanism की study को chemical kinetics कहते हैं। Kinetics शब्द Greek word kinesis से बना है, जिसका मतलब है movement।",
+         "show": "*kinesis* = movement", "tone": "key"},
+        {"say": "खाना कितनी जल्दी खराब होता है, या engine में fuel कितनी तेज़ी से जलता है, इन्हें क्या control करता है, ऐसे सवालों का जवाब kinetics देता है।",
+         "show": "Food spoiling, fuel burning: *rate kya control karta hai?*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fast, slow aur moderate reactions",
+      "data": {"headers": ["Speed", "Example"], "rows": [["Very fast", "AgNO₃ + NaCl → AgCl precipitate (instant)"], ["Very slow", "Rusting of iron (air + moisture)"], ["Moderate", "Inversion of cane sugar, hydrolysis of starch"]], "rowLines": [0, 1, 1]},
+      "lines": [
+        {"say": "कुछ reactions बहुत fast होती हैं। जैसे silver nitrate और sodium chloride के solutions मिलाते ही, silver chloride का precipitate तुरंत बन जाता है।",
+         "show": "*Instant*: AgCl precipitate"},
+        {"say": "कुछ बहुत slow, जैसे हवा और नमी में लोहे पर जंग लगना। और कुछ moderate speed से चलती हैं, जैसे cane sugar का inversion और starch का hydrolysis।",
+         "show": "Slow: *rusting*; moderate: *sugar inversion*"}
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Rate of reaction (R → P)",
+      "data": {"formula": "rₐᵥ = −Δ[R]/Δt = Δ[P]/Δt", "size": 104, "terms": [["[ ]", "molar concentration"], ["− sign", "[R] decreases; keeps rate positive"], ["Units", "mol L⁻¹ s⁻¹ (gases: atm s⁻¹)"]]},
+      "lines": [
+        {"say": "जैसे गाड़ी की speed, distance per time होती है, वैसे ही reaction का rate है: unit time में किसी reactant या product के concentration में change।",
+         "show": "Rate = *change in concentration / time*", "tone": "key"},
+        {"say": "Reaction R से P के लिए, average rate बराबर minus delta R by delta t, या plus delta P by delta t। Reactant का concentration घटता है, इसलिए delta R negative होता है, और rate को positive रखने के लिए minus sign लगाते हैं।",
+         "show": "*rav = −Δ[R]/Δt = Δ[P]/Δt*"},
+        {"say": "Square brackets का मतलब molar concentration। Rate की unit है mole per litre per second। Gases में partial pressure लें, तो unit atmosphere per second।",
+         "show": "Units: *mol L⁻¹ s⁻¹*, gases: atm s⁻¹"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Butyl chloride hydrolysis: average rate",
+      "data": {"headers": ["t₁ → t₂ (s)", "[C₄H₉Cl] (mol L⁻¹)", "rₐᵥ × 10⁴ (mol L⁻¹ s⁻¹)"], "rows": [["0 → 50", "0.100 → 0.0905", "1.90"], ["50 → 100", "0.0905 → 0.0820", "1.70"], ["100 → 150", "0.0820 → 0.0741", "1.58"], ["150 → 200", "0.0741 → 0.0671", "1.40"], ["200 → 300", "0.0671 → 0.0549", "1.22"], ["300 → 400", "0.0549 → 0.0439", "1.10"]], "rowLines": [0, 1, 1, 1, 1, 1], "footer": "Average rate falls with time", "footerLine": 1},
+      "lines": [
+        {"say": "एक example: butyl chloride का पानी से hydrolysis, जिसमें butanol और hydrochloric acid बनते हैं। Zero से fifty seconds में concentration, zero point one zero zero से zero point zero nine zero five हुआ। तो average rate, one point nine zero into ten to the power minus four mole per litre per second।",
+         "show": "0–50 s: rav = *1.90 × 10⁻⁴* mol L⁻¹ s⁻¹"},
+        {"say": "बाकी intervals में भी ऐसे ही calculate करें, तो average rate घटता जाता है, क्योंकि reactant का concentration कम होता जा रहा है।",
+         "show": "Rate *falls* as [R] falls"},
+        {"say": "लेकिन average rate पूरे interval के लिए एक ही value देता है। इससे किसी एक moment का rate पता नहीं चलता।",
+         "show": "Average rate ≠ rate at an *instant*"}
+      ]
+    },
+    {
+      "type": "conctime",
+      "data": {"reveal": [0, 1, 2]},
+      "lines": [
+        {"say": "Concentration को time के against plot करें। Reactant R का curve नीचे जाता है, और product P का curve ऊपर।",
+         "show": "[R] ↓, [P] ↑"},
+        {"say": "दो points को जोड़ने वाली line का slope, उस interval का average rate देता है: minus delta R by delta t।",
+         "show": "Two points → *average rate*"},
+        {"say": "अब interval को बहुत छोटा करते जाएँ, यानी delta t zero की तरफ। तब मिलता है instantaneous rate: minus d R by d t, या d P by d t। Graph पर, यह उस moment पर खींची tangent का slope है।",
+         "show": "*rinst = −d[R]/dt = d[P]/dt*", "tone": "key"},
+        {"say": "Butyl chloride के लिए, six hundred seconds पर tangent से instantaneous rate निकलता है: five point one two into ten to the power minus five mole per litre per second।",
+         "show": "At 600 s: rinst = *5.12 × 10⁻⁵* mol L⁻¹ s⁻¹"}
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Jab coefficients 1 na hon",
+      "data": {"formula": "2HI → H₂ + I₂", "terms": [["Rate", "−½ Δ[HI]/Δt = Δ[H₂]/Δt = Δ[I₂]/Δt"], ["Rule", "divide each rate by its coefficient"]]},
+      "lines": [
+        {"say": "Mercury और chlorine से mercuric chloride बनने में, सब coefficients एक हैं। तो किसी भी reactant के घटने का rate, product के बनने के rate के बराबर है।",
+         "show": "Equal coefficients → *same rate*"},
+        {"say": "लेकिन hydrogen iodide के decomposition में, दो mole hydrogen iodide से, एक-एक mole hydrogen और iodine बनते हैं। Hydrogen iodide दोगुनी तेज़ी से घटता है।",
+         "show": "*2HI → H₂ + I₂*"},
+        {"say": "इसलिए हर species के rate को उसके stoichiometric coefficient से divide करते हैं। Rate बराबर minus half delta hydrogen iodide by delta t, बराबर delta hydrogen by delta t, बराबर delta iodine by delta t।",
+         "show": "Rate = *−½ Δ[HI]/Δt* = Δ[H₂]/Δt", "tone": "key"},
+        {"say": "Gaseous reaction में, constant temperature पर, rate को partial pressure के change से भी लिख सकते हैं।",
+         "show": "Gases: rate via *partial pressure*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Solved example: N₂O₅ decomposition",
+      "data": {"bullets": ["2N₂O₅ → 4NO₂ + O₂ (in CCl₄, 318 K)", "[N₂O₅]: 2.33 → 2.08 mol L⁻¹ in 184 min", "Rate = −½ Δ[N₂O₅]/Δt = 6.79 × 10⁻⁴ mol L⁻¹ min⁻¹", "= 4.07 × 10⁻² mol L⁻¹ h⁻¹ = 1.13 × 10⁻⁵ mol L⁻¹ s⁻¹", "Δ[NO₂]/Δt = 4 × rate = 2.72 × 10⁻³ mol L⁻¹ min⁻¹"], "bulletLines": [0, 0, 1, 2, 3]},
+      "lines": [
+        {"say": "एक solved example। Carbon tetrachloride में, three eighteen kelvin पर, dinitrogen pentoxide decompose होकर nitrogen dioxide और oxygen देता है। इसका concentration two point three three से, one eighty four minutes में, two point zero eight mole per litre रह गया।",
+         "show": "2.33 → *2.08* mol L⁻¹ in 184 min"},
+        {"say": "Rate बराबर minus half, delta concentration by delta t। Change है minus zero point two five, उसे one eighty four से divide, और half से multiply। Rate आया six point seven nine into ten to the power minus four mole per litre per minute।",
+         "show": "Rate = *6.79 × 10⁻⁴* mol L⁻¹ min⁻¹"},
+        {"say": "Sixty से multiply करें तो per hour में four point zero seven into ten to the power minus two, और sixty से divide करें तो per second में one point one three into ten to the power minus five।",
+         "show": "= 4.07 × 10⁻² /h = *1.13 × 10⁻⁵* /s", "tone": "quick"},
+        {"say": "Nitrogen dioxide का coefficient चार है, तो उसके बनने का rate चार गुना: two point seven two into ten to the power minus three mole per litre per minute।",
+         "show": "Δ[NO₂]/Δt = *2.72 × 10⁻³* mol L⁻¹ min⁻¹"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Rate kis par depend karta hai?",
+      "data": {"bullets": ["Concentration of reactants (pressure for gases)", "Temperature", "Catalyst"], "bulletLines": [0, 0, 0]},
+      "lines": [
+        {"say": "Reaction का rate experimental conditions पर depend करता है: reactants का concentration, gases में pressure, temperature, और catalyst।",
+         "show": "Concentration, *temperature*, catalyst", "tone": "key"},
+        {"say": "Butyl chloride वाले data में देखा, कि concentration घटने पर rate घटता है। और आम तौर पर, reactant का concentration बढ़ाने पर rate बढ़ता है। आज concentration का effect पढ़ेंगे; temperature और catalyst अगले videos में।",
+         "show": "[R] ↑ → *rate ↑*"}
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Rate law (aA + bB → cC + dD)",
+      "data": {"formula": "Rate = k [A]ˣ [B]ʸ", "terms": [["k", "rate constant"], ["−d[R]/dt = k[A]ˣ[B]ʸ", "differential rate equation"], ["x, y", "may or may not equal a, b"]]},
+      "lines": [
+        {"say": "General reaction a A plus b B से c C plus d D के लिए, rate, A के concentration की power x, और B के concentration की power y के proportional होता है।",
+         "show": "Rate ∝ *[A]ˣ [B]ʸ*"},
+        {"say": "Proportionality constant k को rate constant कहते हैं। Rate को concentration से जोड़ने वाले इस expression को rate law या rate expression कहते हैं। Minus d R by d t वाला form, differential rate equation है।",
+         "show": "*k = rate constant*; this is the *rate law*", "tone": "key"},
+        {"say": "ध्यान दीजिए: powers x और y, balanced equation के coefficients a और b के बराबर हो भी सकते हैं, और नहीं भी।",
+         "show": "x, y *may not* equal a, b", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "2NO + O₂ → 2NO₂: initial rates",
+      "data": {"headers": ["Exp.", "[NO]₀ (mol L⁻¹)", "[O₂]₀ (mol L⁻¹)", "Rate (mol L⁻¹ s⁻¹)"], "rows": [["1", "0.30", "0.30", "0.096"], ["2", "0.60", "0.30", "0.384"], ["3", "0.30", "0.60", "0.192"], ["4", "0.60", "0.60", "0.768"]], "rowLines": [0, 1, 2, 2], "footer": "Rate = k [NO]² [O₂]", "footerLine": 3},
+      "lines": [
+        {"say": "Nitric oxide और oxygen से nitrogen dioxide बनने का initial rate, अलग-अलग initial concentrations पर measure किया गया।",
+         "show": "Change *one* concentration at a time"},
+        {"say": "Oxygen same रखकर nitric oxide double करें, तो rate zero point zero nine six से zero point three eight four, यानी चार गुना। मतलब rate, nitric oxide के concentration के square पर depend करता है।",
+         "show": "[NO] ×2 → rate *×4* → [NO]²"},
+        {"say": "Nitric oxide same रखकर oxygen double करें, तो rate दोगुना। यानी oxygen में first power।",
+         "show": "[O₂] ×2 → rate *×2* → [O₂]¹"},
+        {"say": "तो rate law है: rate बराबर k, into nitric oxide का square, into oxygen। यहाँ powers, coefficients के बराबर निकलीं।",
+         "show": "*Rate = k [NO]² [O₂]*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Powers ≠ coefficients",
+      "data": {"headers": ["Reaction", "Experimental rate law"], "rows": [["CHCl₃ + Cl₂ → CCl₄ + HCl", "k [CHCl₃] [Cl₂]^½"], ["CH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH", "k [CH₃COOC₂H₅]¹ [H₂O]⁰"]], "rowLines": [0, 1], "footer": "Rate law is found by experiment, not from the equation", "footerLine": 2},
+      "lines": [
+        {"say": "Chloroform और chlorine की reaction में, rate law है k, into chloroform, into chlorine की power half।",
+         "show": "Cl₂ power = *½*"},
+        {"say": "Ethyl acetate के hydrolysis में, ethyl acetate की power one, और water की power zero।",
+         "show": "H₂O power = *0*"},
+        {"say": "इसलिए rate law, balanced equation देखकर predict नहीं कर सकते। इसे experiment से ही determine करना पड़ता है।",
+         "show": "Rate law: *experimental*", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Order of a reaction",
+      "data": {"bullets": ["Order = x + y (sum of powers in rate law)", "x, y = order w.r.t. A and B", "Can be 0, 1, 2, 3 or a fraction", "Zero order: rate independent of concentration", "k[A]^½[B]^3/2 → 2;  k[A]^3/2[B]⁻¹ → ½"], "bulletLines": [0, 0, 1, 1, 2]},
+      "lines": [
+        {"say": "Rate law में concentration terms की powers का sum, reaction का order कहलाता है। Rate बराबर k, A की power x, B की power y हो, तो overall order x plus y, और x और y, A और B के respect में order हैं।",
+         "show": "*Order = x + y*", "tone": "key"},
+        {"say": "Order zero, one, two, three, या fraction भी हो सकता है। Zero order मतलब, rate reactants के concentration पर depend ही नहीं करता।",
+         "show": "0, 1, 2, 3 or *fraction*"},
+        {"say": "Practice: rate बराबर k, A की power half, B की power three by two, तो order half plus three by two, बराबर two, यानी second order। और A की power three by two, B की power minus one, तो order half।",
+         "show": "½ + 3/2 = *2*;  3/2 − 1 = *½*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Units of rate constant k",
+      "data": {"headers": ["Order", "Units of k"], "rows": [["Zero", "mol L⁻¹ s⁻¹"], ["First", "s⁻¹"], ["Second", "L mol⁻¹ s⁻¹"]], "rowLines": [0, 0, 0], "footer": "General: (mol L⁻¹)¹⁻ⁿ s⁻¹", "footerLine": 1},
+      "lines": [
+        {"say": "k बराबर rate divided by concentration की power n, जहाँ n order है। Concentration mole per litre और time seconds में लें, तो zero order में unit mole per litre per second, first order में per second, और second order में litre per mole per second।",
+         "show": "k = rate / [conc]ⁿ"},
+        {"say": "General unit है: mole per litre की power one minus n, per second।",
+         "show": "*(mol L⁻¹)¹⁻ⁿ s⁻¹*", "tone": "key"},
+        {"say": "तो k बराबर two point three into ten to the power minus five litre per mole per second हो, तो second order। और k बराबर three into ten to the power minus four per second हो, तो first order।",
+         "show": "L mol⁻¹ s⁻¹ → *2nd*;  s⁻¹ → *1st*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Elementary vs complex reactions",
+      "data": {"bullets": ["Elementary: takes place in one step", "Complex: a sequence of elementary steps (mechanism)", "Consecutive: ethane → alcohol → aldehyde → acid → CO₂ + H₂O", "Side reactions: nitration of phenol → o- and p-nitrophenol"], "bulletLines": [0, 1, 2, 2]},
+      "lines": [
+        {"say": "Balanced equation यह नहीं बताता कि reaction असल में कैसे होती है, क्योंकि ज़्यादातर reactions एक step में पूरी नहीं होतीं। जो reaction एक ही step में हो, उसे elementary reaction कहते हैं।",
+         "show": "One step → *elementary*", "tone": "key"},
+        {"say": "जब कई elementary steps की sequence से, जिसे mechanism कहते हैं, products बनें, तो वह complex reaction है।",
+         "show": "Many steps (mechanism) → *complex*"},
+        {"say": "जैसे ethane का oxidation, alcohol, aldehyde और acid से होकर carbon dioxide और water तक जाता है। या phenol का nitration, जिसमें ortho और para nitrophenol दोनों बनते हैं।",
+         "show": "Consecutive & *side reactions*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Molecularity",
+      "data": {"bullets": ["Number of species colliding together in an elementary step", "Unimolecular: NH₄NO₂ → N₂ + 2H₂O", "Bimolecular: 2HI → H₂ + I₂", "Termolecular: 2NO + O₂ → 2NO₂", "More than 3 together: very rare"], "bulletLines": [0, 1, 1, 1, 2]},
+      "lines": [
+        {"say": "Molecularity: किसी elementary reaction में जितने reacting species, यानी atoms, ions या molecules, एक साथ collide करके reaction करते हैं, उनकी संख्या।",
+         "show": "Species colliding *together*", "tone": "key"},
+        {"say": "Ammonium nitrite का decomposition unimolecular है। Hydrogen iodide का dissociation bimolecular, और nitric oxide और oxygen की reaction termolecular।",
+         "show": "*1, 2, 3*: uni, bi, ter"},
+        {"say": "तीन से ज़्यादा molecules के एक साथ टकराने की probability बहुत कम है। इसलिए molecularity तीन वाली reactions भी बहुत rare और slow होती हैं।",
+         "show": "> 3 together: *very rare*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Rate determining step",
+      "data": {"bullets": ["KClO₃ + 6FeSO₄ + 3H₂SO₄ → KCl + 3Fe₂(SO₄)₃ + 3H₂O", "Looks 10th order, actually 2nd order → many steps", "Slowest step controls the rate (like a relay race)"], "bulletLines": [0, 1, 2]},
+      "lines": [
+        {"say": "Potassium chlorate, ferrous sulphate और sulphuric acid की यह reaction देखिए।",
+         "show": "Ten molecules on the left!"},
+        {"say": "Equation देखकर लगता है tenth order होगी, लेकिन यह असल में second order reaction है। मतलब यह कई steps में होती है।",
+         "show": "Looks 10th order → *actually 2nd*"},
+        {"say": "Relay race में team की जीत, सबसे slow runner पर depend करती है। वैसे ही overall rate को सबसे slow step control करता है, जिसे rate determining step कहते हैं।",
+         "show": "Slowest step = *rate determining step*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: H₂O₂ with iodide",
+      "data": {"bullets": ["2H₂O₂ → 2H₂O + O₂ (I⁻, alkaline medium)", "Rate = k [H₂O₂] [I⁻]", "Step 1 (slow): H₂O₂ + I⁻ → H₂O + IO⁻", "Step 2: H₂O₂ + IO⁻ → H₂O + I⁻ + O₂", "IO⁻ = intermediate"], "bulletLines": [0, 0, 1, 1, 2]},
+      "lines": [
+        {"say": "Hydrogen peroxide का decomposition, alkaline medium में iodide ion से catalyse होता है। Rate law: rate बराबर k, into hydrogen peroxide, into iodide। यानी दोनों के respect में first order।",
+         "show": "*Rate = k[H₂O₂][I⁻]*"},
+        {"say": "Evidence के अनुसार यह दो steps में होता है। पहले step में hydrogen peroxide और iodide से water और hypoiodite ion बनता है। दूसरे step में hypoiodite, दूसरे hydrogen peroxide से react करके water, iodide और oxygen देता है।",
+         "show": "Two *bimolecular* steps"},
+        {"say": "Hypoiodite ion एक intermediate है: बीच में बनता है, पर overall equation में नहीं दिखता। पहला step slow है, इसलिए वही rate determining step है।",
+         "show": "Slow step 1 → *rate determining*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Order vs Molecularity",
+      "data": {"headers": ["Order", "Molecularity"], "rows": [["Experimental quantity", "Number of species colliding in an elementary step"], ["Can be zero or a fraction", "Only 1, 2 or 3 (never zero or fraction)"], ["For elementary and complex reactions", "Only for elementary reactions"], ["Complex: given by the slowest step", "Of slowest step = overall order"]], "rowLines": [0, 1, 2, 3]},
+      "lines": [
+        {"say": "Order experiment से मिलने वाली quantity है। Molecularity, elementary step में collide करने वाले species की संख्या है।",
+         "show": "Order: *experimental*"},
+        {"say": "Order zero या fraction भी हो सकता है, लेकिन molecularity कभी zero या fraction नहीं होती।",
+         "show": "Molecularity: *never 0 or fraction*", "tone": "emph"},
+        {"say": "Order elementary और complex, दोनों reactions पर लागू होता है, लेकिन molecularity सिर्फ elementary reactions पर। Complex reaction के लिए molecularity का कोई मतलब नहीं।",
+         "show": "Molecularity: *only elementary*"},
+        {"say": "Complex reaction का order slowest step से तय होता है, और slowest step की molecularity, overall order के बराबर होती है।",
+         "show": "Slowest step decides the *order*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick check",
+      "data": {"bullets": ["Rate = k[A]^½[B]² → order = ½ + 2 = 2.5", "X → Y is second order; [X] × 3 → rate × 3² = 9 times"], "bulletLines": [0, 1]},
+      "lines": [
+        {"say": "Quick check। Rate बराबर k, A की power half, B का square। Order? Half plus two, बराबर two point five।",
+         "show": "Order = *2.5*", "tone": "quick"},
+        {"say": "X से Y बनना, second order kinetics follow करता है। X का concentration तीन गुना करें, तो rate three square, यानी नौ गुना हो जाएगा।",
+         "show": "3² = *9 times*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick revision",
+      "data": {"bullets": ["Rate = −Δ[R]/Δt; instantaneous = slope of tangent", "Divide by stoichiometric coefficients", "Rate law Rate = k[A]ˣ[B]ʸ is experimental", "Order = x + y; can be 0 or fraction", "Molecularity: 1, 2, 3; elementary only", "Slowest step = rate determining step"]},
+      "lines": [
+        {"say": "Revision: rate, concentration का change per time; instantaneous rate, tangent का slope। Rate law experiment से, order powers का sum, molecularity सिर्फ elementary reactions के लिए, और slowest step rate determine करता है।",
+         "show": "Rate → law → order → *molecularity*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Next: Integrated rate equations & half-life",
+      "lines": [
+        {"say": "अगले video में: zero और first order के integrated rate equations, और half-life। CollegeLancer dot com पर visit कीजिए, और channel को subscribe ज़रूर कीजिए!",
+         "show": "Next: *integrated rate laws & half-life*"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+# Online render on GitHub's computers. Start it from the Actions tab ("Run workflow") or:
+#   gh workflow run render.yml -f videoId=C12-01-01 -f comp=Long -f pieces=10
+# The video is split into pieces that render at the same time, then joined with the sound.
+# The finished video is a downloadable "artifact" that deletes itself after 1 day;
+# we download it and delete it straight away.
+name: Render video
+
+on:
+  workflow_dispatch:
+    inputs:
+      videoId:
+        description: Video id (folder in public/videos)
+        required: true
+      comp:
+        description: Long (1920x1080) or Short (1080x1920)
+        type: choice
+        options: [Long, Short]
+        default: Long
+      pieces:
+        description: Pieces rendered at the same time (1-20)
+        default: '10'
+
+permissions:
+  contents: read
+  actions: write # lets the last step delete the temporary piece files
+
+env:
+  VIDEO_ID: ${{ inputs.videoId }}
+  COMP: ${{ inputs.comp }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          PIECES: ${{ inputs.pieces }}
+        run: node tools/frames.js "$VIDEO_ID" "$PIECES" | tee -a "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 24, cache: npm}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+      - run: npm ci --no-audit --no-fund
+      - name: Render frames ${{ matrix.a }}-${{ matrix.b }}
+        env:
+          A: ${{ matrix.a }}
+          B: ${{ matrix.b }}
+          I: ${{ matrix.i }}
+        run: |
+          mkdir -p parts
+          npx remotion render "$COMP" "parts/part$I.mp4" --props="{\"videoId\":\"$VIDEO_ID\"}" \
+            --frames="$A-$B" --muted --concurrency="$(nproc)" --log=error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.i }}
+          path: parts/part${{ matrix.i }}.mp4
+          retention-days: 1
+          compression-level: 0
+
+  join:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 24, cache: npm}
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with: {pattern: part-*, path: parts, merge-multiple: true}
+      - name: Render sound and join pieces
+        run: |
+          npx remotion render "$COMP" audio.wav --props="{\"videoId\":\"$VIDEO_ID\"}" --codec=wav --log=error
+          ls parts/part*.mp4 | sort | sed "s|^|file '$PWD/|; s|$|'|" > list.txt
+          mkdir -p final
+          npx remotion ffmpeg -y -v error -f concat -safe 0 -i list.txt -i audio.wav \
+            -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest "final/$VIDEO_ID.mp4"
+          ls -l final
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.videoId }}
+          path: final/*.mp4
+          retention-days: 1
+          compression-level: 0
+      - uses: geekyeggo/delete-artifact@v5
+        with:
+          name: part-*

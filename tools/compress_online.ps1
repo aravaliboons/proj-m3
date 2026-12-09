@@ -1,0 +1,53 @@
+# Compress already-rendered videos online (GitHub Actions) and download the small copies into 07_Compressed.
+# Usage: powershell -File tools\compress_online.ps1 [-Height 720] C12-01-01 C12-01-02 ...
+# Steps: put the source videos (06_Upload\<id> - <title>.mp4, hard-linked as <id>.mp4) in a temporary release, run compress.yml, wait,
+# download each small copy as "<id> - <title>.mp4" (same name as in 06_Upload), then delete the artifacts.
+# The workflow deletes the temporary release itself; this script deletes it again in case the run failed.
+$Height = ''
+$Ids = @()
+for ($i = 0; $i -lt $args.Count; $i++) {
+  if ($args[$i] -eq '-Height') { $Height = $args[$i + 1]; $i++ } else { $Ids += $args[$i] }
+}
+if ($Ids.Count -eq 0) { "Usage: compress_online.ps1 [-Height 720] <videoId> ..."; exit 1 }
+$ErrorActionPreference = 'Continue'
+$env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')
+$gh = 'C:\Program Files\GitHub CLI\gh.exe'
+$repo = 'aravaliboons/proj-m3'
+$up = 'F:\CollegeLancer-Vids\06_Upload'
+$src = "$up\_incoming\_src"
+$out = 'F:\CollegeLancer-Vids\07_Compressed'
+New-Item -ItemType Directory -Force $out, $src | Out-Null
+
+# The workflow expects <id>.mp4: hard-link each 06_Upload file under that name (no extra disk space).
+foreach ($id in $Ids) {
+  $f = Get-ChildItem $up -Filter "$id - *.mp4" | Select-Object -First 1
+  if (-not $f) { "NO 06_Upload FILE FOR $id"; exit 1 }
+  if (-not (Test-Path "$src\$id.mp4")) { New-Item -ItemType HardLink -Path "$src\$id.mp4" -Target $f.FullName | Out-Null }
+}
+$files = @($Ids | ForEach-Object { "$src\$_.mp4" })  # always an array, so @files passes whole paths
+& $gh release create tmp-src --repo $repo --title tmp --notes tmp --prerelease
+if ($LASTEXITCODE -ne 0) { "RELEASE CREATE FAILED"; exit 1 }
+& $gh release upload tmp-src --repo $repo @files --clobber
+if ($LASTEXITCODE -ne 0) { "RELEASE UPLOAD FAILED"; & $gh release delete tmp-src --repo $repo --yes --cleanup-tag; exit 1 }
+& $gh workflow run compress.yml --repo $repo -f "ids=$($Ids -join ' ')" -f "height=$Height"
+Start-Sleep 8
+$runId = & $gh run list --repo $repo --workflow compress.yml --limit 1 --json databaseId --jq '.[0].databaseId'
+& $gh run watch $runId --repo $repo --interval 20 *> $null
+& $gh release delete tmp-src --repo $repo --yes --cleanup-tag *> $null
+Remove-Item $src -Recurse -Force   # removes only the links; the 06_Upload files stay
+
+foreach ($id in $Ids) {
+  $tmp = "$out\_dl_$id"
+  New-Item -ItemType Directory -Force $tmp | Out-Null
+  & $gh run download $runId --repo $repo -n "small-$id" -D $tmp *> $null
+  $name = (Get-ChildItem $up -Filter "$id - *.mp4" | Select-Object -First 1).Name
+  if (-not $name) { $name = "$id.mp4" }
+  if (Test-Path "$tmp\$id.mp4") {
+    Move-Item "$tmp\$id.mp4" "$out\$name" -Force
+    "OK $id  {0:N2} MB  -> 07_Compressed\$name" -f ((Get-Item "$out\$name").Length / 1MB)
+  } else { "FAILED $id" }
+  Remove-Item $tmp -Recurse -Force
+}
+$arts = (& $gh api "repos/$repo/actions/runs/$runId/artifacts" | ConvertFrom-Json).artifacts
+foreach ($a in $arts) { & $gh api -X DELETE "repos/$repo/actions/artifacts/$($a.id)" *> $null }
+"run $runId done; artifacts and temporary release deleted from GitHub"

@@ -1,0 +1,320 @@
+{
+  "id": "C12-02-01",
+  "format": "long",
+  "title": "Galvanic Cell, Electrode Potential & SHE | Class 12 Chemistry Ch 2 Electrochemistry",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 2 Electrochemistry (Reprint 2026-27): introduction; section 2.1 Electrochemical Cells (Daniell cell, Fig. 2.1, 2.2, reaction 2.1, 1.1 V at unit concentration; external opposing potential); section 2.2 Galvanic Cells (half reactions 2.2, 2.3; half-cells, salt bridge; electrode potential; standard electrode potential; IUPAC convention; anode/cathode signs; cell potential, emf; cell representation; E(cell) = E(right) − E(left); example 2.4–2.7); section 2.2.1 Measurement of Electrode Potential (SHE, Fig. 2.3; Cu 0.34 V, Zn −0.76 V; Daniell 1.10 V; inert electrodes; Table 2.1 Standard Electrode Potentials at 298 K and its interpretation; uses of electrochemical cells); Intext Question 2.2."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Battery mein bijli kahan se aati hai?",
+      "data": {"emoji": "🔋"},
+      "lines": [
+        {"say": "Mobile की battery में बिजली आती कहाँ से है? जवाब है, एक chemical reaction से!",
+         "show": "Battery ki bijli = *chemical reaction* se!", "tone": "question"},
+        {"say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज से शुरू कर रहे हैं Class twelve Chemistry का Chapter two, Electrochemistry।",
+         "show": "Chapter 2: *Electrochemistry*"},
+        {"say": "NCERT के अनुसार, electrochemistry है, spontaneous chemical reactions से बिजली बनाने, और बिजली से non-spontaneous reactions कराने का study।",
+         "show": "Chemical energy *⇌* electrical energy", "tone": "key"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Aaj kya padhenge?",
+      "data": {"bullets": ["2.1 Electrochemical cells: Daniell cell", "Galvanic vs electrolytic cell", "2.2 Half-cells, electrode potential, emf", "Cell representation: Ecell = Eright − Eleft", "2.2.1 SHE & table of standard potentials"]},
+      "lines": [
+        {"say": "आज हम पढ़ेंगे: Daniell cell, galvanic और electrolytic cell का फर्क,", "show": "Daniell cell, *galvanic vs electrolytic*", "tone": "quick"},
+        {"say": "electrode potential, cell को लिखने का तरीका,", "show": "Electrode potential, *cell notation*", "tone": "quick"},
+        {"say": "और standard hydrogen electrode, साथ में standard electrode potentials की table।", "show": "*SHE* and *Table 2.1*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "daniell",
+      "data": {"mode": "cell", "labelsLine": 0, "flowLine": 1, "ionsLine": 2},
+      "lines": [
+        {"say": "ये है Daniell cell। बाईं तरफ zinc की rod, zinc sulphate solution में, और दाईं तरफ copper की rod, copper sulphate solution में।",
+         "show": "Zn in ZnSO₄  •  Cu in CuSO₄"},
+        {"say": "इसमें redox reaction होता है: zinc, copper ions के साथ react करके zinc ions और copper बनाता है। इस reaction की chemical energy, electrical energy में बदलती है।",
+         "show": "Zn + Cu²⁺ → Zn²⁺ + Cu", "tone": "key"},
+        {"say": "Zinc rod घुलती है, और copper rod पर copper जमता है। Electrons, wire से zinc से copper की तरफ जाते हैं।",
+         "show": "Electrons: *Zn → Cu* through the wire"},
+        {"say": "जब zinc ions और copper ions का concentration one molar हो, तो इस cell का potential one point one volt होता है। ऐसे device को galvanic या voltaic cell कहते हैं।",
+         "show": "1.1 V = *galvanic (voltaic) cell*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "daniell",
+      "data": {"mode": "lt", "labelsLine": 0, "flowLine": 0, "ionsLine": 0},
+      "lines": [
+        {"say": "अब इस cell पर एक external opposite voltage लगाइए, और उसे धीरे-धीरे बढ़ाइए। जब तक external voltage one point one volt से कम है, reaction चलता रहता है।",
+         "show": "E(ext) < 1.1 V: *reaction continues*"},
+        {"say": "Electrons zinc rod से copper rod की तरफ जाते हैं, तो current copper से zinc की तरफ बहता है। Zinc anode पर घुलता है, copper cathode पर जमता है।",
+         "show": "Current flows *Cu → Zn*"}
+      ]
+    },
+    {
+      "type": "daniell",
+      "data": {"mode": "eq", "labelsLine": 0, "flowLine": 0, "ionsLine": 0},
+      "lines": [
+        {"say": "जब external voltage, ठीक one point one volt हो जाता है, तो reaction पूरी तरह रुक जाता है, और cell से कोई current नहीं बहता।",
+         "show": "E(ext) = 1.1 V: *no current, no reaction*", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "daniell",
+      "data": {"mode": "gt", "labelsLine": 0, "flowLine": 0, "ionsLine": 0},
+      "lines": [
+        {"say": "और external voltage, one point one volt से ज़्यादा करने पर, reaction फिर शुरू होता है, लेकिन उल्टी direction में।",
+         "show": "E(ext) > 1.1 V: reaction *reverses*"},
+        {"say": "अब electrons copper से zinc की तरफ जाते हैं। Zinc electrode पर zinc जमता है, और copper electrode पर copper घुलता है।",
+         "show": "Zn *deposits*, Cu *dissolves*"},
+        {"say": "अब यह electrolytic cell बन गया: एक device जो electrical energy से non-spontaneous reaction कराता है।",
+         "show": "Now an *electrolytic cell*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Galvanic vs electrolytic cell",
+      "data": {
+        "headers": ["", "Galvanic cell", "Electrolytic cell"],
+        "rows": [
+          ["Energy", "Chemical → electrical", "Electrical → chemical"],
+          ["Reaction", "Spontaneous redox", "Non-spontaneous"],
+          ["Example", "Daniell cell", "Daniell cell with Eext > 1.1 V"]
+        ],
+        "rowLines": [0, 0, 1]
+      },
+      "lines": [
+        {"say": "तो galvanic cell, spontaneous redox reaction की chemical energy को electrical energy में बदलता है, और electrolytic cell, electrical energy से non-spontaneous reaction कराता है।",
+         "show": "Galvanic: *chemical → electrical*", "tone": "key"},
+        {"say": "Galvanic cell में reaction की Gibbs energy, electrical work में बदलती है, जिससे motor, heater, fan जैसे gadgets चल सकते हैं।",
+         "show": "Gibbs energy → *electrical work*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "2.2 Half-cells (redox couples)",
+      "data": {"bullets": ["Cu²⁺ + 2e⁻ → Cu(s): reduction, at Cu electrode", "Zn(s) → Zn²⁺ + 2e⁻: oxidation, at Zn electrode", "Each half-cell: metal electrode in its electrolyte", "Wire + voltmeter outside; salt bridge inside"]},
+      "lines": [
+        {"say": "Daniell cell का reaction, दो half reactions का sum है। Copper ion दो electrons लेकर copper बनता है: यह reduction half reaction है, जो copper electrode पर होता है।",
+         "show": "Cu²⁺ + 2e⁻ → Cu: *reduction*", "tone": "key"},
+        {"say": "और zinc, दो electrons छोड़कर zinc ion बनता है: यह oxidation half reaction है, जो zinc electrode पर होता है।",
+         "show": "Zn → Zn²⁺ + 2e⁻: *oxidation*", "tone": "key"},
+        {"say": "Cell के इन दो हिस्सों को half-cells या redox couples कहते हैं। हर half-cell में एक metal electrode, अपने electrolyte में डूबा होता है।",
+         "show": "*Half-cells* = redox couples"},
+        {"say": "दोनों half-cells बाहर से metal wire, voltmeter और switch से जुड़े होते हैं, और अंदर से electrolytes, salt bridge से जुड़े होते हैं। अगर दोनों electrodes एक ही electrolyte में हों, तो salt bridge की ज़रूरत नहीं।",
+         "show": "Outside: *wire*  •  Inside: *salt bridge*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Electrode potential",
+      "data": {"bullets": ["Metal ions deposit on electrode → +ve tendency", "Metal atoms go into solution as ions → −ve tendency", "Equilibrium → charge separation → electrode potential", "All concentrations unity → standard electrode potential", "IUPAC: standard reduction potential = standard electrode potential"]},
+      "lines": [
+        {"say": "हर electrode और electrolyte के interface पर, दो tendencies होती हैं। Solution के metal ions, electrode पर जमकर उसे positive करना चाहते हैं।",
+         "show": "Ions deposit → electrode *+ve*"},
+        {"say": "और electrode के metal atoms, ions बनकर solution में जाना चाहते हैं, electrons पीछे छोड़कर, जिससे electrode negative होता है।",
+         "show": "Atoms leave as ions → electrode *−ve*"},
+        {"say": "Equilibrium पर charges अलग हो जाते हैं, और electrode और electrolyte के बीच एक potential difference बनता है। इसे electrode potential कहते हैं।",
+         "show": "Potential difference = *electrode potential*", "tone": "key"},
+        {"say": "जब half-cell की सभी species का concentration unity हो, तो इसे standard electrode potential कहते हैं।",
+         "show": "Unit concentrations → *standard* electrode potential", "tone": "key"},
+        {"say": "IUPAC convention के अनुसार, standard reduction potentials को अब standard electrode potentials कहते हैं।",
+         "show": "Standard *reduction* potential = standard electrode potential", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Anode, cathode & current",
+      "data": {"bullets": ["Anode: oxidation; negative potential", "Cathode: reduction; positive potential", "Electrons flow: negative → positive electrode", "Current flows opposite to electrons"]},
+      "lines": [
+        {"say": "Galvanic cell में, जिस half-cell में oxidation होता है, वह anode है, और उसका potential, solution के respect में negative होता है।",
+         "show": "Anode: *oxidation*, negative", "tone": "key"},
+        {"say": "जिसमें reduction होता है, वह cathode है, और उसका potential positive होता है।",
+         "show": "Cathode: *reduction*, positive", "tone": "key"},
+        {"say": "Switch on करते ही electrons, negative electrode से positive electrode की तरफ बहते हैं, और current की direction, electron flow के उल्टी होती है।",
+         "show": "Current is *opposite* to electron flow", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Cell potential (emf)",
+      "data": {"formula": "Ecell = Eright − Eleft", "terms": [["Ecell", "cell potential, in volts"], ["Eright", "reduction potential of cathode (right)"], ["Eleft", "reduction potential of anode (left)"]]},
+      "lines": [
+        {"say": "दोनों electrodes के बीच के potential difference को cell potential कहते हैं, जो volts में measure होता है। यह cathode और anode के reduction potentials का difference है।",
+         "show": "Cell potential = *cathode − anode*"},
+        {"say": "जब cell से कोई current नहीं लिया जाता, तब इसे cell का electromotive force, यानी e m f कहते हैं।",
+         "show": "No current drawn → *emf*", "tone": "key"},
+        {"say": "Convention में anode बाईं तरफ, और cathode दाईं तरफ लिखते हैं। तब e m f positive आता है: E cell बराबर E right minus E left।",
+         "show": "*Ecell = Eright − Eleft*", "tone": "key"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Writing a cell (NCERT example)",
+      "data": {"bullets": ["Cu(s) + 2Ag⁺(aq) → Cu²⁺(aq) + 2Ag(s)", "Anode (left): Cu → Cu²⁺ + 2e⁻;  Cathode (right): 2Ag⁺ + 2e⁻ → 2Ag", "Cu(s) | Cu²⁺(aq) || Ag⁺(aq) | Ag(s)", "Ecell = E(Ag⁺|Ag) − E(Cu²⁺|Cu)"]},
+      "lines": [
+        {"say": "NCERT का example: copper और silver ions का reaction, जिसमें copper, copper ion बनता है और silver ions, silver बनते हैं।",
+         "show": "Cu + 2Ag⁺ → Cu²⁺ + 2Ag"},
+        {"say": "यहाँ copper oxidise होता है, तो copper electrode anode है। Silver ions reduce होते हैं, तो silver electrode cathode है।",
+         "show": "Cu = *anode*, Ag = *cathode*"},
+        {"say": "Cell लिखने का तरीका: metal और electrolyte के बीच एक vertical line, और salt bridge के लिए double vertical line। Anode बाईं ओर, cathode दाईं ओर।",
+         "show": "| = metal/solution  •  || = *salt bridge*", "tone": "key"},
+        {"say": "तो E cell बराबर, silver electrode का potential minus copper electrode का potential।",
+         "show": "Ecell = E(Ag) − E(Cu)"}
+      ]
+    },
+    {
+      "type": "she",
+      "data": {"labelsLine": 1, "zeroLine": 2},
+      "lines": [
+        {"say": "Section two point two point one। एक अकेले half-cell का potential measure नहीं हो सकता। हम सिर्फ दो half-cells का difference, यानी e m f measure कर सकते हैं। इसलिए एक reference चाहिए।",
+         "show": "Single half-cell: *can't be measured*"},
+        {"say": "यह reference है standard hydrogen electrode। इसमें platinum black से coated platinum electrode, एक acidic solution में डूबा होता है, और pure hydrogen gas bubble की जाती है।",
+         "show": "Pt (platinum black) + acid + *H₂ gas*"},
+        {"say": "Hydrogen gas का pressure one bar, और hydrogen ion का concentration one molar रखा जाता है। Convention से इसका potential, हर temperature पर zero माना जाता है।",
+         "show": "1 bar, 1 M → *E° = 0 V* at all temperatures", "tone": "key"}
+      ]
+    },
+    {
+      "type": "she",
+      "data": {"labelsLine": 0, "zeroLine": 0, "pairLine": 0, "right": {"metal": "Cu", "ion": "Cu²⁺ (1 M)", "reading": "0.34 V"}},
+      "lines": [
+        {"say": "Two ninety eight kelvin पर, standard hydrogen electrode को anode, यानी बाईं तरफ, और दूसरे half-cell को cathode बनाइए। तो cell का e m f, सीधे उस half-cell का reduction potential देता है।",
+         "show": "SHE on the left → emf = *E° of right half-cell*", "tone": "key"},
+        {"say": "Copper half-cell के साथ, measured e m f है zero point three four volt। यानी copper का standard electrode potential, plus zero point three four volt।",
+         "show": "E°(Cu²⁺|Cu) = *+0.34 V*", "tone": "key"},
+        {"say": "Positive value का मतलब: copper ions, hydrogen ions से ज़्यादा आसानी से reduce होते हैं। Hydrogen ions copper को oxidise नहीं कर सकते, इसलिए copper, hydrochloric acid में नहीं घुलता।",
+         "show": "So Cu does *not dissolve* in HCl", "tone": "emph"},
+        {"say": "Nitric acid में copper oxidise होता है, लेकिन nitrate ion से, hydrogen ion से नहीं।",
+         "show": "In HNO₃: oxidised by *nitrate ion*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "she",
+      "data": {"labelsLine": 0, "zeroLine": 0, "pairLine": 0, "roles": ["left", "right"], "right": {"metal": "Zn", "ion": "Zn²⁺ (1 M)", "reading": "−0.76 V", "rod": "#aeb7c4", "sol": "#cfd8e8"}},
+      "lines": [
+        {"say": "इसी तरह zinc half-cell के साथ, measured e m f है minus zero point seven six volt।",
+         "show": "E°(Zn²⁺|Zn) = *−0.76 V*", "tone": "key"},
+        {"say": "Negative value का मतलब: hydrogen ions, zinc को oxidise कर सकते हैं, यानी zinc, hydrogen ions को reduce कर सकता है।",
+         "show": "H⁺ *can oxidise* zinc"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Daniell cell emf from E° values",
+      "data": {"bullets": ["Left (anode): Zn(s) → Zn²⁺(aq, 1 M) + 2e⁻", "Right (cathode): Cu²⁺(aq, 1 M) + 2e⁻ → Cu(s)", "E°cell = E°R − E°L", "= 0.34 V − (−0.76 V) = 1.10 V"]},
+      "lines": [
+        {"say": "अब Daniell cell का e m f निकालते हैं। बाईं तरफ zinc electrode, जहाँ oxidation होता है।",
+         "show": "Left: *Zn* (oxidation)"},
+        {"say": "दाईं तरफ copper electrode, जहाँ reduction होता है।",
+         "show": "Right: *Cu* (reduction)"},
+        {"say": "E naught cell बराबर, E naught right minus E naught left।",
+         "show": "E°cell = E°R − E°L", "tone": "key"},
+        {"say": "यानी zero point three four minus, minus zero point seven six, बराबर one point one zero volt। वही value, जो हमने शुरुआत में देखी थी!",
+         "show": "0.34 − (−0.76) = *1.10 V*", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Inert electrodes",
+      "data": {"bullets": ["Pt or Au: don't take part in the reaction", "Provide surface for redox & conduct electrons", "Hydrogen electrode: Pt(s) | H₂(g) | H⁺(aq)", "Bromine electrode: Pt(s) | Br₂(aq) | Br⁻(aq)"]},
+      "lines": [
+        {"say": "कभी-कभी platinum या gold जैसे metals, inert electrodes की तरह use होते हैं। ये reaction में हिस्सा नहीं लेते, बस oxidation या reduction के लिए surface देते हैं, और electrons conduct करते हैं।",
+         "show": "*Inert*: surface + conduction only"},
+        {"say": "जैसे hydrogen electrode, और bromine electrode, दोनों में platinum use होता है।",
+         "show": "Pt in *hydrogen* and *bromine* electrodes", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Standard electrode potentials, 298 K (Table 2.1)",
+      "data": {
+        "headers": ["Couple (oxidised | reduced)", "E° / V"],
+        "rows": [
+          ["F₂ | F⁻", "+2.87"],
+          ["Au³⁺ | Au", "+1.40"],
+          ["Cl₂ | Cl⁻", "+1.36"],
+          ["Ag⁺ | Ag", "+0.80"],
+          ["Cu²⁺ | Cu", "+0.34"],
+          ["H⁺ | H₂", "0.00"],
+          ["Fe²⁺ | Fe", "−0.44"],
+          ["Zn²⁺ | Zn", "−0.76"],
+          ["Mg²⁺ | Mg", "−2.36"],
+          ["Li⁺ | Li", "−3.05"]
+        ],
+        "rowLines": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+      },
+      "lines": [
+        {"say": "ये NCERT की table two point one से कुछ selected standard electrode potentials हैं, two ninety eight kelvin पर। ऊपर से नीचे, E naught कम होता जाता है।",
+         "show": "Top to bottom: *E° decreases*"},
+        {"say": "अगर किसी electrode का E naught zero से ज़्यादा है, तो उसका reduced form, hydrogen gas से ज़्यादा stable है। और negative हो, तो hydrogen gas ज़्यादा stable है।",
+         "show": "E° > 0 → reduced form *more stable than H₂*"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Reading the table",
+      "data": {"bullets": ["Fluorine: highest E° → strongest oxidising agent", "F⁻: weakest reducing agent", "Lithium: lowest E° → Li metal strongest reducing agent (aq)", "Li⁺: weakest oxidising agent", "Down the table: oxidising power ↓, reducing power ↑"]},
+      "lines": [
+        {"say": "Fluorine का standard electrode potential सबसे ज़्यादा है। यानी fluorine gas की reduce होने की tendency maximum है: fluorine, सबसे strong oxidising agent है।",
+         "show": "F₂ = *strongest oxidising agent*", "tone": "key"},
+        {"say": "और fluoride ion, सबसे weak reducing agent है।",
+         "show": "F⁻ = *weakest* reducing agent"},
+        {"say": "Lithium का electrode potential सबसे कम है। Aqueous solution में lithium metal, सबसे powerful reducing agent है,",
+         "show": "Li = *strongest reducing agent*", "tone": "key"},
+        {"say": "और lithium ion, सबसे weak oxidising agent।",
+         "show": "Li⁺ = *weakest* oxidising agent"},
+        {"say": "Table में ऊपर से नीचे जाने पर, left side की species की oxidising power घटती है, और right side की species की reducing power बढ़ती है।",
+         "show": "Going down: *oxidising ↓, reducing ↑*", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Intext 2.2: CuSO₄ in a zinc pot?",
+      "data": {"bullets": ["E°(Zn²⁺|Zn) = −0.76 V < E°(Cu²⁺|Cu) = +0.34 V", "Zn is the stronger reducing agent", "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)", "Answer: No, the zinc pot would react"]},
+      "lines": [
+        {"say": "NCERT का intext question: क्या copper sulphate solution को zinc के बर्तन में रख सकते हैं? Pause करके सोचिए।",
+         "show": "Can you store CuSO₄ in a *zinc pot*? 🤔", "tone": "question"},
+        {"say": "Zinc का E naught minus zero point seven six है, और copper का plus zero point three four। यानी zinc, ज़्यादा strong reducing agent है।",
+         "show": "Zn: *stronger reducing agent*"},
+        {"say": "तो zinc, copper ions को reduce कर देगा, और खुद zinc ions बनकर घुल जाएगा। यही Daniell cell वाला reaction है।",
+         "show": "Zn + Cu²⁺ → Zn²⁺ + Cu"},
+        {"say": "इसलिए जवाब है: नहीं, zinc का बर्तन react करके खराब हो जाएगा।",
+         "show": "Answer: *NO*", "tone": "emph"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Uses of electrochemical cells",
+      "data": {"bullets": ["pH of solutions", "Solubility product", "Equilibrium constant & thermodynamic properties", "Potentiometric titrations"]},
+      "lines": [
+        {"say": "NCERT के अनुसार, electrochemical cells का use, solutions का p H, solubility product, equilibrium constant, और दूसरी thermodynamic properties निकालने में, और potentiometric titrations में होता है।",
+         "show": "pH, Ksp, K, *potentiometric titrations*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick revision",
+      "data": {"bullets": ["Galvanic: chemical → electrical; electrolytic: reverse", "Anode: oxidation (−);  cathode: reduction (+)", "Ecell = Eright − Eleft;  | and || notation", "SHE: E° = 0 V (H₂ 1 bar, H⁺ 1 M)", "Daniell cell: 0.34 − (−0.76) = 1.10 V"]},
+      "lines": [
+        {"say": "Quick revision। Galvanic cell, chemical energy को electrical में बदलता है, electrolytic cell उल्टा।", "show": "Galvanic vs *electrolytic*", "tone": "quick"},
+        {"say": "Anode पर oxidation, cathode पर reduction।", "show": "*Anode = oxidation*", "tone": "quick"},
+        {"say": "E cell बराबर E right minus E left।", "show": "*Ecell = Eright − Eleft*", "tone": "quick"},
+        {"say": "Standard hydrogen electrode का potential zero volt।", "show": "SHE = *0 V*", "tone": "quick"},
+        {"say": "और Daniell cell का standard e m f, one point one zero volt।", "show": "Daniell = *1.10 V*", "tone": "quick"}
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Next: Nernst Equation",
+      "lines": [
+        {"say": "अगले video में: Nernst equation, Gibbs energy और equilibrium constant। CollegeLancer dot com पर visit कीजिए, और channel को subscribe ज़रूर कीजिए!",
+         "show": "Next: *Nernst equation* 🔋"}
+      ]
+    }
+  ]
+}
