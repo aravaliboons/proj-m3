@@ -538,7 +538,8 @@ export const Tubes: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const {fps} = useVideoConfig();
   const s = useStage();
   const v = s.vertical;
-  type T = {label: string; name?: string; cloud?: number; secs?: number; line?: number};
+  type T = {label: string; name?: string; cloud?: number; secs?: number; line?: number; liquid?: string; color?: string;
+    mode?: 'cloud' | 'mirror' | 'settle'; to?: string};
   const tubes = (scene.data?.tubes as T[]) ?? [];
   const n = Math.max(tubes.length, 1);
   const titleH = scene.title ? 110 : 0;
@@ -560,11 +561,30 @@ export const Tubes: React.FC<SceneProps> = ({scene, lineStarts}) => {
           const done = (t.cloud ?? 0) === 0 ? interpolate(frame - t0 - 30, [0, 15], [0, 1], clamp) : cl > 0.6 * (t.cloud ?? 0) ? 1 : 0;
           return (
             <g key={i} opacity={p}>
-              <text x={cx} y={y0 - 24} fontSize={v ? 54 : 50} fontWeight={800} fill={C.text} textAnchor="middle">{t.label}</text>
+              <text x={cx} y={y0 - 24} fontSize={Math.min(v ? 54 : 50, (cw - 16) / (0.62 * t.label.length))} fontWeight={800} fill={C.text} textAnchor="middle">{t.label}</text>
               <clipPath id={`lt${i}`}><path d={path + ' Z'} /></clipPath>
               <rect clipPath={`url(#lt${i})`} x={cx - tw / 2} y={y0 + th - lq} width={tw} height={lq}
-                fill={(scene.data?.liquid as string) ?? '#4fa8ff33'} />
-              <g clipPath={`url(#lt${i})`} opacity={cl}>
+                fill={t.liquid ?? (scene.data?.liquid as string) ?? '#4fa8ff33'} />
+              {t.to ? <rect clipPath={`url(#lt${i})`} x={cx - tw / 2} y={y0 + th - lq} width={tw} height={lq} fill={t.to} opacity={cl} /> : null}
+              {t.mode === 'mirror' ? (
+                <g clipPath={`url(#lt${i})`} opacity={cl}>
+                  <rect x={cx - tw / 2} y={y0 + th - lq} width={tw} height={lq} fill="#cbd5e1" />
+                  <rect x={cx - tw * 0.32} y={y0 + th - lq} width={tw * 0.16} height={lq} fill="#ffffff" opacity={0.85} />
+                  <rect x={cx + tw * 0.12} y={y0 + th - lq} width={tw * 0.08} height={lq} fill="#ffffff" opacity={0.6} />
+                  <rect x={cx + tw * 0.3} y={y0 + th - lq} width={tw * 0.2} height={lq} fill="#94a3b8" />
+                </g>
+              ) : null}
+              {t.mode === 'settle' ? (
+                <g clipPath={`url(#lt${i})`}>
+                  {Array.from({length: 22}).map((_, k) => {
+                    const fx = ((k * 37) % 100) / 100, fy = ((k * 53) % 100) / 100;
+                    const yy = y0 + th - lq + fy * lq * (1 - cl) + cl * (lq - tw * 0.25 - fy * tw * 0.25);
+                    return <circle key={k} cx={cx - tw / 2 + fx * tw} cy={yy} r={tw * 0.09} fill={t.color ?? '#b45309'} opacity={Math.min(1, cl * 3)} />;
+                  })}
+                  <rect x={cx - tw / 2} y={y0 + th - tw * 0.45 * cl} width={tw} height={tw * 0.45 * cl} fill={t.color ?? '#b45309'} />
+                </g>
+              ) : null}
+              <g clipPath={`url(#lt${i})`} opacity={t.mode && t.mode !== 'cloud' ? 0 : cl}>
                 <rect x={cx - tw / 2} y={y0 + th - lq} width={tw} height={lq} fill="#f1f5f9" opacity={0.85} />
                 {Array.from({length: 14}).map((_, k) => (
                   <circle key={k} cx={cx - tw / 2 + ((k * 37) % 100) / 100 * tw} cy={y0 + th - lq + ((k * 53) % 100) / 100 * lq}
@@ -698,11 +718,13 @@ export const Pathway: React.FC<SceneProps> = ({scene, lineStarts}) => {
         const o = spring({frame: frame - t0, fps, config: {damping: 15}});
         const x = v ? s.x + (s.w - bw) / 2 : s.x + i * (bw + gap);
         const y = v ? top + i * (bh + gap) : top;
+        const tok = Math.max(...st.text.split(/\s+/).map((w) => w.length), 1);
+        const fsi = Math.min(fs, (bw - 36) / (0.62 * tok));
         return (
           <React.Fragment key={i}>
             <div style={{position: 'absolute', left: x, top: y, width: bw, height: bh, boxSizing: 'border-box', borderRadius: 22,
               border: `4px solid ${col(st.tone)}`, background: '#ffffff10', display: 'flex', alignItems: 'center', justifyContent: 'center',
-              textAlign: 'center', padding: 14, fontFamily: FONT, fontSize: fs, fontWeight: 800, color: C.text, lineHeight: 1.15,
+              textAlign: 'center', padding: 14, fontFamily: FONT, fontSize: fsi, fontWeight: 800, color: C.text, lineHeight: 1.15,
               opacity: o, transform: `scale(${0.85 + 0.15 * o})`}}>
               {rich(st.text)}
             </div>
@@ -710,7 +732,7 @@ export const Pathway: React.FC<SceneProps> = ({scene, lineStarts}) => {
               <div style={{position: 'absolute', fontFamily: FONT, opacity: o, textAlign: 'center',
                 ...(v ? {left: s.x, width: s.w, top: y - gap, height: gap} : {left: x - gap, width: gap, top: y, height: bh}),
                 display: 'flex', flexDirection: v ? 'row' : 'column', alignItems: 'center', justifyContent: 'center', gap: v ? 18 : 4}}>
-                <span style={{fontSize: v ? 60 : 64, fontWeight: 800, color: C.accent, lineHeight: 1}}>{v ? '↓' : '→'}</span>
+                <span style={{fontSize: v ? 60 : 64, fontWeight: 800, color: C.accent, lineHeight: 1}}>{(d.arrow as string) === 'eq' ? (v ? '⇅' : '⟷') : (v ? '↓' : '→')}</span>
                 {st.via ? <span style={{fontSize: v ? 36 : 30, fontWeight: 700, color: C.sub, lineHeight: 1.1}}>{rich(st.via)}</span> : null}
               </div>
             ) : null}
@@ -724,6 +746,75 @@ export const Pathway: React.FC<SceneProps> = ({scene, lineStarts}) => {
           {rich(d.note as string)}
         </div>
       ) : null}
+    </>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Nucleophilic addition to a carbonyl group: polar C=O (planar, sp²) → Nu⁻ attacks the carbon from above →
+// tetrahedral alkoxide (sp³) → O⁻ takes H⁺.
+// data: {nu: 'CN⁻', nuBound?: 'CN', groups?: [g1, g2], reveal?: [polar, attack, protonate], labels?: [3 strings]}
+export const NuAdd: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const v = s.vertical;
+  const d = scene.data ?? {};
+  const rv = (d.reveal as number[]) ?? [0, 1, 2];
+  const groups = (d.groups as string[]) ?? ['R', 'H'];
+  const nu = (d.nu as string) ?? 'Nu⁻';
+  const labels = (d.labels as string[]) ?? ['C=O is polar; carbon is sp² and planar', 'Nu⁻ attacks carbon: sp² → sp³ alkoxide', 'O⁻ takes H⁺: addition product'];
+  const ramp = (i: number) => interpolate(frame - when(lineStarts, rv[i]) - 6, [0, 40], [0, 1], ease);
+  const a1 = ramp(1), a2 = ramp(2);
+  const appear = interpolate(frame - when(lineStarts, rv[0]) + 30, [0, 15], [0, 1], clamp);
+  const titleH = scene.title ? 110 : 0;
+  const cx = s.x + s.w / 2;
+  const cy = s.y + titleH + (s.h - titleH) * 0.5;
+  const L = Math.min(s.w / (v ? 4.6 : 7), (s.h - titleH) * 0.2, 190);
+  const r = L * 0.32;
+  const pol = (ang: number, k = 1) => [cx + Math.cos((ang * Math.PI) / 180) * L * k, cy + Math.sin((ang * Math.PI) / 180) * L * k];
+  const gA = [240 - 90 * a1, 120 - 30 * a1];
+  const [ox, oy] = pol(30 * a1);
+  const noNu = !!d.noNu;
+  const nuY = cy - L * (2.7 - 1.7 * a1);
+  const oLab = a2 > 0.5 ? 'OH' : a1 > 0.5 ? 'O⁻' : 'O';
+  const nuLab = a1 > 0.6 ? ((d.nuBound as string) ?? nu.replace('⁻', '')) : nu;
+  const label = a2 > 0.5 ? labels[2] : a1 > 0.5 ? labels[1] : labels[0];
+  const hx = ox + L * (2.2 - 1.2 * a2), hy = oy;
+  const dx = (oy - cy) / L * 9, dy = -(ox - cx) / L * 9;
+  return (
+    <>
+      <Title text={scene.title} />
+      <svg style={{position: 'absolute', left: 0, top: 0}} width="100%" height="100%" fontFamily={FONT} opacity={appear}>
+        {gA.map((ang, i) => {
+          const [gx, gy] = pol(ang);
+          return <Bond key={`gb${i}`} x1={cx} y1={cy} x2={gx} y2={gy} />;
+        })}
+        <Bond x1={cx} y1={cy} x2={ox} y2={oy} />
+        <line x1={cx + dx} y1={cy + dy} x2={ox + dx} y2={oy + dy} stroke="#ffffffcc" strokeWidth={7} opacity={1 - a1} />
+        {a1 > 0.05 ? <Bond x1={cx} y1={cy} x2={cx} y2={nuY + r} dashed={a1 < 0.9} /> : null}
+        {gA.map((ang, i) => {
+          const [gx, gy] = pol(ang);
+          return <Atom key={`g${i}`} x={gx} y={gy} r={r} label={groups[i] ?? 'H'} />;
+        })}
+        <Atom x={cx} y={cy} r={L * 0.36} label="C" />
+        <circle cx={ox} cy={oy} r={r * 1.1} fill={C.danger} stroke="#ffffffaa" strokeWidth={3} />
+        <text x={ox} y={oy + r * 0.38} fontSize={r * (oLab.length > 1 ? 0.85 : 1.05)} fontWeight={800} fill="#0b1026" textAnchor="middle">{oLab}</text>
+        {noNu ? null : <Atom x={cx} y={nuY} r={r * 1.12} label={nuLab} />}
+        <g opacity={1 - a1}>
+          <text x={cx + L * 0.4} y={cy + L * 0.8} fontSize={v ? 42 : 40} fontWeight={800} fill={C.cyan} textAnchor="middle">δ+</text>
+          <text x={ox + r * 0.2} y={oy + r * 2.2} fontSize={v ? 42 : 40} fontWeight={800} fill={C.danger} textAnchor="middle">δ−</text>
+          <path d={`M ${cx + L * 0.55} ${cy - L * 1.9} Q ${cx + L * 0.45} ${cy - L * 0.9} ${cx + L * 0.12} ${cy - L * 0.5}`} fill="none"
+            stroke={C.accent} strokeWidth={6} markerEnd="url(#nua)" opacity={noNu ? 0 : interpolate(frame - when(lineStarts, rv[0]), [20, 40], [0, 1], clamp)} />
+        </g>
+        <g opacity={interpolate(a2, [0, 0.2, 0.8, 1], [0, 1, 1, 0])}>
+          <Atom x={hx} y={hy} r={r * 0.8} label="H" />
+          <text x={hx} y={hy - r * 1.1} fontSize={v ? 40 : 38} fontWeight={800} fill={C.accent} textAnchor="middle">+</text>
+        </g>
+        <text x={cx} y={cy + L * 1.75} fontSize={v ? 42 : 40} fontWeight={800} fill={C.cyan} textAnchor="middle">{label}</text>
+        <defs>
+          <marker id="nua" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill={C.accent} /></marker>
+        </defs>
+      </svg>
     </>
   );
 };
