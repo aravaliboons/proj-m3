@@ -29,6 +29,7 @@ const Title: React.FC<{text?: string; o?: number}> = ({text, o = 1}) => {
 const LIG_COLOR: Record<string, string> = {
   'Cl': C.cl, 'Cl⁻': C.cl, 'NH₃': '#7aa2ff', 'H₂O': C.water, 'CN': '#c084fc', 'CN⁻': '#c084fc', 'CO': '#9ca3af',
   'F': '#a3e635', 'N': '#fb923c', 'O': C.danger, 'Br': '#d97706', 'NO₂': '#f472b6', 'ONO': '#f472b6', 'X': C.cl, 'L': '#7aa2ff',
+  'H': '#e8eefc', 'OH': C.danger, 'CH₃': '#9ca3af', 'C₂H₅': '#7aa2ff', 'I': '#c084fc', 'COOH': '#f472b6', 'CHO': '#fb923c', 'CH₂OH': '#fda4af',
 };
 const ligColor = (l: string) => LIG_COLOR[l] ?? '#ff7a59';
 
