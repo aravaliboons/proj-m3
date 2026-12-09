@@ -38,7 +38,7 @@ export const Bars: React.FC<SceneProps> = ({scene, lineStarts}) => {
           <div key={i} style={{display: 'flex', alignItems: 'center', height: rowH, opacity: interpolate(p, [0, 0.2], [0, 1], clamp)}}>
             <div style={{width: labelW, textAlign: 'right', paddingRight: 24, fontSize: font, fontWeight: 600}}>{b.label}</div>
             <div style={{width: w, height: rowH * 0.62, background: b.color ?? C.cyan, borderRadius: 12, boxShadow: '0 4px 14px rgba(0,0,0,0.35)'}} />
-            <div style={{marginLeft: 18, fontSize: font * 1.1, fontWeight: 800, color: C.accent}}>
+            <div style={{marginLeft: 18, fontSize: font * 1.1, fontWeight: 800, color: C.accent, whiteSpace: 'nowrap'}}>
               {(b.value * p).toFixed(decimals)}
               {unit}
             </div>
