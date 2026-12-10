@@ -59,7 +59,7 @@ SPOKEN = {
     "C6H12O6": "glucose", "C6H5COOH": "benzoic acid", "C7H16": "heptane", "C8H18": "octane", "C2H6": "ethane", "CH3COOH": "acetic acid", "C2H5OH": "ethanol", "C2H6O2": "ethylene glycol",
 }
 # Letter words that are meant to be read as letters (not chemistry)
-LETTER_WORDS = {"NCERT", "CBSE", "MCQ", "MCQs", "PYQ", "PYQs", "SQP", "CollegeLancer", "OK", "RO", "IUPAC", "AC", "DC", "SI", "EDTA", "DMG", "DNA", "VBT", "CFT", "LFT", "MOT", "BM", "DDT", "CFC", "CFCs", "UV", "RNA", "RBC", "RBCs"}
+LETTER_WORDS = {"NCERT", "CBSE", "MCQ", "MCQs", "PYQ", "PYQs", "SQP", "CollegeLancer", "OK", "RO", "IUPAC", "AC", "DC", "SI", "EDTA", "DMG", "DNA", "VBT", "CFT", "LFT", "MOT", "BM", "DDT", "CFC", "CFCs", "UV", "RNA", "RBC", "RBCs", "ZSM", "CE", "BCE", "LDP", "HDP", "BHA", "BHT"}
 _FORMULA = re.compile(r"\b(?=[A-Za-z0-9]*\d|[A-Z][a-z]?[A-Z])[A-Z][A-Za-z0-9]*\b")
 
 
