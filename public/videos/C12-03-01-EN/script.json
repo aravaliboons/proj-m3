@@ -1,0 +1,841 @@
+{
+  "id": "C12-03-01-EN",
+  "format": "long",
+  "title": "Rate of Reaction, Rate Law, Order & Molecularity",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 3 Chemical Kinetics (Reprint 2026-27), intro and sections 3.1-3.2.4: diamond-graphite example; kinesis = movement; fast/slow/moderate examples; eq. 3.1-3.3 average and instantaneous rate, units; Example 3.1 and Table 3.1 butyl chloride (first six rows), r_inst at 600 s = 5.12e-5; Hg + Cl2, 2HI and stoichiometry rule; Example 3.2 N2O5 (6.79e-4 mol L-1 min-1, 4.07e-2 /h, 1.13e-5 /s, NO2 2.72e-3); 3.2.1 factors; 3.2.2 rate law eq 3.4, Table 3.2 NO + O2, CHCl3 + Cl2 and ethyl acetate rate laws; 3.2.3 order, Example 3.3, units Table 3.3, Example 3.4; elementary/complex, consecutive (ethane oxidation) and side (phenol nitration) reactions; 3.2.4 molecularity examples, KClO3 + FeSO4 example, relay race, H2O2/I- mechanism, conclusions (i)-(iii); Intext 3.3 (order 2.5) and 3.4 (9 times)."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Diamond is forever?",
+      "data": {
+        "emoji": "💎"
+      },
+      "lines": [
+        {
+          "say": "According to thermodynamics, diamond should turn into graphite. Yet a diamond stays the same for years and years. Why?",
+          "show": "Diamond → graphite: *feasible*... phir bhi nahi badalta?",
+          "tone": "question"
+        },
+        {
+          "say": "Because this conversion is so slow that no change can be seen. How fast a reaction goes is what chemical kinetics tells us.",
+          "show": "Speed of reaction = *Chemical Kinetics*",
+          "tone": "key"
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. Today we'll study the rate of reaction, the rate law, order, and molecularity.",
+          "show": "Today: *rate, rate law, order, molecularity*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Aaj kya padhenge?",
+      "data": {
+        "bullets": [
+          "Rate of reaction: average & instantaneous",
+          "Factors affecting rate",
+          "Rate law and rate constant",
+          "Order of reaction & units of k",
+          "Elementary vs complex reactions",
+          "Molecularity & rate determining step"
+        ]
+      },
+      "lines": [
+        {
+          "say": "First the definition of rate, then the rate law and order, the units of the rate constant, and finally molecularity and the rate determining step.",
+          "show": "Rate → rate law → order → *molecularity*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Har reaction ke teen sawaal",
+      "data": {
+        "bullets": [
+          "Feasible? → thermodynamics (ΔG < 0)",
+          "How far? → chemical equilibrium",
+          "How fast? → chemical kinetics",
+          "'kinesis' (Greek) = movement"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "For any reaction, chemists want to know three things. First, whether the reaction is feasible. Thermodynamics tells us this: at constant temperature and pressure, if delta G is negative, the reaction is feasible.",
+          "show": "Feasible? *ΔG < 0*"
+        },
+        {
+          "say": "Second, how far the reaction will go, which we learn from chemical equilibrium. And third, the speed of the reaction, that is, how long it takes to reach equilibrium.",
+          "show": "Extent → equilibrium, *speed → kinetics*"
+        },
+        {
+          "say": "The study of reaction rates and their mechanisms is called chemical kinetics. The word kinetics comes from the Greek word kinesis, which means movement.",
+          "show": "*kinesis* = movement",
+          "tone": "key"
+        },
+        {
+          "say": "What controls how fast food spoils, or how quickly fuel burns in an engine? Kinetics answers questions like these.",
+          "show": "Food spoiling, fuel burning: *rate kya control karta hai?*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fast, slow aur moderate reactions",
+      "data": {
+        "headers": [
+          "Speed",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Very fast",
+            "AgNO₃ + NaCl → AgCl precipitate (instant)"
+          ],
+          [
+            "Very slow",
+            "Rusting of iron (air + moisture)"
+          ],
+          [
+            "Moderate",
+            "Inversion of cane sugar, hydrolysis of starch"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Some reactions are very fast. For example, as soon as silver nitrate and sodium chloride solutions are mixed, a precipitate of silver chloride forms instantly.",
+          "show": "*Instant*: AgCl precipitate"
+        },
+        {
+          "say": "Some are very slow, like the rusting of iron in air and moisture. And some go at a moderate speed, like the inversion of cane sugar and the hydrolysis of starch.",
+          "show": "Slow: *rusting*; moderate: *sugar inversion*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Rate of reaction (R → P)",
+      "data": {
+        "formula": "rₐᵥ = −Δ[R]/Δt = Δ[P]/Δt",
+        "size": 104,
+        "terms": [
+          [
+            "[ ]",
+            "molar concentration"
+          ],
+          [
+            "− sign",
+            "[R] decreases; keeps rate positive"
+          ],
+          [
+            "Units",
+            "mol L⁻¹ s⁻¹ (gases: atm s⁻¹)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Just as a car's speed is distance per time, the rate of a reaction is the change in the concentration of a reactant or product per unit time.",
+          "show": "Rate = *change in concentration / time*",
+          "tone": "key"
+        },
+        {
+          "say": "For the reaction R to P, the average rate equals minus delta R by delta t, or plus delta P by delta t. The concentration of the reactant decreases, so delta R is negative, and a minus sign is used to keep the rate positive.",
+          "show": "*rav = −Δ[R]/Δt = Δ[P]/Δt*"
+        },
+        {
+          "say": "Square brackets mean molar concentration. The unit of rate is moles per litre per second. For gases, using partial pressure, the unit is atmospheres per second.",
+          "show": "Units: *mol L⁻¹ s⁻¹*, gases: atm s⁻¹"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Butyl chloride hydrolysis: average rate",
+      "data": {
+        "headers": [
+          "t₁ → t₂ (s)",
+          "[C₄H₉Cl] (mol L⁻¹)",
+          "rₐᵥ × 10⁴ (mol L⁻¹ s⁻¹)"
+        ],
+        "rows": [
+          [
+            "0 → 50",
+            "0.100 → 0.0905",
+            "1.90"
+          ],
+          [
+            "50 → 100",
+            "0.0905 → 0.0820",
+            "1.70"
+          ],
+          [
+            "100 → 150",
+            "0.0820 → 0.0741",
+            "1.58"
+          ],
+          [
+            "150 → 200",
+            "0.0741 → 0.0671",
+            "1.40"
+          ],
+          [
+            "200 → 300",
+            "0.0671 → 0.0549",
+            "1.22"
+          ],
+          [
+            "300 → 400",
+            "0.0549 → 0.0439",
+            "1.10"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "Average rate falls with time",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "An example: the hydrolysis of butyl chloride by water, giving butanol and hydrochloric acid. From zero to fifty seconds, the concentration went from zero point one zero zero to zero point zero nine zero five. So the average rate is one point nine zero times ten to the power minus four moles per litre per second.",
+          "show": "0–50 s: rav = *1.90 × 10⁻⁴* mol L⁻¹ s⁻¹"
+        },
+        {
+          "say": "Calculating the same way for the other intervals, the average rate keeps decreasing, because the concentration of the reactant keeps falling.",
+          "show": "Rate *falls* as [R] falls"
+        },
+        {
+          "say": "But the average rate gives one value for the whole interval. It doesn't tell us the rate at any one moment.",
+          "show": "Average rate ≠ rate at an *instant*"
+        }
+      ]
+    },
+    {
+      "type": "conctime",
+      "data": {
+        "reveal": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Plot the concentration against time. The curve for reactant R goes down, and the curve for product P goes up.",
+          "show": "[R] ↓, [P] ↑"
+        },
+        {
+          "say": "The slope of the line joining two points gives the average rate over that interval: minus delta R by delta t.",
+          "show": "Two points → *average rate*"
+        },
+        {
+          "say": "Now keep making the interval smaller, with delta t approaching zero. Then we get the instantaneous rate: minus d R by d t, or d P by d t. On the graph, it is the slope of the tangent drawn at that moment.",
+          "show": "*rinst = −d[R]/dt = d[P]/dt*",
+          "tone": "key"
+        },
+        {
+          "say": "For butyl chloride, the tangent at six hundred seconds gives an instantaneous rate of five point one two times ten to the power minus five moles per litre per second.",
+          "show": "At 600 s: rinst = *5.12 × 10⁻⁵* mol L⁻¹ s⁻¹"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Jab coefficients 1 na hon",
+      "data": {
+        "formula": "2HI → H₂ + I₂",
+        "terms": [
+          [
+            "Rate",
+            "−½ Δ[HI]/Δt = Δ[H₂]/Δt = Δ[I₂]/Δt"
+          ],
+          [
+            "Rule",
+            "divide each rate by its coefficient"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In the formation of mercuric chloride from mercury and chlorine, all the coefficients are one. So the rate of decrease of any reactant equals the rate of formation of the product.",
+          "show": "Equal coefficients → *same rate*"
+        },
+        {
+          "say": "But in the decomposition of hydrogen iodide, two moles of hydrogen iodide give one mole each of hydrogen and iodine. Hydrogen iodide decreases twice as fast.",
+          "show": "*2HI → H₂ + I₂*"
+        },
+        {
+          "say": "So the rate of each species is divided by its stoichiometric coefficient. Rate equals minus half delta hydrogen iodide by delta t, equals delta hydrogen by delta t, equals delta iodine by delta t.",
+          "show": "Rate = *−½ Δ[HI]/Δt* = Δ[H₂]/Δt",
+          "tone": "key"
+        },
+        {
+          "say": "For a gaseous reaction at constant temperature, the rate can also be written in terms of the change in partial pressure.",
+          "show": "Gases: rate via *partial pressure*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Solved example: N₂O₅ decomposition",
+      "data": {
+        "bullets": [
+          "2N₂O₅ → 4NO₂ + O₂ (in CCl₄, 318 K)",
+          "[N₂O₅]: 2.33 → 2.08 mol L⁻¹ in 184 min",
+          "Rate = −½ Δ[N₂O₅]/Δt = 6.79 × 10⁻⁴ mol L⁻¹ min⁻¹",
+          "= 4.07 × 10⁻² mol L⁻¹ h⁻¹ = 1.13 × 10⁻⁵ mol L⁻¹ s⁻¹",
+          "Δ[NO₂]/Δt = 4 × rate = 2.72 × 10⁻³ mol L⁻¹ min⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "A solved example. In carbon tetrachloride at three eighteen kelvin, dinitrogen pentoxide decomposes into nitrogen dioxide and oxygen. Its concentration fell from two point three three to two point zero eight moles per litre in one hundred and eighty four minutes.",
+          "show": "2.33 → *2.08* mol L⁻¹ in 184 min"
+        },
+        {
+          "say": "Rate equals minus half, delta concentration by delta t. The change is minus zero point two five. Divide it by one eighty four, and multiply by half. The rate is six point seven nine times ten to the power minus four moles per litre per minute.",
+          "show": "Rate = *6.79 × 10⁻⁴* mol L⁻¹ min⁻¹"
+        },
+        {
+          "say": "Multiplying by sixty gives four point zero seven times ten to the power minus two per hour, and dividing by sixty gives one point one three times ten to the power minus five per second.",
+          "show": "= 4.07 × 10⁻² /h = *1.13 × 10⁻⁵* /s",
+          "tone": "quick"
+        },
+        {
+          "say": "The coefficient of nitrogen dioxide is four, so its rate of formation is four times that: two point seven two times ten to the power minus three moles per litre per minute.",
+          "show": "Δ[NO₂]/Δt = *2.72 × 10⁻³* mol L⁻¹ min⁻¹"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Rate kis par depend karta hai?",
+      "data": {
+        "bullets": [
+          "Concentration of reactants (pressure for gases)",
+          "Temperature",
+          "Catalyst"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "The rate of a reaction depends on the experimental conditions: the concentration of the reactants, the pressure for gases, the temperature, and a catalyst.",
+          "show": "Concentration, *temperature*, catalyst",
+          "tone": "key"
+        },
+        {
+          "say": "In the butyl chloride data, we saw that the rate falls as the concentration falls. And generally, increasing the concentration of a reactant increases the rate. Today we'll study the effect of concentration; temperature and catalysts come in the next videos.",
+          "show": "[R] ↑ → *rate ↑*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Rate law (aA + bB → cC + dD)",
+      "data": {
+        "formula": "Rate = k [A]ˣ [B]ʸ",
+        "terms": [
+          [
+            "k",
+            "rate constant"
+          ],
+          [
+            "−d[R]/dt = k[A]ˣ[B]ʸ",
+            "differential rate equation"
+          ],
+          [
+            "x, y",
+            "may or may not equal a, b"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "For a general reaction, a A plus b B gives c C plus d D, the rate is proportional to the concentration of A raised to the power x, and the concentration of B raised to the power y.",
+          "show": "Rate ∝ *[A]ˣ [B]ʸ*"
+        },
+        {
+          "say": "The proportionality constant k is called the rate constant. This expression linking the rate to concentration is called the rate law, or rate expression. The form with minus d R by d t is the differential rate equation.",
+          "show": "*k = rate constant*; this is the *rate law*",
+          "tone": "key"
+        },
+        {
+          "say": "Notice: the powers x and y may or may not be equal to the coefficients a and b in the balanced equation.",
+          "show": "x, y *may not* equal a, b",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "2NO + O₂ → 2NO₂: initial rates",
+      "data": {
+        "headers": [
+          "Exp.",
+          "[NO]₀ (mol L⁻¹)",
+          "[O₂]₀ (mol L⁻¹)",
+          "Rate (mol L⁻¹ s⁻¹)"
+        ],
+        "rows": [
+          [
+            "1",
+            "0.30",
+            "0.30",
+            "0.096"
+          ],
+          [
+            "2",
+            "0.60",
+            "0.30",
+            "0.384"
+          ],
+          [
+            "3",
+            "0.30",
+            "0.60",
+            "0.192"
+          ],
+          [
+            "4",
+            "0.60",
+            "0.60",
+            "0.768"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          2
+        ],
+        "footer": "Rate = k [NO]² [O₂]",
+        "footerLine": 3
+      },
+      "lines": [
+        {
+          "say": "The initial rate of formation of nitrogen dioxide from nitric oxide and oxygen was measured at different initial concentrations.",
+          "show": "Change *one* concentration at a time"
+        },
+        {
+          "say": "Keeping oxygen the same and doubling nitric oxide, the rate goes from zero point zero nine six to zero point three eight four, that is, four times. So the rate depends on the square of the nitric oxide concentration.",
+          "show": "[NO] ×2 → rate *×4* → [NO]²"
+        },
+        {
+          "say": "Keeping nitric oxide the same and doubling oxygen, the rate doubles. So oxygen has the first power.",
+          "show": "[O₂] ×2 → rate *×2* → [O₂]¹"
+        },
+        {
+          "say": "So the rate law is: rate equals k, times the square of nitric oxide, times oxygen. Here the powers turned out equal to the coefficients.",
+          "show": "*Rate = k [NO]² [O₂]*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Powers ≠ coefficients",
+      "data": {
+        "headers": [
+          "Reaction",
+          "Experimental rate law"
+        ],
+        "rows": [
+          [
+            "CHCl₃ + Cl₂ → CCl₄ + HCl",
+            "k [CHCl₃] [Cl₂]^½"
+          ],
+          [
+            "CH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH",
+            "k [CH₃COOC₂H₅]¹ [H₂O]⁰"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "Rate law is found by experiment, not from the equation",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "In the reaction of chloroform and chlorine, the rate law is k, times chloroform, times chlorine to the power half.",
+          "show": "Cl₂ power = *½*"
+        },
+        {
+          "say": "In the hydrolysis of ethyl acetate, ethyl acetate has the power one, and water the power zero.",
+          "show": "H₂O power = *0*"
+        },
+        {
+          "say": "So the rate law cannot be predicted from the balanced equation. It has to be determined by experiment.",
+          "show": "Rate law: *experimental*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Order of a reaction",
+      "data": {
+        "bullets": [
+          "Order = x + y (sum of powers in rate law)",
+          "x, y = order w.r.t. A and B",
+          "Can be 0, 1, 2, 3 or a fraction",
+          "Zero order: rate independent of concentration",
+          "k[A]^½[B]^3/2 → 2;  k[A]^3/2[B]⁻¹ → ½"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "The sum of the powers of the concentration terms in the rate law is called the order of the reaction. If rate equals k, A to the power x, B to the power y, the overall order is x plus y, and x and y are the orders with respect to A and B.",
+          "show": "*Order = x + y*",
+          "tone": "key"
+        },
+        {
+          "say": "The order can be zero, one, two, three, or even a fraction. Zero order means the rate does not depend on the concentration of the reactants at all.",
+          "show": "0, 1, 2, 3 or *fraction*"
+        },
+        {
+          "say": "Practice: if rate equals k, A to the power half, B to the power three by two, the order is half plus three by two, which equals two, so second order. And with A to the power three by two and B to the power minus one, the order is half.",
+          "show": "½ + 3/2 = *2*;  3/2 − 1 = *½*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Units of rate constant k",
+      "data": {
+        "headers": [
+          "Order",
+          "Units of k"
+        ],
+        "rows": [
+          [
+            "Zero",
+            "mol L⁻¹ s⁻¹"
+          ],
+          [
+            "First",
+            "s⁻¹"
+          ],
+          [
+            "Second",
+            "L mol⁻¹ s⁻¹"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ],
+        "footer": "General: (mol L⁻¹)¹⁻ⁿ s⁻¹",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "k equals the rate divided by the concentration to the power n, where n is the order. With concentration in moles per litre and time in seconds, the unit is moles per litre per second for zero order, per second for first order, and litres per mole per second for second order.",
+          "show": "k = rate / [conc]ⁿ"
+        },
+        {
+          "say": "The general unit is: moles per litre to the power one minus n, per second.",
+          "show": "*(mol L⁻¹)¹⁻ⁿ s⁻¹*",
+          "tone": "key"
+        },
+        {
+          "say": "So if k equals two point three times ten to the power minus five litres per mole per second, it is second order. And if k equals three times ten to the power minus four per second, it is first order.",
+          "show": "L mol⁻¹ s⁻¹ → *2nd*;  s⁻¹ → *1st*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Elementary vs complex reactions",
+      "data": {
+        "bullets": [
+          "Elementary: takes place in one step",
+          "Complex: a sequence of elementary steps (mechanism)",
+          "Consecutive: ethane → alcohol → aldehyde → acid → CO₂ + H₂O",
+          "Side reactions: nitration of phenol → o- and p-nitrophenol"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "A balanced equation doesn't tell us how the reaction actually happens, because most reactions are not completed in one step. A reaction that happens in a single step is called an elementary reaction.",
+          "show": "One step → *elementary*",
+          "tone": "key"
+        },
+        {
+          "say": "When the products are formed through a sequence of elementary steps, called the mechanism, it is a complex reaction.",
+          "show": "Many steps (mechanism) → *complex*"
+        },
+        {
+          "say": "For example, the oxidation of ethane goes through an alcohol, an aldehyde and an acid, to carbon dioxide and water. Or the nitration of phenol, which gives both ortho and para nitrophenol.",
+          "show": "Consecutive & *side reactions*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Molecularity",
+      "data": {
+        "bullets": [
+          "Number of species colliding together in an elementary step",
+          "Unimolecular: NH₄NO₂ → N₂ + 2H₂O",
+          "Bimolecular: 2HI → H₂ + I₂",
+          "Termolecular: 2NO + O₂ → 2NO₂",
+          "More than 3 together: very rare"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Molecularity: the number of reacting species, that is atoms, ions or molecules, that collide together and react in an elementary reaction.",
+          "show": "Species colliding *together*",
+          "tone": "key"
+        },
+        {
+          "say": "The decomposition of ammonium nitrite is unimolecular. The dissociation of hydrogen iodide is bimolecular, and the reaction of nitric oxide with oxygen is termolecular.",
+          "show": "*1, 2, 3*: uni, bi, ter"
+        },
+        {
+          "say": "The chance of more than three molecules colliding at once is very small. So even reactions with a molecularity of three are very rare and slow.",
+          "show": "> 3 together: *very rare*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Rate determining step",
+      "data": {
+        "bullets": [
+          "KClO₃ + 6FeSO₄ + 3H₂SO₄ → KCl + 3Fe₂(SO₄)₃ + 3H₂O",
+          "Looks 10th order, actually 2nd order → many steps",
+          "Slowest step controls the rate (like a relay race)"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Look at this reaction of potassium chlorate, ferrous sulphate and sulphuric acid.",
+          "show": "Ten molecules on the left!"
+        },
+        {
+          "say": "From the equation it seems it should be tenth order, but it is actually a second order reaction. That means it happens in several steps.",
+          "show": "Looks 10th order → *actually 2nd*"
+        },
+        {
+          "say": "In a relay race, the team's win depends on its slowest runner. In the same way, the overall rate is controlled by the slowest step, called the rate determining step.",
+          "show": "Slowest step = *rate determining step*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: H₂O₂ with iodide",
+      "data": {
+        "bullets": [
+          "2H₂O₂ → 2H₂O + O₂ (I⁻, alkaline medium)",
+          "Rate = k [H₂O₂] [I⁻]",
+          "Step 1 (slow): H₂O₂ + I⁻ → H₂O + IO⁻",
+          "Step 2: H₂O₂ + IO⁻ → H₂O + I⁻ + O₂",
+          "IO⁻ = intermediate"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "The decomposition of hydrogen peroxide is catalysed by the iodide ion in an alkaline medium. The rate law: rate equals k, times hydrogen peroxide, times iodide. So it is first order with respect to both.",
+          "show": "*Rate = k[H₂O₂][I⁻]*"
+        },
+        {
+          "say": "The evidence shows it happens in two steps. In the first step, hydrogen peroxide and iodide give water and the hypoiodite ion. In the second step, the hypoiodite reacts with another hydrogen peroxide to give water, iodide and oxygen.",
+          "show": "Two *bimolecular* steps"
+        },
+        {
+          "say": "The hypoiodite ion is an intermediate: it forms in between, but doesn't appear in the overall equation. The first step is slow, so it is the rate determining step.",
+          "show": "Slow step 1 → *rate determining*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Order vs Molecularity",
+      "data": {
+        "headers": [
+          "Order",
+          "Molecularity"
+        ],
+        "rows": [
+          [
+            "Experimental quantity",
+            "Number of species colliding in an elementary step"
+          ],
+          [
+            "Can be zero or a fraction",
+            "Only 1, 2 or 3 (never zero or fraction)"
+          ],
+          [
+            "For elementary and complex reactions",
+            "Only for elementary reactions"
+          ],
+          [
+            "Complex: given by the slowest step",
+            "Of slowest step = overall order"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Order is a quantity found by experiment. Molecularity is the number of species colliding in an elementary step.",
+          "show": "Order: *experimental*"
+        },
+        {
+          "say": "Order can be zero or a fraction, but molecularity is never zero or a fraction.",
+          "show": "Molecularity: *never 0 or fraction*",
+          "tone": "emph"
+        },
+        {
+          "say": "Order applies to both elementary and complex reactions, but molecularity only to elementary reactions. For a complex reaction, molecularity has no meaning.",
+          "show": "Molecularity: *only elementary*"
+        },
+        {
+          "say": "The order of a complex reaction is decided by the slowest step, and the molecularity of the slowest step equals the overall order.",
+          "show": "Slowest step decides the *order*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick check",
+      "data": {
+        "bullets": [
+          "Rate = k[A]^½[B]² → order = ½ + 2 = 2.5",
+          "X → Y is second order; [X] × 3 → rate × 3² = 9 times"
+        ],
+        "bulletLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick check. Rate equals k, A to the power half, B squared. The order? Half plus two, which equals two point five.",
+          "show": "Order = *2.5*",
+          "tone": "quick"
+        },
+        {
+          "say": "The conversion of X into Y follows second order kinetics. If the concentration of X is tripled, the rate becomes three squared, that is, nine times.",
+          "show": "3² = *9 times*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick revision",
+      "data": {
+        "bullets": [
+          "Rate = −Δ[R]/Δt; instantaneous = slope of tangent",
+          "Divide by stoichiometric coefficients",
+          "Rate law Rate = k[A]ˣ[B]ʸ is experimental",
+          "Order = x + y; can be 0 or fraction",
+          "Molecularity: 1, 2, 3; elementary only",
+          "Slowest step = rate determining step"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Revision: rate is the change in concentration per time; the instantaneous rate is the slope of the tangent. The rate law comes from experiment, the order is the sum of the powers, molecularity is only for elementary reactions, and the slowest step decides the rate.",
+          "show": "Rate → law → order → *molecularity*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Next: Integrated rate equations & half-life",
+      "lines": [
+        {
+          "say": "In the next video: the integrated rate equations of zero and first order, and half-life. Which topic do you want after that? Tell us in the comments. Visit CollegeLancer dot com, and do subscribe to the channel!",
+          "show": "Next: *integrated rate laws & half-life*"
+        }
+      ]
+    }
+  ],
+  "dub_of": "C12-03-01",
+  "language": "EN"
+}

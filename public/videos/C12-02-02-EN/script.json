@@ -1,0 +1,512 @@
+{
+  "id": "C12-02-02-EN",
+  "format": "long",
+  "title": "Nernst Equation, Gibbs Energy & Equilibrium Constant",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 2 Electrochemistry (Reprint 2026-27): section 2.3 Nernst Equation (eq. 2.8-2.13, R = 8.314 J K⁻¹ mol⁻¹, F = 96487 C mol⁻¹; Daniell cell eq. 2.11, 2.12; Ni|Ag cell); section 2.3.1 Equilibrium Constant from Nernst Equation (Daniell cell Kc = 2 × 10^37, eq. 2.14); Example 2.1 (Mg|Ag cell, 2.96 V); Example 2.2 (Cu + 2Ag+, Kc = 3.92 × 10^15); section 2.3.2 Electrochemical Cell and Gibbs Energy (eq. 2.15, 2.16, ΔrG° = −RT ln K); Example 2.3 (ΔrG° = −212.27 kJ mol⁻¹; NCERT prints the joule value as −21227 J mol⁻¹, a typo for −212271 J mol⁻¹). Intext Question 2.4 solved by CollegeLancer with the Nernst equation (NCERT gives no answer)."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Concentration badle, voltage badle!",
+      "data": {
+        "emoji": "🔋"
+      },
+      "lines": [
+        {
+          "say": "Why doesn't a cell's voltage always stay at the E naught from the table? As soon as the concentration changes, the voltage changes too!",
+          "show": "Concentration badle → *voltage badle*!",
+          "tone": "question"
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. In this second video on Electrochemistry, we will study the Nernst equation.",
+          "show": "Today: *Nernst equation*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Aaj kya padhenge?",
+      "data": {
+        "bullets": [
+          "2.3 Nernst equation: electrode & cell",
+          "Example 2.1: emf at given concentrations",
+          "2.3.1 Equilibrium constant from E°cell",
+          "2.3.2 Gibbs energy: ΔrG = −nFE(cell)",
+          "Intext 2.4: hydrogen electrode at pH 10"
+        ]
+      },
+      "lines": [
+        {
+          "say": "The Nernst equation, a numerical on it, the equilibrium constant, Gibbs energy, and a practice question.",
+          "show": "Nernst → K → *ΔG*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Nernst equation (electrode)",
+      "data": {
+        "formula": "E = E° − (RT/nF) ln (1/[Mⁿ⁺])",
+        "size": 76,
+        "terms": [
+          [
+            "R",
+            "8.314 J K⁻¹ mol⁻¹"
+          ],
+          [
+            "F",
+            "Faraday constant, 96487 C mol⁻¹"
+          ],
+          [
+            "T",
+            "temperature in kelvin"
+          ],
+          [
+            "[Mⁿ⁺]",
+            "concentration of the metal ion"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "So far, we assumed that all species have unit concentration. But that is not always true. Nernst showed that for the electrode reaction, M n plus plus n electrons gives M,",
+          "show": "Concentration *≠ 1 M* always"
+        },
+        {
+          "say": "the electrode potential equals E naught minus, R T by n F, times the natural log of, one by the concentration of M n plus. The concentration of solid M is taken as unity.",
+          "show": "*E = E° − (RT/nF) ln (1/[Mⁿ⁺])*",
+          "tone": "key"
+        },
+        {
+          "say": "Here R is the gas constant, eight point three one four joules per kelvin per mole, F is the Faraday constant, ninety six thousand four hundred and eighty seven coulombs per mole, and T is the temperature in kelvin.",
+          "show": "R = 8.314, *F = 96487 C mol⁻¹*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Nernst equation for the Daniell cell",
+      "data": {
+        "bullets": [
+          "E(cell) = E°cell − (RT/2F) ln ([Zn²⁺]/[Cu²⁺])",
+          "E(cell) ↑ when [Cu²⁺] ↑, and when [Zn²⁺] ↓",
+          "At 298 K: E(cell) = E°cell − (0.059/2) log ([Zn²⁺]/[Cu²⁺])"
+        ]
+      },
+      "lines": [
+        {
+          "say": "For the Daniell cell, subtracting the potentials of the cathode and the anode: E cell equals E naught cell minus, R T by two F, times ln of, zinc ion concentration by copper ion concentration.",
+          "show": "*E(cell) = E° − (RT/2F) ln [Zn²⁺]/[Cu²⁺]*",
+          "tone": "key"
+        },
+        {
+          "say": "So E cell increases when the copper ion concentration increases, and also when the zinc ion concentration decreases.",
+          "show": "[Cu²⁺] ↑ or [Zn²⁺] ↓ → *E(cell) ↑*",
+          "tone": "emph"
+        },
+        {
+          "say": "Converting the natural log to base ten, and putting in the values of R, F and T at two ninety eight kelvin, R T by F times two point three zero three becomes zero point zero five nine.",
+          "show": "At 298 K: *0.059/n × log*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "General Nernst equation",
+      "data": {
+        "formula": "E(cell) = E°cell − (RT/nF) ln Q",
+        "size": 80,
+        "terms": [
+          [
+            "Reaction",
+            "aA + bB + ne⁻ → cC + dD"
+          ],
+          [
+            "Q",
+            "[C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ"
+          ],
+          [
+            "n",
+            "same number of electrons for both electrodes"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "For a general reaction, a A plus b B plus n electrons gives c C plus d D: E cell equals E naught cell minus, R T by n F, times ln Q.",
+          "show": "*E(cell) = E° − (RT/nF) ln Q*",
+          "tone": "key"
+        },
+        {
+          "say": "In Q, the concentrations of the products, raised to the power of their coefficients, are divided by those of the reactants.",
+          "show": "Q = *products / reactants*"
+        },
+        {
+          "say": "Remember, the number of electrons n must be the same for both electrodes. For example, in a cell of nickel and silver, nickel plus two silver ions gives nickel ion plus two silver, and here n equals two.",
+          "show": "Ni + 2Ag⁺ → Ni²⁺ + 2Ag: *n = 2*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.1",
+      "data": {
+        "bullets": [
+          "Mg + 2Ag⁺(0.0001 M) → Mg²⁺(0.130 M) + 2Ag;  E° = 3.17 V",
+          "Cell: Mg | Mg²⁺(0.130 M) || Ag⁺(0.0001 M) | Ag",
+          "E = 3.17 − (0.059/2) log [0.130/(0.0001)²]",
+          "E = 3.17 − 0.21 = 2.96 V"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: magnesium plus two silver ions at zero point zero zero zero one molar gives magnesium ions at zero point one three zero molar, plus silver. E naught cell is three point one seven volts. Write the cell, and find E cell.",
+          "show": "E°cell = *3.17 V*"
+        },
+        {
+          "say": "Magnesium is oxidised, so the anode is on the left: magnesium, magnesium ion, double line, silver ion, silver.",
+          "show": "Mg | Mg²⁺ || Ag⁺ | Ag"
+        },
+        {
+          "say": "n equals two. E equals three point one seven minus, zero point zero five nine by two, times log of, zero point one three zero divided by the square of zero point zero zero zero one.",
+          "show": "Silver ion term is *squared*",
+          "tone": "emph"
+        },
+        {
+          "say": "The log term takes away about zero point two one volts, so E cell equals two point nine six volts.",
+          "show": "E(cell) = *2.96 V*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "daniell",
+      "data": {
+        "mode": "cell",
+        "labelsLine": 0,
+        "flowLine": 0,
+        "ionsLine": 0,
+        "decay": true,
+        "decayFrames": 600
+      },
+      "lines": [
+        {
+          "say": "Now, close the circuit of the Daniell cell. The reaction runs, the concentration of zinc ions increases, and that of copper ions decreases.",
+          "show": "[Zn²⁺] ↑, [Cu²⁺] ↓"
+        },
+        {
+          "say": "At the same time, the voltmeter reading keeps going down.",
+          "show": "Voltmeter reading *keeps falling*"
+        },
+        {
+          "say": "After some time, the concentrations stop changing, and the voltmeter shows zero. That means equilibrium has been reached.",
+          "show": "E(cell) = 0 → *equilibrium*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "2.3.1 Equilibrium constant (Daniell cell)",
+      "data": {
+        "bullets": [
+          "At equilibrium: E(cell) = 0",
+          "E°cell = (2.303RT/2F) log ([Zn²⁺]/[Cu²⁺]) and this ratio = Kc",
+          "At 298 K: (0.059/2) log Kc = 1.1 V",
+          "log Kc = (1.1 × 2)/0.059 = 37.288  →  Kc = 2 × 10³⁷"
+        ]
+      },
+      "lines": [
+        {
+          "say": "At equilibrium, E cell is zero, so from the Nernst equation, E naught cell equals two point three zero three R T by two F, times log of, zinc ion by copper ion.",
+          "show": "0 = E° − … → *E° = (2.303RT/2F) log …*"
+        },
+        {
+          "say": "At equilibrium, this ratio is the equilibrium constant of the reaction, K c.",
+          "show": "[Zn²⁺]/[Cu²⁺] = *Kc*",
+          "tone": "key"
+        },
+        {
+          "say": "At two ninety eight kelvin, zero point zero five nine by two, times log K c, equals one point one volts.",
+          "show": "(0.059/2) log Kc = 1.1 V"
+        },
+        {
+          "say": "Log K c equals thirty seven point two eight eight, so K c is about two times ten to the power thirty seven. Such a large K means the reaction goes almost to completion.",
+          "show": "Kc = *2 × 10³⁷*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "E°cell and Kc",
+      "data": {
+        "formula": "E°cell = (2.303RT/nF) log Kc",
+        "size": 84,
+        "terms": [
+          [
+            "At 298 K",
+            "E°cell = (0.059/n) log Kc"
+          ],
+          [
+            "Use",
+            "K of reactions hard to measure otherwise"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In general, E naught cell equals two point three zero three R T by n F, times log K c.",
+          "show": "*E°cell = (2.303RT/nF) log Kc*",
+          "tone": "key"
+        },
+        {
+          "say": "This also gives the equilibrium constant of reactions that are hard to measure in other ways.",
+          "show": "Hard-to-measure K from *E°*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.2",
+      "data": {
+        "bullets": [
+          "Cu(s) + 2Ag⁺(aq) → Cu²⁺(aq) + 2Ag(s);  E°cell = 0.46 V",
+          "(0.059/2) log Kc = 0.46",
+          "log Kc = (0.46 × 2)/0.059 = 15.6",
+          "Kc = 3.92 × 10¹⁵"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: copper plus two silver ions gives copper ion plus two silver. E naught cell is zero point four six volts. Find K c.",
+          "show": "E°cell = *0.46 V*, n = 2"
+        },
+        {
+          "say": "Zero point zero five nine by two, times log K c, equals zero point four six. So log K c equals fifteen point six,",
+          "show": "log Kc = *15.6*"
+        },
+        {
+          "say": "and K c equals three point nine two times ten to the power fifteen.",
+          "show": "Kc = *3.92 × 10¹⁵*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "2.3.2 Cell and Gibbs energy",
+      "data": {
+        "bullets": [
+          "Electrical work = potential × charge",
+          "Maximum work: charge passed reversibly",
+          "Reversible work = decrease in Gibbs energy",
+          "ΔrG = −nFE(cell)",
+          "E(cell): intensive;  ΔrG: extensive (depends on n)"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Electrical work equals the potential times the total charge.",
+          "show": "Work = *potential × charge*"
+        },
+        {
+          "say": "The maximum work from a galvanic cell is obtained when the charge passes reversibly. And this reversible work equals the decrease in Gibbs energy.",
+          "show": "Reversible work = *−ΔG*"
+        },
+        {
+          "say": "If the e m f of the cell is E, and n F charge is passed, then delta r G equals minus n F E cell.",
+          "show": "*ΔrG = −nFE(cell)*",
+          "tone": "key"
+        },
+        {
+          "say": "Notice: E cell is intensive, but delta r G is extensive, that is, it depends on n. For the Daniell reaction it is minus two F E, but if we write the whole reaction doubled, it becomes minus four F E.",
+          "show": "Double the reaction → *−4FE*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Standard Gibbs energy",
+      "data": {
+        "formula": "ΔrG° = −nF E°cell",
+        "terms": [
+          [
+            "When",
+            "all concentrations are unity"
+          ],
+          [
+            "Then",
+            "ΔrG° = −RT ln K"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "When all the species are at unit concentration, delta r G naught equals minus n F E naught cell.",
+          "show": "*ΔrG° = −nF E°cell*",
+          "tone": "key"
+        },
+        {
+          "say": "So by measuring E naught cell, we get the standard Gibbs energy, and from it the equilibrium constant too: delta r G naught equals minus R T ln K.",
+          "show": "ΔrG° = *−RT ln K*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.3",
+      "data": {
+        "bullets": [
+          "Daniell cell: E°cell = 1.1 V,  n = 2",
+          "ΔrG° = −nF E°cell",
+          "= −2 × 96487 C mol⁻¹ × 1.1 V",
+          "= −212.27 kJ mol⁻¹"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: the E naught of the Daniell cell is one point one volts. Find the standard Gibbs energy.",
+          "show": "E°cell = 1.1 V, *n = 2*"
+        },
+        {
+          "say": "Delta r G naught equals minus two times ninety six thousand four hundred and eighty seven times one point one,",
+          "show": "−2 × 96487 × 1.1"
+        },
+        {
+          "say": "that is, about minus two hundred and twelve point two seven kilojoules per mole. A negative value means the reaction is spontaneous.",
+          "show": "ΔrG° = *−212.27 kJ mol⁻¹*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Three key relations",
+      "data": {
+        "headers": [
+          "Relation",
+          "Use"
+        ],
+        "rows": [
+          [
+            "E = E° − (0.059/n) log Q",
+            "emf at any concentration"
+          ],
+          [
+            "E° = (0.059/n) log Kc",
+            "equilibrium constant"
+          ],
+          [
+            "ΔrG° = −nF E°",
+            "Gibbs energy"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "All three relations together: the Nernst equation, the equilibrium constant, and Gibbs energy, at two ninety eight kelvin. Take a screenshot!",
+          "show": "Screenshot these *3 relations*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Intext 2.4: hydrogen electrode at pH 10",
+      "data": {
+        "bullets": [
+          "H⁺ + e⁻ → ½ H₂;  n = 1,  E° = 0",
+          "pH 10 → [H⁺] = 10⁻¹⁰ M",
+          "E = 0 − 0.059 log (1/[H⁺]) = −0.059 × 10",
+          "E = −0.59 V"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Practice question: find the potential of a hydrogen electrode in contact with a solution of p H ten. Here is our worked solution.",
+          "show": "Hydrogen electrode, *pH 10*",
+          "tone": "question"
+        },
+        {
+          "say": "The reaction is, hydrogen ion plus one electron gives half hydrogen. n equals one, and E naught is zero. p H ten means the hydrogen ion concentration is ten to the power minus ten.",
+          "show": "[H⁺] = *10⁻¹⁰ M*"
+        },
+        {
+          "say": "E equals zero minus zero point zero five nine times log of one by ten to the minus ten, that is, minus zero point zero five nine times ten,",
+          "show": "E = −0.059 × pH"
+        },
+        {
+          "say": "that is, minus zero point five nine volts.",
+          "show": "E = *−0.59 V*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick revision",
+      "data": {
+        "bullets": [
+          "E(cell) = E°cell − (0.059/n) log Q  (298 K)",
+          "Same n for both electrodes",
+          "At equilibrium E(cell) = 0 → E° = (0.059/n) log Kc",
+          "ΔrG = −nFE(cell);  ΔrG° = −RT ln K",
+          "Daniell cell: Kc = 2 × 10³⁷, ΔrG° = −212.27 kJ mol⁻¹"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick revision. The Nernst equation: E cell equals E naught minus zero point zero five nine by n, log Q.",
+          "show": "*Nernst equation*",
+          "tone": "quick"
+        },
+        {
+          "say": "n is the same for both electrodes.",
+          "show": "Same *n*",
+          "tone": "quick"
+        },
+        {
+          "say": "At equilibrium, E cell is zero, which gives K c.",
+          "show": "E = 0 → *Kc*",
+          "tone": "quick"
+        },
+        {
+          "say": "Delta r G equals minus n F E.",
+          "show": "*ΔrG = −nFE*",
+          "tone": "quick"
+        },
+        {
+          "say": "And for the Daniell cell, K c is two times ten to the power thirty seven.",
+          "show": "Kc = *2 × 10³⁷*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Next: Conductance & Kohlrausch's Law",
+      "lines": [
+        {
+          "say": "In the next video: conductance, molar conductivity, and Kohlrausch's law. Which topic do you want after that? Tell us in the comments. Visit CollegeLancer dot com, and do subscribe to the channel!",
+          "show": "Next: *Conductance & Kohlrausch's law*"
+        }
+      ]
+    }
+  ],
+  "dub_of": "C12-02-02",
+  "language": "EN"
+}

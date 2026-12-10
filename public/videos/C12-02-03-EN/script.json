@@ -1,0 +1,745 @@
+{
+  "id": "C12-02-03-EN",
+  "format": "long",
+  "title": "Conductance, Molar Conductivity & Kohlrausch's Law",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 2 Electrochemistry (Reprint 2026-27): section 2.4 Conductance of Electrolytic Solutions (R = ρ l/A eq. 2.17, G = 1/R = κA/l, units; Table 2.2 aqueous solutions at 298.15 K; conductors, insulators, semiconductors, superconductors; electronic vs electrolytic conductance and their factors); section 2.4.1 Measurement of Conductivity (AC source, conductivity cell with platinised Pt electrodes, cell constant G* = l/A = Rκ, Table 2.3 KCl, Λm = κ/c eq. 2.21, unit relations); Examples 2.4, 2.5; section 2.4.2 Variation with concentration (κ decreases on dilution, Λm = κV increases, Λ°m, Fig. 2.6, Λm = Λ°m − A c½ eq. 2.23, 1-1, 2-1, 2-2 electrolytes); Kohlrausch law (differences 23.4 and 1.8 S cm² mol⁻¹, eq. 2.24, 2.25, Table 2.4); weak electrolytes (α = Λm/Λ°m eq. 2.26, Ka eq. 2.27); Examples 2.7, 2.8, 2.9 (NCERT prints the unit of Λm in Example 2.9 as S cm³ mol⁻¹, a typo for S cm² mol⁻¹)."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Paani mein namak, bijli chalu!",
+      "data": {
+        "emoji": "⚡"
+      },
+      "lines": [
+        {
+          "say": "Pure water conducts very little electricity. But dissolve an electrolyte in it, and the conductivity goes up. Why, and by how much?",
+          "show": "Electrolyte ghola → *conductivity ↑*",
+          "tone": "question"
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. Today we'll study conductance, molar conductivity, and Kohlrausch's law.",
+          "show": "Today: *Conductance & Kohlrausch*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Aaj kya padhenge?",
+      "data": {
+        "bullets": [
+          "Resistance, resistivity, conductance, conductivity",
+          "2.4.1 Measuring conductivity: cell constant",
+          "Molar conductivity Λm = κ/c",
+          "2.4.2 Variation with concentration",
+          "Kohlrausch's law and its applications"
+        ]
+      },
+      "lines": [
+        {
+          "say": "First some terms, then how conductivity is measured, molar conductivity, the effect of dilution, and Kohlrausch's law, with solved examples.",
+          "show": "Terms → measurement → *Kohlrausch*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Resistance & resistivity",
+      "data": {
+        "bullets": [
+          "R ∝ l/A  →  R = ρ l/A",
+          "R in ohm (Ω); measured with a Wheatstone bridge",
+          "ρ = resistivity (specific resistance), unit Ω m",
+          "1 Ω m = 100 Ω cm"
+        ]
+      },
+      "lines": [
+        {
+          "say": "The electrical resistance R of an object is directly proportional to its length, and inversely proportional to its area of cross section.",
+          "show": "*R = ρ l/A*",
+          "tone": "key"
+        },
+        {
+          "say": "R is measured in ohms, with a Wheatstone bridge. The proportionality constant rho is the resistivity, or specific resistance.",
+          "show": "ρ = *resistivity*"
+        },
+        {
+          "say": "The SI unit of resistivity is the ohm metre, and one ohm metre equals one hundred ohm centimetres. Physically, resistivity is the resistance of the substance when it is one metre long with a cross section of one square metre.",
+          "show": "1 Ω m = *100 Ω cm*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Conductance & conductivity",
+      "data": {
+        "bullets": [
+          "G = 1/R  (siemens, S = Ω⁻¹ = mho)",
+          "κ = 1/ρ = conductivity (specific conductance)",
+          "G = κ A/l",
+          "κ in S m⁻¹;  1 S cm⁻¹ = 100 S m⁻¹"
+        ]
+      },
+      "lines": [
+        {
+          "say": "The inverse of resistance is conductance, G. Its SI unit is the siemens, which equals ohm inverse, or mho.",
+          "show": "*G = 1/R* (siemens)",
+          "tone": "key"
+        },
+        {
+          "say": "The inverse of resistivity is conductivity, or specific conductance, shown by kappa. So G equals kappa times A by l.",
+          "show": "*κ = 1/ρ*,  G = κA/l",
+          "tone": "key"
+        },
+        {
+          "say": "The SI unit of conductivity is siemens per metre, and one siemens per centimetre equals one hundred siemens per metre. IUPAC recommends the term conductivity instead of specific conductance.",
+          "show": "1 S cm⁻¹ = *100 S m⁻¹*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Conductivity at 298.15 K (NCERT Table 2.2, solutions)",
+      "data": {
+        "headers": [
+          "Material",
+          "κ / S m⁻¹"
+        ],
+        "rows": [
+          [
+            "Pure water",
+            "3.5 × 10⁻⁵"
+          ],
+          [
+            "0.1 M HCl",
+            "3.91"
+          ],
+          [
+            "0.01 M KCl",
+            "0.14"
+          ],
+          [
+            "0.01 M NaCl",
+            "0.12"
+          ],
+          [
+            "0.1 M acetic acid",
+            "0.047"
+          ],
+          [
+            "0.01 M acetic acid",
+            "0.016"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here are some values. The conductivity of pure water is very low, three point five times ten to the power minus five siemens per metre, because it has very few hydrogen and hydroxyl ions.",
+          "show": "Pure water: *3.5 × 10⁻⁵ S m⁻¹*"
+        },
+        {
+          "say": "When an electrolyte is dissolved, its ions increase the conductivity. Conductivity varies enormously from one material to another.",
+          "show": "Electrolyte adds ions → *κ ↑*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Types of materials",
+      "data": {
+        "bullets": [
+          "Conductors: metals & alloys (very large κ)",
+          "Electronic non-metals: carbon black, graphite, some polymers",
+          "Insulators: glass, ceramics (very low κ)",
+          "Semiconductors: Si, doped Si, GaAs",
+          "Superconductors: zero resistivity"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Materials by conductivity: metals and alloys are conductors. Carbon black, graphite and some organic polymers are also electronically conducting.",
+          "show": "*Conductors*: metals, graphite"
+        },
+        {
+          "say": "Glass and ceramics are insulators. Silicon, doped silicon and gallium arsenide are semiconductors.",
+          "show": "*Insulators* vs *semiconductors*"
+        },
+        {
+          "say": "And superconductors have zero resistivity. Earlier they were found only in metals at very low temperatures, but now some ceramic materials and mixed oxides show superconductivity up to one hundred and fifty kelvin.",
+          "show": "Superconductors: *zero resistivity*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Electronic vs electrolytic conductance",
+      "data": {
+        "headers": [
+          "",
+          "Electronic (metallic)",
+          "Electrolytic (ionic)"
+        ],
+        "rows": [
+          [
+            "Carriers",
+            "Electrons",
+            "Ions"
+          ],
+          [
+            "Depends on",
+            "Metal nature, valence e⁻",
+            "Electrolyte, ion size, solvent, conc."
+          ],
+          [
+            "Temperature ↑",
+            "Decreases",
+            "Increases"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "In metals, conductance is due to the movement of electrons: this is called electronic conductance. It depends on the nature of the metal, its valence electrons, and the temperature.",
+          "show": "Metals: *electrons* carry current"
+        },
+        {
+          "say": "In solutions, conductance is due to ions: electrolytic or ionic conductance. It depends on the nature of the electrolyte, the size and solvation of the ions, the viscosity of the solvent, and the concentration.",
+          "show": "Solutions: *ions* carry current"
+        },
+        {
+          "say": "On raising the temperature, electronic conductance decreases, but electrolytic conductance increases.",
+          "show": "T ↑: metal *↓*, solution *↑*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "2.4.1 Measuring conductivity of a solution",
+      "data": {
+        "bullets": [
+          "Problem 1: DC changes the solution → use AC",
+          "Problem 2: can't connect a solution like a wire → conductivity cell",
+          "Cell: two Pt electrodes coated with platinum black",
+          "Cell constant G* = l/A = R κ (found with KCl solution)",
+          "Then κ = G*/R"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Measuring the resistance of a solution with a Wheatstone bridge has two problems. First, direct current changes the composition of the solution. So we use alternating current.",
+          "show": "DC changes the solution → *use AC*"
+        },
+        {
+          "say": "Second, a solution cannot be connected to the bridge like a wire. For this, a conductivity cell is used, which has two platinum electrodes coated with platinum black.",
+          "show": "*Conductivity cell*: platinised Pt"
+        },
+        {
+          "say": "The electrodes are a distance l apart, with area A. l by A is called the cell constant, G star. It is found using a potassium chloride solution of known conductivity: G star equals R times kappa.",
+          "show": "*G* = l/A = R κ*",
+          "tone": "key"
+        },
+        {
+          "say": "Once the cell constant is known, the conductivity of any solution is, kappa equals G star by R.",
+          "show": "κ = *G*/R*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Molar conductivity",
+      "data": {
+        "formula": "Λm = κ / c",
+        "terms": [
+          [
+            "SI units",
+            "κ: S m⁻¹, c: mol m⁻³ → Λm: S m² mol⁻¹"
+          ],
+          [
+            "Λm (S cm² mol⁻¹)",
+            "κ (S cm⁻¹) × 1000 / molarity"
+          ],
+          [
+            "1 S m² mol⁻¹",
+            "10⁴ S cm² mol⁻¹"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "To compare different electrolytes, a more meaningful quantity is the molar conductivity, lambda m, which is kappa divided by the concentration c.",
+          "show": "*Λm = κ/c*",
+          "tone": "key"
+        },
+        {
+          "say": "If kappa is in siemens per centimetre, lambda m equals kappa times one thousand divided by the molarity, with the unit siemens centimetre squared per mole.",
+          "show": "Λm = *κ × 1000 / M*",
+          "tone": "emph"
+        },
+        {
+          "say": "And one siemens metre squared per mole equals ten to the power four siemens centimetre squared per mole.",
+          "show": "1 S m² mol⁻¹ = *10⁴ S cm² mol⁻¹*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.4",
+      "data": {
+        "bullets": [
+          "0.1 M KCl: R = 100 Ω, κ = 1.29 S m⁻¹  →  G* = 129 m⁻¹",
+          "0.02 M KCl: R = 520 Ω  →  κ = 129/520 = 0.248 S m⁻¹",
+          "c = 0.02 mol L⁻¹ = 20 mol m⁻³",
+          "Λm = 0.248/20 = 124 × 10⁻⁴ S m² mol⁻¹ (= 124 S cm² mol⁻¹)"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: a cell filled with zero point one molar potassium chloride has a resistance of one hundred ohms, and the conductivity is one point two nine siemens per metre. So the cell constant is one point two nine times one hundred, that is, one hundred and twenty nine per metre.",
+          "show": "G* = *129 m⁻¹*"
+        },
+        {
+          "say": "In the same cell, zero point zero two molar potassium chloride has a resistance of five hundred and twenty ohms. So kappa equals one twenty nine by five twenty, that is, zero point two four eight siemens per metre.",
+          "show": "κ = *0.248 S m⁻¹*"
+        },
+        {
+          "say": "The concentration is zero point zero two mole per litre, that is, twenty moles per cubic metre.",
+          "show": "c = *20 mol m⁻³*"
+        },
+        {
+          "say": "Lambda m equals zero point two four eight by twenty, that is, one hundred and twenty four times ten to the minus four siemens metre squared per mole, or one hundred and twenty four siemens centimetre squared per mole.",
+          "show": "Λm = *124 S cm² mol⁻¹*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.5",
+      "data": {
+        "bullets": [
+          "0.05 M NaOH column: d = 1 cm, l = 50 cm, R = 5.55 × 10³ Ω",
+          "A = π r² = 3.14 × (0.5)² = 0.785 cm²",
+          "ρ = RA/l = 87.135 Ω cm;  κ = 1/ρ = 0.01148 S cm⁻¹",
+          "Λm = 0.01148 × 1000 / 0.05 = 229.6 S cm² mol⁻¹"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: a column of zero point zero five molar sodium hydroxide, one centimetre in diameter and fifty centimetres long, has a resistance of five point five five times ten to the power three ohms.",
+          "show": "NaOH: d = 1 cm, *l = 50 cm*"
+        },
+        {
+          "say": "The area, pi r squared, is three point one four times zero point five squared, which equals zero point seven eight five square centimetres.",
+          "show": "A = *0.785 cm²*"
+        },
+        {
+          "say": "The resistivity, R A by l, is eighty seven point one three five ohm centimetres, and the conductivity is its inverse, zero point zero one one four eight siemens per centimetre.",
+          "show": "ρ = 87.135 Ω cm, *κ = 0.01148 S cm⁻¹*"
+        },
+        {
+          "say": "The molar conductivity, kappa times one thousand by zero point zero five, is two hundred and twenty nine point six siemens centimetre squared per mole.",
+          "show": "Λm = *229.6 S cm² mol⁻¹*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "2.4.2 Effect of dilution",
+      "data": {
+        "bullets": [
+          "κ decreases on dilution (strong & weak)",
+          "Reason: fewer ions per unit volume",
+          "Λm = κ V  (V = volume containing 1 mol)",
+          "Λm increases on dilution: V grows more than κ falls",
+          "c → 0: limiting molar conductivity Λ°m"
+        ]
+      },
+      "lines": [
+        {
+          "say": "On dilution, conductivity always decreases, for both weak and strong electrolytes, because there are fewer current-carrying ions per unit volume.",
+          "show": "Dilution → *κ ↓* (fewer ions per volume)",
+          "tone": "key"
+        },
+        {
+          "say": "But molar conductivity, lambda m, equals kappa times V, where V is the volume of solution that contains one mole of the electrolyte.",
+          "show": "*Λm = κ V*"
+        },
+        {
+          "say": "On dilution, V increases, and this increase is larger than the fall in kappa. So the molar conductivity increases.",
+          "show": "Dilution → *Λm ↑*",
+          "tone": "emph"
+        },
+        {
+          "say": "As the concentration approaches zero, the molar conductivity is called the limiting molar conductivity, lambda naught m.",
+          "show": "c → 0: *Λ°m*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "lambda",
+      "data": {
+        "reveal": [
+          0,
+          2,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "For strong electrolytes like potassium chloride, lambda m increases slowly on dilution. If we plot lambda m against the square root of c, we get almost a straight line.",
+          "show": "Strong (KCl): *straight line*"
+        },
+        {
+          "say": "Extrapolating this line to zero concentration, the intercept gives lambda naught m.",
+          "show": "Intercept = *Λ°m*",
+          "tone": "key"
+        },
+        {
+          "say": "But for weak electrolytes like acetic acid, lambda m rises very steeply at low concentration, because the dissociation increases. So their lambda naught m cannot be found by extrapolation.",
+          "show": "Weak (acetic acid): *steep rise*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Strong electrolytes",
+      "data": {
+        "formula": "Λm = Λ°m − A c½",
+        "terms": [
+          [
+            "Λ°m",
+            "intercept (c → 0)"
+          ],
+          [
+            "−A",
+            "slope"
+          ],
+          [
+            "A",
+            "depends on type: NaCl 1-1, CaCl₂ 2-1, MgSO₄ 2-2"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "For strong electrolytes: lambda m equals lambda naught m minus A times c to the power half. The intercept is lambda naught m, and the slope is minus A.",
+          "show": "*Λm = Λ°m − A c½*",
+          "tone": "key"
+        },
+        {
+          "say": "The constant A depends on the type of electrolyte, that is, on the charges of the cation and the anion. Sodium chloride is a one-one, calcium chloride a two-one, and magnesium sulphate a two-two electrolyte. All electrolytes of one type have the same A.",
+          "show": "A depends on *electrolyte type*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Kohlrausch's observation (298 K)",
+      "data": {
+        "bullets": [
+          "Λ°(KCl) − Λ°(NaCl) = Λ°(KBr) − Λ°(NaBr) = Λ°(KI) − Λ°(NaI) ≃ 23.4",
+          "Λ°(NaBr) − Λ°(NaCl) = Λ°(KBr) − Λ°(KCl) ≃ 1.8",
+          "(values in S cm² mol⁻¹)",
+          "Each ion contributes a fixed amount"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Kohlrausch noticed: for salts of potassium and sodium with any same anion, the difference in lambda naught is almost constant, twenty three point four siemens centimetre squared per mole.",
+          "show": "K⁺ vs Na⁺: always *≈ 23.4*"
+        },
+        {
+          "say": "Similarly, the difference between bromide and chloride is about one point eight.",
+          "show": "Br⁻ vs Cl⁻: always *≈ 1.8*"
+        },
+        {
+          "say": "That means each ion makes its own fixed contribution, whichever salt it is in.",
+          "show": "Each ion: *fixed contribution*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Kohlrausch law of independent migration of ions",
+      "data": {
+        "formula": "Λ°m = ν₊ λ°₊ + ν₋ λ°₋",
+        "terms": [
+          [
+            "λ°₊, λ°₋",
+            "limiting molar conductivities of cation, anion"
+          ],
+          [
+            "ν₊, ν₋",
+            "number of cations, anions per formula unit"
+          ],
+          [
+            "Λ°m(NaCl)",
+            "λ°(Na⁺) + λ°(Cl⁻)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Kohlrausch's law of independent migration of ions: the limiting molar conductivity of an electrolyte is the sum of the individual contributions of its cation and anion.",
+          "show": "Λ°m = *sum of ion contributions*",
+          "tone": "key"
+        },
+        {
+          "say": "In general, lambda naught m equals nu plus times lambda naught plus, plus nu minus times lambda naught minus. For example, for sodium chloride, it is the sum of the lambda naught of the sodium ion and the chloride ion.",
+          "show": "*Λ°m = ν₊λ°₊ + ν₋λ°₋*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "λ° of some ions in water, 298 K (NCERT Table 2.4)",
+      "data": {
+        "headers": [
+          "Ion",
+          "λ°",
+          "Ion",
+          "λ°"
+        ],
+        "rows": [
+          [
+            "H⁺",
+            "349.6",
+            "OH⁻",
+            "199.1"
+          ],
+          [
+            "Na⁺",
+            "50.1",
+            "Cl⁻",
+            "76.3"
+          ],
+          [
+            "K⁺",
+            "73.5",
+            "Br⁻",
+            "78.1"
+          ],
+          [
+            "Ca²⁺",
+            "119.0",
+            "CH₃COO⁻",
+            "40.9"
+          ],
+          [
+            "Mg²⁺",
+            "106.0",
+            "SO₄²⁻",
+            "160.0"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "footer": "λ° in S cm² mol⁻¹",
+        "footerLine": 0
+      },
+      "lines": [
+        {
+          "say": "This table gives the lambda naught values of some ions. The hydrogen ion has the highest, three hundred and forty nine point six.",
+          "show": "H⁺: *349.6* (highest)"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.7",
+      "data": {
+        "bullets": [
+          "Λ°(CaCl₂) = λ°(Ca²⁺) + 2 λ°(Cl⁻)",
+          "= 119.0 + 2(76.3) = 271.6 S cm² mol⁻¹",
+          "Λ°(MgSO₄) = λ°(Mg²⁺) + λ°(SO₄²⁻)",
+          "= 106.0 + 160.0 = 266 S cm² mol⁻¹"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: the lambda naught of calcium chloride is that of the calcium ion plus two chloride ions. That is, one hundred and nineteen plus two times seventy six point three,",
+          "show": "CaCl₂: 119.0 + *2* × 76.3"
+        },
+        {
+          "say": "which equals two hundred and seventy one point six siemens centimetre squared per mole.",
+          "show": "Λ°(CaCl₂) = *271.6*",
+          "tone": "key"
+        },
+        {
+          "say": "Magnesium sulphate: one hundred and six plus one hundred and sixty, that is, two hundred and sixty six.",
+          "show": "Λ°(MgSO₄) = *266*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Weak electrolytes & Kohlrausch",
+      "data": {
+        "bullets": [
+          "Λ°m of weak electrolytes: not by extrapolation",
+          "Use Kohlrausch law instead",
+          "Degree of dissociation α = Λm / Λ°m",
+          "Ka = c α² / (1 − α)"
+        ]
+      },
+      "lines": [
+        {
+          "say": "The lambda naught m of weak electrolytes is found using Kohlrausch's law. At infinite dilution they dissociate completely, but then the conductivity is so low that it cannot be measured accurately.",
+          "show": "Weak: Λ°m from *Kohlrausch law*"
+        },
+        {
+          "say": "At a concentration c, the degree of dissociation, alpha, is approximately lambda m by lambda naught m.",
+          "show": "*α = Λm / Λ°m*",
+          "tone": "key"
+        },
+        {
+          "say": "And the dissociation constant of a weak electrolyte like acetic acid is, K a equals c alpha squared by one minus alpha.",
+          "show": "*Ka = cα² / (1 − α)*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.8: Λ° of acetic acid",
+      "data": {
+        "bullets": [
+          "Λ°: NaCl 126.4, HCl 425.9, NaAc 91.0 S cm² mol⁻¹",
+          "Λ°(HAc) = λ°(H⁺) + λ°(Ac⁻)",
+          "= Λ°(HCl) + Λ°(NaAc) − Λ°(NaCl)",
+          "= 425.9 + 91.0 − 126.4 = 390.5 S cm² mol⁻¹"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: the lambda naught values of sodium chloride, hydrochloric acid and sodium acetate are given: one hundred and twenty six point four, four hundred and twenty five point nine, and ninety one.",
+          "show": "NaCl *126.4*, HCl *425.9*, NaAc *91.0*"
+        },
+        {
+          "say": "The lambda naught of acetic acid is the sum for the hydrogen ion and the acetate ion. To build it, take hydrochloric acid plus sodium acetate, minus sodium chloride: sodium and chloride cancel out.",
+          "show": "HCl + NaAc − NaCl",
+          "tone": "key"
+        },
+        {
+          "say": "Four twenty five point nine plus ninety one minus one twenty six point four equals three hundred and ninety point five siemens centimetre squared per mole.",
+          "show": "Λ°(acetic acid) = *390.5*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "NCERT Example 2.9: Ka of acetic acid",
+      "data": {
+        "bullets": [
+          "c = 0.001028 mol L⁻¹;  κ = 4.95 × 10⁻⁵ S cm⁻¹;  Λ°m = 390.5",
+          "Λm = κ × 1000/c = 48.15 S cm² mol⁻¹",
+          "α = 48.15/390.5 = 0.1233",
+          "Ka = cα²/(1 − α) = 1.78 × 10⁻⁵ mol L⁻¹"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: the conductivity of zero point zero zero one zero two eight molar acetic acid is four point nine five times ten to the minus five siemens per centimetre. Lambda naught m is three ninety point five. Find the dissociation constant.",
+          "show": "κ = *4.95 × 10⁻⁵ S cm⁻¹*"
+        },
+        {
+          "say": "Lambda m equals kappa times one thousand by c, that is, forty eight point one five siemens centimetre squared per mole.",
+          "show": "Λm = *48.15*"
+        },
+        {
+          "say": "Alpha equals forty eight point one five by three ninety point five, that is, zero point one two three three.",
+          "show": "α = *0.1233*"
+        },
+        {
+          "say": "And K a equals c alpha squared by one minus alpha, that is, one point seven eight times ten to the power minus five moles per litre.",
+          "show": "Ka = *1.78 × 10⁻⁵ mol L⁻¹*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick revision",
+      "data": {
+        "bullets": [
+          "R = ρl/A;  G = 1/R;  κ = 1/ρ;  G* = l/A = Rκ",
+          "Λm = κ/c  (κ × 1000/M in S cm² mol⁻¹)",
+          "Dilution: κ ↓, Λm ↑",
+          "Strong: Λm = Λ°m − A c½;  weak: steep rise",
+          "Kohlrausch: Λ°m = ν₊λ°₊ + ν₋λ°₋;  α = Λm/Λ°m"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick revision. R equals rho l by A, G equals one by R, kappa equals one by rho, and the cell constant is l by A.",
+          "show": "R, G, κ, *G**",
+          "tone": "quick"
+        },
+        {
+          "say": "Lambda m equals kappa by c.",
+          "show": "*Λm = κ/c*",
+          "tone": "quick"
+        },
+        {
+          "say": "On dilution, kappa falls, and lambda m rises.",
+          "show": "*κ ↓, Λm ↑*",
+          "tone": "quick"
+        },
+        {
+          "say": "A straight line for strong electrolytes, a steep rise for weak ones.",
+          "show": "Strong vs *weak*",
+          "tone": "quick"
+        },
+        {
+          "say": "And Kohlrausch's law: the sum of the contributions of the ions.",
+          "show": "*Kohlrausch law*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Next: Electrolysis & Faraday's Laws",
+      "lines": [
+        {
+          "say": "In the next video: electrolytic cells, Faraday's laws, and the products of electrolysis. Which topic do you want after that? Tell us in the comments. Visit CollegeLancer dot com, and do subscribe to the channel!",
+          "show": "Next: *Electrolysis & Faraday's laws*"
+        }
+      ]
+    }
+  ],
+  "dub_of": "C12-02-03",
+  "language": "EN"
+}
