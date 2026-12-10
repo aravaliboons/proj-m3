@@ -1,0 +1,1002 @@
+{
+  "id": "C12-06-02-EN",
+  "format": "long",
+  "title": "SN1 vs SN2 Mechanism: Stereochemistry, Chirality, Elimination & Grignard Reagent",
+  "sources": [
+    "NCERT Chemistry Class XII Part II, Unit 6 Haloalkanes and Haloarenes (Reprint 2026-27): 6.7.1 nucleophilic substitution, Table 6.4, ambident nucleophiles and the KCN/AgCN solved question, SN2 (Hughes and Ingold 1937, second order, transition state with five atoms, inversion, 1>2>3), SN1 (polar protic solvents, first order, slow reversible step I, 3>2>1, allylic/benzylic, R-I>R-Br>R-Cl>>R-F), solved order of bromobutanes, optical activity, chirality (Van't Hoff and Le Bel 1874, propan-2-ol, butan-2-ol), enantiomers, racemic mixture, retention/inversion/racemisation, (-)-2-bromooctane, 2-bromobutane, elimination and Zaitsev rule, elimination vs substitution box, Grignard reagent, Wurtz reaction; leaving-group reasoning from the solved SN2 question; aqueous vs alcoholic KOH from Table 6.4 and the elimination section."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Ek reaction, do raaste!",
+      "data": {
+        "emoji": "🔀"
+      },
+      "lines": [
+        {
+          "say": "Methyl chloride and hydroxide: a reaction in a single step. Tert-butyl bromide and hydroxide: in two steps. Both are substitutions, so why the difference?",
+          "show": "One step vs *two steps*",
+          "tone": "question",
+          "audio": "videos/C12-06-02-EN/audio/s00_l00.mp3",
+          "seconds": 10.608
+        },
+        {
+          "say": "Today we'll properly understand S N two, S N one, chirality and elimination. Hello friends, welcome to CollegeLancer.",
+          "show": "SN2, SN1, *chirality*",
+          "audio": "videos/C12-06-02-EN/audio/s00_l01.mp3",
+          "seconds": 8.088
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Aaj kya padhenge?",
+      "data": {
+        "bullets": [
+          "Nucleophilic substitution; ambident nucleophiles",
+          "SN2 and SN1 mechanisms",
+          "Optical activity, chirality, enantiomers",
+          "Retention, inversion, racemisation",
+          "Elimination: Zaitsev rule",
+          "Grignard reagent, Wurtz reaction"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Today: nucleophilic substitution, ambident nucleophiles, the S N two and S N one mechanisms, optical activity and chirality, inversion and racemisation, elimination, and reactions with metals.",
+          "show": "Substitution → *stereo* → elimination",
+          "tone": "quick",
+          "audio": "videos/C12-06-02-EN/audio/s01_l00.mp3",
+          "seconds": 12.84
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Nucleophilic substitution",
+      "data": {
+        "bullets": [
+          "Nucleophile: electron rich",
+          "Attacks the δ+ carbon bonded to X",
+          "Halogen departs as X⁻: leaving group",
+          "Haloalkane = substrate"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Haloalkanes undergo three kinds of reactions: nucleophilic substitution, elimination, and reaction with metals.",
+          "show": "Substitution, elimination, *metals*",
+          "audio": "videos/C12-06-02-EN/audio/s02_l00.mp3",
+          "seconds": 7.536
+        },
+        {
+          "say": "A nucleophile is electron rich. It attacks the partially positive carbon attached to the halogen; the halogen leaves as a halide ion, called the leaving group.",
+          "show": "Nu⁻ attacks δ+ C;  *X⁻ leaves*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s02_l01.mp3",
+          "seconds": 10.536
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Common nucleophiles: products",
+      "data": {
+        "headers": [
+          "Reagent",
+          "Product",
+          "Class"
+        ],
+        "rows": [
+          [
+            "NaOH / KOH, H₂O",
+            "ROH",
+            "Alcohol"
+          ],
+          [
+            "NaOR′",
+            "ROR′",
+            "Ether"
+          ],
+          [
+            "NaI",
+            "R–I",
+            "Alkyl iodide"
+          ],
+          [
+            "NH₃",
+            "RNH₂",
+            "Primary amine"
+          ],
+          [
+            "KCN",
+            "RCN",
+            "Nitrile"
+          ],
+          [
+            "AgCN",
+            "RNC",
+            "Isonitrile"
+          ],
+          [
+            "KNO₂",
+            "R–O–N=O",
+            "Alkyl nitrite"
+          ],
+          [
+            "AgNO₂",
+            "R–NO₂",
+            "Nitroalkane"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Sodium or potassium hydroxide, and water, give an alcohol; sodium alkoxide gives an ether; sodium iodide gives an alkyl iodide.",
+          "show": "OH⁻ → *alcohol*;  RO⁻ → *ether*",
+          "audio": "videos/C12-06-02-EN/audio/s03_l00.mp3",
+          "seconds": 9.456
+        },
+        {
+          "say": "Ammonia gives a primary amine; a primary amine gives a secondary amine, and a secondary gives a tertiary amine.",
+          "show": "NH₃ → *amine*",
+          "audio": "videos/C12-06-02-EN/audio/s03_l01.mp3",
+          "seconds": 7.104
+        },
+        {
+          "say": "Potassium cyanide gives a nitrile, but silver cyanide gives an isonitrile. Potassium nitrite gives an alkyl nitrite, but silver nitrite gives a nitroalkane.",
+          "show": "KCN → RCN;  *AgCN → RNC*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s03_l02.mp3",
+          "seconds": 11.28
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Ambident nucleophiles",
+      "data": {
+        "bullets": [
+          "Two nucleophilic centres: ambident",
+          "CN⁻: C → alkyl cyanide;  N → isocyanide",
+          "NO₂⁻: O → alkyl nitrite;  N → nitroalkane",
+          "KCN ionic → R–CN (C–C more stable)",
+          "AgCN covalent → R–NC"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Cyanide and nitrite have two nucleophilic centres: they are called ambident nucleophiles. If cyanide bonds through carbon, you get an alkyl cyanide; through nitrogen, an isocyanide.",
+          "show": "CN⁻: via C or *via N*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s04_l00.mp3",
+          "seconds": 12.72
+        },
+        {
+          "say": "Nitrite: bonded through oxygen it gives an alkyl nitrite, through nitrogen a nitroalkane.",
+          "show": "NO₂⁻: via O or *via N*",
+          "audio": "videos/C12-06-02-EN/audio/s04_l01.mp3",
+          "seconds": 5.76
+        },
+        {
+          "say": "Why cyanide from potassium cyanide, and isocyanide from silver cyanide? Potassium cyanide is mainly ionic and gives cyanide ions; the attack is through carbon, because a carbon carbon bond is more stable than a carbon nitrogen bond.",
+          "show": "KCN ionic: attack via *C*",
+          "audio": "videos/C12-06-02-EN/audio/s04_l02.mp3",
+          "seconds": 14.832
+        },
+        {
+          "say": "Silver cyanide is mainly covalent, so nitrogen is free to donate its electron pair: isocyanide is the main product.",
+          "show": "AgCN covalent: via *N* → isocyanide",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s04_l03.mp3",
+          "seconds": 8.28
+        }
+      ]
+    },
+    {
+      "type": "sn2",
+      "title": "SN2: one step",
+      "data": {
+        "nu": "HO⁻",
+        "nuBound": "HO",
+        "lg": "Cl",
+        "groups": [
+          "H",
+          "H",
+          "H"
+        ],
+        "reveal": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "S N two means substitution nucleophilic bimolecular. Methyl chloride and hydroxide ion: the rate depends on the concentration of both, second order kinetics.",
+          "show": "Rate ∝ [CH₃Cl][OH⁻]: *2nd order*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s05_l00.mp3",
+          "seconds": 11.688
+        },
+        {
+          "say": "Hydroxide attacks from exactly the side opposite to chlorine, that is, from behind. In the transition state, carbon is bonded to five atoms at once, with all three hydrogens in one plane.",
+          "show": "TS: carbon bonded to *5*",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s05_l01.mp3",
+          "seconds": 12.312
+        },
+        {
+          "say": "The new bond forms and the old one breaks in a single step, with no intermediate. And the configuration flips, the way an umbrella turns inside out in a strong wind: inversion of configuration.",
+          "show": "One step: *inversion*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s05_l02.mp3",
+          "seconds": 12.96
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "SN2: who reacts fastest?",
+      "data": {
+        "bullets": [
+          "Proposed by Hughes and Ingold (1937)",
+          "Steric hindrance slows the attack",
+          "Methyl halides: fastest",
+          "Order: 1° > 2° > 3°"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Hughes and Ingold proposed this mechanism in nineteen thirty seven. The nucleophile has to reach the carbon, so bulky groups get in the way.",
+          "show": "Bulky groups *block* the attack",
+          "audio": "videos/C12-06-02-EN/audio/s06_l00.mp3",
+          "seconds": 8.328
+        },
+        {
+          "say": "Methyl halides are fastest, with only three small hydrogens; tertiary halides are slowest. The order: primary, then secondary, then tertiary.",
+          "show": "SN2: *1° > 2° > 3°*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s06_l01.mp3",
+          "seconds": 10.488
+        }
+      ]
+    },
+    {
+      "type": "sn1",
+      "title": "SN1: two steps",
+      "data": {
+        "lg": "Br",
+        "groups": [
+          "CH₃",
+          "CH₃",
+          "CH₃"
+        ],
+        "nu": "HO⁻",
+        "nuBound": "OH",
+        "reveal": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "labels": [
+          "(CH₃)₃C–Br",
+          "Step I (slow): carbocation",
+          "Step II (fast): Nu⁻ attacks",
+          "Both give (CH₃)₃C–OH"
+        ],
+        "tagA": "(CH₃)₃COH",
+        "tagB": "(CH₃)₃COH"
+      },
+      "lines": [
+        {
+          "say": "S N one: substitution nucleophilic unimolecular, usually in polar protic solvents like water, alcohol or acetic acid. Tert-butyl bromide and hydroxide: first order, the rate depends only on tert-butyl bromide.",
+          "show": "Rate ∝ [(CH₃)₃CBr]: *1st order*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s07_l00.mp3",
+          "seconds": 16.416
+        },
+        {
+          "say": "Step one: the polar carbon bromine bond breaks slowly, forming a carbocation and a bromide ion. This is the slowest, reversible step; the energy comes from solvation of the halide ion.",
+          "show": "Step I: slow, *carbocation*",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s07_l01.mp3",
+          "seconds": 12.984
+        },
+        {
+          "say": "Step two: the nucleophile attacks the carbocation, and the substitution is complete.",
+          "show": "Step II: *Nu⁻ attacks*",
+          "audio": "videos/C12-06-02-EN/audio/s07_l02.mp3",
+          "seconds": 5.568
+        },
+        {
+          "say": "The carbocation is flat, so the attack can come from either side.",
+          "show": "Flat → attack from *both sides*",
+          "audio": "videos/C12-06-02-EN/audio/s07_l03.mp3",
+          "seconds": 4.368
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "SN1 vs SN2",
+      "data": {
+        "headers": [
+          "",
+          "SN2",
+          "SN1"
+        ],
+        "rows": [
+          [
+            "Steps",
+            "One",
+            "Two (carbocation)"
+          ],
+          [
+            "Kinetics",
+            "Second order",
+            "First order"
+          ],
+          [
+            "Reactivity",
+            "1° > 2° > 3°",
+            "3° > 2° > 1°"
+          ],
+          [
+            "Fast for",
+            "Methyl halides",
+            "3°, allylic, benzylic"
+          ],
+          [
+            "Halogen order",
+            "R–I > R–Br > R–Cl >> R–F",
+            "R–I > R–Br > R–Cl >> R–F"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "The more stable the carbocation, the more easily it forms, and the faster the S N one. The tertiary carbocation is the most stable, so tertiary is fastest in S N one; in S N two it's the opposite.",
+          "show": "SN1: *3° > 2° > 1°*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s08_l00.mp3",
+          "seconds": 14.184
+        },
+        {
+          "say": "Allylic and benzylic halides are also fast in S N one, because their carbocation is stabilised by resonance.",
+          "show": "Allylic, benzylic: *resonance*",
+          "audio": "videos/C12-06-02-EN/audio/s08_l01.mp3",
+          "seconds": 7.176
+        },
+        {
+          "say": "And in both mechanisms the halogen order is the same: iodide, bromide, chloride, with fluoride last.",
+          "show": "Both: *R–I > R–Br > R–Cl >> R–F*",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s08_l02.mp3",
+          "seconds": 7.776
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Solved: four bromobutanes",
+      "data": {
+        "headers": [
+          "Bromide",
+          "Type",
+          "SN1",
+          "SN2"
+        ],
+        "rows": [
+          [
+            "CH₃CH₂CH₂CH₂Br",
+            "1°",
+            "slowest",
+            "fastest"
+          ],
+          [
+            "(CH₃)₂CHCH₂Br",
+            "1°",
+            "2nd",
+            "3rd"
+          ],
+          [
+            "CH₃CH₂CH(Br)CH₃",
+            "2°",
+            "3rd",
+            "2nd"
+          ],
+          [
+            "(CH₃)₃CBr",
+            "3°",
+            "fastest",
+            "slowest"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Solved question: arrange the four isomeric bromobutanes in order of S N one and S N two reactivity.",
+          "show": "Order in *SN1* and *SN2*",
+          "tone": "question",
+          "audio": "videos/C12-06-02-EN/audio/s09_l00.mp3",
+          "seconds": 7.008
+        },
+        {
+          "say": "In S N one: one bromobutane is slowest, then one bromo two methylpropane, then two bromobutane, and tert-butyl bromide is fastest. Of the two primary ones, the isopropyl group has the greater electron donating inductive effect, so its carbocation is more stable.",
+          "show": "SN1: 1-bromobutane slowest, *3° fastest*",
+          "audio": "videos/C12-06-02-EN/audio/s09_l01.mp3",
+          "seconds": 17.04
+        },
+        {
+          "say": "In S N two the order is exactly reversed, because the steric hindrance around the electrophilic carbon increases in that same order.",
+          "show": "SN2: *reverse order*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s09_l02.mp3",
+          "seconds": 8.736
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Optical activity",
+      "data": {
+        "bullets": [
+          "Nicol prism → plane polarised light",
+          "Optically active: rotate its plane",
+          "Measured with a polarimeter",
+          "d (+): clockwise;  l (−): anticlockwise"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Passing ordinary light through a Nicol prism gives plane polarised light. Solutions of some compounds rotate its plane: they are optically active. The angle of rotation is measured with a polarimeter.",
+          "show": "Rotate plane polarised light: *optically active*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s10_l00.mp3",
+          "seconds": 12.984
+        },
+        {
+          "say": "If they rotate it to the right, clockwise, they are dextrorotatory, the d form, with a plus sign. To the left, anticlockwise, laevorotatory, the l form, with a minus sign. These are optical isomers.",
+          "show": "d (+) right;  *l (−) left*",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s10_l01.mp3",
+          "seconds": 13.56
+        }
+      ]
+    },
+    {
+      "type": "complex",
+      "title": "Chiral or achiral?",
+      "data": {
+        "panels": [
+          {
+            "geometry": "tetra",
+            "centre": "C",
+            "ligands": [
+              "H",
+              "OH",
+              "CH₃",
+              "CH₃"
+            ],
+            "caption": "Propan-2-ol: achiral",
+            "line": 1
+          },
+          {
+            "geometry": "tetra",
+            "centre": "C",
+            "ligands": [
+              "H",
+              "OH",
+              "CH₃",
+              "C₂H₅"
+            ],
+            "caption": "Butan-2-ol: chiral",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "In eighteen seventy four, van't Hoff and Le Bel proposed that the four groups on carbon are tetrahedral. If all four are different, its mirror image cannot be superimposed on it: such a carbon is an asymmetric carbon, or stereocentre.",
+          "show": "4 different groups: *stereocentre*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s11_l00.mp3",
+          "seconds": 15.384
+        },
+        {
+          "say": "In propan-two-ol, the carbon has two identical methyl groups: the mirror image superimposes, so it is achiral.",
+          "show": "Propan-2-ol: *achiral*",
+          "audio": "videos/C12-06-02-EN/audio/s11_l01.mp3",
+          "seconds": 7.176
+        },
+        {
+          "say": "In butan-two-ol all four groups are different: hydrogen, hydroxyl, methyl and ethyl. It is chiral, like our left and right hands.",
+          "show": "Butan-2-ol: *chiral*",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s11_l02.mp3",
+          "seconds": 9.792
+        }
+      ]
+    },
+    {
+      "type": "complex",
+      "title": "Enantiomers",
+      "data": {
+        "panels": [
+          {
+            "geometry": "tetra",
+            "centre": "C",
+            "ligands": [
+              "H",
+              "OH",
+              "CH₃",
+              "C₂H₅"
+            ],
+            "caption": "d or l",
+            "line": 0
+          },
+          {
+            "geometry": "tetra",
+            "centre": "C",
+            "ligands": [
+              "H",
+              "OH",
+              "CH₃",
+              "C₂H₅"
+            ],
+            "mirror": true,
+            "caption": "its mirror image",
+            "line": 0
+          }
+        ],
+        "mirror": true
+      },
+      "lines": [
+        {
+          "say": "A chiral molecule and its non-superimposable mirror image are enantiomers. Their melting point, boiling point and refractive index are all the same; only their rotation of plane polarised light is opposite.",
+          "show": "Same physical properties, *opposite rotation*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s12_l00.mp3",
+          "seconds": 13.8
+        },
+        {
+          "say": "Mix the two in equal amounts, and the rotation is zero: a racemic mixture, written as d l or plus minus. Turning an enantiomer into a racemic mixture is racemisation.",
+          "show": "50:50 → *racemic*, rotation 0",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s12_l01.mp3",
+          "seconds": 12.024
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Retention, inversion, racemisation",
+      "data": {
+        "bullets": [
+          "Retention: same spatial arrangement kept",
+          "Sign of rotation may still change",
+          "Inversion: configuration flipped",
+          "Racemisation: 50 : 50 mixture, optically inactive"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "If no bond to the stereocentre is broken, the configuration stays the same: retention. But note that the sign of optical rotation can still change.",
+          "show": "No bond broken: *retention*",
+          "audio": "videos/C12-06-02-EN/audio/s13_l00.mp3",
+          "seconds": 8.736
+        },
+        {
+          "say": "If a bond to the asymmetric carbon breaks, there are three possible outcomes: only the product with the same configuration, retention; only the one with the opposite configuration, inversion; and a fifty fifty mixture, racemisation, which is optically inactive.",
+          "show": "Retention / inversion / *racemisation*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s13_l01.mp3",
+          "seconds": 17.568
+        }
+      ]
+    },
+    {
+      "type": "sn2",
+      "title": "SN2 of an optically active halide",
+      "data": {
+        "nu": "HO⁻",
+        "nuBound": "HO",
+        "lg": "Br",
+        "groups": [
+          "H",
+          "CH₃",
+          "C₆H₁₃"
+        ],
+        "reveal": [
+          0,
+          1,
+          2
+        ],
+        "labels": [
+          "(−)-2-Bromooctane + OH⁻",
+          "Transition state",
+          "(+)-Octan-2-ol: inverted"
+        ]
+      },
+      "lines": [
+        {
+          "say": "With an optically active alkyl halide, S N two gives the inverted configuration, because the nucleophile bonds from the side opposite to the halogen.",
+          "show": "Nu⁻ joins the *opposite side*",
+          "audio": "videos/C12-06-02-EN/audio/s14_l00.mp3",
+          "seconds": 8.928
+        },
+        {
+          "say": "For example, minus two bromooctane with sodium hydroxide gives plus octan-two-ol.",
+          "show": "(−)-2-bromooctane → *(+)-octan-2-ol*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s14_l01.mp3",
+          "seconds": 5.856
+        },
+        {
+          "say": "The hydroxyl comes in on the side opposite to where the bromine was: inversion.",
+          "show": "SN2: *inversion*",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s14_l02.mp3",
+          "seconds": 4.872
+        }
+      ]
+    },
+    {
+      "type": "sn1",
+      "title": "SN1 of an optically active halide",
+      "data": {
+        "lg": "Br",
+        "groups": [
+          "H",
+          "CH₃",
+          "C₂H₅"
+        ],
+        "nu": "HO⁻",
+        "nuBound": "OH",
+        "reveal": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "labels": [
+          "2-Bromobutane",
+          "Planar carbocation",
+          "Attack from either side",
+          "(±)-Butan-2-ol: racemic"
+        ],
+        "tagA": "same side",
+        "tagB": "opposite side"
+      },
+      "lines": [
+        {
+          "say": "In S N one, racemisation occurs. Look at the hydrolysis of optically active two bromobutane.",
+          "show": "Optically active *2-bromobutane*",
+          "audio": "videos/C12-06-02-EN/audio/s15_l00.mp3",
+          "seconds": 6.768
+        },
+        {
+          "say": "The carbocation formed in the slow step is s p two and flat, so it is achiral.",
+          "show": "sp² carbocation: *planar, achiral*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s15_l01.mp3",
+          "seconds": 6.6
+        },
+        {
+          "say": "The nucleophile can attack from either side of the plane.",
+          "show": "Attack from *either face*",
+          "audio": "videos/C12-06-02-EN/audio/s15_l02.mp3",
+          "seconds": 3.168
+        },
+        {
+          "say": "One product has the same configuration, the other the opposite: the result is plus minus butan-two-ol, racemic.",
+          "show": "(±)-butan-2-ol: *racemic*",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s15_l03.mp3",
+          "seconds": 7.944
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Elimination: β-elimination",
+      "data": {
+        "bullets": [
+          "α-carbon: bears X;  β-carbon: next to it",
+          "Alcoholic KOH removes β-H and X → alkene",
+          "Called β-elimination (dehydrohalogenation)",
+          "Zaitsev (1875): more substituted alkene preferred",
+          "2-Bromopentane → pent-2-ene (major)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "The carbon carrying the halogen is the alpha carbon; the one next to it is the beta carbon. Heat a haloalkane that has a beta hydrogen with alcoholic potassium hydroxide, and a hydrogen leaves from the beta carbon and the halogen from the alpha carbon: an alkene is formed.",
+          "show": "Alc. KOH: lose *β-H + X* → alkene",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s16_l00.mp3",
+          "seconds": 17.376
+        },
+        {
+          "say": "When more than one alkene can form, Zaitsev's rule applies: the preferred alkene is the one with more alkyl groups on the double bonded carbons. So from two bromopentane, pent-two-ene is the major product.",
+          "show": "Zaitsev: *more substituted alkene*",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s16_l01.mp3",
+          "seconds": 12.528
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Substitution or elimination?",
+      "data": {
+        "headers": [
+          "Halide",
+          "Preferred route"
+        ],
+        "rows": [
+          [
+            "Primary",
+            "SN2"
+          ],
+          [
+            "Secondary",
+            "SN2 or elimination"
+          ],
+          [
+            "Tertiary",
+            "SN1 or elimination"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "An alkyl halide with a beta hydrogen, with a base or nucleophile: substitution and elimination compete. A bulky nucleophile prefers to act as a base and pull off a proton.",
+          "show": "Bulky → acts as a *base*",
+          "audio": "videos/C12-06-02-EN/audio/s17_l00.mp3",
+          "seconds": 10.968
+        },
+        {
+          "say": "A primary halide prefers S N two; a secondary one, S N two or elimination depending on the strength of the base; a tertiary one, S N one or elimination depending on the stability of the carbocation or the alkene.",
+          "show": "1° SN2;  2° SN2/E;  *3° SN1/E*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s17_l01.mp3",
+          "seconds": 15.696
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Grignard reagent",
+      "data": {
+        "bullets": [
+          "RMgX: Grignard reagent (1900)",
+          "Made from R–X + Mg in dry ether",
+          "C–Mg covalent but highly polar; Mg–X ionic",
+          "Reacts with water, alcohols, amines → hydrocarbon",
+          "Nobel Prize 1912 (shared with Sabatier)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "In nineteen hundred, Victor Grignard discovered the alkyl magnesium halides: Grignard reagents. They are made by reacting haloalkanes with magnesium in dry ether.",
+          "show": "R–X + Mg (dry ether) → *RMgX*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s18_l00.mp3",
+          "seconds": 11.688
+        },
+        {
+          "say": "The carbon magnesium bond is covalent but highly polar; the magnesium halogen bond is almost ionic.",
+          "show": "C–Mg polar;  *Mg–X ionic*",
+          "audio": "videos/C12-06-02-EN/audio/s18_l01.mp3",
+          "seconds": 6.888
+        },
+        {
+          "say": "They react with any source of protons to give hydrocarbons: water, alcohols, even amines. So there must be no moisture at all: the reaction is done in dry ether.",
+          "show": "Water destroys it → *keep dry*",
+          "tone": "emph",
+          "audio": "videos/C12-06-02-EN/audio/s18_l02.mp3",
+          "seconds": 11.184
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Wurtz reaction",
+      "data": {
+        "formula": "2R–X + 2Na → R–R + 2NaX",
+        "terms": [
+          [
+            "condition",
+            "dry ether"
+          ]
+        ],
+        "size": 96
+      },
+      "lines": [
+        {
+          "say": "Alkyl halides with sodium in dry ether give a hydrocarbon with twice the number of carbon atoms of the halide.",
+          "show": "Carbon count *doubles*",
+          "audio": "videos/C12-06-02-EN/audio/s19_l00.mp3",
+          "seconds": 6.504
+        },
+        {
+          "say": "This is called the Wurtz reaction.",
+          "show": "Wurtz reaction",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s19_l01.mp3",
+          "seconds": 2.328
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Practice",
+      "data": {
+        "headers": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "Faster SN2: CH₃Br or CH₃I?",
+            "CH₃I"
+          ],
+          [
+            "Faster SN2: (CH₃)₃CCl or CH₃Cl?",
+            "CH₃Cl"
+          ],
+          [
+            "R–Cl + aqueous KOH",
+            "alcohol (substitution)"
+          ],
+          [
+            "R–Cl + alcoholic KOH",
+            "alkene (elimination)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Practice time! Methyl bromide or methyl iodide: which is faster in S N two? Methyl iodide, because iodine is bigger and a better leaving group.",
+          "show": "CH₃I: *better leaving group*",
+          "tone": "question",
+          "audio": "videos/C12-06-02-EN/audio/s20_l00.mp3",
+          "seconds": 9.624
+        },
+        {
+          "say": "Tert-butyl chloride or methyl chloride? Methyl chloride, because there's less hindrance.",
+          "show": "CH₃Cl: *less hindrance*",
+          "audio": "videos/C12-06-02-EN/audio/s20_l01.mp3",
+          "seconds": 5.496
+        },
+        {
+          "say": "Aqueous potassium hydroxide gives an alcohol, but alcoholic potassium hydroxide gives an alkene: substitution in the first, elimination in the second.",
+          "show": "aq. KOH: *alcohol*;  alc. KOH: *alkene*",
+          "tone": "key",
+          "audio": "videos/C12-06-02-EN/audio/s20_l02.mp3",
+          "seconds": 10.896
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick revision",
+      "data": {
+        "bullets": [
+          "SN2: one step, 2nd order, inversion, 1° fastest",
+          "SN1: carbocation, 1st order, racemisation, 3° fastest",
+          "Chiral: 4 different groups; enantiomers",
+          "Elimination: alc. KOH, Zaitsev rule",
+          "RMgX in dry ether;  Wurtz: R–R"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Revision: S N two is one step, second order, attack from behind, inversion, primary fastest. S N one is two steps, carbocation, first order, racemisation, tertiary fastest. Alcoholic potassium hydroxide gives elimination, by Zaitsev's rule. Grignard reagents are made in dry ether.",
+          "show": "SN2 inversion, *SN1 racemisation*",
+          "tone": "quick",
+          "audio": "videos/C12-06-02-EN/audio/s21_l00.mp3",
+          "seconds": 19.104
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Next: Haloarenes",
+      "lines": [
+        {
+          "say": "In the next video: why chlorobenzene is so lazy, and polyhalogen compounds like freons and DDT. Which topic do you want after that? Tell us in the comments. Visit CollegeLancer dot com, and do subscribe to the channel!",
+          "show": "Next: *haloarenes & polyhalogens*",
+          "audio": "videos/C12-06-02-EN/audio/s22_l00.mp3",
+          "seconds": 14.184
+        }
+      ]
+    }
+  ],
+  "dub_of": "C12-06-02",
+  "language": "EN"
+}
