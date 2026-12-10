@@ -1,0 +1,765 @@
+{
+  "id": "C12-03-02-EN",
+  "format": "long",
+  "title": "Integrated Rate Equations & Half-Life: Zero & First Order Reactions",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 3 Chemical Kinetics (Reprint 2026-27), section 3.3: why integrate; 3.3.1 zero order eq 3.5-3.7, Fig 3.3, examples (enzyme, metal surfaces, NH3 on Pt at 1130 K high pressure, HI on gold) and surface saturation; 3.3.2 first order eq 3.8-3.15, Figs 3.4, 3.5, examples (hydrogenation of ethene, radioactive decay Ra-226, N2O5, N2O); Example 3.5 (k = 0.0304 min-1); gas-phase eq 3.16 and Example 3.6 (computed here as 4.92e-4 s-1, shown as about 4.9e-4); 3.3.3 half-life (zero: [R]0/2k; first: 0.693/k), Example 3.7 (1.26e13 s), Example 3.8 (99.9% = 10 half-lives), Table 3.4; pseudo first order (ethyl acetate 0.01 mol + 10 mol water; inversion of cane sugar); Intext 3.5 (444 s) and 3.6 (1.925e-4 s-1)."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Aadha reactant kab khatam hoga?",
+      "data": {
+        "emoji": "⏳"
+      },
+      "lines": [
+        {
+          "say": "If we know the rate constant, can we tell how long it will take for half the reactant to be used up? Yes, with the integrated rate equation!",
+          "show": "Kitni der mein *aadha* khatam?",
+          "tone": "question",
+          "audio": "videos/C12-03-02-EN/audio/s00_l00.mp3",
+          "seconds": 7.512
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. Today we'll study the integrated rate equations of zero and first order reactions, their graphs, half-life, and pseudo first order reactions.",
+          "show": "Today: *integrated rate laws & half-life*",
+          "audio": "videos/C12-03-02-EN/audio/s00_l01.mp3",
+          "seconds": 11.712
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Integrate kyun karein?",
+      "data": {
+        "bullets": [
+          "Differential rate law needs instantaneous rate",
+          "Instantaneous rate = slope of tangent: hard to measure",
+          "Integrate → relation between [R], t and k",
+          "Different equation for each order"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "The differential rate equation needs the instantaneous rate.",
+          "show": "Differential law: needs *instantaneous rate*",
+          "audio": "videos/C12-03-02-EN/audio/s01_l00.mp3",
+          "seconds": 3.528
+        },
+        {
+          "say": "But to find the instantaneous rate, we'd have to draw a tangent on the concentration-time graph every time and find its slope, which is not convenient.",
+          "show": "Tangent every time: *difficult*",
+          "audio": "videos/C12-03-02-EN/audio/s01_l01.mp3",
+          "seconds": 8.736
+        },
+        {
+          "say": "So we integrate the differential equation. This gives a direct relation between the measured data, that is, the concentrations at different times, and the rate constant.",
+          "show": "Integrate → *[R], t and k* linked",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s01_l02.mp3",
+          "seconds": 10.344
+        },
+        {
+          "say": "The integrated equation is different for each order. We'll derive the equations for zero and first order.",
+          "show": "Zero & first order",
+          "tone": "quick",
+          "audio": "videos/C12-03-02-EN/audio/s01_l03.mp3",
+          "seconds": 5.952
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Zero order reaction (R → P)",
+      "data": {
+        "formula": "[R] = −kt + [R]₀",
+        "terms": [
+          [
+            "Rate",
+            "−d[R]/dt = k[R]⁰ = k"
+          ],
+          [
+            "Integrate",
+            "[R] = −kt + I;  at t = 0, I = [R]₀"
+          ],
+          [
+            "So",
+            "k = ([R]₀ − [R]) / t"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In zero order, the rate is proportional to the concentration to the power zero. Anything to the power zero is one, so minus d R by d t equals k.",
+          "show": "*−d[R]/dt = k*",
+          "audio": "videos/C12-03-02-EN/audio/s02_l00.mp3",
+          "seconds": 9.744
+        },
+        {
+          "say": "So d R equals minus k d t. Integrating, R equals minus k t plus I, where I is the integration constant. At time zero the concentration is R naught, so I equals R naught.",
+          "show": "t = 0 → *I = [R]₀*",
+          "audio": "videos/C12-03-02-EN/audio/s02_l01.mp3",
+          "seconds": 11.904
+        },
+        {
+          "say": "So the integrated equation for zero order is: R equals minus k t plus R naught. And k equals R naught minus R, divided by t.",
+          "show": "*k = ([R]₀ − [R]) / t*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s02_l02.mp3",
+          "seconds": 10.056
+        }
+      ]
+    },
+    {
+      "type": "lineplot",
+      "data": {
+        "mode": "zero",
+        "reveal": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "This equation looks like a straight line, y equals m x plus c. So if we plot the concentration R against time, we get a straight line.",
+          "show": "[R] vs t: *straight line*",
+          "audio": "videos/C12-03-02-EN/audio/s03_l00.mp3",
+          "seconds": 8.064
+        },
+        {
+          "say": "Its slope equals minus k, and the intercept equals R naught.",
+          "show": "Slope = *−k*, intercept = [R]₀",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s03_l01.mp3",
+          "seconds": 4.488
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Zero order examples",
+      "data": {
+        "bullets": [
+          "Relatively uncommon; occur under special conditions",
+          "Some enzyme-catalysed reactions; reactions on metal surfaces",
+          "2NH₃ → N₂ + 3H₂ on hot Pt (1130 K), high pressure: Rate = k",
+          "Why? Pt surface saturated with gas molecules",
+          "Thermal decomposition of HI on gold surface"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Zero order reactions are uncommon, and happen under special conditions. Some enzyme-catalysed reactions, and reactions on metal surfaces, are examples.",
+          "show": "Enzymes, *metal surfaces*",
+          "audio": "videos/C12-03-02-EN/audio/s04_l00.mp3",
+          "seconds": 9.768
+        },
+        {
+          "say": "For example, the decomposition of ammonia into nitrogen and hydrogen on a hot platinum surface at high pressure. Rate equals k.",
+          "show": "NH₃ on hot Pt: *Rate = k*",
+          "audio": "videos/C12-03-02-EN/audio/s04_l01.mp3",
+          "seconds": 8.136
+        },
+        {
+          "say": "Why? At high pressure, the platinum surface gets saturated with gas molecules. Now changing the conditions doesn't change the amount of ammonia on the surface, so the rate doesn't depend on the concentration. The thermal decomposition of hydrogen iodide on a gold surface is also zero order.",
+          "show": "Surface *saturated* → rate independent of [NH₃]",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s04_l02.mp3",
+          "seconds": 19.008
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "First order reaction (R → P)",
+      "data": {
+        "formula": "k = (2.303/t) log([R]₀/[R])",
+        "size": 104,
+        "terms": [
+          [
+            "Rate",
+            "−d[R]/dt = k[R]"
+          ],
+          [
+            "Integrate",
+            "ln[R] = −kt + ln[R]₀"
+          ],
+          [
+            "Also",
+            "[R] = [R]₀ e⁻ᵏᵗ"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In first order, the rate is proportional to the first power of the reactant's concentration: minus d R by d t equals k R. So d R by R equals minus k d t.",
+          "show": "*−d[R]/dt = k[R]*",
+          "audio": "videos/C12-03-02-EN/audio/s05_l00.mp3",
+          "seconds": 11.304
+        },
+        {
+          "say": "Integrating: natural log R equals minus k t plus I. At time zero, I equals natural log R naught. So natural log R equals minus k t plus natural log R naught.",
+          "show": "*ln[R] = −kt + ln[R]₀*",
+          "audio": "videos/C12-03-02-EN/audio/s05_l01.mp3",
+          "seconds": 11.544
+        },
+        {
+          "say": "Rearranging, k equals one by t, natural log R naught by R. In common log: k equals two point three zero three by t, log R naught by R.",
+          "show": "*k = (2.303/t) log([R]₀/[R])*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s05_l02.mp3",
+          "seconds": 11.4
+        },
+        {
+          "say": "Taking the antilog, R equals R naught times e to the power minus k t. So the concentration falls exponentially.",
+          "show": "[R] = [R]₀ e⁻ᵏᵗ",
+          "tone": "quick",
+          "audio": "videos/C12-03-02-EN/audio/s05_l03.mp3",
+          "seconds": 6.576
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Two different times",
+      "data": {
+        "formula": "k = 2.303/(t₂ − t₁) × log([R]₁/[R]₂)",
+        "size": 84,
+        "terms": [
+          [
+            "[R]₁",
+            "concentration at t₁"
+          ],
+          [
+            "[R]₂",
+            "concentration at t₂"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "If the concentrations are known at two different times, t one and t two, we subtract the two equations.",
+          "show": "Concentrations at *t₁ and t₂*",
+          "audio": "videos/C12-03-02-EN/audio/s06_l00.mp3",
+          "seconds": 6.336
+        },
+        {
+          "say": "Then k equals two point three zero three divided by t two minus t one, times log R one by R two.",
+          "show": "*k = 2.303/(t₂ − t₁) · log([R]₁/[R]₂)*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s06_l01.mp3",
+          "seconds": 7.776
+        }
+      ]
+    },
+    {
+      "type": "lineplot",
+      "data": {
+        "mode": "first",
+        "reveal": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "In first order, if we plot natural log R against time, we get a straight line.",
+          "show": "ln[R] vs t: *straight line*",
+          "audio": "videos/C12-03-02-EN/audio/s07_l00.mp3",
+          "seconds": 4.896
+        },
+        {
+          "say": "The slope equals minus k, and the intercept equals natural log R naught.",
+          "show": "Slope = *−k*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s07_l01.mp3",
+          "seconds": 5.352
+        }
+      ]
+    },
+    {
+      "type": "lineplot",
+      "data": {
+        "mode": "log",
+        "reveal": [
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "And if we plot log R naught by R against time, we get a straight line through the origin, with slope k by two point three zero three.",
+          "show": "log([R]₀/[R]) vs t: slope = *k/2.303*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s08_l00.mp3",
+          "seconds": 8.712
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "First order examples",
+      "data": {
+        "bullets": [
+          "Hydrogenation of ethene: C₂H₄ + H₂ → C₂H₆, Rate = k[C₂H₄]",
+          "All radioactive decay: ²²⁶Ra → ²²²Rn + ⁴He, Rate = k[Ra]",
+          "Decomposition of N₂O₅ and N₂O"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "The hydrogenation of ethene is first order: rate equals k times ethene.",
+          "show": "Rate = *k[C₂H₄]*",
+          "audio": "videos/C12-03-02-EN/audio/s09_l00.mp3",
+          "seconds": 5.088
+        },
+        {
+          "say": "All natural and artificial radioactive decay follows first order kinetics. For example, radium two twenty six gives radon two twenty two and helium.",
+          "show": "Radioactive decay: *first order*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s09_l01.mp3",
+          "seconds": 10.872
+        },
+        {
+          "say": "The decomposition of dinitrogen pentoxide and of nitrous oxide is also first order.",
+          "show": "N₂O₅, N₂O decomposition",
+          "tone": "quick",
+          "audio": "videos/C12-03-02-EN/audio/s09_l02.mp3",
+          "seconds": 5.328
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Solved example: rate constant",
+      "data": {
+        "bullets": [
+          "N₂O₅ → 2NO₂ + ½O₂ (first order, 318 K)",
+          "[R]₀ = 1.24 × 10⁻² mol L⁻¹;  after 60 min: 0.20 × 10⁻² mol L⁻¹",
+          "k = (2.303/60 min) log(1.24/0.20) = (2.303/60) log 6.2",
+          "k = 0.0304 min⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "A solved example. The first order decomposition of dinitrogen pentoxide at three eighteen kelvin. The initial concentration is one point two four times ten to the power minus two, and after sixty minutes it is zero point two zero times ten to the power minus two moles per litre.",
+          "show": "1.24 × 10⁻² → *0.20 × 10⁻²* in 60 min",
+          "audio": "videos/C12-03-02-EN/audio/s10_l00.mp3",
+          "seconds": 17.472
+        },
+        {
+          "say": "k equals two point three zero three by sixty minutes, times log one point two four by zero point two zero, that is, log six point two.",
+          "show": "k = (2.303/60) *log 6.2*",
+          "audio": "videos/C12-03-02-EN/audio/s10_l01.mp3",
+          "seconds": 9.576
+        },
+        {
+          "say": "Answer: k equals zero point zero three zero four per minute.",
+          "show": "*k = 0.0304 min⁻¹*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s10_l02.mp3",
+          "seconds": 4.944
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Gas phase: A(g) → B(g) + C(g)",
+      "data": {
+        "formula": "k = (2.303/t) log[pᵢ / (2pᵢ − pₜ)]",
+        "size": 92,
+        "terms": [
+          [
+            "At time t",
+            "A = pᵢ − x,  B = x,  C = x"
+          ],
+          [
+            "Total",
+            "pₜ = pᵢ + x  →  pA = 2pᵢ − pₜ"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "For a first order gas phase reaction, A gives B plus C, we measure pressure instead of concentration. The initial pressure is p i, and the total pressure at time t is p t.",
+          "show": "Measure *pressure*: pᵢ and pₜ",
+          "audio": "videos/C12-03-02-EN/audio/s11_l00.mp3",
+          "seconds": 11.184
+        },
+        {
+          "say": "If the pressure of A falls by x, the pressures of B and C each rise by x. The total pressure p t equals p i plus x, so the pressure of A equals two p i minus p t.",
+          "show": "*pA = 2pᵢ − pₜ*",
+          "audio": "videos/C12-03-02-EN/audio/s11_l01.mp3",
+          "seconds": 11.52
+        },
+        {
+          "say": "Then k equals two point three zero three by t, times log p i divided by two p i minus p t.",
+          "show": "k = (2.303/t) log[pᵢ/(2pᵢ − pₜ)]",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s11_l02.mp3",
+          "seconds": 7.944
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Solved example: from pressure",
+      "data": {
+        "bullets": [
+          "2N₂O₅(g) → 2N₂O₄(g) + O₂(g), constant volume",
+          "t = 0: 0.5 atm;  t = 100 s: total 0.512 atm",
+          "pₜ = (0.5 − 2x) + 2x + x = 0.5 + x",
+          "p(N₂O₅) = 0.5 − 2x = 1.5 − 2pₜ = 0.476 atm",
+          "k = (2.303/100 s) log(0.5/0.476) ≈ 4.9 × 10⁻⁴ s⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: at constant volume, dinitrogen pentoxide decomposes into dinitrogen tetroxide and oxygen. The starting pressure is zero point five atmosphere, and after one hundred seconds the total pressure is zero point five one two.",
+          "show": "0.5 atm → *0.512 atm* in 100 s",
+          "audio": "videos/C12-03-02-EN/audio/s12_l00.mp3",
+          "seconds": 14.952
+        },
+        {
+          "say": "If the pressure of dinitrogen pentoxide falls by two x, dinitrogen tetroxide rises by two x and oxygen by x. The total pressure equals zero point five plus x.",
+          "show": "pₜ = *0.5 + x*",
+          "audio": "videos/C12-03-02-EN/audio/s12_l01.mp3",
+          "seconds": 11.976
+        },
+        {
+          "say": "So the pressure of dinitrogen pentoxide equals one point five minus two p t, that is, zero point four seven six atmosphere.",
+          "show": "p(N₂O₅) = *0.476 atm*",
+          "audio": "videos/C12-03-02-EN/audio/s12_l02.mp3",
+          "seconds": 8.544
+        },
+        {
+          "say": "k equals two point three zero three by one hundred, times log zero point five by zero point four seven six. The answer is about four point nine times ten to the power minus four per second.",
+          "show": "*k ≈ 4.9 × 10⁻⁴ s⁻¹*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s12_l03.mp3",
+          "seconds": 13.968
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Half-life (t½)",
+      "data": {
+        "formula": "First order: t½ = 0.693 / k",
+        "size": 100,
+        "terms": [
+          [
+            "Definition",
+            "time for [R] to fall to half of [R]₀"
+          ],
+          [
+            "Zero order",
+            "t½ = [R]₀ / 2k  (∝ [R]₀)"
+          ],
+          [
+            "First order",
+            "independent of [R]₀"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Half-life: the time in which the concentration of a reactant falls to half its initial concentration. It is written as t half.",
+          "show": "*t½*: [R] becomes [R]₀/2",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s13_l00.mp3",
+          "seconds": 8.04
+        },
+        {
+          "say": "In zero order, putting R equals R naught by two, t half equals R naught by two k. So the half-life of a zero order reaction is directly proportional to the initial concentration.",
+          "show": "Zero order: *t½ = [R]₀/2k*",
+          "audio": "videos/C12-03-02-EN/audio/s13_l01.mp3",
+          "seconds": 10.776
+        },
+        {
+          "say": "In first order, k equals two point three zero three by t half, times log two. Log two is zero point three zero one, so t half equals zero point six nine three by k.",
+          "show": "First order: *t½ = 0.693/k*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s13_l02.mp3",
+          "seconds": 13.512
+        },
+        {
+          "say": "Notice: the half-life of a first order reaction is constant, and does not depend on the initial concentration.",
+          "show": "First order t½: *independent of [R]₀*",
+          "tone": "emph",
+          "audio": "videos/C12-03-02-EN/audio/s13_l03.mp3",
+          "seconds": 7.272
+        }
+      ]
+    },
+    {
+      "type": "halflife",
+      "data": {
+        "reveal": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "In first order, after each half-life, half of what is left is used up.",
+          "show": "Every t½: *half* of what is left",
+          "audio": "videos/C12-03-02-EN/audio/s14_l00.mp3",
+          "seconds": 4.608
+        },
+        {
+          "say": "After one half-life, fifty percent remains, after two, twenty five percent, and after three, twelve point five percent.",
+          "show": "100% → 50% → 25% → *12.5%*",
+          "audio": "videos/C12-03-02-EN/audio/s14_l01.mp3",
+          "seconds": 8.16
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Solved examples: half-life",
+      "data": {
+        "bullets": [
+          "k = 5.5 × 10⁻¹⁴ s⁻¹ → t½ = 0.693/k = 1.26 × 10¹³ s",
+          "99.9% complete: t = (2.303/k) log(1000) = 6.909/k",
+          "t / t½ = 6.909/0.693 ≈ 10 → ten half-lives"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "First: a first order rate constant of five point five times ten to the power minus fourteen per second. The half-life equals zero point six nine three by k, that is, one point two six times ten to the power thirteen seconds.",
+          "show": "t½ = *1.26 × 10¹³ s*",
+          "audio": "videos/C12-03-02-EN/audio/s15_l00.mp3",
+          "seconds": 15.168
+        },
+        {
+          "say": "Second: show that ninety nine point nine percent completion takes ten times the half-life. Then the remaining R is zero point zero zero one of R naught, so t equals two point three zero three by k, log one thousand, that is, six point nine zero nine by k.",
+          "show": "99.9%: t = *6.909/k*",
+          "audio": "videos/C12-03-02-EN/audio/s15_l01.mp3",
+          "seconds": 16.56
+        },
+        {
+          "say": "Divide this by t half, that is zero point six nine three by k, and you get about ten. So, ten half-lives.",
+          "show": "t = *10 × t½*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s15_l02.mp3",
+          "seconds": 8.4
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Zero vs first order: summary",
+      "data": {
+        "headers": [
+          "",
+          "Zero order",
+          "First order"
+        ],
+        "rows": [
+          [
+            "Differential",
+            "d[R]/dt = −k",
+            "d[R]/dt = −k[R]"
+          ],
+          [
+            "Integrated",
+            "kt = [R]₀ − [R]",
+            "[R] = [R]₀ e⁻ᵏᵗ"
+          ],
+          [
+            "Straight line",
+            "[R] vs t",
+            "ln[R] vs t"
+          ],
+          [
+            "Half-life",
+            "[R]₀ / 2k",
+            "ln 2 / k"
+          ],
+          [
+            "Units of k",
+            "mol L⁻¹ s⁻¹",
+            "s⁻¹"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Summary: in zero order, minus d R by d t equals k, and in first order, k times R. The integrated forms: k t equals R naught minus R, and R equals R naught e to the power minus k t.",
+          "show": "Differential & *integrated* forms",
+          "audio": "videos/C12-03-02-EN/audio/s16_l00.mp3",
+          "seconds": 14.208
+        },
+        {
+          "say": "The straight line: R against t for zero order, natural log R against t for first order. The half-life: R naught by two k, and natural log two by k.",
+          "show": "Plots & *half-life*",
+          "audio": "videos/C12-03-02-EN/audio/s16_l01.mp3",
+          "seconds": 10.392
+        },
+        {
+          "say": "And the units of k: moles per litre per second for zero order, and per second for first order.",
+          "show": "Units of k",
+          "tone": "quick",
+          "audio": "videos/C12-03-02-EN/audio/s16_l02.mp3",
+          "seconds": 5.616
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Pseudo first order reactions",
+      "data": {
+        "bullets": [
+          "CH₃COOC₂H₅ + H₂O → CH₃COOH + C₂H₅OH (acid)",
+          "0.01 mol ester + 10 mol water → water left: 9.99 mol",
+          "[H₂O] almost constant → Rate = k[ester]",
+          "Inversion of cane sugar: Rate = k[C₁₂H₂₂O₁₁]"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Sometimes the conditions change the order. The hydrolysis of ethyl acetate is actually second order: the concentrations of both ethyl acetate and water affect the rate.",
+          "show": "Actually *second order*",
+          "audio": "videos/C12-03-02-EN/audio/s17_l00.mp3",
+          "seconds": 10.608
+        },
+        {
+          "say": "But water is taken in large excess. If zero point zero one mole of ethyl acetate is hydrolysed with ten moles of water, even when the reaction is complete, nine point nine nine moles of water are left.",
+          "show": "Water: 10 → *9.99* mol",
+          "audio": "videos/C12-03-02-EN/audio/s17_l01.mp3",
+          "seconds": 12.456
+        },
+        {
+          "say": "The concentration of water hardly changes, so the rate depends only on ethyl acetate, and the reaction behaves like a first order reaction. Such reactions are called pseudo first order reactions.",
+          "show": "*Pseudo first order*",
+          "tone": "key",
+          "audio": "videos/C12-03-02-EN/audio/s17_l02.mp3",
+          "seconds": 13.44
+        },
+        {
+          "say": "The inversion of cane sugar, which gives glucose and fructose, is also a pseudo first order reaction.",
+          "show": "Cane sugar inversion",
+          "tone": "quick",
+          "audio": "videos/C12-03-02-EN/audio/s17_l03.mp3",
+          "seconds": 5.904
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick check",
+      "data": {
+        "bullets": [
+          "k = 1.15 × 10⁻³ s⁻¹; 5 g → 3 g: t = (2.303/k) log(5/3) = 444 s",
+          "First order, t½ = 60 min: k = 0.693/60 = 1.155 × 10⁻² min⁻¹ = 1.925 × 10⁻⁴ s⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick check: the first order rate constant is one point one five times ten to the power minus three per second. How long to go from five grams to three grams? t equals two point three zero three by k, log five by three, that is, about four hundred and forty four seconds.",
+          "show": "t = *444 s*",
+          "audio": "videos/C12-03-02-EN/audio/s18_l00.mp3",
+          "seconds": 17.448
+        },
+        {
+          "say": "Second: the first order decomposition of sulphuryl chloride has a half-life of sixty minutes. k equals zero point six nine three by sixty minutes, that is, one point nine two five times ten to the power minus four per second.",
+          "show": "k = *1.925 × 10⁻⁴ s⁻¹*",
+          "audio": "videos/C12-03-02-EN/audio/s18_l01.mp3",
+          "seconds": 14.544
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick revision",
+      "data": {
+        "bullets": [
+          "Zero order: [R] = [R]₀ − kt; [R] vs t is a straight line",
+          "First order: k = (2.303/t) log([R]₀/[R])",
+          "ln[R] vs t: straight line, slope −k",
+          "t½: zero order [R]₀/2k; first order 0.693/k",
+          "Pseudo first order: one reactant in large excess"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Revision: in zero order, R equals R naught minus k t; in first order, k equals two point three zero three by t, log R naught by R. The half-life of first order is zero point six nine three by k, independent of concentration. And in pseudo first order, one reactant is in large excess.",
+          "show": "Integrated laws, *t½*, pseudo first order",
+          "tone": "quick",
+          "audio": "videos/C12-03-02-EN/audio/s19_l00.mp3",
+          "seconds": 18.912
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Next: Temperature, Arrhenius & collision theory",
+      "lines": [
+        {
+          "say": "In the next video: the effect of temperature, the Arrhenius equation, catalysts, and collision theory. Which topic do you want after that? Tell us in the comments. Visit CollegeLancer dot com, and do subscribe to the channel!",
+          "show": "Next: *Arrhenius & collision theory*",
+          "audio": "videos/C12-03-02-EN/audio/s20_l00.mp3",
+          "seconds": 13.728
+        }
+      ]
+    }
+  ],
+  "dub_of": "C12-03-02",
+  "language": "EN"
+}

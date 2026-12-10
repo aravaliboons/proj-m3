@@ -3,7 +3,7 @@
 Usage (from the studio folder):
     python tools/make_upload.py C12-02-01 [C12-02-S01 ...]     (no ids = every video waiting in 06_Upload/_incoming)
 
-For each video it copies 06_Upload/_incoming/<id>.mp4 (a fresh render) to 06_Upload/<id> - <title>.mp4
+For each video it copies 06_Upload/_incoming/<id>.mp4 (a fresh render) to 06_Upload/<language>/<id> - <title>.mp4 (Hindi, or English for <id>-EN)
 without re-encoding, then deletes the raw file, so 06_Upload keeps exactly one copy of every video
 (no quality loss) and moves the index to the front of the file (faststart), so YouTube can start
 processing while the upload is still running. The title comes from public/videos/<id>/script.json.
@@ -27,6 +27,14 @@ def safe(name: str) -> str:
     return re.sub(r"\s+", " ", name).strip(" .")[:150]
 
 
+# Videos go into a folder per language: 06_Upload/Hindi, 06_Upload/English (<id>-EN), ...
+LANG_DIRS = {"EN": "English"}  # anything else is an original Hindi video
+
+
+def lang_dir(vid: str) -> str:
+    return LANG_DIRS.get(vid.rsplit("-", 1)[-1], "Hindi")
+
+
 def make(vid: str) -> None:
     src = SRC / f"{vid}.mp4"
     if not src.exists():
@@ -34,10 +42,11 @@ def make(vid: str) -> None:
         return
     script = SCRIPTS / vid / "script.json"
     title = json.loads(script.read_text(encoding="utf-8-sig")).get("title", "") if script.exists() else ""
-    DST.mkdir(exist_ok=True)
-    for old in DST.glob(f"{vid} - *.mp4"):
+    dst = DST / lang_dir(vid)
+    dst.mkdir(parents=True, exist_ok=True)
+    for old in dst.glob(f"{vid} - *.mp4"):
         old.unlink()
-    out = DST / (f"{vid} - {safe(title)}.mp4" if title else f"{vid}.mp4")
+    out = dst / (f"{vid} - {safe(title)}.mp4" if title else f"{vid}.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-c", "copy", "-movflags", "+faststart", str(out)], check=True)
     src.unlink()
     print(f"upload copy: {out.name}  ({out.stat().st_size / 1e6:.1f} MB)")

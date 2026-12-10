@@ -1,0 +1,687 @@
+{
+  "id": "C12-03-04-EN",
+  "format": "long",
+  "title": "Chemical Kinetics Numericals: Rate Law, Half-Life & Arrhenius Solved",
+  "sources": [
+    "NCERT Chemistry Class XII Part I, Unit 3 Chemical Kinetics (Reprint 2026-27), Exercises 3.1 (i, iii, iv), 3.2, 3.3, 3.6, 3.8, 3.9, 3.10, 3.11, 3.13, 3.14, 3.16, 3.17, 3.18, 3.19, 3.25, 3.26, 3.28, 3.30. Formulas from sections 3.2-3.4 (rate law, units of k, eq 3.15 and 3.17 first order, eq 3.18-3.22 Arrhenius). All answers computed with these formulas (R = 8.314 J K-1 mol-1); exercise 3.3 rate constant used in mol L-1 s-1, the units of a zero order rate constant."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Kinetics numericals: step by step",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "Rate law, half-life, carbon dating and Arrhenius: do chemical kinetics numericals scare you? Today we'll solve them all, step by step.",
+          "show": "Kinetics numericals: *step by step*",
+          "tone": "question"
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. Get a pen and notebook, and pause the video at each question to try it yourself first.",
+          "show": "Pause → try → *check*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Formulas you need",
+      "data": {
+        "bullets": [
+          "Rate = k[A]ˣ[B]ʸ; order = x + y; units of k: (mol L⁻¹)¹⁻ⁿ s⁻¹",
+          "First order: k = (2.303/t) log([R]₀/[R]); t½ = 0.693/k",
+          "Amount left after n half-lives = (½)ⁿ",
+          "log(k₂/k₁) = Ea/2.303R · (T₂ − T₁)/(T₁T₂)"
+        ]
+      },
+      "lines": [
+        {
+          "say": "You'll need these four formulas: the rate law and the units of k; the first order integrated equation and half-life; after n half-lives, half to the power n remains; and the Arrhenius equation for two temperatures.",
+          "show": "Four formulas: *rate law, first order, t½, Arrhenius*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Q1: Order and units of k",
+      "data": {
+        "headers": [
+          "Rate law",
+          "Order",
+          "Units of k"
+        ],
+        "rows": [
+          [
+            "k[NO]²  (3NO → N₂O)",
+            "2",
+            "L mol⁻¹ s⁻¹"
+          ],
+          [
+            "k[H₂O₂][I⁻]",
+            "1 + 1 = 2",
+            "L mol⁻¹ s⁻¹"
+          ],
+          [
+            "k[CH₃CHO]^3/2",
+            "3/2",
+            "L^½ mol^−½ s⁻¹"
+          ],
+          [
+            "k[C₂H₅Cl]",
+            "1",
+            "s⁻¹"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Give the order and the units of k from these rate expressions. Nitric oxide squared: second order, units litres per mole per second. Hydrogen peroxide times iodide: one plus one, so second order, same units.",
+          "show": "Order 2 → *L mol⁻¹ s⁻¹*"
+        },
+        {
+          "say": "Acetaldehyde to the power three by two: order three by two, and units of moles per litre to the power one minus three by two, that is, litres to the power half, moles to the power minus half, per second. Ethyl chloride: first order, per second.",
+          "show": "Order 3/2 → *L^½ mol^−½ s⁻¹*;  order 1 → s⁻¹"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q2: Rate before and after",
+      "data": {
+        "bullets": [
+          "2A + B → A₂B;  Rate = k[A][B]²,  k = 2.0 × 10⁻⁶ mol⁻² L² s⁻¹",
+          "Initial: [A] = 0.1, [B] = 0.2 → Rate = 2.0 × 10⁻⁶ × 0.1 × 0.04 = 8.0 × 10⁻⁹ mol L⁻¹ s⁻¹",
+          "[A]: 0.1 → 0.06 (0.04 used) → B used = 0.02 → [B] = 0.18",
+          "Rate = 2.0 × 10⁻⁶ × 0.06 × (0.18)² ≈ 3.89 × 10⁻⁹ mol L⁻¹ s⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Two A plus B gives A two B. Rate equals k times A times B squared, and k equals two point zero times ten to the power minus six.",
+          "show": "*Rate = k[A][B]²*"
+        },
+        {
+          "say": "Initial rate: A is zero point one, B is zero point two. Rate equals two times ten to the power minus six, times zero point one, times zero point zero four, that is, eight point zero times ten to the power minus nine moles per litre per second.",
+          "show": "Initial rate = *8.0 × 10⁻⁹*"
+        },
+        {
+          "say": "Now A has fallen to zero point zero six, so zero point zero four was used. In the equation, A and B are in the ratio two to one, so zero point zero two of B was used, and zero point one eight is left.",
+          "show": "Trap: *[B] also falls* → 0.18",
+          "tone": "emph"
+        },
+        {
+          "say": "The new rate: two times ten to the power minus six, times zero point zero six, times zero point one eight squared. The answer is about three point eight nine times ten to the power minus nine.",
+          "show": "New rate ≈ *3.89 × 10⁻⁹* mol L⁻¹ s⁻¹"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q3: Zero order, rates of products",
+      "data": {
+        "bullets": [
+          "2NH₃ → N₂ + 3H₂ on Pt; zero order, k = 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹",
+          "Rate = −½ d[NH₃]/dt = d[N₂]/dt = ⅓ d[H₂]/dt = k",
+          "d[N₂]/dt = 2.5 × 10⁻⁴ mol L⁻¹ s⁻¹",
+          "d[H₂]/dt = 3 × 2.5 × 10⁻⁴ = 7.5 × 10⁻⁴ mol L⁻¹ s⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "The decomposition of ammonia on a platinum surface is zero order, with k equal to two point five times ten to the power minus four. What are the rates of formation of nitrogen and hydrogen?",
+          "show": "Zero order: *Rate = k*"
+        },
+        {
+          "say": "Rate equals minus half d ammonia by d t, equals d nitrogen by d t, equals one third d hydrogen by d t, and for zero order, all of these equal k.",
+          "show": "Divide by *coefficients*"
+        },
+        {
+          "say": "So the rate for nitrogen is two point five times ten to the power minus four, and for hydrogen, three times that, seven point five times ten to the power minus four moles per litre per second.",
+          "show": "N₂: *2.5 × 10⁻⁴*;  H₂: *7.5 × 10⁻⁴*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q4: Changing concentrations",
+      "data": {
+        "bullets": [
+          "Second order in a reactant: [R] × 2 → rate × 4;  [R] × ½ → rate × ¼",
+          "First order in A, second in B: Rate = k[A][B]²",
+          "[B] × 3 → rate × 9",
+          "[A] and [B] both × 2 → rate × 2 × 4 = 8"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "A reaction that is second order in one reactant. Double the concentration, and the rate becomes two squared, that is, four times. Halve it, and the rate becomes one quarter.",
+          "show": "×2 → *×4*;  ×½ → *×¼*"
+        },
+        {
+          "say": "Now a reaction is first order in A and second order in B. The differential rate equation: minus d R by d t equals k times A times B squared.",
+          "show": "*Rate = k[A][B]²*"
+        },
+        {
+          "say": "Triple B, and the rate becomes nine times.",
+          "show": "[B] ×3 → *×9*",
+          "tone": "quick"
+        },
+        {
+          "say": "And double both A and B, and the rate becomes two times four, that is, eight times.",
+          "show": "Both ×2 → *×8*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Q5: Average rate from data",
+      "data": {
+        "headers": [
+          "t / s",
+          "0",
+          "30",
+          "60",
+          "90"
+        ],
+        "rows": [
+          [
+            "[A] / mol L⁻¹",
+            "0.55",
+            "0.31",
+            "0.17",
+            "0.085"
+          ]
+        ],
+        "rowLines": [
+          0
+        ],
+        "footer": "rav (30–60 s) = (0.31 − 0.17)/30 = 4.67 × 10⁻³ mol L⁻¹ s⁻¹",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "Data is given for a pseudo first order reaction in water. Find the average rate between thirty and sixty seconds.",
+          "show": "Average rate, *30–60 s*"
+        },
+        {
+          "say": "Average rate equals minus delta A by delta t: zero point three one minus zero point one seven, that is zero point one four, divided by thirty. Answer: four point six seven times ten to the power minus three moles per litre per second.",
+          "show": "rav = *4.67 × 10⁻³* mol L⁻¹ s⁻¹",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Q6: Order from initial rates",
+      "data": {
+        "headers": [
+          "[A] / mol L⁻¹",
+          "[B] / mol L⁻¹",
+          "r₀ / mol L⁻¹ s⁻¹"
+        ],
+        "rows": [
+          [
+            "0.20",
+            "0.30",
+            "5.07 × 10⁻⁵"
+          ],
+          [
+            "0.20",
+            "0.10",
+            "5.07 × 10⁻⁵"
+          ],
+          [
+            "0.40",
+            "0.05",
+            "1.43 × 10⁻⁴"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ],
+        "footer": "Order w.r.t. A ≈ 1.5;  w.r.t. B = 0",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "In the first two rows, A is the same, and B goes from zero point three to zero point one, but the rate doesn't change. So the order with respect to B is zero.",
+          "show": "[B] changes, rate same → *order in B = 0*"
+        },
+        {
+          "say": "In the third row, A is doubled, and B has no effect. The rate goes from five point zero seven to one point four three times ten to the power minus four, that is, two point eight two times.",
+          "show": "[A] ×2 → rate *×2.82*"
+        },
+        {
+          "say": "Two to the power x equals two point eight two, so x is about one point five. So the order with respect to A is one point five.",
+          "show": "2ˣ = 2.82 → *x ≈ 1.5*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Q7: Rate law and rate constant",
+      "data": {
+        "headers": [
+          "Exp.",
+          "[A] / mol L⁻¹",
+          "[B] / mol L⁻¹",
+          "Rate of D / mol L⁻¹ min⁻¹"
+        ],
+        "rows": [
+          [
+            "I",
+            "0.1",
+            "0.1",
+            "6.0 × 10⁻³"
+          ],
+          [
+            "II",
+            "0.3",
+            "0.2",
+            "7.2 × 10⁻²"
+          ],
+          [
+            "III",
+            "0.3",
+            "0.4",
+            "2.88 × 10⁻¹"
+          ],
+          [
+            "IV",
+            "0.4",
+            "0.1",
+            "2.40 × 10⁻²"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "footer": "Rate = k[A][B]²;  k = 6.0 mol⁻² L² min⁻¹",
+        "footerLine": 3
+      },
+      "lines": [
+        {
+          "say": "Two A plus B gives C plus D. Compare experiments one and four: B is the same, A goes from zero point one to zero point four, that is four times, and the rate also becomes four times. So it is first order in A.",
+          "show": "I vs IV: [A] ×4, rate ×4 → *order 1 in A*"
+        },
+        {
+          "say": "Experiments two and three: A is the same, B is doubled, and the rate goes from zero point zero seven two to zero point two eight eight, that is four times. So it is second order in B.",
+          "show": "II vs III: [B] ×2, rate ×4 → *order 2 in B*"
+        },
+        {
+          "say": "Rate law: rate equals k times A times B squared. From experiment one, k equals six times ten to the power minus three, divided by zero point one times zero point zero one.",
+          "show": "*Rate = k[A][B]²*"
+        },
+        {
+          "say": "k equals six point zero moles to the power minus two, litres squared, per minute.",
+          "show": "*k = 6.0 mol⁻² L² min⁻¹*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q8: Half-life from k (first order)",
+      "data": {
+        "bullets": [
+          "t½ = 0.693/k",
+          "k = 200 s⁻¹ → t½ = 3.47 × 10⁻³ s",
+          "k = 2 min⁻¹ → t½ = 0.35 min",
+          "k = 4 years⁻¹ → t½ = 0.173 years"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "For first order, t half equals zero point six nine three by k.",
+          "show": "*t½ = 0.693/k*",
+          "tone": "key"
+        },
+        {
+          "say": "If k is two hundred per second, t half is three point four seven times ten to the power minus three seconds. If it is two per minute, zero point three five minute. And if it is four per year, zero point one seven three year.",
+          "show": "3.47 × 10⁻³ s;  0.35 min;  *0.173 y*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "halflife",
+      "title": "Q9: Carbon dating",
+      "data": {
+        "tlabel": "5730 y",
+        "mark": 0.8,
+        "markLabel": "80% left → ≈ 1845 years",
+        "reveal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "The radioactive half-life of carbon fourteen is five thousand seven hundred and thirty years. An archaeological wood sample has only eighty percent of the carbon fourteen found in a living tree. What is the age of the sample?",
+          "show": "C-14: t½ = 5730 y;  *80% left*"
+        },
+        {
+          "say": "Radioactive decay is first order. k equals zero point six nine three by five seven three zero. Then t equals two point three zero three by k, times log one hundred by eighty. Answer: about one thousand eight hundred and forty five years.",
+          "show": "Age ≈ *1845 years*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q10: Time to fall to 1/16",
+      "data": {
+        "bullets": [
+          "First order, k = 60 s⁻¹",
+          "1/16 = (½)⁴ → 4 half-lives",
+          "t = (2.303/60) log 16 = 4.62 × 10⁻² s"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "A first order reaction, with k equal to sixty per second. How long for the concentration to fall to one sixteenth of the initial value?",
+          "show": "[R] → *[R]₀/16*"
+        },
+        {
+          "say": "Shortcut: one sixteenth equals half to the power four, that is, four half-lives.",
+          "show": "1/16 = (½)⁴ → *4 half-lives*",
+          "tone": "emph"
+        },
+        {
+          "say": "By the formula: t equals two point three zero three by sixty, times log sixteen, that is, four point six two times ten to the power minus two seconds.",
+          "show": "t = *4.62 × 10⁻² s*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q11: Strontium-90 in bones",
+      "data": {
+        "bullets": [
+          "⁹⁰Sr: t½ = 28.1 years; 1 mg absorbed",
+          "Left = 1 mg × (½)^(t/28.1)",
+          "After 10 years: ≈ 0.781 mg",
+          "After 60 years: ≈ 0.228 mg"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Strontium ninety, formed in a nuclear explosion, has a half-life of twenty eight point one years. If one milligram is absorbed into a newborn baby's bones in place of calcium, and not lost metabolically, how much will remain?",
+          "show": "⁹⁰Sr: t½ = *28.1 y*, 1 mg"
+        },
+        {
+          "say": "The amount left equals one milligram times half to the power t by twenty eight point one.",
+          "show": "Left = 1 mg × *(½)^(t/28.1)*"
+        },
+        {
+          "say": "After ten years, about zero point seven eight one milligram, and after sixty years, about zero point two two eight milligram.",
+          "show": "10 y: *0.781 mg*;  60 y: *0.228 mg*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q12: 99% vs 90% completion",
+      "data": {
+        "bullets": [
+          "99%: t = (2.303/k) log(100/1) = 2 × 2.303/k",
+          "90%: t = (2.303/k) log(100/10) = 2.303/k",
+          "t(99%) = 2 × t(90%)"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Show that for first order, the time for ninety nine percent completion is twice the time for ninety percent. At ninety nine percent, one percent is left: t equals two point three zero three by k, times log one hundred, that is, two times two point three zero three by k.",
+          "show": "99%: t = *2 × 2.303/k*"
+        },
+        {
+          "say": "At ninety percent, ten percent is left: t equals two point three zero three by k, times log ten, that is, two point three zero three by k.",
+          "show": "90%: t = *2.303/k*"
+        },
+        {
+          "say": "So the time for ninety nine percent is exactly twice that for ninety percent. Proved!",
+          "show": "t(99%) = *2 × t(90%)*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q13: Half-life from % decomposed",
+      "data": {
+        "bullets": [
+          "First order: 30% decomposed in 40 min → 70% left",
+          "k = (2.303/40) log(100/70) ≈ 8.92 × 10⁻³ min⁻¹",
+          "t½ = 0.693/k ≈ 77.7 min"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "In a first order reaction, thirty percent decomposes in forty minutes. So seventy percent is left.",
+          "show": "30% gone → *70% left*"
+        },
+        {
+          "say": "k equals two point three zero three by forty, times log one hundred by seventy, about eight point nine two times ten to the power minus three per minute.",
+          "show": "k ≈ *8.92 × 10⁻³ min⁻¹*"
+        },
+        {
+          "say": "t half equals zero point six nine three by k, that is, about seventy seven point seven minutes.",
+          "show": "*t½ ≈ 77.7 min*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q14: Sucrose left after 8 hours",
+      "data": {
+        "bullets": [
+          "Sucrose → glucose + fructose (acid), first order, t½ = 3.00 h",
+          "8 h = 8/3 half-lives",
+          "Fraction left = (½)^(8/3) ≈ 0.157"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "In acid solution, sucrose decomposes into glucose and fructose by a first order rate law, with a half-life of three hours. What fraction will remain after eight hours?",
+          "show": "t½ = 3 h;  t = *8 h*"
+        },
+        {
+          "say": "Eight hours is eight by three half-lives. The fraction equals half to the power eight by three, about zero point one five seven, that is, about sixteen percent.",
+          "show": "(½)^(8/3) ≈ *0.157*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q15: Ea from an Arrhenius expression",
+      "data": {
+        "bullets": [
+          "k = (4.5 × 10¹¹ s⁻¹) e^(−28000 K/T)",
+          "Compare with k = A e^(−Ea/RT) → Ea/R = 28000 K",
+          "Ea = 28000 × 8.314 ≈ 232.8 kJ mol⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "For the decomposition of a hydrocarbon, k equals four point five times ten to the power eleven, times e to the power minus twenty eight thousand kelvin by T. What is E a?",
+          "show": "k = 4.5 × 10¹¹ *e^(−28000/T)*"
+        },
+        {
+          "say": "Comparing with the Arrhenius equation: E a by R equals twenty eight thousand kelvin. So E a equals twenty eight thousand times eight point three one four, about two hundred and thirty two point eight kilojoules per mole.",
+          "show": "*Ea ≈ 232.8 kJ mol⁻¹*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q16: Ea when rate quadruples",
+      "data": {
+        "bullets": [
+          "Rate × 4 from 293 K to 313 K",
+          "log 4 = Ea/(2.303 × 8.314) × (20/(293 × 313))",
+          "Ea ≈ 52.9 kJ mol⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "When the temperature goes from two ninety three to three thirteen kelvin, the rate becomes four times. Find E a, assuming it does not change with temperature.",
+          "show": "293 → 313 K: rate *×4*"
+        },
+        {
+          "say": "Log four equals E a by two point three zero three R, times twenty divided by two ninety three times three thirteen.",
+          "show": "log 4 = Ea/2.303R · 20/(293 × 313)"
+        },
+        {
+          "say": "Solving, E a is about fifty two point nine kilojoules per mole.",
+          "show": "*Ea ≈ 52.9 kJ mol⁻¹*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Q17: Temperature for a new k",
+      "data": {
+        "bullets": [
+          "k₁ = 4.5 × 10³ s⁻¹ at 10°C (283 K); Ea = 60 kJ mol⁻¹",
+          "k₂ = 1.5 × 10⁴ s⁻¹ → T₂ = ?",
+          "log(1.5 × 10⁴ / 4.5 × 10³) = 0.523 = (60000/19.15)(1/283 − 1/T₂)",
+          "T₂ ≈ 297 K (about 24°C)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "At ten degrees Celsius, that is two eighty three kelvin, k is four point five times ten to the power three per second, and the activation energy is sixty kilojoules per mole. At what temperature will k be one point five times ten to the power four?",
+          "show": "283 K → T₂ for k = *1.5 × 10⁴*"
+        },
+        {
+          "say": "Log k two by k one, that is log three point three three, equals zero point five two three. This equals sixty thousand by nineteen point one five, times one by two eighty three minus one by T two.",
+          "show": "0.523 = (60000/19.15)(1/283 − 1/T₂)"
+        },
+        {
+          "say": "Solving, T two is about two ninety seven kelvin, that is, about twenty four degrees Celsius.",
+          "show": "*T₂ ≈ 297 K*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Exam tips",
+      "data": {
+        "bullets": [
+          "Divide rates by stoichiometric coefficients",
+          "When one reactant is used, the other falls too (by ratio)",
+          "Use (½)ⁿ shortcut for whole half-lives",
+          "Always use T in kelvin in Arrhenius",
+          "Keep units of k consistent with time unit"
+        ]
+      },
+      "lines": [
+        {
+          "say": "Exam tips: divide the rates by the coefficients; when one reactant is used up, the other also falls in ratio; for whole half-lives, use the half to the power n shortcut; in Arrhenius, temperature is always in kelvin; and match the units of k to the unit of time.",
+          "show": "Coefficients, *kelvin*, units",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Chemical Kinetics: complete!",
+      "lines": [
+        {
+          "say": "Chemical kinetics is complete! Watch the earlier videos for revision. Which topic do you want next? Tell us in the comments. Visit CollegeLancer dot com, and do subscribe to the channel!",
+          "show": "Chemical Kinetics *complete* ✔"
+        }
+      ]
+    }
+  ],
+  "dub_of": "C12-03-04",
+  "language": "EN"
+}

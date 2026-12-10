@@ -54,4 +54,4 @@ Get-ChildItem "$work\part*.mp4" | Sort-Object Name | ForEach-Object { "file '$($
 ffmpeg -y -v error -f concat -safe 0 -i $list -i "$work\audio.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest "$OutDir\$VideoId.mp4"
 if ($LASTEXITCODE -ne 0) { throw 'joining failed' }
 "DONE: $VideoId  total {0:N1} min" -f ((Get-Date) - $start).TotalMinutes
-& python -I "$PSScriptRoot\make_upload.py" $VideoId   # -> 06_Upload\<id> - <title>.mp4
+& python -I "$PSScriptRoot\make_upload.py" $VideoId   # -> 06_Upload\<language>\<id> - <title>.mp4
