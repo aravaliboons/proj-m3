@@ -532,3 +532,58 @@ export const Shell: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Equipotential surfaces: (a) point charge, concentric circles crossed at right angles by radial field lines;
+// (b) uniform field, parallel planes normal to the field. data: {pointLine: 0, uniformLine: 1, labels: {point, uniform}}
+export const Equipotential: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const pA = interpolate(frame - at(lineStarts, (d.pointLine as number) ?? 0), [0, 30], [0, 1], clamp);
+  const uA = interpolate(frame - at(lineStarts, (d.uniformLine as number) ?? 1), [0, 30], [0, 1], clamp);
+  const panelW = s.vertical ? s.w : s.w * 0.48;
+  const panelH = s.vertical ? s.h * 0.36 : s.h * 0.7;
+  const p1x = s.x + panelW / 2;
+  const p1y = s.y + 90 + panelH / 2;
+  const p2x = s.vertical ? p1x : s.x + s.w - panelW / 2;
+  const p2y = s.vertical ? p1y + panelH + 110 : p1y;
+  const R = Math.min(panelW, panelH) * 0.46;
+  const labelY = (cy: number) => cy + panelH / 2 + (s.vertical ? -10 : 10);
+  const vals = ['V₁', 'V₂', 'V₃'];
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <g opacity={pA}>
+          {Array.from({length: 12}).map((_, k) => {
+            const a = (k / 12) * Math.PI * 2;
+            return <Arrow key={k} x1={p1x + Math.cos(a) * 40} y1={p1y + Math.sin(a) * 40} x2={p1x + Math.cos(a) * R} y2={p1y + Math.sin(a) * R} color={C.cyan} w={3} o={0.9} />;
+          })}
+          {[0.33, 0.6, 0.87].map((f, k) => (
+            <g key={k}>
+              <circle cx={p1x} cy={p1y} r={R * f} fill="none" stroke={C.accent} strokeWidth={4} strokeDasharray="12 9" />
+              <text x={p1x + R * f * 0.71 + 8} y={p1y - R * f * 0.71 - 8} fontFamily={FONT} fontSize={30} fontWeight={800} fill={C.accent}>{vals[k]}</text>
+            </g>
+          ))}
+          <Charge x={p1x} y={p1y} r={32} sign={1} />
+        </g>
+        <g opacity={uA}>
+          {[-2, -1, 0, 1, 2].map((k) => (
+            <Arrow key={k} x1={p2x - panelW * 0.45} y1={p2y + k * panelH * 0.18} x2={p2x + panelW * 0.45} y2={p2y + k * panelH * 0.18} color={C.cyan} w={3} o={0.9} />
+          ))}
+          {[-1, 0, 1].map((k, i) => (
+            <g key={k}>
+              <line x1={p2x + k * panelW * 0.28} y1={p2y - panelH * 0.42} x2={p2x + k * panelW * 0.28} y2={p2y + panelH * 0.42} stroke={C.accent} strokeWidth={4} strokeDasharray="12 9" />
+              <text x={p2x + k * panelW * 0.28 + 10} y={p2y - panelH * 0.42 + 6} fontFamily={FONT} fontSize={30} fontWeight={800} fill={C.accent}>{vals[i]}</text>
+            </g>
+          ))}
+          <text x={p2x + panelW * 0.45} y={p2y - panelH * 0.36 - 20} textAnchor="end" fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.cyan}>E</text>
+        </g>
+      </svg>
+      <Tag x={p1x - panelW * 0.45} y={labelY(p1y)} w={panelW * 0.9} p={pA} color={C.accent} size={36}>{lb.point ?? 'Point charge: concentric spheres'}</Tag>
+      <Tag x={p2x - panelW * 0.45} y={labelY(p2y)} w={panelW * 0.9} p={uA} color={C.accent} size={36}>{lb.uniform ?? 'Uniform field: parallel planes'}</Tag>
+    </div>
+  );
+};
