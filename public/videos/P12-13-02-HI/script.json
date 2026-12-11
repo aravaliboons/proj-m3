@@ -1,0 +1,1128 @@
+{
+  "id": "P12-13-02-HI",
+  "format": "long",
+  "title": "Mass Defect, Binding Energy, Nuclear Fission और Fusion",
+  "sources": [
+    "NCERT Physics Part II, Nuclei (leph205, Reprint 2026-27): 13.4.1 Einstein: mass is a form of energy, E = m c^2; 1 g -> 9e13 J; verified in nuclear reactions; 13.4.2 nuclear mass is always less than the sum of its nucleons; oxygen-16 (8 p, 8 n) is lighter by 0.13691 u; mass defect dM = [Z mp + (A - Z) mn] - M; binding energy Eb = dM c^2 must be supplied to separate the nucleons; 1 u = 931.5 MeV/c^2, so oxygen-16 dM = 127.5 MeV/c^2; binding energy per nucleon Ebn = Eb / A; curve: nearly constant (about 8 MeV) for 30 < A < 170, maximum about 8.75 MeV at A = 56, 7.6 MeV at A = 238, lower for light (A < 30) and heavy (A > 170) nuclei; A = 240 splitting into two A = 120 releases energy; very light nuclei joining release energy (source of the Sun's energy); 13.7 chemical energies are eV, nuclear MeV: a million times more; 1 kg uranium fission 1e14 J vs 1 kg coal 1e7 J; 13.7.1 fission: uranium-235 + neutron -> uranium-236 -> barium-144 + krypton-89 + 3 neutrons (also other pairs); fragments radioactive; about 200 MeV per fission (estimate: Ebn 7.6 -> 8.5 MeV, gain 0.9 x 240 = 216 MeV); energy appears as kinetic energy then heat; nuclear reactors produce electricity from fission; atom bomb = uncontrolled fission; 13.7.2 fusion: light nuclei fuse, energy released; Coulomb barrier for two protons about 400 keV, average-energy temperature about 3e9 K; thermonuclear fusion powers stars; Sun's core 1.5e7 K, so fusion uses protons with energies far above average; proton-proton cycle: net 4 hydrogen atoms -> helium-4 + 26.7 MeV; 13.7.3 controlled fusion: plasma at about 1e8 K, hard to confine; countries including India are developing it"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Where does nuclear energy come from?",
+      "data": {
+        "emoji": "☢️"
+      },
+      "lines": [
+        {
+          "say": "एक kilogram coal से लगभग एक करोड़ joule मिलते हैं। एक kilogram uranium, reactor में, लगभग दस की power चौदह joule देता है: एक करोड़ गुना ज़्यादा। इतनी energy आती कहाँ से है?",
+          "show": "Uranium vs coal: *10 million×*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: mass defect, binding energy, fission और fusion।",
+          "show": "Binding energy, *fission & fusion*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Mass is energy",
+      "data": {
+        "formula": "E = m c²",
+        "size": 110,
+        "terms": [
+          [
+            "c",
+            "3 × 10⁸ m/s"
+          ],
+          [
+            "1 gram",
+            "9 × 10¹³ J"
+          ],
+          [
+            "1 u",
+            "931.5 MeV"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Einstein ने दिखाया कि mass भी energy का एक रूप है, और दोनों एक-दूसरे में बदल सकते हैं। Mass m के बराबर energy है m c square, जहाँ c light की speed है।",
+          "show": "E = mc²",
+          "tone": "key"
+        },
+        {
+          "say": "क्योंकि c square बहुत बड़ा है, एक gram matter नौ गुणा दस की power तेरह joule के बराबर है। Nuclear reactions ने इस relation को बार-बार सही साबित किया है।",
+          "show": "1 g → *9 × 10¹³ J*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Mass defect and binding energy",
+      "data": {
+        "formula": "Eb = ΔM c²",
+        "size": 100,
+        "terms": [
+          [
+            "ΔM",
+            "[Z mp + (A − Z) mn] − M"
+          ],
+          [
+            "Oxygen-16",
+            "ΔM = 0.13691 u"
+          ],
+          [
+            "Eb",
+            "≈ 127.5 MeV"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब एक surprise। Nucleus हमेशा अपने अलग-अलग protons और neutrons से हल्का होता है। Oxygen सोलह का nucleus अपने आठ protons और आठ neutrons से लगभग point एक तीन सात u हल्का है। ये missing mass, mass defect है।",
+          "show": "Nucleus < sum of its parts",
+          "tone": "key"
+        },
+        {
+          "say": "Nucleus को तोड़ने के लिए उतनी energy देनी पड़ती है: binding energy, delta M c square। Oxygen सोलह के लिए ये लगभग एक सौ साढ़े सत्ताईस million electron volts है।",
+          "show": "Eb = *ΔM c²*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Binding energy per nucleon",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                130,
+                460
+              ],
+              [
+                130,
+                50
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                130,
+                460
+              ],
+              [
+                960,
+                460
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "text",
+            "x": 960,
+            "y": 495,
+            "t": "mass number A",
+            "color": "#b9c3ff",
+            "size": 26,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 145,
+            "y": 45,
+            "t": "Eb/A (MeV)",
+            "color": "#b9c3ff",
+            "size": 26,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 115,
+            "y": 148.0,
+            "t": "8",
+            "color": "#b9c3ff",
+            "size": 24,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                125,
+                140.0
+              ],
+              [
+                135,
+                140.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                136.6,
+                405.7
+              ],
+              [
+                143.1,
+                348.0
+              ],
+              [
+                149.7,
+                301.8
+              ],
+              [
+                162.8,
+                235.0
+              ],
+              [
+                182.5,
+                176.5
+              ],
+              [
+                208.7,
+                139.6
+              ],
+              [
+                235.0,
+                123.7
+              ],
+              [
+                261.2,
+                116.5
+              ],
+              [
+                287.4,
+                112.9
+              ],
+              [
+                313.7,
+                110.7
+              ],
+              [
+                359.6,
+                113.5
+              ],
+              [
+                425.2,
+                118.6
+              ],
+              [
+                523.6,
+                126.2
+              ],
+              [
+                622.0,
+                133.8
+              ],
+              [
+                720.4,
+                141.3
+              ],
+              [
+                818.8,
+                148.9
+              ],
+              [
+                910.6,
+                156.0
+              ]
+            ],
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "dot",
+            "x": 313.7,
+            "y": 110.0,
+            "r": 9,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 323.7,
+            "y": 88.0,
+            "t": "peak ≈ 8.75 MeV, A = 56",
+            "color": "#ffcc33",
+            "size": 26,
+            "anchor": "start",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 910.6,
+            "y": 156.0,
+            "r": 9,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 910.6,
+            "y": 196.0,
+            "t": "7.6 MeV, A = 238",
+            "color": "#ff6b6b",
+            "size": 24,
+            "anchor": "end",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                900.6,
+                61.0
+              ],
+              [
+                589.2,
+                29.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 753.2,
+            "y": 17.0,
+            "t": "fission",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                143.1,
+                360.0
+              ],
+              [
+                175.9,
+                200.0
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 187.9,
+            "y": 260.0,
+            "t": "fusion",
+            "color": "#7ee787",
+            "size": 28,
+            "anchor": "start",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Eb/A ≈ 8 MeV for 30 < A < 170",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Maximum near A = 56",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Both move towards the peak",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Nucleus कितनी मज़बूती से बँधा है, इसका बेहतर measure है binding energy per nucleon: E b बटा A। मध्यम size के nuclei के लिए, A तीस से एक सौ सत्तर के बीच, ये लगभग constant है, लगभग आठ million electron volts। ऐसा इसलिए क्योंकि nuclear force short-range है।",
+          "show": "Nearly constant: *≈ 8 MeV*"
+        },
+        {
+          "say": "Curve का peak लगभग आठ point सात पाँच million electron volts पर, A बराबर छप्पन के पास है, और A बराबर दो सौ अड़तीस पर ये सात point छह तक गिर जाता है। हल्के nuclei भी कम मज़बूती से बँधे हैं।",
+          "show": "Peak near *A = 56*",
+          "tone": "key"
+        },
+        {
+          "say": "तो energy दो तरीकों से निकलती है: जब भारी nucleus मध्यम nuclei में टूटता है, जिसे fission कहते हैं, और जब हल्के nuclei जुड़कर भारी बनते हैं, जिसे fusion कहते हैं। दोनों में nucleons ज़्यादा मज़बूती से बँध जाते हैं।",
+          "show": "*Fission* or *fusion* releases energy",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Nuclear fission",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 250.0,
+            "y": 250.0,
+            "r": 13,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 268.1,
+            "y": 263.8,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 247.1,
+            "y": 272.6,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 229.0,
+            "y": 258.8,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 231.9,
+            "y": 236.2,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 252.9,
+            "y": 227.4,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 271.0,
+            "y": 241.2,
+            "r": 13,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 292.1,
+            "y": 267.2,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 277.9,
+            "y": 286.0,
+            "r": 13,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 256.1,
+            "y": 295.1,
+            "r": 13,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 232.8,
+            "y": 292.1,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 214.0,
+            "y": 277.9,
+            "r": 13,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 204.9,
+            "y": 256.1,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 207.9,
+            "y": 232.8,
+            "r": 13,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 222.1,
+            "y": 214.0,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 243.9,
+            "y": 204.9,
+            "r": 13,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 267.2,
+            "y": 207.9,
+            "r": 13,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 286.0,
+            "y": 222.1,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 295.1,
+            "y": 243.9,
+            "r": 13,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 315.6,
+            "y": 268.7,
+            "r": 13,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                30,
+                250
+              ],
+              [
+                150,
+                250
+              ]
+            ],
+            "color": "#c9d1ee",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 30,
+            "y": 250,
+            "r": 10,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 120,
+            "t": "uranium-235",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 60,
+            "y": 215,
+            "t": "neutron",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                370,
+                250
+              ],
+              [
+                560,
+                160
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                370,
+                250
+              ],
+              [
+                560,
+                360
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640.0,
+            "y": 140.0,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 659.8,
+            "y": 147.0,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 643.9,
+            "y": 160.6,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 624.0,
+            "y": 153.7,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 620.2,
+            "y": 133.0,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 636.1,
+            "y": 119.4,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 656.0,
+            "y": 126.3,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 681.9,
+            "y": 143.3,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 674.6,
+            "y": 163.8,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 658.1,
+            "y": 177.9,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 636.7,
+            "y": 181.9,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640.0,
+            "y": 380.0,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 658.6,
+            "y": 389.8,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640.8,
+            "y": 401.0,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 622.2,
+            "y": 391.2,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 621.4,
+            "y": 370.2,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 639.2,
+            "y": 359.0,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 657.8,
+            "y": 368.8,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 681.2,
+            "y": 388.2,
+            "r": 12,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 671.6,
+            "y": 407.7,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 150,
+            "t": "barium-144",
+            "color": "#b9c3ff",
+            "size": 26,
+            "anchor": "start",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 390,
+            "t": "krypton-89",
+            "color": "#b9c3ff",
+            "size": 26,
+            "anchor": "start",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                680,
+                260
+              ],
+              [
+                900,
+                230
+              ]
+            ],
+            "color": "#c9d1ee",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                680,
+                260
+              ],
+              [
+                920,
+                270
+              ]
+            ],
+            "color": "#c9d1ee",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                680,
+                260
+              ],
+              [
+                890,
+                305
+              ]
+            ],
+            "color": "#c9d1ee",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 960,
+            "y": 260,
+            "t": "3 n",
+            "color": "#c9d1ee",
+            "size": 28,
+            "anchor": "end",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 480,
+            "t": "≈ 200 MeV per fission",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "n + uranium-235 → uranium-236",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "→ barium-144 + krypton-89 + 3 neutrons",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Reactors: controlled; atom bomb: uncontrolled",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Fission में एक neutron, uranium दो सौ पैंतीस nucleus से टकराता है। वो unstable होकर दो मध्यम nuclei में टूट जाता है, जैसे barium और krypton,",
+          "show": "Neutron hits *uranium-235*"
+        },
+        {
+          "say": "और दो या तीन और neutrons छोड़ता है। Fragments radioactive होते हैं।",
+          "show": "Splits, plus *more neutrons*"
+        },
+        {
+          "say": "हर fission में लगभग दो सौ million electron volts निकलते हैं। हम इसका अंदाज़ा लगा सकते हैं: per nucleon सात point छह से लगभग आठ point पाँच तक जाने में हर एक को लगभग point नौ मिलता है, और दो सौ चालीस गुणा point नौ लगभग दो सौ सोलह है। ये energy nuclear reactors में heat बनकर बिजली बनाती है, और atom bomb में बिना control के निकलती है।",
+          "show": "≈ *200 MeV* per fission",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Nuclear fusion",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 160,
+            "y": 140,
+            "r": 16,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 160,
+            "y": 220,
+            "r": 16,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 160,
+            "y": 300,
+            "r": 16,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 160,
+            "y": 380,
+            "r": 16,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 160,
+            "y": 60,
+            "t": "4 hydrogen",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                220,
+                290
+              ],
+              [
+                450,
+                290
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 560.0,
+            "y": 290.0,
+            "r": 18,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 588.0,
+            "y": 304.4,
+            "r": 18,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 561.6,
+            "y": 321.5,
+            "r": 18,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 533.5,
+            "y": 307.1,
+            "r": 18,
+            "color": "#9aa4c7",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 200,
+            "t": "helium-4",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 300,
+            "t": "+ 26.7 MeV",
+            "color": "#ffcc33",
+            "size": 36,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 470,
+            "t": "Barrier ≈ 400 keV for two protons",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Proton-proton cycle in the Sun",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Net: 26.7 MeV per helium nucleus",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Thermonuclear fusion powers the stars",
+            "line": 2,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Fusion में हल्के nuclei जुड़कर भारी nucleus बनाते हैं। Sun में, proton-proton cycle नाम की steps की chain से, चार hydrogen atoms आख़िर में एक helium atom बनते हैं।",
+          "show": "4 hydrogen → *helium*"
+        },
+        {
+          "say": "कुल energy निकलती है छब्बीस point सात million electron volts।",
+          "show": "+ *26.7 MeV*",
+          "tone": "key"
+        },
+        {
+          "say": "लेकिन nuclei positive हैं और एक-दूसरे को repel करते हैं। दो protons को लगभग चार लाख electron volts की barrier पार करनी होती है, जिसके लिए बहुत ऊँचा temperature चाहिए। इसीलिए इसे thermonuclear fusion कहते हैं, और यही हर star को power देता है।",
+          "show": "Needs *very* high temperatures",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Fission vs fusion",
+      "data": {
+        "headers": [
+          "",
+          "Fission",
+          "Fusion"
+        ],
+        "rows": [
+          [
+            "Nuclei",
+            "heavy split",
+            "light join"
+          ],
+          [
+            "Example",
+            "uranium-235",
+            "hydrogen → helium"
+          ],
+          [
+            "Energy",
+            "≈ 200 MeV",
+            "26.7 MeV (4 H → He)"
+          ],
+          [
+            "Use",
+            "power plants",
+            "stars; reactors in development"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो compare करें। Fission, uranium जैसे भारी nuclei को तोड़ता है; fusion, hydrogen जैसे हल्के nuclei को जोड़ता है। Fission से आज nuclear power plants चलते हैं। Controlled fusion के लिए लगभग दस करोड़ kelvin का plasma चाहिए, जिसे कोई container नहीं रोक सकता, इसलिए India समेत कई देश अभी इसे develop कर रहे हैं।",
+          "show": "Split heavy vs *join light*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "E = mc²",
+          "Eb = ΔM c²",
+          "Eb/A peaks near A = 56",
+          "Fission and fusion release energy"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Mass energy है, E बराबर m c square। Nucleus अपने parts से हल्का है, और mass defect गुणा c square उसकी binding energy है। Binding energy per nucleon, A बराबर छप्पन के पास, iron के आसपास peak करती है। इसलिए भारी nuclei को तोड़ना, fission, और हल्के nuclei को जोड़ना, fusion, दोनों energy देते हैं, chemical reactions से लाखों गुना ज़्यादा।",
+          "show": "Nuclear energy in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: energy bands और semiconductors।",
+          "show": "Next: *semiconductors*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-13-02-EN"
+}
