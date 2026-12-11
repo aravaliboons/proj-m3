@@ -1,0 +1,415 @@
+{
+  "id": "P12-01-02-EN",
+  "format": "long",
+  "title": "Electric Field, Field Lines & Electric Dipole Explained",
+  "sources": [
+    "NCERT Physics Part I, Electric Charges and Fields (leph101, Reprint 2026-27): 1.7 electric field E = Q/(4 pi eps0 r^2), F = qE, unit N/C, field = force on a unit positive test charge, source and test charge, independent of q, radially outward for +Q and inward for -Q, same magnitude on a sphere; 1.7.1 field of a system of charges by superposition; 1.7.2 field is a property of the charges, true significance in time-dependent phenomena (signals at most c); 1.8 field lines (Faraday's lines of force), density shows strength, tangent gives direction; properties: start on + end on -, continuous in charge-free region, never cross, no closed loops; 1.10 dipole: q and -q, 2a apart, direction -q to +q, p = q x 2a, total charge zero but field not zero, falls as 1/r^3; axial E = 2p/(4 pi eps0 r^3), equatorial E = -p/(4 pi eps0 r^3) for r >> a; polar molecules (water) vs non-polar (carbon dioxide, methane); 1.11 dipole in uniform field: net force zero, torque 2qaE sin(theta) = p E sin(theta), tau = p x E, aligns p with E"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Force without touching",
+      "data": {
+        "emoji": "🤔"
+      },
+      "lines": [
+        {
+          "say": "Two charges push or pull each other without ever touching. So what is in the empty space between them? The answer is one of the biggest ideas in physics: the electric field.",
+          "show": "What fills the *empty space*?",
+          "tone": "question",
+          "audio": "videos/P12-01-02-EN/audio/s00_l00.mp3",
+          "seconds": 9.888
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: the electric field, field lines, and the electric dipole.",
+          "show": "Field, field lines, *dipole*",
+          "audio": "videos/P12-01-02-EN/audio/s00_l01.mp3",
+          "seconds": 7.512
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "What is an electric field?",
+      "data": {
+        "formula": "E = F / q",
+        "size": 110,
+        "terms": [
+          [
+            "E of a point charge",
+            "Q / (4πε₀ r²)"
+          ],
+          [
+            "Force on a charge q",
+            "q E"
+          ],
+          [
+            "Unit of E",
+            "N/C"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "A charge Q fills the space around it with an electric field. Bring another charge q to any point, and the field there pushes or pulls it. The force is F equals q times E.",
+          "show": "F = q E",
+          "tone": "key",
+          "audio": "videos/P12-01-02-EN/audio/s01_l00.mp3",
+          "seconds": 11.256
+        },
+        {
+          "say": "So the field at a point is the force a unit positive test charge would feel there. Its unit is newton per coulomb. For a point charge, E equals Q over four pi epsilon nought r squared.",
+          "show": "Unit: *N/C*",
+          "audio": "videos/P12-01-02-EN/audio/s01_l01.mp3",
+          "seconds": 11.04
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Key facts about the field",
+      "data": {
+        "bullets": [
+          "Field depends on source charge and position",
+          "Independent of the test charge",
+          "+Q: radially outward;  −Q: radially inward",
+          "Same strength on a sphere around a point charge",
+          "Many charges: vector sum of fields"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "The field depends only on the source charge and on the position, not on the test charge we use to measure it.",
+          "show": "Independent of the *test charge*",
+          "audio": "videos/P12-01-02-EN/audio/s02_l00.mp3",
+          "seconds": 5.736
+        },
+        {
+          "say": "For a positive charge it points radially outward; for a negative charge, radially inward. And it has the same strength everywhere on a sphere around the charge.",
+          "show": "+ outward,  − *inward*",
+          "tone": "key",
+          "audio": "videos/P12-01-02-EN/audio/s02_l01.mp3",
+          "seconds": 10.44
+        },
+        {
+          "say": "With many charges, the total field is just the vector sum of the fields of each charge. Superposition again!",
+          "show": "Total field = *vector sum*",
+          "audio": "videos/P12-01-02-EN/audio/s02_l02.mp3",
+          "seconds": 6.312
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Why the field really matters",
+      "data": {
+        "bullets": [
+          "At rest: a convenient way to describe forces",
+          "Moving charges: effects travel at most at the speed of light",
+          "The field carries the effect through space"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "For charges at rest, the field is a neat shortcut. But its true meaning shows up when charges move: no signal can travel faster than light, so one charge cannot affect another instantly. The field carries the effect across space.",
+          "show": "Field *carries* the effect",
+          "tone": "emph",
+          "audio": "videos/P12-01-02-EN/audio/s03_l00.mp3",
+          "seconds": 14.4
+        }
+      ]
+    },
+    {
+      "type": "fieldlines",
+      "title": "Electric field lines",
+      "data": {
+        "configs": [
+          {
+            "charges": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "label": "Positive charge: lines point outward"
+          },
+          {
+            "charges": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "label": "Negative charge: lines point inward"
+          },
+          {
+            "charges": [
+              [
+                -0.45,
+                0,
+                1
+              ],
+              [
+                0.45,
+                0,
+                1
+              ]
+            ],
+            "label": "Two positive charges: repulsion"
+          },
+          {
+            "charges": [
+              [
+                -0.45,
+                0,
+                1
+              ],
+              [
+                0.45,
+                0,
+                -1
+              ]
+            ],
+            "label": "Plus and minus: lines run from + to −"
+          }
+        ],
+        "lineFor": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Faraday drew field lines to picture the field. Around a positive charge they point straight outward.",
+          "show": "+ charge: lines *outward*",
+          "audio": "videos/P12-01-02-EN/audio/s04_l00.mp3",
+          "seconds": 5.88
+        },
+        {
+          "say": "Around a negative charge they point straight inward.",
+          "show": "− charge: lines *inward*",
+          "audio": "videos/P12-01-02-EN/audio/s04_l01.mp3",
+          "seconds": 2.928
+        },
+        {
+          "say": "Two positive charges: the lines push away from each other, showing repulsion.",
+          "show": "Two + charges: *repulsion*",
+          "audio": "videos/P12-01-02-EN/audio/s04_l02.mp3",
+          "seconds": 4.488
+        },
+        {
+          "say": "A positive and a negative charge: the lines run from plus to minus, showing attraction.",
+          "show": "+ and −: lines *join*",
+          "tone": "key",
+          "audio": "videos/P12-01-02-EN/audio/s04_l03.mp3",
+          "seconds": 6.168
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Rules of field lines",
+      "data": {
+        "bullets": [
+          "Tangent = direction of the field",
+          "Crowded lines: strong field;  spread out: weak",
+          "Start on +, end on −",
+          "Continuous where there is no charge",
+          "Never cross;  no closed loops"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "The tangent to a field line gives the direction of the field, and where the lines crowd together, the field is strong. Where they spread out, it is weak.",
+          "show": "Crowded lines = *strong field*",
+          "tone": "key",
+          "audio": "videos/P12-01-02-EN/audio/s05_l00.mp3",
+          "seconds": 9.432
+        },
+        {
+          "say": "Field lines start on positive charges and end on negative charges. They are continuous in a charge-free region. Two field lines never cross, because the field cannot point two ways at one point. And they never form closed loops.",
+          "show": "Never *cross*, never *loop*",
+          "tone": "emph",
+          "audio": "videos/P12-01-02-EN/audio/s05_l01.mp3",
+          "seconds": 14.616
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The electric dipole",
+      "data": {
+        "formula": "p = q × 2a",
+        "size": 110,
+        "terms": [
+          [
+            "Direction of p",
+            "from −q to +q"
+          ],
+          [
+            "Far field on the axis",
+            "2p / (4πε₀ r³)"
+          ],
+          [
+            "Far field on the equator",
+            "p / (4πε₀ r³), opposite to p"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "An electric dipole is a pair of equal and opposite charges, plus q and minus q, a small distance two a apart. Its dipole moment p equals q times two a, pointing from minus q to plus q.",
+          "show": "p = q × 2a",
+          "tone": "key",
+          "audio": "videos/P12-01-02-EN/audio/s06_l00.mp3",
+          "seconds": 13.512
+        },
+        {
+          "say": "Its total charge is zero, but its field is not! The two fields don't fully cancel. Far away, the dipole field falls as one over r cubed, faster than the one over r squared of a single charge.",
+          "show": "Far field ∝ *1/r³*",
+          "tone": "emph",
+          "audio": "videos/P12-01-02-EN/audio/s06_l01.mp3",
+          "seconds": 12.864
+        },
+        {
+          "say": "On the axis, the far field is two p over four pi epsilon nought r cubed. On the equatorial line it is half that, and points opposite to p.",
+          "show": "Axis: 2× equatorial",
+          "audio": "videos/P12-01-02-EN/audio/s06_l02.mp3",
+          "seconds": 9.096
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Dipoles in nature",
+      "data": {
+        "bullets": [
+          "Carbon dioxide, methane: no permanent dipole",
+          "They develop one in an electric field",
+          "Water: permanent dipole → polar molecule"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "In most molecules, like carbon dioxide and methane, the centres of positive and negative charge coincide, so there is no dipole moment, until a field is applied. But in water molecules the centres don't coincide: water has a permanent dipole moment. Such molecules are called polar.",
+          "show": "Water: *polar* molecule",
+          "tone": "key",
+          "audio": "videos/P12-01-02-EN/audio/s07_l00.mp3",
+          "seconds": 19.824
+        }
+      ]
+    },
+    {
+      "type": "dipoletorque",
+      "title": "A dipole in a uniform field",
+      "data": {
+        "fieldLine": 0,
+        "forceLine": 1,
+        "turnLine": 2,
+        "labels": {
+          "field": "Dipole in a uniform field E",
+          "force": "Forces qE and −qE: net force zero",
+          "torque": "Torque τ = p × E turns p along E"
+        }
+      },
+      "lines": [
+        {
+          "say": "Now place a dipole in a uniform electric field.",
+          "show": "Dipole in a *uniform field*",
+          "audio": "videos/P12-01-02-EN/audio/s08_l00.mp3",
+          "seconds": 3.12
+        },
+        {
+          "say": "The plus charge feels a force q E one way, and the minus charge feels q E the other way. The net force is zero.",
+          "show": "Net force = *zero*",
+          "audio": "videos/P12-01-02-EN/audio/s08_l01.mp3",
+          "seconds": 7.224
+        },
+        {
+          "say": "But the two forces act at different points, so they make a torque: tau equals p E sine theta, or p cross E. This torque turns the dipole until it lines up with the field.",
+          "show": "τ = p × E",
+          "tone": "key",
+          "audio": "videos/P12-01-02-EN/audio/s08_l02.mp3",
+          "seconds": 11.928
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "E = F/q;  point charge: E = Q/(4πε₀r²)",
+          "Field lines: + to −, never cross, no loops",
+          "Dipole: p = q × 2a, far field ∝ 1/r³",
+          "Uniform field: zero net force, torque τ = p × E"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. A charge creates an electric field, and F equals q E. Field lines show its direction and strength, start on plus, end on minus, never cross. A dipole has p equals q times two a, a field that falls as one over r cubed, and in a uniform field it feels a torque p cross E.",
+          "show": "Field, lines, *dipole*",
+          "tone": "quick",
+          "audio": "videos/P12-01-02-EN/audio/s09_l00.mp3",
+          "seconds": 17.544
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next, we will count field lines through a surface: electric flux and Gauss's law.",
+          "show": "Next: *Gauss's law*",
+          "audio": "videos/P12-01-02-EN/audio/s10_l00.mp3",
+          "seconds": 4.944
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-01-02-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

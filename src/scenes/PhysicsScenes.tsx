@@ -280,3 +280,162 @@ export const Comb: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Field lines traced numerically for a set of point charges. One configuration per line of narration.
+// data: {configs: [{charges: [[x, y, q], ...], label}], lineFor: [configIndex per line]}
+// Charge positions are in units of the drawing box (-1..1 horizontally, -0.6..0.6 vertically).
+type Q = [number, number, number];
+const traceLines = (charges: Q[], perUnit = 10) => {
+  const lines: [number, number][][] = [];
+  const E = (x: number, y: number) => {
+    let ex = 0;
+    let ey = 0;
+    for (const [cx, cy, q] of charges) {
+      const dx = x - cx;
+      const dy = y - cy;
+      const r2 = dx * dx + dy * dy + 1e-6;
+      const r3 = r2 * Math.sqrt(r2);
+      ex += (q * dx) / r3;
+      ey += (q * dy) / r3;
+    }
+    return [ex, ey];
+  };
+  const hasPos = charges.some((c) => c[2] > 0);
+  const seeds = charges.filter((c) => (hasPos ? c[2] > 0 : c[2] < 0));
+  for (const [cx, cy, q] of seeds) {
+    const n = Math.round(perUnit * Math.abs(q));
+    for (let k = 0; k < n; k++) {
+      const a = (k / n) * Math.PI * 2 + 0.13;
+      let x = cx + Math.cos(a) * 0.06;
+      let y = cy + Math.sin(a) * 0.06;
+      const pts: [number, number][] = [[x, y]];
+      const dirSign = hasPos ? 1 : -1;
+      for (let i = 0; i < 900; i++) {
+        const [ex, ey] = E(x, y);
+        const m = Math.hypot(ex, ey) || 1;
+        x += (dirSign * ex * 0.008) / m;
+        y += (dirSign * ey * 0.008) / m;
+        pts.push([x, y]);
+        if (Math.abs(x) > 1.3 || Math.abs(y) > 0.9) break;
+        if (charges.some(([px, py, pq]) => pq * dirSign < 0 && Math.hypot(x - px, y - py) < 0.05)) break;
+      }
+      lines.push(pts);
+    }
+  }
+  return lines;
+};
+
+export const FieldLines: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const configs = (d.configs as {charges: Q[]; label?: string}[]) ?? [{charges: [[0, 0, 1]]}];
+  const lineFor = (d.lineFor as number[]) ?? configs.map((_, i) => i);
+  let li = 0;
+  for (let i = 0; i < lineStarts.length; i++) if (frame >= lineStarts[i]) li = i;
+  const ci = Math.min(lineFor[Math.min(li, lineFor.length - 1)] ?? 0, configs.length - 1);
+  const startF = lineStarts[lineFor.indexOf(ci)] ?? 0;
+  const grow = interpolate(frame - startF, [0, 40], [0, 1], clamp);
+  const cfg = configs[ci];
+  const lines = React.useMemo(() => configs.map((c) => traceLines(c.charges)), [JSON.stringify(configs)]);
+  const boxW = s.vertical ? s.w : s.w * 0.9;
+  const boxH = s.vertical ? s.h * 0.62 : s.h * 0.72;
+  const ox = s.x + s.w / 2;
+  const oy = s.y + 90 + boxH / 2;
+  const sc = boxW / 2.4;
+  const P = (x: number, y: number) => [ox + x * sc, oy + y * sc];
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <defs>
+          <clipPath id="flbox">
+            <rect x={ox - boxW / 2} y={oy - boxH / 2} width={boxW} height={boxH} />
+          </clipPath>
+        </defs>
+        <g clipPath="url(#flbox)">
+          {lines[ci].map((pts, k) => {
+            const n = Math.max(2, Math.floor(pts.length * grow));
+            const sub = pts.slice(0, n);
+            const dstr = sub.map(([x, y], i) => `${i ? 'L' : 'M'}${P(x, y)[0].toFixed(1)},${P(x, y)[1].toFixed(1)}`).join(' ');
+            const mid = sub[Math.floor(sub.length * 0.5)];
+            const nxt = sub[Math.min(sub.length - 1, Math.floor(sub.length * 0.5) + 3)];
+            const [mx, my] = P(mid[0], mid[1]);
+            const [nx, ny] = P(nxt[0], nxt[1]);
+            const a = Math.atan2(ny - my, nx - mx);
+            const hasPos = cfg.charges.some((c) => c[2] > 0);
+            const fa = hasPos ? a : a + Math.PI;
+            return (
+              <g key={k}>
+                <path d={dstr} stroke={C.cyan} strokeWidth={3} fill="none" opacity={0.85} />
+                {grow > 0.6 && sub.length > 8 ? (
+                  <polygon
+                    points={`${mx + Math.cos(fa) * 16},${my + Math.sin(fa) * 16} ${mx + Math.cos(fa + 2.5) * 12},${my + Math.sin(fa + 2.5) * 12} ${mx + Math.cos(fa - 2.5) * 12},${my + Math.sin(fa - 2.5) * 12}`}
+                    fill={C.cyan}
+                  />
+                ) : null}
+              </g>
+            );
+          })}
+        </g>
+        {cfg.charges.map(([x, y, q], k) => {
+          const [px, py] = P(x, y);
+          return <Charge key={k} x={px} y={py} r={34} sign={q > 0 ? 1 : -1} />;
+        })}
+      </svg>
+      {cfg.label ? (
+        <Tag x={s.x + s.w * 0.15} y={oy + boxH / 2 + 20} w={s.w * 0.7} p={grow} color={C.accent} size={40}>
+          {cfg.label}
+        </Tag>
+      ) : null}
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Dipole in a uniform field: equal and opposite forces, zero net force, a torque that turns p along E.
+// data: {fieldLine: 0, forceLine: 1, turnLine: 2, labels: {field, force, torque}}
+export const DipoleTorque: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const fieldA = interpolate(frame - at(lineStarts, (d.fieldLine as number) ?? 0), [0, 20], [0, 1], clamp);
+  const forceA = interpolate(frame - at(lineStarts, (d.forceLine as number) ?? 1), [0, 20], [0, 1], clamp);
+  const turn = spring({frame: frame - at(lineStarts, (d.turnLine as number) ?? 2), fps, config: {damping: 9, stiffness: 30}});
+  const th0 = (60 * Math.PI) / 180;
+  const th = th0 * (1 - turn);
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.36 : s.h * 0.36);
+  const a = s.vertical ? 150 : 170;
+  const plus = {x: cx + Math.cos(-th) * a, y: cy + Math.sin(-th) * a};
+  const minus = {x: cx - Math.cos(-th) * a, y: cy - Math.sin(-th) * a};
+  const fw = s.vertical ? s.w : s.w * 0.8;
+  const fx0 = s.vertical ? s.x : s.x + s.w * 0.1;
+  const rows = [-2, -1, 0, 1, 2].map((k) => cy + k * (s.vertical ? 120 : 85));
+  const F = 120 * forceA;
+  const tagX = s.vertical ? s.x : s.x + s.w * 0.12;
+  const tagW = s.vertical ? s.w : s.w * 0.76;
+  const tagY = (i: number) => (s.vertical ? cy + 330 + i * 120 : cy + 215 + i * 82);
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {rows.map((y, k) => (
+          <Arrow key={k} x1={fx0 + 10} y1={y} x2={fx0 + fw - 20} y2={y} color={C.sub} w={3} o={0.45 * fieldA} />
+        ))}
+        <text x={fx0 + fw - 30} y={rows[0] - 18} textAnchor="end" fontFamily={FONT} fontSize={40} fontWeight={800} fill={C.sub} opacity={fieldA}>E</text>
+        <line x1={minus.x} y1={minus.y} x2={plus.x} y2={plus.y} stroke="#ffffff" strokeWidth={6} />
+        <Arrow x1={plus.x} y1={plus.y} x2={plus.x + F} y2={plus.y} color={C.accent} o={forceA} label="qE" />
+        <Arrow x1={minus.x} y1={minus.y} x2={minus.x - F} y2={minus.y} color={C.accent} o={forceA} label="−qE" />
+        <Charge x={plus.x} y={plus.y} r={40} sign={1} />
+        <Charge x={minus.x} y={minus.y} r={40} sign={-1} />
+      </svg>
+      <Tag x={tagX} y={tagY(0)} w={tagW} p={fieldA} color={C.sub} size={34}>{lb.field ?? 'Dipole in a uniform field E'}</Tag>
+      <Tag x={tagX} y={tagY(1)} w={tagW} p={forceA} color={C.accent} size={34}>{lb.force ?? 'Forces qE and −qE: net force zero'}</Tag>
+      <Tag x={tagX} y={tagY(2)} w={tagW} p={Math.min(1, turn * 3)} color={POS} size={34}>{lb.torque ?? 'Torque τ = p × E turns p along E'}</Tag>
+    </div>
+  );
+};
