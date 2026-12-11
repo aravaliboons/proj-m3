@@ -5,6 +5,8 @@ Usage (from the studio folder):
     python -X utf8 tools/dub.py build <ID> <lines.json> [LANG]    # write public/videos/<ID>-<LANG>/script.json
 
 lines.json maps "sNN_lMM" -> translated say text, plus optional "title" (the dub's video title).
+On-screen text: every string in the scenes (captions, titles, table cells...) that appears as a key in
+01_Video_Plan/dubs/<LANG>/_screen.json is replaced by its value, so old Hinglish captions become English.
 Every say line of the original must have a translation; build stops otherwise.
 Then voice it as usual: python -X utf8 tools/tts.py public/videos/<ID>-<LANG>/script.json
 """
@@ -14,6 +16,23 @@ from pathlib import Path
 
 VOICES = {"EN": ("en-US-AndrewNeural", "+0%")}
 ROOT = Path(__file__).resolve().parent.parent / "public" / "videos"
+DUBS = Path(__file__).resolve().parents[2] / "01_Video_Plan" / "dubs"
+
+
+def screen_map(lang):
+    p = DUBS / lang / "_screen.json"
+    return json.loads(p.read_text(encoding="utf-8-sig")) if p.exists() else {}
+
+
+def remap(o, m):
+    """Replace on-screen strings (never the narration) using map m."""
+    if isinstance(o, dict):
+        return {k: (v if k == "say" else remap(v, m)) for k, v in o.items()}
+    if isinstance(o, list):
+        return [remap(v, m) for v in o]
+    if isinstance(o, str):
+        return m.get(o, o)
+    return o
 
 
 def load(vid):
@@ -43,6 +62,7 @@ def build(vid, lines_path, lang="EN"):
         raise SystemExit(f"{vid}: no translation for {missing}")
     for k, _, line in keys(s):
         line["say"] = tr[k].strip()
+    s["scenes"] = remap(s["scenes"], screen_map(lang))
     new_id = f"{vid}-{lang}"
     s["id"] = new_id
     s["dub_of"] = vid
