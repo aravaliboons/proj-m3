@@ -587,3 +587,101 @@ export const Equipotential: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// A slab in a uniform field: conductor (induced charges, E = 0 inside), then dielectric (field only reduced).
+// data: {condLine: 0, dielLine: 1, labels: {cond, diel}}
+export const Slab: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const cStart = at(lineStarts, (d.condLine as number) ?? 0);
+  const dStart = at(lineStarts, (d.dielLine as number) ?? 1);
+  const isDiel = frame >= dStart;
+  const p = interpolate(frame - (isDiel ? dStart : cStart), [0, 30], [0, 1], clamp);
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.36 : s.h * 0.4);
+  const sw = s.vertical ? s.w * 0.36 : s.w * 0.22;
+  const sh = s.vertical ? s.h * 0.5 : s.h * 0.56;
+  const left = s.x + (s.vertical ? 0 : s.w * 0.08);
+  const right = s.x + (s.vertical ? s.w : s.w * 0.92);
+  const rows = [-2, -1, 0, 1, 2].map((k) => cy + k * sh * 0.19);
+  const x0 = cx - sw / 2;
+  const x1 = cx + sw / 2;
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const tagY = cy + sh / 2 + 40;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {rows.map((y, k) => (
+          <g key={k}>
+            <line x1={left} y1={y} x2={x0 - 6} y2={y} stroke={C.cyan} strokeWidth={4} />
+            <Arrow x1={x1 + 6} y1={y} x2={right} y2={y} color={C.cyan} w={4} />
+            {isDiel && k % 2 === 0 ? <Arrow x1={x0 + 10} y1={y} x2={x1 - 10} y2={y} color={C.cyan} w={3} o={0.6 * p} /> : null}
+          </g>
+        ))}
+        <rect x={x0} y={cy - sh / 2} width={sw} height={sh} rx={14}
+          fill={isDiel ? 'rgba(180,140,255,0.18)' : 'rgba(200,210,230,0.22)'} stroke={isDiel ? '#b48cff' : '#cfd8e6'} strokeWidth={5} />
+        {rows.slice(0, -1).map((y, k) => (
+          <g key={`q${k}`} opacity={p}>
+            <text x={x0 + 30} y={y + sh * 0.095 + 20} textAnchor="middle" fontFamily={FONT} fontSize={isDiel ? 48 : 60} fontWeight={900} fill={NEG}>−</text>
+            <text x={x1 - 30} y={y + sh * 0.095 + 20} textAnchor="middle" fontFamily={FONT} fontSize={isDiel ? 48 : 60} fontWeight={900} fill={POS}>+</text>
+          </g>
+        ))}
+        {!isDiel ? (
+          <text x={cx} y={cy + 20} textAnchor="middle" fontFamily={FONT} fontSize={56} fontWeight={900} fill={C.accent} opacity={p}>E = 0</text>
+        ) : null}
+        <text x={right} y={rows[0] - 22} textAnchor="end" fontFamily={FONT} fontSize={40} fontWeight={800} fill={C.cyan}>E</text>
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={tagY} w={tagW} p={p} color={isDiel ? '#b48cff' : C.accent} size={36}>
+        {isDiel ? lb.diel ?? 'Dielectric: field inside is only reduced' : lb.cond ?? 'Conductor: induced charges make E = 0 inside'}
+      </Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Bird on a live wire vs a person on the ground: current needs a potential difference.
+// data: {birdLine: 0, manLine: 1, labels: {bird, man}}
+export const Bird: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const bA = interpolate(frame - at(lineStarts, (d.birdLine as number) ?? 0), [0, 25], [0, 1], clamp);
+  const mA = interpolate(frame - at(lineStarts, (d.manLine as number) ?? 1), [0, 25], [0, 1], clamp);
+  const wireY = s.y + s.h * (s.vertical ? 0.24 : 0.24);
+  const groundY = s.y + s.h * (s.vertical ? 0.68 : 0.7);
+  const birdX = s.x + s.w * (s.vertical ? 0.3 : 0.28);
+  const manX = s.x + s.w * (s.vertical ? 0.72 : 0.68);
+  const flow = (frame % 30) / 30;
+  const tagW = s.vertical ? s.w : s.w * 0.44;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <line x1={s.x} y1={wireY} x2={s.x + s.w} y2={wireY} stroke="#cfd8e6" strokeWidth={8} />
+        <text x={s.x + s.w} y={wireY - 22} textAnchor="end" fontFamily={FONT} fontSize={36} fontWeight={800} fill={POS}>{lb.wire ?? 'high potential'}</text>
+        <line x1={s.x} y1={groundY} x2={s.x + s.w} y2={groundY} stroke="#7a5a3a" strokeWidth={10} />
+        <text x={s.x} y={groundY + 50} fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.sub}>{lb.ground ?? 'ground: zero potential'}</text>
+        <text x={birdX} y={wireY - 8} textAnchor="middle" fontSize={110} opacity={bA}>🐦</text>
+        <g opacity={mA}>
+          <text x={manX} y={groundY - 10} textAnchor="middle" fontSize={260}>🧍</text>
+          <line x1={manX + 40} y1={groundY - 230} x2={manX + 40} y2={wireY + 4} stroke={C.accent} strokeWidth={6} strokeDasharray="10 8" />
+          {[0, 1, 2].map((k) => {
+            const t = (flow + k / 3) % 1;
+            return <circle key={k} cx={manX + 40} cy={wireY + (groundY - wireY) * t} r={10} fill={C.accent} />;
+          })}
+        </g>
+      </svg>
+      <Tag x={s.vertical ? s.x : birdX - tagW / 2} y={s.vertical ? groundY + 90 : groundY + 80} w={tagW} p={bA} color={C.cyan} size={32}>
+        {lb.bird ?? 'Both feet at the same potential: no current'}
+      </Tag>
+      <Tag x={s.vertical ? s.x : manX - tagW / 2} y={s.vertical ? groundY + 190 : groundY + 80} w={tagW} p={mA} color={C.accent} size={32}>
+        {lb.man ?? 'Wire to ground: big potential difference, current flows'}
+      </Tag>
+    </div>
+  );
+};
