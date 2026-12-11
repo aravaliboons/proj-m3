@@ -1829,3 +1829,178 @@ export const Transformer: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Displacement current: a charging capacitor; B circles round the wire and also between the plates.
+// data: {wireLine: 0, gapLine: 1, labels: {wire, gap}}
+export const Displacement: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const wA = interpolate(frame - at(lineStarts, (d.wireLine as number) ?? 0), [0, 25], [0, 1], clamp);
+  const gA = interpolate(frame - at(lineStarts, (d.gapLine as number) ?? 1), [0, 25], [0, 1], clamp);
+  const vert = s.vertical;
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (vert ? 380 : s.h * 0.4);
+  const ph = vert ? 260 : 280;
+  const gap = vert ? 120 : 140;
+  const flow = (frame * 4) % 50;
+  const ring = (x: number, k: number, col: string, o: number) => (
+    <ellipse key={k} cx={x} cy={cy} rx={26} ry={vert ? 120 : 130} fill="none" stroke={col} strokeWidth={4} strokeDasharray="12 10" strokeDashoffset={-frame * 1.5} opacity={o} />
+  );
+  const nE = 5;
+  const charge = Math.min(1, 0.3 + 0.7 * ((frame % 240) / 240));
+  const tagW = vert ? s.w : s.w * 0.7;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <line x1={s.x + 20} y1={cy} x2={cx - gap / 2} y2={cy} stroke="#d9a066" strokeWidth={10} strokeDasharray="30 20" strokeDashoffset={-flow} />
+        <line x1={cx + gap / 2} y1={cy} x2={s.x + s.w - 20} y2={cy} stroke="#d9a066" strokeWidth={10} strokeDasharray="30 20" strokeDashoffset={-flow} />
+        <rect x={cx - gap / 2 - 16} y={cy - ph / 2} width={16} height={ph} fill={POS} />
+        <rect x={cx + gap / 2} y={cy - ph / 2} width={16} height={ph} fill={NEG} />
+        {Array.from({length: nE}).map((_, k) => {
+          const y = cy - ph / 2 + ((k + 0.5) * ph) / nE;
+          return <Arrow key={k} x1={cx - gap / 2 + 4} y1={y} x2={cx + gap / 2 - 4} y2={y} color={C.accent} w={3 + 3 * charge} o={0.4 + 0.6 * gA} />;
+        })}
+        {ring(s.x + s.w * 0.18, 0, C.cyan, wA)}
+        {ring(s.x + s.w * 0.82, 1, C.cyan, wA)}
+        {ring(cx, 2, C.accent, gA)}
+        <text x={s.x + s.w * 0.18} y={cy - (vert ? 150 : 160)} textAnchor="middle" fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.cyan} opacity={wA}>B</text>
+        <text x={cx} y={cy - ph / 2 - 24} textAnchor="middle" fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.accent} opacity={gA}>B too!</text>
+        <Arrow x1={s.x + 40} y1={cy + 60} x2={s.x + 160} y2={cy + 60} color="#d9a066" w={6} label="i" />
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={cy + ph / 2 + 50} w={tagW} p={wA} color={C.cyan} size={32}>{lb.wire ?? 'Conduction current in the wire: B around it'}</Tag>
+      <Tag x={s.x + (s.w - tagW) / 2} y={cy + ph / 2 + 135} w={tagW} p={gA} color={C.accent} size={32}>{lb.gap ?? 'Between the plates: changing E makes B (displacement current)'}</Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Electromagnetic wave: E (vertical) and B (into/out, drawn slanted) oscillating at right angles, travelling along x.
+// data: {waveLine: 0, labels: {e, b, dir}}
+export const EMWave: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const wA = interpolate(frame - at(lineStarts, (d.waveLine as number) ?? 0), [0, 25], [0, 1], clamp);
+  const vert = s.vertical;
+  const x0 = s.x + 40;
+  const len = s.w - 120;
+  const cy = s.y + (vert ? 420 : s.h * 0.42);
+  const Ea = vert ? 170 : 190;
+  const Ba = vert ? 170 : 200;
+  const k = (2 * Math.PI) / (vert ? 420 : 560);
+  const ph = frame * 0.12;
+  const N = 80;
+  const eP: string[] = [];
+  const bP: string[] = [];
+  const sx = 0.5;
+  const sy = 0.5; // oblique projection for the B axis (into the screen)
+  for (let i = 0; i <= N; i++) {
+    const x = (i / N) * len;
+    const v = Math.sin(k * x - ph);
+    eP.push(`${i ? 'L' : 'M'}${(x0 + x).toFixed(1)},${(cy - v * Ea).toFixed(1)}`);
+    bP.push(`${i ? 'L' : 'M'}${(x0 + x - v * Ba * sx).toFixed(1)},${(cy + v * Ba * sy).toFixed(1)}`);
+  }
+  const sticks = [];
+  for (let i = 0; i <= 24; i++) {
+    const x = (i / 24) * len;
+    const v = Math.sin(k * x - ph);
+    sticks.push(
+      <g key={i}>
+        <line x1={x0 + x} y1={cy} x2={x0 + x} y2={cy - v * Ea} stroke={POS} strokeWidth={2.5} opacity={0.6} />
+        <line x1={x0 + x} y1={cy} x2={x0 + x - v * Ba * sx} y2={cy + v * Ba * sy} stroke={C.cyan} strokeWidth={2.5} opacity={0.6} />
+      </g>,
+    );
+  }
+  const tagW = vert ? s.w : s.w * 0.7;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}} opacity={wA}>
+        <Arrow x1={x0} y1={cy} x2={x0 + len + 50} y2={cy} color={C.sub} w={4} />
+        <text x={x0 + len + 50} y={cy + 56} textAnchor="end" fontFamily={FONT} fontSize={32} fontWeight={800} fill={C.sub}>{lb.dir ?? 'direction of travel'}</text>
+        {sticks}
+        <path d={eP.join(' ')} stroke={POS} strokeWidth={6} fill="none" />
+        <path d={bP.join(' ')} stroke={C.cyan} strokeWidth={6} fill="none" />
+        <text x={x0 + 10} y={cy - Ea - 20} fontFamily={FONT} fontSize={40} fontWeight={800} fill={POS}>{lb.e ?? 'E'}</text>
+        <text x={x0 + 10} y={cy + Ba * sy + 80} fontFamily={FONT} fontSize={40} fontWeight={800} fill={C.cyan}>{lb.b ?? 'B'}</text>
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={cy + Ea + 60} w={tagW} p={wA} color={C.accent} size={32}>{lb.tag ?? 'E ⊥ B ⊥ direction of travel: a transverse wave'}</Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Electromagnetic spectrum strip; one band is highlighted per narration line.
+// data: {bands: [{name, range, color}], lineFor: [band index per line, -1 = none], labels: {low, high}}
+export const Spectrum: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const bands = (d.bands as {name: string; range?: string; color?: string; use?: string}[]) ?? [];
+  const lineFor = (d.lineFor as number[]) ?? [];
+  const lb = (d.labels as Record<string, string>) ?? {};
+  let li = 0;
+  for (let i = 0; i < lineStarts.length; i++) if (frame >= lineStarts[i]) li = i;
+  const hi = lineFor[li] ?? -1;
+  const vert = s.vertical;
+  const n = bands.length || 1;
+  const grow = interpolate(frame, [0, 30], [0, 1], clamp);
+  const tagW = vert ? s.w : s.w * 0.8;
+  if (vert) {
+    const top = s.y + 160;
+    const bh = (s.h * 0.58) / n;
+    return (
+      <div style={{position: 'absolute', inset: 0}}>
+        <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+        <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+          {bands.map((b, k) => {
+            const y = top + k * bh;
+            const on = k === hi;
+            return (
+              <g key={k} opacity={grow * (hi < 0 || on ? 1 : 0.35)}>
+                <rect x={s.x + 20} y={y + 4} width={s.w - 40} height={bh - 8} rx={14} fill={b.color ?? C.cyan} opacity={on ? 0.9 : 0.45} stroke={on ? '#ffffff' : 'none'} strokeWidth={5} />
+                <text x={s.x + 50} y={y + bh / 2 + 14} fontFamily={FONT} fontSize={on ? 46 : 40} fontWeight={800} fill="#0b1026">{b.name}</text>
+                <text x={s.x + s.w - 50} y={y + bh / 2 + 12} textAnchor="end" fontFamily={FONT} fontSize={32} fontWeight={700} fill="#0b1026">{b.range ?? ''}</text>
+              </g>
+            );
+          })}
+          <text x={s.x + 20} y={top - 20} fontFamily={FONT} fontSize={30} fontWeight={700} fill={C.sub}>{lb.low ?? 'longest wavelength'}</text>
+          <text x={s.x + 20} y={top + n * bh + 44} fontFamily={FONT} fontSize={30} fontWeight={700} fill={C.sub}>{lb.high ?? 'shortest wavelength'}</text>
+        </svg>
+        {hi >= 0 && bands[hi]?.use ? <Tag x={s.x} y={top + n * bh + 80} w={s.w} p={1} color={bands[hi].color ?? C.accent} size={34}>{bands[hi].use}</Tag> : null}
+      </div>
+    );
+  }
+  const left = s.x + 20;
+  const w = s.w - 40;
+  const bw = w / n;
+  const y = s.y + 200;
+  const h = 230;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {bands.map((b, k) => {
+          const x = left + k * bw;
+          const on = k === hi;
+          return (
+            <g key={k} opacity={grow * (hi < 0 || on ? 1 : 0.35)}>
+              <rect x={x + 4} y={on ? y - 20 : y} width={bw - 8} height={on ? h + 40 : h} rx={14} fill={b.color ?? C.cyan} opacity={on ? 0.95 : 0.5} stroke={on ? '#ffffff' : 'none'} strokeWidth={5} />
+              <text x={x + bw / 2} y={y + h / 2 - 6} textAnchor="middle" fontFamily={FONT} fontSize={on ? 36 : 30} fontWeight={800} fill="#0b1026">{b.name}</text>
+              <text x={x + bw / 2} y={y + h / 2 + 36} textAnchor="middle" fontFamily={FONT} fontSize={24} fontWeight={700} fill="#0b1026">{b.range ?? ''}</text>
+            </g>
+          );
+        })}
+        <Arrow x1={left + 40} y1={y + h + 70} x2={left + w - 40} y2={y + h + 70} color={C.sub} w={4} />
+        <text x={left + 40} y={y + h + 120} fontFamily={FONT} fontSize={30} fontWeight={700} fill={C.sub}>{lb.low ?? 'longer wavelength, lower frequency'}</text>
+        <text x={left + w - 40} y={y + h + 120} textAnchor="end" fontFamily={FONT} fontSize={30} fontWeight={700} fill={C.sub}>{lb.high ?? 'shorter wavelength, higher frequency'}</text>
+      </svg>
+      {hi >= 0 && bands[hi]?.use ? <Tag x={s.x + (s.w - tagW) / 2} y={y + h + 160} w={tagW} p={1} color={bands[hi].color ?? C.accent} size={34}>{bands[hi].use}</Tag> : null}
+    </div>
+  );
+};

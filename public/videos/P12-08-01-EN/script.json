@@ -1,0 +1,204 @@
+{
+ "id": "P12-08-01-EN",
+ "format": "long",
+ "title": "Displacement Current & Electromagnetic Waves Explained",
+ "sources": [
+  "NCERT Physics Part I, Electromagnetic Waves (leph108, Reprint 2026-27): 8.1 Maxwell's equations predict em waves with speed close to the speed of light (3e8 m/s), so light is an em wave; Hertz demonstrated em waves in 1885(-88); J.C. Bose produced waves of 25 mm to 5 mm wavelength; Marconi transmitted over many kilometres; spectrum from gamma rays (~1e-12 m) to radio (~1e6 m); 8.2 a current makes B; Maxwell: for logical consistency a changing electric field must also produce a magnetic field; charging capacitor, Ampere's law outside the capacitor; displacement current id = eps0 dPhiE/dt; total current = conduction + displacement (Ampere-Maxwell law); displacement current has the same physical effects; changing E makes B and changing B makes E, so the fields sustain each other; 8.3.1 accelerated (oscillating) charges radiate, wave frequency = oscillation frequency, energy from the source; 8.3.2 E and B perpendicular to each other and to the direction of propagation; Ex = E0 sin(kz - wt), By = B0 sin(kz - wt); c = 1/sqrt(mu0 eps0), nu lambda = c; B0 = E0/c; no material medium needed; in a medium v = 1/sqrt(mu eps); speed in vacuum the same for all wavelengths, 3e8 m/s; em waves carry energy (sunlight makes life possible)"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Light is a wave of what?",
+   "data": {
+    "emoji": "🌈"
+   },
+   "lines": [
+    {
+     "say": "Light, radio, X-rays and microwaves all travel at the same speed, three times ten to the eight metres per second, even through empty space. What is actually waving? Electric and magnetic fields.",
+     "show": "What is *waving*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: displacement current and electromagnetic waves.",
+     "show": "Displacement current and *EM waves*"
+    }
+   ]
+  },
+  {
+   "type": "displacement",
+   "title": "The missing current",
+   "data": {
+    "wireLine": 0,
+    "gapLine": 1,
+    "labels": {
+     "wire": "Conduction current in the wire: B around it",
+     "gap": "Between the plates: changing E makes B (displacement current)"
+    }
+   },
+   "lines": [
+    {
+     "say": "A current in a wire makes a magnetic field around it. Now charge a capacitor. Current flows in the wires, but no charge crosses the gap between the plates.",
+     "show": "No charge *crosses the gap*"
+    },
+    {
+     "say": "Maxwell argued that, to be consistent, the changing electric field between the plates must also make a magnetic field. He called its effect the displacement current, i d equals epsilon nought times the rate of change of electric flux.",
+     "show": "id = ε₀ dΦE/dt",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Ampere-Maxwell law",
+   "data": {
+    "formula": "∮ B · dl = μ₀ (ic + ε₀ dΦE/dt)",
+    "size": 80,
+    "terms": [
+     [
+      "Conduction current",
+      "ic: moving charges"
+     ],
+     [
+      "Displacement current",
+      "id = ε₀ dΦE/dt"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "So the source of a magnetic field is the sum of the conduction current and the displacement current. This is the Ampere-Maxwell law. The displacement current has exactly the same magnetic effects as an ordinary current.",
+     "show": "i = ic + id",
+     "tone": "key"
+    },
+    {
+     "say": "Here's the far-reaching part: a changing magnetic field makes an electric field, by Faraday's law, and now a changing electric field makes a magnetic field. Each can keep the other going, even in empty space.",
+     "show": "Fields *sustain each other*"
+    }
+   ]
+  },
+  {
+   "type": "emwave",
+   "title": "An electromagnetic wave",
+   "data": {
+    "waveLine": 0,
+    "labels": {
+     "e": "E",
+     "b": "B",
+     "tag": "E ⊥ B ⊥ direction of travel: a transverse wave"
+    }
+   },
+   "lines": [
+    {
+     "say": "An oscillating charge, which is an accelerating charge, makes an oscillating electric field, which makes an oscillating magnetic field, which makes an electric field, and so on. The fields travel outward as an electromagnetic wave, with the same frequency as the charge.",
+     "show": "Accelerated charges *radiate*",
+     "tone": "key"
+    },
+    {
+     "say": "The electric and magnetic fields are at right angles to each other and to the direction of travel. So electromagnetic waves are transverse waves.",
+     "show": "E ⊥ B ⊥ travel: *transverse*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Properties of EM waves",
+   "data": {
+    "formula": "c = 1 / √(μ₀ ε₀) ≈ 3 × 10⁸ m/s",
+    "size": 80,
+    "terms": [
+     [
+      "ν λ",
+      "c"
+     ],
+     [
+      "Amplitudes",
+      "B₀ = E₀ / c"
+     ],
+     [
+      "Medium",
+      "not needed"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Maxwell's equations give the speed: c equals one over root mu nought epsilon nought, about three times ten to the eight metres per second, the same as the speed of light. So light is an electromagnetic wave.",
+     "show": "c = 1 / √(μ₀ ε₀)",
+     "tone": "key"
+    },
+    {
+     "say": "Frequency times wavelength equals c, and the field amplitudes are linked by B nought equals E nought over c. No medium is needed, and in vacuum all wavelengths travel at the same speed. These waves carry energy: sunlight carries the energy that makes life on Earth possible.",
+     "show": "ν λ = c,  B₀ = E₀ / c"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Who proved it?",
+   "data": {
+    "bullets": [
+     "Hertz: first made and detected them",
+     "J. C. Bose: 25 mm to 5 mm waves",
+     "Marconi: sent them many kilometres",
+     "Start of wireless communication"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Hertz first produced and detected these waves in the laboratory. Jagadish Chandra Bose, in Kolkata, made much shorter waves, twenty five to five millimetres long. And Marconi sent them over many kilometres, starting communication by electromagnetic waves.",
+     "show": "Hertz, *Bose*, Marconi"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "id = ε₀ dΦE/dt",
+     "Accelerated charges radiate",
+     "E ⊥ B ⊥ travel: transverse",
+     "c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. A changing electric field makes a magnetic field: the displacement current, epsilon nought d phi E by d t. Changing E and B fields sustain each other as electromagnetic waves, made by accelerating charges. They are transverse, need no medium, and travel at c, one over root mu nought epsilon nought.",
+     "show": "EM waves in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: the electromagnetic spectrum and its uses.",
+     "show": "Next: *the EM spectrum*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

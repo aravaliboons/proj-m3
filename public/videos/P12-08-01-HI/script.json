@@ -1,0 +1,205 @@
+{
+  "id": "P12-08-01-HI",
+  "format": "long",
+  "title": "Displacement Current और Electromagnetic Waves आसान भाषा में",
+  "sources": [
+    "NCERT Physics Part I, Electromagnetic Waves (leph108, Reprint 2026-27): 8.1 Maxwell's equations predict em waves with speed close to the speed of light (3e8 m/s), so light is an em wave; Hertz demonstrated em waves in 1885(-88); J.C. Bose produced waves of 25 mm to 5 mm wavelength; Marconi transmitted over many kilometres; spectrum from gamma rays (~1e-12 m) to radio (~1e6 m); 8.2 a current makes B; Maxwell: for logical consistency a changing electric field must also produce a magnetic field; charging capacitor, Ampere's law outside the capacitor; displacement current id = eps0 dPhiE/dt; total current = conduction + displacement (Ampere-Maxwell law); displacement current has the same physical effects; changing E makes B and changing B makes E, so the fields sustain each other; 8.3.1 accelerated (oscillating) charges radiate, wave frequency = oscillation frequency, energy from the source; 8.3.2 E and B perpendicular to each other and to the direction of propagation; Ex = E0 sin(kz - wt), By = B0 sin(kz - wt); c = 1/sqrt(mu0 eps0), nu lambda = c; B0 = E0/c; no material medium needed; in a medium v = 1/sqrt(mu eps); speed in vacuum the same for all wavelengths, 3e8 m/s; em waves carry energy (sunlight makes life possible)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Light is a wave of what?",
+      "data": {
+        "emoji": "🌈"
+      },
+      "lines": [
+        {
+          "say": "Light, radio, X-rays और microwaves, सब एक ही speed से चलते हैं, तीन गुणा दस की power आठ metre per second, खाली space में भी। असल में लहरा क्या रहा है? Electric और magnetic fields।",
+          "show": "What is *waving*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: displacement current और electromagnetic waves।",
+          "show": "Displacement current and *EM waves*"
+        }
+      ]
+    },
+    {
+      "type": "displacement",
+      "title": "The missing current",
+      "data": {
+        "wireLine": 0,
+        "gapLine": 1,
+        "labels": {
+          "wire": "Conduction current in the wire: B around it",
+          "gap": "Between the plates: changing E makes B (displacement current)"
+        }
+      },
+      "lines": [
+        {
+          "say": "तार में current अपने चारों ओर magnetic field बनाता है। अब एक capacitor को charge करो। तारों में current बहता है, लेकिन plates के बीच के gap को कोई charge पार नहीं करता।",
+          "show": "No charge *crosses the gap*"
+        },
+        {
+          "say": "Maxwell ने कहा कि consistent रहने के लिए, plates के बीच बदलते electric field को भी magnetic field बनाना चाहिए। उन्होंने इसके effect को displacement current कहा, i d बराबर epsilon nought गुणा electric flux के बदलने की rate।",
+          "show": "id = ε₀ dΦE/dt",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Ampere-Maxwell law",
+      "data": {
+        "formula": "∮ B · dl = μ₀ (ic + ε₀ dΦE/dt)",
+        "size": 80,
+        "terms": [
+          [
+            "Conduction current",
+            "ic: moving charges"
+          ],
+          [
+            "Displacement current",
+            "id = ε₀ dΦE/dt"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो magnetic field का source है conduction current और displacement current का जोड़। ये Ampere-Maxwell law है। Displacement current के magnetic effects बिल्कुल आम current जैसे ही होते हैं।",
+          "show": "i = ic + id",
+          "tone": "key"
+        },
+        {
+          "say": "और अब असली बात: Faraday's law से बदलता magnetic field electric field बनाता है, और अब बदलता electric field magnetic field बनाता है। दोनों एक-दूसरे को चलाते रह सकते हैं, खाली space में भी।",
+          "show": "Fields *sustain each other*"
+        }
+      ]
+    },
+    {
+      "type": "emwave",
+      "title": "An electromagnetic wave",
+      "data": {
+        "waveLine": 0,
+        "labels": {
+          "e": "E",
+          "b": "B",
+          "tag": "E ⊥ B ⊥ direction of travel: a transverse wave"
+        }
+      },
+      "lines": [
+        {
+          "say": "एक oscillating charge, जो एक accelerating charge है, oscillating electric field बनाता है, जो oscillating magnetic field बनाता है, जो फिर electric field बनाता है, और ऐसे ही आगे। Fields बाहर की ओर electromagnetic wave बनकर चलते हैं, charge जितनी ही frequency से।",
+          "show": "Accelerated charges *radiate*",
+          "tone": "key"
+        },
+        {
+          "say": "Electric और magnetic fields एक-दूसरे से और चलने की direction से ninety degree पर होते हैं। इसलिए electromagnetic waves transverse waves हैं।",
+          "show": "E ⊥ B ⊥ travel: *transverse*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Properties of EM waves",
+      "data": {
+        "formula": "c = 1 / √(μ₀ ε₀) ≈ 3 × 10⁸ m/s",
+        "size": 80,
+        "terms": [
+          [
+            "ν λ",
+            "c"
+          ],
+          [
+            "Amplitudes",
+            "B₀ = E₀ / c"
+          ],
+          [
+            "Medium",
+            "not needed"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Maxwell के equations speed देते हैं: c बराबर एक बटा root mu nought epsilon nought, लगभग तीन गुणा दस की power आठ metre per second, light की speed के बराबर। इसलिए light एक electromagnetic wave है।",
+          "show": "c = 1 / √(μ₀ ε₀)",
+          "tone": "key"
+        },
+        {
+          "say": "Frequency गुणा wavelength बराबर c, और field amplitudes जुड़े हैं: B nought बराबर E nought बटा c। कोई medium नहीं चाहिए, और vacuum में सारी wavelengths एक ही speed से चलती हैं। ये waves energy ले जाती हैं: sunlight वो energy लाती है जिससे पृथ्वी पर जीवन संभव है।",
+          "show": "ν λ = c,  B₀ = E₀ / c"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Who proved it?",
+      "data": {
+        "bullets": [
+          "Hertz: first made and detected them",
+          "J. C. Bose: 25 mm to 5 mm waves",
+          "Marconi: sent them many kilometres",
+          "Start of wireless communication"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Hertz ने पहली बार lab में इन waves को बनाया और detect किया। Kolkata में जगदीश चंद्र बोस ने बहुत छोटी waves बनाईं, पच्चीस से पाँच millimetre लंबी। और Marconi ने इन्हें कई kilometre तक भेजा, जिससे electromagnetic waves से communication की शुरुआत हुई।",
+          "show": "Hertz, *Bose*, Marconi"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "id = ε₀ dΦE/dt",
+          "Accelerated charges radiate",
+          "E ⊥ B ⊥ travel: transverse",
+          "c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। बदलता electric field magnetic field बनाता है: displacement current, epsilon nought d phi E by d t। बदलते E और B fields एक-दूसरे को electromagnetic waves के रूप में चलाते हैं, जो accelerating charges से बनती हैं। ये transverse हैं, इन्हें medium नहीं चाहिए, और ये c, यानी एक बटा root mu nought epsilon nought, की speed से चलती हैं।",
+          "show": "EM waves in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: electromagnetic spectrum और उसके उपयोग।",
+          "show": "Next: *the EM spectrum*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-08-01-EN"
+}
