@@ -1,0 +1,449 @@
+{
+  "id": "P12-01-01-HI",
+  "format": "long",
+  "title": "Electric Charge, Conservation और Coulomb's Law: आसान भाषा में",
+  "sources": [
+    "NCERT Physics Part I, Electric Charges and Fields (leph101, Reprint 2026-27), sections 1.1-1.6 and 1.12: sparks from synthetic clothes, shock from car door / bus bar, lightning; two kinds of charge from rubbed glass, plastic, silk, fur; Franklin's positive/negative convention; electron transfer from glass to silk, no new charge created; conductors (metals, human body, earth) and insulators (glass, porcelain, plastic, nylon, wood), plastic comb vs metal spoon; additivity (+1 +2 -3 +4 -5 = -1); conservation (neutron -> proton + electron); quantisation q = ne, e = 1.602192e-19 C, about 6e18 electrons in 1 C, Millikan 1912; Example 1.1 (1e9 electrons per second -> about 200 years for 1 C); Coulomb's law, torsion balance, 1785; k = 9e9 N m2 C-2 = 1/4 pi eps0, eps0 = 8.854e-12; 1 C at 1 m -> 9e9 N; F12 = -F21 (Newton's third law); vacuum only; Example 1.3 ratio electric/gravitational for electron-proton 2.4e39; superposition principle; surface, linear and volume charge densities (C/m2, C/m, C/m3)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Sparks, shocks and lightning",
+      "data": {
+        "emoji": "⚡"
+      },
+      "lines": [
+        {
+          "say": "सूखे मौसम में sweater उतारते हुए चटचट की आवाज़ सुनी है? या car का दरवाज़ा छूते ही हल्का सा झटका लगा है? तूफ़ान में चमकने वाली बिजली भी यही चीज़ है, बस बहुत बड़े पैमाने पर।",
+          "show": "Crackle, shock, *lightning*",
+          "tone": "question",
+          "audio": "videos/P12-01-01-HI/audio/s00_l00.mp3",
+          "seconds": 15.792
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। ये सब रगड़ने से जमा हुए electric charges की वजह से होता है। आज समझेंगे: charge क्या है, उसके नियम, और charges के बीच लगने वाले force का law।",
+          "show": "Charge and *Coulomb's law*",
+          "audio": "videos/P12-01-01-HI/audio/s00_l01.mp3",
+          "seconds": 16.92
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Two kinds of charge",
+      "data": {
+        "bullets": [
+          "Glass + glass (rubbed with silk): repel",
+          "Plastic + plastic (rubbed with fur): repel",
+          "Glass + plastic: attract",
+          "Like charges repel, unlike attract",
+          "Glass, fur: positive.  Plastic, silk: negative"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो glass rods को silk से रगड़ो, तो वो एक-दूसरे को दूर धकेलती हैं। Fur से रगड़ी गई दो plastic rods भी एक-दूसरे को दूर धकेलती हैं। लेकिन plastic rod, glass rod को अपनी तरफ़ खींचती है।",
+          "show": "Glass–glass repel,  glass–plastic *attract*",
+          "audio": "videos/P12-01-01-HI/audio/s01_l00.mp3",
+          "seconds": 17.184
+        },
+        {
+          "say": "यानी charge सिर्फ़ दो तरह का होता है। Like charges एक-दूसरे को repel करते हैं, और unlike charges attract करते हैं। इनके नाम Benjamin Franklin ने रखे: glass या fur पर positive charge, और plastic या silk पर negative charge।",
+          "show": "Like *repel*,  unlike *attract*",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s01_l01.mp3",
+          "seconds": 21.096
+        }
+      ]
+    },
+    {
+      "type": "rubbing",
+      "title": "What rubbing really does",
+      "data": {
+        "rubLine": 0,
+        "resultLine": 1,
+        "labels": {
+          "rod": "Glass rod",
+          "cloth": "Silk",
+          "moving": "Some electrons move from rod to silk",
+          "result": "Rod +, silk −: no new charge created"
+        }
+      },
+      "lines": [
+        {
+          "say": "जब glass rod को silk से रगड़ते हैं, तो कुछ electrons rod से silk पर चले जाते हैं।",
+          "show": "Electrons: *rod → silk*",
+          "audio": "videos/P12-01-01-HI/audio/s02_l00.mp3",
+          "seconds": 7.248
+        },
+        {
+          "say": "इसलिए rod positive हो जाती है और silk negative। कोई नया charge नहीं बनता, और electrons का बहुत छोटा सा हिस्सा ही जाता है।",
+          "show": "No new charge *created*",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s02_l01.mp3",
+          "seconds": 11.976
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Conductors and insulators",
+      "data": {
+        "bullets": [
+          "Conductors: metals, human body, earth",
+          "Insulators: glass, porcelain, plastic, nylon, wood",
+          "Charge on a conductor spreads over its surface",
+          "Plastic comb charges; metal spoon does not"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Conductors charge को आसानी से बहने देते हैं: metals, इंसान का शरीर और धरती। Insulators, जैसे glass, porcelain, plastic, nylon और लकड़ी, नहीं बहने देते।",
+          "show": "Conductors vs *insulators*",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s03_l00.mp3",
+          "seconds": 14.736
+        },
+        {
+          "say": "इसीलिए सूखे बालों में कंघी करने पर plastic की कंघी charge हो जाती है, लेकिन metal का चम्मच नहीं होता: उसका charge हमारे शरीर से होकर ज़मीन में चला जाता है।",
+          "show": "Spoon's charge *leaks to ground*",
+          "audio": "videos/P12-01-01-HI/audio/s03_l01.mp3",
+          "seconds": 12.264
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Three rules of charge",
+      "data": {
+        "bullets": [
+          "Additivity: +1 +2 −3 +4 −5 = −1",
+          "Conservation: total charge of an isolated system is fixed",
+          "Neutron → proton + electron: total stays 0",
+          "Quantisation: q = ne",
+          "e = 1.602 × 10⁻¹⁹ C"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहला नियम: charges आम numbers की तरह, sign के साथ जुड़ते हैं। Plus एक, plus दो, minus तीन, plus चार और minus पाँच का जोड़ है minus एक।",
+          "show": "Charges *add* with signs",
+          "audio": "videos/P12-01-01-HI/audio/s04_l00.mp3",
+          "seconds": 12.192
+        },
+        {
+          "say": "दूसरा नियम: charge conserved रहता है। एक isolated system में कुल charge कभी नहीं बदलता। जब एक neutron, proton और electron में बदलता है, तब भी कुल charge zero ही रहता है।",
+          "show": "Total charge is *conserved*",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s04_l01.mp3",
+          "seconds": 17.496
+        },
+        {
+          "say": "तीसरा नियम: charge quantised है। हर charge, e का पूरा गुणज होता है, जहाँ e एक electron या proton का charge है: लगभग एक दशमलव छह गुणा दस की power minus उन्नीस coulomb। Millikan ने ये उन्नीस सौ बारह में दिखाया।",
+          "show": "q = n e",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s04_l02.mp3",
+          "seconds": 20.28
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "How big is one coulomb?",
+      "data": {
+        "formula": "1 C ≈ 6 × 10¹⁸ electrons",
+        "size": 96,
+        "terms": [
+          [
+            "Time for 1 C at 10⁹ electrons/s",
+            "about 200 years"
+          ],
+          [
+            "Smaller units",
+            "µC (10⁻⁶ C),  mC (10⁻³ C)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक coulomb बहुत बड़ा charge है: लगभग छह गुणा दस की power अठारह electrons।",
+          "show": "1 C ≈ *6 × 10¹⁸* electrons",
+          "audio": "videos/P12-01-01-HI/audio/s05_l00.mp3",
+          "seconds": 6.456
+        },
+        {
+          "say": "अगर किसी body से हर second एक अरब electrons निकलें, तो एक coulomb जमा होने में लगभग दो सौ साल लगेंगे! इसलिए हम अक्सर microcoulomb और millicoulomb इस्तेमाल करते हैं।",
+          "show": "10⁹ electrons/s → *≈ 200 years*",
+          "tone": "emph",
+          "audio": "videos/P12-01-01-HI/audio/s05_l01.mp3",
+          "seconds": 14.664
+        }
+      ]
+    },
+    {
+      "type": "coulomb",
+      "title": "Coulomb's law",
+      "data": {
+        "likeLine": 0,
+        "unlikeLine": 1,
+        "distLine": 2,
+        "labels": {
+          "like": "Like charges repel",
+          "unlike": "Unlike charges attract",
+          "dist": "Half the distance → four times the force"
+        }
+      },
+      "lines": [
+        {
+          "say": "सत्रह सौ पचासी में Coulomb ने torsion balance से दो छोटे charged spheres के बीच का force नापा। Like charges एक-दूसरे को दूर धकेलते हैं,",
+          "show": "Like charges *repel*",
+          "audio": "videos/P12-01-01-HI/audio/s06_l00.mp3",
+          "seconds": 11.4
+        },
+        {
+          "say": "और unlike charges एक-दूसरे को खींचते हैं। Force दोनों charges को मिलाने वाली line के along लगता है।",
+          "show": "Unlike charges *attract*",
+          "audio": "videos/P12-01-01-HI/audio/s06_l01.mp3",
+          "seconds": 9.576
+        },
+        {
+          "say": "Force, दोनों charges के गुणनफल के proportional है, और दूरी के square के inversely proportional। दूरी आधी करो, तो force चार गुना हो जाता है!",
+          "show": "F ∝ q₁q₂ / r²",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s06_l02.mp3",
+          "seconds": 13.08
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The formula",
+      "data": {
+        "formula": "F = (1/4πε₀) · q₁q₂ / r²",
+        "size": 96,
+        "terms": [
+          [
+            "k",
+            "1/4πε₀  ≈  9 × 10⁹ N m² C⁻²"
+          ],
+          [
+            "ε₀",
+            "8.854 × 10⁻¹² C² N⁻¹ m⁻²"
+          ],
+          [
+            "Two 1 C charges, 1 m apart",
+            "9 × 10⁹ N"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Formula में: F बराबर k, गुणा q one गुणा q two, भाग r square। Constant k लगभग नौ गुणा दस की power नौ है, newton metre square per coulomb square में।",
+          "show": "F = k q₁q₂ / r²",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s07_l00.mp3",
+          "seconds": 13.872
+        },
+        {
+          "say": "k को अक्सर एक बटा चार pi epsilon nought लिखते हैं, जहाँ epsilon nought, यानी free space की permittivity, लगभग आठ दशमलव आठ पाँच गुणा दस की power minus बारह है।",
+          "show": "k = 1 / 4πε₀",
+          "audio": "videos/P12-01-01-HI/audio/s07_l01.mp3",
+          "seconds": 13.464
+        },
+        {
+          "say": "एक-एक coulomb के दो charges एक metre की दूरी पर रखो, तो force नौ गुणा दस की power नौ newton आता है। बहुत ज़्यादा! इसीलिए electrostatics में coulomb बहुत बड़ी unit है।",
+          "show": "1 C, 1 m → *9 × 10⁹ N*",
+          "tone": "emph",
+          "audio": "videos/P12-01-01-HI/audio/s07_l02.mp3",
+          "seconds": 15.72
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Two key facts",
+      "data": {
+        "bullets": [
+          "F₁₂ = −F₂₁ (Newton's third law)",
+          "This form: charges in vacuum",
+          "Electron–proton: electric/gravity ≈ 2.4 × 10³⁹"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Charge two की वजह से charge one पर लगने वाला force, charge one की वजह से charge two पर लगने वाले force के बराबर और उल्टा होता है। यानी Coulomb's law, Newton के third law से मेल खाता है। और law का ये रूप vacuum में रखे charges के लिए है।",
+          "show": "F₁₂ = −F₂₁",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s08_l00.mp3",
+          "seconds": 22.008
+        },
+        {
+          "say": "Electric force बहुत ही ताक़तवर है। एक electron और proton के बीच, ये gravity से लगभग दो दशमलव चार गुणा दस की power उनतालीस गुना ज़्यादा है!",
+          "show": "Electric ≈ *10³⁹ ×* gravity",
+          "tone": "emph",
+          "audio": "videos/P12-01-01-HI/audio/s08_l01.mp3",
+          "seconds": 13.344
+        }
+      ]
+    },
+    {
+      "type": "superpose",
+      "title": "Many charges: superposition",
+      "data": {
+        "f12Line": 0,
+        "f13Line": 1,
+        "sumLine": 2,
+        "labels": {
+          "f12": "F₁₂: push from q₂ (like charge)",
+          "f13": "F₁₃: pull from q₃ (unlike charge)",
+          "sum": "Total force F₁ = F₁₂ + F₁₃ (vector sum)"
+        }
+      },
+      "lines": [
+        {
+          "say": "अगर कई charges हों तो? Charge two की वजह से charge one पर force, Coulomb's law से ही मिलता है, जैसे बाकी charges वहाँ हों ही नहीं।",
+          "show": "Each pair: *Coulomb's law*",
+          "audio": "videos/P12-01-01-HI/audio/s09_l00.mp3",
+          "seconds": 10.488
+        },
+        {
+          "say": "Charge three की वजह से force भी ऐसे ही मिलता है। हर force पर बाकी charges का कोई असर नहीं पड़ता।",
+          "show": "Forces don't *disturb* each other",
+          "audio": "videos/P12-01-01-HI/audio/s09_l01.mp3",
+          "seconds": 9.072
+        },
+        {
+          "say": "Charge one पर कुल force, इन सब forces का vector sum है। यही है principle of superposition।",
+          "show": "Total = *vector sum*",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s09_l02.mp3",
+          "seconds": 9.528
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "When charge is spread out",
+      "data": {
+        "headers": [
+          "Spread over",
+          "Density",
+          "Unit"
+        ],
+        "rows": [
+          [
+            "A line (wire)",
+            "λ = ΔQ / Δl",
+            "C/m"
+          ],
+          [
+            "A surface",
+            "σ = ΔQ / ΔS",
+            "C/m²"
+          ],
+          [
+            "A volume",
+            "ρ = ΔQ / ΔV",
+            "C/m³"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ],
+        "footer": "Large scale: quantisation can be ignored"
+      },
+      "lines": [
+        {
+          "say": "असल में charge अक्सर फैला हुआ होता है, जैसे किसी conductor की surface पर। तब हम charge density लेते हैं: प्रति unit length, प्रति unit area, या प्रति unit volume charge।",
+          "show": "Charge *density*",
+          "tone": "key",
+          "audio": "videos/P12-01-01-HI/audio/s10_l00.mp3",
+          "seconds": 15.12
+        },
+        {
+          "say": "बड़े पैमाने पर हम e के छोटे-छोटे steps को ignore करते हैं, और charge को continuous मानते हैं, बिल्कुल mechanics में mass की तरह।",
+          "show": "Treat charge as *continuous*",
+          "audio": "videos/P12-01-01-HI/audio/s10_l01.mp3",
+          "seconds": 9.648
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Two kinds: like repel, unlike attract",
+          "Additive, conserved, quantised (q = ne)",
+          "F = k q₁q₂ / r²,  k ≈ 9 × 10⁹ N m² C⁻²",
+          "Many charges: vector sum (superposition)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Charge दो तरह के: like repel, unlike attract। Charge जुड़ता है, conserved रहता है, और e के steps में आता है। Coulomb's law: force, charges के गुणनफल बटा दूरी के square के हिसाब से बदलता है। और कई charges हों, तो forces को vectors की तरह जोड़ो।",
+          "show": "Charge rules + *Coulomb's law*",
+          "tone": "quick",
+          "audio": "videos/P12-01-01-HI/audio/s11_l00.mp3",
+          "seconds": 21.384
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार देखेंगे कि एक charge अपने आसपास की जगह को electric field से कैसे भर देता है।",
+          "show": "Next: the *electric field*",
+          "audio": "videos/P12-01-01-HI/audio/s12_l00.mp3",
+          "seconds": 7.656
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-01-01-HI/audio/s12_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-01-01-EN"
+}
