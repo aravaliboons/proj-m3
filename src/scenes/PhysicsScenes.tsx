@@ -805,3 +805,73 @@ export const CapCombo: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Electrons in a wire: random thermal zigzags, then a field gives a slow drift opposite to E.
+// data: {randomLine: 0, driftLine: 1, fastLine?: 2, labels: {random, drift, fast}}
+export const Drift: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const r0 = at(lineStarts, (d.randomLine as number) ?? 0);
+  const f0 = at(lineStarts, (d.driftLine as number) ?? 1);
+  const fl = (d.fastLine as number) ?? -1;
+  const rA = interpolate(frame - r0, [0, 20], [0, 1], clamp);
+  const fA = interpolate(frame - f0, [0, 20], [0, 1], clamp);
+  const kA = fl >= 0 ? interpolate(frame - at(lineStarts, fl), [0, 20], [0, 1], clamp) : 0;
+  const wx = s.x + (s.vertical ? 0 : s.w * 0.05);
+  const ww = s.vertical ? s.w : s.w * 0.9;
+  const wy = s.y + (s.vertical ? 150 : 150);
+  const wh = s.vertical ? s.h * 0.42 : s.h * 0.46;
+  const N = 16;
+  const rand = (i: number) => {
+    const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
+    return x - Math.floor(x);
+  };
+  const drift = Math.max(0, frame - f0) * 1.3;
+  const pos = (i: number) => {
+    // piecewise straight thermal motion, new random direction every 14 frames
+    const seg = 14;
+    let x = rand(i) * ww;
+    let y = rand(i + 50) * wh;
+    const steps = Math.floor(frame / seg);
+    const frac = (frame % seg) / seg;
+    const n = Math.min(steps, 60);
+    for (let k = 0; k <= n; k++) {
+      const a = rand(i * 97 + (steps - n + k) * 13) * Math.PI * 2;
+      const len = 46 * (k === n ? frac : 1);
+      x += Math.cos(a) * len;
+      y += Math.sin(a) * len;
+    }
+    x -= drift;
+    const mx = ((x % ww) + ww) % ww;
+    let my = ((y % (2 * wh)) + 2 * wh) % (2 * wh);
+    if (my > wh) my = 2 * wh - my;
+    return [wx + mx, wy + Math.min(wh - 18, Math.max(18, my))];
+  };
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const tx = s.x + (s.w - tagW) / 2;
+  const ty = wy + wh + 50;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <rect x={wx} y={wy} width={ww} height={wh} rx={30} fill="rgba(200,140,80,0.16)" stroke="#d9a066" strokeWidth={5} />
+        {Array.from({length: 12}).map((_, k) => (
+          <circle key={`ion${k}`} cx={wx + ((k % 6) + 0.5) * (ww / 6)} cy={wy + (Math.floor(k / 6) + 0.5) * (wh / 2)} r={16} fill="rgba(255,107,107,0.35)" />
+        ))}
+        {Array.from({length: N}).map((_, i) => {
+          const [x, y] = pos(i);
+          return <circle key={i} cx={x} cy={y} r={11} fill={NEG} opacity={rA} />;
+        })}
+        <g opacity={fA}>
+          <Arrow x1={wx + ww * 0.25} y1={wy - 40} x2={wx + ww * 0.75} y2={wy - 40} color={C.accent} w={6} label="E" />
+        </g>
+      </svg>
+      <Tag x={tx} y={ty} w={tagW} p={rA} color={C.cyan} size={34}>{lb.random ?? 'No field: random motion, no net flow'}</Tag>
+      <Tag x={tx} y={ty + 85} w={tagW} p={fA} color={C.accent} size={34}>{lb.drift ?? 'Field on: slow drift opposite to E'}</Tag>
+      {fl >= 0 ? <Tag x={tx} y={ty + 170} w={tagW} p={kA} color={POS} size={34}>{lb.fast ?? 'The field itself travels at nearly the speed of light'}</Tag> : null}
+    </div>
+  );
+};

@@ -1,0 +1,250 @@
+{
+  "id": "P12-03-01-HI",
+  "format": "long",
+  "title": "Electric Current, Drift Velocity और Ohm's Law: आसान भाषा में",
+  "sources": [
+    "NCERT Physics Part I, Current Electricity (leph103, Reprint 2026-27): 3.1 lightning, torch; 3.2 current I = q/t, unit ampere; lightning tens of thousands of amperes, nerves microamperes; 3.3 free electrons in metals, random thermal motion with collisions gives no net current; a field needs to be maintained by a cell; 3.4 Ohm's law V = R I (1828), R = rho l / A, resistivity, current density j = I/A, j = sigma E, conductivity sigma = 1/rho; 3.5 drift: average velocity vd = -e E tau / m, tau = relaxation time; I = n e A vd; rho = m/(n e^2 tau); Example 3.1: copper wire 1e-7 m^2, 1.5 A, n = 8.5e28 per m^3, vd = 1.1 mm/s; thermal speed of copper atoms about 2e2 m/s; field travels at 3e8 m/s; 3.5.1 mobility mu = |vd|/E = e tau / m, unit m^2/(V s)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Charges on the move",
+      "data": {
+        "emoji": "🌩️"
+      },
+      "lines": [
+        {
+          "say": "आसमानी बिजली में हज़ारों ampere का current होता है। हमारी nerves के signals में बस microampere। दोनों electric current हैं: चलते हुए charges। तो metal के तार में charges असल में चलते कैसे हैं?",
+          "show": "How do charges *flow*?",
+          "tone": "question",
+          "audio": "videos/P12-03-01-HI/audio/s00_l00.mp3",
+          "seconds": 16.944
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: electric current, drift velocity, mobility, और Ohm's law।",
+          "show": "Current, drift, *Ohm's law*",
+          "audio": "videos/P12-03-01-HI/audio/s00_l01.mp3",
+          "seconds": 10.656
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Electric current",
+      "data": {
+        "formula": "I = q / t",
+        "size": 110,
+        "terms": [
+          [
+            "Unit",
+            "ampere (A)"
+          ],
+          [
+            "Carriers in metals",
+            "free electrons"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Electric current, किसी area से charge बहने की दर है: I बराबर charge बटा time। इसकी unit ampere है।",
+          "show": "I = q / t",
+          "tone": "key",
+          "audio": "videos/P12-03-01-HI/audio/s01_l00.mp3",
+          "seconds": 10.416
+        },
+        {
+          "say": "Metal में charge ले जाने वाले free electrons होते हैं, जो fixed positive ions के बीच घूमते हैं।",
+          "show": "Metals: *free electrons*",
+          "audio": "videos/P12-03-01-HI/audio/s01_l01.mp3",
+          "seconds": 8.016
+        }
+      ]
+    },
+    {
+      "type": "drift",
+      "title": "Electrons in a wire",
+      "data": {
+        "randomLine": 0,
+        "driftLine": 1,
+        "labels": {
+          "random": "No field: random motion, no net flow",
+          "drift": "Field on: slow drift opposite to E"
+        }
+      },
+      "lines": [
+        {
+          "say": "Field न हो, तो free electrons बेतरतीब इधर-उधर भागते हैं और ions से टकराते रहते हैं। हर direction में बराबर electrons जाते हैं, इसलिए कोई net current नहीं।",
+          "show": "No field: *no net flow*",
+          "audio": "videos/P12-03-01-HI/audio/s02_l00.mp3",
+          "seconds": 13.68
+        },
+        {
+          "say": "Field चालू करो, तो electrons उसके उल्टी ओर धीरे-धीरे drift करते हैं, zigzag करते हुए भी औसतन आगे खिसकते हैं। इस औसत velocity को drift velocity कहते हैं: e E tau बटा m, जहाँ tau दो टक्करों के बीच का औसत time है, यानी relaxation time।",
+          "show": "vd = eEτ / m",
+          "tone": "key",
+          "audio": "videos/P12-03-01-HI/audio/s02_l01.mp3",
+          "seconds": 22.056
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Drift and current",
+      "data": {
+        "formula": "I = n e A vd",
+        "size": 110,
+        "terms": [
+          [
+            "n in copper",
+            "8.5 × 10²⁸ per m³"
+          ],
+          [
+            "Drift speed (example)",
+            "about 1.1 mm/s"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर प्रति unit volume n free electrons हों, तो A area वाले तार में current है I बराबर n e A v d।",
+          "show": "I = n e A vd",
+          "tone": "key",
+          "audio": "videos/P12-03-01-HI/audio/s03_l00.mp3",
+          "seconds": 9.36
+        },
+        {
+          "say": "Drift कितना धीमा है? दस की power minus सात square metre area के copper तार में, डेढ़ ampere current पर, ये सिर्फ़ लगभग एक millimetre per second है!",
+          "show": "Drift: about *1 mm/s*!",
+          "tone": "emph",
+          "audio": "videos/P12-03-01-HI/audio/s03_l01.mp3",
+          "seconds": 13.848
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Mobility",
+      "data": {
+        "formula": "μ = vd / E = eτ / m",
+        "size": 96,
+        "terms": [
+          [
+            "Unit",
+            "m²/(V s)"
+          ],
+          [
+            "Larger τ",
+            "higher mobility"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Mobility, प्रति unit electric field drift speed है: mu बराबर v d बटा E, जो e tau बटा m के बराबर है। इसकी unit square metre per volt second है।",
+          "show": "μ = vd / E",
+          "tone": "key",
+          "audio": "videos/P12-03-01-HI/audio/s04_l00.mp3",
+          "seconds": 14.808
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Ohm's law",
+      "data": {
+        "formula": "V = R I",
+        "size": 120,
+        "terms": [
+          [
+            "Resistance",
+            "R = ρ l / A"
+          ],
+          [
+            "Conductivity",
+            "σ = 1/ρ"
+          ],
+          [
+            "Current density",
+            "j = I/A = σ E"
+          ],
+          [
+            "From drift",
+            "ρ = m / (n e² τ)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अठारह सौ अट्ठाईस में Ohm ने पाया कि conductor के across voltage, current के proportional होता है: V बराबर R I। R resistance है, जिसे ohm में नापते हैं।",
+          "show": "V = R I",
+          "tone": "key",
+          "audio": "videos/P12-03-01-HI/audio/s05_l00.mp3",
+          "seconds": 14.664
+        },
+        {
+          "say": "Resistance लंबाई के साथ बढ़ता है और area के साथ घटता है: R बराबर rho l बटा A। Rho, यानी resistivity, सिर्फ़ material पर depend करती है।",
+          "show": "R = ρ l / A",
+          "audio": "videos/P12-03-01-HI/audio/s05_l01.mp3",
+          "seconds": 12.912
+        },
+        {
+          "say": "Current density j, यानी प्रति unit area current, से Ohm's law बनता है j बराबर sigma E, जहाँ sigma, यानी conductivity, एक बटा rho है। और drift से resistivity आती है m बटा n e square tau।",
+          "show": "j = σ E",
+          "audio": "videos/P12-03-01-HI/audio/s05_l02.mp3",
+          "seconds": 16.536
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "I = q/t;  unit: ampere",
+          "Drift: vd = eEτ/m;  I = n e A vd",
+          "Mobility μ = vd/E = eτ/m",
+          "V = R I;  R = ρl/A;  j = σE"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Current है प्रति second charge। Metals में free electrons field के उल्टी ओर धीरे drift करते हैं, v d बराबर e E tau बटा m, और I बराबर n e A v d। Mobility है प्रति unit field drift speed। Ohm's law: V बराबर R I, और R बराबर rho l बटा A।",
+          "show": "Current in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-03-01-HI/audio/s06_l00.mp3",
+          "seconds": 21.696
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: Ohm's law कब fail होता है, temperature से resistance कैसे बदलता है, और electric power।",
+          "show": "Next: *resistivity & power*",
+          "audio": "videos/P12-03-01-HI/audio/s07_l00.mp3",
+          "seconds": 7.536
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-03-01-HI/audio/s07_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-03-01-EN"
+}

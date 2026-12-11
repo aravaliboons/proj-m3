@@ -1,0 +1,249 @@
+{
+  "id": "P12-03-01-EN",
+  "format": "long",
+  "title": "Electric Current, Drift Velocity & Ohm's Law Explained",
+  "sources": [
+    "NCERT Physics Part I, Current Electricity (leph103, Reprint 2026-27): 3.1 lightning, torch; 3.2 current I = q/t, unit ampere; lightning tens of thousands of amperes, nerves microamperes; 3.3 free electrons in metals, random thermal motion with collisions gives no net current; a field needs to be maintained by a cell; 3.4 Ohm's law V = R I (1828), R = rho l / A, resistivity, current density j = I/A, j = sigma E, conductivity sigma = 1/rho; 3.5 drift: average velocity vd = -e E tau / m, tau = relaxation time; I = n e A vd; rho = m/(n e^2 tau); Example 3.1: copper wire 1e-7 m^2, 1.5 A, n = 8.5e28 per m^3, vd = 1.1 mm/s; thermal speed of copper atoms about 2e2 m/s; field travels at 3e8 m/s; 3.5.1 mobility mu = |vd|/E = e tau / m, unit m^2/(V s)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Charges on the move",
+      "data": {
+        "emoji": "🌩️"
+      },
+      "lines": [
+        {
+          "say": "Lightning carries tens of thousands of amperes. The signals in your nerves carry just microamperes. Both are electric current: charges on the move. So how do charges actually move through a metal wire?",
+          "show": "How do charges *flow*?",
+          "tone": "question",
+          "audio": "videos/P12-03-01-EN/audio/s00_l00.mp3",
+          "seconds": 12.0
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: electric current, drift velocity, mobility, and Ohm's law.",
+          "show": "Current, drift, *Ohm's law*",
+          "audio": "videos/P12-03-01-EN/audio/s00_l01.mp3",
+          "seconds": 7.8
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Electric current",
+      "data": {
+        "formula": "I = q / t",
+        "size": 110,
+        "terms": [
+          [
+            "Unit",
+            "ampere (A)"
+          ],
+          [
+            "Carriers in metals",
+            "free electrons"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Electric current is the rate at which charge flows across an area: I equals charge divided by time. Its unit is the ampere.",
+          "show": "I = q / t",
+          "tone": "key",
+          "audio": "videos/P12-03-01-EN/audio/s01_l00.mp3",
+          "seconds": 8.52
+        },
+        {
+          "say": "In a metal, the charge carriers are free electrons, moving among fixed positive ions.",
+          "show": "Metals: *free electrons*",
+          "audio": "videos/P12-03-01-EN/audio/s01_l01.mp3",
+          "seconds": 5.232
+        }
+      ]
+    },
+    {
+      "type": "drift",
+      "title": "Electrons in a wire",
+      "data": {
+        "randomLine": 0,
+        "driftLine": 1,
+        "labels": {
+          "random": "No field: random motion, no net flow",
+          "drift": "Field on: slow drift opposite to E"
+        }
+      },
+      "lines": [
+        {
+          "say": "Without a field, the free electrons zip around randomly, bumping into the ions. Equal numbers move each way, so there is no net current.",
+          "show": "No field: *no net flow*",
+          "audio": "videos/P12-03-01-EN/audio/s02_l00.mp3",
+          "seconds": 8.4
+        },
+        {
+          "say": "Switch on a field, and the electrons drift slowly against it, still zigzagging but creeping along on average. This average velocity is the drift velocity: e E tau over m, where tau is the average time between collisions, the relaxation time.",
+          "show": "vd = eEτ / m",
+          "tone": "key",
+          "audio": "videos/P12-03-01-EN/audio/s02_l01.mp3",
+          "seconds": 16.344
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Drift and current",
+      "data": {
+        "formula": "I = n e A vd",
+        "size": 110,
+        "terms": [
+          [
+            "n in copper",
+            "8.5 × 10²⁸ per m³"
+          ],
+          [
+            "Drift speed (example)",
+            "about 1.1 mm/s"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "If there are n free electrons per unit volume, the current through a wire of area A is I equals n e A v d.",
+          "show": "I = n e A vd",
+          "tone": "key",
+          "audio": "videos/P12-03-01-EN/audio/s03_l00.mp3",
+          "seconds": 7.968
+        },
+        {
+          "say": "How slow is the drift? In a copper wire of area ten to the minus seven square metres carrying one and a half amperes, it is only about one millimetre per second!",
+          "show": "Drift: about *1 mm/s*!",
+          "tone": "emph",
+          "audio": "videos/P12-03-01-EN/audio/s03_l01.mp3",
+          "seconds": 10.08
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Mobility",
+      "data": {
+        "formula": "μ = vd / E = eτ / m",
+        "size": 96,
+        "terms": [
+          [
+            "Unit",
+            "m²/(V s)"
+          ],
+          [
+            "Larger τ",
+            "higher mobility"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Mobility is the drift speed per unit electric field: mu equals v d over E, which equals e tau over m. Its unit is square metre per volt second.",
+          "show": "μ = vd / E",
+          "tone": "key",
+          "audio": "videos/P12-03-01-EN/audio/s04_l00.mp3",
+          "seconds": 10.92
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Ohm's law",
+      "data": {
+        "formula": "V = R I",
+        "size": 120,
+        "terms": [
+          [
+            "Resistance",
+            "R = ρ l / A"
+          ],
+          [
+            "Conductivity",
+            "σ = 1/ρ"
+          ],
+          [
+            "Current density",
+            "j = I/A = σ E"
+          ],
+          [
+            "From drift",
+            "ρ = m / (n e² τ)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In eighteen twenty eight, Ohm found that the voltage across a conductor is proportional to the current: V equals R I. R is the resistance, measured in ohms.",
+          "show": "V = R I",
+          "tone": "key",
+          "audio": "videos/P12-03-01-EN/audio/s05_l00.mp3",
+          "seconds": 10.128
+        },
+        {
+          "say": "Resistance grows with length and falls with area: R equals rho l over A. Rho, the resistivity, depends only on the material.",
+          "show": "R = ρ l / A",
+          "audio": "videos/P12-03-01-EN/audio/s05_l01.mp3",
+          "seconds": 8.664
+        },
+        {
+          "say": "Using current density j, current per unit area, Ohm's law becomes j equals sigma E, where sigma, the conductivity, is one over rho. And from drift, the resistivity is m over n e squared tau.",
+          "show": "j = σ E",
+          "audio": "videos/P12-03-01-EN/audio/s05_l02.mp3",
+          "seconds": 13.152
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "I = q/t;  unit: ampere",
+          "Drift: vd = eEτ/m;  I = n e A vd",
+          "Mobility μ = vd/E = eτ/m",
+          "V = R I;  R = ρl/A;  j = σE"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Current is charge per second. In metals, free electrons drift slowly against the field, with v d equals e E tau over m, and I equals n e A v d. Mobility is drift speed per unit field. Ohm's law: V equals R I, with R equals rho l over A.",
+          "show": "Current in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-03-01-EN/audio/s06_l00.mp3",
+          "seconds": 16.848
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: when Ohm's law fails, how resistance changes with temperature, and electric power.",
+          "show": "Next: *resistivity & power*",
+          "audio": "videos/P12-03-01-EN/audio/s07_l00.mp3",
+          "seconds": 5.544
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-03-01-EN/audio/s07_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
