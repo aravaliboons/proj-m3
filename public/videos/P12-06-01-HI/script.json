@@ -1,0 +1,187 @@
+{
+  "id": "P12-06-01-HI",
+  "format": "long",
+  "title": "Faraday's Law of Electromagnetic Induction: आसान भाषा में",
+  "sources": [
+    "NCERT Physics Part I, Electromagnetic Induction (leph106, Reprint 2026-27): 6.1 Faraday (England) and Henry (USA) around 1830: currents induced in closed coils by changing magnetic fields = electromagnetic induction; Faraday's 'What is the use of a new born baby?'; led to generators and transformers; 6.2 Experiment 6.1: magnet pushed towards coil deflects galvanometer only while moving, none when stationary, opposite when pulled away, opposite for the south pole, larger when faster, same when the coil moves (relative motion); Experiment 6.2 a current-carrying coil instead of the magnet; Experiment 6.3 two fixed coils, pressing key gives momentary deflection, none while held, opposite on release, much larger with an iron rod; 6.3 magnetic flux = B . A = BA cos theta, weber (T m^2), scalar; 6.4 Faraday's law: magnitude of induced emf = rate of change of flux, emf = -dPhi/dt; N turns: -N dPhi/dt; flux changed by B, A or theta; sensitive instruments can be damaged near electromagnets switched on or off"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Magnets make current?",
+      "data": {
+        "emoji": "⚡"
+      },
+      "lines": [
+        {
+          "say": "Current, compass की सुई को हिला सकता है। तो क्या magnet current बना सकता है? लगभग अठारह सौ तीस में, England में Michael Faraday और America में Joseph Henry ने दिखाया कि हाँ, बना सकता है। आज के generators और transformers सब इसी खोज से निकले हैं।",
+          "show": "Can a magnet make *current*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: magnetic flux, Faraday के experiments, और Faraday's law of electromagnetic induction।",
+          "show": "Faraday's *law*"
+        }
+      ]
+    },
+    {
+      "type": "induction",
+      "title": "Faraday's experiment",
+      "data": {
+        "pushLine": 0,
+        "holdLine": 1,
+        "pullLine": 2,
+        "labels": {
+          "push": "Magnet moving in: needle deflects",
+          "hold": "Magnet at rest: no current",
+          "pull": "Pulled out: deflection the other way"
+        }
+      },
+      "lines": [
+        {
+          "say": "एक coil को galvanometer से जोड़ो और magnet का north pole उसकी ओर धकेलो। सुई हिलती है, लेकिन सिर्फ़ तब तक जब तक magnet चल रहा है। तेज़ी से धकेलो, तो deflection और बड़ा होता है।",
+          "show": "Moving magnet: *current*",
+          "tone": "key"
+        },
+        {
+          "say": "Magnet को रोक दो, तो सुई वापस zero पर आ जाती है। Motion नहीं, तो current नहीं।",
+          "show": "Magnet still: *no current*"
+        },
+        {
+          "say": "Magnet को दूर खींचो, तो सुई दूसरी ओर घूमती है। Magnet की जगह coil को हिलाओ, तब भी यही होता है: असली बात relative motion है।",
+          "show": "Pulled out: *opposite* current"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "No motion needed",
+      "data": {
+        "bullets": [
+          "Key pressed: brief deflection",
+          "Key held: no deflection",
+          "Key released: opposite deflection",
+          "Iron rod: much bigger effect"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "फिर Faraday ने दो रुकी हुई coils लीं, एक में battery और key। Key दबाने पर galvanometer में एक छोटा झटका आया; दबाए रखने पर कुछ नहीं; छोड़ने पर दूसरी ओर झटका। Coils में लोहे की rod डालने से effect बहुत बढ़ गया।",
+          "show": "Switching on and off also *induces*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Magnetic flux",
+      "data": {
+        "formula": "Φ = B · A = B A cos θ",
+        "size": 96,
+        "terms": [
+          [
+            "Unit",
+            "weber (Wb) = T m²"
+          ],
+          [
+            "Type",
+            "scalar"
+          ],
+          [
+            "Change it by",
+            "changing B, A or θ"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Faraday का मुख्य idea था magnetic flux। Uniform field B में एक flat area A के लिए, flux है B dot A, यानी B A cos theta। इसे weber में नापते हैं, जो tesla square metre है।",
+          "show": "Φ = B A cos θ",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Faraday's law",
+      "data": {
+        "formula": "ε = −N dΦ/dt",
+        "size": 110,
+        "terms": [
+          [
+            "Size",
+            "rate of change of flux"
+          ],
+          [
+            "N turns",
+            "N times the emf"
+          ],
+          [
+            "Minus sign",
+            "Lenz's law"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "इन सब experiments में एक बात common है: coil से गुज़रने वाला flux बदल रहा था। Faraday's law: induced emf, magnetic flux के बदलने की rate के बराबर है। N turns वाली coil के लिए, epsilon बराबर minus N d phi by d t।",
+          "show": "ε = −N dΦ/dt",
+          "tone": "key"
+        },
+        {
+          "say": "Flux को field, area, या angle बदलकर बदला जा सकता है, जैसे field में coil को घुमाकर। Minus sign direction बताता है, जो Lenz's law है, हमारा अगला topic।",
+          "show": "Minus sign: *direction*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Changing flux → induced emf",
+          "Φ = B A cos θ  (Wb)",
+          "ε = −N dΦ/dt",
+          "Faster change → bigger emf"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Coil से गुज़रता बदलता magnetic flux emf induce करता है, और बंद coil में current। Flux है B A cos theta, weber में। Faraday's law: epsilon बराबर minus N d phi by d t। चलते magnets, चलती coils और current on या off करना, सब flux बदलते हैं।",
+          "show": "Faraday's law in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: Lenz's law, और self और mutual induction।",
+          "show": "Next: *Lenz's law*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-06-01-EN"
+}

@@ -1,0 +1,195 @@
+{
+ "id": "P12-06-02-EN",
+ "format": "long",
+ "title": "Lenz's Law, Self Induction & Mutual Induction",
+ "sources": [
+  "NCERT Physics Part I, Electromagnetic Induction (leph106, Reprint 2026-27): 6.5 Lenz (1834): polarity of induced emf tends to produce a current that opposes the change in flux that produced it; N pole approaching: coil's induced current presents N towards it (repulsion); withdrawn: S faces it (attraction); otherwise a perpetual-motion machine would violate conservation of energy; work done moving the magnet is dissipated as Joule heat; 6.7 flux linkage N Phi proportional to I; inductance depends on geometry and material; henry (H), after Joseph Henry; 6.7.1 mutual inductance N1 Phi1 = M12 I2, M12 = M21 = M; long coaxial solenoids M = mu0 n1 n2 pi r1^2 l, times mu_r with a core; depends on separation and orientation; emf1 = -M dI2/dt; 6.7.2 self-inductance N Phi = L I, emf = -L dI/dt opposes any change (back emf); long solenoid L = mu0 n^2 A l (times mu_r, e.g. soft iron); L is electrical inertia, like mass; energy to build up current W = (1/2) L I^2, like (1/2) m v^2"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Nature resists change",
+   "data": {
+    "emoji": "🔁"
+   },
+   "lines": [
+    {
+     "say": "Push a magnet into a coil, and the coil pushes back. Pull it out, and the coil tries to hold it. Induced currents always fight the change that creates them. Why?",
+     "show": "The coil *pushes back*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: Lenz's law, mutual induction and self induction.",
+     "show": "Lenz's law and *inductance*"
+    }
+   ]
+  },
+  {
+   "type": "induction",
+   "title": "Lenz's law",
+   "data": {
+    "pushLine": 0,
+    "pullLine": 1,
+    "lenz": true,
+    "labels": {
+     "push": "Approaching: coil face becomes N, repels",
+     "pull": "Receding: coil face becomes S, attracts"
+    }
+   },
+   "lines": [
+    {
+     "say": "Lenz's law: the induced current flows in a direction that opposes the change in flux that produced it. As the north pole approaches, the coil's near face becomes a north pole and repels it.",
+     "show": "Approaching N → coil face *N*",
+     "tone": "key"
+    },
+    {
+     "say": "As the magnet is pulled away, the flux falls, so the current reverses and the near face becomes a south pole, pulling the magnet back.",
+     "show": "Receding N → coil face *S*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Lenz's law saves energy",
+   "data": {
+    "bullets": [
+     "Induced current opposes the change",
+     "Wrong direction → perpetual motion",
+     "You do work against the coil",
+     "Work becomes Joule heat"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "What if the current flowed the other way? The coil would attract the magnet, speeding it up with no effort: a perpetual-motion machine. That would break the conservation of energy.",
+     "show": "Otherwise: *free energy*",
+     "tone": "emph"
+    },
+    {
+     "say": "Instead, you must do work to push the magnet against the repulsion. That work becomes heat in the coil, carried by the induced current.",
+     "show": "Your work → *heat* in the coil"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Mutual induction",
+   "data": {
+    "formula": "ε₁ = −M dI₂/dt",
+    "size": 104,
+    "terms": [
+     [
+      "Coaxial solenoids",
+      "M = μ₀ n₁ n₂ π r₁² l"
+     ],
+     [
+      "M₁₂ = M₂₁",
+      "same both ways"
+     ],
+     [
+      "Unit",
+      "henry (H)"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "A changing current in one coil changes the flux through a neighbouring coil, inducing an emf there. The flux linkage is proportional to the current: N one phi one equals M I two, where M is the mutual inductance, in henry.",
+     "show": "ε₁ = −M dI₂/dt",
+     "tone": "key"
+    },
+    {
+     "say": "For two long coaxial solenoids, M equals mu nought n one n two pi r one squared l, and an iron core multiplies it by mu r. M also depends on how far apart the coils are and how they are oriented.",
+     "show": "M = μ₀ n₁ n₂ π r₁² l"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Self induction",
+   "data": {
+    "formula": "ε = −L dI/dt",
+    "size": 104,
+    "terms": [
+     [
+      "Long solenoid",
+      "L = μ₀ n² A l"
+     ],
+     [
+      "Energy stored",
+      "½ L I²"
+     ],
+     [
+      "Acts like",
+      "inertia (mass)"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "A coil even induces an emf in itself when its own current changes. N phi equals L I, and the back emf is minus L d I by d t. It always opposes any change in the current, rising or falling.",
+     "show": "ε = −L dI/dt",
+     "tone": "key"
+    },
+    {
+     "say": "For a long solenoid, L equals mu nought n squared A l; a soft iron core makes it much bigger.",
+     "show": "L = μ₀ n² A l"
+    },
+    {
+     "say": "Self-inductance acts like inertia, the electrical version of mass. The energy needed to build up a current I is one half L I squared, just like one half m v squared.",
+     "show": "Energy = ½ L I²",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Lenz: oppose the change",
+     "Mutual: ε₁ = −M dI₂/dt",
+     "Self: ε = −L dI/dt",
+     "Energy: ½ L I²"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Lenz's law: induced currents oppose the change that causes them, which keeps energy conserved. Mutual induction: a changing current in one coil induces an emf in another, minus M d I two by d t. Self induction: a coil opposes changes in its own current, minus L d I by d t, storing energy one half L I squared.",
+     "show": "Induction in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: alternating current, peak and rms values.",
+     "show": "Next: *alternating current*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

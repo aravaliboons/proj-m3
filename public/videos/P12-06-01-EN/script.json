@@ -1,0 +1,186 @@
+{
+ "id": "P12-06-01-EN",
+ "format": "long",
+ "title": "Faraday's Law of Electromagnetic Induction Explained",
+ "sources": [
+  "NCERT Physics Part I, Electromagnetic Induction (leph106, Reprint 2026-27): 6.1 Faraday (England) and Henry (USA) around 1830: currents induced in closed coils by changing magnetic fields = electromagnetic induction; Faraday's 'What is the use of a new born baby?'; led to generators and transformers; 6.2 Experiment 6.1: magnet pushed towards coil deflects galvanometer only while moving, none when stationary, opposite when pulled away, opposite for the south pole, larger when faster, same when the coil moves (relative motion); Experiment 6.2 a current-carrying coil instead of the magnet; Experiment 6.3 two fixed coils, pressing key gives momentary deflection, none while held, opposite on release, much larger with an iron rod; 6.3 magnetic flux = B . A = BA cos theta, weber (T m^2), scalar; 6.4 Faraday's law: magnitude of induced emf = rate of change of flux, emf = -dPhi/dt; N turns: -N dPhi/dt; flux changed by B, A or theta; sensitive instruments can be damaged near electromagnets switched on or off"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Magnets make current?",
+   "data": {
+    "emoji": "⚡"
+   },
+   "lines": [
+    {
+     "say": "A current can move a compass needle. So can a magnet make a current? Around eighteen thirty, Michael Faraday in England and Joseph Henry in America showed that it can. Today's generators and transformers all grew from that discovery.",
+     "show": "Can a magnet make *current*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: magnetic flux, Faraday's experiments, and Faraday's law of electromagnetic induction.",
+     "show": "Faraday's *law*"
+    }
+   ]
+  },
+  {
+   "type": "induction",
+   "title": "Faraday's experiment",
+   "data": {
+    "pushLine": 0,
+    "holdLine": 1,
+    "pullLine": 2,
+    "labels": {
+     "push": "Magnet moving in: needle deflects",
+     "hold": "Magnet at rest: no current",
+     "pull": "Pulled out: deflection the other way"
+    }
+   },
+   "lines": [
+    {
+     "say": "Connect a coil to a galvanometer and push the north pole of a magnet towards it. The needle deflects, but only while the magnet is moving. Push faster, and the deflection is bigger.",
+     "show": "Moving magnet: *current*",
+     "tone": "key"
+    },
+    {
+     "say": "Hold the magnet still, and the needle returns to zero. No motion, no current.",
+     "show": "Magnet still: *no current*"
+    },
+    {
+     "say": "Pull the magnet away, and the needle swings the other way. Moving the coil instead of the magnet does the same: what matters is relative motion.",
+     "show": "Pulled out: *opposite* current"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "No motion needed",
+   "data": {
+    "bullets": [
+     "Key pressed: brief deflection",
+     "Key held: no deflection",
+     "Key released: opposite deflection",
+     "Iron rod: much bigger effect"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Faraday then used two coils held still, one with a battery and a key. Pressing the key gave a brief kick in the galvanometer; holding it down gave nothing; releasing it gave a kick the other way. An iron rod through the coils made the effect much bigger.",
+     "show": "Switching on and off also *induces*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Magnetic flux",
+   "data": {
+    "formula": "Φ = B · A = B A cos θ",
+    "size": 96,
+    "terms": [
+     [
+      "Unit",
+      "weber (Wb) = T m²"
+     ],
+     [
+      "Type",
+      "scalar"
+     ],
+     [
+      "Change it by",
+      "changing B, A or θ"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Faraday's key idea was magnetic flux. For a flat area A in a uniform field B, the flux is B dot A, or B A cos theta. It is measured in weber, which is tesla square metre.",
+     "show": "Φ = B A cos θ",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Faraday's law",
+   "data": {
+    "formula": "ε = −N dΦ/dt",
+    "size": 110,
+    "terms": [
+     [
+      "Size",
+      "rate of change of flux"
+     ],
+     [
+      "N turns",
+      "N times the emf"
+     ],
+     [
+      "Minus sign",
+      "Lenz's law"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "All these experiments have one thing in common: the flux through the coil was changing. Faraday's law: the induced emf equals the rate of change of magnetic flux. For a coil of N turns, epsilon equals minus N d phi by d t.",
+     "show": "ε = −N dΦ/dt",
+     "tone": "key"
+    },
+    {
+     "say": "The flux can be changed by changing the field, the area, or the angle, for example by rotating a coil in a field. The minus sign gives the direction, which is Lenz's law, our next topic.",
+     "show": "Minus sign: *direction*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Changing flux → induced emf",
+     "Φ = B A cos θ  (Wb)",
+     "ε = −N dΦ/dt",
+     "Faster change → bigger emf"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. A changing magnetic flux through a coil induces an emf, and in a closed coil, a current. Flux is B A cos theta, in weber. Faraday's law: epsilon equals minus N d phi by d t. Moving magnets, moving coils and switching currents on or off all change the flux.",
+     "show": "Faraday's law in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: Lenz's law, and self and mutual induction.",
+     "show": "Next: *Lenz's law*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

@@ -1,0 +1,196 @@
+{
+  "id": "P12-06-02-HI",
+  "format": "long",
+  "title": "Lenz's Law, Self Induction और Mutual Induction",
+  "sources": [
+    "NCERT Physics Part I, Electromagnetic Induction (leph106, Reprint 2026-27): 6.5 Lenz (1834): polarity of induced emf tends to produce a current that opposes the change in flux that produced it; N pole approaching: coil's induced current presents N towards it (repulsion); withdrawn: S faces it (attraction); otherwise a perpetual-motion machine would violate conservation of energy; work done moving the magnet is dissipated as Joule heat; 6.7 flux linkage N Phi proportional to I; inductance depends on geometry and material; henry (H), after Joseph Henry; 6.7.1 mutual inductance N1 Phi1 = M12 I2, M12 = M21 = M; long coaxial solenoids M = mu0 n1 n2 pi r1^2 l, times mu_r with a core; depends on separation and orientation; emf1 = -M dI2/dt; 6.7.2 self-inductance N Phi = L I, emf = -L dI/dt opposes any change (back emf); long solenoid L = mu0 n^2 A l (times mu_r, e.g. soft iron); L is electrical inertia, like mass; energy to build up current W = (1/2) L I^2, like (1/2) m v^2"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Nature resists change",
+      "data": {
+        "emoji": "🔁"
+      },
+      "lines": [
+        {
+          "say": "Coil में magnet धकेलो, तो coil वापस धकेलती है। बाहर खींचो, तो coil उसे पकड़ने की कोशिश करती है। Induced currents हमेशा उस बदलाव से लड़ते हैं जो उन्हें बनाता है। क्यों?",
+          "show": "The coil *pushes back*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: Lenz's law, mutual induction और self induction।",
+          "show": "Lenz's law and *inductance*"
+        }
+      ]
+    },
+    {
+      "type": "induction",
+      "title": "Lenz's law",
+      "data": {
+        "pushLine": 0,
+        "pullLine": 1,
+        "lenz": true,
+        "labels": {
+          "push": "Approaching: coil face becomes N, repels",
+          "pull": "Receding: coil face becomes S, attracts"
+        }
+      },
+      "lines": [
+        {
+          "say": "Lenz's law: induced current उस direction में बहता है जो flux के उस बदलाव का विरोध करे जिसने उसे बनाया। जब north pole पास आता है, तो coil का पास वाला face north pole बन जाता है और उसे repel करता है।",
+          "show": "Approaching N → coil face *N*",
+          "tone": "key"
+        },
+        {
+          "say": "जब magnet दूर खींचा जाता है, तो flux घटता है, इसलिए current उल्टा हो जाता है और पास वाला face south pole बनकर magnet को वापस खींचता है।",
+          "show": "Receding N → coil face *S*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Lenz's law saves energy",
+      "data": {
+        "bullets": [
+          "Induced current opposes the change",
+          "Wrong direction → perpetual motion",
+          "You do work against the coil",
+          "Work becomes Joule heat"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर current उल्टी ओर बहता तो? Coil magnet को खींचती, बिना मेहनत के उसकी speed बढ़ाती: एक perpetual-motion machine। ये energy conservation को तोड़ देता।",
+          "show": "Otherwise: *free energy*",
+          "tone": "emph"
+        },
+        {
+          "say": "इसके बजाय, आपको repulsion के ख़िलाफ़ magnet धकेलने में work करना पड़ता है। वो work, induced current के ज़रिए coil में heat बन जाता है।",
+          "show": "Your work → *heat* in the coil"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Mutual induction",
+      "data": {
+        "formula": "ε₁ = −M dI₂/dt",
+        "size": 104,
+        "terms": [
+          [
+            "Coaxial solenoids",
+            "M = μ₀ n₁ n₂ π r₁² l"
+          ],
+          [
+            "M₁₂ = M₂₁",
+            "same both ways"
+          ],
+          [
+            "Unit",
+            "henry (H)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक coil में बदलता current पास की coil से गुज़रते flux को बदलता है, और वहाँ emf induce करता है। Flux linkage current के proportional है: N one phi one बराबर M I two, जहाँ M mutual inductance है, henry में।",
+          "show": "ε₁ = −M dI₂/dt",
+          "tone": "key"
+        },
+        {
+          "say": "दो लंबे coaxial solenoids के लिए, M बराबर mu nought n one n two pi r one square l, और लोहे की core इसे mu r गुना कर देती है। M इस पर भी depend करता है कि coils कितनी दूर हैं और कैसे रखी हैं।",
+          "show": "M = μ₀ n₁ n₂ π r₁² l"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Self induction",
+      "data": {
+        "formula": "ε = −L dI/dt",
+        "size": 104,
+        "terms": [
+          [
+            "Long solenoid",
+            "L = μ₀ n² A l"
+          ],
+          [
+            "Energy stored",
+            "½ L I²"
+          ],
+          [
+            "Acts like",
+            "inertia (mass)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Coil अपने ही current के बदलने पर खुद में भी emf induce करती है। N phi बराबर L I, और back emf है minus L d I by d t। ये current के हर बदलाव का, बढ़ने या घटने का, विरोध करता है।",
+          "show": "ε = −L dI/dt",
+          "tone": "key"
+        },
+        {
+          "say": "लंबे solenoid के लिए, L बराबर mu nought n square A l; soft iron core इसे बहुत बढ़ा देती है।",
+          "show": "L = μ₀ n² A l"
+        },
+        {
+          "say": "Self-inductance inertia की तरह काम करता है, यानी mass का electrical रूप। Current I बनाने के लिए ज़रूरी energy है one half L I square, बिल्कुल one half m v square की तरह।",
+          "show": "Energy = ½ L I²",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Lenz: oppose the change",
+          "Mutual: ε₁ = −M dI₂/dt",
+          "Self: ε = −L dI/dt",
+          "Energy: ½ L I²"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Lenz's law: induced currents उस बदलाव का विरोध करते हैं जो उन्हें बनाता है, जिससे energy conserved रहती है। Mutual induction: एक coil में बदलता current दूसरी में emf induce करता है, minus M d I two by d t। Self induction: coil अपने current के बदलाव का विरोध करती है, minus L d I by d t, और energy one half L I square store करती है।",
+          "show": "Induction in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: alternating current, peak और rms values।",
+          "show": "Next: *alternating current*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-06-02-EN"
+}

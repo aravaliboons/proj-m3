@@ -1575,3 +1575,92 @@ export const Domains: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Electromagnetic induction: a bar magnet (N facing the coil) is pushed in, held, then pulled out.
+// The galvanometer needle follows the magnet's speed; optional Lenz labels show the coil's induced pole.
+// data: {pushLine: 0, holdLine?: 1, pullLine?: 2, lenz?: true, labels: {push, hold, pull}}
+export const Induction: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const pT = at(lineStarts, (d.pushLine as number) ?? 0);
+  const hl = (d.holdLine as number) ?? -1;
+  const ul = (d.pullLine as number) ?? -1;
+  const hT = hl >= 0 ? at(lineStarts, hl) : 1e9;
+  const uT = ul >= 0 ? at(lineStarts, ul) : 1e9;
+  const lenz = Boolean(d.lenz);
+  const far = 0;
+  const near = 1;
+  const pos = (f: number) => {
+    // push: far -> near in 50 frames (eased), pull: near -> far in 50 frames
+    let x = far;
+    if (f >= pT) x = far + (near - far) * Math.min(1, Math.max(0, (f - pT - 10) / 90));
+    if (f >= uT) x = near - (near - far) * Math.min(1, Math.max(0, (f - uT - 10) / 90));
+    return x;
+  };
+  const vel = (pos(frame + 1) - pos(frame - 1)) / 2; // per frame, max 1/50
+  const needle = Math.max(-1, Math.min(1, vel * 90)) * 55;
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.3 : s.h * 0.32);
+  const coilX = s.vertical ? cx + 200 : cx + 230;
+  const coilLen = s.vertical ? 260 : 340;
+  const rad = s.vertical ? 95 : 110;
+  const mL = s.vertical ? 240 : 360;
+  const mH = s.vertical ? 80 : 90;
+  const xFar = s.vertical ? s.x + 10 : s.x + 120;
+  const xNear = coilX - coilLen / 2 - 30 - mL;
+  const mx = xFar + (xNear - xFar) * pos(frame);
+  const gy = cy + rad + 210;
+  const gR = 120;
+  const r2d = (a: number) => ((a - 90) * Math.PI) / 180;
+  const tagW = s.vertical ? s.w : s.w * 0.46;
+  const tagX = s.vertical ? s.x : s.x + 10;
+  const tagY0 = s.vertical ? gy + 90 : cy + rad + 70;
+  const approaching = vel > 0.001;
+  const receding = vel < -0.001;
+  const face = coilX - coilLen / 2;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {/* magnet: S on the left, N facing the coil */}
+        <rect x={mx} y={cy - mH / 2} width={mL / 2} height={mH} fill={NEG} stroke="#ffffff" strokeWidth={3} />
+        <rect x={mx + mL / 2} y={cy - mH / 2} width={mL / 2} height={mH} fill={POS} stroke="#ffffff" strokeWidth={3} />
+        <text x={mx + mL * 0.12} y={cy + 15} textAnchor="middle" fontFamily={FONT} fontSize={42} fontWeight={800} fill="#ffffff">S</text>
+        <text x={mx + mL * 0.88} y={cy + 15} textAnchor="middle" fontFamily={FONT} fontSize={42} fontWeight={800} fill="#ffffff">N</text>
+        {/* coil */}
+        {Array.from({length: 9}).map((_, k) => {
+          const x = face + (k + 0.5) * (coilLen / 9);
+          return (
+            <g key={k}>
+              <path d={`M${x - 8} ${cy - rad} A 20 ${rad} 0 0 1 ${x - 8} ${cy + rad}`} fill="none" stroke="#d9a066" strokeWidth={7} />
+              <path d={`M${x - 8} ${cy + rad} A 20 ${rad} 0 0 1 ${x + 8} ${cy - rad}`} fill="none" stroke="#a87440" strokeWidth={5} opacity={0.7} />
+            </g>
+          );
+        })}
+        {/* leads to the galvanometer */}
+        <path d={`M${face + 10} ${cy + rad} L${face + 10} ${gy - 40} L${coilX - 60} ${gy - 40}`} fill="none" stroke={C.cyan} strokeWidth={4} />
+        <path d={`M${face + coilLen - 10} ${cy + rad} L${face + coilLen - 10} ${gy - 40} L${coilX + 60} ${gy - 40}`} fill="none" stroke={C.cyan} strokeWidth={4} />
+        {/* galvanometer dial, zero in the middle */}
+        <path d={`M${coilX + gR * Math.cos(r2d(-60))} ${gy + gR * Math.sin(r2d(-60))} A ${gR} ${gR} 0 0 1 ${coilX + gR * Math.cos(r2d(60))} ${gy + gR * Math.sin(r2d(60))}`}
+          fill="#0b1026" stroke={C.sub} strokeWidth={4} />
+        <line x1={coilX} y1={gy - gR} x2={coilX} y2={gy - gR + 22} stroke={C.sub} strokeWidth={4} />
+        <line x1={coilX} y1={gy} x2={coilX + (gR - 14) * Math.cos(r2d(needle))} y2={gy + (gR - 14) * Math.sin(r2d(needle))} stroke={POS} strokeWidth={6} strokeLinecap="round" />
+        <circle cx={coilX} cy={gy} r={12} fill={POS} />
+        <text x={coilX} y={gy + 50} textAnchor="middle" fontFamily={FONT} fontSize={34} fontWeight={800} fill="#ffffff">G</text>
+        {lenz && (approaching || receding) ? (
+          <g>
+            <circle cx={face - 50} cy={cy - 95} r={36} fill={approaching ? POS : NEG} stroke="#ffffff" strokeWidth={3} />
+            <text x={face - 50} y={cy - 81} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill="#ffffff">{approaching ? 'N' : 'S'}</text>
+            <text x={face - 100} y={cy - 83} textAnchor="end" fontFamily={FONT} fontSize={32} fontWeight={800} fill={C.accent}>{approaching ? 'coil face repels' : 'coil face attracts'}</text>
+          </g>
+        ) : null}
+      </svg>
+      <Tag x={tagX} y={tagY0} w={tagW} p={interpolate(frame - pT, [0, 20], [0, 1], clamp)} color={C.cyan} size={32}>{lb.push ?? 'Magnet moving in: needle deflects'}</Tag>
+      {hl >= 0 ? <Tag x={tagX} y={tagY0 + 85} w={tagW} p={interpolate(frame - hT, [0, 20], [0, 1], clamp)} color={C.sub} size={32}>{lb.hold ?? 'Magnet at rest: no current'}</Tag> : null}
+      {ul >= 0 ? <Tag x={tagX} y={tagY0 + (hl >= 0 ? 170 : 85)} w={tagW} p={interpolate(frame - uT, [0, 20], [0, 1], clamp)} color={POS} size={32}>{lb.pull ?? 'Pulled out: deflection the other way'}</Tag> : null}
+    </div>
+  );
+};
