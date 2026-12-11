@@ -2004,3 +2004,153 @@ export const Spectrum: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// General optics / ray diagram. Geometry is computed by the builder (script_builders/optics.py) in a virtual box
+// view = [W, H]; the box is scaled to fit the stage. Each item appears on its narration line `line` (default 0).
+// items: {k: 'axis'|'ray'|'lens'|'mirror'|'obj'|'poly'|'text'|'dot'|'arc'|'line', ...}
+//   ray: {pts, color?, dash?}  draws itself over ~40 frames, with arrowheads (dash = virtual, fades in)
+//   lens: {x, y, h, t, concave?}   mirror: {x, y, h, sag}  (sag > 0: concave facing left; sag < 0: convex facing left)
+//   obj: {x, y0, y1, color?, label?, dash?}  poly: {pts, fill?, stroke?, op?}  text: {x, y, t, color?, size?, anchor?}
+//   dot: {x, y, r?, color?, label?}  arc: {cx, cy, r, a0, a1, color?} (degrees, SVG y-down)  line: {pts, color?, dash?, w?}
+// tags: [{t, line, color?}]: the latest tag whose line has started is shown under the box.
+type OItem = Record<string, unknown> & {k: string; line?: number};
+export const Optics: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const [W, H] = (d.view as [number, number]) ?? [1000, 500];
+  const items = (d.items as OItem[]) ?? [];
+  const tags = (d.tags as {t: string; line: number; color?: string}[]) ?? [];
+  const vert = s.vertical;
+  const maxW = s.w;
+  const maxH = vert ? s.h * 0.5 : s.h * 0.76;
+  const sc = Math.min(maxW / W, maxH / H);
+  const bw = W * sc;
+  const bh = H * sc;
+  const bx = s.x + (s.w - bw) / 2;
+  const by = s.y + (vert ? 150 : 70);
+  const X = (x: number) => bx + x * sc;
+  const Y = (y: number) => by + y * sc;
+  const appear = (it: OItem) => interpolate(frame - at(lineStarts, it.line ?? 0), [0, 20], [0, 1], clamp);
+  const draw = (it: OItem) => interpolate(frame - at(lineStarts, it.line ?? 0), [0, 45], [0, 1], clamp);
+  const fs = (n: number) => n * Math.max(0.75, sc);
+  const els: React.ReactNode[] = [];
+  items.forEach((it, i) => {
+    const o = appear(it);
+    if (o <= 0) return;
+    const col = (it.color as string) ?? C.accent;
+    if (it.k === 'axis') {
+      els.push(<line key={i} x1={X((it.x1 as number) ?? 0)} y1={Y(it.y as number)} x2={X((it.x2 as number) ?? W)} y2={Y(it.y as number)} stroke={C.sub} strokeWidth={2.5} strokeDasharray="14 10" opacity={0.7 * o} />);
+    } else if (it.k === 'line') {
+      const pts = it.pts as [number, number][];
+      els.push(<polyline key={i} points={pts.map(([x, y]) => `${X(x)},${Y(y)}`).join(' ')} fill="none" stroke={(it.color as string) ?? C.sub} strokeWidth={(it.w as number) ?? 3} strokeDasharray={it.dash ? '10 8' : undefined} opacity={o} />);
+    } else if (it.k === 'ray') {
+      const pts = (it.pts as [number, number][]).map(([x, y]) => [X(x), Y(y)] as [number, number]);
+      let total = 0;
+      const segs: number[] = [];
+      for (let j = 1; j < pts.length; j++) {
+        const L = Math.hypot(pts[j][0] - pts[j - 1][0], pts[j][1] - pts[j - 1][1]);
+        segs.push(L);
+        total += L;
+      }
+      const p = it.dash ? 1 : draw(it);
+      const shown = total * p;
+      const heads: React.ReactNode[] = [];
+      let acc = 0;
+      for (let j = 1; j < pts.length; j++) {
+        const L = segs[j - 1];
+        const mid = acc + L / 2;
+        if (!it.dash && L > 60 && mid < shown) {
+          const [x1, y1] = pts[j - 1];
+          const [x2, y2] = pts[j];
+          const ux = (x2 - x1) / L;
+          const uy = (y2 - y1) / L;
+          const mx = x1 + ux * L * 0.5;
+          const my = y1 + uy * L * 0.5;
+          const a = 14;
+          heads.push(<polygon key={j} points={`${mx + ux * a},${my + uy * a} ${mx - ux * a - uy * a * 0.7},${my - uy * a + ux * a * 0.7} ${mx - ux * a + uy * a * 0.7},${my - uy * a - ux * a * 0.7}`} fill={col} />);
+        }
+        acc += L;
+      }
+      els.push(
+        <g key={i} opacity={it.dash ? 0.85 * o : 1}>
+          <polyline points={pts.map(([x, y]) => `${x},${y}`).join(' ')} fill="none" stroke={col} strokeWidth={(it.w as number) ?? 4.5} strokeLinejoin="round"
+            strokeDasharray={it.dash ? '12 9' : `${shown} ${total + 10}`} />
+          {heads}
+        </g>,
+      );
+    } else if (it.k === 'lens') {
+      const x = X(it.x as number);
+      const y = Y(it.y as number);
+      const h = (it.h as number) * sc;
+      const t = ((it.t as number) ?? 30) * sc;
+      const path = it.concave
+        ? `M${x - t},${y - h / 2} L${x + t},${y - h / 2} Q${x},${y} ${x + t},${y + h / 2} L${x - t},${y + h / 2} Q${x},${y} ${x - t},${y - h / 2} Z`
+        : `M${x},${y - h / 2} Q${x + t * 2},${y} ${x},${y + h / 2} Q${x - t * 2},${y} ${x},${y - h / 2} Z`;
+      els.push(<path key={i} d={path} fill="#4fd1ff33" stroke={C.cyan} strokeWidth={3.5} opacity={o} />);
+    } else if (it.k === 'mirror') {
+      const x = X(it.x as number);
+      const y = Y(it.y as number);
+      const h = (it.h as number) * sc;
+      const sag = ((it.sag as number) ?? 0) * sc;
+      const hatch: React.ReactNode[] = [];
+      for (let k = 0; k <= 12; k++) {
+        const tt = k / 12;
+        const yy = y - h / 2 + tt * h;
+        const xx = x + sag * Math.pow((yy - y) / (h / 2), 2);
+        hatch.push(<line key={k} x1={xx + 3} y1={yy} x2={xx + 18} y2={yy - 12} stroke={C.sub} strokeWidth={2.5} />);
+      }
+      els.push(
+        <g key={i} opacity={o}>
+          {hatch}
+          <path d={`M${x + sag},${y - h / 2} Q${x - sag},${y} ${x + sag},${y + h / 2}`} fill="none" stroke="#e8ecff" strokeWidth={6} />
+        </g>,
+      );
+    } else if (it.k === 'obj') {
+      const x = X(it.x as number);
+      const y0 = Y(it.y0 as number);
+      const y1 = Y(it.y1 as number);
+      const up = y1 < y0 ? -1 : 1;
+      els.push(
+        <g key={i} opacity={o}>
+          <line x1={x} y1={y0} x2={x} y2={y1 - up * 14} stroke={col} strokeWidth={7} strokeDasharray={it.dash ? '10 7' : undefined} />
+          <polygon points={`${x},${y1} ${x - 13},${y1 - up * 20} ${x + 13},${y1 - up * 20}`} fill={col} />
+          {it.label ? <text x={x} y={up < 0 ? y1 - 18 : y1 + 44} textAnchor="middle" fontFamily={FONT} fontSize={fs(30)} fontWeight={800} fill={col}>{it.label as string}</text> : null}
+        </g>,
+      );
+    } else if (it.k === 'poly') {
+      const pts = it.pts as [number, number][];
+      els.push(<polygon key={i} points={pts.map(([x, y]) => `${X(x)},${Y(y)}`).join(' ')} fill={(it.fill as string) ?? '#4fd1ff22'} stroke={(it.stroke as string) ?? C.cyan} strokeWidth={3.5} opacity={((it.op as number) ?? 1) * o} />);
+    } else if (it.k === 'text') {
+      els.push(<text key={i} x={X(it.x as number)} y={Y(it.y as number)} textAnchor={(it.anchor as 'start' | 'middle' | 'end') ?? 'middle'} fontFamily={FONT} fontSize={fs((it.size as number) ?? 30)} fontWeight={800} fill={(it.color as string) ?? C.text} opacity={o}>{it.t as string}</text>);
+    } else if (it.k === 'dot') {
+      els.push(
+        <g key={i} opacity={o}>
+          <circle cx={X(it.x as number)} cy={Y(it.y as number)} r={(it.r as number) ?? 7} fill={col} />
+          {it.label ? <text x={X(it.x as number)} y={Y(it.y as number) + 40} textAnchor="middle" fontFamily={FONT} fontSize={fs(30)} fontWeight={800} fill={col}>{it.label as string}</text> : null}
+        </g>,
+      );
+    } else if (it.k === 'arc') {
+      const cx = X(it.cx as number);
+      const cy = Y(it.cy as number);
+      const r = (it.r as number) * sc;
+      const a0 = ((it.a0 as number) * Math.PI) / 180;
+      const a1 = ((it.a1 as number) * Math.PI) / 180;
+      const large = Math.abs(a1 - a0) > Math.PI ? 1 : 0;
+      const sweep = a1 > a0 ? 1 : 0;
+      els.push(<path key={i} d={`M${cx + r * Math.cos(a0)},${cy + r * Math.sin(a0)} A${r},${r} 0 ${large} ${sweep} ${cx + r * Math.cos(a1)},${cy + r * Math.sin(a1)}`} fill="none" stroke={col} strokeWidth={3.5} opacity={o} />);
+    }
+  });
+  let tag: {t: string; line: number; color?: string} | null = null;
+  for (const t of tags) if (frame >= at(lineStarts, t.line)) tag = t;
+  const tp = tag ? interpolate(frame - at(lineStarts, tag.line), [0, 18], [0, 1], clamp) : 0;
+  const tagW = vert ? s.w : s.w * 0.78;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>{els}</svg>
+      {tag ? <Tag x={s.x + (s.w - tagW) / 2} y={by + bh + (vert ? 40 : 6)} w={tagW} p={tp} color={tag.color ?? C.accent} size={vert ? 36 : 32}>{tag.t}</Tag> : null}
+    </div>
+  );
+};

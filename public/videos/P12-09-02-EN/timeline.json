@@ -1,0 +1,884 @@
+{
+  "id": "P12-09-02-EN",
+  "format": "long",
+  "title": "Refraction and Total Internal Reflection Explained",
+  "sources": [
+    "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.3 refraction; Snell's laws (incident ray, refracted ray and normal in one plane; sin i / sin r = n21, constant for a pair of media, depends on wavelength, independent of angle); n21 > 1 bends towards the normal, medium 2 optically denser; optical density is not mass density (turpentine less dense than water but optically denser); n12 = 1/n21; rectangular slab: emergent ray parallel to incident, lateral shift; bottom of a tank appears raised, apparent depth = real depth / n near the normal; 9.4 total internal reflection: denser to rarer, bends away from normal; critical angle when angle of refraction is 90 degrees; beyond it no refraction, all light reflected, no transmission; sin ic = n21; n12 = 1/sin ic; Table 9.1: water 1.33, 48.75 deg; crown glass 1.52, 41.14; dense flint glass 1.62, 37.31; diamond 2.42, 24.41; laser in turbid water demonstration; 9.4.1 totally reflecting prisms bend light by 90 or 180 degrees or invert an image (critical angle below 45 degrees, true for crown and dense flint glass); optical fibres: core of higher refractive index than cladding, repeated total internal reflections, no appreciable loss, works even when bent, light pipe for examining oesophagus, stomach and intestines, decorative fibre lamps; silica fibres transmit more than 95% of light over 1 km"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Light that bends and gets trapped",
+      "data": {
+        "emoji": "💧"
+      },
+      "lines": [
+        {
+          "say": "Why does a swimming pool look shallower than it really is? And how does light travel through a thin glass fibre, even around bends? Both come from refraction.",
+          "show": "Shallow pools, *glowing fibres*",
+          "tone": "question",
+          "audio": "videos/P12-09-02-EN/audio/s00_l00.mp3",
+          "seconds": 8.928
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: refraction and total internal reflection.",
+          "show": "Refraction and *total internal reflection*",
+          "audio": "videos/P12-09-02-EN/audio/s00_l01.mp3",
+          "seconds": 6.24
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Snell's law",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                250
+              ],
+              [
+                850,
+                250
+              ],
+              [
+                850,
+                480
+              ],
+              [
+                150,
+                480
+              ]
+            ],
+            "fill": "#4fa8ff2a",
+            "stroke": "#4fa8ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                40
+              ],
+              [
+                500,
+                470
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 230,
+            "t": "air",
+            "color": "#b9c3ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 295,
+            "t": "glass",
+            "color": "#4fd1ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                316.1,
+                95.7
+              ],
+              [
+                500,
+                250
+              ],
+              [
+                622.6,
+                456.3
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 250,
+            "r": 80,
+            "a0": -90,
+            "a1": -140,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 465,
+            "y": 155,
+            "t": "i",
+            "color": "#ff6b6b",
+            "size": 34
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 250,
+            "r": 80,
+            "a0": 90,
+            "a1": 59.28977923389782,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 530,
+            "y": 360,
+            "t": "r",
+            "color": "#7ee787",
+            "size": 34
+          }
+        ],
+        "tags": [
+          {
+            "t": "sin i / sin r = n₂₁",
+            "line": 1
+          },
+          {
+            "t": "Into a denser medium: bends towards the normal",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "When light passes into another transparent medium at an angle, its direction changes at the boundary. This is refraction. The incident ray, the refracted ray and the normal lie in one plane.",
+          "show": "Light *bends* at the boundary",
+          "audio": "videos/P12-09-02-EN/audio/s01_l00.mp3",
+          "seconds": 11.4
+        },
+        {
+          "say": "And sine i over sine r is a constant, the refractive index of the second medium with respect to the first. This is Snell's law. It depends on the pair of media and on the wavelength, but not on the angle.",
+          "show": "sin i / sin r = n₂₁",
+          "tone": "key",
+          "audio": "videos/P12-09-02-EN/audio/s01_l01.mp3",
+          "seconds": 13.296
+        },
+        {
+          "say": "If n is greater than one, the ray bends towards the normal, and the second medium is optically denser. Careful: optical density isn't mass density. Turpentine is lighter than water, but optically denser.",
+          "show": "Denser → bends *towards* normal",
+          "tone": "emph",
+          "audio": "videos/P12-09-02-EN/audio/s01_l02.mp3",
+          "seconds": 13.224
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Through a glass slab",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                170
+              ],
+              [
+                850,
+                170
+              ],
+              [
+                850,
+                330
+              ],
+              [
+                150,
+                330
+              ]
+            ],
+            "fill": "#4fa8ff2a",
+            "stroke": "#4fa8ff"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 215,
+            "t": "glass slab",
+            "color": "#4fd1ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                165.8,
+                20
+              ],
+              [
+                380,
+                170
+              ],
+              [
+                484.3,
+                330
+              ],
+              [
+                698.5,
+                480
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                170
+              ],
+              [
+                722.8,
+                410.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 720,
+            "y": 470,
+            "t": "sideways shift",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Emergent ray parallel to the incident ray, shifted sideways",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "In a rectangular glass slab, the ray refracts twice: air to glass, then glass to air. It comes out parallel to the incident ray, with no deviation.",
+          "show": "Out *parallel*",
+          "audio": "videos/P12-09-02-EN/audio/s02_l00.mp3",
+          "seconds": 9.792
+        },
+        {
+          "say": "But it is shifted sideways. This is called lateral shift.",
+          "show": "Lateral *shift*",
+          "audio": "videos/P12-09-02-EN/audio/s02_l01.mp3",
+          "seconds": 3.84
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Why the pool looks shallow",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                170
+              ],
+              [
+                850,
+                170
+              ],
+              [
+                850,
+                450
+              ],
+              [
+                150,
+                450
+              ]
+            ],
+            "fill": "#4fa8ff33",
+            "stroke": "#4fa8ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 210,
+            "t": "water",
+            "color": "#4fd1ff",
+            "size": 30,
+            "anchor": "end",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 420,
+            "r": 11,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 610,
+            "y": 430,
+            "t": "real",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 357.96992481203006,
+            "r": 11,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 367.96992481203006,
+            "t": "seen here",
+            "color": "#b48cff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                420
+              ],
+              [
+                380,
+                170
+              ],
+              [
+                378.5,
+                167.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                380,
+                170
+              ],
+              [
+                500,
+                357.96992481203006
+              ]
+            ],
+            "color": "#b48cff",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                420
+              ],
+              [
+                620,
+                170
+              ],
+              [
+                621.5,
+                167.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                620,
+                170
+              ],
+              [
+                500,
+                357.96992481203006
+              ]
+            ],
+            "color": "#b48cff",
+            "dash": true,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Apparent depth = real depth / n",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "The bottom of a tank of water looks raised. Light from the bottom bends away from the normal as it leaves the water, so it seems to come from a higher point.",
+          "show": "Bottom looks *raised*",
+          "audio": "videos/P12-09-02-EN/audio/s03_l00.mp3",
+          "seconds": 8.304
+        },
+        {
+          "say": "Looking straight down, the apparent depth is the real depth divided by the refractive index. For water, that's about three quarters of the real depth.",
+          "show": "Apparent depth = real depth / n",
+          "tone": "key",
+          "audio": "videos/P12-09-02-EN/audio/s03_l01.mp3",
+          "seconds": 9.336
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Total internal reflection",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                100,
+                200
+              ],
+              [
+                900,
+                200
+              ],
+              [
+                900,
+                480
+              ],
+              [
+                100,
+                480
+              ]
+            ],
+            "fill": "#4fa8ff2a",
+            "stroke": "#4fa8ff"
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 180,
+            "t": "air",
+            "color": "#b9c3ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 245,
+            "t": "water",
+            "color": "#4fd1ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 260,
+            "y": 440,
+            "color": "#ff6b6b",
+            "r": 9
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                260,
+                440
+              ],
+              [
+                398.6,
+                200
+              ],
+              [
+                498.3,
+                88.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                398.6,
+                200
+              ],
+              [
+                467.8,
+                320
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "w": 2.5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                260,
+                440
+              ],
+              [
+                533.7,
+                200
+              ],
+              [
+                763.700954056189,
+                198
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                260,
+                440
+              ],
+              [
+                711.4,
+                200
+              ],
+              [
+                880.0,
+                289.7
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Partly refracted, partly reflected",
+            "line": 0
+          },
+          {
+            "t": "Refracted ray at 90°: critical angle",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "i > critical angle: total internal reflection",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now send light from water into air, from denser to rarer. It bends away from the normal. A small part is also reflected back into the water.",
+          "show": "Denser → rarer: bends *away*",
+          "audio": "videos/P12-09-02-EN/audio/s04_l00.mp3",
+          "seconds": 8.208
+        },
+        {
+          "say": "Increase the angle of incidence. At one angle, the refracted ray grazes along the surface, at ninety degrees. That angle of incidence is the critical angle. For water, about forty nine degrees.",
+          "show": "Critical angle ic",
+          "tone": "key",
+          "audio": "videos/P12-09-02-EN/audio/s04_l01.mp3",
+          "seconds": 13.944
+        },
+        {
+          "say": "Beyond the critical angle, no light gets out at all. All of it reflects back. This is total internal reflection, and unlike ordinary reflection, nothing is lost by transmission.",
+          "show": "Beyond ic: *total* reflection",
+          "tone": "key",
+          "audio": "videos/P12-09-02-EN/audio/s04_l02.mp3",
+          "seconds": 12.072
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Critical angles",
+      "data": {
+        "headers": [
+          "Medium",
+          "Refractive index",
+          "Critical angle"
+        ],
+        "rows": [
+          [
+            "Water",
+            "1.33",
+            "48.75°"
+          ],
+          [
+            "Crown glass",
+            "1.52",
+            "41.14°"
+          ],
+          [
+            "Dense flint glass",
+            "1.62",
+            "37.31°"
+          ],
+          [
+            "Diamond",
+            "2.42",
+            "24.41°"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "Critical angle with respect to air: sin ic = 1 / n"
+      },
+      "lines": [
+        {
+          "say": "Since the refracted angle is ninety degrees at the critical angle, Snell's law gives sine of the critical angle equals one over n. The bigger the refractive index, the smaller the critical angle.",
+          "show": "sin ic = 1 / n",
+          "tone": "key",
+          "audio": "videos/P12-09-02-EN/audio/s05_l00.mp3",
+          "seconds": 12.288
+        },
+        {
+          "say": "Water has n one point three three and a critical angle near forty nine degrees. Crown glass, about forty one. Dense flint glass, about thirty seven. And diamond, with n two point four two, only about twenty four degrees!",
+          "show": "Diamond: just *24°*",
+          "audio": "videos/P12-09-02-EN/audio/s05_l01.mp3",
+          "seconds": 14.496
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Optical fibres",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                160
+              ],
+              [
+                940,
+                160
+              ],
+              [
+                940,
+                340
+              ],
+              [
+                60,
+                340
+              ]
+            ],
+            "fill": "#4fa8ff1a",
+            "stroke": "#b9c3ff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                185
+              ],
+              [
+                940,
+                185
+              ],
+              [
+                940,
+                315
+              ],
+              [
+                60,
+                315
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 145,
+            "t": "cladding (lower n)",
+            "color": "#b9c3ff",
+            "size": 28
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 385,
+            "t": "core (higher n)",
+            "color": "#4fd1ff",
+            "size": 28
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                20,
+                230
+              ],
+              [
+                100,
+                185
+              ],
+              [
+                260,
+                315
+              ],
+              [
+                420,
+                185
+              ],
+              [
+                580,
+                315
+              ],
+              [
+                740,
+                185
+              ],
+              [
+                900,
+                315
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Core n > cladding n: repeated total internal reflection",
+            "line": 0
+          },
+          {
+            "t": "Signals over long distances; light pipes to see inside the body",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "An optical fibre has a glass core with a higher refractive index than the cladding around it. Light entering at a suitable angle hits the wall beyond the critical angle, again and again, and travels along by total internal reflection, even when the fibre bends.",
+          "show": "Trapped by *total internal reflection*",
+          "tone": "key",
+          "audio": "videos/P12-09-02-EN/audio/s06_l00.mp3",
+          "seconds": 16.704
+        },
+        {
+          "say": "Good silica fibres carry more than ninety five percent of the light over a kilometre. Fibres carry audio and video signals over long distances, and as light pipes, doctors use them to look inside the stomach and intestines.",
+          "show": "> 95% over *1 km*",
+          "audio": "videos/P12-09-02-EN/audio/s06_l01.mp3",
+          "seconds": 13.464
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Prisms that act as mirrors",
+      "data": {
+        "bullets": [
+          "Turn light through 90°",
+          "Turn light back through 180°",
+          "Invert an image, same size",
+          "Needs critical angle < 45°"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Glass prisms also use total internal reflection. A right-angled prism can turn light through ninety degrees or a hundred and eighty degrees, or invert an image without changing its size. This needs a critical angle below forty five degrees, which crown and dense flint glass have.",
+          "show": "Prisms turn light *90° or 180°*",
+          "audio": "videos/P12-09-02-EN/audio/s07_l00.mp3",
+          "seconds": 16.272
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "sin i / sin r = n₂₁",
+          "Apparent depth = real / n",
+          "sin ic = 1 / n",
+          "Fibres and prisms use TIR"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Snell's law: sine i over sine r equals n. Into a denser medium, light bends towards the normal. Apparent depth is real depth over n. From denser to rarer, beyond the critical angle, light is totally internally reflected, with sine of the critical angle equal to one over n. Optical fibres and prisms use it.",
+          "show": "Refraction in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-09-02-EN/audio/s08_l00.mp3",
+          "seconds": 18.984
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: refraction at curved surfaces and the lens formula.",
+          "show": "Next: *lenses*",
+          "audio": "videos/P12-09-02-EN/audio/s09_l00.mp3",
+          "seconds": 3.96
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-09-02-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

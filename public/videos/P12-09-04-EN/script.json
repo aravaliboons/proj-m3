@@ -1,0 +1,444 @@
+{
+ "id": "P12-09-04-EN",
+ "format": "long",
+ "title": "Lens Maker's Formula, Power of a Lens and Lenses in Contact",
+ "sources": [
+  "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.5.2 lens maker's formula 1/f = (n21 - 1)(1/R1 - 1/R2), for designing lenses of desired focal length; true for a concave lens too (R1 negative, R2 positive, f negative); example: glass lens n = 1.47 disappears in a liquid of the same refractive index (1/f = 0, acts as a plane sheet), the liquid is not water, it could be glycerine; 9.5.3 power P = 1/f, the tangent of the angle by which a lens converges or diverges a parallel beam at unit distance; SI unit dioptre, 1 D = 1 m^-1; positive for converging, negative for diverging; +2.5 D -> convex lens f = +40 cm; -4.0 D -> concave lens f = -25 cm; example: f = 0.5 m -> +2 D; double convex lens R1 = 10 cm, R2 = -15 cm, f = 12 cm -> n = 1.5; lens of f = 20 cm in air has f = 78.2 cm in water; 9.5.4 thin lenses in contact: 1/f = 1/f1 + 1/f2 + ...; P = P1 + P2 + ... (algebraic sum); m = m1 m2 m3 ...; used in cameras, microscopes, telescopes; combination enhances sharpness"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "What does +2.5 on a prescription mean?",
+   "data": {
+    "emoji": "👓"
+   },
+   "lines": [
+    {
+     "say": "An optician writes plus two point five, or minus four, on a prescription. What do those numbers mean, and how is a lens made to match?",
+     "show": "+2.5 D: what does it *mean*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: the lens maker's formula, power of a lens, and lenses in contact.",
+     "show": "Lens maker's formula and *power*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Two curved faces",
+   "data": {
+    "items": [
+     {
+      "k": "axis",
+      "y": 250
+     },
+     {
+      "k": "lens",
+      "x": 500,
+      "y": 250,
+      "h": 380,
+      "t": 34
+     },
+     {
+      "k": "dot",
+      "x": 830,
+      "y": 250,
+      "color": "#ffcc33",
+      "label": "C₁"
+     },
+     {
+      "k": "dot",
+      "x": 170,
+      "y": 250,
+      "color": "#7ee787",
+      "label": "C₂"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        466,
+        190
+       ],
+       [
+        830,
+        250
+       ]
+      ],
+      "color": "#ffcc33",
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        534,
+        190
+       ],
+       [
+        170,
+        250
+       ]
+      ],
+      "color": "#7ee787",
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 690,
+      "y": 190,
+      "t": "R₁ > 0",
+      "color": "#ffcc33",
+      "size": 30
+     },
+     {
+      "k": "text",
+      "x": 310,
+      "y": 190,
+      "t": "R₂ < 0",
+      "color": "#7ee787",
+      "size": 30
+     },
+     {
+      "k": "text",
+      "x": 110,
+      "y": 70,
+      "t": "light →",
+      "color": "#b9c3ff",
+      "size": 30,
+      "anchor": "start"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Double convex lens: R₁ positive, R₂ negative",
+      "line": 0
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A lens has two curved faces with radii R one and R two. Applying refraction at both surfaces of a thin lens and using the sign convention gives the lens maker's formula.",
+     "show": "Radii R₁ and *R₂*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Lens maker's formula",
+   "data": {
+    "formula": "1/f = (n₂₁ − 1)(1/R₁ − 1/R₂)",
+    "size": 76,
+    "terms": [
+     [
+      "Convex",
+      "R₁ > 0, R₂ < 0, f > 0"
+     ],
+     [
+      "Concave",
+      "R₁ < 0, R₂ > 0, f < 0"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "One over f equals n minus one, times one over R one minus one over R two, where n is the refractive index of the lens relative to the surrounding medium. Lens designers use it to get any focal length they want.",
+     "show": "1/f = (n₂₁ − 1)(1/R₁ − 1/R₂)",
+     "tone": "key"
+    },
+    {
+     "say": "It works for a concave lens too. There, R one is negative and R two positive, so f comes out negative.",
+     "show": "Concave: *f negative*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The vanishing lens",
+   "data": {
+    "bullets": [
+     "Lens n = 1.47",
+     "Liquid n = 1.47 too",
+     "n₂₁ = 1, so 1/f = 0",
+     "Could be glycerine, not water"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here's a magic trick. A glass lens with refractive index one point four seven disappears in a liquid. Why? If the liquid has the same refractive index, n two one is one, so one over f is zero. The lens bends no light and acts like a flat sheet of glass. The liquid isn't water; it could be glycerine.",
+     "show": "Same n → lens *disappears*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Power of a lens",
+   "data": {
+    "formula": "P = 1 / f",
+    "size": 100,
+    "terms": [
+     [
+      "Unit",
+      "dioptre, 1 D = 1 m⁻¹"
+     ],
+     [
+      "+2.5 D",
+      "convex, f = +40 cm"
+     ],
+     [
+      "−4.0 D",
+      "concave, f = −25 cm"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "A lens with a shorter focal length bends light more. So we define its power as one over f, with f in metres. The unit is the dioptre: one dioptre is one per metre.",
+     "show": "P = 1/f (dioptre)",
+     "tone": "key"
+    },
+    {
+     "say": "Converging lenses have positive power, diverging lenses negative. So plus two point five dioptres is a convex lens of focal length forty centimetres, and minus four dioptres is a concave lens of focal length twenty five centimetres.",
+     "show": "+2.5 D → *f = +40 cm*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Lenses in contact",
+   "data": {
+    "items": [
+     {
+      "k": "axis",
+      "y": 250
+     },
+     {
+      "k": "lens",
+      "x": 330,
+      "y": 250,
+      "h": 360,
+      "t": 22
+     },
+     {
+      "k": "lens",
+      "x": 362,
+      "y": 250,
+      "h": 360,
+      "t": 22
+     },
+     {
+      "k": "dot",
+      "x": 556,
+      "y": 250,
+      "color": "#b48cff",
+      "label": "F",
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        40,
+        140
+       ],
+       [
+        346,
+        140
+       ],
+       [
+        556,
+        250
+       ],
+       [
+        988.0,
+        476.3
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        40,
+        190
+       ],
+       [
+        346,
+        190
+       ],
+       [
+        556,
+        250
+       ],
+       [
+        988.0,
+        373.4
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        40,
+        310
+       ],
+       [
+        346,
+        310
+       ],
+       [
+        556,
+        250
+       ],
+       [
+        988.0,
+        126.6
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        40,
+        360
+       ],
+       [
+        346,
+        360
+       ],
+       [
+        556,
+        250
+       ],
+       [
+        988.0,
+        23.7
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "1/f = 1/f₁ + 1/f₂     P = P₁ + P₂     m = m₁ m₂",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Put two thin lenses in contact. The image formed by the first acts as the object for the second.",
+     "show": "First image → *second object*"
+    },
+    {
+     "say": "The pair acts like one lens: one over f equals one over f one plus one over f two. In powers, it's simply P equals P one plus P two, an algebraic sum, so concave lenses subtract. And the total magnification is the product, m one times m two.",
+     "show": "P = P₁ + P₂",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Try it",
+   "data": {
+    "headers": [
+     "Given",
+     "Result"
+    ],
+    "rows": [
+     [
+      "f = 0.5 m",
+      "P = +2 D"
+     ],
+     [
+      "R₁ = +10 cm, R₂ = −15 cm, f = 12 cm",
+      "n = 1.5"
+     ],
+     [
+      "f = 20 cm in air (glass n = 1.5)",
+      "f ≈ 78.2 cm in water"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's try a few. A lens of focal length half a metre has power plus two dioptres.",
+     "show": "f = 0.5 m → *P = +2 D*"
+    },
+    {
+     "say": "A double convex lens with radii ten and fifteen centimetres has focal length twelve centimetres. The lens maker's formula gives the refractive index of the glass: one point five.",
+     "show": "n = *1.5*"
+    },
+    {
+     "say": "And a glass lens of focal length twenty centimetres in air has a focal length of about seventy eight centimetres in water, because n two one is smaller in water.",
+     "show": "In water: *f ≈ 78 cm*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "1/f = (n − 1)(1/R₁ − 1/R₂)",
+     "P = 1/f, in dioptres",
+     "In contact: P = P₁ + P₂",
+     "m = m₁ × m₂"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Lens maker's formula: one over f equals n minus one times one over R one minus one over R two. Power is one over f in metres, measured in dioptres, positive for convex lenses. For lenses in contact, powers add, and magnifications multiply. Cameras, microscopes and telescopes use such combinations.",
+     "show": "Power in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: refraction through a prism.",
+     "show": "Next: *the prism*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

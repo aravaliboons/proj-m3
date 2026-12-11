@@ -1,0 +1,992 @@
+{
+  "id": "P12-09-01-EN",
+  "format": "long",
+  "title": "Reflection and Spherical Mirrors: The Mirror Equation",
+  "sources": [
+    "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.2 laws of reflection (angle of reflection = angle of incidence; incident ray, reflected ray and normal in one plane), valid at every point of plane or curved surfaces; for a spherical mirror the normal is along the radius through the centre of curvature; pole, principal axis; 9.2.1 Cartesian sign convention: distances from the pole, along incident light positive, opposite negative, heights up positive; 9.2.2 paraxial rays, concave mirror converges at F, convex mirror rays appear to diverge from F; focal length f = R/2; 9.2.3 real vs virtual image; convenient rays (parallel -> through F; through C retraces; through F -> parallel; at pole obeys laws); mirror equation 1/v + 1/u = 1/f; m = h'/h = -v/u; valid for concave and convex, real or virtual; worked example: concave mirror R = 15 cm, object at 10 cm -> image 30 cm in front, m = -3 real inverted magnified; object at 5 cm -> image 15 cm behind, m = +3 virtual erect magnified; example: convex side-view mirror, image of an approaching jogger appears to speed up as he comes closer",
+    "NCERT Science Class 10, Light - Reflection and Refraction: concave mirrors are used as shaving mirrors to see a larger image of the face; convex mirrors are used as rear-view (wing) mirrors because they give an erect, diminished image and a wider field of view"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Why are car side mirrors curved?",
+      "data": {
+        "emoji": "🪞"
+      },
+      "lines": [
+        {
+          "say": "A shaving mirror makes your face bigger, but a car's side mirror makes everything smaller and fits more of the road in. Both are curved mirrors. What's the difference?",
+          "show": "Bigger or *smaller*?",
+          "tone": "question",
+          "audio": "videos/P12-09-01-EN/audio/s00_l00.mp3",
+          "seconds": 9.432
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: reflection and spherical mirrors.",
+          "show": "Reflection and *spherical mirrors*",
+          "audio": "videos/P12-09-01-EN/audio/s00_l01.mp3",
+          "seconds": 5.88
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Laws of reflection",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                220,
+                400
+              ],
+              [
+                780,
+                400
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 7
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                400
+              ],
+              [
+                500,
+                110
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 95,
+            "t": "normal",
+            "color": "#b9c3ff",
+            "size": 28
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                300,
+                140
+              ],
+              [
+                500,
+                400
+              ],
+              [
+                700,
+                140
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 400,
+            "r": 90,
+            "a0": -90,
+            "a1": -127.6,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 400,
+            "r": 90,
+            "a0": -90,
+            "a1": -52.4,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 462,
+            "y": 285,
+            "t": "i",
+            "color": "#ff6b6b",
+            "size": 36
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 285,
+            "t": "r",
+            "color": "#7ee787",
+            "size": 36
+          }
+        ],
+        "tags": [
+          {
+            "t": "Angle of reflection = angle of incidence",
+            "line": 0
+          },
+          {
+            "t": "On a curved mirror the normal is along the radius",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "First, the laws of reflection. The angle of reflection equals the angle of incidence, both measured from the normal. And the incident ray, the reflected ray and the normal all lie in the same plane.",
+          "show": "Angle i = angle r",
+          "tone": "key",
+          "audio": "videos/P12-09-01-EN/audio/s01_l00.mp3",
+          "seconds": 13.104
+        },
+        {
+          "say": "These laws hold at every point of any surface, flat or curved. For a spherical mirror, the normal at any point is along the radius, the line from the centre of curvature to that point.",
+          "show": "Normal = *radius*",
+          "audio": "videos/P12-09-01-EN/audio/s01_l01.mp3",
+          "seconds": 11.184
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Sign convention",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250
+          },
+          {
+            "k": "mirror",
+            "x": 780,
+            "y": 250,
+            "h": 380,
+            "sag": 22
+          },
+          {
+            "k": "dot",
+            "x": 780,
+            "y": 250,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 710,
+            "y": 232,
+            "t": "pole",
+            "color": "#ffcc33",
+            "size": 30
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                110
+              ],
+              [
+                640,
+                110
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 90,
+            "t": "+ along the incident light",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                400
+              ],
+              [
+                120,
+                400
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 455,
+            "t": "– against it",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "obj",
+            "x": 250,
+            "y0": 250,
+            "y1": 170,
+            "color": "#b48cff",
+            "label": "height up: +",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Object in front of the mirror: u is negative",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "To use one formula for every case, we follow the Cartesian sign convention. The centre of the mirror is the pole, and the line through the pole and the centre of curvature is the principal axis.",
+          "show": "Measure from the *pole*",
+          "audio": "videos/P12-09-01-EN/audio/s02_l00.mp3",
+          "seconds": 10.56
+        },
+        {
+          "say": "All distances are measured from the pole. Distances in the direction of the incident light are positive; distances against it are negative. Heights above the axis are positive, heights below are negative.",
+          "show": "Along the light: *+*",
+          "tone": "key",
+          "audio": "videos/P12-09-01-EN/audio/s02_l01.mp3",
+          "seconds": 12.6
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Focus and focal length",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250
+          },
+          {
+            "k": "mirror",
+            "x": 780,
+            "y": 250,
+            "h": 380,
+            "sag": 22
+          },
+          {
+            "k": "dot",
+            "x": 550,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F"
+          },
+          {
+            "k": "dot",
+            "x": 320,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "C"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                130
+              ],
+              [
+                780,
+                130
+              ],
+              [
+                550,
+                250
+              ],
+              [
+                423.5,
+                316.0
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                190
+              ],
+              [
+                780,
+                190
+              ],
+              [
+                550,
+                250
+              ],
+              [
+                423.5,
+                283.0
+              ]
+            ],
+            "color": "#7ee787"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                310
+              ],
+              [
+                780,
+                310
+              ],
+              [
+                550,
+                250
+              ],
+              [
+                423.5,
+                217.0
+              ]
+            ],
+            "color": "#7ee787"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                370
+              ],
+              [
+                780,
+                370
+              ],
+              [
+                550,
+                250
+              ],
+              [
+                423.5,
+                184.0
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550,
+                450
+              ],
+              [
+                780,
+                450
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 462,
+            "t": "f",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                320,
+                485
+              ],
+              [
+                780,
+                485
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 290,
+            "y": 497,
+            "t": "R",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "f = R / 2",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Send rays parallel to the principal axis onto a concave mirror. If the rays stay close to the axis, they all reflect through one point: the principal focus, F. For a convex mirror, they appear to spread out from a focus behind the mirror.",
+          "show": "Parallel rays → *F*",
+          "audio": "videos/P12-09-01-EN/audio/s03_l00.mp3",
+          "seconds": 13.992
+        },
+        {
+          "say": "The distance from the pole to F is the focal length. Simple geometry with small angles shows that it is half the radius of curvature: f equals R by two.",
+          "show": "f = R / 2",
+          "tone": "key",
+          "audio": "videos/P12-09-01-EN/audio/s03_l01.mp3",
+          "seconds": 10.224
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Finding an image",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "mirror",
+            "x": 780,
+            "y": 250,
+            "h": 380,
+            "sag": 22,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 310,
+            "y0": 250,
+            "y1": 155,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 610,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 440,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "C",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                310,
+                155
+              ],
+              [
+                780,
+                155
+              ],
+              [
+                513.7,
+                303.8
+              ],
+              [
+                184.1,
+                488.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                310,
+                155
+              ],
+              [
+                780,
+                250
+              ],
+              [
+                513.7,
+                303.8
+              ],
+              [
+                12.0,
+                405.2
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "obj",
+            "x": 513.6666666666667,
+            "y0": 250,
+            "y1": 303.8333333333333,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": false,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Parallel ray → through F;  ray to the pole reflects symmetrically",
+            "line": 0
+          },
+          {
+            "t": "Object beyond C: real, inverted, smaller image",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "To find an image, take any two convenient rays from the top of the object. A ray parallel to the axis reflects through the focus. A ray through the centre of curvature comes straight back. A ray through the focus reflects parallel to the axis.",
+          "show": "Two rays are *enough*",
+          "audio": "videos/P12-09-01-EN/audio/s04_l00.mp3",
+          "seconds": 13.968
+        },
+        {
+          "say": "Where the reflected rays meet is the image. Here the object is beyond the centre of curvature, so the image is real, inverted and smaller, between F and C. A real image is where rays actually meet.",
+          "show": "Real, inverted, *smaller*",
+          "audio": "videos/P12-09-01-EN/audio/s04_l01.mp3",
+          "seconds": 12.312
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The mirror equation",
+      "data": {
+        "formula": "1/v + 1/u = 1/f",
+        "size": 90,
+        "terms": [
+          [
+            "Magnification",
+            "m = h′/h = −v/u"
+          ],
+          [
+            "Negative m",
+            "real, inverted"
+          ],
+          [
+            "Positive m",
+            "virtual, erect"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "The object distance u, the image distance v and the focal length f are linked by the mirror equation: one over v plus one over u equals one over f.",
+          "show": "1/v + 1/u = 1/f",
+          "tone": "key",
+          "audio": "videos/P12-09-01-EN/audio/s05_l00.mp3",
+          "seconds": 9.696
+        },
+        {
+          "say": "Magnification is the image height over the object height, and it equals minus v over u. With the sign convention, these two formulas work for concave and convex mirrors, and for real and virtual images.",
+          "show": "m = h′/h = −v/u",
+          "tone": "key",
+          "audio": "videos/P12-09-01-EN/audio/s05_l01.mp3",
+          "seconds": 13.92
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Object inside the focus",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "mirror",
+            "x": 600,
+            "y": 250,
+            "h": 380,
+            "sag": 22,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 460,
+            "y0": 250,
+            "y1": 180,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 360,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 120,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "C",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                460,
+                180
+              ],
+              [
+                600,
+                180
+              ],
+              [
+                12.0,
+                351.5
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                600,
+                180
+              ],
+              [
+                936.0,
+                82.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                460,
+                180
+              ],
+              [
+                600,
+                250
+              ],
+              [
+                124.0,
+                488.0
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                600,
+                250
+              ],
+              [
+                936.0,
+                82.0
+              ]
+            ],
+            "color": "#7ee787",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 936.0,
+            "y0": 250,
+            "y1": 82.0,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": true,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Object inside F: virtual, erect, magnified image",
+            "line": 0,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Bring the object closer than the focus of a concave mirror. Now the reflected rays spread out. They never meet, but they appear to come from a point behind the mirror: a virtual, erect and magnified image. That is how a shaving mirror enlarges your face.",
+          "show": "Virtual, erect, *magnified*",
+          "audio": "videos/P12-09-01-EN/audio/s06_l00.mp3",
+          "seconds": 15.264
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Convex mirror",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "mirror",
+            "x": 640,
+            "y": 250,
+            "h": 380,
+            "sag": -22,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 220,
+            "y0": 250,
+            "y1": 140,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 840,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                220,
+                140
+              ],
+              [
+                640,
+                140
+              ],
+              [
+                407.3,
+                12.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                140
+              ],
+              [
+                775.5,
+                214.5
+              ]
+            ],
+            "color": "#ffcc33",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                220,
+                140
+              ],
+              [
+                640,
+                250
+              ],
+              [
+                12.0,
+                414.5
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                250
+              ],
+              [
+                775.5,
+                214.5
+              ]
+            ],
+            "color": "#7ee787",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 775.483870967742,
+            "y0": 250,
+            "y1": 214.51612903225805,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": true,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Convex mirror: virtual, erect, smaller, wide view",
+            "line": 0,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A convex mirror always gives a virtual, erect and smaller image, behind the mirror. That's why it's used as a side-view mirror: it shows a wide view. One curious effect: as a car behind comes closer at constant speed, its image seems to speed up.",
+          "show": "Always virtual and *smaller*",
+          "audio": "videos/P12-09-01-EN/audio/s07_l00.mp3",
+          "seconds": 15.12
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Try it: a concave mirror",
+      "data": {
+        "headers": [
+          "Object u",
+          "Image v",
+          "m",
+          "Image"
+        ],
+        "rows": [
+          [
+            "−10 cm",
+            "−30 cm",
+            "−3",
+            "real, inverted, 3× larger"
+          ],
+          [
+            "−5 cm",
+            "+15 cm",
+            "+3",
+            "virtual, erect, 3× larger"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "Concave mirror, R = 15 cm, so f = −7.5 cm"
+      },
+      "lines": [
+        {
+          "say": "Let's try one. A concave mirror has radius of curvature fifteen centimetres, so f is minus seven point five centimetres. With the object at ten centimetres, the mirror equation gives v equals minus thirty centimetres, and m equals minus three: a real, inverted image, three times larger.",
+          "show": "u = −10 cm → *v = −30 cm*",
+          "audio": "videos/P12-09-01-EN/audio/s08_l00.mp3",
+          "seconds": 18.792
+        },
+        {
+          "say": "Move the object to five centimetres, inside the focus. Now v equals plus fifteen centimetres, behind the mirror, and m equals plus three: a virtual, erect image, three times larger.",
+          "show": "u = −5 cm → *v = +15 cm*",
+          "audio": "videos/P12-09-01-EN/audio/s08_l01.mp3",
+          "seconds": 12.648
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Angle i = angle r",
+          "f = R / 2",
+          "1/v + 1/u = 1/f",
+          "m = −v/u"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Angle of incidence equals angle of reflection. Measure distances from the pole: along the incident light positive, against it negative. The focal length is half the radius of curvature. Use one over v plus one over u equals one over f, and magnification equals minus v over u.",
+          "show": "Mirrors in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-09-01-EN/audio/s09_l00.mp3",
+          "seconds": 16.728
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: refraction and total internal reflection.",
+          "show": "Next: *refraction*",
+          "audio": "videos/P12-09-01-EN/audio/s10_l00.mp3",
+          "seconds": 3.48
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-09-01-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

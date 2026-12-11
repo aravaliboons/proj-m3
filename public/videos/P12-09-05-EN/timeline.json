@@ -1,0 +1,558 @@
+{
+  "id": "P12-09-05-EN",
+  "format": "long",
+  "title": "Refraction Through a Prism: Angle of Minimum Deviation",
+  "sources": [
+    "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.6 refraction through a triangular prism: angles i and r1 at the first face, r2 and e at the second; angle of deviation d between emergent and incident ray; r1 + r2 = A; d = i + e - A; deviation depends on the angle of incidence; plot of d against i; any d except at i = e corresponds to two values of i (symmetry of i and e, ray path reversible); at minimum deviation Dm the refracted ray inside is parallel to the base, i = e, r1 = r2 = A/2, i = (A + Dm)/2; n21 = sin[(A + Dm)/2] / sin(A/2), a method to measure the refractive index of the prism material; thin prism: Dm = (n21 - 1)A, thin prisms do not deviate light much"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "How much does a prism bend light?",
+      "data": {
+        "emoji": "🔺"
+      },
+      "lines": [
+        {
+          "say": "Shine a ray through a glass prism and it comes out bent towards the base. By how much? And why is there one special angle where it bends the least?",
+          "show": "Bent by *how much*?",
+          "tone": "question",
+          "audio": "videos/P12-09-05-EN/audio/s00_l00.mp3",
+          "seconds": 8.112
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: refraction through a prism.",
+          "show": "Refraction through a *prism*",
+          "audio": "videos/P12-09-05-EN/audio/s00_l01.mp3",
+          "seconds": 5.136
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A ray through a prism",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                60
+              ],
+              [
+                719.3931022920578,
+                440
+              ],
+              [
+                280.6068977079422,
+                440
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 46,
+            "t": "A",
+            "color": "#4fd1ff",
+            "size": 32
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                310.1,
+                229.0
+              ],
+              [
+                448.6,
+                309.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                552.1,
+                310.3
+              ],
+              [
+                690.7,
+                230.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                94.0,
+                361.7
+              ],
+              [
+                379.3,
+                269.0
+              ],
+              [
+                621.4,
+                270.3
+              ],
+              [
+                904.7,
+                368.9
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 284.3337937393682,
+            "y": 267.0,
+            "t": "i",
+            "color": "#ff6b6b",
+            "size": 32
+          },
+          {
+            "k": "text",
+            "x": 424.3337937393682,
+            "y": 257.0,
+            "t": "r₁",
+            "color": "#7ee787",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 571.4026181601872,
+            "y": 258.27550282532843,
+            "t": "r₂",
+            "color": "#7ee787",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 716.4026181601872,
+            "y": 268.27550282532843,
+            "t": "e",
+            "color": "#ff6b6b",
+            "size": 32
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                379.3,
+                269.0
+              ],
+              [
+                721.4,
+                157.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true,
+            "line": 1
+          },
+          {
+            "k": "arc",
+            "cx": 502.6171995520094,
+            "cy": 228.9427932327985,
+            "r": 70,
+            "a0": -18.000000000000007,
+            "a1": 19.185910544207843,
+            "color": "#b48cff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 590.6171995520094,
+            "y": 242.9427932327985,
+            "t": "δ",
+            "color": "#b48cff",
+            "size": 38,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Light bends towards the base at both faces",
+            "line": 0
+          },
+          {
+            "t": "δ: angle between incident and emergent rays",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A ray hits the first face at angle of incidence i and refracts at angle r one. Inside, it meets the second face at angle r two and leaves at the angle of emergence, e. A is the angle of the prism.",
+          "show": "Angles i, r₁, r₂, *e*",
+          "audio": "videos/P12-09-05-EN/audio/s01_l00.mp3",
+          "seconds": 12.36
+        },
+        {
+          "say": "The angle between the incident ray, extended, and the emergent ray is the angle of deviation, delta.",
+          "show": "Angle of deviation *δ*",
+          "tone": "key",
+          "audio": "videos/P12-09-05-EN/audio/s01_l01.mp3",
+          "seconds": 7.224
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Two prism relations",
+      "data": {
+        "formula": "r₁ + r₂ = A",
+        "size": 90,
+        "terms": [
+          [
+            "Deviation",
+            "δ = i + e − A"
+          ],
+          [
+            "Depends on",
+            "angle of incidence i"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "The geometry of the prism gives two neat results. First, r one plus r two equals A, the prism angle.",
+          "show": "r₁ + r₂ = A",
+          "tone": "key",
+          "audio": "videos/P12-09-05-EN/audio/s02_l00.mp3",
+          "seconds": 7.824
+        },
+        {
+          "say": "Second, the total deviation is the sum of the deviations at the two faces: delta equals i plus e minus A. So the deviation depends on the angle of incidence.",
+          "show": "δ = i + e − A",
+          "tone": "key",
+          "audio": "videos/P12-09-05-EN/audio/s02_l01.mp3",
+          "seconds": 11.256
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Deviation against incidence",
+      "data": {
+        "xLabel": "i",
+        "yLabel": "δ",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.11,
+                0.741
+              ],
+              [
+                0.13,
+                0.614
+              ],
+              [
+                0.151,
+                0.551
+              ],
+              [
+                0.171,
+                0.508
+              ],
+              [
+                0.192,
+                0.477
+              ],
+              [
+                0.213,
+                0.452
+              ],
+              [
+                0.233,
+                0.433
+              ],
+              [
+                0.254,
+                0.418
+              ],
+              [
+                0.274,
+                0.406
+              ],
+              [
+                0.295,
+                0.397
+              ],
+              [
+                0.316,
+                0.39
+              ],
+              [
+                0.336,
+                0.386
+              ],
+              [
+                0.357,
+                0.383
+              ],
+              [
+                0.377,
+                0.382
+              ],
+              [
+                0.398,
+                0.382
+              ],
+              [
+                0.419,
+                0.384
+              ],
+              [
+                0.439,
+                0.388
+              ],
+              [
+                0.46,
+                0.392
+              ],
+              [
+                0.48,
+                0.398
+              ],
+              [
+                0.501,
+                0.406
+              ],
+              [
+                0.521,
+                0.414
+              ],
+              [
+                0.542,
+                0.424
+              ],
+              [
+                0.563,
+                0.435
+              ],
+              [
+                0.583,
+                0.447
+              ],
+              [
+                0.604,
+                0.46
+              ],
+              [
+                0.624,
+                0.475
+              ],
+              [
+                0.645,
+                0.49
+              ],
+              [
+                0.666,
+                0.507
+              ],
+              [
+                0.686,
+                0.525
+              ],
+              [
+                0.707,
+                0.545
+              ],
+              [
+                0.727,
+                0.565
+              ],
+              [
+                0.748,
+                0.587
+              ],
+              [
+                0.769,
+                0.61
+              ],
+              [
+                0.789,
+                0.635
+              ],
+              [
+                0.81,
+                0.661
+              ],
+              [
+                0.83,
+                0.688
+              ],
+              [
+                0.851,
+                0.716
+              ],
+              [
+                0.872,
+                0.746
+              ],
+              [
+                0.892,
+                0.777
+              ],
+              [
+                0.913,
+                0.809
+              ],
+              [
+                0.933,
+                0.843
+              ]
+            ],
+            "line": 0,
+            "label": "δ",
+            "labelAt": 0.1
+          },
+          {
+            "points": [
+              [
+                0,
+                0.382
+              ],
+              [
+                0.381,
+                0.382
+              ]
+            ],
+            "line": 1,
+            "dash": true,
+            "color": "#ff6b6b",
+            "label": "Dm",
+            "labelAt": 0.15
+          },
+          {
+            "points": [
+              [
+                0.381,
+                0
+              ],
+              [
+                0.381,
+                0.382
+              ]
+            ],
+            "line": 1,
+            "dash": true,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Plot delta against i. The deviation first falls, reaches a minimum, then rises again. Any deviation except the minimum happens at two different angles of incidence, because i and e can be swapped: the ray path can be reversed.",
+          "show": "Two i's give the *same δ*",
+          "audio": "videos/P12-09-05-EN/audio/s03_l00.mp3",
+          "seconds": 14.256
+        },
+        {
+          "say": "At the bottom is the angle of minimum deviation, D m. There, i equals e, r one equals r two, and the ray inside the prism runs parallel to the base.",
+          "show": "Minimum deviation *Dm*",
+          "tone": "key",
+          "audio": "videos/P12-09-05-EN/audio/s03_l01.mp3",
+          "seconds": 11.16
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Refractive index from a prism",
+      "data": {
+        "formula": "n = sin[(A + Dm)/2] / sin(A/2)",
+        "size": 76,
+        "terms": [
+          [
+            "At Dm",
+            "i = e,  r₁ = r₂ = A/2"
+          ],
+          [
+            "Thin prism",
+            "Dm = (n − 1) A"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "At minimum deviation, r equals A by two, and i equals A plus D m, by two. Snell's law then gives the refractive index: n equals sine of A plus D m by two, divided by sine of A by two.",
+          "show": "n = sin[(A + Dm)/2] / sin(A/2)",
+          "tone": "key",
+          "audio": "videos/P12-09-05-EN/audio/s04_l00.mp3",
+          "seconds": 14.424
+        },
+        {
+          "say": "Both A and D m can be measured, so this is a way to find the refractive index of the glass. For a thin prism with a small angle, D m is about n minus one, times A. Thin prisms bend light only a little.",
+          "show": "Thin prism: Dm = (n − 1)A",
+          "audio": "videos/P12-09-05-EN/audio/s04_l01.mp3",
+          "seconds": 13.368
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "r₁ + r₂ = A",
+          "δ = i + e − A",
+          "n = sin[(A+Dm)/2] / sin(A/2)",
+          "Thin prism: Dm = (n − 1)A"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. In a prism, r one plus r two equals A, and the deviation is i plus e minus A. Deviation is least when i equals e and the ray inside is parallel to the base. Then n equals sine of A plus D m by two over sine of A by two. A thin prism deviates light by n minus one times A.",
+          "show": "Prism in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-09-05-EN/audio/s05_l00.mp3",
+          "seconds": 18.336
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: microscopes and telescopes.",
+          "show": "Next: *microscopes and telescopes*",
+          "audio": "videos/P12-09-05-EN/audio/s06_l00.mp3",
+          "seconds": 2.736
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-09-05-EN/audio/s06_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

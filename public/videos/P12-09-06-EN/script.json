@@ -1,0 +1,601 @@
+{
+ "id": "P12-09-06-EN",
+ "format": "long",
+ "title": "Microscopes and Telescopes: How They Magnify",
+ "sources": [
+  "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.7.1 simple magnifier: converging lens of small focal length held near the object (one focal length or less), erect magnified virtual image; image at near point D ~ 25 cm: m = 1 + D/f; f = 5 cm gives magnification six; image at infinity is more comfortable: m = D/f; simple microscope maximum magnification about 9; compound microscope: objective forms a real, inverted, magnified image near the focal point of the eyepiece, which works as a simple magnifier; final image inverted; m = (L/fo)(D/fe) for image at infinity, L = tube length; fo = 1.0 cm, fe = 2.0 cm, L = 20 cm (gives 250); objective and eyepiece need small focal lengths; 9.7.2 telescope: objective of large focal length and aperture forms a real image at its focal point; eyepiece magnifies; m = fo/fe; tube length fo + fe; fo = 100 cm, fe = 1 cm -> 100; terrestrial telescopes add inverting lenses; light gathering power depends on objective area; resolving power depends on diameter; largest lens objective 40 inch (~1.02 m), Yerkes Observatory; big lenses heavy, hard to make free of chromatic aberration; reflecting telescopes use a concave mirror objective: no chromatic aberration, lighter, supported over the whole back; Cassegrain telescope with convex secondary mirror and hole in the primary; largest telescope in India at Kavalur, Tamil Nadu, 2.34 m reflecting (Cassegrain)"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Seeing the very small and the very far",
+   "data": {
+    "emoji": "🔭"
+   },
+   "lines": [
+    {
+     "say": "A microscope shows you cells; a telescope shows you craters on the Moon. Both are built from just two lenses. How do they work?",
+     "show": "Two lenses, *two worlds*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: microscopes and telescopes.",
+     "show": "Microscopes and *telescopes*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The simple microscope",
+   "data": {
+    "items": [
+     {
+      "k": "axis",
+      "y": 250,
+      "line": 0
+     },
+     {
+      "k": "lens",
+      "x": 620,
+      "y": 250,
+      "h": 400,
+      "t": 26,
+      "concave": false,
+      "line": 0
+     },
+     {
+      "k": "obj",
+      "x": 450,
+      "y0": 250,
+      "y1": 195,
+      "color": "#ff6b6b",
+      "label": "object",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 360,
+      "y": 250,
+      "color": "#4fd1ff",
+      "label": "F",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 880,
+      "y": 250,
+      "color": "#4fd1ff",
+      "label": "F′",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        450,
+        195
+       ],
+       [
+        620,
+        195
+       ],
+       [
+        988.0,
+        272.8
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        620,
+        195
+       ],
+       [
+        128.9,
+        91.1
+       ]
+      ],
+      "color": "#ffcc33",
+      "dash": true,
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        450,
+        195
+       ],
+       [
+        620,
+        250
+       ],
+       [
+        988.0,
+        369.1
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "obj",
+      "x": 128.8888888888888,
+      "y0": 250,
+      "y1": 91.11111111111109,
+      "color": "#b48cff",
+      "label": "image",
+      "dash": true,
+      "line": 0
+     }
+    ],
+    "tags": [
+     {
+      "t": "Erect, magnified, virtual image",
+      "line": 0,
+      "color": "#b48cff"
+     },
+     {
+      "t": "Image at near point: m = 1 + D/f;  at infinity: m = D/f",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A simple magnifier is a convex lens of small focal length. Hold it near the object, within one focal length, and you see an erect, magnified, virtual image.",
+     "show": "Object *within f*"
+    },
+    {
+     "say": "If the image is at the near point, about twenty five centimetres, the magnification is one plus D over f. For relaxed viewing with the image at infinity, it's D over f. So a lens of focal length five centimetres magnifies about six times.",
+     "show": "m = 1 + D/f",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The compound microscope",
+   "data": {
+    "items": [
+     {
+      "k": "axis",
+      "y": 250
+     },
+     {
+      "k": "lens",
+      "x": 240,
+      "y": 250,
+      "h": 200,
+      "t": 18
+     },
+     {
+      "k": "lens",
+      "x": 640,
+      "y": 250,
+      "h": 300,
+      "t": 24
+     },
+     {
+      "k": "text",
+      "x": 240,
+      "y": 130,
+      "t": "objective",
+      "color": "#4fd1ff",
+      "size": 30
+     },
+     {
+      "k": "text",
+      "x": 640,
+      "y": 80,
+      "t": "eyepiece",
+      "color": "#4fd1ff",
+      "size": 30
+     },
+     {
+      "k": "obj",
+      "x": 145,
+      "y0": 250,
+      "y1": 220,
+      "color": "#ff6b6b"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        145,
+        220
+       ],
+       [
+        240,
+        220
+       ],
+       [
+        506.0,
+        334.0
+       ],
+       [
+        640,
+        391.4
+       ],
+       [
+        988.0,
+        233.0
+       ]
+      ],
+      "color": "#ffcc33"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        145,
+        220
+       ],
+       [
+        240,
+        250
+       ],
+       [
+        506.0,
+        334.0
+       ],
+       [
+        640,
+        376.3
+       ],
+       [
+        988.0,
+        211.5
+       ]
+      ],
+      "color": "#7ee787"
+     },
+     {
+      "k": "obj",
+      "x": 506.0,
+      "y0": 250,
+      "y1": 334.0,
+      "color": "#b48cff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 506.0,
+      "y": 379.0,
+      "t": "first image",
+      "color": "#b48cff",
+      "size": 28
+     },
+     {
+      "k": "text",
+      "x": 960,
+      "y": 60,
+      "t": "to the eye",
+      "color": "#b9c3ff",
+      "size": 28,
+      "anchor": "end"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Objective forms a real, inverted, magnified image",
+      "line": 0,
+      "color": "#b48cff"
+     },
+     {
+      "t": "Eyepiece magnifies the first image like a simple microscope",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A single lens can magnify only up to about nine times. For more, a compound microscope uses two lenses. The objective, near the object, forms a real, inverted, magnified image.",
+     "show": "Objective: real, *inverted*"
+    },
+    {
+     "say": "This first image lands near the focus of the eyepiece, which acts like a simple magnifier and enlarges it further. The final image is virtual, and inverted relative to the object.",
+     "show": "Eyepiece: *magnifier*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Microscope magnification",
+   "data": {
+    "formula": "m = (L / fo) × (D / fe)",
+    "size": 84,
+    "terms": [
+     [
+      "L",
+      "tube length"
+     ],
+     [
+      "D",
+      "near point, about 25 cm"
+     ],
+     [
+      "fo = 1 cm, fe = 2 cm, L = 20 cm",
+      "m = 250"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "With the final image at infinity, the total magnification is L over f o, times D over f e, where L is the tube length. Both lenses need short focal lengths.",
+     "show": "m = (L/fo)(D/fe)",
+     "tone": "key"
+    },
+    {
+     "say": "Example: objective focal length one centimetre, eyepiece two centimetres, tube length twenty centimetres. Twenty times twelve point five gives a magnification of two hundred and fifty.",
+     "show": "m = 20 × 12.5 = *250*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The refracting telescope",
+   "data": {
+    "items": [
+     {
+      "k": "axis",
+      "y": 250
+     },
+     {
+      "k": "lens",
+      "x": 150,
+      "y": 250,
+      "h": 300,
+      "t": 20
+     },
+     {
+      "k": "lens",
+      "x": 800,
+      "y": 250,
+      "h": 220,
+      "t": 22
+     },
+     {
+      "k": "text",
+      "x": 150,
+      "y": 80,
+      "t": "objective",
+      "color": "#4fd1ff",
+      "size": 30
+     },
+     {
+      "k": "text",
+      "x": 800,
+      "y": 120,
+      "t": "eyepiece",
+      "color": "#4fd1ff",
+      "size": 30
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        150,
+        455
+       ],
+       [
+        650,
+        455
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 400.0,
+      "y": 445,
+      "t": "fo",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        650,
+        455
+       ],
+       [
+        800,
+        455
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 725.0,
+      "y": 445,
+      "t": "fe",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        20,
+        159.4
+       ],
+       [
+        150,
+        175
+       ],
+       [
+        650,
+        310.0
+       ],
+       [
+        800,
+        350.5
+       ],
+       [
+        990,
+        274.5
+       ]
+      ],
+      "color": "#ffcc33"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        20,
+        234.4
+       ],
+       [
+        150,
+        250
+       ],
+       [
+        650,
+        310.0
+       ],
+       [
+        800,
+        328.0
+       ],
+       [
+        990,
+        252.0
+       ]
+      ],
+      "color": "#7ee787"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        20,
+        309.4
+       ],
+       [
+        150,
+        325
+       ],
+       [
+        650,
+        310.0
+       ],
+       [
+        800,
+        305.5
+       ],
+       [
+        990,
+        229.5
+       ]
+      ],
+      "color": "#ffcc33"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Real image at the focus of the objective",
+      "line": 0
+     },
+     {
+      "t": "m = fo / fe,   tube length = fo + fe",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A telescope magnifies the angle of distant objects. Its objective has a long focal length and a large aperture. Parallel light from a far object forms a real image at the objective's focus, and the eyepiece magnifies it.",
+     "show": "Objective: *long* focal length"
+    },
+    {
+     "say": "The magnifying power is f o over f e, and the tube is f o plus f e long. With f o one hundred centimetres and f e one centimetre, the magnification is one hundred.",
+     "show": "m = fo / fe",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Why big telescopes use mirrors",
+   "data": {
+    "bullets": [
+     "More light, better resolution",
+     "Large lenses: heavy, colour defects",
+     "Concave mirror: lighter, no chromatic aberration",
+     "Kavalur: 2.34 m Cassegrain reflector"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "A bigger objective gathers more light, so fainter objects can be seen, and it resolves two very close objects better. But huge lenses are heavy, can only be held at the rim, and are hard to make free of colour defects. The largest lens objective is just about one metre across.",
+     "show": "Bigger objective, *brighter, sharper*"
+    },
+    {
+     "say": "So modern telescopes use a concave mirror instead. A mirror has no chromatic aberration, weighs less, and can be supported over its whole back. In a Cassegrain telescope, a small convex mirror sends the light through a hole in the main mirror. India's largest telescope, at Kavalur in Tamil Nadu, is a two point three four metre Cassegrain reflector.",
+     "show": "Mirrors: *no colour defects*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Magnifier: m = 1 + D/f",
+     "Microscope: m = (L/fo)(D/fe)",
+     "Telescope: m = fo/fe",
+     "Big telescopes: mirrors"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. A simple magnifier gives one plus D over f. A compound microscope uses an objective and an eyepiece, with magnification L over f o times D over f e. A telescope has magnification f o over f e. Big telescopes use concave mirrors.",
+     "show": "Instruments in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: wave optics, starting with Huygens' principle.",
+     "show": "Next: *wave optics*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

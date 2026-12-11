@@ -1,0 +1,716 @@
+{
+ "id": "P12-09-03-EN",
+ "format": "long",
+ "title": "Refraction at Curved Surfaces and the Thin Lens Formula",
+ "sources": [
+  "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.5 a small part of a spherical surface can be treated as plane; normal passes through the centre of curvature; thin lens = transparent medium bounded by two surfaces, at least one spherical; 9.5.1 refraction at a spherical surface: n2/v - n1/u = (n2 - n1)/R, holds for any curved spherical surface; example: point source in air 100 cm from a glass surface n = 1.5, R = 20 cm -> image at 100 cm in the direction of incident light; 9.5.2 image by the first surface acts as object for the second; thin lens formula 1/v - 1/u = 1/f, valid for convex and concave lenses, real and virtual images; two foci equidistant; convenient rays: parallel ray -> through second focus (convex) or appears to come from first focus (concave); ray through optical centre undeviated; ray through first focus emerges parallel; magnification m = h'/h = v/u, positive for erect virtual, negative for inverted real images"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "How does a lens make an image?",
+   "data": {
+    "emoji": "🔍"
+   },
+   "lines": [
+    {
+     "say": "A magnifying glass enlarges print, and a camera lens throws a sharp, upside-down picture on its sensor. How does a curved piece of glass do both?",
+     "show": "One lens, *two tricks*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: refraction at curved surfaces and the thin lens formula.",
+     "show": "Curved surfaces and *lenses*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Refraction at a curved surface",
+   "data": {
+    "items": [
+     {
+      "k": "axis",
+      "y": 250
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        491.2,
+        187.5
+       ],
+       [
+        471.9,
+        200.0
+       ],
+       [
+        461.3,
+        212.5
+       ],
+       [
+        454.8,
+        225.0
+       ],
+       [
+        451.2,
+        237.5
+       ],
+       [
+        450.0,
+        250.0
+       ],
+       [
+        451.2,
+        262.5
+       ],
+       [
+        454.8,
+        275.0
+       ],
+       [
+        461.3,
+        287.5
+       ],
+       [
+        471.9,
+        300.0
+       ],
+       [
+        491.2,
+        312.5
+       ],
+       [
+        960,
+        314
+       ],
+       [
+        960,
+        186
+       ]
+      ],
+      "fill": "#4fa8ff22",
+      "stroke": "#4fa8ff00"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        491.2,
+        187.5
+       ],
+       [
+        471.9,
+        200.0
+       ],
+       [
+        461.3,
+        212.5
+       ],
+       [
+        454.8,
+        225.0
+       ],
+       [
+        451.2,
+        237.5
+       ],
+       [
+        450.0,
+        250.0
+       ],
+       [
+        451.2,
+        262.5
+       ],
+       [
+        454.8,
+        275.0
+       ],
+       [
+        461.3,
+        287.5
+       ],
+       [
+        471.9,
+        300.0
+       ],
+       [
+        491.2,
+        312.5
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 5
+     },
+     {
+      "k": "text",
+      "x": 900,
+      "y": 140,
+      "t": "n₂ = 1.5",
+      "color": "#4fd1ff",
+      "size": 30
+     },
+     {
+      "k": "text",
+      "x": 120,
+      "y": 140,
+      "t": "n₁ = 1 (air)",
+      "color": "#b9c3ff",
+      "size": 30
+     },
+     {
+      "k": "dot",
+      "x": 110.0,
+      "y": 250,
+      "color": "#ff6b6b",
+      "label": "O"
+     },
+     {
+      "k": "dot",
+      "x": 518.0,
+      "y": 250,
+      "color": "#4fd1ff",
+      "label": "C"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        110.0,
+        250
+       ],
+       [
+        474.2,
+        198
+       ],
+       [
+        790.0,
+        250
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        110.0,
+        250
+       ],
+       [
+        450,
+        250
+       ],
+       [
+        790.0,
+        250
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 790.0,
+      "y": 250,
+      "color": "#b48cff",
+      "label": "I",
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "Rays from O meet again at I",
+      "line": 0
+     },
+     {
+      "t": "n₁ = 1, n₂ = 1.5, R = +20 cm, u = −100 cm  →  v = +100 cm",
+      "line": 1,
+      "color": "#b48cff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A tiny part of a curved surface is almost flat, so Snell's law works at every point. The normal at each point passes through the centre of curvature. For small angles, rays from a point O meet again at a point I.",
+     "show": "Snell's law at *every point*"
+    },
+    {
+     "say": "Example: light from a point one hundred centimetres in front of a glass surface, refractive index one point five, radius twenty centimetres. The image forms one hundred centimetres inside the glass.",
+     "show": "u = −100 cm → *v = +100 cm*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "One curved surface",
+   "data": {
+    "formula": "n₂/v − n₁/u = (n₂ − n₁)/R",
+    "size": 80,
+    "terms": [
+     [
+      "Light goes from",
+      "n₁ into n₂"
+     ],
+     [
+      "R",
+      "positive if C is on the outgoing side"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "With the sign convention, the relation is: n two over v minus n one over u equals n two minus n one over R. It holds for any spherical surface between two media.",
+     "show": "n₂/v − n₁/u = (n₂ − n₁)/R",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "A thin lens",
+   "data": {
+    "items": [
+     {
+      "k": "axis",
+      "y": 250,
+      "line": 0
+     },
+     {
+      "k": "lens",
+      "x": 470,
+      "y": 250,
+      "h": 400,
+      "t": 26,
+      "concave": false,
+      "line": 0
+     },
+     {
+      "k": "obj",
+      "x": 140,
+      "y0": 250,
+      "y1": 150,
+      "color": "#ff6b6b",
+      "label": "object",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 300,
+      "y": 250,
+      "color": "#4fd1ff",
+      "label": "F",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 640,
+      "y": 250,
+      "color": "#4fd1ff",
+      "label": "F′",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        140,
+        150
+       ],
+       [
+        470,
+        150
+       ],
+       [
+        820.6,
+        356.2
+       ],
+       [
+        988.0,
+        454.7
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        140,
+        150
+       ],
+       [
+        470,
+        250
+       ],
+       [
+        820.6,
+        356.2
+       ],
+       [
+        988.0,
+        407.0
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "obj",
+      "x": 820.625,
+      "y0": 250,
+      "y1": 356.25,
+      "color": "#b48cff",
+      "label": "image",
+      "dash": false,
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "Parallel ray → through F′;  ray through the centre: undeviated",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A lens has two surfaces. The first surface forms an image, and that image acts as the object for the second surface. Combining the two steps for a thin lens gives one simple formula.",
+     "show": "Two surfaces, *one formula*"
+    },
+    {
+     "say": "To draw the image, use two convenient rays. A ray parallel to the axis passes through the second focus of a convex lens. A ray through the optical centre goes straight on. Here the image is real and inverted.",
+     "show": "Parallel → F′;  centre → *straight*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The thin lens formula",
+   "data": {
+    "formula": "1/v − 1/u = 1/f",
+    "size": 90,
+    "terms": [
+     [
+      "Magnification",
+      "m = h′/h = v/u"
+     ],
+     [
+      "m > 0",
+      "erect, virtual"
+     ],
+     [
+      "m < 0",
+      "inverted, real"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "For a thin lens: one over v minus one over u equals one over f. It works for convex and concave lenses, and for real and virtual images. The two foci are at equal distances on either side.",
+     "show": "1/v − 1/u = 1/f",
+     "tone": "key"
+    },
+    {
+     "say": "Magnification is image height over object height, and for a lens it equals v over u. Positive m means an erect, virtual image; negative m means an inverted, real image.",
+     "show": "m = h′/h = v/u",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Concave lens",
+   "data": {
+    "items": [
+     {
+      "k": "axis",
+      "y": 250,
+      "line": 0
+     },
+     {
+      "k": "lens",
+      "x": 600,
+      "y": 250,
+      "h": 400,
+      "t": 22,
+      "concave": true,
+      "line": 0
+     },
+     {
+      "k": "obj",
+      "x": 300,
+      "y0": 250,
+      "y1": 140,
+      "color": "#ff6b6b",
+      "label": "object",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 400,
+      "y": 250,
+      "color": "#4fd1ff",
+      "label": "F",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 800,
+      "y": 250,
+      "color": "#4fd1ff",
+      "label": "F′",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        300,
+        140
+       ],
+       [
+        600,
+        140
+       ],
+       [
+        832.7,
+        12.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        600,
+        140
+       ],
+       [
+        480.0,
+        206.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "dash": true,
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        300,
+        140
+       ],
+       [
+        600,
+        250
+       ],
+       [
+        988.0,
+        392.3
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "obj",
+      "x": 480.0,
+      "y0": 250,
+      "y1": 206.0,
+      "color": "#b48cff",
+      "label": "image",
+      "dash": true,
+      "line": 0
+     }
+    ],
+    "tags": [
+     {
+      "t": "Concave lens: virtual, erect, smaller image",
+      "line": 0,
+      "color": "#b48cff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A concave lens spreads light out. The parallel ray leaves as if it came from the first focus. So a concave lens gives a virtual, erect and smaller image, on the same side as the object.",
+     "show": "Concave: virtual, *smaller*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Convex lens as a magnifier",
+   "data": {
+    "items": [
+     {
+      "k": "axis",
+      "y": 250,
+      "line": 0
+     },
+     {
+      "k": "lens",
+      "x": 600,
+      "y": 250,
+      "h": 400,
+      "t": 26,
+      "concave": false,
+      "line": 0
+     },
+     {
+      "k": "obj",
+      "x": 450,
+      "y0": 250,
+      "y1": 190,
+      "color": "#ff6b6b",
+      "label": "object",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 350,
+      "y": 250,
+      "color": "#4fd1ff",
+      "label": "F",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 850,
+      "y": 250,
+      "color": "#4fd1ff",
+      "label": "F′",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        450,
+        190
+       ],
+       [
+        600,
+        190
+       ],
+       [
+        988.0,
+        283.1
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        600,
+        190
+       ],
+       [
+        225.0,
+        100.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "dash": true,
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        450,
+        190
+       ],
+       [
+        600,
+        250
+       ],
+       [
+        988.0,
+        405.2
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "obj",
+      "x": 225.00000000000006,
+      "y0": 250,
+      "y1": 100.00000000000003,
+      "color": "#b48cff",
+      "label": "image",
+      "dash": true,
+      "line": 0
+     }
+    ],
+    "tags": [
+     {
+      "t": "Object inside F: virtual, erect, magnified image",
+      "line": 0,
+      "color": "#b48cff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Put the object closer to a convex lens than its focus, and the rays leave spreading out. They appear to come from a larger, erect, virtual image. That's the magnifying glass.",
+     "show": "Inside F: *magnified*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "n₂/v − n₁/u = (n₂ − n₁)/R",
+     "1/v − 1/u = 1/f",
+     "m = v/u",
+     "Convex: real or magnified virtual"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. At one curved surface, n two over v minus n one over u equals n two minus n one over R. For a thin lens, one over v minus one over u equals one over f, and the magnification is v over u. A convex lens can make real inverted images, or a magnified virtual image; a concave lens makes smaller virtual images.",
+     "show": "Lenses in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: the lens maker's formula, power, and lenses in contact.",
+     "show": "Next: *power of a lens*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}
