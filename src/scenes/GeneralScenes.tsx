@@ -53,9 +53,11 @@ export const Sky: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const air = 1 - dark;
 
   const top = s.y + 90;
-  const ground = s.y + s.h - 40;
+  const ground = s.vertical ? s.y + s.h * 0.58 : s.y + s.h - 40;
   const left = s.x;
-  const right = s.x + s.w * 0.68;
+  const right = s.vertical ? s.x + s.w : s.x + s.w * 0.68;
+  // tag slots: right column (long) or stacked under the picture (short)
+  const tg = (i: number) => (s.vertical ? {x: s.x, y: ground + 60 + i * 125, w: s.w} : {x: right + 40, y: top + [0, 150, 340][i], w: s.x + s.w - right - 40});
   // sky colour: night-ish -> blue when the scattered light reaches the eye, -> black without air
   const skyBlue = eye * air;
   const sky = `rgba(${Math.round(interpolate(skyBlue, [0, 1], [20, 70]))}, ${Math.round(interpolate(skyBlue, [0, 1], [30, 140]))}, ${Math.round(
@@ -122,16 +124,16 @@ export const Sky: React.FC<SceneProps> = ({scene, lineStarts}) => {
         <rect x={left} y={ground - 10} width={right - left} height={50} rx={10} fill="#2f6b3a" />
         <text x={eyePos.x} y={eyePos.y} fontSize={90} textAnchor="middle">🧍</text>
       </svg>
-      <Tag x={right + 40} y={top} w={s.x + s.w - right - 40} p={beam} color="#ffffff">
+      <Tag {...tg(0)} p={beam} color="#ffffff">
         {str(lb.white, 'Sunlight = 7 colours (VIBGYOR)')}
       </Tag>
-      <Tag x={right + 40} y={top + 150} w={s.x + s.w - right - 40} p={scat} color="#4f8dff">
+      <Tag {...tg(1)} p={scat} color="#4f8dff">
         {str(lb.scatter, 'Tiny air molecules scatter blue far more than red')}
       </Tag>
-      <Tag x={right + 40} y={top + 340} w={s.x + s.w - right - 40} p={eye * air} color={C.accent}>
+      <Tag {...tg(2)} p={eye * air} color={C.accent}>
         {str(lb.eye, 'Scattered blue reaches our eyes from all over the sky')}
       </Tag>
-      <Tag x={right + 40} y={top + 340} w={s.x + s.w - right - 40} p={dark} color={C.danger}>
+      <Tag {...tg(2)} p={dark} color={C.danger}>
         {str(lb.dark, 'No atmosphere → no scattering → dark sky')}
       </Tag>
     </>
@@ -197,15 +199,20 @@ export const Wetting: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const leafAngle = (d.leafAngle as number) ?? 140;
   const plateAngle = (d.plateAngle as number) ?? 35;
   const sy = s.y + s.h * 0.66;
-  const pw = s.w * 0.42;
-  const vol = 52000;
+  const pw = s.vertical ? s.w * 0.8 : s.w * 0.42;
+  const vol = s.vertical ? 40000 : 52000;
+  // panels side by side (long) or one above the other (short)
+  const leafX = s.vertical ? s.x + (s.w - pw) / 2 : s.x;
+  const plateX = s.vertical ? s.x + (s.w - pw) / 2 : s.x + s.w - pw;
+  const leafY = s.vertical ? s.y + s.h * 0.42 : sy;
+  const plateY = s.vertical ? s.y + s.h * 0.86 : sy;
   return (
     <>
       <Title text={scene.title} x={s.x} y={s.y} w={s.w} />
       <svg style={{position: 'absolute', left: 0, top: 0}} width="100%" height="100%" fontFamily={FONT}>
-        <Panel x={s.x} w={pw} sy={sy} vol={vol} theta={leafAngle} p={leafP} surface="#3f9b4b" surfaceName={str(lb.leaf, 'Lotus leaf (waxy)')}
+        <Panel x={leafX} w={pw} sy={leafY} vol={vol} theta={leafAngle} p={leafP} surface="#3f9b4b" surfaceName={str(lb.leaf, 'Lotus leaf (waxy)')}
           verdict={str(lb.leafVerdict, 'θ > 90°: forms drops')} vcolor={C.danger} />
-        <Panel x={s.x + s.w - pw} w={pw} sy={sy} vol={vol} theta={interpolate(spread, [0, 1], [90, plateAngle]) - soap * (plateAngle - 15)} p={plateP}
+        <Panel x={plateX} w={pw} sy={plateY} vol={vol} theta={interpolate(spread, [0, 1], [90, plateAngle]) - soap * (plateAngle - 15)} p={plateP}
           surface="#9aa6c4" surfaceName={str(lb.plate, 'Clean plastic / glass')} verdict={str(soap > 0.5 ? lb.soapVerdict : lb.plateVerdict, soap > 0.5 ? '+ soap: θ even smaller' : 'θ < 90°: spreads = wets')}
           vcolor={C.cl} />
       </svg>
@@ -230,9 +237,10 @@ export const Planet: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const pull = interpolate(frame - pullAt, [10, 110], [0, 1], {...clamp, easing: (t) => 1 - Math.pow(1 - t, 3)});
   const sphere = spring({frame: frame - sphereAt, fps, config: {damping: 18}});
   const spin = interpolate(frame - spinAt, [0, 40], [0, 1], clamp);
-  const cx = s.x + s.w * 0.33;
-  const cy = s.y + s.h * 0.56;
-  const R = s.h * 0.34;
+  const cx = s.vertical ? s.x + s.w / 2 : s.x + s.w * 0.33;
+  const cy = s.vertical ? s.y + s.h * 0.4 : s.y + s.h * 0.56;
+  const R = s.vertical ? s.w * 0.25 : s.h * 0.34;
+  const spokeR = s.vertical ? 1.35 : 1.5;
   const bulge = 1 + 0.14 * spin; // exaggerated on purpose (label says so)
 
   const bits = new Array(140).fill(0).map((_, i) => {
@@ -249,8 +257,8 @@ export const Planet: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const spokes = new Array(12).fill(0).map((_, k) => {
     const a = (k / 12) * Math.PI * 2;
     const o = interpolate(frame - pullAt - k * 3, [0, 15], [0, 1], clamp) * (1 - sphere * 0.6);
-    const x2 = cx + Math.cos(a) * R * 1.5;
-    const y2 = cy + Math.sin(a) * R * 1.5;
+    const x2 = cx + Math.cos(a) * R * spokeR;
+    const y2 = cy + Math.sin(a) * R * spokeR;
     const mx = cx + Math.cos(a) * R * 0.25;
     const my = cy + Math.sin(a) * R * 0.25;
     return (
@@ -260,8 +268,9 @@ export const Planet: React.FC<SceneProps> = ({scene, lineStarts}) => {
       </g>
     );
   });
-  const tagX = s.x + s.w * 0.66;
-  const tagW = s.x + s.w - tagX;
+  const tagX = s.vertical ? s.x : s.x + s.w * 0.66;
+  const tagW = s.vertical ? s.w : s.x + s.w - tagX;
+  const tagY = (i: number) => (s.vertical ? cy + R * spokeR + 40 + i * 150 : s.y + [120, 330, 470][i]);
   return (
     <>
       <Title text={scene.title} x={s.x} y={s.y} w={s.w} />
@@ -277,13 +286,13 @@ export const Planet: React.FC<SceneProps> = ({scene, lineStarts}) => {
           <polygon points={`${cx + 70},${cy - R - 40} ${cx + 52},${cy - R - 56} ${cx + 50},${cy - R - 30}`} fill={C.text} />
         </g>
       </svg>
-      <Tag x={tagX} y={s.y + 120} w={tagW} p={interpolate(frame - pullAt, [0, 20], [0, 1], clamp)} color={C.cyan}>
+      <Tag x={tagX} y={tagY(0)} w={tagW} p={interpolate(frame - pullAt, [0, 20], [0, 1], clamp)} color={C.cyan}>
         {str(lb.pull, 'Gravity pulls equally from all sides, toward the centre')}
       </Tag>
-      <Tag x={tagX} y={s.y + 330} w={tagW} p={sphere} color={C.accent}>
+      <Tag x={tagX} y={tagY(1)} w={tagW} p={sphere} color={C.accent}>
         {str(lb.sphere, 'Result: a sphere')}
       </Tag>
-      <Tag x={tagX} y={s.y + 470} w={tagW} p={spin} color={C.danger} size={30}>
+      <Tag x={tagX} y={tagY(2)} w={tagW} p={spin} color={C.danger} size={30}>
         {str(lb.spin, 'Spin pushes the equator out: equatorial bulge (exaggerated here)')}
       </Tag>
     </>
