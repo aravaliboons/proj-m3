@@ -1,0 +1,186 @@
+{
+  "id": "P12-04-05-HI",
+  "format": "long",
+  "title": "Moving Coil Galvanometer, Ammeter और Voltmeter",
+  "sources": [
+    "NCERT Physics Part I, Moving Charges and Magnetism (leph104, Reprint 2026-27): 4.9.2 circular loop far away: B = mu0 2m / 4 pi x^3 on the axis, same form as the electric dipole field with p -> m, 1/eps0 -> mu0; planar current loop equivalent to a magnetic dipole m = I A; 4.10 moving coil galvanometer: many-turn coil in a radial field, soft iron core makes field radial and stronger; tau = N I A B; spring counter torque k phi; phi = (NAB/k) I; detector use (Wheatstone bridge); full-scale for microamperes, large resistance; ammeter: small shunt rs in parallel; current sensitivity phi/I = NAB/k, raised by more turns; voltmeter: large R in series, draws little current; voltage sensitivity phi/V = NAB/(kR); doubling N doubles current sensitivity but R also doubles, voltage sensitivity unchanged"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Measuring a current",
+      "data": {
+        "emoji": "⏱️"
+      },
+      "lines": [
+        {
+          "say": "हमें सच में कैसे पता चलता है कि circuit में current एक दशमलव पाँच ampere है? जवाब है एक coil, एक magnet और एक spring: moving coil galvanometer।",
+          "show": "How do meters *work*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: magnetic dipole के रूप में current loop, galvanometer, और ये ammeter या voltmeter कैसे बनता है।",
+          "show": "Galvanometer, *ammeter*, *voltmeter*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "A loop is a magnetic dipole",
+      "data": {
+        "formula": "B = (μ₀/4π) · 2m / x³",
+        "size": 92,
+        "terms": [
+          [
+            "Magnetic moment",
+            "m = I A"
+          ],
+          [
+            "Compare",
+            "electric dipole: p → m"
+          ],
+          [
+            "Valid for",
+            "x much larger than R"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अपने axis पर दूर जाकर, current loop का field हो जाता है mu nought बटा four pi, गुणा two m बटा x cube, जहाँ m बराबर I A। ये बिल्कुल electric dipole के field का form है, बस p की जगह m।",
+          "show": "B = (μ₀/4π) 2m / x³",
+          "tone": "key"
+        },
+        {
+          "say": "तो कोई भी flat current loop, I A moment वाले magnetic dipole की तरह behave करता है। इसीलिए वो field में घूमता है, और यही घूमना galvanometer का काम करने का तरीका है।",
+          "show": "Loop = *magnetic dipole*"
+        }
+      ]
+    },
+    {
+      "type": "galvanometer",
+      "title": "The moving coil galvanometer",
+      "data": {
+        "dialLine": 0,
+        "labels": {
+          "dial": "Deflection φ = (NAB / k) I"
+        }
+      },
+      "lines": [
+        {
+          "say": "Galvanometer में बहुत सारे turns वाली एक coil होती है जो radial magnetic field में घूम सकती है। Soft iron core field को radial और ज़्यादा strong बनाती है। Current से torque N I A B लगता है।",
+          "show": "Torque = N I A B"
+        },
+        {
+          "say": "एक spring k phi torque से वापस मरोड़ती है। Balance पर k phi बराबर N I A B, इसलिए deflection phi बराबर N A B बटा k, गुणा I। Deflection से current पता चलता है।",
+          "show": "φ = (NAB / k) I",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Current sensitivity",
+      "data": {
+        "formula": "φ / I = NAB / k",
+        "size": 100,
+        "terms": [
+          [
+            "Full scale",
+            "about a microampere"
+          ],
+          [
+            "Problem",
+            "large resistance changes the current"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Current sensitivity, प्रति unit current deflection है: N A B बटा k। Manufacturers ज़्यादा turns डालकर इसे बढ़ाते हैं।",
+          "show": "φ / I = NAB / k",
+          "tone": "key"
+        },
+        {
+          "say": "लेकिन galvanometer सिर्फ़ microamperes पर full deflection दे देता है, और इसका resistance ज़्यादा होता है। सीधे series में लगाओ, तो ये उसी current को बदल देगा जिसे नाप रहा है। इसलिए इसे मदद चाहिए।",
+          "show": "Too *sensitive* on its own",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "galvanometer",
+      "title": "Ammeter and voltmeter",
+      "data": {
+        "dialLine": 0,
+        "ammeterLine": 0,
+        "voltmeterLine": 1,
+        "labels": {
+          "ammeter": "Ammeter: small shunt in parallel",
+          "voltmeter": "Voltmeter: large R in series"
+        }
+      },
+      "lines": [
+        {
+          "say": "Ammeter बनाने के लिए, इसके parallel में एक छोटा shunt resistance लगाओ। ज़्यादातर current shunt से जाता है, और meter का कुल resistance छोटा हो जाता है, इसलिए ये circuit को मुश्किल से disturb करता है।",
+          "show": "Ammeter: *small shunt* in parallel",
+          "tone": "key"
+        },
+        {
+          "say": "Voltmeter बनाने के लिए, series में एक बड़ा resistance लगाओ। Circuit के किसी हिस्से के across लगाने पर ये बहुत छोटा current लेता है। इसकी voltage sensitivity है N A B बटा k R।",
+          "show": "Voltmeter: *large R* in series",
+          "tone": "key"
+        },
+        {
+          "say": "और एक twist: turns दोगुने करने से current sensitivity दोगुनी होती है, लेकिन coil का resistance भी दोगुना हो जाता है, इसलिए voltage sensitivity वही रहती है।",
+          "show": "More turns: *V-sensitivity unchanged*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Loop = magnetic dipole, m = I A",
+          "Galvanometer: φ = (NAB/k) I",
+          "Ammeter: small shunt in parallel",
+          "Voltmeter: large R in series"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Current loop, I A moment वाला एक magnetic dipole है। Galvanometer में torque N I A B को spring balance करती है, इसलिए deflection current के proportional होता है। Ammeter के लिए parallel में छोटा shunt, या voltmeter के लिए series में बड़ा resistance लगाओ।",
+          "show": "Meters in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: खुद magnets, bar magnet से लेकर उसकी field lines तक।",
+          "show": "Next: *bar magnets*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-04-05-EN"
+}

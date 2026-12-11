@@ -1,0 +1,195 @@
+{
+  "id": "P12-04-04-HI",
+  "format": "long",
+  "title": "Current पर Force, Parallel Wires और Ampere की परिभाषा",
+  "sources": [
+    "NCERT Physics Part I, Moving Charges and Magnetism (leph104, Reprint 2026-27): 4.2.3 force on a straight rod F = I l x B (from n l A q vd x B); Example 4.1 rod 1.5 m, 200 g, 2 A held in mid-air by a horizontal field: mg = I l B, B = 0.65 T; 4.8 parallel currents: B_a = mu0 I_a / 2 pi d, F_ba = mu0 I_a I_b L / 2 pi d, F_ba = -F_ab (Newton's third law); parallel currents attract, antiparallel repel, opposite of electrostatics; force per unit length f = mu0 I_a I_b / 2 pi d; ampere definition: 1 m apart in vacuum, 2e-7 N per metre (adopted 1946), current balance; 1 C = charge through a cross-section in 1 s for 1 A; 4.9.1 rectangular loop in a uniform field: no net force, torque (like an electric dipole); tau = m x B, m = I A, unit A m^2; N turns m = N I A; m parallel to B stable, antiparallel unstable"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A wire that floats",
+      "data": {
+        "emoji": "⚡"
+      },
+      "lines": [
+        {
+          "say": "डेढ़ metre लंबी, दो सौ gram की एक सीधी rod में दो ampere current बह रहा है। सिर्फ़ शून्य दशमलव छह पाँच tesla का एक horizontal magnetic field उसे gravity के ख़िलाफ़ हवा में रोक सकता है!",
+          "show": "Magnetic force *lifts* a wire",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: current पर force, parallel wires के बीच force, ampere की परिभाषा, और current loop पर torque।",
+          "show": "Forces and *torques* on currents"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Force on a current-carrying wire",
+      "data": {
+        "formula": "F = I l × B",
+        "size": 110,
+        "terms": [
+          [
+            "Magnitude",
+            "I l B sin θ"
+          ],
+          [
+            "Direction",
+            "⊥ to wire and B"
+          ],
+          [
+            "Floating rod",
+            "I l B = m g"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Current बस बहुत सारे चलते charges हैं, और हर एक पर Lorentz force लगता है। इन्हें जोड़ो, तो field B में current I वाले l लंबाई के सीधे तार पर force लगता है: F बराबर I l cross B।",
+          "show": "F = I l × B",
+          "tone": "key"
+        },
+        {
+          "say": "Magnitude में ये I l B sine theta है, तार और field दोनों से ninety degree पर। हमारी हवा में तैरती rod में, I l B, m g को balance करता है, जिससे शून्य दशमलव छह पाँच tesla का field मिलता है।",
+          "show": "I l B = m g  →  B = 0.65 T"
+        }
+      ]
+    },
+    {
+      "type": "parallelwires",
+      "title": "Parallel currents",
+      "data": {
+        "sameLine": 0,
+        "oppLine": 1,
+        "labels": {
+          "same": "Currents in the same direction: attract",
+          "opp": "Opposite currents: repel"
+        }
+      },
+      "lines": [
+        {
+          "say": "अब दो लंबे तार पास-पास रखो। हर तार एक magnetic field बनाता है, और दूसरे तार पर उसमें force लगता है। जब currents एक ही direction में बहें, तो तार एक-दूसरे को खींचते हैं।",
+          "show": "Same direction: *attract*",
+          "tone": "key"
+        },
+        {
+          "say": "जब currents उल्टी directions में बहें, तो वो एक-दूसरे को धकेलते हैं। ये charges का बिल्कुल उल्टा है, जहाँ like charges repel करते हैं!",
+          "show": "Opposite: *repel*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Force between parallel wires",
+      "data": {
+        "formula": "f = μ₀ Ia Ib / 2πd",
+        "size": 96,
+        "terms": [
+          [
+            "1 ampere",
+            "1 m apart → 2 × 10⁻⁷ N per metre"
+          ],
+          [
+            "1 coulomb",
+            "1 A for 1 s"
+          ],
+          [
+            "Forces",
+            "equal and opposite"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "d दूरी पर रखे तारों के लिए, प्रति unit length force है mu nought I a I b बटा two pi d। दोनों तारों पर forces बराबर और उल्टे हैं, ठीक Newton के third law के अनुसार।",
+          "show": "f = μ₀ Ia Ib / 2πd",
+          "tone": "key"
+        },
+        {
+          "say": "इसी से ampere की परिभाषा बनी: वो steady current जो vacuum में एक metre दूर रखे दो लंबे parallel तारों में, प्रति metre दो गुणा दस की power minus सात newton का force देता है। और एक coulomb वो charge है जो एक ampere current में एक second में बहता है।",
+          "show": "Defines the *ampere*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Torque on a current loop",
+      "data": {
+        "formula": "τ = m × B",
+        "size": 110,
+        "terms": [
+          [
+            "Magnetic moment",
+            "m = N I A  (A m²)"
+          ],
+          [
+            "Magnitude",
+            "τ = N I A B sin θ"
+          ],
+          [
+            "m ∥ B",
+            "stable equilibrium"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Uniform field में एक rectangular current loop पर कोई net force नहीं लगता; आमने-सामने की sides के forces cancel हो जाते हैं। लेकिन वो एक couple बनाते हैं, इसलिए loop पर torque लगता है, बिल्कुल electric dipole की तरह।",
+          "show": "No net force, but a *torque*"
+        },
+        {
+          "say": "Torque है m cross B, जहाँ m, यानी magnetic moment, I A के बराबर है। N turns के लिए m बराबर N I A, ampere square metre में। Loop stable equilibrium में होता है जब m, B की direction में हो, और unstable जब उसके उल्टा हो।",
+          "show": "τ = m × B,  m = N I A",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "F = I l × B",
+          "Parallel currents attract; opposite repel",
+          "f = μ₀ Ia Ib / 2πd → ampere",
+          "Loop: τ = m × B, m = N I A"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Field में तार पर force है F बराबर I l cross B। Parallel currents attract और opposite currents repel करते हैं, प्रति लंबाई force mu nought I a I b बटा two pi d, जिससे ampere define होता है। और current loop पर torque है m cross B, जहाँ m बराबर N I A।",
+          "show": "Forces on currents in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: moving coil galvanometer, और ये ammeter या voltmeter कैसे बनता है।",
+          "show": "Next: *galvanometer*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-04-04-EN"
+}

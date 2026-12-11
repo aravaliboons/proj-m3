@@ -1,0 +1,213 @@
+{
+  "id": "P12-04-05-EN",
+  "format": "long",
+  "title": "Moving Coil Galvanometer, Ammeter & Voltmeter",
+  "sources": [
+    "NCERT Physics Part I, Moving Charges and Magnetism (leph104, Reprint 2026-27): 4.9.2 circular loop far away: B = mu0 2m / 4 pi x^3 on the axis, same form as the electric dipole field with p -> m, 1/eps0 -> mu0; planar current loop equivalent to a magnetic dipole m = I A; 4.10 moving coil galvanometer: many-turn coil in a radial field, soft iron core makes field radial and stronger; tau = N I A B; spring counter torque k phi; phi = (NAB/k) I; detector use (Wheatstone bridge); full-scale for microamperes, large resistance; ammeter: small shunt rs in parallel; current sensitivity phi/I = NAB/k, raised by more turns; voltmeter: large R in series, draws little current; voltage sensitivity phi/V = NAB/(kR); doubling N doubles current sensitivity but R also doubles, voltage sensitivity unchanged"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Measuring a current",
+      "data": {
+        "emoji": "⏱️"
+      },
+      "lines": [
+        {
+          "say": "How do we actually know the current in a circuit is one point five amperes? The answer is a coil, a magnet and a spring: the moving coil galvanometer.",
+          "show": "How do meters *work*?",
+          "tone": "question",
+          "audio": "videos/P12-04-05-EN/audio/s00_l00.mp3",
+          "seconds": 9.36
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: the current loop as a magnetic dipole, the galvanometer, and how it becomes an ammeter or a voltmeter.",
+          "show": "Galvanometer, *ammeter*, *voltmeter*",
+          "audio": "videos/P12-04-05-EN/audio/s00_l01.mp3",
+          "seconds": 9.792
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "A loop is a magnetic dipole",
+      "data": {
+        "formula": "B = (μ₀/4π) · 2m / x³",
+        "size": 92,
+        "terms": [
+          [
+            "Magnetic moment",
+            "m = I A"
+          ],
+          [
+            "Compare",
+            "electric dipole: p → m"
+          ],
+          [
+            "Valid for",
+            "x much larger than R"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Far away along its axis, a current loop's field becomes mu nought over four pi, times two m over x cubed, where m equals I A. That's exactly the form of an electric dipole's field, with p replaced by m.",
+          "show": "B = (μ₀/4π) 2m / x³",
+          "tone": "key",
+          "audio": "videos/P12-04-05-EN/audio/s01_l00.mp3",
+          "seconds": 13.848
+        },
+        {
+          "say": "So any flat current loop behaves like a magnetic dipole of moment I A. That's why it turns in a field, and that turning is how a galvanometer works.",
+          "show": "Loop = *magnetic dipole*",
+          "audio": "videos/P12-04-05-EN/audio/s01_l01.mp3",
+          "seconds": 8.544
+        }
+      ]
+    },
+    {
+      "type": "galvanometer",
+      "title": "The moving coil galvanometer",
+      "data": {
+        "dialLine": 0,
+        "labels": {
+          "dial": "Deflection φ = (NAB / k) I"
+        }
+      },
+      "lines": [
+        {
+          "say": "A galvanometer has a coil of many turns that can turn in a radial magnetic field. A soft iron core makes the field radial and stronger. A current gives a torque N I A B.",
+          "show": "Torque = N I A B",
+          "audio": "videos/P12-04-05-EN/audio/s02_l00.mp3",
+          "seconds": 11.064
+        },
+        {
+          "say": "A spring twists back with a torque k phi. At balance, k phi equals N I A B, so the deflection phi equals N A B over k, times I. The deflection tells you the current.",
+          "show": "φ = (NAB / k) I",
+          "tone": "key",
+          "audio": "videos/P12-04-05-EN/audio/s02_l01.mp3",
+          "seconds": 12.552
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Current sensitivity",
+      "data": {
+        "formula": "φ / I = NAB / k",
+        "size": 100,
+        "terms": [
+          [
+            "Full scale",
+            "about a microampere"
+          ],
+          [
+            "Problem",
+            "large resistance changes the current"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "The current sensitivity is the deflection per unit current: N A B over k. Manufacturers raise it by adding more turns.",
+          "show": "φ / I = NAB / k",
+          "tone": "key",
+          "audio": "videos/P12-04-05-EN/audio/s03_l00.mp3",
+          "seconds": 8.952
+        },
+        {
+          "say": "But a galvanometer gives full deflection for just microamperes, and its resistance is large. Connected directly in series, it would change the very current it measures. So it needs help.",
+          "show": "Too *sensitive* on its own",
+          "tone": "emph",
+          "audio": "videos/P12-04-05-EN/audio/s03_l01.mp3",
+          "seconds": 11.544
+        }
+      ]
+    },
+    {
+      "type": "galvanometer",
+      "title": "Ammeter and voltmeter",
+      "data": {
+        "dialLine": 0,
+        "ammeterLine": 0,
+        "voltmeterLine": 1,
+        "labels": {
+          "ammeter": "Ammeter: small shunt in parallel",
+          "voltmeter": "Voltmeter: large R in series"
+        }
+      },
+      "lines": [
+        {
+          "say": "To make an ammeter, put a small shunt resistance in parallel with it. Most of the current goes through the shunt, and the meter's total resistance becomes small, so it hardly disturbs the circuit.",
+          "show": "Ammeter: *small shunt* in parallel",
+          "tone": "key",
+          "audio": "videos/P12-04-05-EN/audio/s04_l00.mp3",
+          "seconds": 11.928
+        },
+        {
+          "say": "To make a voltmeter, put a large resistance in series. Connected across a part of the circuit, it draws only a tiny current. Its voltage sensitivity is N A B over k R.",
+          "show": "Voltmeter: *large R* in series",
+          "tone": "key",
+          "audio": "videos/P12-04-05-EN/audio/s04_l01.mp3",
+          "seconds": 12.072
+        },
+        {
+          "say": "Here's the twist: doubling the turns doubles the current sensitivity, but it also doubles the coil's resistance, so the voltage sensitivity stays the same.",
+          "show": "More turns: *V-sensitivity unchanged*",
+          "tone": "emph",
+          "audio": "videos/P12-04-05-EN/audio/s04_l02.mp3",
+          "seconds": 9.12
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Loop = magnetic dipole, m = I A",
+          "Galvanometer: φ = (NAB/k) I",
+          "Ammeter: small shunt in parallel",
+          "Voltmeter: large R in series"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. A current loop is a magnetic dipole of moment I A. In a galvanometer, the torque N I A B is balanced by a spring, so the deflection is proportional to the current. Add a small shunt in parallel for an ammeter, or a large resistance in series for a voltmeter.",
+          "show": "Meters in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-04-05-EN/audio/s05_l00.mp3",
+          "seconds": 15.744
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: magnets themselves, from the bar magnet to its field lines.",
+          "show": "Next: *bar magnets*",
+          "audio": "videos/P12-04-05-EN/audio/s06_l00.mp3",
+          "seconds": 4.248
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-04-05-EN/audio/s06_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

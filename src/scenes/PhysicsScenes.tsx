@@ -1279,3 +1279,148 @@ export const CircleMotion: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Two long parallel wires: same-direction currents attract, opposite currents repel.
+// data: {sameLine: 0, oppLine?: 1, labels: {same, opp}}
+export const ParallelWires: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const sT = at(lineStarts, (d.sameLine as number) ?? 0);
+  const ol = (d.oppLine as number) ?? -1;
+  const oT = ol >= 0 ? at(lineStarts, ol) : 1e9;
+  const sA = interpolate(frame - sT, [0, 20], [0, 1], clamp);
+  const opp = frame >= oT;
+  const pull = spring({frame: frame - sT - 10, fps, config: {damping: 14}});
+  const push = spring({frame: frame - oT - 10, fps, config: {damping: 14}});
+  const cx = s.x + s.w / 2;
+  const top = s.y + 120;
+  const len = s.vertical ? s.h * 0.48 : s.h * 0.5;
+  const gap0 = s.vertical ? 300 : 340;
+  const gap = opp ? gap0 * 0.7 + gap0 * 0.6 * push : gap0 - gap0 * 0.3 * pull;
+  const xa = cx - gap / 2;
+  const xb = cx + gap / 2;
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const flow = (frame * 4) % 60;
+  const wire = (x: number, up: boolean, name: string, side: number) => (
+    <g>
+      <line x1={x} y1={top} x2={x} y2={top + len} stroke="#d9a066" strokeWidth={14} strokeLinecap="round" />
+      <line x1={x} y1={top} x2={x} y2={top + len} stroke={C.accent} strokeWidth={5} strokeDasharray="20 40"
+        strokeDashoffset={up ? flow : -flow} opacity={sA} />
+      <Arrow x1={x + side * 50} y1={up ? top + len * 0.36 : top + len * 0.1} x2={x + side * 50} y2={up ? top + len * 0.1 : top + len * 0.36} color={C.accent} w={6} o={sA} />
+      <text x={x + side * 70} y={top + len * 0.25} textAnchor={side < 0 ? 'end' : 'start'} fontFamily={FONT} fontSize={40} fontWeight={800} fill={C.accent} opacity={sA}>{name}</text>
+    </g>
+  );
+  const fy = top + len * 0.68;
+  const fL = 90;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {wire(xa, true, 'Ia', -1)}
+        {wire(xb, !opp, 'Ib', 1)}
+        {opp ? (
+          <g opacity={push}>
+            <Arrow x1={xa + 10} y1={fy} x2={xa - fL} y2={fy} color={POS} w={7} label="F" />
+            <Arrow x1={xb - 10} y1={fy} x2={xb + fL} y2={fy} color={POS} w={7} label="F" />
+          </g>
+        ) : (
+          <g opacity={pull}>
+            <Arrow x1={xa + 14} y1={fy} x2={xa + fL} y2={fy} color={C.cyan} w={7} label="F" />
+            <Arrow x1={xb - 14} y1={fy} x2={xb - fL} y2={fy} color={C.cyan} w={7} label="F" />
+          </g>
+        )}
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={top + len + 50} w={tagW} p={sA} color={C.cyan} size={34}>{lb.same ?? 'Currents in the same direction: attract'}</Tag>
+      {ol >= 0 ? <Tag x={s.x + (s.w - tagW) / 2} y={top + len + 135} w={tagW} p={push} color={POS} size={34}>{lb.opp ?? 'Opposite currents: repel'}</Tag> : null}
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Moving coil galvanometer dial, then conversion to an ammeter (small shunt in parallel)
+// and a voltmeter (large resistance in series).
+// data: {dialLine: 0, ammeterLine?: 1, voltmeterLine?: 2, labels: {dial, ammeter, voltmeter}}
+export const Galvanometer: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const dT = at(lineStarts, (d.dialLine as number) ?? 0);
+  const al = (d.ammeterLine as number) ?? -1;
+  const vl = (d.voltmeterLine as number) ?? -1;
+  const dA = interpolate(frame - dT, [0, 20], [0, 1], clamp);
+  const aA = al >= 0 ? interpolate(frame - at(lineStarts, al), [0, 20], [0, 1], clamp) : 0;
+  const vA = vl >= 0 ? interpolate(frame - at(lineStarts, vl), [0, 20], [0, 1], clamp) : 0;
+  const defl = spring({frame: frame - dT - 15, fps, config: {damping: 6, stiffness: 60}});
+  const cx = s.x + s.w / 2;
+  const dialY = s.y + (s.vertical ? 360 : 330);
+  const R = s.vertical ? 200 : 190;
+  const ang = -60 + 100 * defl * (0.85 + 0.05 * Math.sin(frame / 9));
+  const rad = (a: number) => ((a - 90) * Math.PI) / 180;
+  const zig = (xa: number, y: number, len: number, amp = 18) => {
+    const n = 8;
+    let p = `M${xa},${y}`;
+    for (let i = 1; i <= n; i++) p += ` L${xa + (len * i) / n},${y + (i % 2 ? -amp : amp) * (i === n ? 0 : 1)}`;
+    return p;
+  };
+  const G = (x: number, y: number) => (
+    <g>
+      <circle cx={x} cy={y} r={36} fill="#0b1026" stroke="#ffffff" strokeWidth={5} />
+      <text x={x} y={y + 14} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill="#ffffff">G</text>
+    </g>
+  );
+  // ammeter and voltmeter diagrams
+  const dy = s.vertical ? dialY + 170 : dialY + 150;
+  const half = s.vertical ? s.w : s.w / 2;
+  const axc = s.vertical ? cx : s.x + half * 0.5 + 40;
+  const vxc = s.vertical ? cx : s.x + half * 1.5 - 40;
+  const ay = dy + 90;
+  const vy = s.vertical ? ay + 300 : ay;
+  const tagW = s.vertical ? s.w : half - 80;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <g opacity={dA}>
+          <path d={`M${cx + R * Math.cos(rad(-60))} ${dialY + R * Math.sin(rad(-60))} A ${R} ${R} 0 0 1 ${cx + R * Math.cos(rad(60))} ${dialY + R * Math.sin(rad(60))}`}
+            fill="none" stroke={C.sub} strokeWidth={5} />
+          {Array.from({length: 11}).map((_, k) => {
+            const a = -60 + k * 12;
+            const r1 = R - (k % 5 === 0 ? 34 : 18);
+            return <line key={k} x1={cx + R * Math.cos(rad(a))} y1={dialY + R * Math.sin(rad(a))} x2={cx + r1 * Math.cos(rad(a))} y2={dialY + r1 * Math.sin(rad(a))} stroke={C.sub} strokeWidth={4} />;
+          })}
+          <line x1={cx} y1={dialY} x2={cx + (R - 20) * Math.cos(rad(ang))} y2={dialY + (R - 20) * Math.sin(rad(ang))} stroke={POS} strokeWidth={7} strokeLinecap="round" />
+          <circle cx={cx} cy={dialY} r={14} fill={POS} />
+          <text x={cx} y={dialY + 70} textAnchor="middle" fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.accent}>φ ∝ I</text>
+        </g>
+        <g opacity={aA}>
+          <line x1={axc - 220} y1={ay} x2={axc - 36} y2={ay} stroke={C.cyan} strokeWidth={5} />
+          <line x1={axc + 36} y1={ay} x2={axc + 220} y2={ay} stroke={C.cyan} strokeWidth={5} />
+          {G(axc, ay)}
+          <line x1={axc - 150} y1={ay} x2={axc - 150} y2={ay + 100} stroke={C.cyan} strokeWidth={5} />
+          <line x1={axc + 150} y1={ay} x2={axc + 150} y2={ay + 100} stroke={C.cyan} strokeWidth={5} />
+          <line x1={axc - 150} y1={ay + 100} x2={axc - 50} y2={ay + 100} stroke={C.cyan} strokeWidth={5} />
+          <line x1={axc + 50} y1={ay + 100} x2={axc + 150} y2={ay + 100} stroke={C.cyan} strokeWidth={5} />
+          <path d={zig(axc - 50, ay + 100, 100, 14)} stroke={C.accent} strokeWidth={6} fill="none" />
+          <text x={axc + 165} y={ay + 112} textAnchor="start" fontFamily={FONT} fontSize={32} fontWeight={800} fill={C.accent}>small rs</text>
+        </g>
+        <g opacity={vA}>
+          <line x1={vxc - 220} y1={vy} x2={vxc - 136} y2={vy} stroke={C.cyan} strokeWidth={5} />
+          {G(vxc - 100, vy)}
+          <line x1={vxc - 64} y1={vy} x2={vxc + 10} y2={vy} stroke={C.cyan} strokeWidth={5} />
+          <path d={zig(vxc + 10, vy, 140, 24)} stroke={POS} strokeWidth={6} fill="none" />
+          <line x1={vxc + 150} y1={vy} x2={vxc + 220} y2={vy} stroke={C.cyan} strokeWidth={5} />
+          <text x={vxc + 80} y={vy + 70} textAnchor="middle" fontFamily={FONT} fontSize={34} fontWeight={800} fill={POS}>large R</text>
+        </g>
+      </svg>
+      {al >= 0 ? <Tag x={axc - tagW / 2} y={s.vertical ? ay + 175 : ay + 170} w={tagW} p={aA} color={C.accent} size={32}>{lb.ammeter ?? 'Ammeter: small shunt in parallel'}</Tag> : null}
+      {vl >= 0 ? <Tag x={vxc - tagW / 2} y={s.vertical ? vy + 100 : vy + 170} w={tagW} p={vA} color={POS} size={32}>{lb.voltmeter ?? 'Voltmeter: large R in series'}</Tag> : null}
+      {al < 0 && vl < 0 ? <Tag x={s.x + (s.w - (s.vertical ? s.w : s.w * 0.7)) / 2} y={dialY + 120} w={s.vertical ? s.w : s.w * 0.7} p={dA} color={C.accent} size={34}>{lb.dial ?? 'Deflection φ = (NAB / k) I'}</Tag> : null}
+    </div>
+  );
+};
