@@ -1,0 +1,215 @@
+{
+  "id": "P12-02-03-HI",
+  "format": "long",
+  "title": "Capacitors: Parallel Plate, Dielectric और Combinations",
+  "sources": [
+    "NCERT Physics Part I, Electrostatic Potential and Capacitance (leph102, Reprint 2026-27): 2.11 capacitor = two conductors separated by an insulator, charges Q and -Q, Q = C V, C depends only on geometry and the insulator, unit farad = coulomb per volt; microfarad, nanofarad, picofarad; dielectric strength of air about 3e6 V/m, charge leaks if the field exceeds it; 2.12 parallel plate: field sigma/eps0 between plates, C = eps0 A / d; 1 F at 1 cm separation needs about 1e9 m^2 of plate area; 2.13 dielectric: C = K C0, K > 1, permittivity eps = eps0 K; 2.14 series 1/C = 1/C1 + 1/C2 + ..., same charge; parallel C = C1 + C2 + ..., same voltage; 2.15 energy W = Q^2/(2C) = C V^2/2 = Q V/2, energy density u = eps0 E^2 / 2, general for any field"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A tank for charge",
+      "data": {
+        "emoji": "📸"
+      },
+      "lines": [
+        {
+          "say": "Camera का flash कुछ seconds charge होता है, फिर एक झटके में अपनी सारी energy छोड़ देता है। वो device जो ये charge जमा करता है, उसे capacitor कहते हैं।",
+          "show": "Store charge, *release fast*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: capacitors, capacitance, dielectrics, combinations, और जमा energy।",
+          "show": "All about *capacitors*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "What is a capacitor?",
+      "data": {
+        "formula": "C = Q / V",
+        "size": 110,
+        "terms": [
+          [
+            "Unit",
+            "farad = coulomb per volt"
+          ],
+          [
+            "Common units",
+            "μF, nF, pF"
+          ],
+          [
+            "Depends on",
+            "geometry and the insulator"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Capacitor दो conductors हैं जिनके बीच एक insulator होता है। एक पर plus Q charge आता है, दूसरे पर minus Q, और दोनों के बीच potential difference V होता है।",
+          "show": "Two conductors, *one insulator*"
+        },
+        {
+          "say": "Charge, voltage के proportional होता है: Q बराबर C V। Constant C को capacitance कहते हैं। ये सिर्फ़ conductors के shape, size, उनके बीच की दूरी और बीच के insulator पर depend करता है।",
+          "show": "Q = C V",
+          "tone": "key"
+        },
+        {
+          "say": "इसकी unit है farad, यानी एक coulomb per volt। Farad बहुत बड़ी unit है, इसलिए हम ज़्यादातर microfarad, nanofarad और picofarad इस्तेमाल करते हैं।",
+          "show": "Unit: *farad* (C/V)"
+        }
+      ]
+    },
+    {
+      "type": "capacitor",
+      "title": "The parallel plate capacitor",
+      "data": {
+        "plateLine": 0,
+        "dielLine": 1,
+        "labels": {
+          "plate": "Uniform field E = σ/ε₀;  C = ε₀A/d",
+          "diel": "Dielectric in: field drops, C = K C₀"
+        }
+      },
+      "lines": [
+        {
+          "say": "दो बड़ी flat plates लो, area A, आपस में d दूरी पर। इनके बीच field uniform है: sigma बटा epsilon nought। Capacitance है epsilon nought A बटा d।",
+          "show": "C = ε₀ A / d",
+          "tone": "key"
+        },
+        {
+          "say": "अब बीच में एक dielectric डालो। वो polarised होकर field कम कर देता है, इसलिए same charge पर voltage घट जाता है। Capacitance K गुना बढ़ जाती है, जहाँ K dielectric constant है, जो हमेशा एक से ज़्यादा होता है।",
+          "show": "With dielectric: *C = K C₀*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "How big is a farad?",
+      "data": {
+        "bullets": [
+          "1 F with 1 cm gap: plate area ≈ 10⁹ m²",
+          "Strong field: insulator breaks down, charge leaks",
+          "Air breaks down at about 3 × 10⁶ V/m"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक farad के capacitor के लिए, अगर plates एक centimetre दूर हों, तो हर plate का area लगभग एक अरब square metre चाहिए! इसीलिए farad इतनी बड़ी unit है।",
+          "show": "1 F: plates of *10⁹ m²*!",
+          "tone": "emph"
+        },
+        {
+          "say": "Charge की भी एक limit है: अगर plates के बीच field बहुत strong हो जाए, तो insulator break down हो जाता है और charge leak हो जाता है। हवा के लिए ये लगभग तीस लाख volt per metre पर होता है।",
+          "show": "Too strong a field → *breakdown*"
+        }
+      ]
+    },
+    {
+      "type": "capcombo",
+      "title": "Combining capacitors",
+      "data": {
+        "seriesLine": 0,
+        "parallelLine": 1,
+        "labels": {
+          "series": "Series: same charge",
+          "parallel": "Parallel: same voltage",
+          "seriesF": "1/C = 1/C₁ + 1/C₂",
+          "parallelF": "C = C₁ + C₂"
+        }
+      },
+      "lines": [
+        {
+          "say": "Series में हर capacitor पर same charge होता है, और एक बटा C बराबर एक बटा C one plus एक बटा C two। Total, किसी भी एक capacitor से छोटा होता है।",
+          "show": "Series: *1/C = 1/C₁ + 1/C₂*",
+          "tone": "key"
+        },
+        {
+          "say": "Parallel में हर capacitor पर same voltage होता है, और capacitances सीधे जुड़ जाती हैं: C बराबर C one plus C two।",
+          "show": "Parallel: *C = C₁ + C₂*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Energy stored",
+      "data": {
+        "formula": "U = Q²/2C = ½ C V² = ½ Q V",
+        "size": 80,
+        "terms": [
+          [
+            "Energy density",
+            "u = ½ ε₀ E²"
+          ],
+          [
+            "Where it is stored",
+            "in the electric field"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Capacitor को charge करने में work लगता है, और वो work energy के रूप में जमा होता है: Q square बटा two C, जो half C V square या half Q V भी है। Capacitor discharge होता है, तो ये energy वापस निकलती है।",
+          "show": "U = ½ C V²",
+          "tone": "key"
+        },
+        {
+          "say": "ये energy plates के बीच के electric field में रहती है। प्रति unit volume energy है half epsilon nought E square, और ये किसी भी electric field के लिए सच है।",
+          "show": "Energy density: *½ ε₀ E²*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Q = C V;  unit: farad",
+          "Parallel plates: C = ε₀A/d;  dielectric: C = K C₀",
+          "Series: 1/C = 1/C₁ + 1/C₂;  parallel: C = C₁ + C₂",
+          "Energy U = ½ C V²;  density ½ ε₀ E²"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Capacitor charge जमा करता है: Q बराबर C V। Parallel plates: C बराबर epsilon nought A बटा d, और dielectric इसे K गुना कर देता है। Series: reciprocals जोड़ो। Parallel: सीधे जोड़ो। और जमा energy है half C V square।",
+          "show": "Capacitors in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: electric current, और electrons तार में इतनी धीरे क्यों drift करते हैं।",
+          "show": "Next: *electric current*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-02-03-EN"
+}

@@ -1,0 +1,214 @@
+{
+ "id": "P12-02-03-EN",
+ "format": "long",
+ "title": "Capacitors: Parallel Plate, Dielectric & Combinations",
+ "sources": [
+  "NCERT Physics Part I, Electrostatic Potential and Capacitance (leph102, Reprint 2026-27): 2.11 capacitor = two conductors separated by an insulator, charges Q and -Q, Q = C V, C depends only on geometry and the insulator, unit farad = coulomb per volt; microfarad, nanofarad, picofarad; dielectric strength of air about 3e6 V/m, charge leaks if the field exceeds it; 2.12 parallel plate: field sigma/eps0 between plates, C = eps0 A / d; 1 F at 1 cm separation needs about 1e9 m^2 of plate area; 2.13 dielectric: C = K C0, K > 1, permittivity eps = eps0 K; 2.14 series 1/C = 1/C1 + 1/C2 + ..., same charge; parallel C = C1 + C2 + ..., same voltage; 2.15 energy W = Q^2/(2C) = C V^2/2 = Q V/2, energy density u = eps0 E^2 / 2, general for any field"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "A tank for charge",
+   "data": {
+    "emoji": "📸"
+   },
+   "lines": [
+    {
+     "say": "A camera flash charges up for a few seconds, then dumps its energy in a blinding instant. The device that stores that charge is a capacitor.",
+     "show": "Store charge, *release fast*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: capacitors, capacitance, dielectrics, combinations, and stored energy.",
+     "show": "All about *capacitors*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "What is a capacitor?",
+   "data": {
+    "formula": "C = Q / V",
+    "size": 110,
+    "terms": [
+     [
+      "Unit",
+      "farad = coulomb per volt"
+     ],
+     [
+      "Common units",
+      "μF, nF, pF"
+     ],
+     [
+      "Depends on",
+      "geometry and the insulator"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "A capacitor is two conductors separated by an insulator. One gets charge plus Q, the other minus Q, with a potential difference V between them.",
+     "show": "Two conductors, *one insulator*"
+    },
+    {
+     "say": "The charge is proportional to the voltage: Q equals C V. The constant C is the capacitance. It depends only on the shapes, sizes and separation of the conductors and on the insulator between them.",
+     "show": "Q = C V",
+     "tone": "key"
+    },
+    {
+     "say": "Its unit is the farad, one coulomb per volt. A farad is huge, so we mostly use microfarads, nanofarads and picofarads.",
+     "show": "Unit: *farad* (C/V)"
+    }
+   ]
+  },
+  {
+   "type": "capacitor",
+   "title": "The parallel plate capacitor",
+   "data": {
+    "plateLine": 0,
+    "dielLine": 1,
+    "labels": {
+     "plate": "Uniform field E = σ/ε₀;  C = ε₀A/d",
+     "diel": "Dielectric in: field drops, C = K C₀"
+    }
+   },
+   "lines": [
+    {
+     "say": "Take two large flat plates, area A, a distance d apart. Between them the field is uniform: sigma over epsilon nought. The capacitance is epsilon nought A over d.",
+     "show": "C = ε₀ A / d",
+     "tone": "key"
+    },
+    {
+     "say": "Now slide in a dielectric. It gets polarised and reduces the field, so the voltage drops for the same charge. The capacitance rises by a factor K, the dielectric constant, which is always more than one.",
+     "show": "With dielectric: *C = K C₀*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "How big is a farad?",
+   "data": {
+    "bullets": [
+     "1 F with 1 cm gap: plate area ≈ 10⁹ m²",
+     "Strong field: insulator breaks down, charge leaks",
+     "Air breaks down at about 3 × 10⁶ V/m"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "For a one farad capacitor with plates one centimetre apart, each plate would need an area of about a billion square metres! That's why a farad is such a big unit.",
+     "show": "1 F: plates of *10⁹ m²*!",
+     "tone": "emph"
+    },
+    {
+     "say": "There's also a limit to the charge: if the field between the plates gets too strong, the insulator breaks down and the charge leaks away. For air, that happens at about three million volts per metre.",
+     "show": "Too strong a field → *breakdown*"
+    }
+   ]
+  },
+  {
+   "type": "capcombo",
+   "title": "Combining capacitors",
+   "data": {
+    "seriesLine": 0,
+    "parallelLine": 1,
+    "labels": {
+     "series": "Series: same charge",
+     "parallel": "Parallel: same voltage",
+     "seriesF": "1/C = 1/C₁ + 1/C₂",
+     "parallelF": "C = C₁ + C₂"
+    }
+   },
+   "lines": [
+    {
+     "say": "In series, every capacitor carries the same charge, and one over C equals one over C one plus one over C two. The total is smaller than any one of them.",
+     "show": "Series: *1/C = 1/C₁ + 1/C₂*",
+     "tone": "key"
+    },
+    {
+     "say": "In parallel, every capacitor has the same voltage, and the capacitances simply add: C equals C one plus C two.",
+     "show": "Parallel: *C = C₁ + C₂*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Energy stored",
+   "data": {
+    "formula": "U = Q²/2C = ½ C V² = ½ Q V",
+    "size": 80,
+    "terms": [
+     [
+      "Energy density",
+      "u = ½ ε₀ E²"
+     ],
+     [
+      "Where it is stored",
+      "in the electric field"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Charging a capacitor takes work, and that work is stored as energy: Q squared over two C, which is also half C V squared, or half Q V. When the capacitor discharges, the energy comes back out.",
+     "show": "U = ½ C V²",
+     "tone": "key"
+    },
+    {
+     "say": "This energy sits in the electric field between the plates. The energy per unit volume is half epsilon nought E squared, and that holds for any electric field.",
+     "show": "Energy density: *½ ε₀ E²*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Q = C V;  unit: farad",
+     "Parallel plates: C = ε₀A/d;  dielectric: C = K C₀",
+     "Series: 1/C = 1/C₁ + 1/C₂;  parallel: C = C₁ + C₂",
+     "Energy U = ½ C V²;  density ½ ε₀ E²"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. A capacitor stores charge: Q equals C V. Parallel plates: C equals epsilon nought A over d, and a dielectric multiplies it by K. Series: add the reciprocals. Parallel: just add. And the stored energy is half C V squared.",
+     "show": "Capacitors in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: electric current, and why electrons drift so slowly through a wire.",
+     "show": "Next: *electric current*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

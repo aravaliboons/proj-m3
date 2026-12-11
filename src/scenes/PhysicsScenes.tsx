@@ -685,3 +685,123 @@ export const Bird: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Parallel plate capacitor: +Q and −Q plates, uniform field between; then a dielectric slab slides in.
+// data: {plateLine: 0, dielLine: 1, labels: {plate, diel}}
+export const Capacitor: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const pA = interpolate(frame - at(lineStarts, (d.plateLine as number) ?? 0), [0, 25], [0, 1], clamp);
+  const dl = (d.dielLine as number) ?? -1;
+  const slide = dl >= 0 ? interpolate(frame - at(lineStarts, dl), [0, 45], [0, 1], clamp) : 0;
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.4 : s.h * 0.46);
+  const gap = s.vertical ? 300 : 360;
+  const ph = s.vertical ? s.h * 0.48 : s.h * 0.5;
+  const xL = cx - gap / 2;
+  const xR = cx + gap / 2;
+  const rows = [-2, -1, 0, 1, 2].map((k) => cy + k * ph * 0.19);
+  const slabH = ph * 0.92;
+  const slabY = cy - slabH / 2 + (1 - slide) * (s.vertical ? 700 : 600);
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const tagY = cy + ph / 2 + 50;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <defs>
+          <clipPath id="capclip"><rect x={s.x} y={s.y + 60} width={s.w} height={tagY - s.y - 70} /></clipPath>
+        </defs>
+        {slide > 0 ? (
+          <rect x={xL + 14} y={slabY} width={gap - 28} height={slabH} rx={10} fill="rgba(180,140,255,0.28)" stroke="#b48cff" strokeWidth={4} clipPath="url(#capclip)" />
+        ) : null}
+        {rows.map((y, k) => (
+          <Arrow key={k} x1={xL + 20} y1={y} x2={xR - 20} y2={y} color={C.cyan} w={4} o={pA * (k % 2 === 0 || slide < 0.9 ? 1 - 0.5 * slide : 0.15)} />
+        ))}
+        <rect x={xL - 18} y={cy - ph / 2} width={18} height={ph} fill={POS} />
+        <rect x={xR} y={cy - ph / 2} width={18} height={ph} fill={NEG} />
+        {rows.map((y, k) => (
+          <g key={`s${k}`} opacity={pA}>
+            <text x={xL - 50} y={y + 16} textAnchor="middle" fontFamily={FONT} fontSize={50} fontWeight={900} fill={POS}>+</text>
+            <text x={xR + 50} y={y + 16} textAnchor="middle" fontFamily={FONT} fontSize={50} fontWeight={900} fill={NEG}>−</text>
+          </g>
+        ))}
+        <text x={xL - 9} y={cy - ph / 2 - 20} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill={POS}>+Q</text>
+        <text x={xR + 9} y={cy - ph / 2 - 20} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill={NEG}>−Q</text>
+        <line x1={xL} y1={cy + ph / 2 + 22} x2={xR} y2={cy + ph / 2 + 22} stroke={C.sub} strokeWidth={3} />
+        <text x={cx} y={cy + ph / 2 + 18} textAnchor="middle" fontFamily={FONT} fontSize={34} fontWeight={800} fill={C.sub}>d</text>
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={tagY} w={tagW} p={slide > 0 ? slide : pA} color={slide > 0 ? '#b48cff' : C.accent} size={36}>
+        {slide > 0 ? lb.diel ?? 'Dielectric in: field drops, C = K C₀' : lb.plate ?? 'Uniform field E = σ/ε₀;  C = ε₀A/d'}
+      </Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Capacitors in series (same charge) and in parallel (same voltage).
+// data: {seriesLine: 0, parallelLine: 1, labels: {series, parallel, seriesF, parallelF}}
+export const CapCombo: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const sA = interpolate(frame - at(lineStarts, (d.seriesLine as number) ?? 0), [0, 25], [0, 1], clamp);
+  const qA = interpolate(frame - at(lineStarts, (d.parallelLine as number) ?? 1), [0, 25], [0, 1], clamp);
+  const panelW = s.vertical ? s.w : s.w * 0.46;
+  const c1x = s.x + panelW / 2;
+  const c2x = s.vertical ? c1x : s.x + s.w - panelW / 2;
+  const c1y = s.y + (s.vertical ? s.h * 0.2 : s.h * 0.34);
+  const c2y = s.vertical ? s.y + s.h * 0.64 : c1y;
+  const cap = (x: number, y: number, vertical = true, label = '') => (
+    <g>
+      <line x1={x - 8} y1={y - 42} x2={x - 8} y2={y + 42} stroke="#ffffff" strokeWidth={7} />
+      <line x1={x + 8} y1={y - 42} x2={x + 8} y2={y + 42} stroke="#ffffff" strokeWidth={7} />
+      <text x={x} y={y - 56} textAnchor="middle" fontFamily={FONT} fontSize={34} fontWeight={800} fill={C.accent}>{label}</text>
+    </g>
+  );
+  const W = panelW * 0.8;
+  const wire = (x1: number, y1: number, x2: number, y2: number) => <line x1={x1} y1={y1} x2={x2} y2={y2} stroke={C.cyan} strokeWidth={5} />;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <g opacity={sA}>
+          {wire(c1x - W / 2, c1y, c1x - W / 6 - 8, c1y)}
+          {cap(c1x - W / 6, c1y, true, 'C₁')}
+          {wire(c1x - W / 6 + 8, c1y, c1x + W / 6 - 8, c1y)}
+          {cap(c1x + W / 6, c1y, true, 'C₂')}
+          {wire(c1x + W / 6 + 8, c1y, c1x + W / 2, c1y)}
+        </g>
+        <g opacity={qA}>
+          {wire(c2x - W / 2, c2y, c2x - W / 4, c2y)}
+          {wire(c2x + W / 4, c2y, c2x + W / 2, c2y)}
+          {wire(c2x - W / 4, c2y - 80, c2x - W / 4, c2y + 80)}
+          {wire(c2x + W / 4, c2y - 80, c2x + W / 4, c2y + 80)}
+          {wire(c2x - W / 4, c2y - 80, c2x - 8, c2y - 80)}
+          {wire(c2x + 8, c2y - 80, c2x + W / 4, c2y - 80)}
+          {wire(c2x - W / 4, c2y + 80, c2x - 8, c2y + 80)}
+          {wire(c2x + 8, c2y + 80, c2x + W / 4, c2y + 80)}
+          {cap(c2x, c2y - 80, true, 'C₁')}
+          {cap(c2x, c2y + 80, true, '')}
+          <text x={c2x} y={c2y + 160} textAnchor="middle" fontFamily={FONT} fontSize={34} fontWeight={800} fill={C.accent}>C₂</text>
+        </g>
+      </svg>
+      <Tag x={c1x - panelW * 0.45} y={c1y + (s.vertical ? 110 : 190)} w={panelW * 0.9} p={sA} color={C.cyan} size={34}>
+        {lb.series ?? 'Series: same charge'}
+      </Tag>
+      <Tag x={c1x - panelW * 0.45} y={c1y + (s.vertical ? 200 : 280)} w={panelW * 0.9} p={sA} color={C.accent} size={38}>
+        {lb.seriesF ?? '1/C = 1/C₁ + 1/C₂'}
+      </Tag>
+      <Tag x={c2x - panelW * 0.45} y={c2y + (s.vertical ? 200 : 190)} w={panelW * 0.9} p={qA} color={C.cyan} size={34}>
+        {lb.parallel ?? 'Parallel: same voltage'}
+      </Tag>
+      <Tag x={c2x - panelW * 0.45} y={c2y + (s.vertical ? 290 : 280)} w={panelW * 0.9} p={qA} color={C.accent} size={38}>
+        {lb.parallelF ?? 'C = C₁ + C₂'}
+      </Tag>
+    </div>
+  );
+};
