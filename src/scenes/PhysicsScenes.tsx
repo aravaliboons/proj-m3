@@ -330,7 +330,7 @@ export const FieldLines: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const frame = useCurrentFrame();
   const s = useStage();
   const d = scene.data ?? {};
-  const configs = (d.configs as {charges: Q[]; label?: string}[]) ?? [{charges: [[0, 0, 1]]}];
+  const configs = (d.configs as {charges: Q[]; label?: string; surface?: [number, number, number]; n?: number}[]) ?? [{charges: [[0, 0, 1]]}];
   const lineFor = (d.lineFor as number[]) ?? configs.map((_, i) => i);
   let li = 0;
   for (let i = 0; i < lineStarts.length; i++) if (frame >= lineStarts[i]) li = i;
@@ -338,7 +338,7 @@ export const FieldLines: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const startF = lineStarts[lineFor.indexOf(ci)] ?? 0;
   const grow = interpolate(frame - startF, [0, 40], [0, 1], clamp);
   const cfg = configs[ci];
-  const lines = React.useMemo(() => configs.map((c) => traceLines(c.charges)), [JSON.stringify(configs)]);
+  const lines = React.useMemo(() => configs.map((c) => traceLines(c.charges, c.n ?? 10)), [JSON.stringify(configs)]);
   const boxW = s.vertical ? s.w : s.w * 0.9;
   const boxH = s.vertical ? s.h * 0.62 : s.h * 0.72;
   const ox = s.x + s.w / 2;
@@ -379,6 +379,10 @@ export const FieldLines: React.FC<SceneProps> = ({scene, lineStarts}) => {
             );
           })}
         </g>
+        {cfg.surface ? (
+          <circle cx={P(cfg.surface[0], cfg.surface[1])[0]} cy={P(cfg.surface[0], cfg.surface[1])[1]} r={cfg.surface[2] * sc}
+            fill="rgba(255,209,102,0.07)" stroke={C.accent} strokeWidth={4} strokeDasharray="14 10" opacity={grow} />
+        ) : null}
         {cfg.charges.map(([x, y, q], k) => {
           const [px, py] = P(x, y);
           return <Charge key={k} x={px} y={py} r={34} sign={q > 0 ? 1 : -1} />;
@@ -436,6 +440,95 @@ export const DipoleTorque: React.FC<SceneProps> = ({scene, lineStarts}) => {
       <Tag x={tagX} y={tagY(0)} w={tagW} p={fieldA} color={C.sub} size={34}>{lb.field ?? 'Dipole in a uniform field E'}</Tag>
       <Tag x={tagX} y={tagY(1)} w={tagW} p={forceA} color={C.accent} size={34}>{lb.force ?? 'Forces qE and −qE: net force zero'}</Tag>
       <Tag x={tagX} y={tagY(2)} w={tagW} p={Math.min(1, turn * 3)} color={POS} size={34}>{lb.torque ?? 'Torque τ = p × E turns p along E'}</Tag>
+    </div>
+  );
+};
+
+
+// ---------------------------------------------------------------------------
+// Flux through a flat area in a uniform field: the area turns, and fewer lines cross it. φ = E S cos θ.
+// data: {defLine: 0, turnLine: 1, labels: {def, turn}}
+export const Flux: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const defA = interpolate(frame - at(lineStarts, (d.defLine as number) ?? 0), [0, 20], [0, 1], clamp);
+  const t0 = at(lineStarts, (d.turnLine as number) ?? 1);
+  const th = interpolate(frame - t0, [0, 60, 120, 180], [0, 60, 60, 90], clamp);
+  const rad = (th * Math.PI) / 180;
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.38 : s.h * 0.4);
+  const half = s.vertical ? 210 : 190;
+  const gap = s.vertical ? 42 : 38;
+  const rows: number[] = [];
+  for (let k = -7; k <= 7; k++) rows.push(cy + k * gap);
+  // Area seen edge-on: a segment through the centre; its normal makes angle θ with E (horizontal).
+  const ex = Math.sin(rad) * half;
+  const ey = Math.cos(rad) * half;
+  const crossing = (y: number) => Math.abs(y - cy) <= Math.abs(ey) + 0.5 && Math.abs(ey) > 2;
+  const n = rows.filter(crossing).length;
+  const left = s.x + (s.vertical ? 0 : s.w * 0.08);
+  const right = s.x + (s.vertical ? s.w : s.w * 0.92);
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const tagX = s.x + (s.w - tagW) / 2;
+  const tagY0 = cy + 7 * gap + 40;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {rows.map((y, k) => (
+          <Arrow key={k} x1={left} y1={y} x2={right} y2={y} color={crossing(y) ? C.cyan : C.sub} w={crossing(y) ? 4 : 2} o={crossing(y) ? 0.95 : 0.35} />
+        ))}
+        <line x1={cx - ex} y1={cy - ey} x2={cx + ex} y2={cy + ey} stroke={C.accent} strokeWidth={12} strokeLinecap="round" />
+        <Arrow x1={cx} y1={cy} x2={cx + Math.cos(rad) * 130} y2={cy - Math.sin(rad) * 130} color={POS} w={6} label="n" />
+        <text x={right} y={rows[0] - 20} textAnchor="end" fontFamily={FONT} fontSize={40} fontWeight={800} fill={C.sub}>E</text>
+      </svg>
+      <Tag x={tagX} y={tagY0} w={tagW} p={defA} color={C.accent} size={38}>{lb.def ?? 'Flux φ = E S cos θ'}</Tag>
+      <Tag x={tagX} y={tagY0 + 90} w={tagW} p={interpolate(frame - t0, [0, 15], [0, 1], clamp)} color={POS} size={38}>
+        {`θ = ${Math.round(th)}°   ·   lines crossing: ${n}`}
+      </Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Uniformly charged thin shell: field outside as if all charge at the centre, zero inside.
+// data: {outLine: 0, inLine: 1, labels: {out, in}}
+export const Shell: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const outA = interpolate(frame - at(lineStarts, (d.outLine as number) ?? 0), [0, 25], [0, 1], clamp);
+  const inA = interpolate(frame - at(lineStarts, (d.inLine as number) ?? 1), [0, 25], [0, 1], clamp);
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.4 : s.h * 0.42);
+  const R = s.vertical ? 200 : 170;
+  const N = 14;
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const tagX = s.x + (s.w - tagW) / 2;
+  const tagY0 = cy + R + (s.vertical ? 170 : 120);
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {Array.from({length: N}).map((_, k) => {
+          const a = (k / N) * Math.PI * 2;
+          const r1 = R + 30;
+          const r2 = R + 30 + 110 * outA;
+          return <Arrow key={k} x1={cx + Math.cos(a) * r1} y1={cy + Math.sin(a) * r1} x2={cx + Math.cos(a) * r2} y2={cy + Math.sin(a) * r2} color={C.cyan} w={4} o={outA} />;
+        })}
+        <circle cx={cx} cy={cy} r={R} fill="none" stroke={POS} strokeWidth={6} />
+        {Array.from({length: N}).map((_, k) => {
+          const a = (k / N) * Math.PI * 2 + Math.PI / N;
+          return <text key={k} x={cx + Math.cos(a) * R} y={cy + Math.sin(a) * R + 14} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={900} fill={POS}>+</text>;
+        })}
+        <circle cx={cx} cy={cy} r={R * 0.55} fill="rgba(255,209,102,0.08)" stroke={C.accent} strokeWidth={4} strokeDasharray="14 10" opacity={inA} />
+        <text x={cx} y={cy + 20} textAnchor="middle" fontFamily={FONT} fontSize={62} fontWeight={900} fill={C.accent} opacity={inA}>E = 0</text>
+      </svg>
+      <Tag x={tagX} y={tagY0} w={tagW} p={outA} color={C.cyan} size={36}>{lb.out ?? 'Outside: as if all charge were at the centre'}</Tag>
+      <Tag x={tagX} y={tagY0 + 90} w={tagW} p={inA} color={C.accent} size={36}>{lb.in ?? 'Inside: no charge enclosed, so E = 0'}</Tag>
     </div>
   );
 };

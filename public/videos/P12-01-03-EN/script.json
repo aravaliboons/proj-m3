@@ -1,0 +1,301 @@
+{
+ "id": "P12-01-03-EN",
+ "format": "long",
+ "title": "Electric Flux & Gauss's Law Explained",
+ "sources": [
+  "NCERT Physics Part I, Electric Charges and Fields (leph101, Reprint 2026-27): 1.9 electric flux: water through a ring depends on how it is held; area is a vector along the outward normal for a closed surface; flux = E . dS = E dS cos(theta), proportional to the number of lines crossing, unit N C^-1 m^2; total flux = sum of E . dS; 1.13 Gauss's law: flux through a sphere around q equals q/eps0; flux through any closed surface = q enclosed / eps0; zero if no charge enclosed (uniform field through a closed cylinder: -ES + ES + 0 = 0); true for any shape; q is only the charge inside, but E is due to all charges; Gaussian surface must not pass through a discrete charge; useful for symmetric cases; 1.14 applications: infinite line charge E = lambda/(2 pi eps0 r), radial; infinite plane sheet E = sigma/(2 eps0), independent of distance; thin spherical shell: outside E = q/(4 pi eps0 r^2) as if all charge at centre; inside E = 0"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Counting field lines",
+   "data": {
+    "emoji": "🫧"
+   },
+   "lines": [
+    {
+     "say": "How much electric field passes through a surface? And if you wrap a charge in a closed surface, what comes out? The answer gives one of the most powerful laws of electricity: Gauss's law.",
+     "show": "What comes *out* of a closed surface?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: electric flux, Gauss's law, and three neat results it gives us.",
+     "show": "Flux and *Gauss's law*"
+    }
+   ]
+  },
+  {
+   "type": "flux",
+   "title": "Electric flux",
+   "data": {
+    "defLine": 0,
+    "turnLine": 1,
+    "labels": {
+     "def": "Flux φ = E S cos θ  (unit: N m²/C)"
+    }
+   },
+   "lines": [
+    {
+     "say": "Think of water flowing through a ring: how much flows depends on how you hold the ring. Electric flux works the same way. It measures the field lines passing through an area: phi equals E S cos theta, where theta is the angle between the field and the normal to the area.",
+     "show": "φ = E S cos θ",
+     "tone": "key"
+    },
+    {
+     "say": "Face the area straight into the field, and the most lines cross it. Tilt it, and fewer cross. Turn it edge-on, at ninety degrees, and none cross at all: the flux is zero.",
+     "show": "Edge-on: *zero flux*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Area as a vector",
+   "data": {
+    "bullets": [
+     "Area vector: along the normal to the surface",
+     "Closed surface: outward normal",
+     "Curved surface: add up the flux of tiny flat pieces",
+     "Unit of flux: N m²/C"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "So an area is treated as a vector, pointing along its normal. For a closed surface, we always take the outward normal. And over a curved surface, we split it into tiny flat pieces and add up the flux through each.",
+     "show": "Closed surface: *outward* normal"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Gauss's law",
+   "data": {
+    "formula": "φ = q_enclosed / ε₀",
+    "size": 96,
+    "terms": [
+     [
+      "Any closed surface",
+      "any shape or size"
+     ],
+     [
+      "q",
+      "total charge inside only"
+     ],
+     [
+      "No charge inside",
+      "net flux = 0"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Put a charge q at the centre of a sphere. The field is the same everywhere on it and points straight out, so the total flux is E times four pi r squared, which comes to q over epsilon nought. The radius cancels out!",
+     "show": "Sphere: flux = q / ε₀"
+    },
+    {
+     "say": "Gauss's law says this is true for any closed surface: the total flux through it equals the charge enclosed, divided by epsilon nought.",
+     "show": "Flux = q enclosed / ε₀",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "fieldlines",
+   "title": "Inside or outside?",
+   "data": {
+    "configs": [
+     {
+      "charges": [
+       [
+        0,
+        0,
+        1
+       ]
+      ],
+      "surface": [
+       0,
+       0,
+       0.45
+      ],
+      "label": "Charge inside: all lines go out"
+     },
+     {
+      "charges": [
+       [
+        -0.6,
+        0,
+        1
+       ]
+      ],
+      "surface": [
+       0.3,
+       0,
+       0.5
+      ],
+      "n": 24,
+      "label": "Charge outside: lines in = lines out"
+     }
+    ],
+    "lineFor": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "With a charge inside the surface, every field line leaves through it: the net flux is q over epsilon nought.",
+     "show": "Charge inside: *flux = q/ε₀*"
+    },
+    {
+     "say": "With the charge outside, every line that enters also leaves. The net flux is zero.",
+     "show": "Charge outside: *flux = 0*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Points to remember",
+   "data": {
+    "bullets": [
+     "q = only the charge enclosed",
+     "Field E = due to all charges",
+     "Gaussian surface: never through a point charge",
+     "Most useful for symmetric charge distributions"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "The charge in Gauss's law is only the charge inside the surface, though the field on the surface comes from all charges, inside and outside. The surface we pick is called a Gaussian surface, and it must not pass through a point charge.",
+     "show": "Only charge *inside* counts",
+     "tone": "emph"
+    },
+    {
+     "say": "Gauss's law is most useful when there is symmetry: then the field is easy to find in a few lines.",
+     "show": "Best with *symmetry*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Three results from Gauss's law",
+   "data": {
+    "headers": [
+     "Charge distribution",
+     "Electric field"
+    ],
+    "rows": [
+     [
+      "Long straight wire (λ)",
+      "E = λ / (2πε₀ r)"
+     ],
+     [
+      "Large plane sheet (σ)",
+      "E = σ / (2ε₀), same at any distance"
+     ],
+     [
+      "Thin shell, outside",
+      "E = q / (4πε₀ r²)"
+     ],
+     [
+      "Thin shell, inside",
+      "E = 0"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "For a long straight wire with charge lambda per unit length, the field is lambda over two pi epsilon nought r, pointing radially out.",
+     "show": "Wire: E ∝ *1/r*"
+    },
+    {
+     "say": "For a large flat sheet with charge sigma per unit area, the field is sigma over two epsilon nought, and it does not depend on the distance at all!",
+     "show": "Sheet: *same at any distance*",
+     "tone": "key"
+    },
+    {
+     "say": "For a thin charged spherical shell: outside, the field is as if all the charge sat at the centre; inside, the field is zero.",
+     "show": "Shell: *zero inside*"
+    }
+   ]
+  },
+  {
+   "type": "shell",
+   "title": "The charged shell",
+   "data": {
+    "outLine": 0,
+    "inLine": 1
+   },
+   "lines": [
+    {
+     "say": "Outside the shell, the field points straight out, just like that of a point charge at the centre.",
+     "show": "Outside: like a *point charge*"
+    },
+    {
+     "say": "Inside, draw a Gaussian sphere. It encloses no charge, so the flux through it is zero, and by symmetry the field inside must be zero everywhere.",
+     "show": "Inside: *E = 0*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Flux φ = E S cos θ",
+     "Closed surface: φ = q_enclosed / ε₀",
+     "Wire: λ/(2πε₀r);  sheet: σ/(2ε₀)",
+     "Shell: like a point charge outside, zero inside"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Flux is E S cos theta, the field passing through an area. Gauss's law: the flux through any closed surface is the enclosed charge over epsilon nought. With symmetry, it gives the field of a wire, a sheet, and a shell, and the field inside a charged shell is zero.",
+     "show": "Flux, *Gauss's law*, symmetry",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next, we will see how much work it takes to move a charge in a field: electric potential.",
+     "show": "Next: *electric potential*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}
