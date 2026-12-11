@@ -1,0 +1,250 @@
+{
+ "id": "P12-07-04-EN",
+ "format": "long",
+ "title": "AC Generator and Transformer Explained",
+ "sources": [
+  "NCERT Physics Part I, Electromagnetic Induction (leph106, Reprint 2026-27): 6.8 ac generator: typical output 100 MW; credited to Nicola Tesla; flux changed by rotating a coil (armature) in a uniform field, axis perpendicular to B; slip rings and brushes; converts mechanical to electrical energy; Phi = BA cos wt, emf = NBA w sin wt, peak e0 = NBAw. NCERT Physics Part I, Alternating Current (leph107, Reprint 2026-27): 7.8 transformer: mutual induction, primary Np and secondary Ns on a soft-iron core; ideal: vs/vp = Ns/Np; 100% efficient ip vp = is vs; is/ip = Np/Ns; step-up Ns > Np raises voltage, lowers current (100 and 200 turns: 220 V at 10 A -> 440 V at 5.0 A); step-down the reverse; efficiency can exceed 95%; losses: flux leakage (wind coils one over the other), winding resistance I^2R (thick wire), eddy currents (laminated core), hysteresis (low-hysteresis material); transmission: generator voltage stepped up so current and I^2R loss are reduced, stepped down at substations and utility poles before 240 V reaches homes"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "From spinning to sockets",
+   "data": {
+    "emoji": "🏭"
+   },
+   "lines": [
+    {
+     "say": "A power station spins huge coils inside magnets, and the electricity travels hundreds of kilometres to your home. Two inventions built on induction make this possible: the generator and the transformer.",
+     "show": "Generator + *transformer*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: how an ac generator and a transformer work.",
+     "show": "AC generator and *transformer*"
+    }
+   ]
+  },
+  {
+   "type": "generator",
+   "title": "The ac generator",
+   "data": {
+    "spinLine": 0,
+    "waveLine": 1,
+    "labels": {
+     "spin": "Coil turns: flux B A cos ωt keeps changing",
+     "wave": "emf: ε = N B A ω sin ωt"
+    }
+   },
+   "lines": [
+    {
+     "say": "An ac generator turns a coil, called the armature, in a uniform magnetic field, with the axis of rotation at right angles to the field. Slip rings and brushes connect the turning coil to the outside circuit.",
+     "show": "Coil *turns* in a field"
+    },
+    {
+     "say": "As it turns at angular speed omega, the flux through it is B A cos omega t. By Faraday's law, the emf is N B A omega sine omega t: an alternating emf with peak value N B A omega.",
+     "show": "ε = N B A ω sin ωt",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Generator facts",
+   "data": {
+    "bullets": [
+     "Mechanical energy → electrical",
+     "Peak emf: N B A ω",
+     "Developed by Nicola Tesla",
+     "Modern output: about 100 MW"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "A generator converts mechanical energy into electrical energy. Nicola Tesla is credited with developing it, and a modern generator can deliver around a hundred megawatts.",
+     "show": "Mechanical → *electrical*"
+    }
+   ]
+  },
+  {
+   "type": "transformer",
+   "title": "The transformer",
+   "data": {
+    "coreLine": 0,
+    "ratioLine": 1,
+    "np": 4,
+    "ns": 8,
+    "labels": {
+     "core": "AC in the primary: changing flux in the soft-iron core",
+     "ratio": "Vs / Vp = Ns / Np"
+    }
+   },
+   "lines": [
+    {
+     "say": "A transformer has two coils, the primary and the secondary, wound on a soft-iron core. An alternating current in the primary makes a changing flux in the core, which induces an emf in the secondary: mutual induction.",
+     "show": "Works by *mutual induction*"
+    },
+    {
+     "say": "For an ideal transformer, the voltage ratio equals the turns ratio: V s over V p equals N s over N p.",
+     "show": "Vs / Vp = Ns / Np",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Step-up and step-down",
+   "data": {
+    "formula": "Vs / Vp = Ns / Np = Ip / Is",
+    "size": 88,
+    "terms": [
+     [
+      "Step-up",
+      "Ns > Np: higher V, lower I"
+     ],
+     [
+      "Step-down",
+      "Ns < Np: lower V, higher I"
+     ],
+     [
+      "Example",
+      "100 → 200 turns: 220 V → 440 V"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "If no energy is lost, power in equals power out, so the current ratio is the inverse: I s over I p equals N p over N s. More turns on the secondary steps the voltage up and the current down.",
+     "show": "Is / Ip = Np / Ns",
+     "tone": "key"
+    },
+    {
+     "say": "With one hundred turns on the primary and two hundred on the secondary, two hundred and twenty volts at ten amperes becomes four hundred and forty volts at five amperes. Fewer secondary turns give a step-down transformer.",
+     "show": "220 V, 10 A → *440 V, 5 A*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Where energy is lost",
+   "data": {
+    "headers": [
+     "Loss",
+     "Cause",
+     "Reduced by"
+    ],
+    "rows": [
+     [
+      "Flux leakage",
+      "flux misses the secondary",
+      "coils wound one over the other"
+     ],
+     [
+      "Winding resistance",
+      "I²R heating",
+      "thick wire"
+     ],
+     [
+      "Eddy currents",
+      "currents in the core",
+      "laminated core"
+     ],
+     [
+      "Hysteresis",
+      "core magnetised back and forth",
+      "low-hysteresis material"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Real transformers can be more than ninety five percent efficient, but some energy is lost. Flux leakage is reduced by winding the coils one over the other; heating in the windings by using thick wire.",
+     "show": "Over *95%* efficient"
+    },
+    {
+     "say": "Eddy currents in the core are cut by laminating it, and hysteresis loss by using a core material with low hysteresis.",
+     "show": "Laminated *core*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Sending power far away",
+   "data": {
+    "bullets": [
+     "Generator voltage stepped up",
+     "Low current → low I²R loss",
+     "Stepped down at substations",
+     "About 240 V at home"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "At the power station, the generator's voltage is stepped up, so the current, and the I squared R loss in the lines, is small. Near the consumers it is stepped down at substations and on utility poles, until two hundred and forty volts reaches our homes.",
+     "show": "Step up, send, *step down*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Generator: ε = NBAω sin ωt",
+     "Transformer: Vs/Vp = Ns/Np",
+     "Is/Ip = Np/Ns",
+     "High-voltage transmission cuts loss"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. An ac generator turns a coil in a magnetic field, giving emf N B A omega sine omega t. A transformer uses mutual induction: V s over V p equals N s over N p, and the currents go the other way. Stepping the voltage up for transmission cuts the losses.",
+     "show": "Generators and transformers in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: electromagnetic waves and the electromagnetic spectrum.",
+     "show": "Next: *electromagnetic waves*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

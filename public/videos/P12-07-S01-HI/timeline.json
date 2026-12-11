@@ -1,0 +1,78 @@
+{
+  "id": "P12-07-S01-HI",
+  "format": "short",
+  "title": "बिजली High Voltage पर क्यों भेजी जाती है?",
+  "sources": [
+    "NCERT Physics Part I, Alternating Current (leph107, Reprint 2026-27): 7.8 step-up raises voltage and lowers current (220 V at 10 A -> 440 V at 5.0 A); transmission: generator voltage stepped up so current and I^2R loss are reduced, stepped down at substations and utility poles before 240 V reaches homes. NCERT Physics Part I, Current Electricity (leph103): power loss in cables inversely proportional to V^2 for given power"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Why such high voltage?",
+      "data": {
+        "emoji": "⚡"
+      },
+      "lines": [
+        {
+          "say": "Power lines पूरे देश में ख़तरनाक रूप से high voltage ले जाती हैं। सीधे घर वाला safe voltage ही क्यों नहीं भेज देते?",
+          "show": "Why *high voltage*?",
+          "tone": "question",
+          "audio": "videos/P12-07-S01-HI/audio/s00_l00.mp3",
+          "seconds": 10.08
+        }
+      ]
+    },
+    {
+      "type": "transformer",
+      "title": "Step up, then step down",
+      "data": {
+        "coreLine": 0,
+        "ratioLine": 1,
+        "np": 4,
+        "ns": 8,
+        "labels": {
+          "core": "Same power, higher voltage: smaller current",
+          "ratio": "Smaller current: much less I²R loss"
+        }
+      },
+      "lines": [
+        {
+          "say": "Cables में heat बनकर बर्बाद होने वाली power है I square R। Same power के लिए, ज़्यादा voltage का मतलब कम current, और current आधा करने से loss एक चौथाई रह जाता है।",
+          "show": "Loss = *I² R*",
+          "tone": "key",
+          "audio": "videos/P12-07-S01-HI/audio/s01_l00.mp3",
+          "seconds": 15.432
+        },
+        {
+          "say": "इसलिए power station पर step-up transformer voltage बढ़ाता है और current घटाता है। घरों के पास step-down transformers इसे वापस लगभग दो सौ चालीस volt पर ले आते हैं।",
+          "show": "Step up, then *step down*",
+          "audio": "videos/P12-07-S01-HI/audio/s01_l01.mp3",
+          "seconds": 14.664
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Transformers",
+      "lines": [
+        {
+          "say": "Generators और transformers का पूरा lesson हमारे channel पर है।",
+          "show": "Full lesson on our *channel*",
+          "audio": "videos/P12-07-S01-HI/audio/s02_l00.mp3",
+          "seconds": 5.712
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-07-S01-HI/audio/s02_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-07-S01-EN"
+}

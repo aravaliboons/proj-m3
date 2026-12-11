@@ -1,0 +1,67 @@
+{
+ "id": "P12-07-S01-EN",
+ "format": "short",
+ "title": "Why Is Electricity Sent at High Voltage?",
+ "sources": [
+  "NCERT Physics Part I, Alternating Current (leph107, Reprint 2026-27): 7.8 step-up raises voltage and lowers current (220 V at 10 A -> 440 V at 5.0 A); transmission: generator voltage stepped up so current and I^2R loss are reduced, stepped down at substations and utility poles before 240 V reaches homes. NCERT Physics Part I, Current Electricity (leph103): power loss in cables inversely proportional to V^2 for given power"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Why such high voltage?",
+   "data": {
+    "emoji": "⚡"
+   },
+   "lines": [
+    {
+     "say": "Power lines carry dangerously high voltages across the country. Why not just send the safe household voltage all the way?",
+     "show": "Why *high voltage*?",
+     "tone": "question"
+    }
+   ]
+  },
+  {
+   "type": "transformer",
+   "title": "Step up, then step down",
+   "data": {
+    "coreLine": 0,
+    "ratioLine": 1,
+    "np": 4,
+    "ns": 8,
+    "labels": {
+     "core": "Same power, higher voltage: smaller current",
+     "ratio": "Smaller current: much less I²R loss"
+    }
+   },
+   "lines": [
+    {
+     "say": "The power lost as heat in the cables is I squared R. For the same power, a higher voltage means a smaller current, and halving the current cuts the loss to a quarter.",
+     "show": "Loss = *I² R*",
+     "tone": "key"
+    },
+    {
+     "say": "So a step-up transformer at the power station raises the voltage and lowers the current. Near homes, step-down transformers bring it back to about two hundred and forty volts.",
+     "show": "Step up, then *step down*"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Transformers",
+   "lines": [
+    {
+     "say": "The full lesson on generators and transformers is on our channel.",
+     "show": "Full lesson on our *channel*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

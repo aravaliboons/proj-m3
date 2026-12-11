@@ -1,0 +1,281 @@
+{
+  "id": "P12-07-04-HI",
+  "format": "long",
+  "title": "AC Generator और Transformer आसान भाषा में",
+  "sources": [
+    "NCERT Physics Part I, Electromagnetic Induction (leph106, Reprint 2026-27): 6.8 ac generator: typical output 100 MW; credited to Nicola Tesla; flux changed by rotating a coil (armature) in a uniform field, axis perpendicular to B; slip rings and brushes; converts mechanical to electrical energy; Phi = BA cos wt, emf = NBA w sin wt, peak e0 = NBAw. NCERT Physics Part I, Alternating Current (leph107, Reprint 2026-27): 7.8 transformer: mutual induction, primary Np and secondary Ns on a soft-iron core; ideal: vs/vp = Ns/Np; 100% efficient ip vp = is vs; is/ip = Np/Ns; step-up Ns > Np raises voltage, lowers current (100 and 200 turns: 220 V at 10 A -> 440 V at 5.0 A); step-down the reverse; efficiency can exceed 95%; losses: flux leakage (wind coils one over the other), winding resistance I^2R (thick wire), eddy currents (laminated core), hysteresis (low-hysteresis material); transmission: generator voltage stepped up so current and I^2R loss are reduced, stepped down at substations and utility poles before 240 V reaches homes"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "From spinning to sockets",
+      "data": {
+        "emoji": "🏭"
+      },
+      "lines": [
+        {
+          "say": "Power station में बड़ी-बड़ी coils magnets के अंदर घूमती हैं, और बिजली सैकड़ों kilometre चलकर आपके घर पहुँचती है। Induction पर बने दो inventions इसे मुमकिन बनाते हैं: generator और transformer।",
+          "show": "Generator + *transformer*",
+          "tone": "question",
+          "audio": "videos/P12-07-04-HI/audio/s00_l00.mp3",
+          "seconds": 15.648
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: ac generator और transformer कैसे काम करते हैं।",
+          "show": "AC generator and *transformer*",
+          "audio": "videos/P12-07-04-HI/audio/s00_l01.mp3",
+          "seconds": 10.776
+        }
+      ]
+    },
+    {
+      "type": "generator",
+      "title": "The ac generator",
+      "data": {
+        "spinLine": 0,
+        "waveLine": 1,
+        "labels": {
+          "spin": "Coil turns: flux B A cos ωt keeps changing",
+          "wave": "emf: ε = N B A ω sin ωt"
+        }
+      },
+      "lines": [
+        {
+          "say": "Ac generator एक coil, जिसे armature कहते हैं, को uniform magnetic field में घुमाता है, और घूमने का axis field से ninety degree पर होता है। Slip rings और brushes घूमती coil को बाहर के circuit से जोड़ते हैं।",
+          "show": "Coil *turns* in a field",
+          "audio": "videos/P12-07-04-HI/audio/s01_l00.mp3",
+          "seconds": 16.968
+        },
+        {
+          "say": "Angular speed omega से घूमते हुए, उससे flux है B A cos omega t। Faraday's law से emf है N B A omega sine omega t: एक alternating emf जिसकी peak value N B A omega है।",
+          "show": "ε = N B A ω sin ωt",
+          "tone": "key",
+          "audio": "videos/P12-07-04-HI/audio/s01_l01.mp3",
+          "seconds": 17.832
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Generator facts",
+      "data": {
+        "bullets": [
+          "Mechanical energy → electrical",
+          "Peak emf: N B A ω",
+          "Developed by Nicola Tesla",
+          "Modern output: about 100 MW"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Generator mechanical energy को electrical energy में बदलता है। इसे develop करने का credit Nicola Tesla को जाता है, और आज का generator लगभग सौ megawatt दे सकता है।",
+          "show": "Mechanical → *electrical*",
+          "audio": "videos/P12-07-04-HI/audio/s02_l00.mp3",
+          "seconds": 13.968
+        }
+      ]
+    },
+    {
+      "type": "transformer",
+      "title": "The transformer",
+      "data": {
+        "coreLine": 0,
+        "ratioLine": 1,
+        "np": 4,
+        "ns": 8,
+        "labels": {
+          "core": "AC in the primary: changing flux in the soft-iron core",
+          "ratio": "Vs / Vp = Ns / Np"
+        }
+      },
+      "lines": [
+        {
+          "say": "Transformer में दो coils होती हैं, primary और secondary, जो soft-iron core पर लिपटी होती हैं। Primary में alternating current, core में बदलता flux बनाता है, जो secondary में emf induce करता है: mutual induction।",
+          "show": "Works by *mutual induction*",
+          "audio": "videos/P12-07-04-HI/audio/s03_l00.mp3",
+          "seconds": 17.184
+        },
+        {
+          "say": "Ideal transformer के लिए, voltage ratio बराबर turns ratio: V s बटा V p बराबर N s बटा N p।",
+          "show": "Vs / Vp = Ns / Np",
+          "tone": "key",
+          "audio": "videos/P12-07-04-HI/audio/s03_l01.mp3",
+          "seconds": 9.864
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Step-up and step-down",
+      "data": {
+        "formula": "Vs / Vp = Ns / Np = Ip / Is",
+        "size": 88,
+        "terms": [
+          [
+            "Step-up",
+            "Ns > Np: higher V, lower I"
+          ],
+          [
+            "Step-down",
+            "Ns < Np: lower V, higher I"
+          ],
+          [
+            "Example",
+            "100 → 200 turns: 220 V → 440 V"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर कोई energy loss न हो, तो power in बराबर power out, इसलिए current ratio उल्टा है: I s बटा I p बराबर N p बटा N s। Secondary पर ज़्यादा turns, voltage को बढ़ाते और current को घटाते हैं।",
+          "show": "Is / Ip = Np / Ns",
+          "tone": "key",
+          "audio": "videos/P12-07-04-HI/audio/s04_l00.mp3",
+          "seconds": 18.384
+        },
+        {
+          "say": "Primary पर सौ turns और secondary पर दो सौ के साथ, दस ampere पर दो सौ बीस volt, पाँच ampere पर चार सौ चालीस volt बन जाता है। Secondary पर कम turns से step-down transformer बनता है।",
+          "show": "220 V, 10 A → *440 V, 5 A*",
+          "audio": "videos/P12-07-04-HI/audio/s04_l01.mp3",
+          "seconds": 15.816
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Where energy is lost",
+      "data": {
+        "headers": [
+          "Loss",
+          "Cause",
+          "Reduced by"
+        ],
+        "rows": [
+          [
+            "Flux leakage",
+            "flux misses the secondary",
+            "coils wound one over the other"
+          ],
+          [
+            "Winding resistance",
+            "I²R heating",
+            "thick wire"
+          ],
+          [
+            "Eddy currents",
+            "currents in the core",
+            "laminated core"
+          ],
+          [
+            "Hysteresis",
+            "core magnetised back and forth",
+            "low-hysteresis material"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "असली transformers पचानवे percent से ज़्यादा efficient हो सकते हैं, लेकिन कुछ energy loss होती है। Flux leakage, coils को एक के ऊपर एक लपेटकर कम किया जाता है; windings की heating, मोटा तार लगाकर।",
+          "show": "Over *95%* efficient",
+          "audio": "videos/P12-07-04-HI/audio/s05_l00.mp3",
+          "seconds": 16.296
+        },
+        {
+          "say": "Core में eddy currents, उसे laminate करके कम किए जाते हैं, और hysteresis loss, कम hysteresis वाला core material लगाकर।",
+          "show": "Laminated *core*",
+          "audio": "videos/P12-07-04-HI/audio/s05_l01.mp3",
+          "seconds": 8.904
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Sending power far away",
+      "data": {
+        "bullets": [
+          "Generator voltage stepped up",
+          "Low current → low I²R loss",
+          "Stepped down at substations",
+          "About 240 V at home"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Power station पर generator का voltage step up किया जाता है, ताकि current, और lines में I square R loss, छोटा रहे। Consumers के पास substations और utility poles पर इसे step down किया जाता है, जब तक दो सौ चालीस volt हमारे घर न पहुँचे।",
+          "show": "Step up, send, *step down*",
+          "tone": "key",
+          "audio": "videos/P12-07-04-HI/audio/s06_l00.mp3",
+          "seconds": 20.592
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Generator: ε = NBAω sin ωt",
+          "Transformer: Vs/Vp = Ns/Np",
+          "Is/Ip = Np/Ns",
+          "High-voltage transmission cuts loss"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Ac generator magnetic field में coil घुमाता है, emf देता है N B A omega sine omega t। Transformer mutual induction इस्तेमाल करता है: V s बटा V p बराबर N s बटा N p, और currents उल्टे ratio में। Transmission के लिए voltage बढ़ाने से losses घटते हैं।",
+          "show": "Generators and transformers in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-07-04-HI/audio/s07_l00.mp3",
+          "seconds": 22.56
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: electromagnetic waves और electromagnetic spectrum।",
+          "show": "Next: *electromagnetic waves*",
+          "audio": "videos/P12-07-04-HI/audio/s08_l00.mp3",
+          "seconds": 5.112
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-07-04-HI/audio/s08_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-07-04-EN"
+}

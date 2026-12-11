@@ -883,7 +883,7 @@ export const Graph: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const frame = useCurrentFrame();
   const s = useStage();
   const d = scene.data ?? {};
-  const curves = (d.curves as {points: [number, number][]; color?: string; label?: string; line?: number; labelAt?: number}[]) ?? [];
+  const curves = (d.curves as {points: [number, number][]; color?: string; label?: string; line?: number; labelAt?: number; dash?: boolean}[]) ?? [];
   const pal = [C.cyan, C.accent, POS, '#b48cff', '#7ee787'];
   const bx = s.x + (s.vertical ? 80 : s.w * 0.14);
   const bw = s.vertical ? s.w - 110 : s.w * 0.72;
@@ -912,7 +912,7 @@ export const Graph: React.FC<SceneProps> = ({scene, lineStarts}) => {
           const [lx, ly] = P(c.points[li][0], c.points[li][1]);
           return (
             <g key={k}>
-              <path d={dstr} stroke={col} strokeWidth={7} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+              <path d={dstr} stroke={col} strokeWidth={c.dash ? 5 : 7} strokeDasharray={c.dash ? "18 14" : undefined} fill="none" strokeLinecap="round" strokeLinejoin="round" />
               {c.label && g > 0.95 ? (
                 <text x={Math.min(lx + 14, bx + bw)} y={ly - 16} textAnchor={lx > bx + bw * 0.7 ? 'end' : 'start'} fontFamily={FONT} fontSize={36} fontWeight={800} fill={col}>{c.label}</text>
               ) : null}
@@ -1661,6 +1661,171 @@ export const Induction: React.FC<SceneProps> = ({scene, lineStarts}) => {
       <Tag x={tagX} y={tagY0} w={tagW} p={interpolate(frame - pT, [0, 20], [0, 1], clamp)} color={C.cyan} size={32}>{lb.push ?? 'Magnet moving in: needle deflects'}</Tag>
       {hl >= 0 ? <Tag x={tagX} y={tagY0 + 85} w={tagW} p={interpolate(frame - hT, [0, 20], [0, 1], clamp)} color={C.sub} size={32}>{lb.hold ?? 'Magnet at rest: no current'}</Tag> : null}
       {ul >= 0 ? <Tag x={tagX} y={tagY0 + (hl >= 0 ? 170 : 85)} w={tagW} p={interpolate(frame - uT, [0, 20], [0, 1], clamp)} color={POS} size={32}>{lb.pull ?? 'Pulled out: deflection the other way'}</Tag> : null}
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Phasor diagram of a series LCR circuit: VR along the current, VL up, VC down, V the resultant, phase angle φ.
+// data: {rLine: 0, lcLine: 1, zLine: 2, labels: {r, lc, z}}
+export const Phasor: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const rA = interpolate(frame - at(lineStarts, (d.rLine as number) ?? 0), [0, 25], [0, 1], clamp);
+  const lA = interpolate(frame - at(lineStarts, (d.lcLine as number) ?? 1), [0, 25], [0, 1], clamp);
+  const zA = interpolate(frame - at(lineStarts, (d.zLine as number) ?? 2), [0, 25], [0, 1], clamp);
+  const ox = s.x + (s.vertical ? 120 : s.w * 0.22);
+  const oy = s.y + (s.vertical ? s.h * 0.4 : s.h * 0.56);
+  const unit = s.vertical ? 200 : 200;
+  const VR = 2.2 * unit * (s.vertical ? 0.85 : 1);
+  const VL = 1.5 * unit;
+  const VC = 0.7 * unit;
+  const net = VL - VC;
+  const tagW = s.vertical ? s.w : s.w * 0.36;
+  const tx = s.vertical ? s.x : s.x + s.w * 0.62;
+  const ty = s.vertical ? oy + VC + 90 : s.y + 170;
+  const phi = Math.atan2(net, VR);
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <g opacity={rA}>
+          <Arrow x1={ox} y1={oy} x2={ox + VR * rA} y2={oy} color={C.cyan} w={8} label="VR" />
+          <text x={ox + VR + 20} y={oy + 60} fontFamily={FONT} fontSize={30} fontWeight={700} fill={C.sub}>I (same phase)</text>
+        </g>
+        <g opacity={lA}>
+          <Arrow x1={ox} y1={oy} x2={ox} y2={oy - VL * lA} color={C.accent} w={8} label="VL" />
+          <Arrow x1={ox} y1={oy} x2={ox} y2={oy + VC * lA} color={POS} w={8} label="VC" />
+          <line x1={ox + VR} y1={oy} x2={ox + VR} y2={oy - net} stroke={C.accent} strokeWidth={4} strokeDasharray="12 10" opacity={zA} />
+          <line x1={ox} y1={oy - net} x2={ox + VR} y2={oy - net} stroke={C.accent} strokeWidth={4} strokeDasharray="12 10" opacity={zA} />
+        </g>
+        <g opacity={zA}>
+          <Arrow x1={ox} y1={oy} x2={ox + VR * zA} y2={oy - net * zA} color="#ffffff" w={9} label="V" />
+          <path d={`M${ox + 120} ${oy} A 120 120 0 0 0 ${ox + 120 * Math.cos(phi)} ${oy - 120 * Math.sin(phi)}`} fill="none" stroke="#ffffff" strokeWidth={4} />
+          <text x={ox + 140} y={oy - 30} fontFamily={FONT} fontSize={40} fontWeight={800} fill="#ffffff">φ</text>
+        </g>
+      </svg>
+      <Tag x={tx} y={ty} w={tagW} p={rA} color={C.cyan} size={30}>{lb.r ?? 'VR in phase with I'}</Tag>
+      <Tag x={tx} y={ty + 80} w={tagW} p={lA} color={C.accent} size={30}>{lb.lc ?? 'VL leads by 90°, VC lags by 90°'}</Tag>
+      <Tag x={tx} y={ty + 160} w={tagW} p={zA} color="#ffffff" size={30}>{lb.z ?? 'V² = VR² + (VL − VC)²'}</Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// AC generator: a coil turning between magnet poles; the emf traces a sine wave.
+// data: {spinLine: 0, waveLine?: 1, labels: {spin, wave}}
+export const Generator: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const sT = at(lineStarts, (d.spinLine as number) ?? 0);
+  const wl = (d.waveLine as number) ?? (d.spinLine as number) ?? 0;
+  const wT = at(lineStarts, wl);
+  const sA = interpolate(frame - sT, [0, 20], [0, 1], clamp);
+  const wA = interpolate(frame - wT, [0, 20], [0, 1], clamp);
+  const om = 0.06;
+  const th = Math.max(0, frame - sT) * om;
+  const vert = s.vertical;
+  const gx = vert ? s.x + s.w / 2 : s.x + s.w * 0.25;
+  const gy = s.y + (vert ? 330 : s.h * 0.42);
+  const pole = vert ? 130 : 150;
+  const gap = vert ? 520 : 560;
+  const cw = (vert ? 320 : 340) * Math.abs(Math.cos(th));
+  const ch = vert ? 300 : 320;
+  // wave panel
+  const wx = vert ? s.x + 40 : s.x + s.w * 0.52;
+  const wy = vert ? gy + ch / 2 + 260 : gy;
+  const ww = vert ? s.w - 80 : s.w * 0.46;
+  const wh = vert ? 170 : 200;
+  const span = 4 * Math.PI;
+  const tNow = Math.min(th, span);
+  const pts: string[] = [];
+  for (let k = 0; k <= 120; k++) {
+    const t = (k / 120) * tNow;
+    pts.push(`${k ? 'L' : 'M'}${(wx + (t / span) * ww).toFixed(1)},${(wy - Math.sin(t) * wh).toFixed(1)}`);
+  }
+  const tagW = vert ? s.w : s.w * 0.7;
+  const face = Math.cos(th) >= 0;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <g opacity={sA}>
+          <rect x={gx - gap / 2 - pole} y={gy - 160} width={pole} height={320} rx={16} fill={POS} />
+          <rect x={gx + gap / 2} y={gy - 160} width={pole} height={320} rx={16} fill={NEG} />
+          <text x={gx - gap / 2 - pole / 2} y={gy + 18} textAnchor="middle" fontFamily={FONT} fontSize={56} fontWeight={800} fill="#ffffff">N</text>
+          <text x={gx + gap / 2 + pole / 2} y={gy + 18} textAnchor="middle" fontFamily={FONT} fontSize={56} fontWeight={800} fill="#ffffff">S</text>
+          {[-110, -40, 40, 110].map((y, k) => (
+            <line key={k} x1={gx - gap / 2 + 6} y1={gy + y} x2={gx + gap / 2 - 6} y2={gy + y} stroke={C.cyan} strokeWidth={2.5} strokeDasharray="14 10" opacity={0.6} />
+          ))}
+          <line x1={gx} y1={gy - ch / 2 - 50} x2={gx} y2={gy + ch / 2 + 50} stroke={C.sub} strokeWidth={4} strokeDasharray="8 8" />
+          <rect x={gx - cw / 2} y={gy - ch / 2} width={Math.max(cw, 6)} height={ch} fill={face ? 'rgba(217,160,102,0.18)' : 'rgba(217,160,102,0.08)'} stroke="#d9a066" strokeWidth={9} />
+        </g>
+        <g opacity={wA}>
+          <line x1={wx} y1={wy} x2={wx + ww} y2={wy} stroke={C.sub} strokeWidth={3} />
+          <line x1={wx} y1={wy - wh - 20} x2={wx} y2={wy + wh + 20} stroke={C.sub} strokeWidth={3} />
+          <text x={wx + 12} y={wy - wh - 30} fontFamily={FONT} fontSize={34} fontWeight={800} fill={C.sub}>ε</text>
+          <text x={wx + ww} y={wy + 44} textAnchor="end" fontFamily={FONT} fontSize={34} fontWeight={800} fill={C.sub}>t</text>
+          <path d={pts.join(' ')} stroke={C.accent} strokeWidth={6} fill="none" />
+        </g>
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={vert ? wy + wh + 50 : gy + 230} w={tagW} p={sA} color="#d9a066" size={32}>{lb.spin ?? 'Coil turns: flux B A cos ωt keeps changing'}</Tag>
+      <Tag x={s.x + (s.w - tagW) / 2} y={(vert ? wy + wh + 50 : gy + 230) + 85} w={tagW} p={wA} color={C.accent} size={32}>{lb.wave ?? 'emf: ε = N B A ω sin ωt'}</Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Transformer: primary and secondary coils on a soft-iron core; changing flux circulates in the core.
+// data: {coreLine: 0, ratioLine?: 1, np?: 4, ns?: 8, labels: {core, ratio}}
+export const Transformer: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const cA = interpolate(frame - at(lineStarts, (d.coreLine as number) ?? 0), [0, 25], [0, 1], clamp);
+  const rl = (d.ratioLine as number) ?? -1;
+  const rA = rl >= 0 ? interpolate(frame - at(lineStarts, rl), [0, 25], [0, 1], clamp) : 0;
+  const np = (d.np as number) ?? 4;
+  const ns = (d.ns as number) ?? 8;
+  const vert = s.vertical;
+  const cw = vert ? s.w * 0.72 : s.w * 0.42;
+  const chh = vert ? 460 : 470;
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (vert ? 400 : s.h * 0.44);
+  const t = vert ? 80 : 90;
+  const x0 = cx - cw / 2;
+  const y0 = cy - chh / 2;
+  const coil = (xc: number, n: number, col: string) => {
+    const h = chh * 0.6;
+    const step = h / n;
+    return Array.from({length: n}).map((_, k) => {
+      const y = cy - h / 2 + (k + 0.5) * step;
+      return <ellipse key={k} cx={xc} cy={y} rx={t / 2 + 26} ry={step * 0.38} fill="none" stroke={col} strokeWidth={7} />;
+    });
+  };
+  const flow = (frame * 3) % 60;
+  const tagW = vert ? s.w : s.w * 0.7;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <g opacity={cA}>
+          <path d={`M${x0} ${y0} h${cw} v${chh} h${-cw} Z M${x0 + t} ${y0 + t} v${chh - 2 * t} h${cw - 2 * t} v${-(chh - 2 * t)} Z`} fill="#5a6378" fillRule="evenodd" stroke="#8a93a8" strokeWidth={3} />
+          <rect x={x0 + t / 2} y={y0 + t / 2} width={cw - t} height={chh - t} fill="none" stroke={C.cyan} strokeWidth={4} strokeDasharray="20 40" strokeDashoffset={-flow} opacity={0.9} />
+          {coil(x0 + t / 2, np, C.accent)}
+          {coil(x0 + cw - t / 2, ns, POS)}
+          <text x={x0 - 60} y={cy + 12} textAnchor="end" fontFamily={FONT} fontSize={38} fontWeight={800} fill={C.accent}>{vert ? 'Np' : 'Primary, Np'}</text>
+          <text x={x0 + cw + 60} y={cy + 12} textAnchor="start" fontFamily={FONT} fontSize={38} fontWeight={800} fill={POS}>{vert ? 'Ns' : 'Secondary, Ns'}</text>
+          <text x={cx} y={cy + 12} textAnchor="middle" fontFamily={FONT} fontSize={32} fontWeight={700} fill={C.cyan}>Φ</text>
+        </g>
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={y0 + chh + 40} w={tagW} p={cA} color={C.cyan} size={32}>{lb.core ?? 'AC in the primary: changing flux in the soft-iron core'}</Tag>
+      {rl >= 0 ? <Tag x={s.x + (s.w - tagW) / 2} y={y0 + chh + 125} w={tagW} p={rA} color={POS} size={32}>{lb.ratio ?? 'Vs / Vp = Ns / Np'}</Tag> : null}
     </div>
   );
 };
