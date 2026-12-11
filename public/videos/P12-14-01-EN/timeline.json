@@ -1,0 +1,2856 @@
+{
+  "id": "P12-14-01-EN",
+  "format": "long",
+  "title": "Energy Bands, Semiconductors and Doping (n-type and p-type)",
+  "sources": [
+    "NCERT Physics Part II, Semiconductor Electronics (leph206, Reprint 2026-27): 14.1 vacuum tubes (valves) are bulky, high power, high voltage (~100 V), short life; semiconductor devices are small, low power, low voltage, long life, reliable; 14.2 resistivity: metals 1e-2 to 1e-8 ohm m, semiconductors 1e-5 to 1e6, insulators 1e11 to 1e19; elemental semiconductors silicon and germanium; energy bands: in a crystal each electron has a slightly different energy, forming bands; valence band, conduction band; metals: bands overlap or partly filled; insulators: large gap Eg > 3 eV, no thermal excitation; semiconductors: small gap Eg < 3 eV, some electrons cross at room temperature; summary: Eg 0.2 to 3 eV for semiconductors, about 0 for metals; carbon (diamond), silicon, germanium gaps 5.4, 1.1, 0.7 eV; 14.3 intrinsic: each silicon or germanium atom shares electrons with four neighbours (covalent bonds); heat breaks a few bonds, giving a free electron and a hole (effective charge +q); ne = nh = ni; hole moves when a neighbouring bound electron jumps in; I = Ie + Ih; recombination; at 0 K an intrinsic semiconductor behaves like an insulator; 14.4 conductivity of pure semiconductor at room temperature is very low; a few parts per million of impurity raises it manifold: doping, dopants, extrinsic semiconductor; dopant size close to that of silicon; pentavalent (arsenic, antimony, phosphorus) donors: fifth electron needs only ~0.01 eV (germanium) or 0.05 eV (silicon) to be free vs 0.72 / 1.1 eV gap; n-type: electrons majority, ne >> nh; trivalent (indium, boron, aluminium) acceptors leave a hole; p-type: holes majority, nh >> ne; crystal stays neutral; ne nh = ni^2"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "What makes a semiconductor special?",
+      "data": {
+        "emoji": "💻"
+      },
+      "lines": [
+        {
+          "say": "Modern electronic circuits are built on materials that are neither good conductors nor good insulators. Why is in-between so useful?",
+          "show": "Neither conductor *nor* insulator",
+          "tone": "question",
+          "audio": "videos/P12-14-01-EN/audio/s00_l00.mp3",
+          "seconds": 7.656
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: energy bands and semiconductors.",
+          "show": "Energy bands and *semiconductors*",
+          "audio": "videos/P12-14-01-EN/audio/s00_l01.mp3",
+          "seconds": 5.856
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Three kinds of solids",
+      "data": {
+        "headers": [
+          "Solid",
+          "Resistivity (Ω m)"
+        ],
+        "rows": [
+          [
+            "Metals",
+            "10⁻² – 10⁻⁸"
+          ],
+          [
+            "Semiconductors",
+            "10⁻⁵ – 10⁶"
+          ],
+          [
+            "Insulators",
+            "10¹¹ – 10¹⁹"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ],
+        "footer": "Examples of semiconductors: silicon, germanium"
+      },
+      "lines": [
+        {
+          "say": "Before semiconductors, electronics used vacuum tubes: bulky, power-hungry, and short-lived. Semiconductor devices are small, use little power and low voltages, and last long.",
+          "show": "Vacuum tubes → *semiconductors*",
+          "audio": "videos/P12-14-01-EN/audio/s01_l00.mp3",
+          "seconds": 12.216
+        },
+        {
+          "say": "By resistivity, solids fall into three groups. Metals have very low resistivity, insulators very high, and semiconductors, like silicon and germanium, lie in between.",
+          "show": "Resistivity: metal < semi < insulator",
+          "tone": "key",
+          "audio": "videos/P12-14-01-EN/audio/s01_l01.mp3",
+          "seconds": 12.384
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Energy bands",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                90.0
+              ],
+              [
+                290,
+                90.0
+              ],
+              [
+                290,
+                200.0
+              ],
+              [
+                60,
+                200.0
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                155.0
+              ],
+              [
+                290,
+                155.0
+              ],
+              [
+                290,
+                265.0
+              ],
+              [
+                60,
+                265.0
+              ]
+            ],
+            "fill": "#4fa8ff66",
+            "stroke": "#4fa8ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 175.0,
+            "y": 122.0,
+            "t": "conduction",
+            "color": "#ff9f43",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 175.0,
+            "y": 251.0,
+            "t": "valence",
+            "color": "#ffffff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 175.0,
+            "y": 475,
+            "t": "Metal",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 90.0,
+            "y": 175.0,
+            "r": 8,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 146.66666666666666,
+            "y": 175.0,
+            "r": 8,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 203.33333333333331,
+            "y": 175.0,
+            "r": 8,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 260.0,
+            "y": 175.0,
+            "r": 8,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                385,
+                50.0
+              ],
+              [
+                615,
+                50.0
+              ],
+              [
+                615,
+                160.0
+              ],
+              [
+                385,
+                160.0
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                385,
+                340.0
+              ],
+              [
+                615,
+                340.0
+              ],
+              [
+                615,
+                450.0
+              ],
+              [
+                385,
+                450.0
+              ]
+            ],
+            "fill": "#4fa8ff66",
+            "stroke": "#4fa8ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 82.0,
+            "t": "conduction",
+            "color": "#ff9f43",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 436.0,
+            "t": "valence",
+            "color": "#ffffff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 500.0,
+            "t": "Insulator",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 260.0,
+            "t": "Eg > 3 eV",
+            "color": "#ffffff",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                710,
+                105.0
+              ],
+              [
+                940,
+                105.0
+              ],
+              [
+                940,
+                215.0
+              ],
+              [
+                710,
+                215.0
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                710,
+                285.0
+              ],
+              [
+                940,
+                285.0
+              ],
+              [
+                940,
+                395.0
+              ],
+              [
+                710,
+                395.0
+              ]
+            ],
+            "fill": "#4fa8ff66",
+            "stroke": "#4fa8ff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 825.0,
+            "y": 137.0,
+            "t": "conduction",
+            "color": "#ff9f43",
+            "size": 22,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 825.0,
+            "y": 381.0,
+            "t": "valence",
+            "color": "#ffffff",
+            "size": 22,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 825.0,
+            "y": 475,
+            "t": "Semiconductor",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 825.0,
+            "y": 260.0,
+            "t": "Eg < 3 eV",
+            "color": "#ffffff",
+            "size": 26,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 740.0,
+            "y": 190.0,
+            "r": 8,
+            "color": "#4fd1ff",
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 910.0,
+            "y": 190.0,
+            "r": 8,
+            "color": "#4fd1ff",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Metal: no gap, many free electrons",
+            "line": 0,
+            "color": "#ff9f43"
+          },
+          {
+            "t": "Insulator: gap too large to cross",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Si 1.1 eV, Ge 0.7 eV, diamond 5.4 eV",
+            "line": 2,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "In a crystal, atoms are so close that each electron's energy is slightly different, and the levels merge into bands. The valence band holds the bonding electrons; the conduction band above it carries current. In a metal, these bands overlap, so electrons move freely.",
+          "show": "Metal: bands *overlap*",
+          "audio": "videos/P12-14-01-EN/audio/s02_l00.mp3",
+          "seconds": 15.624
+        },
+        {
+          "say": "In an insulator, a big energy gap, more than three electron volts, separates them. No electrons can jump it, so there's no conduction.",
+          "show": "Insulator: Eg *> 3 eV*",
+          "audio": "videos/P12-14-01-EN/audio/s02_l01.mp3",
+          "seconds": 8.376
+        },
+        {
+          "say": "In a semiconductor, the gap is small, under three electron volts. At room temperature, a few electrons jump across and can conduct. Diamond, silicon and germanium have gaps of five point four, one point one and point seven electron volts.",
+          "show": "Semiconductor: Eg *< 3 eV*",
+          "tone": "key",
+          "audio": "videos/P12-14-01-EN/audio/s02_l02.mp3",
+          "seconds": 17.592
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Electrons and holes",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                104
+              ],
+              [
+                378,
+                104
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                116
+              ],
+              [
+                378,
+                116
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                224,
+                142
+              ],
+              [
+                224,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                236,
+                142
+              ],
+              [
+                236,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                104
+              ],
+              [
+                558,
+                104
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                116
+              ],
+              [
+                558,
+                116
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                404,
+                142
+              ],
+              [
+                404,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                416,
+                142
+              ],
+              [
+                416,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                104
+              ],
+              [
+                738,
+                104
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                116
+              ],
+              [
+                738,
+                116
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                584,
+                142
+              ],
+              [
+                584,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                596,
+                142
+              ],
+              [
+                596,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                764,
+                142
+              ],
+              [
+                764,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                776,
+                142
+              ],
+              [
+                776,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                244
+              ],
+              [
+                378,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                256
+              ],
+              [
+                378,
+                256
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                224,
+                282
+              ],
+              [
+                224,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                236,
+                282
+              ],
+              [
+                236,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                244
+              ],
+              [
+                558,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                256
+              ],
+              [
+                558,
+                256
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                404,
+                282
+              ],
+              [
+                404,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                416,
+                282
+              ],
+              [
+                416,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                244
+              ],
+              [
+                738,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                256
+              ],
+              [
+                738,
+                256
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                584,
+                282
+              ],
+              [
+                584,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                596,
+                282
+              ],
+              [
+                596,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                764,
+                282
+              ],
+              [
+                764,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                776,
+                282
+              ],
+              [
+                776,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                384
+              ],
+              [
+                378,
+                384
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                396
+              ],
+              [
+                378,
+                396
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                384
+              ],
+              [
+                558,
+                384
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                396
+              ],
+              [
+                558,
+                396
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                384
+              ],
+              [
+                738,
+                384
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                396
+              ],
+              [
+                738,
+                396
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 320,
+            "y": 116,
+            "r": 9,
+            "color": "#05081a",
+            "line": 1
+          },
+          {
+            "k": "circle",
+            "cx": 320,
+            "cy": 116,
+            "r": 9,
+            "color": "#ffffff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 320,
+            "y": 75,
+            "t": "hole (+)",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                330,
+                120
+              ],
+              [
+                520,
+                200
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 520,
+            "y": 200,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 210,
+            "t": "free electron",
+            "color": "#4fd1ff",
+            "size": 24,
+            "anchor": "start",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Each atom bonds with four neighbours",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "ne = nh;  I = Ie + Ih",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "In pure, or intrinsic, silicon, each atom shares its four outer electrons with four neighbours, forming covalent bonds. At very low temperature, every bond is intact and it behaves like an insulator.",
+          "show": "Four *covalent bonds*",
+          "audio": "videos/P12-14-01-EN/audio/s03_l00.mp3",
+          "seconds": 12.648
+        },
+        {
+          "say": "Heat breaks a few bonds. The freed electron can move, and it leaves behind a vacancy with an effective positive charge: a hole. When a neighbouring electron jumps into it, the hole moves. In a pure semiconductor, electrons and holes are equal in number, and the current is the sum of both.",
+          "show": "Free electron + *hole*",
+          "tone": "key",
+          "audio": "videos/P12-14-01-EN/audio/s03_l01.mp3",
+          "seconds": 19.152
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "n-type: adding electrons",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                104
+              ],
+              [
+                378,
+                104
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                116
+              ],
+              [
+                378,
+                116
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                224,
+                142
+              ],
+              [
+                224,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                236,
+                142
+              ],
+              [
+                236,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                104
+              ],
+              [
+                558,
+                104
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                116
+              ],
+              [
+                558,
+                116
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                404,
+                142
+              ],
+              [
+                404,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                416,
+                142
+              ],
+              [
+                416,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                104
+              ],
+              [
+                738,
+                104
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                116
+              ],
+              [
+                738,
+                116
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                584,
+                142
+              ],
+              [
+                584,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                596,
+                142
+              ],
+              [
+                596,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                764,
+                142
+              ],
+              [
+                764,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                776,
+                142
+              ],
+              [
+                776,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                244
+              ],
+              [
+                378,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                256
+              ],
+              [
+                378,
+                256
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                224,
+                282
+              ],
+              [
+                224,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                236,
+                282
+              ],
+              [
+                236,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                244
+              ],
+              [
+                558,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                256
+              ],
+              [
+                558,
+                256
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                404,
+                282
+              ],
+              [
+                404,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                416,
+                282
+              ],
+              [
+                416,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                244
+              ],
+              [
+                738,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                256
+              ],
+              [
+                738,
+                256
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                584,
+                282
+              ],
+              [
+                584,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                596,
+                282
+              ],
+              [
+                596,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                764,
+                282
+              ],
+              [
+                764,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                776,
+                282
+              ],
+              [
+                776,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                384
+              ],
+              [
+                378,
+                384
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                396
+              ],
+              [
+                378,
+                396
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                384
+              ],
+              [
+                558,
+                384
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                396
+              ],
+              [
+                558,
+                396
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                384
+              ],
+              [
+                738,
+                384
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                396
+              ],
+              [
+                738,
+                396
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 250,
+            "r": 30,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 259,
+            "t": "P",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 455,
+            "y": 295,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 470,
+            "y": 340,
+            "t": "5th electron: free",
+            "color": "#4fd1ff",
+            "size": 24,
+            "anchor": "start",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Pentavalent donor: arsenic, antimony, phosphorus",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "ne ≫ nh",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Pure silicon conducts very poorly. Adding just a few parts per million of a suitable impurity, called doping, raises the conductivity enormously. Add a five-valent atom like phosphorus, arsenic or antimony.",
+          "show": "Doping with *phosphorus*",
+          "audio": "videos/P12-14-01-EN/audio/s04_l00.mp3",
+          "seconds": 12.768
+        },
+        {
+          "say": "Four of its electrons bond, and the fifth is so loosely held that only about point zero five electron volts frees it in silicon. These donors give extra electrons, so electrons are the majority carriers. This is an n-type semiconductor.",
+          "show": "n-type: electrons *majority*",
+          "tone": "key",
+          "audio": "videos/P12-14-01-EN/audio/s04_l01.mp3",
+          "seconds": 15.96
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "p-type: adding holes",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                104
+              ],
+              [
+                378,
+                104
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                116
+              ],
+              [
+                378,
+                116
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                224,
+                142
+              ],
+              [
+                224,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                236,
+                142
+              ],
+              [
+                236,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                104
+              ],
+              [
+                558,
+                104
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                116
+              ],
+              [
+                558,
+                116
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                404,
+                142
+              ],
+              [
+                404,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                416,
+                142
+              ],
+              [
+                416,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                104
+              ],
+              [
+                738,
+                104
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                116
+              ],
+              [
+                738,
+                116
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                584,
+                142
+              ],
+              [
+                584,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                596,
+                142
+              ],
+              [
+                596,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                764,
+                142
+              ],
+              [
+                764,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                776,
+                142
+              ],
+              [
+                776,
+                218
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                244
+              ],
+              [
+                378,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                256
+              ],
+              [
+                378,
+                256
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                224,
+                282
+              ],
+              [
+                224,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                236,
+                282
+              ],
+              [
+                236,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                244
+              ],
+              [
+                558,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                256
+              ],
+              [
+                558,
+                256
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                404,
+                282
+              ],
+              [
+                404,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                416,
+                282
+              ],
+              [
+                416,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                244
+              ],
+              [
+                738,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                256
+              ],
+              [
+                738,
+                256
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                584,
+                282
+              ],
+              [
+                584,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                596,
+                282
+              ],
+              [
+                596,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                764,
+                282
+              ],
+              [
+                764,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                776,
+                282
+              ],
+              [
+                776,
+                358
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                384
+              ],
+              [
+                378,
+                384
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                396
+              ],
+              [
+                378,
+                396
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                384
+              ],
+              [
+                558,
+                384
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442,
+                396
+              ],
+              [
+                558,
+                396
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                384
+              ],
+              [
+                738,
+                384
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                622,
+                396
+              ],
+              [
+                738,
+                396
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 110,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 119,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 250,
+            "r": 30,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 259,
+            "t": "B",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 250,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 259,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 390,
+            "r": 30,
+            "color": "#3a4a8a",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 399,
+            "t": "Si",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 256,
+            "r": 9,
+            "color": "#05081a",
+            "line": 1
+          },
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 256,
+            "r": 9,
+            "color": "#ffffff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 225,
+            "t": "hole",
+            "color": "#ffffff",
+            "size": 24,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Trivalent acceptor: boron, aluminium, indium",
+            "line": 0,
+            "color": "#b48cff"
+          },
+          {
+            "t": "nh ≫ ne, crystal stays neutral",
+            "line": 1,
+            "color": "#ffffff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now add a three-valent atom like boron, aluminium or indium. It can bond with only three neighbours,",
+          "show": "Doping with *boron*",
+          "audio": "videos/P12-14-01-EN/audio/s05_l00.mp3",
+          "seconds": 6.552
+        },
+        {
+          "say": "leaving a hole in the fourth bond. These acceptors give extra holes, so holes are the majority carriers. This is a p-type semiconductor. Either way, the crystal as a whole stays electrically neutral.",
+          "show": "p-type: holes *majority*",
+          "tone": "key",
+          "audio": "videos/P12-14-01-EN/audio/s05_l01.mp3",
+          "seconds": 13.44
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Intrinsic, n-type and p-type",
+      "data": {
+        "headers": [
+          "Type",
+          "Dopant",
+          "Majority carriers"
+        ],
+        "rows": [
+          [
+            "Intrinsic",
+            "none",
+            "ne = nh"
+          ],
+          [
+            "n-type",
+            "pentavalent (donor)",
+            "electrons"
+          ],
+          [
+            "p-type",
+            "trivalent (acceptor)",
+            "holes"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ],
+        "footer": "In all cases: ne nh = ni²"
+      },
+      "lines": [
+        {
+          "say": "Here's the summary. In all three, the product of electron and hole numbers equals n i squared.",
+          "show": "ne × nh = *ni²*",
+          "tone": "key",
+          "audio": "videos/P12-14-01-EN/audio/s06_l00.mp3",
+          "seconds": 6.432
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Bands: metal, insulator, semiconductor",
+          "Intrinsic: ne = nh",
+          "n-type: pentavalent, electrons",
+          "p-type: trivalent, holes"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Solids have energy bands. Metals have no gap, insulators a gap above three electron volts, and semiconductors a small gap. Pure semiconductors have equal electrons and holes. Doping with five-valent atoms makes n-type, with extra electrons; doping with three-valent atoms makes p-type, with extra holes.",
+          "show": "Semiconductors in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-14-01-EN/audio/s07_l00.mp3",
+          "seconds": 18.768
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: the p-n junction, the diode and the rectifier.",
+          "show": "Next: *the diode*",
+          "audio": "videos/P12-14-01-EN/audio/s08_l00.mp3",
+          "seconds": 3.744
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-14-01-EN/audio/s08_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
