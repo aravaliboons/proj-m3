@@ -1,6 +1,7 @@
 # Wait for online renders, download each video into 06_Upload\<language> as "<id> - <title>.mp4", then delete everything from GitHub.
 # Usage: powershell -File tools\fetch_online.ps1 <runId>=<videoId> [<runId>=<videoId> ...]
 $ErrorActionPreference = 'Continue'
+$env:PYTHONIOENCODING = "utf-8"
 $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')
 $gh = 'C:\Program Files\GitHub CLI\gh.exe'
 $repo = 'aravaliboons/proj-m3'
@@ -21,6 +22,6 @@ foreach ($pair in $args) {
     $arts = (& $gh api "repos/$repo/actions/runs/$runId/artifacts" | ConvertFrom-Json).artifacts
     foreach ($a in $arts) { & $gh api -X DELETE "repos/$repo/actions/artifacts/$($a.id)" }
     "OK $vid  render {0:N1} min  (deleted from GitHub)" -f $mins
-    & python -I "$PSScriptRoot\make_upload.py" $vid
+    & python -I -X utf8 "$PSScriptRoot\make_upload.py" $vid
   } else { "DOWNLOAD FAILED $vid" }
 }
