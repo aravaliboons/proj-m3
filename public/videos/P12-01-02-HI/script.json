@@ -1,0 +1,368 @@
+{
+  "id": "P12-01-02-HI",
+  "format": "long",
+  "title": "Electric Field, Field Lines और Electric Dipole: आसान भाषा में",
+  "sources": [
+    "NCERT Physics Part I, Electric Charges and Fields (leph101, Reprint 2026-27): 1.7 electric field E = Q/(4 pi eps0 r^2), F = qE, unit N/C, field = force on a unit positive test charge, source and test charge, independent of q, radially outward for +Q and inward for -Q, same magnitude on a sphere; 1.7.1 field of a system of charges by superposition; 1.7.2 field is a property of the charges, true significance in time-dependent phenomena (signals at most c); 1.8 field lines (Faraday's lines of force), density shows strength, tangent gives direction; properties: start on + end on -, continuous in charge-free region, never cross, no closed loops; 1.10 dipole: q and -q, 2a apart, direction -q to +q, p = q x 2a, total charge zero but field not zero, falls as 1/r^3; axial E = 2p/(4 pi eps0 r^3), equatorial E = -p/(4 pi eps0 r^3) for r >> a; polar molecules (water) vs non-polar (carbon dioxide, methane); 1.11 dipole in uniform field: net force zero, torque 2qaE sin(theta) = p E sin(theta), tau = p x E, aligns p with E"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Force without touching",
+      "data": {
+        "emoji": "🤔"
+      },
+      "lines": [
+        {
+          "say": "दो charges एक-दूसरे को छुए बिना धकेलते या खींचते हैं। तो उनके बीच की खाली जगह में आख़िर है क्या? इसका जवाब physics के सबसे बड़े ideas में से एक है: electric field।",
+          "show": "What fills the *empty space*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: electric field, field lines, और electric dipole।",
+          "show": "Field, field lines, *dipole*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "What is an electric field?",
+      "data": {
+        "formula": "E = F / q",
+        "size": 110,
+        "terms": [
+          [
+            "E of a point charge",
+            "Q / (4πε₀ r²)"
+          ],
+          [
+            "Force on a charge q",
+            "q E"
+          ],
+          [
+            "Unit of E",
+            "N/C"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक charge Q अपने आसपास की जगह को electric field से भर देता है। किसी भी point पर दूसरा charge q लाओ, तो वहाँ का field उसे धकेलता या खींचता है। Force है F बराबर q गुणा E।",
+          "show": "F = q E",
+          "tone": "key"
+        },
+        {
+          "say": "यानी किसी point पर field, वो force है जो वहाँ रखे एक unit positive test charge पर लगेगा। इसकी unit है newton per coulomb। एक point charge के लिए, E बराबर Q बटा चार pi epsilon nought r square।",
+          "show": "Unit: *N/C*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Key facts about the field",
+      "data": {
+        "bullets": [
+          "Field depends on source charge and position",
+          "Independent of the test charge",
+          "+Q: radially outward;  −Q: radially inward",
+          "Same strength on a sphere around a point charge",
+          "Many charges: vector sum of fields"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Field सिर्फ़ source charge और position पर depend करता है, उस test charge पर नहीं जिससे हम उसे नापते हैं।",
+          "show": "Independent of the *test charge*"
+        },
+        {
+          "say": "Positive charge के लिए field radially बाहर की ओर होता है, और negative charge के लिए radially अंदर की ओर। और charge के चारों ओर किसी sphere पर field की strength हर जगह same होती है।",
+          "show": "+ outward,  − *inward*",
+          "tone": "key"
+        },
+        {
+          "say": "कई charges हों, तो कुल field हर charge के field का vector sum होता है। फिर से superposition!",
+          "show": "Total field = *vector sum*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Why the field really matters",
+      "data": {
+        "bullets": [
+          "At rest: a convenient way to describe forces",
+          "Moving charges: effects travel at most at the speed of light",
+          "The field carries the effect through space"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "रुके हुए charges के लिए field एक आसान shortcut है। लेकिन इसका असली मतलब तब दिखता है जब charges चलते हैं: कोई signal light से तेज़ नहीं जा सकता, इसलिए एक charge दूसरे पर तुरंत असर नहीं डाल सकता। Field ही उस असर को space में आगे ले जाता है।",
+          "show": "Field *carries* the effect",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "fieldlines",
+      "title": "Electric field lines",
+      "data": {
+        "configs": [
+          {
+            "charges": [
+              [
+                0,
+                0,
+                1
+              ]
+            ],
+            "label": "Positive charge: lines point outward"
+          },
+          {
+            "charges": [
+              [
+                0,
+                0,
+                -1
+              ]
+            ],
+            "label": "Negative charge: lines point inward"
+          },
+          {
+            "charges": [
+              [
+                -0.45,
+                0,
+                1
+              ],
+              [
+                0.45,
+                0,
+                1
+              ]
+            ],
+            "label": "Two positive charges: repulsion"
+          },
+          {
+            "charges": [
+              [
+                -0.45,
+                0,
+                1
+              ],
+              [
+                0.45,
+                0,
+                -1
+              ]
+            ],
+            "label": "Plus and minus: lines run from + to −"
+          }
+        ],
+        "lineFor": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Field को picture करने के लिए Faraday ने field lines बनाईं। Positive charge के चारों ओर ये सीधी बाहर की ओर जाती हैं।",
+          "show": "+ charge: lines *outward*"
+        },
+        {
+          "say": "Negative charge के चारों ओर ये सीधी अंदर की ओर आती हैं।",
+          "show": "− charge: lines *inward*"
+        },
+        {
+          "say": "दो positive charges: lines एक-दूसरे से दूर मुड़ जाती हैं, जो repulsion दिखाता है।",
+          "show": "Two + charges: *repulsion*"
+        },
+        {
+          "say": "एक positive और एक negative charge: lines plus से minus तक जाती हैं, जो attraction दिखाता है।",
+          "show": "+ and −: lines *join*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Rules of field lines",
+      "data": {
+        "bullets": [
+          "Tangent = direction of the field",
+          "Crowded lines: strong field;  spread out: weak",
+          "Start on +, end on −",
+          "Continuous where there is no charge",
+          "Never cross;  no closed loops"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Field line पर tangent, field की direction बताता है, और जहाँ lines पास-पास हों, वहाँ field strong होता है। जहाँ दूर-दूर हों, वहाँ weak।",
+          "show": "Crowded lines = *strong field*",
+          "tone": "key"
+        },
+        {
+          "say": "Field lines positive charge से शुरू होकर negative charge पर ख़त्म होती हैं। Charge-free region में ये बिना टूटे चलती हैं। दो field lines कभी एक-दूसरे को cross नहीं करतीं, क्योंकि एक point पर field दो directions में नहीं हो सकता। और ये कभी closed loop नहीं बनातीं।",
+          "show": "Never *cross*, never *loop*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The electric dipole",
+      "data": {
+        "formula": "p = q × 2a",
+        "size": 110,
+        "terms": [
+          [
+            "Direction of p",
+            "from −q to +q"
+          ],
+          [
+            "Far field on the axis",
+            "2p / (4πε₀ r³)"
+          ],
+          [
+            "Far field on the equator",
+            "p / (4πε₀ r³), opposite to p"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Electric dipole दो बराबर और उल्टे charges की जोड़ी है, plus q और minus q, जो थोड़ी सी दूरी two a पर रखे हैं। इसका dipole moment p बराबर q गुणा two a, जिसकी direction minus q से plus q की ओर होती है।",
+          "show": "p = q × 2a",
+          "tone": "key"
+        },
+        {
+          "say": "इसका कुल charge zero है, लेकिन field zero नहीं! दोनों fields पूरी तरह cancel नहीं होते। दूर जाकर dipole का field एक बटा r cube के हिसाब से घटता है, जो एक single charge के एक बटा r square से तेज़ है।",
+          "show": "Far field ∝ *1/r³*",
+          "tone": "emph"
+        },
+        {
+          "say": "Axis पर दूर का field है two p बटा चार pi epsilon nought r cube। Equatorial line पर ये उसका आधा है, और p की उल्टी direction में होता है।",
+          "show": "Axis: 2× equatorial"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Dipoles in nature",
+      "data": {
+        "bullets": [
+          "Carbon dioxide, methane: no permanent dipole",
+          "They develop one in an electric field",
+          "Water: permanent dipole → polar molecule"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "ज़्यादातर molecules में, जैसे carbon dioxide और methane, positive और negative charge के centres एक ही जगह होते हैं, इसलिए dipole moment नहीं होता, जब तक field न लगाया जाए। लेकिन पानी के molecule में ये centres एक जगह नहीं होते: पानी का permanent dipole moment होता है। ऐसे molecules को polar कहते हैं।",
+          "show": "Water: *polar* molecule",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "dipoletorque",
+      "title": "A dipole in a uniform field",
+      "data": {
+        "fieldLine": 0,
+        "forceLine": 1,
+        "turnLine": 2,
+        "labels": {
+          "field": "Dipole in a uniform field E",
+          "force": "Forces qE and −qE: net force zero",
+          "torque": "Torque τ = p × E turns p along E"
+        }
+      },
+      "lines": [
+        {
+          "say": "अब एक dipole को uniform electric field में रखो।",
+          "show": "Dipole in a *uniform field*"
+        },
+        {
+          "say": "Plus charge पर q E force एक ओर लगता है, और minus charge पर q E दूसरी ओर। Net force zero है।",
+          "show": "Net force = *zero*"
+        },
+        {
+          "say": "लेकिन दोनों forces अलग-अलग points पर लगते हैं, इसलिए torque बनता है: tau बराबर p E sine theta, यानी p cross E। ये torque dipole को घुमाता है जब तक वो field के along न हो जाए।",
+          "show": "τ = p × E",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "E = F/q;  point charge: E = Q/(4πε₀r²)",
+          "Field lines: + to −, never cross, no loops",
+          "Dipole: p = q × 2a, far field ∝ 1/r³",
+          "Uniform field: zero net force, torque τ = p × E"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Charge electric field बनाता है, और F बराबर q E। Field lines उसकी direction और strength दिखाती हैं, plus से शुरू, minus पर ख़त्म, कभी cross नहीं करतीं। Dipole में p बराबर q गुणा two a, उसका field एक बटा r cube से घटता है, और uniform field में उस पर torque p cross E लगता है।",
+          "show": "Field, lines, *dipole*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार हम किसी surface से गुज़रने वाली field lines गिनेंगे: electric flux और Gauss's law।",
+          "show": "Next: *Gauss's law*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-01-02-EN"
+}
