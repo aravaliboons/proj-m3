@@ -1,0 +1,993 @@
+{
+  "id": "P12-09-01-HI",
+  "format": "long",
+  "title": "Reflection और Spherical Mirrors: Mirror Equation",
+  "sources": [
+    "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.2 laws of reflection (angle of reflection = angle of incidence; incident ray, reflected ray and normal in one plane), valid at every point of plane or curved surfaces; for a spherical mirror the normal is along the radius through the centre of curvature; pole, principal axis; 9.2.1 Cartesian sign convention: distances from the pole, along incident light positive, opposite negative, heights up positive; 9.2.2 paraxial rays, concave mirror converges at F, convex mirror rays appear to diverge from F; focal length f = R/2; 9.2.3 real vs virtual image; convenient rays (parallel -> through F; through C retraces; through F -> parallel; at pole obeys laws); mirror equation 1/v + 1/u = 1/f; m = h'/h = -v/u; valid for concave and convex, real or virtual; worked example: concave mirror R = 15 cm, object at 10 cm -> image 30 cm in front, m = -3 real inverted magnified; object at 5 cm -> image 15 cm behind, m = +3 virtual erect magnified; example: convex side-view mirror, image of an approaching jogger appears to speed up as he comes closer",
+    "NCERT Science Class 10, Light - Reflection and Refraction: concave mirrors are used as shaving mirrors to see a larger image of the face; convex mirrors are used as rear-view (wing) mirrors because they give an erect, diminished image and a wider field of view"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Why are car side mirrors curved?",
+      "data": {
+        "emoji": "🪞"
+      },
+      "lines": [
+        {
+          "say": "Shaving mirror आपका चेहरा बड़ा दिखाता है, लेकिन गाड़ी का side mirror सब कुछ छोटा दिखाता है और ज़्यादा सड़क दिखा देता है। दोनों curved mirrors हैं। फ़र्क क्या है?",
+          "show": "Bigger or *smaller*?",
+          "tone": "question",
+          "audio": "videos/P12-09-01-HI/audio/s00_l00.mp3",
+          "seconds": 14.664
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: reflection और spherical mirrors।",
+          "show": "Reflection and *spherical mirrors*",
+          "audio": "videos/P12-09-01-HI/audio/s00_l01.mp3",
+          "seconds": 8.88
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Laws of reflection",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                220,
+                400
+              ],
+              [
+                780,
+                400
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 7
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                400
+              ],
+              [
+                500,
+                110
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 95,
+            "t": "normal",
+            "color": "#b9c3ff",
+            "size": 28
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                300,
+                140
+              ],
+              [
+                500,
+                400
+              ],
+              [
+                700,
+                140
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 400,
+            "r": 90,
+            "a0": -90,
+            "a1": -127.6,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 400,
+            "r": 90,
+            "a0": -90,
+            "a1": -52.4,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 462,
+            "y": 285,
+            "t": "i",
+            "color": "#ff6b6b",
+            "size": 36
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 285,
+            "t": "r",
+            "color": "#7ee787",
+            "size": 36
+          }
+        ],
+        "tags": [
+          {
+            "t": "Angle of reflection = angle of incidence",
+            "line": 0
+          },
+          {
+            "t": "On a curved mirror the normal is along the radius",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहले, reflection के laws। Angle of reflection, angle of incidence के बराबर होता है, दोनों normal से नापे जाते हैं। और incident ray, reflected ray और normal, तीनों एक ही plane में होते हैं।",
+          "show": "Angle i = angle r",
+          "tone": "key",
+          "audio": "videos/P12-09-01-HI/audio/s01_l00.mp3",
+          "seconds": 18.096
+        },
+        {
+          "say": "ये laws हर surface के हर point पर लागू होते हैं, चाहे flat हो या curved। Spherical mirror में किसी भी point पर normal radius के along होता है, यानी centre of curvature से उस point तक की line।",
+          "show": "Normal = *radius*",
+          "audio": "videos/P12-09-01-HI/audio/s01_l01.mp3",
+          "seconds": 14.664
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Sign convention",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250
+          },
+          {
+            "k": "mirror",
+            "x": 780,
+            "y": 250,
+            "h": 380,
+            "sag": 22
+          },
+          {
+            "k": "dot",
+            "x": 780,
+            "y": 250,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 710,
+            "y": 232,
+            "t": "pole",
+            "color": "#ffcc33",
+            "size": 30
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                110
+              ],
+              [
+                640,
+                110
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 90,
+            "t": "+ along the incident light",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                400
+              ],
+              [
+                120,
+                400
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 455,
+            "t": "– against it",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "obj",
+            "x": 250,
+            "y0": 250,
+            "y1": 170,
+            "color": "#b48cff",
+            "label": "height up: +",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Object in front of the mirror: u is negative",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर case के लिए एक ही formula इस्तेमाल करने के लिए हम Cartesian sign convention follow करते हैं। Mirror का centre pole कहलाता है, और pole और centre of curvature से जाने वाली line principal axis है।",
+          "show": "Measure from the *pole*",
+          "audio": "videos/P12-09-01-HI/audio/s02_l00.mp3",
+          "seconds": 16.344
+        },
+        {
+          "say": "सारी distances pole से नापी जाती हैं। Incident light की direction में distances positive, और उसके उल्टी direction में negative। Axis के ऊपर heights positive, नीचे negative।",
+          "show": "Along the light: *+*",
+          "tone": "key",
+          "audio": "videos/P12-09-01-HI/audio/s02_l01.mp3",
+          "seconds": 15.816
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Focus and focal length",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250
+          },
+          {
+            "k": "mirror",
+            "x": 780,
+            "y": 250,
+            "h": 380,
+            "sag": 22
+          },
+          {
+            "k": "dot",
+            "x": 550,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F"
+          },
+          {
+            "k": "dot",
+            "x": 320,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "C"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                130
+              ],
+              [
+                780,
+                130
+              ],
+              [
+                550,
+                250
+              ],
+              [
+                423.5,
+                316.0
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                190
+              ],
+              [
+                780,
+                190
+              ],
+              [
+                550,
+                250
+              ],
+              [
+                423.5,
+                283.0
+              ]
+            ],
+            "color": "#7ee787"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                310
+              ],
+              [
+                780,
+                310
+              ],
+              [
+                550,
+                250
+              ],
+              [
+                423.5,
+                217.0
+              ]
+            ],
+            "color": "#7ee787"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                370
+              ],
+              [
+                780,
+                370
+              ],
+              [
+                550,
+                250
+              ],
+              [
+                423.5,
+                184.0
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550,
+                450
+              ],
+              [
+                780,
+                450
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 462,
+            "t": "f",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                320,
+                485
+              ],
+              [
+                780,
+                485
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 290,
+            "y": 497,
+            "t": "R",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "f = R / 2",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Principal axis के parallel rays concave mirror पर भेजो। अगर rays axis के पास रहें, तो सब reflect होकर एक point से गुज़रती हैं: principal focus, F। Convex mirror में ये mirror के पीछे एक focus से फैलती हुई दिखती हैं।",
+          "show": "Parallel rays → *F*",
+          "audio": "videos/P12-09-01-HI/audio/s03_l00.mp3",
+          "seconds": 18.0
+        },
+        {
+          "say": "Pole से F तक की distance focal length है। Small angles वाली simple geometry दिखाती है कि ये radius of curvature की आधी होती है: f बराबर R by two।",
+          "show": "f = R / 2",
+          "tone": "key",
+          "audio": "videos/P12-09-01-HI/audio/s03_l01.mp3",
+          "seconds": 14.568
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Finding an image",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "mirror",
+            "x": 780,
+            "y": 250,
+            "h": 380,
+            "sag": 22,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 310,
+            "y0": 250,
+            "y1": 155,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 610,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 440,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "C",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                310,
+                155
+              ],
+              [
+                780,
+                155
+              ],
+              [
+                513.7,
+                303.8
+              ],
+              [
+                184.1,
+                488.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                310,
+                155
+              ],
+              [
+                780,
+                250
+              ],
+              [
+                513.7,
+                303.8
+              ],
+              [
+                12.0,
+                405.2
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "obj",
+            "x": 513.6666666666667,
+            "y0": 250,
+            "y1": 303.8333333333333,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": false,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Parallel ray → through F;  ray to the pole reflects symmetrically",
+            "line": 0
+          },
+          {
+            "t": "Object beyond C: real, inverted, smaller image",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Image ढूँढने के लिए object के top से कोई दो convenient rays लो। Axis के parallel ray reflect होकर focus से जाती है। Centre of curvature से जाने वाली ray सीधी वापस आती है। Focus से जाने वाली ray reflect होकर axis के parallel जाती है।",
+          "show": "Two rays are *enough*",
+          "audio": "videos/P12-09-01-HI/audio/s04_l00.mp3",
+          "seconds": 20.664
+        },
+        {
+          "say": "जहाँ reflected rays मिलती हैं, वहीं image है। यहाँ object centre of curvature से आगे है, इसलिए image real, inverted और छोटी है, F और C के बीच। Real image वहाँ बनती है जहाँ rays सच में मिलती हैं।",
+          "show": "Real, inverted, *smaller*",
+          "audio": "videos/P12-09-01-HI/audio/s04_l01.mp3",
+          "seconds": 18.288
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The mirror equation",
+      "data": {
+        "formula": "1/v + 1/u = 1/f",
+        "size": 90,
+        "terms": [
+          [
+            "Magnification",
+            "m = h′/h = −v/u"
+          ],
+          [
+            "Negative m",
+            "real, inverted"
+          ],
+          [
+            "Positive m",
+            "virtual, erect"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Object distance u, image distance v और focal length f, mirror equation से जुड़े हैं: एक बटा v plus एक बटा u बराबर एक बटा f।",
+          "show": "1/v + 1/u = 1/f",
+          "tone": "key",
+          "audio": "videos/P12-09-01-HI/audio/s05_l00.mp3",
+          "seconds": 11.568
+        },
+        {
+          "say": "Magnification है image height बटा object height, और ये minus v बटा u के बराबर है। Sign convention के साथ ये दोनों formulas concave और convex mirrors, और real और virtual images, सब के लिए काम करते हैं।",
+          "show": "m = h′/h = −v/u",
+          "tone": "key",
+          "audio": "videos/P12-09-01-HI/audio/s05_l01.mp3",
+          "seconds": 19.296
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Object inside the focus",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "mirror",
+            "x": 600,
+            "y": 250,
+            "h": 380,
+            "sag": 22,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 460,
+            "y0": 250,
+            "y1": 180,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 360,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 120,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "C",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                460,
+                180
+              ],
+              [
+                600,
+                180
+              ],
+              [
+                12.0,
+                351.5
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                600,
+                180
+              ],
+              [
+                936.0,
+                82.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                460,
+                180
+              ],
+              [
+                600,
+                250
+              ],
+              [
+                124.0,
+                488.0
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                600,
+                250
+              ],
+              [
+                936.0,
+                82.0
+              ]
+            ],
+            "color": "#7ee787",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 936.0,
+            "y0": 250,
+            "y1": 82.0,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": true,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Object inside F: virtual, erect, magnified image",
+            "line": 0,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Object को concave mirror के focus से भी पास ले आओ। अब reflected rays फैल जाती हैं। ये कभी मिलती नहीं, लेकिन mirror के पीछे एक point से आती हुई दिखती हैं: virtual, erect और magnified image। Shaving mirror आपका चेहरा इसी तरह बड़ा दिखाता है।",
+          "show": "Virtual, erect, *magnified*",
+          "audio": "videos/P12-09-01-HI/audio/s06_l00.mp3",
+          "seconds": 21.384
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Convex mirror",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "mirror",
+            "x": 640,
+            "y": 250,
+            "h": 380,
+            "sag": -22,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 220,
+            "y0": 250,
+            "y1": 140,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 840,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                220,
+                140
+              ],
+              [
+                640,
+                140
+              ],
+              [
+                407.3,
+                12.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                140
+              ],
+              [
+                775.5,
+                214.5
+              ]
+            ],
+            "color": "#ffcc33",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                220,
+                140
+              ],
+              [
+                640,
+                250
+              ],
+              [
+                12.0,
+                414.5
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                250
+              ],
+              [
+                775.5,
+                214.5
+              ]
+            ],
+            "color": "#7ee787",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 775.483870967742,
+            "y0": 250,
+            "y1": 214.51612903225805,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": true,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Convex mirror: virtual, erect, smaller, wide view",
+            "line": 0,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Convex mirror हमेशा virtual, erect और छोटी image देता है, mirror के पीछे। इसीलिए इसे side-view mirror के रूप में इस्तेमाल करते हैं: ये wide view दिखाता है। एक मज़ेदार effect: जब पीछे वाली गाड़ी constant speed से पास आती है, तो उसकी image तेज़ होती हुई लगती है।",
+          "show": "Always virtual and *smaller*",
+          "audio": "videos/P12-09-01-HI/audio/s07_l00.mp3",
+          "seconds": 21.912
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Try it: a concave mirror",
+      "data": {
+        "headers": [
+          "Object u",
+          "Image v",
+          "m",
+          "Image"
+        ],
+        "rows": [
+          [
+            "−10 cm",
+            "−30 cm",
+            "−3",
+            "real, inverted, 3× larger"
+          ],
+          [
+            "−5 cm",
+            "+15 cm",
+            "+3",
+            "virtual, erect, 3× larger"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "Concave mirror, R = 15 cm, so f = −7.5 cm"
+      },
+      "lines": [
+        {
+          "say": "चलो एक सवाल करते हैं। एक concave mirror का radius of curvature पंद्रह centimetre है, तो f है minus सात point पाँच centimetre। Object दस centimetre पर हो, तो mirror equation से v बराबर minus तीस centimetre, और m बराबर minus तीन: real, inverted image, तीन गुना बड़ी।",
+          "show": "u = −10 cm → *v = −30 cm*",
+          "audio": "videos/P12-09-01-HI/audio/s08_l00.mp3",
+          "seconds": 22.608
+        },
+        {
+          "say": "Object को पाँच centimetre पर ले आओ, focus के अंदर। अब v बराबर plus पंद्रह centimetre, mirror के पीछे, और m बराबर plus तीन: virtual, erect image, तीन गुना बड़ी।",
+          "show": "u = −5 cm → *v = +15 cm*",
+          "audio": "videos/P12-09-01-HI/audio/s08_l01.mp3",
+          "seconds": 13.272
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Angle i = angle r",
+          "f = R / 2",
+          "1/v + 1/u = 1/f",
+          "m = −v/u"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Angle of incidence बराबर angle of reflection। Distances pole से नापो: incident light की direction में positive, उल्टी में negative। Focal length radius of curvature की आधी है। Use करो एक बटा v plus एक बटा u बराबर एक बटा f, और magnification बराबर minus v बटा u।",
+          "show": "Mirrors in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-09-01-HI/audio/s09_l00.mp3",
+          "seconds": 22.536
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: refraction और total internal reflection।",
+          "show": "Next: *refraction*",
+          "audio": "videos/P12-09-01-HI/audio/s10_l00.mp3",
+          "seconds": 4.416
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-09-01-HI/audio/s10_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-09-01-EN"
+}

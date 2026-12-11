@@ -1,0 +1,445 @@
+{
+  "id": "P12-09-04-HI",
+  "format": "long",
+  "title": "Lens Maker's Formula, Lens की Power और Lenses in Contact",
+  "sources": [
+    "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.5.2 lens maker's formula 1/f = (n21 - 1)(1/R1 - 1/R2), for designing lenses of desired focal length; true for a concave lens too (R1 negative, R2 positive, f negative); example: glass lens n = 1.47 disappears in a liquid of the same refractive index (1/f = 0, acts as a plane sheet), the liquid is not water, it could be glycerine; 9.5.3 power P = 1/f, the tangent of the angle by which a lens converges or diverges a parallel beam at unit distance; SI unit dioptre, 1 D = 1 m^-1; positive for converging, negative for diverging; +2.5 D -> convex lens f = +40 cm; -4.0 D -> concave lens f = -25 cm; example: f = 0.5 m -> +2 D; double convex lens R1 = 10 cm, R2 = -15 cm, f = 12 cm -> n = 1.5; lens of f = 20 cm in air has f = 78.2 cm in water; 9.5.4 thin lenses in contact: 1/f = 1/f1 + 1/f2 + ...; P = P1 + P2 + ... (algebraic sum); m = m1 m2 m3 ...; used in cameras, microscopes, telescopes; combination enhances sharpness"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "What does +2.5 on a prescription mean?",
+      "data": {
+        "emoji": "👓"
+      },
+      "lines": [
+        {
+          "say": "Optician prescription पर plus दो point पाँच, या minus चार लिखता है। इन numbers का मतलब क्या है, और lens उसके हिसाब से कैसे बनाया जाता है?",
+          "show": "+2.5 D: what does it *mean*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: lens maker's formula, lens की power, और lenses in contact।",
+          "show": "Lens maker's formula and *power*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Two curved faces",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250
+          },
+          {
+            "k": "lens",
+            "x": 500,
+            "y": 250,
+            "h": 380,
+            "t": 34
+          },
+          {
+            "k": "dot",
+            "x": 830,
+            "y": 250,
+            "color": "#ffcc33",
+            "label": "C₁"
+          },
+          {
+            "k": "dot",
+            "x": 170,
+            "y": 250,
+            "color": "#7ee787",
+            "label": "C₂"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                466,
+                190
+              ],
+              [
+                830,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                534,
+                190
+              ],
+              [
+                170,
+                250
+              ]
+            ],
+            "color": "#7ee787",
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 190,
+            "t": "R₁ > 0",
+            "color": "#ffcc33",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 310,
+            "y": 190,
+            "t": "R₂ < 0",
+            "color": "#7ee787",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 110,
+            "y": 70,
+            "t": "light →",
+            "color": "#b9c3ff",
+            "size": 30,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Double convex lens: R₁ positive, R₂ negative",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Lens के दो curved faces होते हैं, जिनकी radii R one और R two हैं। Thin lens की दोनों surfaces पर refraction लगाकर और sign convention use करके lens maker's formula मिलता है।",
+          "show": "Radii R₁ and *R₂*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Lens maker's formula",
+      "data": {
+        "formula": "1/f = (n₂₁ − 1)(1/R₁ − 1/R₂)",
+        "size": 76,
+        "terms": [
+          [
+            "Convex",
+            "R₁ > 0, R₂ < 0, f > 0"
+          ],
+          [
+            "Concave",
+            "R₁ < 0, R₂ > 0, f < 0"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक बटा f बराबर n minus one, गुणा एक बटा R one minus एक बटा R two, जहाँ n आस-पास के medium के respect में lens का refractive index है। Lens designers इससे मनचाही focal length पाते हैं।",
+          "show": "1/f = (n₂₁ − 1)(1/R₁ − 1/R₂)",
+          "tone": "key"
+        },
+        {
+          "say": "ये concave lens के लिए भी काम करता है। वहाँ R one negative और R two positive होता है, इसलिए f negative आता है।",
+          "show": "Concave: *f negative*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "The vanishing lens",
+      "data": {
+        "bullets": [
+          "Lens n = 1.47",
+          "Liquid n = 1.47 too",
+          "n₂₁ = 1, so 1/f = 0",
+          "Could be glycerine, not water"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक magic trick देखो। Refractive index एक point चार सात वाला glass lens एक liquid में गायब हो जाता है। क्यों? अगर liquid का refractive index भी वही है, तो n two one एक है, इसलिए एक बटा f zero है। Lens कोई light नहीं मोड़ता और glass की flat sheet जैसा बन जाता है। Liquid पानी नहीं है; ये glycerine हो सकता है।",
+          "show": "Same n → lens *disappears*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Power of a lens",
+      "data": {
+        "formula": "P = 1 / f",
+        "size": 100,
+        "terms": [
+          [
+            "Unit",
+            "dioptre, 1 D = 1 m⁻¹"
+          ],
+          [
+            "+2.5 D",
+            "convex, f = +40 cm"
+          ],
+          [
+            "−4.0 D",
+            "concave, f = −25 cm"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "छोटी focal length वाला lens light को ज़्यादा मोड़ता है। इसलिए हम उसकी power को एक बटा f define करते हैं, f metre में। Unit है dioptre: एक dioptre यानी एक per metre।",
+          "show": "P = 1/f (dioptre)",
+          "tone": "key"
+        },
+        {
+          "say": "Converging lenses की power positive होती है, diverging की negative। तो plus दो point पाँच dioptre है चालीस centimetre focal length वाला convex lens, और minus चार dioptre है पच्चीस centimetre focal length वाला concave lens।",
+          "show": "+2.5 D → *f = +40 cm*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Lenses in contact",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250
+          },
+          {
+            "k": "lens",
+            "x": 330,
+            "y": 250,
+            "h": 360,
+            "t": 22
+          },
+          {
+            "k": "lens",
+            "x": 362,
+            "y": 250,
+            "h": 360,
+            "t": 22
+          },
+          {
+            "k": "dot",
+            "x": 556,
+            "y": 250,
+            "color": "#b48cff",
+            "label": "F",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                140
+              ],
+              [
+                346,
+                140
+              ],
+              [
+                556,
+                250
+              ],
+              [
+                988.0,
+                476.3
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                190
+              ],
+              [
+                346,
+                190
+              ],
+              [
+                556,
+                250
+              ],
+              [
+                988.0,
+                373.4
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                310
+              ],
+              [
+                346,
+                310
+              ],
+              [
+                556,
+                250
+              ],
+              [
+                988.0,
+                126.6
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                360
+              ],
+              [
+                346,
+                360
+              ],
+              [
+                556,
+                250
+              ],
+              [
+                988.0,
+                23.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "1/f = 1/f₁ + 1/f₂     P = P₁ + P₂     m = m₁ m₂",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो thin lenses को एक-दूसरे से सटाकर रखो। पहले lens की बनाई image, दूसरे के लिए object का काम करती है।",
+          "show": "First image → *second object*"
+        },
+        {
+          "say": "ये जोड़ी एक lens की तरह काम करती है: एक बटा f बराबर एक बटा f one plus एक बटा f two। Power में, बस P बराबर P one plus P two, एक algebraic sum, इसलिए concave lenses घटते हैं। और total magnification गुणनफल है, m one गुणा m two।",
+          "show": "P = P₁ + P₂",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Try it",
+      "data": {
+        "headers": [
+          "Given",
+          "Result"
+        ],
+        "rows": [
+          [
+            "f = 0.5 m",
+            "P = +2 D"
+          ],
+          [
+            "R₁ = +10 cm, R₂ = −15 cm, f = 12 cm",
+            "n = 1.5"
+          ],
+          [
+            "f = 20 cm in air (glass n = 1.5)",
+            "f ≈ 78.2 cm in water"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो कुछ सवाल करते हैं। आधा metre focal length वाले lens की power है plus दो dioptre।",
+          "show": "f = 0.5 m → *P = +2 D*"
+        },
+        {
+          "say": "दस और पंद्रह centimetre radii वाले double convex lens की focal length बारह centimetre है। Lens maker's formula से glass का refractive index मिलता है: एक point पाँच।",
+          "show": "n = *1.5*"
+        },
+        {
+          "say": "और हवा में बीस centimetre focal length वाले glass lens की, पानी में focal length लगभग अठहत्तर centimetre होती है, क्योंकि पानी में n two one छोटा होता है।",
+          "show": "In water: *f ≈ 78 cm*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "1/f = (n − 1)(1/R₁ − 1/R₂)",
+          "P = 1/f, in dioptres",
+          "In contact: P = P₁ + P₂",
+          "m = m₁ × m₂"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Lens maker's formula: एक बटा f बराबर n minus one गुणा एक बटा R one minus एक बटा R two। Power है एक बटा f, metre में, dioptre में नापी जाती है, convex lenses के लिए positive। Lenses in contact के लिए powers जुड़ती हैं, और magnifications गुणा होते हैं। Cameras, microscopes और telescopes ऐसे combinations इस्तेमाल करते हैं।",
+          "show": "Power in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: prism से refraction।",
+          "show": "Next: *the prism*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-09-04-EN"
+}

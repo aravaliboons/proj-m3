@@ -1,0 +1,845 @@
+{
+  "id": "P12-09-02-HI",
+  "format": "long",
+  "title": "Refraction और Total Internal Reflection आसान भाषा में",
+  "sources": [
+    "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.3 refraction; Snell's laws (incident ray, refracted ray and normal in one plane; sin i / sin r = n21, constant for a pair of media, depends on wavelength, independent of angle); n21 > 1 bends towards the normal, medium 2 optically denser; optical density is not mass density (turpentine less dense than water but optically denser); n12 = 1/n21; rectangular slab: emergent ray parallel to incident, lateral shift; bottom of a tank appears raised, apparent depth = real depth / n near the normal; 9.4 total internal reflection: denser to rarer, bends away from normal; critical angle when angle of refraction is 90 degrees; beyond it no refraction, all light reflected, no transmission; sin ic = n21; n12 = 1/sin ic; Table 9.1: water 1.33, 48.75 deg; crown glass 1.52, 41.14; dense flint glass 1.62, 37.31; diamond 2.42, 24.41; laser in turbid water demonstration; 9.4.1 totally reflecting prisms bend light by 90 or 180 degrees or invert an image (critical angle below 45 degrees, true for crown and dense flint glass); optical fibres: core of higher refractive index than cladding, repeated total internal reflections, no appreciable loss, works even when bent, light pipe for examining oesophagus, stomach and intestines, decorative fibre lamps; silica fibres transmit more than 95% of light over 1 km"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Light that bends and gets trapped",
+      "data": {
+        "emoji": "💧"
+      },
+      "lines": [
+        {
+          "say": "Swimming pool असल से कम गहरा क्यों दिखता है? और light एक पतले glass fibre में कैसे चलती है, मोड़ों पर भी? दोनों का जवाब है refraction।",
+          "show": "Shallow pools, *glowing fibres*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: refraction और total internal reflection।",
+          "show": "Refraction and *total internal reflection*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Snell's law",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                250
+              ],
+              [
+                850,
+                250
+              ],
+              [
+                850,
+                480
+              ],
+              [
+                150,
+                480
+              ]
+            ],
+            "fill": "#4fa8ff2a",
+            "stroke": "#4fa8ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                40
+              ],
+              [
+                500,
+                470
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 230,
+            "t": "air",
+            "color": "#b9c3ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 295,
+            "t": "glass",
+            "color": "#4fd1ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                316.1,
+                95.7
+              ],
+              [
+                500,
+                250
+              ],
+              [
+                622.6,
+                456.3
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 250,
+            "r": 80,
+            "a0": -90,
+            "a1": -140,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 465,
+            "y": 155,
+            "t": "i",
+            "color": "#ff6b6b",
+            "size": 34
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 250,
+            "r": 80,
+            "a0": 90,
+            "a1": 59.28977923389782,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 530,
+            "y": 360,
+            "t": "r",
+            "color": "#7ee787",
+            "size": 34
+          }
+        ],
+        "tags": [
+          {
+            "t": "sin i / sin r = n₂₁",
+            "line": 1
+          },
+          {
+            "t": "Into a denser medium: bends towards the normal",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "जब light किसी angle पर दूसरे transparent medium में जाती है, तो boundary पर उसकी direction बदल जाती है। इसे refraction कहते हैं। Incident ray, refracted ray और normal एक ही plane में होते हैं।",
+          "show": "Light *bends* at the boundary"
+        },
+        {
+          "say": "और sine i बटा sine r एक constant है, पहले medium के respect में दूसरे medium का refractive index। ये Snell's law है। ये media के pair और wavelength पर depend करता है, लेकिन angle पर नहीं।",
+          "show": "sin i / sin r = n₂₁",
+          "tone": "key"
+        },
+        {
+          "say": "अगर n एक से ज़्यादा है, तो ray normal की तरफ़ मुड़ती है, और दूसरा medium optically denser है। ध्यान दो: optical density, mass density नहीं है। Turpentine पानी से हल्का है, लेकिन optically denser है।",
+          "show": "Denser → bends *towards* normal",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Through a glass slab",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                170
+              ],
+              [
+                850,
+                170
+              ],
+              [
+                850,
+                330
+              ],
+              [
+                150,
+                330
+              ]
+            ],
+            "fill": "#4fa8ff2a",
+            "stroke": "#4fa8ff"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 215,
+            "t": "glass slab",
+            "color": "#4fd1ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                165.8,
+                20
+              ],
+              [
+                380,
+                170
+              ],
+              [
+                484.3,
+                330
+              ],
+              [
+                698.5,
+                480
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                170
+              ],
+              [
+                722.8,
+                410.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 720,
+            "y": 470,
+            "t": "sideways shift",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Emergent ray parallel to the incident ray, shifted sideways",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Rectangular glass slab में ray दो बार refract होती है: air से glass, फिर glass से air। ये incident ray के parallel निकलती है, कोई deviation नहीं।",
+          "show": "Out *parallel*"
+        },
+        {
+          "say": "लेकिन ये side में खिसक जाती है। इसे lateral shift कहते हैं।",
+          "show": "Lateral *shift*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Why the pool looks shallow",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                170
+              ],
+              [
+                850,
+                170
+              ],
+              [
+                850,
+                450
+              ],
+              [
+                150,
+                450
+              ]
+            ],
+            "fill": "#4fa8ff33",
+            "stroke": "#4fa8ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 210,
+            "t": "water",
+            "color": "#4fd1ff",
+            "size": 30,
+            "anchor": "end",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 420,
+            "r": 11,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 610,
+            "y": 430,
+            "t": "real",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 357.96992481203006,
+            "r": 11,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 367.96992481203006,
+            "t": "seen here",
+            "color": "#b48cff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                420
+              ],
+              [
+                380,
+                170
+              ],
+              [
+                378.5,
+                167.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                380,
+                170
+              ],
+              [
+                500,
+                357.96992481203006
+              ]
+            ],
+            "color": "#b48cff",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                420
+              ],
+              [
+                620,
+                170
+              ],
+              [
+                621.5,
+                167.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                620,
+                170
+              ],
+              [
+                500,
+                357.96992481203006
+              ]
+            ],
+            "color": "#b48cff",
+            "dash": true,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Apparent depth = real depth / n",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "पानी की tank का तल ऊपर उठा हुआ दिखता है। तल से आने वाली light पानी से निकलते समय normal से दूर मुड़ती है, इसलिए वो ऊँचे point से आती हुई लगती है।",
+          "show": "Bottom looks *raised*"
+        },
+        {
+          "say": "सीधे नीचे देखने पर apparent depth, real depth बटा refractive index होती है। पानी के लिए, ये real depth का लगभग तीन-चौथाई है।",
+          "show": "Apparent depth = real depth / n",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Total internal reflection",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                100,
+                200
+              ],
+              [
+                900,
+                200
+              ],
+              [
+                900,
+                480
+              ],
+              [
+                100,
+                480
+              ]
+            ],
+            "fill": "#4fa8ff2a",
+            "stroke": "#4fa8ff"
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 180,
+            "t": "air",
+            "color": "#b9c3ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 245,
+            "t": "water",
+            "color": "#4fd1ff",
+            "size": 30,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 260,
+            "y": 440,
+            "color": "#ff6b6b",
+            "r": 9
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                260,
+                440
+              ],
+              [
+                398.6,
+                200
+              ],
+              [
+                498.3,
+                88.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                398.6,
+                200
+              ],
+              [
+                467.8,
+                320
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "w": 2.5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                260,
+                440
+              ],
+              [
+                533.7,
+                200
+              ],
+              [
+                763.700954056189,
+                198
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                260,
+                440
+              ],
+              [
+                711.4,
+                200
+              ],
+              [
+                880.0,
+                289.7
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Partly refracted, partly reflected",
+            "line": 0
+          },
+          {
+            "t": "Refracted ray at 90°: critical angle",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "i > critical angle: total internal reflection",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब light को पानी से हवा में भेजो, denser से rarer में। ये normal से दूर मुड़ती है। इसका छोटा सा हिस्सा reflect होकर पानी में वापस भी जाता है।",
+          "show": "Denser → rarer: bends *away*"
+        },
+        {
+          "say": "Angle of incidence बढ़ाओ। एक angle पर refracted ray surface के साथ-साथ चलती है, ninety degree पर। वो angle of incidence critical angle है। पानी के लिए लगभग उनचास degree।",
+          "show": "Critical angle ic",
+          "tone": "key"
+        },
+        {
+          "say": "Critical angle से आगे, कोई light बाहर नहीं निकलती। सारी वापस reflect हो जाती है। ये total internal reflection है, और ordinary reflection के उलट, इसमें transmission से कुछ भी loss नहीं होता।",
+          "show": "Beyond ic: *total* reflection",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Critical angles",
+      "data": {
+        "headers": [
+          "Medium",
+          "Refractive index",
+          "Critical angle"
+        ],
+        "rows": [
+          [
+            "Water",
+            "1.33",
+            "48.75°"
+          ],
+          [
+            "Crown glass",
+            "1.52",
+            "41.14°"
+          ],
+          [
+            "Dense flint glass",
+            "1.62",
+            "37.31°"
+          ],
+          [
+            "Diamond",
+            "2.42",
+            "24.41°"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "Critical angle with respect to air: sin ic = 1 / n"
+      },
+      "lines": [
+        {
+          "say": "Critical angle पर refracted angle ninety degree होता है, इसलिए Snell's law देता है: sine of critical angle बराबर एक बटा n। Refractive index जितना बड़ा, critical angle उतना छोटा।",
+          "show": "sin ic = 1 / n",
+          "tone": "key"
+        },
+        {
+          "say": "पानी का n एक point तीन तीन है और critical angle लगभग उनचास degree। Crown glass, लगभग इकतालीस। Dense flint glass, लगभग सैंतीस। और diamond, जिसका n दो point चार दो है, सिर्फ़ लगभग चौबीस degree!",
+          "show": "Diamond: just *24°*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Optical fibres",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                160
+              ],
+              [
+                940,
+                160
+              ],
+              [
+                940,
+                340
+              ],
+              [
+                60,
+                340
+              ]
+            ],
+            "fill": "#4fa8ff1a",
+            "stroke": "#b9c3ff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                185
+              ],
+              [
+                940,
+                185
+              ],
+              [
+                940,
+                315
+              ],
+              [
+                60,
+                315
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 145,
+            "t": "cladding (lower n)",
+            "color": "#b9c3ff",
+            "size": 28
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 385,
+            "t": "core (higher n)",
+            "color": "#4fd1ff",
+            "size": 28
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                20,
+                230
+              ],
+              [
+                100,
+                185
+              ],
+              [
+                260,
+                315
+              ],
+              [
+                420,
+                185
+              ],
+              [
+                580,
+                315
+              ],
+              [
+                740,
+                185
+              ],
+              [
+                900,
+                315
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Core n > cladding n: repeated total internal reflection",
+            "line": 0
+          },
+          {
+            "t": "Signals over long distances; light pipes to see inside the body",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Optical fibre में glass का core होता है जिसका refractive index चारों ओर की cladding से ज़्यादा होता है। सही angle पर आई light दीवार पर बार-बार critical angle से ज़्यादा पर टकराती है, और total internal reflection से आगे बढ़ती जाती है, fibre मुड़ने पर भी।",
+          "show": "Trapped by *total internal reflection*",
+          "tone": "key"
+        },
+        {
+          "say": "अच्छे silica fibres एक kilometre तक पचानवे percent से ज़्यादा light पहुँचाते हैं। Fibres audio और video signals लंबी दूरी तक ले जाते हैं, और light pipes के रूप में doctors इनसे पेट और आँतों के अंदर देखते हैं।",
+          "show": "> 95% over *1 km*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Prisms that act as mirrors",
+      "data": {
+        "bullets": [
+          "Turn light through 90°",
+          "Turn light back through 180°",
+          "Invert an image, same size",
+          "Needs critical angle < 45°"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Glass prisms भी total internal reflection इस्तेमाल करते हैं। Right-angled prism light को ninety degree या एक सौ अस्सी degree घुमा सकता है, या image का size बदले बिना उसे उल्टा कर सकता है। इसके लिए critical angle पैंतालीस degree से कम होना चाहिए, जो crown और dense flint glass में होता है।",
+          "show": "Prisms turn light *90° or 180°*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "sin i / sin r = n₂₁",
+          "Apparent depth = real / n",
+          "sin ic = 1 / n",
+          "Fibres and prisms use TIR"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Snell's law: sine i बटा sine r बराबर n। Denser medium में light normal की तरफ़ मुड़ती है। Apparent depth बराबर real depth बटा n। Denser से rarer में, critical angle से आगे, light का total internal reflection होता है, और sine of critical angle बराबर एक बटा n। Optical fibres और prisms इसका इस्तेमाल करते हैं।",
+          "show": "Refraction in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: curved surfaces पर refraction और lens formula।",
+          "show": "Next: *lenses*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-09-02-EN"
+}

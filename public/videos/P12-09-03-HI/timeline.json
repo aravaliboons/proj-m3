@@ -1,0 +1,745 @@
+{
+  "id": "P12-09-03-HI",
+  "format": "long",
+  "title": "Curved Surfaces पर Refraction और Thin Lens Formula",
+  "sources": [
+    "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.5 a small part of a spherical surface can be treated as plane; normal passes through the centre of curvature; thin lens = transparent medium bounded by two surfaces, at least one spherical; 9.5.1 refraction at a spherical surface: n2/v - n1/u = (n2 - n1)/R, holds for any curved spherical surface; example: point source in air 100 cm from a glass surface n = 1.5, R = 20 cm -> image at 100 cm in the direction of incident light; 9.5.2 image by the first surface acts as object for the second; thin lens formula 1/v - 1/u = 1/f, valid for convex and concave lenses, real and virtual images; two foci equidistant; convenient rays: parallel ray -> through second focus (convex) or appears to come from first focus (concave); ray through optical centre undeviated; ray through first focus emerges parallel; magnification m = h'/h = v/u, positive for erect virtual, negative for inverted real images"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "How does a lens make an image?",
+      "data": {
+        "emoji": "🔍"
+      },
+      "lines": [
+        {
+          "say": "Magnifying glass छोटे अक्षरों को बड़ा कर देता है, और camera lens अपने sensor पर एक sharp, उल्टी picture बनाता है। Glass का एक curved टुकड़ा ये दोनों काम कैसे करता है?",
+          "show": "One lens, *two tricks*",
+          "tone": "question",
+          "audio": "videos/P12-09-03-HI/audio/s00_l00.mp3",
+          "seconds": 14.064
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: curved surfaces पर refraction और thin lens formula।",
+          "show": "Curved surfaces and *lenses*",
+          "audio": "videos/P12-09-03-HI/audio/s00_l01.mp3",
+          "seconds": 10.392
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Refraction at a curved surface",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                491.2,
+                187.5
+              ],
+              [
+                471.9,
+                200.0
+              ],
+              [
+                461.3,
+                212.5
+              ],
+              [
+                454.8,
+                225.0
+              ],
+              [
+                451.2,
+                237.5
+              ],
+              [
+                450.0,
+                250.0
+              ],
+              [
+                451.2,
+                262.5
+              ],
+              [
+                454.8,
+                275.0
+              ],
+              [
+                461.3,
+                287.5
+              ],
+              [
+                471.9,
+                300.0
+              ],
+              [
+                491.2,
+                312.5
+              ],
+              [
+                960,
+                314
+              ],
+              [
+                960,
+                186
+              ]
+            ],
+            "fill": "#4fa8ff22",
+            "stroke": "#4fa8ff00"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                491.2,
+                187.5
+              ],
+              [
+                471.9,
+                200.0
+              ],
+              [
+                461.3,
+                212.5
+              ],
+              [
+                454.8,
+                225.0
+              ],
+              [
+                451.2,
+                237.5
+              ],
+              [
+                450.0,
+                250.0
+              ],
+              [
+                451.2,
+                262.5
+              ],
+              [
+                454.8,
+                275.0
+              ],
+              [
+                461.3,
+                287.5
+              ],
+              [
+                471.9,
+                300.0
+              ],
+              [
+                491.2,
+                312.5
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 140,
+            "t": "n₂ = 1.5",
+            "color": "#4fd1ff",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 120,
+            "y": 140,
+            "t": "n₁ = 1 (air)",
+            "color": "#b9c3ff",
+            "size": 30
+          },
+          {
+            "k": "dot",
+            "x": 110.0,
+            "y": 250,
+            "color": "#ff6b6b",
+            "label": "O"
+          },
+          {
+            "k": "dot",
+            "x": 518.0,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "C"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                110.0,
+                250
+              ],
+              [
+                474.2,
+                198
+              ],
+              [
+                790.0,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                110.0,
+                250
+              ],
+              [
+                450,
+                250
+              ],
+              [
+                790.0,
+                250
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 790.0,
+            "y": 250,
+            "color": "#b48cff",
+            "label": "I",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Rays from O meet again at I",
+            "line": 0
+          },
+          {
+            "t": "n₁ = 1, n₂ = 1.5, R = +20 cm, u = −100 cm  →  v = +100 cm",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Curved surface का बहुत छोटा हिस्सा लगभग flat होता है, इसलिए हर point पर Snell's law लागू होता है। हर point पर normal centre of curvature से गुज़रता है। Small angles के लिए, point O से निकली rays फिर से एक point I पर मिलती हैं।",
+          "show": "Snell's law at *every point*",
+          "audio": "videos/P12-09-03-HI/audio/s01_l00.mp3",
+          "seconds": 19.608
+        },
+        {
+          "say": "Example: एक glass surface से सौ centimetre आगे रखे point से light, refractive index एक point पाँच, radius बीस centimetre। Image glass के अंदर सौ centimetre पर बनती है।",
+          "show": "u = −100 cm → *v = +100 cm*",
+          "audio": "videos/P12-09-03-HI/audio/s01_l01.mp3",
+          "seconds": 14.304
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "One curved surface",
+      "data": {
+        "formula": "n₂/v − n₁/u = (n₂ − n₁)/R",
+        "size": 80,
+        "terms": [
+          [
+            "Light goes from",
+            "n₁ into n₂"
+          ],
+          [
+            "R",
+            "positive if C is on the outgoing side"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Sign convention के साथ relation है: n two बटा v minus n one बटा u बराबर n two minus n one बटा R। ये दो media के बीच किसी भी spherical surface के लिए सही है।",
+          "show": "n₂/v − n₁/u = (n₂ − n₁)/R",
+          "tone": "key",
+          "audio": "videos/P12-09-03-HI/audio/s02_l00.mp3",
+          "seconds": 15.408
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A thin lens",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "lens",
+            "x": 470,
+            "y": 250,
+            "h": 400,
+            "t": 26,
+            "concave": false,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 140,
+            "y0": 250,
+            "y1": 150,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F′",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                140,
+                150
+              ],
+              [
+                470,
+                150
+              ],
+              [
+                820.6,
+                356.2
+              ],
+              [
+                988.0,
+                454.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                140,
+                150
+              ],
+              [
+                470,
+                250
+              ],
+              [
+                820.6,
+                356.2
+              ],
+              [
+                988.0,
+                407.0
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "obj",
+            "x": 820.625,
+            "y0": 250,
+            "y1": 356.25,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": false,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Parallel ray → through F′;  ray through the centre: undeviated",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Lens की दो surfaces होती हैं। पहली surface एक image बनाती है, और वो image दूसरी surface के लिए object का काम करती है। Thin lens के लिए दोनों steps को जोड़ने पर एक simple formula मिलता है।",
+          "show": "Two surfaces, *one formula*",
+          "audio": "videos/P12-09-03-HI/audio/s03_l00.mp3",
+          "seconds": 17.16
+        },
+        {
+          "say": "Image बनाने के लिए दो convenient rays लो। Axis के parallel ray, convex lens के second focus से गुज़रती है। Optical centre से जाने वाली ray सीधी निकल जाती है। यहाँ image real और inverted है।",
+          "show": "Parallel → F′;  centre → *straight*",
+          "audio": "videos/P12-09-03-HI/audio/s03_l01.mp3",
+          "seconds": 18.096
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The thin lens formula",
+      "data": {
+        "formula": "1/v − 1/u = 1/f",
+        "size": 90,
+        "terms": [
+          [
+            "Magnification",
+            "m = h′/h = v/u"
+          ],
+          [
+            "m > 0",
+            "erect, virtual"
+          ],
+          [
+            "m < 0",
+            "inverted, real"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Thin lens के लिए: एक बटा v minus एक बटा u बराबर एक बटा f। ये convex और concave lenses, और real और virtual images, सब के लिए काम करता है। दोनों foci दोनों तरफ़ बराबर दूरी पर होते हैं।",
+          "show": "1/v − 1/u = 1/f",
+          "tone": "key",
+          "audio": "videos/P12-09-03-HI/audio/s04_l00.mp3",
+          "seconds": 19.536
+        },
+        {
+          "say": "Magnification है image height बटा object height, और lens के लिए ये v बटा u के बराबर है। Positive m का मतलब erect, virtual image; negative m का मतलब inverted, real image।",
+          "show": "m = h′/h = v/u",
+          "tone": "key",
+          "audio": "videos/P12-09-03-HI/audio/s04_l01.mp3",
+          "seconds": 16.056
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Concave lens",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "lens",
+            "x": 600,
+            "y": 250,
+            "h": 400,
+            "t": 22,
+            "concave": true,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 300,
+            "y0": 250,
+            "y1": 140,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 400,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 800,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F′",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                300,
+                140
+              ],
+              [
+                600,
+                140
+              ],
+              [
+                832.7,
+                12.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                600,
+                140
+              ],
+              [
+                480.0,
+                206.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                300,
+                140
+              ],
+              [
+                600,
+                250
+              ],
+              [
+                988.0,
+                392.3
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 480.0,
+            "y0": 250,
+            "y1": 206.0,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": true,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Concave lens: virtual, erect, smaller image",
+            "line": 0,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Concave lens light को फैलाता है। Parallel ray ऐसे निकलती है जैसे first focus से आ रही हो। इसलिए concave lens virtual, erect और छोटी image देता है, object की ही तरफ़।",
+          "show": "Concave: virtual, *smaller*",
+          "audio": "videos/P12-09-03-HI/audio/s05_l00.mp3",
+          "seconds": 15.144
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Convex lens as a magnifier",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "lens",
+            "x": 600,
+            "y": 250,
+            "h": 400,
+            "t": 26,
+            "concave": false,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 450,
+            "y0": 250,
+            "y1": 190,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 350,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 850,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F′",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                450,
+                190
+              ],
+              [
+                600,
+                190
+              ],
+              [
+                988.0,
+                283.1
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                600,
+                190
+              ],
+              [
+                225.0,
+                100.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                450,
+                190
+              ],
+              [
+                600,
+                250
+              ],
+              [
+                988.0,
+                405.2
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 225.00000000000006,
+            "y0": 250,
+            "y1": 100.00000000000003,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": true,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Object inside F: virtual, erect, magnified image",
+            "line": 0,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Object को convex lens के focus से पास रखो, तो rays फैलती हुई निकलती हैं। ये एक बड़ी, erect, virtual image से आती हुई लगती हैं। यही है magnifying glass।",
+          "show": "Inside F: *magnified*",
+          "audio": "videos/P12-09-03-HI/audio/s06_l00.mp3",
+          "seconds": 14.616
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "n₂/v − n₁/u = (n₂ − n₁)/R",
+          "1/v − 1/u = 1/f",
+          "m = v/u",
+          "Convex: real or magnified virtual"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। एक curved surface पर, n two बटा v minus n one बटा u बराबर n two minus n one बटा R। Thin lens के लिए, एक बटा v minus एक बटा u बराबर एक बटा f, और magnification v बटा u। Convex lens real inverted images, या magnified virtual image बना सकता है; concave lens छोटी virtual images बनाता है।",
+          "show": "Lenses in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-09-03-HI/audio/s07_l00.mp3",
+          "seconds": 24.864
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: lens maker's formula, power, और lenses in contact।",
+          "show": "Next: *power of a lens*",
+          "audio": "videos/P12-09-03-HI/audio/s08_l00.mp3",
+          "seconds": 5.448
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-09-03-HI/audio/s08_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-09-03-EN"
+}

@@ -1,0 +1,602 @@
+{
+  "id": "P12-09-06-HI",
+  "format": "long",
+  "title": "Microscopes और Telescopes: ये कैसे Magnify करते हैं",
+  "sources": [
+    "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.7.1 simple magnifier: converging lens of small focal length held near the object (one focal length or less), erect magnified virtual image; image at near point D ~ 25 cm: m = 1 + D/f; f = 5 cm gives magnification six; image at infinity is more comfortable: m = D/f; simple microscope maximum magnification about 9; compound microscope: objective forms a real, inverted, magnified image near the focal point of the eyepiece, which works as a simple magnifier; final image inverted; m = (L/fo)(D/fe) for image at infinity, L = tube length; fo = 1.0 cm, fe = 2.0 cm, L = 20 cm (gives 250); objective and eyepiece need small focal lengths; 9.7.2 telescope: objective of large focal length and aperture forms a real image at its focal point; eyepiece magnifies; m = fo/fe; tube length fo + fe; fo = 100 cm, fe = 1 cm -> 100; terrestrial telescopes add inverting lenses; light gathering power depends on objective area; resolving power depends on diameter; largest lens objective 40 inch (~1.02 m), Yerkes Observatory; big lenses heavy, hard to make free of chromatic aberration; reflecting telescopes use a concave mirror objective: no chromatic aberration, lighter, supported over the whole back; Cassegrain telescope with convex secondary mirror and hole in the primary; largest telescope in India at Kavalur, Tamil Nadu, 2.34 m reflecting (Cassegrain)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Seeing the very small and the very far",
+      "data": {
+        "emoji": "🔭"
+      },
+      "lines": [
+        {
+          "say": "Microscope आपको cells दिखाता है; telescope चाँद के craters। दोनों बस दो lenses से बने हैं। ये काम कैसे करते हैं?",
+          "show": "Two lenses, *two worlds*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: microscopes और telescopes।",
+          "show": "Microscopes and *telescopes*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The simple microscope",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250,
+            "line": 0
+          },
+          {
+            "k": "lens",
+            "x": 620,
+            "y": 250,
+            "h": 400,
+            "t": 26,
+            "concave": false,
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 450,
+            "y0": 250,
+            "y1": 195,
+            "color": "#ff6b6b",
+            "label": "object",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 360,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 880,
+            "y": 250,
+            "color": "#4fd1ff",
+            "label": "F′",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                450,
+                195
+              ],
+              [
+                620,
+                195
+              ],
+              [
+                988.0,
+                272.8
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                620,
+                195
+              ],
+              [
+                128.9,
+                91.1
+              ]
+            ],
+            "color": "#ffcc33",
+            "dash": true,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                450,
+                195
+              ],
+              [
+                620,
+                250
+              ],
+              [
+                988.0,
+                369.1
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "obj",
+            "x": 128.8888888888888,
+            "y0": 250,
+            "y1": 91.11111111111109,
+            "color": "#b48cff",
+            "label": "image",
+            "dash": true,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Erect, magnified, virtual image",
+            "line": 0,
+            "color": "#b48cff"
+          },
+          {
+            "t": "Image at near point: m = 1 + D/f;  at infinity: m = D/f",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Simple magnifier छोटी focal length वाला convex lens है। इसे object के पास, एक focal length के अंदर पकड़ो, और आपको erect, magnified, virtual image दिखती है।",
+          "show": "Object *within f*"
+        },
+        {
+          "say": "अगर image near point पर हो, लगभग पच्चीस centimetre, तो magnification है एक plus D बटा f। Relaxed viewing के लिए image infinity पर हो, तो ये D बटा f है। तो पाँच centimetre focal length वाला lens लगभग छह गुना magnify करता है।",
+          "show": "m = 1 + D/f",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The compound microscope",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250
+          },
+          {
+            "k": "lens",
+            "x": 240,
+            "y": 250,
+            "h": 200,
+            "t": 18
+          },
+          {
+            "k": "lens",
+            "x": 640,
+            "y": 250,
+            "h": 300,
+            "t": 24
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 130,
+            "t": "objective",
+            "color": "#4fd1ff",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 80,
+            "t": "eyepiece",
+            "color": "#4fd1ff",
+            "size": 30
+          },
+          {
+            "k": "obj",
+            "x": 145,
+            "y0": 250,
+            "y1": 220,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                145,
+                220
+              ],
+              [
+                240,
+                220
+              ],
+              [
+                506.0,
+                334.0
+              ],
+              [
+                640,
+                391.4
+              ],
+              [
+                988.0,
+                233.0
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                145,
+                220
+              ],
+              [
+                240,
+                250
+              ],
+              [
+                506.0,
+                334.0
+              ],
+              [
+                640,
+                376.3
+              ],
+              [
+                988.0,
+                211.5
+              ]
+            ],
+            "color": "#7ee787"
+          },
+          {
+            "k": "obj",
+            "x": 506.0,
+            "y0": 250,
+            "y1": 334.0,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 506.0,
+            "y": 379.0,
+            "t": "first image",
+            "color": "#b48cff",
+            "size": 28
+          },
+          {
+            "k": "text",
+            "x": 960,
+            "y": 60,
+            "t": "to the eye",
+            "color": "#b9c3ff",
+            "size": 28,
+            "anchor": "end"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Objective forms a real, inverted, magnified image",
+            "line": 0,
+            "color": "#b48cff"
+          },
+          {
+            "t": "Eyepiece magnifies the first image like a simple microscope",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक lens लगभग नौ गुना तक ही magnify कर सकता है। ज़्यादा के लिए compound microscope दो lenses use करता है। Object के पास वाला objective एक real, inverted, magnified image बनाता है।",
+          "show": "Objective: real, *inverted*"
+        },
+        {
+          "say": "ये पहली image eyepiece के focus के पास बनती है, जो simple magnifier की तरह काम करके उसे और बड़ा करता है। Final image virtual है, और object के मुक़ाबले inverted।",
+          "show": "Eyepiece: *magnifier*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Microscope magnification",
+      "data": {
+        "formula": "m = (L / fo) × (D / fe)",
+        "size": 84,
+        "terms": [
+          [
+            "L",
+            "tube length"
+          ],
+          [
+            "D",
+            "near point, about 25 cm"
+          ],
+          [
+            "fo = 1 cm, fe = 2 cm, L = 20 cm",
+            "m = 250"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Final image infinity पर हो, तो total magnification है L बटा f o, गुणा D बटा f e, जहाँ L tube length है। दोनों lenses की focal lengths छोटी होनी चाहिए।",
+          "show": "m = (L/fo)(D/fe)",
+          "tone": "key"
+        },
+        {
+          "say": "Example: objective की focal length एक centimetre, eyepiece की दो centimetre, tube length बीस centimetre। बीस गुणा बारह point पाँच से magnification मिलता है दो सौ पचास।",
+          "show": "m = 20 × 12.5 = *250*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The refracting telescope",
+      "data": {
+        "items": [
+          {
+            "k": "axis",
+            "y": 250
+          },
+          {
+            "k": "lens",
+            "x": 150,
+            "y": 250,
+            "h": 300,
+            "t": 20
+          },
+          {
+            "k": "lens",
+            "x": 800,
+            "y": 250,
+            "h": 220,
+            "t": 22
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 80,
+            "t": "objective",
+            "color": "#4fd1ff",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 120,
+            "t": "eyepiece",
+            "color": "#4fd1ff",
+            "size": 30
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                455
+              ],
+              [
+                650,
+                455
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 400.0,
+            "y": 445,
+            "t": "fo",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                650,
+                455
+              ],
+              [
+                800,
+                455
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 725.0,
+            "y": 445,
+            "t": "fe",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                20,
+                159.4
+              ],
+              [
+                150,
+                175
+              ],
+              [
+                650,
+                310.0
+              ],
+              [
+                800,
+                350.5
+              ],
+              [
+                990,
+                274.5
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                20,
+                234.4
+              ],
+              [
+                150,
+                250
+              ],
+              [
+                650,
+                310.0
+              ],
+              [
+                800,
+                328.0
+              ],
+              [
+                990,
+                252.0
+              ]
+            ],
+            "color": "#7ee787"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                20,
+                309.4
+              ],
+              [
+                150,
+                325
+              ],
+              [
+                650,
+                310.0
+              ],
+              [
+                800,
+                305.5
+              ],
+              [
+                990,
+                229.5
+              ]
+            ],
+            "color": "#ffcc33"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Real image at the focus of the objective",
+            "line": 0
+          },
+          {
+            "t": "m = fo / fe,   tube length = fo + fe",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Telescope दूर की चीज़ों का angle बड़ा करता है। इसके objective की focal length लंबी और aperture बड़ा होता है। दूर की चीज़ से आई parallel light, objective के focus पर real image बनाती है, और eyepiece उसे magnify करता है।",
+          "show": "Objective: *long* focal length"
+        },
+        {
+          "say": "Magnifying power है f o बटा f e, और tube की लंबाई f o plus f e है। f o सौ centimetre और f e एक centimetre हो, तो magnification सौ है।",
+          "show": "m = fo / fe",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Why big telescopes use mirrors",
+      "data": {
+        "bullets": [
+          "More light, better resolution",
+          "Large lenses: heavy, colour defects",
+          "Concave mirror: lighter, no chromatic aberration",
+          "Kavalur: 2.34 m Cassegrain reflector"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "बड़ा objective ज़्यादा light इकट्ठा करता है, जिससे धुंधली चीज़ें भी दिखती हैं, और ये बहुत पास-पास की दो चीज़ों को बेहतर अलग दिखाता है। लेकिन बहुत बड़े lenses भारी होते हैं, सिर्फ़ किनारे से पकड़े जा सकते हैं, और उन्हें colour defects से मुक्त बनाना मुश्किल है। सबसे बड़ा lens objective बस लगभग एक metre का है।",
+          "show": "Bigger objective, *brighter, sharper*"
+        },
+        {
+          "say": "इसलिए modern telescopes lens की जगह concave mirror use करते हैं। Mirror में chromatic aberration नहीं होता, ये हल्का होता है, और पूरी पीठ से support किया जा सकता है। Cassegrain telescope में एक छोटा convex mirror light को main mirror के एक छेद से भेजता है। भारत का सबसे बड़ा telescope, Tamil Nadu के Kavalur में, दो point तीन चार metre का Cassegrain reflector है।",
+          "show": "Mirrors: *no colour defects*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Magnifier: m = 1 + D/f",
+          "Microscope: m = (L/fo)(D/fe)",
+          "Telescope: m = fo/fe",
+          "Big telescopes: mirrors"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Simple magnifier देता है एक plus D बटा f। Compound microscope में objective और eyepiece होते हैं, magnification L बटा f o गुणा D बटा f e। Telescope का magnification f o बटा f e है। बड़े telescopes concave mirrors use करते हैं।",
+          "show": "Instruments in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: wave optics, Huygens principle से शुरू करके।",
+          "show": "Next: *wave optics*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-09-06-EN"
+}

@@ -1,0 +1,559 @@
+{
+  "id": "P12-09-05-HI",
+  "format": "long",
+  "title": "Prism से Refraction: Angle of Minimum Deviation",
+  "sources": [
+    "NCERT Physics Part II, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): 9.6 refraction through a triangular prism: angles i and r1 at the first face, r2 and e at the second; angle of deviation d between emergent and incident ray; r1 + r2 = A; d = i + e - A; deviation depends on the angle of incidence; plot of d against i; any d except at i = e corresponds to two values of i (symmetry of i and e, ray path reversible); at minimum deviation Dm the refracted ray inside is parallel to the base, i = e, r1 = r2 = A/2, i = (A + Dm)/2; n21 = sin[(A + Dm)/2] / sin(A/2), a method to measure the refractive index of the prism material; thin prism: Dm = (n21 - 1)A, thin prisms do not deviate light much"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "How much does a prism bend light?",
+      "data": {
+        "emoji": "🔺"
+      },
+      "lines": [
+        {
+          "say": "Glass prism से एक ray गुज़ारो, तो वो base की तरफ़ मुड़कर निकलती है। कितना? और एक ख़ास angle पर ये सबसे कम क्यों मुड़ती है?",
+          "show": "Bent by *how much*?",
+          "tone": "question",
+          "audio": "videos/P12-09-05-HI/audio/s00_l00.mp3",
+          "seconds": 11.832
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: prism से refraction।",
+          "show": "Refraction through a *prism*",
+          "audio": "videos/P12-09-05-HI/audio/s00_l01.mp3",
+          "seconds": 8.016
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A ray through a prism",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                60
+              ],
+              [
+                719.3931022920578,
+                440
+              ],
+              [
+                280.6068977079422,
+                440
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 46,
+            "t": "A",
+            "color": "#4fd1ff",
+            "size": 32
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                310.1,
+                229.0
+              ],
+              [
+                448.6,
+                309.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                552.1,
+                310.3
+              ],
+              [
+                690.7,
+                230.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                94.0,
+                361.7
+              ],
+              [
+                379.3,
+                269.0
+              ],
+              [
+                621.4,
+                270.3
+              ],
+              [
+                904.7,
+                368.9
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 284.3337937393682,
+            "y": 267.0,
+            "t": "i",
+            "color": "#ff6b6b",
+            "size": 32
+          },
+          {
+            "k": "text",
+            "x": 424.3337937393682,
+            "y": 257.0,
+            "t": "r₁",
+            "color": "#7ee787",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 571.4026181601872,
+            "y": 258.27550282532843,
+            "t": "r₂",
+            "color": "#7ee787",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 716.4026181601872,
+            "y": 268.27550282532843,
+            "t": "e",
+            "color": "#ff6b6b",
+            "size": 32
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                379.3,
+                269.0
+              ],
+              [
+                721.4,
+                157.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "dash": true,
+            "line": 1
+          },
+          {
+            "k": "arc",
+            "cx": 502.6171995520094,
+            "cy": 228.9427932327985,
+            "r": 70,
+            "a0": -18.000000000000007,
+            "a1": 19.185910544207843,
+            "color": "#b48cff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 590.6171995520094,
+            "y": 242.9427932327985,
+            "t": "δ",
+            "color": "#b48cff",
+            "size": 38,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Light bends towards the base at both faces",
+            "line": 0
+          },
+          {
+            "t": "δ: angle between incident and emergent rays",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक ray पहले face पर angle of incidence i पर टकराती है और angle r one पर refract होती है। अंदर, ये दूसरे face पर angle r two पर मिलती है और angle of emergence, e, पर निकलती है। A prism का angle है।",
+          "show": "Angles i, r₁, r₂, *e*",
+          "audio": "videos/P12-09-05-HI/audio/s01_l00.mp3",
+          "seconds": 18.96
+        },
+        {
+          "say": "Incident ray को आगे बढ़ाने पर, उसके और emergent ray के बीच का angle, angle of deviation, delta, है।",
+          "show": "Angle of deviation *δ*",
+          "tone": "key",
+          "audio": "videos/P12-09-05-HI/audio/s01_l01.mp3",
+          "seconds": 9.696
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Two prism relations",
+      "data": {
+        "formula": "r₁ + r₂ = A",
+        "size": 90,
+        "terms": [
+          [
+            "Deviation",
+            "δ = i + e − A"
+          ],
+          [
+            "Depends on",
+            "angle of incidence i"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Prism की geometry दो बढ़िया results देती है। पहला, r one plus r two बराबर A, यानी prism angle।",
+          "show": "r₁ + r₂ = A",
+          "tone": "key",
+          "audio": "videos/P12-09-05-HI/audio/s02_l00.mp3",
+          "seconds": 10.224
+        },
+        {
+          "say": "दूसरा, total deviation दोनों faces पर हुए deviations का जोड़ है: delta बराबर i plus e minus A। इसलिए deviation, angle of incidence पर depend करता है।",
+          "show": "δ = i + e − A",
+          "tone": "key",
+          "audio": "videos/P12-09-05-HI/audio/s02_l01.mp3",
+          "seconds": 14.76
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Deviation against incidence",
+      "data": {
+        "xLabel": "i",
+        "yLabel": "δ",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.11,
+                0.741
+              ],
+              [
+                0.13,
+                0.614
+              ],
+              [
+                0.151,
+                0.551
+              ],
+              [
+                0.171,
+                0.508
+              ],
+              [
+                0.192,
+                0.477
+              ],
+              [
+                0.213,
+                0.452
+              ],
+              [
+                0.233,
+                0.433
+              ],
+              [
+                0.254,
+                0.418
+              ],
+              [
+                0.274,
+                0.406
+              ],
+              [
+                0.295,
+                0.397
+              ],
+              [
+                0.316,
+                0.39
+              ],
+              [
+                0.336,
+                0.386
+              ],
+              [
+                0.357,
+                0.383
+              ],
+              [
+                0.377,
+                0.382
+              ],
+              [
+                0.398,
+                0.382
+              ],
+              [
+                0.419,
+                0.384
+              ],
+              [
+                0.439,
+                0.388
+              ],
+              [
+                0.46,
+                0.392
+              ],
+              [
+                0.48,
+                0.398
+              ],
+              [
+                0.501,
+                0.406
+              ],
+              [
+                0.521,
+                0.414
+              ],
+              [
+                0.542,
+                0.424
+              ],
+              [
+                0.563,
+                0.435
+              ],
+              [
+                0.583,
+                0.447
+              ],
+              [
+                0.604,
+                0.46
+              ],
+              [
+                0.624,
+                0.475
+              ],
+              [
+                0.645,
+                0.49
+              ],
+              [
+                0.666,
+                0.507
+              ],
+              [
+                0.686,
+                0.525
+              ],
+              [
+                0.707,
+                0.545
+              ],
+              [
+                0.727,
+                0.565
+              ],
+              [
+                0.748,
+                0.587
+              ],
+              [
+                0.769,
+                0.61
+              ],
+              [
+                0.789,
+                0.635
+              ],
+              [
+                0.81,
+                0.661
+              ],
+              [
+                0.83,
+                0.688
+              ],
+              [
+                0.851,
+                0.716
+              ],
+              [
+                0.872,
+                0.746
+              ],
+              [
+                0.892,
+                0.777
+              ],
+              [
+                0.913,
+                0.809
+              ],
+              [
+                0.933,
+                0.843
+              ]
+            ],
+            "line": 0,
+            "label": "δ",
+            "labelAt": 0.1
+          },
+          {
+            "points": [
+              [
+                0,
+                0.382
+              ],
+              [
+                0.381,
+                0.382
+              ]
+            ],
+            "line": 1,
+            "dash": true,
+            "color": "#ff6b6b",
+            "label": "Dm",
+            "labelAt": 0.15
+          },
+          {
+            "points": [
+              [
+                0.381,
+                0
+              ],
+              [
+                0.381,
+                0.382
+              ]
+            ],
+            "line": 1,
+            "dash": true,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Delta को i के against plot करो। Deviation पहले घटता है, minimum पर पहुँचता है, फिर बढ़ता है। Minimum को छोड़कर हर deviation दो अलग angles of incidence पर होता है, क्योंकि i और e की जगह बदली जा सकती है: ray का रास्ता उल्टा भी चल सकता है।",
+          "show": "Two i's give the *same δ*",
+          "audio": "videos/P12-09-05-HI/audio/s03_l00.mp3",
+          "seconds": 20.448
+        },
+        {
+          "say": "सबसे नीचे है angle of minimum deviation, D m। वहाँ i बराबर e, r one बराबर r two, और prism के अंदर ray base के parallel चलती है।",
+          "show": "Minimum deviation *Dm*",
+          "tone": "key",
+          "audio": "videos/P12-09-05-HI/audio/s03_l01.mp3",
+          "seconds": 13.272
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Refractive index from a prism",
+      "data": {
+        "formula": "n = sin[(A + Dm)/2] / sin(A/2)",
+        "size": 76,
+        "terms": [
+          [
+            "At Dm",
+            "i = e,  r₁ = r₂ = A/2"
+          ],
+          [
+            "Thin prism",
+            "Dm = (n − 1) A"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Minimum deviation पर, r बराबर A by two, और i बराबर A plus D m, by two। फिर Snell's law से refractive index मिलता है: n बराबर sine of A plus D m by two, divided by sine of A by two।",
+          "show": "n = sin[(A + Dm)/2] / sin(A/2)",
+          "tone": "key",
+          "audio": "videos/P12-09-05-HI/audio/s04_l00.mp3",
+          "seconds": 17.496
+        },
+        {
+          "say": "A और D m दोनों नापे जा सकते हैं, इसलिए ये glass का refractive index निकालने का तरीका है। छोटे angle वाले thin prism के लिए, D m लगभग n minus one, गुणा A है। Thin prisms light को बस थोड़ा सा मोड़ते हैं।",
+          "show": "Thin prism: Dm = (n − 1)A",
+          "audio": "videos/P12-09-05-HI/audio/s04_l01.mp3",
+          "seconds": 18.792
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "r₁ + r₂ = A",
+          "δ = i + e − A",
+          "n = sin[(A+Dm)/2] / sin(A/2)",
+          "Thin prism: Dm = (n − 1)A"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Prism में r one plus r two बराबर A, और deviation है i plus e minus A। Deviation सबसे कम तब होता है जब i बराबर e और अंदर ray base के parallel हो। तब n बराबर sine of A plus D m by two बटा sine of A by two। Thin prism light को n minus one गुणा A से deviate करता है।",
+          "show": "Prism in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-09-05-HI/audio/s05_l00.mp3",
+          "seconds": 24.144
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: microscopes और telescopes।",
+          "show": "Next: *microscopes and telescopes*",
+          "audio": "videos/P12-09-05-HI/audio/s06_l00.mp3",
+          "seconds": 3.576
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-09-05-HI/audio/s06_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-09-05-EN"
+}
