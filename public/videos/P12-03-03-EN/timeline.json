@@ -1,0 +1,184 @@
+{
+  "id": "P12-03-03-EN",
+  "format": "long",
+  "title": "Cells, EMF & Internal Resistance Explained",
+  "sources": [
+    "NCERT Physics Part I, Current Electricity (leph103, Reprint 2026-27): 3.10 cell: positive and negative electrodes in an electrolyte; emf = potential difference between the electrodes in open circuit; internal resistance r of the electrolyte; V = emf - I r; I = emf/(R + r); Imax = emf/r, but allowed current much lower to avoid damage; dry cells have higher internal resistance; 3.11 series: emf_eq = emf1 + emf2, r_eq = r1 + r2 (minus if a cell is reversed); parallel: 1/r_eq = 1/r1 + 1/r2, emf_eq/r_eq = emf1/r1 + emf2/r2"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Why does a battery sag?",
+      "data": {
+        "emoji": "🔋"
+      },
+      "lines": [
+        {
+          "say": "A battery labelled one point five volts doesn't quite give one point five volts when it's working hard. Where does the missing voltage go?",
+          "show": "Where's the *missing voltage*?",
+          "tone": "question",
+          "audio": "videos/P12-03-03-EN/audio/s00_l00.mp3",
+          "seconds": 7.488
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: emf, internal resistance, and how to combine cells.",
+          "show": "Cells, emf, *internal resistance*",
+          "audio": "videos/P12-03-03-EN/audio/s00_l01.mp3",
+          "seconds": 7.392
+        }
+      ]
+    },
+    {
+      "type": "cellcircuit",
+      "title": "Emf and internal resistance",
+      "data": {
+        "emfLine": 0,
+        "internalLine": 1,
+        "labels": {
+          "emf": "Open circuit: terminal voltage = emf ε",
+          "terminal": "With current: V = ε − I r"
+        }
+      },
+      "lines": [
+        {
+          "say": "A cell has two electrodes in an electrolyte. Its emf, epsilon, is the potential difference between the electrodes when no current flows, in open circuit.",
+          "show": "Emf: *open circuit* voltage",
+          "tone": "key",
+          "audio": "videos/P12-03-03-EN/audio/s01_l00.mp3",
+          "seconds": 10.776
+        },
+        {
+          "say": "But the electrolyte itself has some resistance, the internal resistance r. When current I flows, part of the voltage is used up inside the cell, so the terminal voltage drops: V equals epsilon minus I r.",
+          "show": "V = ε − I r",
+          "tone": "key",
+          "audio": "videos/P12-03-03-EN/audio/s01_l01.mp3",
+          "seconds": 13.368
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Current from a cell",
+      "data": {
+        "formula": "I = ε / (R + r)",
+        "size": 110,
+        "terms": [
+          [
+            "Terminal voltage",
+            "V = ε − I r = I R"
+          ],
+          [
+            "Maximum current (R = 0)",
+            "ε / r"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "With an external resistor R, the current is I equals epsilon over R plus r.",
+          "show": "I = ε / (R + r)",
+          "tone": "key",
+          "audio": "videos/P12-03-03-EN/audio/s02_l00.mp3",
+          "seconds": 5.496
+        },
+        {
+          "say": "The largest possible current, with R zero, would be epsilon over r. But cells are allowed much smaller currents, to avoid permanent damage. And dry cells have a much higher internal resistance than common electrolytic cells.",
+          "show": "Max current: ε / r",
+          "audio": "videos/P12-03-03-EN/audio/s02_l01.mp3",
+          "seconds": 13.704
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Combining cells",
+      "data": {
+        "headers": [
+          "Connection",
+          "Equivalent emf",
+          "Equivalent r"
+        ],
+        "rows": [
+          [
+            "Series",
+            "ε₁ + ε₂  (reversed: ε₁ − ε₂)",
+            "r₁ + r₂"
+          ],
+          [
+            "Parallel",
+            "ε/r = ε₁/r₁ + ε₂/r₂",
+            "1/r = 1/r₁ + 1/r₂"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "In series, emfs add and internal resistances add. If one cell is connected the wrong way round, its emf is subtracted.",
+          "show": "Series: *emfs add*",
+          "tone": "key",
+          "audio": "videos/P12-03-03-EN/audio/s03_l00.mp3",
+          "seconds": 8.592
+        },
+        {
+          "say": "In parallel, the internal resistances combine like parallel resistors: one over r equals one over r one plus one over r two. And epsilon over r equals epsilon one over r one plus epsilon two over r two.",
+          "show": "Parallel: *1/r adds*",
+          "audio": "videos/P12-03-03-EN/audio/s03_l01.mp3",
+          "seconds": 13.104
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Emf ε: open-circuit voltage",
+          "V = ε − I r;  I = ε/(R + r)",
+          "Series: ε and r add",
+          "Parallel: 1/r adds;  ε/r = ε₁/r₁ + ε₂/r₂"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Emf is the open-circuit voltage of a cell. With current flowing, the terminal voltage is epsilon minus I r, and the current is epsilon over R plus r. In series, emfs and internal resistances add; in parallel, the reciprocals of internal resistance add.",
+          "show": "Cells in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-03-03-EN/audio/s04_l00.mp3",
+          "seconds": 15.912
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: Kirchhoff's rules and the Wheatstone bridge.",
+          "show": "Next: *Kirchhoff's rules*",
+          "audio": "videos/P12-03-03-EN/audio/s05_l00.mp3",
+          "seconds": 3.408
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-03-03-EN/audio/s05_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

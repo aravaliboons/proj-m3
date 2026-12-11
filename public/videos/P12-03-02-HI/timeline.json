@@ -1,0 +1,740 @@
+{
+  "id": "P12-03-02-HI",
+  "format": "long",
+  "title": "Resistivity, Temperature, Power और V-I Characteristics",
+  "sources": [
+    "NCERT Physics Part I, Current Electricity (leph103, Reprint 2026-27): 3.6 limitations of Ohm's law: V not proportional to I; depends on the sign of V (diode); not unique (gallium arsenide); 3.7 metals 1e-8 to 1e-6 ohm m, insulators (ceramic, rubber, plastics) 1e18 times more, semiconductors in between, resistivity falls with temperature and with impurities; 3.8 rho_T = rho_0 [1 + alpha (T - T0)], alpha positive for metals; nichrome, manganin, constantan weak dependence, used in standard resistors; rho = m/(n e^2 tau): metals tau falls with T so rho rises; semiconductors n rises so rho falls; Example 3.3 toaster nichrome 75.3 ohm at 27 C, 230 V draws 2.68 A, 847 C; 3.9 power P = I V = I^2 R = V^2/R (ohmic loss heats bulb filament), supplied by the cell's chemical energy; transmission loss in cables inversely proportional to V^2, hence high voltage"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Not everything obeys Ohm",
+      "data": {
+        "emoji": "🍞"
+      },
+      "lines": [
+        {
+          "say": "Ohm's law copper के तार पर काम करता है। लेकिन phone charger के diode पर नहीं। और toaster लाल गरम क्यों हो जाता है, जबकि उसके तार ठंडे रहते हैं?",
+          "show": "Ohm's law: *not always*",
+          "tone": "question",
+          "audio": "videos/P12-03-02-HI/audio/s00_l00.mp3",
+          "seconds": 13.392
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: V-I graphs, resistivity, temperature, और electric power।",
+          "show": "Resistivity and *power*",
+          "audio": "videos/P12-03-02-HI/audio/s00_l01.mp3",
+          "seconds": 10.92
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "V-I characteristics",
+      "data": {
+        "xLabel": "V",
+        "yLabel": "I",
+        "originX": 0.35,
+        "originY": 0.3,
+        "curves": [
+          {
+            "points": [
+              [
+                0.35,
+                0.3
+              ],
+              [
+                0.38,
+                0.32999999999999996
+              ],
+              [
+                0.41,
+                0.36
+              ],
+              [
+                0.43999999999999995,
+                0.39
+              ],
+              [
+                0.47,
+                0.42
+              ],
+              [
+                0.5,
+                0.44999999999999996
+              ],
+              [
+                0.53,
+                0.48
+              ],
+              [
+                0.5599999999999999,
+                0.51
+              ],
+              [
+                0.59,
+                0.54
+              ],
+              [
+                0.62,
+                0.5700000000000001
+              ],
+              [
+                0.6499999999999999,
+                0.6
+              ],
+              [
+                0.6799999999999999,
+                0.63
+              ],
+              [
+                0.71,
+                0.6599999999999999
+              ],
+              [
+                0.74,
+                0.69
+              ],
+              [
+                0.77,
+                0.72
+              ],
+              [
+                0.7999999999999999,
+                0.75
+              ],
+              [
+                0.83,
+                0.78
+              ],
+              [
+                0.86,
+                0.81
+              ],
+              [
+                0.89,
+                0.8400000000000001
+              ],
+              [
+                0.9199999999999999,
+                0.8699999999999999
+              ],
+              [
+                0.95,
+                0.8999999999999999
+              ]
+            ],
+            "label": "Ohmic",
+            "line": 0,
+            "labelAt": 0.8
+          },
+          {
+            "points": [
+              [
+                0.02,
+                0.3
+              ],
+              [
+                0.053000000000000005,
+                0.297
+              ],
+              [
+                0.08600000000000001,
+                0.294
+              ],
+              [
+                0.11900000000000001,
+                0.291
+              ],
+              [
+                0.152,
+                0.288
+              ],
+              [
+                0.185,
+                0.285
+              ],
+              [
+                0.218,
+                0.282
+              ],
+              [
+                0.251,
+                0.27899999999999997
+              ],
+              [
+                0.28400000000000003,
+                0.27599999999999997
+              ],
+              [
+                0.31700000000000006,
+                0.27299999999999996
+              ],
+              [
+                0.35000000000000003,
+                0.27
+              ],
+              [
+                0.3683333333333333,
+                0.30076277760181813
+              ],
+              [
+                0.38666666666666666,
+                0.3016638928644267
+              ],
+              [
+                0.40499999999999997,
+                0.30272843476310146
+              ],
+              [
+                0.42333333333333334,
+                0.3039860424200327
+              ],
+              [
+                0.44166666666666665,
+                0.30547173032084796
+              ],
+              [
+                0.45999999999999996,
+                0.30722686319274456
+              ],
+              [
+                0.47833333333333333,
+                0.3093003076869224
+              ],
+              [
+                0.49666666666666665,
+                0.31174979293061833
+              ],
+              [
+                0.515,
+                0.31464351782941924
+              ],
+              [
+                0.5333333333333333,
+                0.31806204987058634
+              ],
+              [
+                0.5516666666666666,
+                0.3221005682941339
+              ],
+              [
+                0.5700000000000001,
+                0.3268715140863416
+              ],
+              [
+                0.5883333333333334,
+                0.3325077205771837
+              ],
+              [
+                0.6066666666666667,
+                0.3391661118042009
+              ],
+              [
+                0.625,
+                0.347032071613171
+              ],
+              [
+                0.6433333333333333,
+                0.35632460514068043
+              ],
+              [
+                0.6616666666666666,
+                0.36730243638530685
+              ],
+              [
+                0.6799999999999999,
+                0.3802712116368282
+              ],
+              [
+                0.6983333333333333,
+                0.39559200932232713
+              ],
+              [
+                0.7166666666666667,
+                0.41369139320149917
+              ],
+              [
+                0.735,
+                0.43507328881361174
+              ],
+              [
+                0.7533333333333333,
+                0.46033301384178715
+              ],
+              [
+                0.7716666666666667,
+                0.4901738530299452
+              ],
+              [
+                0.79,
+                0.5254266391335249
+              ],
+              [
+                0.8083333333333333,
+                0.5670728850795141
+              ],
+              [
+                0.8266666666666667,
+                0.6162721113845724
+              ],
+              [
+                0.845,
+                0.6743941296849859
+              ],
+              [
+                0.8633333333333334,
+                0.7430571812209474
+              ],
+              [
+                0.8816666666666667,
+                0.8241729921320855
+              ],
+              [
+                0.9,
+                0.9199999999999999
+              ]
+            ],
+            "label": "Diode",
+            "line": 1,
+            "labelAt": 1.0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Ohmic conductor में current, voltage के proportional होता है: V-I graph origin से जाती एक सीधी line है।",
+          "show": "Ohmic: *straight line*",
+          "audio": "videos/P12-03-02-HI/audio/s01_l00.mp3",
+          "seconds": 8.448
+        },
+        {
+          "say": "कई devices ये rule तोड़ते हैं। Diode में current voltage के sign पर depend करता है: एक ओर ज़्यादा, दूसरी ओर लगभग zero। Gallium arsenide जैसे materials में एक ही current पर एक से ज़्यादा voltage हो सकते हैं। ऐसे non-ohmic devices electronics में हर जगह हैं।",
+          "show": "Diode: *non-linear*",
+          "tone": "key",
+          "audio": "videos/P12-03-02-HI/audio/s01_l01.mp3",
+          "seconds": 24.984
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Resistivity of materials",
+      "data": {
+        "headers": [
+          "Material",
+          "Resistivity"
+        ],
+        "rows": [
+          [
+            "Metals",
+            "10⁻⁸ to 10⁻⁶ Ω m"
+          ],
+          [
+            "Semiconductors",
+            "in between; lowered by impurities"
+          ],
+          [
+            "Insulators (ceramic, rubber, plastic)",
+            "≥ 10¹⁸ × metals"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Metals की resistivity बहुत कम होती है, दस की power minus आठ से दस की power minus छह ohm metre।",
+          "show": "Metals: *very low*",
+          "audio": "videos/P12-03-02-HI/audio/s02_l00.mp3",
+          "seconds": 8.016
+        },
+        {
+          "say": "Ceramic, rubber और plastic जैसे insulators की resistivity, दस की power अठारह गुना या उससे भी ज़्यादा होती है। Semiconductors बीच में आते हैं, और थोड़ी सी impurity मिलाने से उनकी resistivity घट जाती है।",
+          "show": "Insulators: *10¹⁸ × more*",
+          "audio": "videos/P12-03-02-HI/audio/s02_l01.mp3",
+          "seconds": 17.136
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Resistivity and temperature",
+      "data": {
+        "formula": "ρ_T = ρ₀ [1 + α (T − T₀)]",
+        "size": 84,
+        "terms": [
+          [
+            "Metals",
+            "α positive: ρ rises with T"
+          ],
+          [
+            "Semiconductors",
+            "ρ falls with T"
+          ],
+          [
+            "Nichrome, manganin, constantan",
+            "ρ barely changes"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Metal की resistivity temperature के साथ बढ़ती है: rho T बराबर rho nought गुणा, एक plus alpha into T minus T nought। Alpha, resistivity का temperature coefficient है, जो metals के लिए positive होता है।",
+          "show": "ρ_T = ρ₀[1 + α(T − T₀)]",
+          "tone": "key",
+          "audio": "videos/P12-03-02-HI/audio/s03_l00.mp3",
+          "seconds": 17.352
+        },
+        {
+          "say": "क्यों? Resistivity है m बटा n e square tau। गरम करने से electrons ज़्यादा बार टकराते हैं, tau घटता है और resistivity बढ़ती है। Semiconductors में गरम करने से बहुत सारे charge carriers free हो जाते हैं, n बढ़ता है और resistivity घटती है।",
+          "show": "Metal ↑,  semiconductor *↓*",
+          "audio": "videos/P12-03-02-HI/audio/s03_l01.mp3",
+          "seconds": 21.336
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "How resistivity changes",
+      "data": {
+        "xLabel": "T",
+        "yLabel": "ρ",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.05,
+                0.12
+              ],
+              [
+                0.135,
+                0.175
+              ],
+              [
+                0.22000000000000003,
+                0.23
+              ],
+              [
+                0.305,
+                0.28500000000000003
+              ],
+              [
+                0.39,
+                0.34
+              ],
+              [
+                0.475,
+                0.395
+              ],
+              [
+                0.56,
+                0.45
+              ],
+              [
+                0.645,
+                0.505
+              ],
+              [
+                0.7300000000000001,
+                0.56
+              ],
+              [
+                0.8150000000000001,
+                0.615
+              ],
+              [
+                0.9,
+                0.67
+              ]
+            ],
+            "label": "Copper",
+            "line": 0,
+            "labelAt": 1.0
+          },
+          {
+            "points": [
+              [
+                0.05,
+                0.42
+              ],
+              [
+                0.135,
+                0.424
+              ],
+              [
+                0.22000000000000003,
+                0.428
+              ],
+              [
+                0.305,
+                0.432
+              ],
+              [
+                0.39,
+                0.436
+              ],
+              [
+                0.475,
+                0.44
+              ],
+              [
+                0.56,
+                0.444
+              ],
+              [
+                0.645,
+                0.44799999999999995
+              ],
+              [
+                0.7300000000000001,
+                0.45199999999999996
+              ],
+              [
+                0.8150000000000001,
+                0.45599999999999996
+              ],
+              [
+                0.9,
+                0.45999999999999996
+              ]
+            ],
+            "label": "Nichrome",
+            "line": 1,
+            "labelAt": 1.0
+          },
+          {
+            "points": [
+              [
+                0.05,
+                0.8999999999999999
+              ],
+              [
+                0.0925,
+                0.7477338325855047
+              ],
+              [
+                0.135,
+                0.623068838669937
+              ],
+              [
+                0.1775,
+                0.5210017743189823
+              ],
+              [
+                0.22000000000000003,
+                0.4374363298584661
+              ],
+              [
+                0.2625,
+                0.3690187305840115
+              ],
+              [
+                0.305,
+                0.3130031380062498
+              ],
+              [
+                0.3475,
+                0.26714144971094944
+              ],
+              [
+                0.39,
+                0.22959307511551053
+              ],
+              [
+                0.4325,
+                0.19885106610613268
+              ],
+              [
+                0.475,
+                0.17368163791875468
+              ],
+              [
+                0.5175000000000001,
+                0.15307465302436046
+              ],
+              [
+                0.56,
+                0.1362030807631065
+              ],
+              [
+                0.6025,
+                0.12238980570004046
+              ],
+              [
+                0.645,
+                0.1110804526051831
+              ],
+              [
+                0.6875,
+                0.10182113742900571
+              ],
+              [
+                0.7300000000000001,
+                0.09424025134182762
+              ],
+              [
+                0.7725,
+                0.08803354676667391
+              ],
+              [
+                0.8150000000000001,
+                0.08295192685572575
+              ],
+              [
+                0.8575,
+                0.0787914483591791
+              ],
+              [
+                0.9,
+                0.0753851366665367
+              ]
+            ],
+            "label": "Semiconductor",
+            "line": 2,
+            "labelAt": 0.08
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Copper की resistivity गरम होने पर लगभग सीधी line में बढ़ती है।",
+          "show": "Copper: *rises*",
+          "audio": "videos/P12-03-02-HI/audio/s04_l00.mp3",
+          "seconds": 5.688
+        },
+        {
+          "say": "Nichrome, manganin और constantan जैसे alloys में ये मुश्किल से बदलती है, इसीलिए इन्हें standard resistors में इस्तेमाल करते हैं।",
+          "show": "Nichrome: *nearly flat*",
+          "audio": "videos/P12-03-02-HI/audio/s04_l01.mp3",
+          "seconds": 10.104
+        },
+        {
+          "say": "और semiconductor की resistivity temperature बढ़ने पर तेज़ी से गिरती है।",
+          "show": "Semiconductor: *falls*",
+          "audio": "videos/P12-03-02-HI/audio/s04_l02.mp3",
+          "seconds": 5.952
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Electrical power",
+      "data": {
+        "formula": "P = I V = I² R = V² / R",
+        "size": 84,
+        "terms": [
+          [
+            "Heats",
+            "bulb filament, toaster element"
+          ],
+          [
+            "Comes from",
+            "the source (cell: chemical energy)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Drift करते charges बार-बार टकराते हैं और अपनी energy atoms को दे देते हैं, जो ज़्यादा ज़ोर से vibrate करते हैं: conductor गरम हो जाता है। Heat में जाने वाली power है P बराबर I V, जो I square R या V square बटा R भी है।",
+          "show": "P = I V = I²R = V²/R",
+          "tone": "key",
+          "audio": "videos/P12-03-02-HI/audio/s05_l00.mp3",
+          "seconds": 20.808
+        },
+        {
+          "say": "यही heat bulb के filament को चमकाती है। Energy source से आती है, cell के लिए उसकी chemical energy से।",
+          "show": "Source supplies the *energy*",
+          "audio": "videos/P12-03-02-HI/audio/s05_l01.mp3",
+          "seconds": 9.504
+        },
+        {
+          "say": "Room temperature पर पचहत्तर दशमलव तीन ohm का nichrome toaster element, दो सौ तीस volt पर दो दशमलव छह आठ ampere लेता है। उसका resistance लगभग छियासी ohm हो जाता है, यानी वो लगभग आठ सौ सैंतालीस degree Celsius तक गरम होता है!",
+          "show": "Toaster: about *847 °C*",
+          "audio": "videos/P12-03-02-HI/audio/s05_l02.mp3",
+          "seconds": 19.104
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Why high voltage?",
+      "data": {
+        "bullets": [
+          "Cable loss = I² R_c",
+          "For fixed power: loss ∝ 1/V²",
+          "So: transmit at very high voltage"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Power stations सैकड़ों kilometre लंबे cables से power भेजते हैं। तय power के लिए cables में loss, voltage के square के inversely proportional होता है। इसलिए power बहुत high voltage पर भेजी जाती है, और इसीलिए transmission lines पर high voltage danger के signs दिखते हैं।",
+          "show": "Loss ∝ *1/V²*",
+          "tone": "emph",
+          "audio": "videos/P12-03-02-HI/audio/s06_l00.mp3",
+          "seconds": 23.976
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Ohmic: straight V-I line;  diode: non-linear",
+          "ρ_T = ρ₀[1 + α(T − T₀)]",
+          "Metals ρ ↑ with T;  semiconductors ρ ↓",
+          "P = I V = I²R = V²/R;  transmit at high V"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Ohmic conductors की V-I line सीधी होती है; diode की नहीं। Metals की resistivity कम होती है और temperature के साथ बढ़ती है; semiconductors की घटती है। Power है I V या I square R, और loss कम करने के लिए transmission high voltage पर होता है।",
+          "show": "Resistivity & power",
+          "tone": "quick",
+          "audio": "videos/P12-03-02-HI/audio/s07_l00.mp3",
+          "seconds": 20.832
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: cells, emf और internal resistance।",
+          "show": "Next: *cells & emf*",
+          "audio": "videos/P12-03-02-HI/audio/s08_l00.mp3",
+          "seconds": 4.416
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-03-02-HI/audio/s08_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-03-02-EN"
+}

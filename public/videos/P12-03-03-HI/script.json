@@ -1,0 +1,163 @@
+{
+  "id": "P12-03-03-HI",
+  "format": "long",
+  "title": "Cells, EMF और Internal Resistance: आसान भाषा में",
+  "sources": [
+    "NCERT Physics Part I, Current Electricity (leph103, Reprint 2026-27): 3.10 cell: positive and negative electrodes in an electrolyte; emf = potential difference between the electrodes in open circuit; internal resistance r of the electrolyte; V = emf - I r; I = emf/(R + r); Imax = emf/r, but allowed current much lower to avoid damage; dry cells have higher internal resistance; 3.11 series: emf_eq = emf1 + emf2, r_eq = r1 + r2 (minus if a cell is reversed); parallel: 1/r_eq = 1/r1 + 1/r2, emf_eq/r_eq = emf1/r1 + emf2/r2"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Why does a battery sag?",
+      "data": {
+        "emoji": "🔋"
+      },
+      "lines": [
+        {
+          "say": "एक दशमलव पाँच volt लिखी battery, ज़ोर से काम करते वक्त पूरे एक दशमलव पाँच volt नहीं देती। बाकी voltage कहाँ जाता है?",
+          "show": "Where's the *missing voltage*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: emf, internal resistance, और cells को कैसे जोड़ें।",
+          "show": "Cells, emf, *internal resistance*"
+        }
+      ]
+    },
+    {
+      "type": "cellcircuit",
+      "title": "Emf and internal resistance",
+      "data": {
+        "emfLine": 0,
+        "internalLine": 1,
+        "labels": {
+          "emf": "Open circuit: terminal voltage = emf ε",
+          "terminal": "With current: V = ε − I r"
+        }
+      },
+      "lines": [
+        {
+          "say": "Cell में एक electrolyte में दो electrodes होते हैं। इसका emf, epsilon, electrodes के बीच का potential difference है जब कोई current नहीं बह रहा, यानी open circuit में।",
+          "show": "Emf: *open circuit* voltage",
+          "tone": "key"
+        },
+        {
+          "say": "लेकिन electrolyte का खुद का कुछ resistance होता है, internal resistance r। जब current I बहता है, तो voltage का कुछ हिस्सा cell के अंदर ही खर्च हो जाता है, इसलिए terminal voltage घट जाता है: V बराबर epsilon minus I r।",
+          "show": "V = ε − I r",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Current from a cell",
+      "data": {
+        "formula": "I = ε / (R + r)",
+        "size": 110,
+        "terms": [
+          [
+            "Terminal voltage",
+            "V = ε − I r = I R"
+          ],
+          [
+            "Maximum current (R = 0)",
+            "ε / r"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "बाहर एक resistor R लगा हो, तो current है I बराबर epsilon बटा R plus r।",
+          "show": "I = ε / (R + r)",
+          "tone": "key"
+        },
+        {
+          "say": "सबसे ज़्यादा current, R zero होने पर, epsilon बटा r होता। लेकिन cell को permanent नुकसान से बचाने के लिए उससे बहुत कम current लिया जाता है। और dry cells का internal resistance आम electrolytic cells से काफ़ी ज़्यादा होता है।",
+          "show": "Max current: ε / r"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Combining cells",
+      "data": {
+        "headers": [
+          "Connection",
+          "Equivalent emf",
+          "Equivalent r"
+        ],
+        "rows": [
+          [
+            "Series",
+            "ε₁ + ε₂  (reversed: ε₁ − ε₂)",
+            "r₁ + r₂"
+          ],
+          [
+            "Parallel",
+            "ε/r = ε₁/r₁ + ε₂/r₂",
+            "1/r = 1/r₁ + 1/r₂"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Series में emfs जुड़ते हैं और internal resistances भी जुड़ते हैं। अगर कोई cell उल्टा लगा हो, तो उसका emf घटाया जाता है।",
+          "show": "Series: *emfs add*",
+          "tone": "key"
+        },
+        {
+          "say": "Parallel में internal resistances parallel resistors की तरह जुड़ते हैं: एक बटा r बराबर एक बटा r one plus एक बटा r two। और epsilon बटा r बराबर epsilon one बटा r one plus epsilon two बटा r two।",
+          "show": "Parallel: *1/r adds*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Emf ε: open-circuit voltage",
+          "V = ε − I r;  I = ε/(R + r)",
+          "Series: ε and r add",
+          "Parallel: 1/r adds;  ε/r = ε₁/r₁ + ε₂/r₂"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Emf, cell का open-circuit voltage है। Current बहने पर terminal voltage है epsilon minus I r, और current है epsilon बटा R plus r। Series में emfs और internal resistances जुड़ते हैं; parallel में internal resistance के reciprocals जुड़ते हैं।",
+          "show": "Cells in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: Kirchhoff's rules और Wheatstone bridge।",
+          "show": "Next: *Kirchhoff's rules*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-03-03-EN"
+}

@@ -875,3 +875,250 @@ export const Drift: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Generic line graph. data: {xLabel, yLabel, curves: [{points: [[x, y], ...] (0..1 box units), color?, label?, line}], note?}
+// Each curve draws itself on its narration line; x and y are fractions of the plot box (y up).
+export const Graph: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const curves = (d.curves as {points: [number, number][]; color?: string; label?: string; line?: number; labelAt?: number}[]) ?? [];
+  const pal = [C.cyan, C.accent, POS, '#b48cff', '#7ee787'];
+  const bx = s.x + (s.vertical ? 80 : s.w * 0.14);
+  const bw = s.vertical ? s.w - 110 : s.w * 0.72;
+  const by = s.y + 140;
+  const bh = s.vertical ? s.h * 0.52 : s.h * 0.62;
+  const ox = bx + (d.originX as number ?? 0) * bw;
+  const oy = by + bh - (d.originY as number ?? 0) * bh;
+  const P = (x: number, y: number) => [bx + x * bw, by + bh - y * bh];
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <Arrow x1={bx - 10} y1={oy} x2={bx + bw + 30} y2={oy} color={C.sub} w={4} />
+        <Arrow x1={ox} y1={by + bh + 10} x2={ox} y2={by - 30} color={C.sub} w={4} />
+        <text x={bx + bw + 30} y={oy + 50} textAnchor="end" fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.sub}>{(d.xLabel as string) ?? 'x'}</text>
+        <text x={ox + 16} y={by - 20} fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.sub}>{(d.yLabel as string) ?? 'y'}</text>
+        {curves.map((c, k) => {
+          const st = at(lineStarts, c.line ?? 0);
+          const g = interpolate(frame - st, [0, 40], [0, 1], clamp);
+          if (g <= 0) return null;
+          const n = Math.max(2, Math.ceil(c.points.length * g));
+          const pts = c.points.slice(0, n);
+          const col = c.color ?? pal[k % pal.length];
+          const dstr = pts.map(([x, y], i) => `${i ? 'L' : 'M'}${P(x, y)[0].toFixed(1)},${P(x, y)[1].toFixed(1)}`).join(' ');
+          const li = Math.min(c.points.length - 1, Math.floor((c.labelAt ?? 1) * (c.points.length - 1)));
+          const [lx, ly] = P(c.points[li][0], c.points[li][1]);
+          return (
+            <g key={k}>
+              <path d={dstr} stroke={col} strokeWidth={7} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+              {c.label && g > 0.95 ? (
+                <text x={Math.min(lx + 14, bx + bw)} y={ly - 16} textAnchor={lx > bx + bw * 0.7 ? 'end' : 'start'} fontFamily={FONT} fontSize={36} fontWeight={800} fill={col}>{c.label}</text>
+              ) : null}
+            </g>
+          );
+        })}
+      </svg>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// A cell (emf ε, internal resistance r) driving a resistor R; current dots flow round the loop.
+// data: {emfLine: 0, internalLine: 1, labels: {emf, terminal}}
+export const CellCircuit: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const eA = interpolate(frame - at(lineStarts, (d.emfLine as number) ?? 0), [0, 20], [0, 1], clamp);
+  const iA = interpolate(frame - at(lineStarts, (d.internalLine as number) ?? 1), [0, 20], [0, 1], clamp);
+  const cx = s.x + s.w / 2;
+  const w = s.vertical ? s.w * 0.86 : s.w * 0.5;
+  const h = s.vertical ? s.h * 0.4 : s.h * 0.4;
+  const x0 = cx - w / 2;
+  const y0 = s.y + 160;
+  const x1 = cx + w / 2;
+  const y1 = y0 + h;
+  const per = 2 * (w + h);
+  const at2 = (t: number) => {
+    let u = ((t % 1) + 1) % 1 * per;
+    if (u < w) return [x0 + u, y0];
+    u -= w;
+    if (u < h) return [x1, y0 + u];
+    u -= h;
+    if (u < w) return [x1 - u, y1];
+    u -= w;
+    return [x0, y1 - u];
+  };
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const zig = (xa: number, y: number, len: number) => {
+    const n = 8;
+    let p = `M${xa},${y}`;
+    for (let i = 1; i <= n; i++) p += ` L${xa + (len * i) / n},${y + (i % 2 ? -22 : 22) * (i === n ? 0 : 1)}`;
+    return p;
+  };
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <rect x={x0} y={y0} width={w} height={h} fill="none" stroke={C.cyan} strokeWidth={5} />
+        {/* resistor R on the top side */}
+        <rect x={cx - 110} y={y0 - 30} width={220} height={60} fill="#0b1026" />
+        <path d={zig(cx - 100, y0, 200)} stroke="#ffffff" strokeWidth={6} fill="none" />
+        <text x={cx} y={y0 - 44} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill="#ffffff">R</text>
+        {/* cell on the bottom side, with internal resistance r */}
+        <rect x={cx - 150} y={y1 - 50} width={300} height={100} fill="#0b1026" />
+        <line x1={cx - 120} y1={y1} x2={cx - 30} y2={y1} stroke={C.cyan} strokeWidth={5} />
+        <line x1={cx - 30} y1={y1 - 50} x2={cx - 30} y2={y1 + 50} stroke="#ffffff" strokeWidth={7} />
+        <line x1={cx - 6} y1={y1 - 26} x2={cx - 6} y2={y1 + 26} stroke="#ffffff" strokeWidth={12} />
+        <line x1={cx - 6} y1={y1} x2={cx + 30} y2={y1} stroke={C.cyan} strokeWidth={5} />
+        <path d={zig(cx + 30, y1, 90)} stroke={POS} strokeWidth={5} fill="none" opacity={iA} />
+        {iA < 1 ? <line x1={cx + 30} y1={y1} x2={cx + 120} y2={y1} stroke={C.cyan} strokeWidth={5} opacity={1 - iA} /> : null}
+        <line x1={cx + 120} y1={y1} x2={cx + 150} y2={y1} stroke={C.cyan} strokeWidth={5} />
+        <text x={cx - 18} y={y1 + 95} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill={C.accent} opacity={eA}>ε</text>
+        <text x={cx + 75} y={y1 + 70} textAnchor="middle" fontFamily={FONT} fontSize={36} fontWeight={800} fill={POS} opacity={iA}>r</text>
+        <rect x={cx - 170} y={y1 - 80} width={340} height={190} rx={20} fill="none" stroke={C.sub} strokeWidth={2} strokeDasharray="10 8" opacity={iA} />
+        {Array.from({length: 10}).map((_, k) => {
+          const [px, py] = at2(k / 10 + frame / 200);
+          return <circle key={k} cx={px} cy={py} r={9} fill={C.accent} opacity={eA} />;
+        })}
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={y1 + 140} w={tagW} p={eA} color={C.accent} size={34}>{lb.emf ?? 'Open circuit: terminal voltage = emf ε'}</Tag>
+      <Tag x={s.x + (s.w - tagW) / 2} y={y1 + 225} w={tagW} p={iA} color={POS} size={34}>{lb.terminal ?? 'With current: V = ε − I r'}</Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Kirchhoff's junction rule: currents in = currents out at a node; loop rule tag.
+// data: {junctionLine: 0, loopLine: 1, labels: {junction, loop}}
+export const Junction: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const jA = interpolate(frame - at(lineStarts, (d.junctionLine as number) ?? 0), [0, 20], [0, 1], clamp);
+  const lA = interpolate(frame - at(lineStarts, (d.loopLine as number) ?? 1), [0, 20], [0, 1], clamp);
+  const cx = s.x + (s.vertical ? s.w / 2 : s.w * 0.27);
+  const cy = s.y + (s.vertical ? s.h * 0.24 : s.h * 0.4);
+  const L = s.vertical ? 230 : 220;
+  const lx = s.vertical ? s.x + s.w / 2 : s.x + s.w * 0.74;
+  const ly = s.vertical ? s.y + s.h * 0.72 : cy;
+  const lw = s.vertical ? 300 : 340;
+  const lh = s.vertical ? 220 : 260;
+  const t = (frame % 40) / 40;
+  const dots = (x1: number, y1: number, x2: number, y2: number, k: number) =>
+    [0, 0.5].map((o) => {
+      const u = (t + o) % 1;
+      return <circle key={`${k}-${o}`} cx={x1 + (x2 - x1) * u} cy={y1 + (y2 - y1) * u} r={9} fill={C.accent} />;
+    });
+  const per = 2 * (lw + lh);
+  const loopPt = (u: number) => {
+    let v = (((u % 1) + 1) % 1) * per;
+    const X0 = lx - lw / 2;
+    const Y0 = ly - lh / 2;
+    if (v < lw) return [X0 + v, Y0];
+    v -= lw;
+    if (v < lh) return [X0 + lw, Y0 + v];
+    v -= lh;
+    if (v < lw) return [X0 + lw - v, Y0 + lh];
+    v -= lw;
+    return [X0, Y0 + lh - v];
+  };
+  const [mx, my] = loopPt(frame / 150);
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <g opacity={jA}>
+          <line x1={cx - L} y1={cy} x2={cx} y2={cy} stroke={C.cyan} strokeWidth={6} />
+          <line x1={cx} y1={cy} x2={cx + L * 0.8} y2={cy - L * 0.6} stroke={C.cyan} strokeWidth={6} />
+          <line x1={cx} y1={cy} x2={cx + L * 0.8} y2={cy + L * 0.6} stroke={C.cyan} strokeWidth={6} />
+          {dots(cx - L, cy, cx, cy, 0)}
+          {dots(cx, cy, cx + L * 0.8, cy - L * 0.6, 1)}
+          {dots(cx, cy, cx + L * 0.8, cy + L * 0.6, 2)}
+          <circle cx={cx} cy={cy} r={16} fill="#ffffff" />
+          <text x={cx - L * 0.55} y={cy - 24} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill={C.accent}>3 A</text>
+          <text x={cx + L * 0.55} y={cy - L * 0.55} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill={C.accent}>2 A</text>
+          <text x={cx + L * 0.55} y={cy + L * 0.55 + 40} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill={C.accent}>1 A</text>
+        </g>
+        <g opacity={lA}>
+          <rect x={lx - lw / 2} y={ly - lh / 2} width={lw} height={lh} fill="none" stroke={C.cyan} strokeWidth={5} />
+          <text x={lx} y={ly - lh / 2 - 20} textAnchor="middle" fontFamily={FONT} fontSize={36} fontWeight={800} fill={POS}>+ε</text>
+          <text x={lx + lw / 2 + 20} y={ly + 12} fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.sub}>−IR₁</text>
+          <text x={lx} y={ly + lh / 2 + 46} textAnchor="middle" fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.sub}>−IR₂</text>
+          <circle cx={mx} cy={my} r={14} fill={POS} />
+          <text x={lx} y={ly + 14} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={900} fill={C.accent}>Σ ΔV = 0</text>
+        </g>
+      </svg>
+      <Tag x={s.vertical ? s.x : cx - 320} y={s.vertical ? cy + L * 0.6 + 70 : cy + L * 0.6 + 80} w={s.vertical ? s.w : 640} p={jA} color={C.accent} size={32}>
+        {lb.junction ?? 'Junction: current in = current out'}
+      </Tag>
+      <Tag x={s.vertical ? s.x : lx - 320} y={s.vertical ? ly + lh / 2 + 80 : cy + L * 0.6 + 80} w={s.vertical ? s.w : 640} p={lA} color={POS} size={32}>
+        {lb.loop ?? 'Loop: potential changes add to zero'}
+      </Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Wheatstone bridge: four resistors in a diamond, galvanometer across the middle; balance gives zero deflection.
+// data: {bridgeLine: 0, balanceLine: 1, labels: {bridge, balance}}
+export const Bridge: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const bA = interpolate(frame - at(lineStarts, (d.bridgeLine as number) ?? 0), [0, 20], [0, 1], clamp);
+  const balT = at(lineStarts, (d.balanceLine as number) ?? 1);
+  const bal = interpolate(frame - balT, [0, 30], [0, 1], clamp);
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.4 : s.h * 0.38);
+  const R = s.vertical ? 300 : 220;
+  const A: [number, number] = [cx - R, cy];
+  const B: [number, number] = [cx, cy - R * 0.8];
+  const Cc: [number, number] = [cx + R, cy];
+  const D: [number, number] = [cx, cy + R * 0.8];
+  const res = (p: [number, number], q: [number, number], label: string, k: number) => {
+    const mx = (p[0] + q[0]) / 2;
+    const my = (p[1] + q[1]) / 2;
+    const ang = (Math.atan2(q[1] - p[1], q[0] - p[0]) * 180) / Math.PI;
+    const off = my < cy ? -56 : 76;
+    return (
+      <g key={k}>
+        <line x1={p[0]} y1={p[1]} x2={q[0]} y2={q[1]} stroke={C.cyan} strokeWidth={5} />
+        <rect x={mx - 55} y={my - 20} width={110} height={40} rx={6} fill="#0b1026" stroke="#ffffff" strokeWidth={5} transform={`rotate(${ang} ${mx} ${my})`} />
+        <text x={mx + (mx < cx ? -40 : 40)} y={my + off} textAnchor="middle" fontFamily={FONT} fontSize={38} fontWeight={800} fill={C.accent}>{label}</text>
+      </g>
+    );
+  };
+  const needle = (1 - bal) * 35;
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}} opacity={bA}>
+        {res(A, B, 'R₁', 0)}
+        {res(B, Cc, 'R₂', 1)}
+        {res(A, D, 'R₃', 2)}
+        {res(D, Cc, 'R₄', 3)}
+        <line x1={B[0]} y1={B[1]} x2={D[0]} y2={D[1]} stroke={C.cyan} strokeWidth={5} />
+        <circle cx={cx} cy={cy} r={50} fill="#0b1026" stroke="#ffffff" strokeWidth={5} />
+        <text x={cx} y={cy + 44} textAnchor="middle" fontFamily={FONT} fontSize={26} fontWeight={800} fill="#ffffff">G</text>
+        <line x1={cx} y1={cy + 18} x2={cx + Math.sin((needle * Math.PI) / 180) * 40} y2={cy + 18 - Math.cos((needle * Math.PI) / 180) * 40} stroke={POS} strokeWidth={5} />
+        <line x1={A[0]} y1={A[1]} x2={A[0] - 60} y2={A[1]} stroke={C.cyan} strokeWidth={5} />
+        <line x1={Cc[0]} y1={Cc[1]} x2={Cc[0] + 60} y2={Cc[1]} stroke={C.cyan} strokeWidth={5} />
+        <line x1={A[0] - 60} y1={A[1]} x2={A[0] - 60} y2={D[1] + 90} stroke={C.cyan} strokeWidth={5} />
+        <line x1={Cc[0] + 60} y1={Cc[1]} x2={Cc[0] + 60} y2={D[1] + 90} stroke={C.cyan} strokeWidth={5} />
+        <line x1={A[0] - 60} y1={D[1] + 90} x2={cx - 14} y2={D[1] + 90} stroke={C.cyan} strokeWidth={5} />
+        <line x1={cx + 14} y1={D[1] + 90} x2={Cc[0] + 60} y2={D[1] + 90} stroke={C.cyan} strokeWidth={5} />
+        <line x1={cx - 14} y1={D[1] + 60} x2={cx - 14} y2={D[1] + 120} stroke="#ffffff" strokeWidth={6} />
+        <line x1={cx + 14} y1={D[1] + 75} x2={cx + 14} y2={D[1] + 105} stroke="#ffffff" strokeWidth={10} />
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={D[1] + 150} w={tagW} p={bA} color={C.cyan} size={34}>{lb.bridge ?? 'Galvanometer G across the middle'}</Tag>
+      <Tag x={s.x + (s.w - tagW) / 2} y={D[1] + 235} w={tagW} p={bal} color={C.accent} size={38}>{lb.balance ?? 'Balanced (no deflection): R₂/R₁ = R₄/R₃'}</Tag>
+    </div>
+  );
+};
