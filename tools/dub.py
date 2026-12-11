@@ -3,6 +3,7 @@
 Usage (from the studio folder):
     python -X utf8 tools/dub.py extract <ID> <out.json>          # list the say lines to translate
     python -X utf8 tools/dub.py build <ID> <lines.json> [LANG]    # write public/videos/<ID>-<LANG>/script.json
+                                                              # (English master GS-01-EN + HI -> GS-01-HI)
 
 lines.json maps "sNN_lMM" -> translated say text, plus optional "title" (the dub's video title).
 On-screen text: every string in the scenes (captions, titles, table cells...) that appears as a key in
@@ -14,7 +15,7 @@ import json
 import sys
 from pathlib import Path
 
-VOICES = {"EN": ("en-US-AndrewNeural", "+0%")}
+VOICES = {"EN": ("en-US-AndrewNeural", "+0%"), "HI": ("hi-IN-MadhurNeural", "+5%"), "ES": ("es-ES-AlvaroNeural", "+0%")}
 ROOT = Path(__file__).resolve().parent.parent / "public" / "videos"
 DUBS = Path(__file__).resolve().parents[2] / "01_Video_Plan" / "dubs"
 
@@ -63,7 +64,9 @@ def build(vid, lines_path, lang="EN"):
     for k, _, line in keys(s):
         line["say"] = tr[k].strip()
     s["scenes"] = remap(s["scenes"], screen_map(lang))
-    new_id = f"{vid}-{lang}"
+    # An English master (<base>-EN) dubs to <base>-<LANG>; a Hindi master <ID> dubs to <ID>-<LANG>.
+    base = vid[:-3] if vid.endswith("-EN") and lang != "EN" else vid
+    new_id = f"{base}-{lang}"
     s["id"] = new_id
     s["dub_of"] = vid
     s["language"] = lang
