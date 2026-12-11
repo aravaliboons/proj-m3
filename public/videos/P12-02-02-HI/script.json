@@ -1,0 +1,234 @@
+{
+  "id": "P12-02-02-HI",
+  "format": "long",
+  "title": "Potential Energy, Conductors और Dielectrics: आसान भाषा में",
+  "sources": [
+    "NCERT Physics Part I, Electrostatic Potential and Capacitance (leph102, Reprint 2026-27): 2.7 potential energy of two charges U = q1 q2/(4 pi eps0 r12), positive for like charges, negative for unlike; three charges: sum over pairs; independent of how assembled; 2.8.1 potential energy of q in an external potential: q V; 2.8.3 dipole in uniform field U = -p E cos(theta) = -p.E, no net force, torque; 2.9 conductors: free electrons; E = 0 inside; field normal to the surface; excess charge only on the surface; potential constant throughout and on the surface; E = sigma/eps0 just outside; electrostatic shielding: field inside a charge-free cavity is zero, protects sensitive instruments; Example 2.7(d): bird on a power line, current needs a potential difference; 2.10 dielectrics: no free charges; external field induces dipoles (non-polar: oxygen, hydrogen; polar: water, hydrogen chloride align); surface charges oppose and only reduce the field (conductor cancels it)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Stored in the arrangement",
+      "data": {
+        "emoji": "⚙️"
+      },
+      "lines": [
+        {
+          "say": "दो like charges को पास-पास धकेलकर छोड़ दो: वो उड़कर दूर चले जाते हैं। Energy इस बात में जमा थी कि charges कैसे रखे गए थे। आज वो energy निकालेंगे, और देखेंगे कि metals और insulators electric field में इतना अलग behave क्यों करते हैं।",
+          "show": "Energy in the *arrangement*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: potential energy, conductors, और dielectrics।",
+          "show": "Energy, conductors, *dielectrics*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Energy of two charges",
+      "data": {
+        "formula": "U = q₁ q₂ / (4πε₀ r)",
+        "size": 96,
+        "terms": [
+          [
+            "Like charges",
+            "U positive"
+          ],
+          [
+            "Unlike charges",
+            "U negative"
+          ],
+          [
+            "Many charges",
+            "sum over all pairs"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो charges की potential energy वो work है जो उन्हें बहुत दूर से r दूरी तक लाने में लगता है: U बराबर q one q two बटा चार pi epsilon nought r।",
+          "show": "U = q₁q₂ / (4πε₀ r)",
+          "tone": "key"
+        },
+        {
+          "say": "Like charges के लिए ये positive है: उन्हें पास धकेलना पड़ता है। Unlike charges के लिए negative। तीन या ज़्यादा charges हों, तो हर जोड़ी की energy जोड़ दो। और result इस पर depend नहीं करता कि charges किस order में लाए गए।",
+          "show": "More charges: add *every pair*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Energy in an external field",
+      "data": {
+        "formula": "U = −p · E = −p E cos θ",
+        "size": 84,
+        "terms": [
+          [
+            "Charge q in potential V",
+            "q V"
+          ],
+          [
+            "Dipole along the field",
+            "lowest energy"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक अकेला charge q, जहाँ बाहरी potential V है, उसकी potential energy है q V।",
+          "show": "U = q V"
+        },
+        {
+          "say": "Uniform field में dipole पर net force नहीं लगता, सिर्फ़ torque लगता है। उसकी potential energy है minus p E cos theta, जो सबसे कम तब होती है जब dipole field के along हो।",
+          "show": "U = −p E cos θ",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "slab",
+      "title": "Conductor vs dielectric",
+      "data": {
+        "condLine": 0,
+        "dielLine": 1,
+        "labels": {
+          "cond": "Conductor: induced charges make E = 0 inside",
+          "diel": "Dielectric: field inside is only reduced"
+        }
+      },
+      "lines": [
+        {
+          "say": "एक metal को electric field में रखो। उसके free electrons तब तक चलते हैं जब तक उनके पीछे छूटे charges अंदर के field को पूरी तरह cancel न कर दें। Conductor के अंदर electrostatic field zero होता है।",
+          "show": "Conductor: *E = 0 inside*",
+          "tone": "key"
+        },
+        {
+          "say": "Dielectric, यानी insulator, में free charges नहीं होते। Field सिर्फ़ उसके molecules को खींचकर या घुमाकर छोटे-छोटे dipoles बना सकता है। उनके surface charges field का विरोध करते हैं, लेकिन उसे सिर्फ़ कम करते हैं, cancel कभी नहीं करते।",
+          "show": "Dielectric: field *reduced*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Rules for conductors",
+      "data": {
+        "bullets": [
+          "Field inside = 0",
+          "Field at the surface: normal to it",
+          "Excess charge: only on the surface",
+          "Potential: same everywhere in and on it",
+          "Just outside: E = σ/ε₀"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "रुके हुए conductor के लिए: अंदर field zero है, और surface के ठीक बाहर field, surface से ninety degree पर होता है।",
+          "show": "Field ⊥ *surface*"
+        },
+        {
+          "say": "कोई भी extra charge सिर्फ़ surface पर रहता है। पूरा conductor, अंदर और surface पर, एक ही constant potential पर होता है। और surface के ठीक बाहर field है sigma बटा epsilon nought।",
+          "show": "Charge only on the *surface*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Electrostatic shielding",
+      "data": {
+        "bullets": [
+          "Charge-free cavity inside a conductor: E = 0",
+          "True for any shape and any outside field",
+          "Used to protect sensitive instruments"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक खोखले conductor के अंदर अगर कोई charge न हो, तो उसकी cavity में field zero होता है, बाहर चाहे जो charges या fields हों। इसे electrostatic shielding कहते हैं, और इससे sensitive instruments को बचाया जाता है।",
+          "show": "Hollow conductor = *shield*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Polar and non-polar",
+      "data": {
+        "bullets": [
+          "Non-polar (oxygen, hydrogen): dipoles induced",
+          "Polar (water, hydrogen chloride): dipoles line up",
+          "Result: net dipole moment along the field"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Oxygen और hydrogen जैसे non-polar molecules में field charges को अलग खींचकर dipole बना देता है। पानी और hydrogen chloride जैसे polar molecules में dipoles पहले से होते हैं, और field उन्हें line में कर देता है। दोनों तरह से dielectric polarised हो जाता है।",
+          "show": "Dielectric gets *polarised*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Two charges: U = q₁q₂/(4πε₀r);  dipole: U = −pE cos θ",
+          "Conductor: E = 0 inside, charge on surface",
+          "Hollow conductor: shields its cavity",
+          "Dielectric: polarised, field reduced"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। दो charges में U बराबर q one q two बटा चार pi epsilon nought r जमा होती है; field में dipole में minus p E cos theta। Conductor में अंदर field zero है, charge surface पर रहता है, और खोखला conductor अपने अंदर को shield करता है। Dielectric polarised होकर field को सिर्फ़ कम करता है।",
+          "show": "Energy, metals, *insulators*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: capacitors, वो charge कैसे जमा करते हैं, और dielectrics उन्हें बेहतर कैसे बनाते हैं।",
+          "show": "Next: *capacitors*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-02-02-EN"
+}
