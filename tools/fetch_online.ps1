@@ -12,7 +12,12 @@ foreach ($pair in $args) {
   & $gh run watch $runId --repo $repo --exit-status --interval 20 *> $null
   $info = & $gh run view $runId --repo $repo --json conclusion,createdAt,updatedAt | ConvertFrom-Json
   $mins = (([datetime]$info.updatedAt) - ([datetime]$info.createdAt)).TotalMinutes
-  if ($info.conclusion -ne 'success') { "FAILED $vid (run $runId): $($info.conclusion)"; continue }
+  if ($info.conclusion -ne 'success') {
+    # a failed cleanup step leaves the joined video intact: accept the run if its video artifact exists
+    $names = & $gh api "repos/$repo/actions/runs/$runId/artifacts" --jq '.artifacts[].name'
+    if (-not ($names -contains "video-$vid")) { "FAILED $vid (run $runId): $($info.conclusion)"; continue }
+    "NOTE $vid (run $runId): run $($info.conclusion) but the video artifact exists; fetching it"
+  }
   $tmp = "$out\_dl_$vid"
   New-Item -ItemType Directory -Force $tmp | Out-Null
   & $gh run download $runId --repo $repo -n "video-$vid" -D $tmp

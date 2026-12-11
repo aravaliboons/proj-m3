@@ -1,0 +1,844 @@
+{
+ "id": "P12-11-01-EN",
+ "format": "long",
+ "title": "The Photoelectric Effect: Hertz, Lenard and Einstein's Equation",
+ "sources": [
+  "NCERT Physics Part II, Dual Nature of Radiation and Matter (leph203, Reprint 2026-27): 11.2 work function = minimum energy for an electron to escape a metal surface, in eV (1 eV = 1.602e-19 J); emission by heating (thermionic), strong field (field emission) or light (photoelectric); 11.3.1 Hertz (1887) found sparks across the detector loop were enhanced when the emitter plate was lit by ultraviolet light; 11.3.2 Hallwachs and Lenard (1886-1902): ultraviolet on the emitter plate of an evacuated tube makes a current flow, which stops when the light stops; negatively charged zinc plate loses charge under UV; no emission below a threshold frequency that depends on the material; zinc, cadmium, magnesium respond only to UV; alkali metals (lithium, sodium, potassium, caesium, rubidium) respond even to visible light; 11.4 apparatus: evacuated tube, emitter C, collector A, quartz window, variable potential; photocurrent proportional to intensity; saturation current; stopping potential V0 where the current becomes zero, Kmax = e V0; stopping potential independent of intensity; higher frequency -> larger stopping potential; V0 linear in frequency with a threshold nu0; emission instantaneous (~1e-9 s); 11.5 wave theory predicts Kmax rising with intensity, no threshold, and a delay of hours - contradicting observations; 11.6 Einstein (1905): light energy in quanta h nu; one electron absorbs one quantum; Kmax = h nu - phi0; threshold nu0 = phi0/h; intensity = number of quanta; V0 = (h/e) nu - phi0/e, slope h/e; Millikan (1906-1916) tried to disprove it and instead confirmed it and measured h; Einstein Nobel Prize 1921; example: caesium work function 2.14 eV -> threshold 5.16e14 Hz"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Light that knocks out electrons",
+   "data": {
+    "emoji": "⚡"
+   },
+   "lines": [
+    {
+     "say": "Shine ultraviolet light on a clean zinc plate, and electrons fly out of it. Shine a much brighter red light, and nothing happens at all. The wave theory of light couldn't explain this. Einstein could.",
+     "show": "Bright red: *nothing*. Dim UV: *electrons!*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: the photoelectric effect.",
+     "show": "The *photoelectric effect*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Getting electrons out of a metal",
+   "data": {
+    "bullets": [
+     "Work function φ₀: minimum escape energy",
+     "Heating: thermionic emission",
+     "Strong field: field emission",
+     "Light: photoelectric emission"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Metals have free electrons, but they can't simply leave: the positive ions pull them back. The minimum energy an electron needs to escape the surface is the work function, measured in electron volts. One electron volt is one point six times ten to the minus nineteen joules.",
+     "show": "Work function *φ₀*",
+     "tone": "key"
+    },
+    {
+     "say": "That energy can come from heating the metal, from a very strong electric field, or from light of a suitable frequency. When light does it, it's called the photoelectric effect, and the electrons are photoelectrons.",
+     "show": "Heat, field, or *light*"
+    }
+   ]
+  },
+  {
+   "type": "photoelectric",
+   "title": "Hertz and Lenard",
+   "data": {
+    "states": [
+     {
+      "color": "#c77dff",
+      "n": 2,
+      "emit": true,
+      "label": "ultraviolet",
+      "tag": "Ultraviolet light on the emitter plate"
+     },
+     {
+      "color": "#c77dff",
+      "n": 2,
+      "emit": true,
+      "label": "ultraviolet",
+      "tag": "Electrons from C reach A: current flows"
+     },
+     {
+      "color": "#ff6b6b",
+      "n": 3,
+      "emit": false,
+      "label": "low frequency",
+      "tag": "Below the threshold frequency: no emission",
+      "tagColor": "#ff6b6b"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "In eighteen eighty seven, Heinrich Hertz noticed that sparks in his detector got stronger when the emitter was lit with ultraviolet light.",
+     "show": "Hertz, 1887: *UV helps sparks*"
+    },
+    {
+     "say": "Lenard shone ultraviolet light on the emitter plate inside an evacuated tube. A current flowed through the circuit, and it stopped the moment the light was switched off. Electrons were being knocked out of the plate and collected by the positive plate.",
+     "show": "UV on → *current flows*",
+     "tone": "key"
+    },
+    {
+     "say": "And below a certain threshold frequency, which depends on the metal, no electrons came out at all. Zinc responds only to ultraviolet, but alkali metals like sodium and caesium respond even to visible light.",
+     "show": "Below threshold: *no electrons*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "Intensity and voltage",
+   "data": {
+    "xLabel": "collector potential",
+    "yLabel": "photocurrent",
+    "originX": 0.3,
+    "originY": 0.0,
+    "curves": [
+     {
+      "points": [
+       [
+        0.02,
+        0.0
+       ],
+       [
+        0.12,
+        0.0
+       ],
+       [
+        0.142,
+        0.063
+       ],
+       [
+        0.164,
+        0.114
+       ],
+       [
+        0.186,
+        0.157
+       ],
+       [
+        0.208,
+        0.191
+       ],
+       [
+        0.23,
+        0.22
+       ],
+       [
+        0.252,
+        0.243
+       ],
+       [
+        0.274,
+        0.262
+       ],
+       [
+        0.296,
+        0.278
+       ],
+       [
+        0.318,
+        0.291
+       ],
+       [
+        0.34,
+        0.302
+       ],
+       [
+        0.362,
+        0.31
+       ],
+       [
+        0.384,
+        0.317
+       ],
+       [
+        0.406,
+        0.323
+       ],
+       [
+        0.428,
+        0.328
+       ],
+       [
+        0.45,
+        0.332
+       ],
+       [
+        0.472,
+        0.335
+       ],
+       [
+        0.494,
+        0.338
+       ],
+       [
+        0.516,
+        0.34
+       ],
+       [
+        0.538,
+        0.342
+       ],
+       [
+        0.56,
+        0.343
+       ],
+       [
+        0.582,
+        0.345
+       ],
+       [
+        0.604,
+        0.346
+       ],
+       [
+        0.626,
+        0.346
+       ],
+       [
+        0.648,
+        0.347
+       ],
+       [
+        0.67,
+        0.348
+       ],
+       [
+        0.692,
+        0.348
+       ],
+       [
+        0.714,
+        0.348
+       ],
+       [
+        0.736,
+        0.349
+       ],
+       [
+        0.758,
+        0.349
+       ],
+       [
+        0.78,
+        0.349
+       ],
+       [
+        0.802,
+        0.349
+       ],
+       [
+        0.824,
+        0.349
+       ],
+       [
+        0.846,
+        0.349
+       ],
+       [
+        0.868,
+        0.35
+       ],
+       [
+        0.89,
+        0.35
+       ],
+       [
+        0.912,
+        0.35
+       ],
+       [
+        0.934,
+        0.35
+       ],
+       [
+        0.956,
+        0.35
+       ],
+       [
+        0.978,
+        0.35
+       ],
+       [
+        1.0,
+        0.35
+       ]
+      ],
+      "line": 1,
+      "label": "I₁",
+      "labelAt": 0.95
+     },
+     {
+      "points": [
+       [
+        0.02,
+        0.0
+       ],
+       [
+        0.12,
+        0.0
+       ],
+       [
+        0.142,
+        0.108
+       ],
+       [
+        0.164,
+        0.196
+       ],
+       [
+        0.186,
+        0.269
+       ],
+       [
+        0.208,
+        0.328
+       ],
+       [
+        0.23,
+        0.377
+       ],
+       [
+        0.252,
+        0.417
+       ],
+       [
+        0.274,
+        0.45
+       ],
+       [
+        0.296,
+        0.477
+       ],
+       [
+        0.318,
+        0.499
+       ],
+       [
+        0.34,
+        0.517
+       ],
+       [
+        0.362,
+        0.532
+       ],
+       [
+        0.384,
+        0.544
+       ],
+       [
+        0.406,
+        0.554
+       ],
+       [
+        0.428,
+        0.562
+       ],
+       [
+        0.45,
+        0.569
+       ],
+       [
+        0.472,
+        0.575
+       ],
+       [
+        0.494,
+        0.579
+       ],
+       [
+        0.516,
+        0.583
+       ],
+       [
+        0.538,
+        0.586
+       ],
+       [
+        0.56,
+        0.589
+       ],
+       [
+        0.582,
+        0.591
+       ],
+       [
+        0.604,
+        0.592
+       ],
+       [
+        0.626,
+        0.594
+       ],
+       [
+        0.648,
+        0.595
+       ],
+       [
+        0.67,
+        0.596
+       ],
+       [
+        0.692,
+        0.597
+       ],
+       [
+        0.714,
+        0.597
+       ],
+       [
+        0.736,
+        0.598
+       ],
+       [
+        0.758,
+        0.598
+       ],
+       [
+        0.78,
+        0.598
+       ],
+       [
+        0.802,
+        0.599
+       ],
+       [
+        0.824,
+        0.599
+       ],
+       [
+        0.846,
+        0.599
+       ],
+       [
+        0.868,
+        0.599
+       ],
+       [
+        0.89,
+        0.599
+       ],
+       [
+        0.912,
+        0.6
+       ],
+       [
+        0.934,
+        0.6
+       ],
+       [
+        0.956,
+        0.6
+       ],
+       [
+        0.978,
+        0.6
+       ],
+       [
+        1.0,
+        0.6
+       ]
+      ],
+      "line": 2,
+      "label": "I₂",
+      "labelAt": 0.95,
+      "color": "#ffcc33"
+     },
+     {
+      "points": [
+       [
+        0.02,
+        0.0
+       ],
+       [
+        0.12,
+        0.0
+       ],
+       [
+        0.142,
+        0.153
+       ],
+       [
+        0.164,
+        0.278
+       ],
+       [
+        0.186,
+        0.381
+       ],
+       [
+        0.208,
+        0.465
+       ],
+       [
+        0.23,
+        0.534
+       ],
+       [
+        0.252,
+        0.591
+       ],
+       [
+        0.274,
+        0.637
+       ],
+       [
+        0.296,
+        0.676
+       ],
+       [
+        0.318,
+        0.707
+       ],
+       [
+        0.34,
+        0.733
+       ],
+       [
+        0.362,
+        0.754
+       ],
+       [
+        0.384,
+        0.771
+       ],
+       [
+        0.406,
+        0.785
+       ],
+       [
+        0.428,
+        0.797
+       ],
+       [
+        0.45,
+        0.806
+       ],
+       [
+        0.472,
+        0.814
+       ],
+       [
+        0.494,
+        0.821
+       ],
+       [
+        0.516,
+        0.826
+       ],
+       [
+        0.538,
+        0.83
+       ],
+       [
+        0.56,
+        0.834
+       ],
+       [
+        0.582,
+        0.837
+       ],
+       [
+        0.604,
+        0.839
+       ],
+       [
+        0.626,
+        0.841
+       ],
+       [
+        0.648,
+        0.843
+       ],
+       [
+        0.67,
+        0.844
+       ],
+       [
+        0.692,
+        0.845
+       ],
+       [
+        0.714,
+        0.846
+       ],
+       [
+        0.736,
+        0.847
+       ],
+       [
+        0.758,
+        0.847
+       ],
+       [
+        0.78,
+        0.848
+       ],
+       [
+        0.802,
+        0.848
+       ],
+       [
+        0.824,
+        0.848
+       ],
+       [
+        0.846,
+        0.849
+       ],
+       [
+        0.868,
+        0.849
+       ],
+       [
+        0.89,
+        0.849
+       ],
+       [
+        0.912,
+        0.849
+       ],
+       [
+        0.934,
+        0.849
+       ],
+       [
+        0.956,
+        0.85
+       ],
+       [
+        0.978,
+        0.85
+       ],
+       [
+        1.0,
+        0.85
+       ]
+      ],
+      "line": 2,
+      "label": "I₃",
+      "labelAt": 0.95,
+      "color": "#ff6b6b"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "In the experiment, we can change the intensity and frequency of the light, and the voltage of the collector. More intense light gives a bigger photocurrent, in direct proportion: more electrons come out each second.",
+     "show": "Current ∝ *intensity*"
+    },
+    {
+     "say": "Make the collector more positive and the current rises to a maximum, the saturation current, when every emitted electron is collected. Make it negative, and fewer electrons get through, until at the stopping potential, minus V nought, the current is zero.",
+     "show": "Saturation and *stopping potential*",
+     "tone": "key"
+    },
+    {
+     "say": "Notice: brighter light raises the saturation current, but the stopping potential stays the same. So the maximum kinetic energy of the electrons, e V nought, doesn't depend on intensity.",
+     "show": "V₀ independent of *intensity*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "Frequency and stopping potential",
+   "data": {
+    "xLabel": "frequency ν",
+    "yLabel": "stopping potential V₀",
+    "originX": 0.0,
+    "originY": 0.0,
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.3,
+        0.0
+       ]
+      ],
+      "line": 1,
+      "dash": true,
+      "color": "#b9c3ff"
+     },
+     {
+      "points": [
+       [
+        0.3,
+        0.0
+       ],
+       [
+        0.95,
+        0.85
+       ]
+      ],
+      "line": 1,
+      "label": "ν₀ here",
+      "labelAt": 0.02
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now keep the intensity fixed and change the frequency. Higher frequency needs a larger stopping potential: the electrons come out with more energy.",
+     "show": "Higher ν → *larger V₀*"
+    },
+    {
+     "say": "Plot the stopping potential against frequency, and you get a straight line. It starts at a threshold frequency nu nought, below which there is no emission, however intense the light. And emission is instant, within about a billionth of a second, even with very dim light.",
+     "show": "Straight line from *ν₀*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Where the wave theory fails",
+   "data": {
+    "bullets": [
+     "Wave theory: brighter → faster electrons ✗",
+     "Wave theory: no threshold ✗",
+     "Wave theory: delay of hours ✗",
+     "Observed: depends on frequency, instant"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "The wave theory says the energy is spread continuously over the wave. Then brighter light should give faster electrons; any frequency should work if the light is intense enough; and with dim light, an electron should take hours to collect enough energy.",
+     "show": "Waves predict the *wrong* things"
+    },
+    {
+     "say": "All three predictions are wrong. The energy of the electrons depends on frequency, not intensity; there is a threshold; and emission is instant.",
+     "show": "Wrong on *all three*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Einstein's photoelectric equation",
+   "data": {
+    "formula": "K(max) = eV₀ = hν − φ₀",
+    "size": 86,
+    "terms": [
+     [
+      "Threshold frequency",
+      "ν₀ = φ₀ / h"
+     ],
+     [
+      "Intensity",
+      "number of quanta per second"
+     ],
+     [
+      "Slope of V₀ vs ν",
+      "h / e"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "In nineteen oh five, Einstein proposed that light energy comes in packets, or quanta, each of energy h nu, where h is Planck's constant. One electron absorbs one whole quantum. It uses the work function to escape, and the rest is its kinetic energy.",
+     "show": "K(max) = hν − φ₀",
+     "tone": "key"
+    },
+    {
+     "say": "This explains everything. The maximum kinetic energy rises linearly with frequency. Emission needs h nu greater than the work function, so the threshold frequency is phi nought over h. Intensity only sets how many quanta arrive, and so how many electrons. And absorbing one quantum is instant.",
+     "show": "Threshold ν₀ = φ₀ / h"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Millikan's surprise",
+   "data": {
+    "bullets": [
+     "Millikan, 1906–1916",
+     "Slope h/e → Planck's constant",
+     "Einstein: Nobel Prize, 1921",
+     "Caesium: φ₀ = 2.14 eV, ν₀ ≈ 5.16 × 10¹⁴ Hz"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Robert Millikan spent ten years trying to prove Einstein wrong. Instead, his precise measurements of the stopping potential against frequency confirmed the equation, and the slope, h over e, gave an accurate value of Planck's constant. Einstein won the Nobel Prize in nineteen twenty one for this work.",
+     "show": "Tried to disprove, *confirmed* it"
+    },
+    {
+     "say": "For example, caesium has a work function of two point one four electron volts, so its threshold frequency is about five point one six times ten to the fourteen hertz.",
+     "show": "Caesium: ν₀ ≈ *5.16 × 10¹⁴ Hz*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Current ∝ intensity",
+     "V₀ depends on ν, not intensity",
+     "Threshold ν₀ = φ₀/h",
+     "K(max) = hν − φ₀"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Light of high enough frequency knocks electrons out of a metal. The current grows with intensity, but the stopping potential depends only on frequency, starting at a threshold, and emission is instant. Einstein explained it with light quanta: K max equals h nu minus the work function.",
+     "show": "Photoelectric effect in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: matter waves and the de Broglie relation.",
+     "show": "Next: *matter waves*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

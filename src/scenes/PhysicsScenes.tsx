@@ -2273,3 +2273,90 @@ export const WaveOptics: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Photoelectric effect: light (photon packets) falls on emitter C; electrons fly to collector A when emission happens.
+// data: {states: [{color, n, emit, speed?, label?, tag?, tagColor?}] (one per narration line; the last one persists)}
+export const Photoelectric: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const states = (d.states as {color: string; n: number; emit: boolean; speed?: number; label?: string; tag?: string; tagColor?: string}[]) ?? [];
+  let li = 0;
+  for (let i = 0; i < lineStarts.length; i++) if (frame >= lineStarts[i]) li = i;
+  const st = states[Math.min(li, states.length - 1)] ?? {color: C.cyan, n: 2, emit: true};
+  const t0 = at(lineStarts, li);
+  const lf = frame - t0;
+  const vert = s.vertical;
+  const tw = vert ? s.w * 0.92 : s.w * 0.66;
+  const th = vert ? s.h * 0.22 : s.h * 0.36;
+  const tx = s.x + (s.w - tw) / 2;
+  const ty = s.y + (vert ? 340 : s.h * 0.27);
+  const cX = tx + 70;
+  const aX = tx + tw - 70;
+  const plateH = th * 0.7;
+  const pTop = ty + (th - plateH) / 2;
+  const lamp = {x: tx + tw * 0.6, y: ty - (vert ? 170 : 105)};
+  const els: React.ReactNode[] = [];
+  const period = Math.max(6, Math.round(36 / Math.max(st.n, 0.2)));
+  const flight = 34;
+  const espeed = (st.speed ?? 1) * 7;
+  const eTime = Math.ceil((aX - cX - 20) / espeed);
+  for (let k = 0; k < 40; k++) {
+    const born = Math.floor(lf / period) * period - k * period;
+    if (born < 0) break;
+    const age = lf - born;
+    const seed = ((born * 7919) % 97) / 97;
+    const hy = pTop + plateH * (0.12 + 0.76 * seed);
+    if (age <= flight) {
+      const p = age / flight;
+      const x = lamp.x + (cX + 12 - lamp.x) * p;
+      const y = lamp.y + (hy - lamp.y) * p;
+      const ang = Math.atan2(hy - lamp.y, cX + 12 - lamp.x);
+      const pts: string[] = [];
+      for (let j = 0; j <= 16; j++) {
+        const u = (j / 16 - 0.5) * 64;
+        const w = Math.sin(j * 1.2 + frame * 0.6) * 10;
+        pts.push(`${(x + u * Math.cos(ang) - w * Math.sin(ang)).toFixed(1)},${(y + u * Math.sin(ang) + w * Math.cos(ang)).toFixed(1)}`);
+      }
+      els.push(<polyline key={`ph${born}`} points={pts.join(' ')} fill="none" stroke={st.color} strokeWidth={5.5} />);
+    } else if (st.emit && age - flight <= eTime) {
+      const e = age - flight;
+      const x = cX + 16 + espeed * e;
+      els.push(
+        <g key={`e${born}`}>
+          <circle cx={x} cy={hy + Math.sin(e * 0.3 + seed * 6) * 4} r={15} fill={C.cyan} />
+          <text x={x} y={hy + 7 + Math.sin(e * 0.3 + seed * 6) * 4} textAnchor="middle" fontFamily={FONT} fontSize={24} fontWeight={800} fill="#0b1026">−</text>
+        </g>,
+      );
+    }
+  }
+  const cur = st.emit ? Math.min(1, st.n / 3) : 0;
+  const needle = interpolate(lf, [0, 25], [0, 1], clamp) * cur;
+  const mX = tx + tw / 2;
+  const mY = ty + th + (vert ? 120 : 80);
+  const ang = (-150 + 120 * needle) * (Math.PI / 180);
+  const tagW = vert ? s.w : s.w * 0.78;
+  const tp = interpolate(lf, [0, 18], [0, 1], clamp);
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <rect x={tx} y={ty} width={tw} height={th} rx={th / 2.2} fill="#4fd1ff12" stroke={C.sub} strokeWidth={3} />
+        <rect x={cX - 10} y={pTop} width={20} height={plateH} fill={POS} />
+        <rect x={aX - 10} y={pTop} width={20} height={plateH} fill={NEG} />
+        <text x={cX} y={pTop - 16} textAnchor="middle" fontFamily={FONT} fontSize={28} fontWeight={800} fill={POS}>C</text>
+        <text x={aX} y={pTop - 16} textAnchor="middle" fontFamily={FONT} fontSize={28} fontWeight={800} fill={NEG}>A</text>
+        <polyline points={`${cX},${pTop + plateH} ${cX},${mY} ${mX - 46},${mY}`} fill="none" stroke={C.sub} strokeWidth={3} />
+        <polyline points={`${aX},${pTop + plateH} ${aX},${mY} ${mX + 46},${mY}`} fill="none" stroke={C.sub} strokeWidth={3} />
+        <circle cx={mX} cy={mY} r={46} fill="#0b1026" stroke={C.accent} strokeWidth={4} />
+        <line x1={mX} y1={mY + 14} x2={mX + 36 * Math.cos(ang)} y2={mY + 14 + 36 * Math.sin(ang)} stroke={C.accent} strokeWidth={4} />
+        <text x={mX} y={mY + 36} textAnchor="middle" fontFamily={FONT} fontSize={20} fontWeight={800} fill={C.sub}>µA</text>
+        <circle cx={lamp.x} cy={lamp.y} r={26} fill={st.color} opacity={0.9} />
+        <text x={lamp.x + 44} y={lamp.y + 10} fontFamily={FONT} fontSize={30} fontWeight={800} fill={st.color}>{st.label ?? 'light'}</text>
+        {els}
+      </svg>
+      {st.tag ? <Tag x={s.x + (s.w - tagW) / 2} y={mY + 70} w={tagW} p={tp} color={st.tagColor ?? C.accent} size={vert ? 36 : 32}>{st.tag}</Tag> : null}
+    </div>
+  );
+};

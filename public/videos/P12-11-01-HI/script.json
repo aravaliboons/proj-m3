@@ -1,0 +1,845 @@
+{
+  "id": "P12-11-01-HI",
+  "format": "long",
+  "title": "Photoelectric Effect: Hertz, Lenard और Einstein का Equation",
+  "sources": [
+    "NCERT Physics Part II, Dual Nature of Radiation and Matter (leph203, Reprint 2026-27): 11.2 work function = minimum energy for an electron to escape a metal surface, in eV (1 eV = 1.602e-19 J); emission by heating (thermionic), strong field (field emission) or light (photoelectric); 11.3.1 Hertz (1887) found sparks across the detector loop were enhanced when the emitter plate was lit by ultraviolet light; 11.3.2 Hallwachs and Lenard (1886-1902): ultraviolet on the emitter plate of an evacuated tube makes a current flow, which stops when the light stops; negatively charged zinc plate loses charge under UV; no emission below a threshold frequency that depends on the material; zinc, cadmium, magnesium respond only to UV; alkali metals (lithium, sodium, potassium, caesium, rubidium) respond even to visible light; 11.4 apparatus: evacuated tube, emitter C, collector A, quartz window, variable potential; photocurrent proportional to intensity; saturation current; stopping potential V0 where the current becomes zero, Kmax = e V0; stopping potential independent of intensity; higher frequency -> larger stopping potential; V0 linear in frequency with a threshold nu0; emission instantaneous (~1e-9 s); 11.5 wave theory predicts Kmax rising with intensity, no threshold, and a delay of hours - contradicting observations; 11.6 Einstein (1905): light energy in quanta h nu; one electron absorbs one quantum; Kmax = h nu - phi0; threshold nu0 = phi0/h; intensity = number of quanta; V0 = (h/e) nu - phi0/e, slope h/e; Millikan (1906-1916) tried to disprove it and instead confirmed it and measured h; Einstein Nobel Prize 1921; example: caesium work function 2.14 eV -> threshold 5.16e14 Hz"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Light that knocks out electrons",
+      "data": {
+        "emoji": "⚡"
+      },
+      "lines": [
+        {
+          "say": "Zinc की plate पर ultraviolet light डालो, तो उससे electrons उड़कर निकलते हैं। उससे कहीं ज़्यादा तेज़ red light डालो, तो कुछ भी नहीं होता। Light की wave theory ये नहीं समझा पाई। Einstein ने समझाया।",
+          "show": "Bright red: *nothing*. Dim UV: *electrons!*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: photoelectric effect।",
+          "show": "The *photoelectric effect*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Getting electrons out of a metal",
+      "data": {
+        "bullets": [
+          "Work function φ₀: minimum escape energy",
+          "Heating: thermionic emission",
+          "Strong field: field emission",
+          "Light: photoelectric emission"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Metals में free electrons होते हैं, लेकिन वो ऐसे ही बाहर नहीं निकल सकते: positive ions उन्हें वापस खींच लेते हैं। Surface से बाहर निकलने के लिए electron को जो minimum energy चाहिए, वो work function है, electron volts में नापी जाती है। एक electron volt, एक point छह गुणा दस की power minus उन्नीस joule होता है।",
+          "show": "Work function *φ₀*",
+          "tone": "key"
+        },
+        {
+          "say": "ये energy metal को गरम करके, बहुत तेज़ electric field से, या सही frequency की light से मिल सकती है। जब light ये करती है, तो इसे photoelectric effect कहते हैं, और electrons photoelectrons कहलाते हैं।",
+          "show": "Heat, field, or *light*"
+        }
+      ]
+    },
+    {
+      "type": "photoelectric",
+      "title": "Hertz and Lenard",
+      "data": {
+        "states": [
+          {
+            "color": "#c77dff",
+            "n": 2,
+            "emit": true,
+            "label": "ultraviolet",
+            "tag": "Ultraviolet light on the emitter plate"
+          },
+          {
+            "color": "#c77dff",
+            "n": 2,
+            "emit": true,
+            "label": "ultraviolet",
+            "tag": "Electrons from C reach A: current flows"
+          },
+          {
+            "color": "#ff6b6b",
+            "n": 3,
+            "emit": false,
+            "label": "low frequency",
+            "tag": "Below the threshold frequency: no emission",
+            "tagColor": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अठारह सौ सत्तासी में Heinrich Hertz ने देखा कि emitter पर ultraviolet light डालने से उनके detector में sparks तेज़ हो जाते थे।",
+          "show": "Hertz, 1887: *UV helps sparks*"
+        },
+        {
+          "say": "Lenard ने एक evacuated tube के अंदर emitter plate पर ultraviolet light डाली। Circuit में current बहने लगा, और light बंद करते ही रुक गया। Electrons plate से निकलकर positive plate पर इकट्ठा हो रहे थे।",
+          "show": "UV on → *current flows*",
+          "tone": "key"
+        },
+        {
+          "say": "और एक threshold frequency से नीचे, जो metal पर depend करती है, कोई भी electron नहीं निकला। Zinc सिर्फ़ ultraviolet पर respond करता है, लेकिन sodium और caesium जैसे alkali metals visible light पर भी।",
+          "show": "Below threshold: *no electrons*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Intensity and voltage",
+      "data": {
+        "xLabel": "collector potential",
+        "yLabel": "photocurrent",
+        "originX": 0.3,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.12,
+                0.0
+              ],
+              [
+                0.142,
+                0.063
+              ],
+              [
+                0.164,
+                0.114
+              ],
+              [
+                0.186,
+                0.157
+              ],
+              [
+                0.208,
+                0.191
+              ],
+              [
+                0.23,
+                0.22
+              ],
+              [
+                0.252,
+                0.243
+              ],
+              [
+                0.274,
+                0.262
+              ],
+              [
+                0.296,
+                0.278
+              ],
+              [
+                0.318,
+                0.291
+              ],
+              [
+                0.34,
+                0.302
+              ],
+              [
+                0.362,
+                0.31
+              ],
+              [
+                0.384,
+                0.317
+              ],
+              [
+                0.406,
+                0.323
+              ],
+              [
+                0.428,
+                0.328
+              ],
+              [
+                0.45,
+                0.332
+              ],
+              [
+                0.472,
+                0.335
+              ],
+              [
+                0.494,
+                0.338
+              ],
+              [
+                0.516,
+                0.34
+              ],
+              [
+                0.538,
+                0.342
+              ],
+              [
+                0.56,
+                0.343
+              ],
+              [
+                0.582,
+                0.345
+              ],
+              [
+                0.604,
+                0.346
+              ],
+              [
+                0.626,
+                0.346
+              ],
+              [
+                0.648,
+                0.347
+              ],
+              [
+                0.67,
+                0.348
+              ],
+              [
+                0.692,
+                0.348
+              ],
+              [
+                0.714,
+                0.348
+              ],
+              [
+                0.736,
+                0.349
+              ],
+              [
+                0.758,
+                0.349
+              ],
+              [
+                0.78,
+                0.349
+              ],
+              [
+                0.802,
+                0.349
+              ],
+              [
+                0.824,
+                0.349
+              ],
+              [
+                0.846,
+                0.349
+              ],
+              [
+                0.868,
+                0.35
+              ],
+              [
+                0.89,
+                0.35
+              ],
+              [
+                0.912,
+                0.35
+              ],
+              [
+                0.934,
+                0.35
+              ],
+              [
+                0.956,
+                0.35
+              ],
+              [
+                0.978,
+                0.35
+              ],
+              [
+                1.0,
+                0.35
+              ]
+            ],
+            "line": 1,
+            "label": "I₁",
+            "labelAt": 0.95
+          },
+          {
+            "points": [
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.12,
+                0.0
+              ],
+              [
+                0.142,
+                0.108
+              ],
+              [
+                0.164,
+                0.196
+              ],
+              [
+                0.186,
+                0.269
+              ],
+              [
+                0.208,
+                0.328
+              ],
+              [
+                0.23,
+                0.377
+              ],
+              [
+                0.252,
+                0.417
+              ],
+              [
+                0.274,
+                0.45
+              ],
+              [
+                0.296,
+                0.477
+              ],
+              [
+                0.318,
+                0.499
+              ],
+              [
+                0.34,
+                0.517
+              ],
+              [
+                0.362,
+                0.532
+              ],
+              [
+                0.384,
+                0.544
+              ],
+              [
+                0.406,
+                0.554
+              ],
+              [
+                0.428,
+                0.562
+              ],
+              [
+                0.45,
+                0.569
+              ],
+              [
+                0.472,
+                0.575
+              ],
+              [
+                0.494,
+                0.579
+              ],
+              [
+                0.516,
+                0.583
+              ],
+              [
+                0.538,
+                0.586
+              ],
+              [
+                0.56,
+                0.589
+              ],
+              [
+                0.582,
+                0.591
+              ],
+              [
+                0.604,
+                0.592
+              ],
+              [
+                0.626,
+                0.594
+              ],
+              [
+                0.648,
+                0.595
+              ],
+              [
+                0.67,
+                0.596
+              ],
+              [
+                0.692,
+                0.597
+              ],
+              [
+                0.714,
+                0.597
+              ],
+              [
+                0.736,
+                0.598
+              ],
+              [
+                0.758,
+                0.598
+              ],
+              [
+                0.78,
+                0.598
+              ],
+              [
+                0.802,
+                0.599
+              ],
+              [
+                0.824,
+                0.599
+              ],
+              [
+                0.846,
+                0.599
+              ],
+              [
+                0.868,
+                0.599
+              ],
+              [
+                0.89,
+                0.599
+              ],
+              [
+                0.912,
+                0.6
+              ],
+              [
+                0.934,
+                0.6
+              ],
+              [
+                0.956,
+                0.6
+              ],
+              [
+                0.978,
+                0.6
+              ],
+              [
+                1.0,
+                0.6
+              ]
+            ],
+            "line": 2,
+            "label": "I₂",
+            "labelAt": 0.95,
+            "color": "#ffcc33"
+          },
+          {
+            "points": [
+              [
+                0.02,
+                0.0
+              ],
+              [
+                0.12,
+                0.0
+              ],
+              [
+                0.142,
+                0.153
+              ],
+              [
+                0.164,
+                0.278
+              ],
+              [
+                0.186,
+                0.381
+              ],
+              [
+                0.208,
+                0.465
+              ],
+              [
+                0.23,
+                0.534
+              ],
+              [
+                0.252,
+                0.591
+              ],
+              [
+                0.274,
+                0.637
+              ],
+              [
+                0.296,
+                0.676
+              ],
+              [
+                0.318,
+                0.707
+              ],
+              [
+                0.34,
+                0.733
+              ],
+              [
+                0.362,
+                0.754
+              ],
+              [
+                0.384,
+                0.771
+              ],
+              [
+                0.406,
+                0.785
+              ],
+              [
+                0.428,
+                0.797
+              ],
+              [
+                0.45,
+                0.806
+              ],
+              [
+                0.472,
+                0.814
+              ],
+              [
+                0.494,
+                0.821
+              ],
+              [
+                0.516,
+                0.826
+              ],
+              [
+                0.538,
+                0.83
+              ],
+              [
+                0.56,
+                0.834
+              ],
+              [
+                0.582,
+                0.837
+              ],
+              [
+                0.604,
+                0.839
+              ],
+              [
+                0.626,
+                0.841
+              ],
+              [
+                0.648,
+                0.843
+              ],
+              [
+                0.67,
+                0.844
+              ],
+              [
+                0.692,
+                0.845
+              ],
+              [
+                0.714,
+                0.846
+              ],
+              [
+                0.736,
+                0.847
+              ],
+              [
+                0.758,
+                0.847
+              ],
+              [
+                0.78,
+                0.848
+              ],
+              [
+                0.802,
+                0.848
+              ],
+              [
+                0.824,
+                0.848
+              ],
+              [
+                0.846,
+                0.849
+              ],
+              [
+                0.868,
+                0.849
+              ],
+              [
+                0.89,
+                0.849
+              ],
+              [
+                0.912,
+                0.849
+              ],
+              [
+                0.934,
+                0.849
+              ],
+              [
+                0.956,
+                0.85
+              ],
+              [
+                0.978,
+                0.85
+              ],
+              [
+                1.0,
+                0.85
+              ]
+            ],
+            "line": 2,
+            "label": "I₃",
+            "labelAt": 0.95,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Experiment में हम light की intensity और frequency, और collector का voltage बदल सकते हैं। ज़्यादा intense light, direct proportion में बड़ा photocurrent देती है: हर second ज़्यादा electrons निकलते हैं।",
+          "show": "Current ∝ *intensity*"
+        },
+        {
+          "say": "Collector को ज़्यादा positive करो, तो current बढ़कर एक maximum, saturation current, तक पहुँचता है, जब हर निकला electron collect हो जाता है। Negative करो, तो कम electrons पहुँचते हैं, और stopping potential, minus V nought, पर current zero हो जाता है।",
+          "show": "Saturation and *stopping potential*",
+          "tone": "key"
+        },
+        {
+          "say": "ध्यान दो: तेज़ light saturation current बढ़ाती है, लेकिन stopping potential वही रहता है। तो electrons की maximum kinetic energy, e V nought, intensity पर depend नहीं करती।",
+          "show": "V₀ independent of *intensity*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Frequency and stopping potential",
+      "data": {
+        "xLabel": "frequency ν",
+        "yLabel": "stopping potential V₀",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.3,
+                0.0
+              ]
+            ],
+            "line": 1,
+            "dash": true,
+            "color": "#b9c3ff"
+          },
+          {
+            "points": [
+              [
+                0.3,
+                0.0
+              ],
+              [
+                0.95,
+                0.85
+              ]
+            ],
+            "line": 1,
+            "label": "ν₀ here",
+            "labelAt": 0.02
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब intensity fixed रखकर frequency बदलो। ज़्यादा frequency के लिए बड़ा stopping potential चाहिए: electrons ज़्यादा energy के साथ निकलते हैं।",
+          "show": "Higher ν → *larger V₀*"
+        },
+        {
+          "say": "Stopping potential को frequency के against plot करो, तो सीधी line मिलती है। ये threshold frequency nu nought से शुरू होती है, जिसके नीचे कोई emission नहीं, light कितनी भी तेज़ हो। और emission तुरंत होता है, लगभग एक second के अरबवें हिस्से में, बहुत धीमी light में भी।",
+          "show": "Straight line from *ν₀*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Where the wave theory fails",
+      "data": {
+        "bullets": [
+          "Wave theory: brighter → faster electrons ✗",
+          "Wave theory: no threshold ✗",
+          "Wave theory: delay of hours ✗",
+          "Observed: depends on frequency, instant"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Wave theory कहती है कि energy wave पर लगातार फैली होती है। तब तेज़ light से electrons तेज़ निकलने चाहिए; light काफ़ी intense हो तो कोई भी frequency काम करनी चाहिए; और धीमी light में electron को energy इकट्ठा करने में घंटों लगने चाहिए।",
+          "show": "Waves predict the *wrong* things"
+        },
+        {
+          "say": "तीनों predictions गलत हैं। Electrons की energy frequency पर depend करती है, intensity पर नहीं; threshold होता है; और emission तुरंत होता है।",
+          "show": "Wrong on *all three*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Einstein's photoelectric equation",
+      "data": {
+        "formula": "K(max) = eV₀ = hν − φ₀",
+        "size": 86,
+        "terms": [
+          [
+            "Threshold frequency",
+            "ν₀ = φ₀ / h"
+          ],
+          [
+            "Intensity",
+            "number of quanta per second"
+          ],
+          [
+            "Slope of V₀ vs ν",
+            "h / e"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "उन्नीस सौ पाँच में Einstein ने कहा कि light energy packets, यानी quanta, में आती है, हर एक की energy h nu, जहाँ h Planck's constant है। एक electron एक पूरा quantum absorb करता है। Work function से बाहर निकलता है, और बची energy उसकी kinetic energy है।",
+          "show": "K(max) = hν − φ₀",
+          "tone": "key"
+        },
+        {
+          "say": "इससे सब समझ आता है। Maximum kinetic energy frequency के साथ linearly बढ़ती है। Emission के लिए h nu work function से ज़्यादा होना चाहिए, इसलिए threshold frequency है phi nought बटा h। Intensity बस ये तय करती है कि कितने quanta आते हैं, और इसलिए कितने electrons। और एक quantum absorb करना तुरंत होता है।",
+          "show": "Threshold ν₀ = φ₀ / h"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Millikan's surprise",
+      "data": {
+        "bullets": [
+          "Millikan, 1906–1916",
+          "Slope h/e → Planck's constant",
+          "Einstein: Nobel Prize, 1921",
+          "Caesium: φ₀ = 2.14 eV, ν₀ ≈ 5.16 × 10¹⁴ Hz"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Robert Millikan ने दस साल Einstein को गलत साबित करने की कोशिश की। उल्टा, frequency के against stopping potential की उनकी सटीक measurements ने equation को सही साबित किया, और slope, h बटा e, से Planck's constant की सटीक value मिली। इस काम के लिए Einstein को उन्नीस सौ इक्कीस में Nobel Prize मिला।",
+          "show": "Tried to disprove, *confirmed* it"
+        },
+        {
+          "say": "Example के लिए, caesium का work function दो point एक चार electron volt है, इसलिए उसकी threshold frequency लगभग पाँच point एक छह गुणा दस की power चौदह hertz है।",
+          "show": "Caesium: ν₀ ≈ *5.16 × 10¹⁴ Hz*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Current ∝ intensity",
+          "V₀ depends on ν, not intensity",
+          "Threshold ν₀ = φ₀/h",
+          "K(max) = hν − φ₀"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। काफ़ी ऊँची frequency की light metal से electrons निकालती है। Current intensity के साथ बढ़ता है, लेकिन stopping potential सिर्फ़ frequency पर depend करता है, एक threshold से शुरू होकर, और emission तुरंत होता है। Einstein ने light quanta से समझाया: K max बराबर h nu minus work function।",
+          "show": "Photoelectric effect in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: matter waves और de Broglie relation।",
+          "show": "Next: *matter waves*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-11-01-EN"
+}
