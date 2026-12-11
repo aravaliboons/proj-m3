@@ -1,0 +1,211 @@
+{
+  "id": "P12-04-01-HI",
+  "format": "long",
+  "title": "Magnetic Field, Oersted का Experiment और Biot-Savart Law",
+  "sources": [
+    "NCERT Physics Part I, Moving Charges and Magnetism (leph104, Reprint 2026-27): 4.1 Oersted 1820: a current in a straight wire deflects a compass needle tangent to circles around the wire; reversing the current reverses the needle; iron filings form concentric circles; moving charges produce a magnetic field; Maxwell unified the laws in 1864; dot = out of page, cross = into page; 4.2.2 unit tesla, gauss = 1e-4 T, earth's field about 3.6e-5 T; 4.4 Biot-Savart law dB = (mu0/4pi) I dl x r / r^3, magnitude (mu0/4pi) I dl sin(theta)/r^2, perpendicular to the plane of dl and r, mu0 = 4 pi e-7 T m/A; comparison with Coulomb's law: both inverse square and superposition; scalar vs vector source; angle dependence, zero along dl; mu0 eps0 = 1/c^2; 4.5 circular loop on its axis B = mu0 I R^2 / [2 (x^2 + R^2)^(3/2)], perpendicular components cancel; centre B = mu0 I / 2R; right-hand thumb rule: curl fingers along current, thumb gives field"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A compass that twitched",
+      "data": {
+        "emoji": "🧭"
+      },
+      "lines": [
+        {
+          "say": "अठारह सौ बीस में एक lecture के दौरान Hans Christian Oersted ने कुछ अजीब देखा: तार के पास रखी compass की सुई, current बहते ही हिल जाती थी। इस छोटी सी हलचल ने electricity और magnetism को हमेशा के लिए जोड़ दिया।",
+          "show": "Current moves a *compass*!",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: magnetic field, Oersted का experiment, Biot-Savart law, और current loop का field।",
+          "show": "Magnetic field and *Biot-Savart*"
+        }
+      ]
+    },
+    {
+      "type": "oersted",
+      "title": "Oersted's experiment",
+      "data": {
+        "currentLine": 0,
+        "reverseLine": 1,
+        "labels": {
+          "on": "Current out of the screen: needles follow circles",
+          "reverse": "Current reversed: needles flip"
+        }
+      },
+      "lines": [
+        {
+          "say": "यहाँ तार सीधा screen से बाहर आ रहा है, और current आपकी ओर बह रहा है। Compass की सुइयाँ तार को centre मानकर बने circles के along line में आ जाती हैं। लोहे का बुरादा भी ऐसे ही circles बनाता है।",
+          "show": "Field lines: *circles* round the wire",
+          "tone": "key"
+        },
+        {
+          "say": "Current उल्टा करो, तो हर सुई पलट जाती है। यानी चलते charges, यानी current, अपने आसपास की जगह में magnetic field बनाते हैं।",
+          "show": "Currents make *magnetic fields*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The Biot-Savart law",
+      "data": {
+        "formula": "dB = (μ₀/4π) I dl sin θ / r²",
+        "size": 80,
+        "terms": [
+          [
+            "μ₀",
+            "4π × 10⁻⁷ T m/A"
+          ],
+          [
+            "Direction",
+            "⊥ to both dl and r"
+          ],
+          [
+            "Unit of B",
+            "tesla (T);  1 gauss = 10⁻⁴ T"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Biot-Savart law तार के एक छोटे टुकड़े का field बताता है, जिसकी लंबाई d l है और जिसमें current I बह रहा है। Field d B, I d l sine theta के proportional है, और एक बटा r square से घटता है।",
+          "show": "dB = (μ₀/4π) I dl sin θ / r²",
+          "tone": "key"
+        },
+        {
+          "say": "इसकी direction, तार के टुकड़े और point तक की line, दोनों से ninety degree पर होती है। Constant mu nought, यानी free space की permeability, चार pi गुणा दस की power minus सात tesla metre per ampere है।",
+          "show": "μ₀ = 4π × 10⁻⁷ T m/A"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Biot-Savart vs Coulomb",
+      "data": {
+        "headers": [
+          "",
+          "Electric (Coulomb)",
+          "Magnetic (Biot-Savart)"
+        ],
+        "rows": [
+          [
+            "Distance",
+            "1/r²",
+            "1/r²"
+          ],
+          [
+            "Source",
+            "charge q (scalar)",
+            "current element I dl (vector)"
+          ],
+          [
+            "Direction",
+            "along r",
+            "⊥ to dl and r"
+          ],
+          [
+            "Angle",
+            "no dependence",
+            "∝ sin θ; zero along dl"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "इसकी तुलना Coulomb's law से करो। दोनों एक बटा r square से घटते हैं और दोनों superposition मानते हैं।",
+          "show": "Both *1/r²*"
+        },
+        {
+          "say": "लेकिन electric field एक scalar source, यानी charge, से आता है और source से point की line के along होता है। Magnetic field एक vector source, I d l, से आता है और ninety degree पर होता है। ये angle पर भी depend करता है: तार की अपनी direction में ये zero होता है।",
+          "show": "Magnetic: *vector source*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Field of a circular loop",
+      "data": {
+        "formula": "B = μ₀ I R² / [2 (x² + R²)^(3/2)]",
+        "size": 72,
+        "terms": [
+          [
+            "B at the centre",
+            "μ₀ I / 2R"
+          ],
+          [
+            "Direction",
+            "right-hand thumb rule"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Radius R वाले एक circular loop के सारे टुकड़े जोड़ो। Sideways हिस्से जोड़ियों में cancel हो जाते हैं, और सिर्फ़ axis के along वाला हिस्सा बचता है। Axis पर x दूरी पर, B बराबर mu nought I R square बटा two into x square plus R square की power तीन बटा दो।",
+          "show": "B on the axis",
+          "tone": "key"
+        },
+        {
+          "say": "Centre पर x zero है, इसलिए B बराबर mu nought I बटा two R।",
+          "show": "Centre: *B = μ₀I / 2R*",
+          "tone": "key"
+        },
+        {
+          "say": "Direction के लिए, दाएँ हाथ की उंगलियाँ current की direction में मोड़ो: अंगूठा field की direction बताता है।",
+          "show": "Right-hand *thumb rule*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Oersted: current deflects a compass",
+          "Biot-Savart: dB = (μ₀/4π) I dl sin θ / r²",
+          "Loop centre: B = μ₀I/2R",
+          "Direction: right-hand thumb rule"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Current magnetic field बनाता है, जैसा Oersted के compass ने दिखाया। Biot-Savart law हर current element का field देता है, जो एक बटा r square से घटता है। और circular loop के axis पर field होता है, centre पर mu nought I बटा two R।",
+          "show": "Magnetic field in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: Ampere's circuital law, लंबे तार का field, और solenoid।",
+          "show": "Next: *Ampere's law*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-04-01-EN"
+}

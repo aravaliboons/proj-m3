@@ -1122,3 +1122,160 @@ export const Bridge: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Oersted: a straight wire seen end-on (dot = current out of the page), circular field lines,
+// compass needles tangent to the circles; reversing the current flips the needles.
+// data: {currentLine: 0, reverseLine?: 1, labels: {on, reverse}}
+export const Oersted: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const onT = at(lineStarts, (d.currentLine as number) ?? 0);
+  const rl = (d.reverseLine as number) ?? -1;
+  const revT = rl >= 0 ? at(lineStarts, rl) : 1e9;
+  const on = spring({frame: frame - onT, fps, config: {damping: 12}});
+  const rev = spring({frame: frame - revT, fps, config: {damping: 12}});
+  const dir = 1 - 2 * rev; // +1 anticlockwise (current out), -1 clockwise (current in)
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.38 : s.h * 0.42);
+  const radii = s.vertical ? [110, 200, 290] : [90, 160, 230];
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const needle = (x: number, y: number, ang: number, k: number) => (
+    <g key={k} transform={`translate(${x} ${y}) rotate(${ang})`}>
+      <circle r={30} fill="#0b1026" stroke={C.sub} strokeWidth={3} />
+      <polygon points="0,-24 7,0 -7,0" fill={POS} />
+      <polygon points="0,24 7,0 -7,0" fill="#cfd8e6" />
+    </g>
+  );
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {radii.map((r, k) => (
+          <circle key={k} cx={cx} cy={cy} r={r} fill="none" stroke={C.cyan} strokeWidth={3} strokeDasharray="12 10" opacity={on * 0.8}
+            strokeDashoffset={-dir * frame * 1.5} />
+        ))}
+        {[0, 1, 2, 3, 4, 5].map((k) => {
+          const a = (k / 6) * Math.PI * 2;
+          const r = radii[1];
+          const x = cx + Math.cos(a) * r;
+          const y = cy + Math.sin(a) * r;
+          // tangent direction for anticlockwise field (screen y down): angle a - 90deg; N end points along the field
+          const tangent = (a * 180) / Math.PI + (dir > 0 ? -90 : 90) * 1;
+          const ang = 0 * (1 - on) + (tangent + 90) * on;
+          return needle(x, y, ang, k);
+        })}
+        <circle cx={cx} cy={cy} r={34} fill="#d9a066" stroke="#ffffff" strokeWidth={4} />
+        {dir > 0 ? <circle cx={cx} cy={cy} r={9} fill="#0b1026" /> : (
+          <g stroke="#0b1026" strokeWidth={7}><line x1={cx - 14} y1={cy - 14} x2={cx + 14} y2={cy + 14} /><line x1={cx + 14} y1={cy - 14} x2={cx - 14} y2={cy + 14} /></g>
+        )}
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={cy + radii[2] + 40} w={tagW} p={on} color={C.cyan} size={34}>{lb.on ?? 'Current on: needles line up along circles'}</Tag>
+      {rl >= 0 ? <Tag x={s.x + (s.w - tagW) / 2} y={cy + radii[2] + 125} w={tagW} p={rev} color={C.accent} size={34}>{lb.reverse ?? 'Reverse the current: needles flip'}</Tag> : null}
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// A long solenoid: turns drawn as ellipses, uniform strong field inside, weak field outside.
+// data: {coilLine: 0, fieldLine: 1, labels: {coil, field}}
+export const Solenoid: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const cA = interpolate(frame - at(lineStarts, (d.coilLine as number) ?? 0), [0, 25], [0, 1], clamp);
+  const fA = interpolate(frame - at(lineStarts, (d.fieldLine as number) ?? 1), [0, 30], [0, 1], clamp);
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.34 : s.h * 0.4);
+  const len = s.vertical ? s.w * 0.86 : s.w * 0.62;
+  const rad = s.vertical ? 120 : 130;
+  const N = 14;
+  const x0 = cx - len / 2;
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const shift = (frame * 3) % 60;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {[-0.5, 0, 0.5].map((k, i) => (
+          <line key={i} x1={x0 - 120} y1={cy + k * rad} x2={x0 + len + 120} y2={cy + k * rad} stroke={C.accent} strokeWidth={5}
+            strokeDasharray="30 30" strokeDashoffset={-shift} opacity={fA} />
+        ))}
+        <Arrow x1={x0 + len + 60} y1={cy} x2={x0 + len + 140} y2={cy} color={C.accent} w={6} o={fA} label="B" />
+        {[-1, 1].map((k) => (
+          <path key={k} d={`M${x0 + len} ${cy + k * rad * 0.5} C ${x0 + len + 260} ${cy + k * rad * 2.6}, ${x0 - 260} ${cy + k * rad * 2.6}, ${x0} ${cy + k * rad * 0.5}`}
+            fill="none" stroke={C.accent} strokeWidth={3} strokeDasharray="8 12" opacity={0.45 * fA} />
+        ))}
+        {Array.from({length: N}).map((_, k) => {
+          const x = x0 + (k + 0.5) * (len / N);
+          return (
+            <g key={k} opacity={cA}>
+              <path d={`M${x - 10} ${cy - rad} A 22 ${rad} 0 0 1 ${x - 10} ${cy + rad}`} fill="none" stroke="#d9a066" strokeWidth={7} />
+              <path d={`M${x - 10} ${cy + rad} A 22 ${rad} 0 0 1 ${x + 10} ${cy - rad}`} fill="none" stroke="#a87440" strokeWidth={5} opacity={0.7} />
+            </g>
+          );
+        })}
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={cy + rad * 2.2} w={tagW} p={cA} color="#d9a066" size={34}>{lb.coil ?? 'Long coil: n turns per unit length, current I'}</Tag>
+      <Tag x={s.x + (s.w - tagW) / 2} y={cy + rad * 2.2 + 85} w={tagW} p={fA} color={C.accent} size={34}>{lb.field ?? 'Inside: strong, uniform B = μ₀ n I;  outside: nearly zero'}</Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// A charge in a uniform magnetic field (into the screen): force ⊥ velocity, so it moves in a circle.
+// data: {fieldLine: 0, circleLine: 1, labels: {field, circle}}
+export const CircleMotion: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const fA = interpolate(frame - at(lineStarts, (d.fieldLine as number) ?? 0), [0, 20], [0, 1], clamp);
+  const t0 = at(lineStarts, (d.circleLine as number) ?? 1);
+  const cA = interpolate(frame - t0, [0, 20], [0, 1], clamp);
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.42 : s.h * 0.5);
+  const R = s.vertical ? 210 : 190;
+  const gx = s.vertical ? s.w : s.w * 0.8;
+  const gy = s.vertical ? s.h * 0.5 : s.h * 0.54;
+  const ang = Math.max(0, frame - t0) * 0.035; // anticlockwise on screen for + charge with B into screen
+  const px = cx + R * Math.cos(-ang + Math.PI / 2);
+  const py = cy - R * Math.sin(-ang + Math.PI / 2) * -1;
+  // velocity tangent and force towards centre
+  const vx = Math.cos(-ang);
+  const vy = Math.sin(-ang);
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const crosses = [];
+  for (let i = 0; i < 7; i++) for (let j = 0; j < 5; j++) crosses.push([cx - gx / 2 + (i + 0.5) * (gx / 7), cy - gy / 2 + (j + 0.5) * (gy / 5)]);
+  const trail = Array.from({length: 40}).map((_, k) => {
+    const a = ang - k * 0.05;
+    return [cx + R * Math.sin(a) * -1 * -1 * Math.cos(0) * 0 + R * Math.cos(-a + Math.PI / 2), cy + R * Math.sin(-a + Math.PI / 2)];
+  });
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        {crosses.map(([x, y], k) => (
+          <g key={k} stroke={C.sub} strokeWidth={4} opacity={0.55 * fA}>
+            <line x1={x - 12} y1={y - 12} x2={x + 12} y2={y + 12} />
+            <line x1={x + 12} y1={y - 12} x2={x - 12} y2={y + 12} />
+          </g>
+        ))}
+        <circle cx={cx} cy={cy} r={R} fill="none" stroke={C.cyan} strokeWidth={3} strokeDasharray="10 10" opacity={cA * 0.6} />
+        {trail.map(([x, y], k) => <circle key={k} cx={x} cy={y} r={6} fill={POS} opacity={cA * (1 - k / 40) * 0.6} />)}
+        <g opacity={cA}>
+          <Arrow x1={px} y1={py} x2={px + vx * 130} y2={py + vy * 130} color={C.cyan} w={6} label="v" />
+          <Arrow x1={px} y1={py} x2={px + (cx - px) * 0.55} y2={py + (cy - py) * 0.55} color={C.accent} w={6} label="F" />
+          <Charge x={px} y={py} r={28} sign={1} />
+        </g>
+        <text x={cx + gx / 2 - 10} y={cy - gy / 2 - 16} textAnchor="end" fontFamily={FONT} fontSize={36} fontWeight={800} fill={C.sub} opacity={fA}>{lb.b ?? 'B into the screen'}</text>
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={cy + gy / 2 + 20} w={tagW} p={fA} color={C.sub} size={34}>{lb.field ?? 'Force F = q v B, at right angles to v'}</Tag>
+      <Tag x={s.x + (s.w - tagW) / 2} y={cy + gy / 2 + 105} w={tagW} p={cA} color={C.accent} size={34}>{lb.circle ?? 'So the charge moves in a circle: r = m v / q B'}</Tag>
+    </div>
+  );
+};

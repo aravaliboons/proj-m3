@@ -15,7 +15,7 @@ import {DBox, Ladder, Lattice, Oxoanion, Swatch, Titration} from './BlockScenes'
 import {Sn2, Sn1, Ring, Ozone, Bottles, GasFlask, Tubes, HBond, Pathway, NuAdd} from './OrganicScenes';
 import {Complex, Hybrid, Split, Synergic} from './CoordScenes';
 import {Planet, Sky, Wetting} from './GeneralScenes';
-import {Bird, Bridge, CapCombo, Capacitor, CellCircuit, Graph, Junction, Comb, Coulomb, Drift, DipoleTorque, Equipotential, FieldLines, Flux, Rubbing, Shell, Slab, Superpose} from './PhysicsScenes';
+import {Bird, Bridge, CircleMotion, Oersted, Solenoid, CapCombo, Capacitor, CellCircuit, Graph, Junction, Comb, Coulomb, Drift, DipoleTorque, Equipotential, FieldLines, Flux, Rubbing, Shell, Slab, Superpose} from './PhysicsScenes';
 
 // Register every scene type here. A script's scene "type" must match a key.
 export const SCENES: Record<string, React.FC<SceneProps>> = {
@@ -90,6 +90,9 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
   cellcircuit: CellCircuit,
   junction: Junction,
   bridge: Bridge,
+  oersted: Oersted,
+  solenoid: Solenoid,
+  circlemotion: CircleMotion,
   superpose: Superpose,
   wetting: Wetting,
   planet: Planet,

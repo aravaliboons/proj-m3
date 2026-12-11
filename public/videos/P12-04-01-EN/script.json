@@ -1,0 +1,210 @@
+{
+ "id": "P12-04-01-EN",
+ "format": "long",
+ "title": "Magnetic Field, Oersted's Experiment & Biot-Savart Law",
+ "sources": [
+  "NCERT Physics Part I, Moving Charges and Magnetism (leph104, Reprint 2026-27): 4.1 Oersted 1820: a current in a straight wire deflects a compass needle tangent to circles around the wire; reversing the current reverses the needle; iron filings form concentric circles; moving charges produce a magnetic field; Maxwell unified the laws in 1864; dot = out of page, cross = into page; 4.2.2 unit tesla, gauss = 1e-4 T, earth's field about 3.6e-5 T; 4.4 Biot-Savart law dB = (mu0/4pi) I dl x r / r^3, magnitude (mu0/4pi) I dl sin(theta)/r^2, perpendicular to the plane of dl and r, mu0 = 4 pi e-7 T m/A; comparison with Coulomb's law: both inverse square and superposition; scalar vs vector source; angle dependence, zero along dl; mu0 eps0 = 1/c^2; 4.5 circular loop on its axis B = mu0 I R^2 / [2 (x^2 + R^2)^(3/2)], perpendicular components cancel; centre B = mu0 I / 2R; right-hand thumb rule: curl fingers along current, thumb gives field"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "A compass that twitched",
+   "data": {
+    "emoji": "🧭"
+   },
+   "lines": [
+    {
+     "say": "In eighteen twenty, during a lecture, Hans Christian Oersted noticed something odd: a compass needle near a wire twitched whenever current flowed. That small twitch tied electricity and magnetism together for good.",
+     "show": "Current moves a *compass*!",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: the magnetic field, Oersted's experiment, the Biot-Savart law, and the field of a current loop.",
+     "show": "Magnetic field and *Biot-Savart*"
+    }
+   ]
+  },
+  {
+   "type": "oersted",
+   "title": "Oersted's experiment",
+   "data": {
+    "currentLine": 0,
+    "reverseLine": 1,
+    "labels": {
+     "on": "Current out of the screen: needles follow circles",
+     "reverse": "Current reversed: needles flip"
+    }
+   },
+   "lines": [
+    {
+     "say": "Here the wire comes straight out of the screen, with current flowing towards you. The compass needles line up along circles centred on the wire. Iron filings form the same circles.",
+     "show": "Field lines: *circles* round the wire",
+     "tone": "key"
+    },
+    {
+     "say": "Reverse the current, and every needle flips. So moving charges, currents, produce a magnetic field in the space around them.",
+     "show": "Currents make *magnetic fields*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The Biot-Savart law",
+   "data": {
+    "formula": "dB = (μ₀/4π) I dl sin θ / r²",
+    "size": 80,
+    "terms": [
+     [
+      "μ₀",
+      "4π × 10⁻⁷ T m/A"
+     ],
+     [
+      "Direction",
+      "⊥ to both dl and r"
+     ],
+     [
+      "Unit of B",
+      "tesla (T);  1 gauss = 10⁻⁴ T"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "The Biot-Savart law gives the field of a tiny piece of wire, length d l, carrying current I. The field d B is proportional to I d l sine theta, and falls as one over r squared.",
+     "show": "dB = (μ₀/4π) I dl sin θ / r²",
+     "tone": "key"
+    },
+    {
+     "say": "Its direction is at right angles to both the wire piece and the line to the point. The constant mu nought, the permeability of free space, is four pi times ten to the minus seven tesla metre per ampere.",
+     "show": "μ₀ = 4π × 10⁻⁷ T m/A"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Biot-Savart vs Coulomb",
+   "data": {
+    "headers": [
+     "",
+     "Electric (Coulomb)",
+     "Magnetic (Biot-Savart)"
+    ],
+    "rows": [
+     [
+      "Distance",
+      "1/r²",
+      "1/r²"
+     ],
+     [
+      "Source",
+      "charge q (scalar)",
+      "current element I dl (vector)"
+     ],
+     [
+      "Direction",
+      "along r",
+      "⊥ to dl and r"
+     ],
+     [
+      "Angle",
+      "no dependence",
+      "∝ sin θ; zero along dl"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Compare it with Coulomb's law. Both fall as one over r squared and both obey superposition.",
+     "show": "Both *1/r²*"
+    },
+    {
+     "say": "But the electric field comes from a scalar source, a charge, and points along the line joining source and point. The magnetic field comes from a vector source, I d l, and points at right angles. It even depends on angle: right along the wire's direction, it is zero.",
+     "show": "Magnetic: *vector source*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Field of a circular loop",
+   "data": {
+    "formula": "B = μ₀ I R² / [2 (x² + R²)^(3/2)]",
+    "size": 72,
+    "terms": [
+     [
+      "B at the centre",
+      "μ₀ I / 2R"
+     ],
+     [
+      "Direction",
+      "right-hand thumb rule"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Add up all the pieces of a circular loop of radius R. The sideways parts cancel in pairs, and only the part along the axis survives. At a distance x along the axis, B equals mu nought I R squared over two into x squared plus R squared, to the power three by two.",
+     "show": "B on the axis",
+     "tone": "key"
+    },
+    {
+     "say": "At the centre, x is zero, so B equals mu nought I over two R.",
+     "show": "Centre: *B = μ₀I / 2R*",
+     "tone": "key"
+    },
+    {
+     "say": "For the direction, curl the fingers of your right hand along the current: your thumb points along the field.",
+     "show": "Right-hand *thumb rule*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Oersted: current deflects a compass",
+     "Biot-Savart: dB = (μ₀/4π) I dl sin θ / r²",
+     "Loop centre: B = μ₀I/2R",
+     "Direction: right-hand thumb rule"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Currents make magnetic fields, as Oersted's compass showed. The Biot-Savart law gives the field of each current element, falling as one over r squared. And a circular loop has a field along its axis, mu nought I over two R at the centre.",
+     "show": "Magnetic field in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: Ampere's circuital law, the field of a long wire, and the solenoid.",
+     "show": "Next: *Ampere's law*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}
