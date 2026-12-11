@@ -1,0 +1,929 @@
+{
+  "id": "P12-10-01-HI",
+  "format": "long",
+  "title": "Wavefronts और Huygens Principle: Reflection और Refraction",
+  "sources": [
+    "NCERT Physics Part II, Wave Optics (leph202, Reprint 2026-27): 10.1 Descartes (1637) corpuscular model, developed by Newton; Huygens (1678) wave theory; corpuscular model predicts light faster in the denser medium, wave model slower; Foucault (1850) showed light is slower in water than in air, confirming the wave model; Young's interference experiment (1801) firmly established the wave nature; 10.2 wavefront = locus of points oscillating in phase, a surface of constant phase; energy travels perpendicular to the wavefront; point source -> spherical wavefronts; far away a small portion is a plane wave; Huygens principle: each point of a wavefront is a source of secondary wavelets spreading with the wave speed; the common tangent (envelope) gives the new wavefront; backwave absent (Huygens assumed zero amplitude backwards); 10.3.1 refraction: BC = v1 t, AE = v2 t, sin i = BC/AC, sin r = AE/AC, sin i / sin r = v1/v2; if the ray bends towards the normal, v2 < v1 (opposite to the corpuscular prediction); n = c/v, n1 sin i = n2 sin r; in a denser medium wavelength and speed decrease, frequency unchanged; 10.3.3 reflection: AE = BC = v t, triangles EAC and BAC congruent, i = r; wavefronts through a thin prism (tilted), a convex lens (centre delayed most, becomes spherical, converges at F) and a concave mirror; total time from object point to image point is the same along every ray"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Particle or wave?",
+      "data": {
+        "emoji": "🌊"
+      },
+      "lines": [
+        {
+          "say": "Light छोटे-छोटे particles की धारा है, या एक wave? सौ साल से ज़्यादा वैज्ञानिक बहस करते रहे। जवाब एक सीधे सवाल से मिला: पानी में light तेज़ चलती है या धीमी?",
+          "show": "Particles or *waves*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: wavefronts और Huygens principle।",
+          "show": "Wavefronts and *Huygens' principle*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Two models of light",
+      "data": {
+        "bullets": [
+          "Corpuscles (Descartes, Newton): faster in water",
+          "Waves (Huygens, 1678): slower in water",
+          "Foucault, 1850: slower — waves win",
+          "Young, 1801: interference"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Descartes और Newton ने light को particles, यानी corpuscles, के रूप में समझाया। ये model कहता है कि normal की तरफ़ मुड़ने वाली light, denser medium में तेज़ हो जानी चाहिए।",
+          "show": "Particles: *faster* in water"
+        },
+        {
+          "say": "सोलह सौ अठहत्तर में Huygens ने wave theory दी। ये उल्टा कहती है: denser medium में light धीमी होती है। अठारह सौ पचास में Foucault ने नापा: पानी में light धीमी है। Wave model जीता, और अठारह सौ एक में Young का interference experiment पहले ही दिखा चुका था कि light wave की तरह behave करती है।",
+          "show": "Foucault: *slower* in water",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "What is a wavefront?",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 120,
+            "y": 250,
+            "color": "#ffcc33",
+            "r": 9
+          },
+          {
+            "k": "circle",
+            "cx": 120,
+            "cy": 250,
+            "r": 60,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 120,
+            "cy": 250,
+            "r": 120,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 120,
+            "cy": 250,
+            "r": 180,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 120,
+            "cy": 250,
+            "r": 240,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                680,
+                60
+              ],
+              [
+                680,
+                440
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                60
+              ],
+              [
+                760,
+                440
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                840,
+                60
+              ],
+              [
+                840,
+                440
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                920,
+                60
+              ],
+              [
+                920,
+                440
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                365,
+                250
+              ],
+              [
+                480,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                150
+              ],
+              [
+                960,
+                150
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                350
+              ],
+              [
+                960,
+                350
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 260,
+            "y": 470,
+            "t": "spherical",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 470,
+            "t": "plane (far away)",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Rays are perpendicular to the wavefronts",
+            "line": 0
+          },
+          {
+            "t": "Far from the source: plane wavefront",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "शांत तालाब में पत्थर डालो: गोल लहरें फैलती हैं। एक ring का हर point एक ही phase में oscillate करता है। Constant phase वाली ऐसी surface wavefront है। Energy उसके perpendicular, rays के along चलती है। Point source spherical wavefronts बनाता है।",
+          "show": "Wavefront: *constant phase*",
+          "tone": "key"
+        },
+        {
+          "say": "Source से बहुत दूर, एक बहुत बड़े sphere का छोटा सा हिस्सा लगभग flat होता है। वो plane wavefront है, parallel rays के साथ।",
+          "show": "Far away: *plane*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Huygens' principle",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 110,
+            "y": 250,
+            "color": "#ffcc33",
+            "r": 8
+          },
+          {
+            "k": "arc",
+            "cx": 110,
+            "cy": 250,
+            "r": 200,
+            "a0": -55,
+            "a1": 55,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 195.98385284664099,
+            "y": 459.60961923128525,
+            "t": "wavefront at t = 0",
+            "color": "#4fd1ff",
+            "size": 28,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 251.4,
+            "y": 108.6,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 251.4,
+            "cy": 108.6,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 283.2,
+            "y": 150.0,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 283.2,
+            "cy": 150.0,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 303.2,
+            "y": 198.2,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 303.2,
+            "cy": 198.2,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 310.0,
+            "y": 250.0,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 310.0,
+            "cy": 250.0,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 303.2,
+            "y": 301.8,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 303.2,
+            "cy": 301.8,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 283.2,
+            "y": 350.0,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 283.2,
+            "cy": 350.0,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 251.4,
+            "y": 391.4,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 251.4,
+            "cy": 391.4,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 110,
+            "cy": 250,
+            "r": 300,
+            "a0": -50,
+            "a1": 50,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 440,
+            "y": 260,
+            "t": "new wavefront",
+            "color": "#ffcc33",
+            "size": 30,
+            "anchor": "start",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Secondary wavelets of radius vt from every point",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Common tangent = new wavefront",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Huygens principle बताता है कि कुछ समय बाद wavefront कहाँ होगा। Wavefront का हर point secondary wavelets का source बनता है, जो wave की speed से हर direction में फैलती हैं।",
+          "show": "Every point: a *new source*",
+          "tone": "key"
+        },
+        {
+          "say": "Time t के बाद इन सारी wavelets का common tangent खींचो। वो envelope नया wavefront है। Huygens ने माना कि wavelets पीछे की direction में zero होती हैं, इसलिए कोई backward wave नहीं बनती।",
+          "show": "Envelope = *new wavefront*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Refraction with wavefronts",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                310
+              ],
+              [
+                940,
+                310
+              ],
+              [
+                940,
+                480
+              ],
+              [
+                60,
+                480
+              ]
+            ],
+            "fill": "#4fa8ff22",
+            "stroke": "#4fa8ff"
+          },
+          {
+            "k": "text",
+            "x": 940,
+            "y": 60,
+            "t": "medium 1, speed v₁",
+            "color": "#b9c3ff",
+            "size": 28,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 920,
+            "y": 465,
+            "t": "medium 2, speed v₂",
+            "color": "#4fd1ff",
+            "size": 28,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                185.1,
+                213.6
+              ],
+              [
+                300,
+                310
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                344.4,
+                70.4
+              ],
+              [
+                436.3,
+                147.5
+              ],
+              [
+                630,
+                310
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                310
+              ],
+              [
+                436.3,
+                147.5
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 300,
+            "t": "A",
+            "color": "#ff6b6b",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 426.3,
+            "y": 129.5,
+            "t": "B",
+            "color": "#ff6b6b",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 573.2,
+            "y": 228.8,
+            "t": "v₁τ",
+            "color": "#ffcc33",
+            "size": 30
+          },
+          {
+            "k": "arc",
+            "cx": 300,
+            "cy": 310,
+            "r": 169.37242637360603,
+            "a0": 10,
+            "a1": 170,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                630,
+                310
+              ],
+              [
+                386.9,
+                455.4
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 298,
+            "t": "C",
+            "color": "#b48cff",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 350.9,
+            "y": 481.4,
+            "t": "E",
+            "color": "#b48cff",
+            "size": 30
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                300,
+                310
+              ],
+              [
+                386.9,
+                455.4
+              ],
+              [
+                433.1,
+                532.6
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 293.5,
+            "y": 392.7,
+            "t": "v₂τ",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Refracted wavefront CE is tangent to the wavelet from A",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक plane wavefront A B boundary से मिलता है। जितने समय में point B, v one tau दूरी तय करके C तक पहुँचता है, उतने में A से निकली wavelet दूसरे medium में सिर्फ़ v two tau तक बढ़ती है।",
+          "show": "BC = v₁τ,  AE = v₂τ"
+        },
+        {
+          "say": "C से उस wavelet पर खींचा tangent refracted wavefront, C E है। दोनों triangles से, sine i बराबर v one tau बटा A C, और sine r बराबर v two tau बटा A C। तो sine i बटा sine r बराबर v one बटा v two।",
+          "show": "sin i / sin r = v₁ / v₂",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Snell's law from waves",
+      "data": {
+        "formula": "sin i / sin r = v₁ / v₂ = n₂ / n₁",
+        "size": 80,
+        "terms": [
+          [
+            "Refractive index",
+            "n = c / v"
+          ],
+          [
+            "Denser medium",
+            "v and λ decrease"
+          ],
+          [
+            "Frequency",
+            "unchanged"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Refractive index n बराबर c बटा v है, इसलिए ये बनता है n one sine i बराबर n two sine r: Snell's law। अगर ray normal की तरफ़ मुड़े, तो v two, v one से कम है: denser medium में light धीमी है, जैसा Foucault ने पाया।",
+          "show": "n₁ sin i = n₂ sin r",
+          "tone": "key"
+        },
+        {
+          "say": "Denser medium में जाने पर speed और wavelength दोनों घटते हैं, लेकिन frequency वही रहती है।",
+          "show": "Frequency *unchanged*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Reflection with wavefronts",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                400
+              ],
+              [
+                900,
+                400
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 7
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                147.2,
+                277.4
+              ],
+              [
+                250,
+                400
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                414.0,
+                118.8
+              ],
+              [
+                484.7,
+                203.0
+              ],
+              [
+                650,
+                400
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                400
+              ],
+              [
+                484.7,
+                203.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 220,
+            "y": 434,
+            "t": "A",
+            "color": "#ff6b6b",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 498.7,
+            "y": 193.0,
+            "t": "B",
+            "color": "#ff6b6b",
+            "size": 30
+          },
+          {
+            "k": "arc",
+            "cx": 250,
+            "cy": 400,
+            "r": 257.1150438746157,
+            "a0": -170,
+            "a1": -10,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                650,
+                400
+              ],
+              [
+                415.3,
+                203.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 434,
+            "t": "C",
+            "color": "#b48cff",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 375.3,
+            "y": 193.0,
+            "t": "E",
+            "color": "#b48cff",
+            "size": 30
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                400
+              ],
+              [
+                415.3,
+                203.0
+              ],
+              [
+                492.4,
+                111.1
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Triangles EAC and BAC are congruent, so i = r",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब एक plane wavefront A B mirror से मिलता है। जितने में B, v tau चलकर C तक पहुँचता है, उतने में A से निकली wavelet उसी medium में वापस उतने ही radius, v tau, तक बढ़ती है।",
+          "show": "AE = BC = vτ"
+        },
+        {
+          "say": "C से खींचा tangent reflected wavefront C E देता है। Triangles E A C और B A C congruent हैं, इसलिए angle of reflection, angle of incidence के बराबर है।",
+          "show": "Congruent triangles → *i = r*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Lenses and mirrors, as waves",
+      "data": {
+        "bullets": [
+          "Convex lens: centre delayed most",
+          "Wavefront converges to the focus",
+          "Prism tilts the wavefront",
+          "Same travel time along every ray"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Wavefronts lenses को भी समझाते हैं। Glass में light धीमी होती है, और convex lens का centre सबसे मोटा होता है, इसलिए plane wavefront का बीच वाला हिस्सा सबसे ज़्यादा पीछे रह जाता है। वो curved होकर निकलता है और focus पर converge होता है। Thin prism wavefront को tilt करता है, और concave mirror उसे converging sphere बना देता है। Object point से उसकी image तक हर ray पर लगने वाला time एक जैसा होता है।",
+          "show": "Equal *time* along every ray"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Wavefront: constant phase",
+          "Secondary wavelets → envelope",
+          "sin i / sin r = v₁ / v₂",
+          "Reflection: i = r"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Wavefront constant phase की surface है, और rays उसके perpendicular होती हैं। Huygens principle से wavefront का हर point secondary wavelets भेजता है, और उनका envelope नया wavefront है। इससे reflection और refraction के laws मिलते हैं, और पता चलता है कि denser medium में light धीमी होती है, frequency वही रहती है।",
+          "show": "Huygens in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: interference और Young's double slit experiment।",
+          "show": "Next: *interference*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-10-01-EN"
+}

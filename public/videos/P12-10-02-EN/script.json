@@ -1,0 +1,248 @@
+{
+ "id": "P12-10-02-EN",
+ "format": "long",
+ "title": "Interference and Young's Double Slit Experiment: Fringe Width",
+ "sources": [
+  "NCERT Physics Part II, Wave Optics (leph202, Reprint 2026-27): 10.4 superposition principle; two needles moving identically in water are coherent sources (phase difference does not change with time); equal paths -> in phase, I = 4 I0 (constructive); path difference 2 lambda -> constructive; 2.5 lambda -> destructive, zero intensity; path difference n lambda constructive, (n + 1/2) lambda destructive; I = 4 I0 cos^2(phi/2); coherent sources give a stable pattern; if the phase difference changes rapidly the sources are incoherent and the average intensity is 2 I0 everywhere (intensities add), as when two separate sources light a wall; 10.5 two sodium lamps on two pinholes give no fringes: an ordinary source has abrupt phase changes in about 1e-10 s; Young made pinholes S1 and S2 lit from one pinhole S, locking their phases (coherent); bright fringes at x = n lambda D / d, dark at (n + 1/2) lambda D / d; fringes equally spaced; 10.6.2 energy is redistributed in interference, no gain or loss; Thomas Young revived the wave theory; syllabus: expression for fringe width (no derivation), coherent sources and sustained interference"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Can light plus light make darkness?",
+   "data": {
+    "emoji": "💡"
+   },
+   "lines": [
+    {
+     "say": "Add one torch beam to another and you'd expect more light. But under the right conditions, light plus light gives dark bands. How?",
+     "show": "Light + light = *dark*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: interference and Young's double slit experiment.",
+     "show": "Interference and *Young's experiment*"
+    }
+   ]
+  },
+  {
+   "type": "waveoptics",
+   "title": "Two waves meet",
+   "data": {
+    "mode": "double",
+    "waveLine": 0,
+    "patternLine": 1,
+    "markLine": 99,
+    "labels": {
+     "s1": "S₁",
+     "s2": "S₂",
+     "screen": "screen"
+    }
+   },
+   "lines": [
+    {
+     "say": "When two waves overlap, the resulting displacement at each point is the sum of the two displacements. This is the superposition principle. Imagine two needles moving up and down together in water: they send out two sets of ripples.",
+     "show": "Displacements *add*"
+    },
+    {
+     "say": "Where the paths from the two sources differ by zero, one, two, or any whole number of wavelengths, crests meet crests. The waves add up to twice the amplitude, and four times the intensity of one source. That's constructive interference.",
+     "show": "Path diff = nλ → *bright*",
+     "tone": "key"
+    },
+    {
+     "say": "Where the path difference is a half, one and a half, two and a half wavelengths, a crest meets a trough. They cancel, and the intensity is zero: destructive interference.",
+     "show": "(n + ½)λ → *dark*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Intensity of two waves",
+   "data": {
+    "formula": "I = 4 I₀ cos²(φ/2)",
+    "size": 90,
+    "terms": [
+     [
+      "Path difference nλ",
+      "bright, I = 4I₀"
+     ],
+     [
+      "Path difference (n + ½)λ",
+      "dark, I = 0"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "For a phase difference phi, the resulting intensity is I equals four I nought cos squared phi by two. It is four I nought where the waves are in phase, and zero where they are exactly out of phase.",
+     "show": "I = 4I₀ cos²(φ/2)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Coherent sources",
+   "data": {
+    "bullets": [
+     "Coherent: constant phase difference",
+     "Gives a steady pattern",
+     "Ordinary lamps: phase jumps every ~10⁻¹⁰ s",
+     "Incoherent: intensities just add"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "For a steady pattern, the phase difference between the two sources must stay constant in time. Such sources are coherent, and they give sustained interference.",
+     "show": "Constant phase difference: *coherent*",
+     "tone": "key"
+    },
+    {
+     "say": "Two separate lamps are not coherent. An ordinary source changes its phase abruptly, in about ten to the power minus ten seconds. So the pattern shifts far too fast to see, and the intensities just add, to two I nought everywhere. That's why two bulbs on a wall show no fringes.",
+     "show": "Two lamps: *no fringes*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "waveoptics",
+   "title": "Young's double slit experiment",
+   "data": {
+    "mode": "double",
+    "waveLine": 0,
+    "patternLine": 1,
+    "markLine": 2,
+    "labels": {
+     "s1": "S₁",
+     "s2": "S₂",
+     "screen": "screen",
+     "mark": "Fringe width β: distance between neighbouring bright fringes"
+    }
+   },
+   "lines": [
+    {
+     "say": "Thomas Young found a clever trick. Light from one pinhole, S, falls on two pinholes very close together, S one and S two. Any phase jump in S appears in both at once, so S one and S two are locked in phase: coherent.",
+     "show": "One source → *two coherent* sources",
+     "tone": "key"
+    },
+    {
+     "say": "Their waves interfere on the screen, giving alternate bright and dark bands called fringes. Young's experiment in eighteen oh one firmly established that light is a wave.",
+     "show": "Bright and dark *fringes*"
+    },
+    {
+     "say": "The distance between two neighbouring bright fringes is the fringe width, beta.",
+     "show": "Fringe width *β*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Fringe width",
+   "data": {
+    "formula": "β = λ D / d",
+    "size": 100,
+    "terms": [
+     [
+      "Bright fringes",
+      "x = n λD/d"
+     ],
+     [
+      "Dark fringes",
+      "x = (n + ½) λD/d"
+     ],
+     [
+      "Wider fringes",
+      "larger λ or D, smaller d"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "With slit separation d and screen distance D, bright fringes are at x equals n lambda D by d, and dark fringes at n plus half, times lambda D by d. So the fringes are equally spaced.",
+     "show": "Bright: x = nλD/d",
+     "tone": "key"
+    },
+    {
+     "say": "The fringe width is beta equals lambda D over d. Fringes get wider for a longer wavelength, a more distant screen, or slits closer together.",
+     "show": "β = λD / d",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Where does the light go?",
+   "data": {
+    "bullets": [
+     "Dark fringe: energy goes elsewhere",
+     "Bright fringe: up to 4I₀",
+     "No gain or loss of energy",
+     "Conservation of energy holds"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Dark fringes don't destroy light. Interference just redistributes energy: less in the dark fringes, more in the bright ones. The total energy is conserved.",
+     "show": "Energy *redistributed*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "nλ → bright, (n + ½)λ → dark",
+     "I = 4I₀ cos²(φ/2)",
+     "Coherent sources needed",
+     "β = λD / d"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Waves add by superposition. A path difference of n lambda gives a bright fringe; n plus half lambda gives a dark one. A steady pattern needs coherent sources, which Young made from a single pinhole. The fringe width is lambda D over d.",
+     "show": "Interference in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: diffraction at a single slit.",
+     "show": "Next: *diffraction*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

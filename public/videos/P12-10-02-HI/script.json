@@ -1,0 +1,249 @@
+{
+  "id": "P12-10-02-HI",
+  "format": "long",
+  "title": "Interference और Young's Double Slit Experiment: Fringe Width",
+  "sources": [
+    "NCERT Physics Part II, Wave Optics (leph202, Reprint 2026-27): 10.4 superposition principle; two needles moving identically in water are coherent sources (phase difference does not change with time); equal paths -> in phase, I = 4 I0 (constructive); path difference 2 lambda -> constructive; 2.5 lambda -> destructive, zero intensity; path difference n lambda constructive, (n + 1/2) lambda destructive; I = 4 I0 cos^2(phi/2); coherent sources give a stable pattern; if the phase difference changes rapidly the sources are incoherent and the average intensity is 2 I0 everywhere (intensities add), as when two separate sources light a wall; 10.5 two sodium lamps on two pinholes give no fringes: an ordinary source has abrupt phase changes in about 1e-10 s; Young made pinholes S1 and S2 lit from one pinhole S, locking their phases (coherent); bright fringes at x = n lambda D / d, dark at (n + 1/2) lambda D / d; fringes equally spaced; 10.6.2 energy is redistributed in interference, no gain or loss; Thomas Young revived the wave theory; syllabus: expression for fringe width (no derivation), coherent sources and sustained interference"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Can light plus light make darkness?",
+      "data": {
+        "emoji": "💡"
+      },
+      "lines": [
+        {
+          "say": "एक torch की रोशनी में दूसरी जोड़ो, तो ज़्यादा रोशनी होनी चाहिए। लेकिन सही conditions में light plus light से dark bands बनते हैं। कैसे?",
+          "show": "Light + light = *dark*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: interference और Young's double slit experiment।",
+          "show": "Interference and *Young's experiment*"
+        }
+      ]
+    },
+    {
+      "type": "waveoptics",
+      "title": "Two waves meet",
+      "data": {
+        "mode": "double",
+        "waveLine": 0,
+        "patternLine": 1,
+        "markLine": 99,
+        "labels": {
+          "s1": "S₁",
+          "s2": "S₂",
+          "screen": "screen"
+        }
+      },
+      "lines": [
+        {
+          "say": "जब दो waves overlap करती हैं, तो हर point पर resultant displacement दोनों displacements का जोड़ होता है। ये superposition principle है। सोचो पानी में दो needles एक साथ ऊपर-नीचे हो रही हैं: वो लहरों के दो sets भेजती हैं।",
+          "show": "Displacements *add*"
+        },
+        {
+          "say": "जहाँ दोनों sources से paths का अंतर zero, एक, दो, या कोई भी पूरी संख्या wavelengths हो, वहाँ crest से crest मिलता है। Waves जुड़कर दोगुना amplitude, और एक source की चार गुना intensity देती हैं। ये constructive interference है।",
+          "show": "Path diff = nλ → *bright*",
+          "tone": "key"
+        },
+        {
+          "say": "जहाँ path difference आधा, डेढ़, ढाई wavelength हो, वहाँ crest trough से मिलता है। वो cancel हो जाते हैं, और intensity zero होती है: destructive interference।",
+          "show": "(n + ½)λ → *dark*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Intensity of two waves",
+      "data": {
+        "formula": "I = 4 I₀ cos²(φ/2)",
+        "size": 90,
+        "terms": [
+          [
+            "Path difference nλ",
+            "bright, I = 4I₀"
+          ],
+          [
+            "Path difference (n + ½)λ",
+            "dark, I = 0"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Phase difference phi के लिए resultant intensity है I बराबर चार I nought cos square phi by two। जहाँ waves in phase हैं वहाँ ये चार I nought है, और जहाँ बिल्कुल out of phase, वहाँ zero।",
+          "show": "I = 4I₀ cos²(φ/2)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Coherent sources",
+      "data": {
+        "bullets": [
+          "Coherent: constant phase difference",
+          "Gives a steady pattern",
+          "Ordinary lamps: phase jumps every ~10⁻¹⁰ s",
+          "Incoherent: intensities just add"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Steady pattern के लिए दोनों sources का phase difference समय के साथ constant रहना चाहिए। ऐसे sources coherent कहलाते हैं, और ये sustained interference देते हैं।",
+          "show": "Constant phase difference: *coherent*",
+          "tone": "key"
+        },
+        {
+          "say": "दो अलग lamps coherent नहीं होते। Ordinary source अपना phase अचानक बदलता है, लगभग दस की power minus दस second में। इसलिए pattern इतनी तेज़ी से बदलता है कि दिखता नहीं, और intensities बस जुड़ जाती हैं, हर जगह दो I nought। इसीलिए दीवार पर दो bulbs से fringes नहीं दिखतीं।",
+          "show": "Two lamps: *no fringes*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "waveoptics",
+      "title": "Young's double slit experiment",
+      "data": {
+        "mode": "double",
+        "waveLine": 0,
+        "patternLine": 1,
+        "markLine": 2,
+        "labels": {
+          "s1": "S₁",
+          "s2": "S₂",
+          "screen": "screen",
+          "mark": "Fringe width β: distance between neighbouring bright fringes"
+        }
+      },
+      "lines": [
+        {
+          "say": "Thomas Young ने एक चतुर तरीका निकाला। एक pinhole, S, से आई light दो बहुत पास-पास के pinholes, S one और S two, पर पड़ती है। S में कोई भी phase jump दोनों में एक साथ आता है, इसलिए S one और S two phase में locked हैं: coherent।",
+          "show": "One source → *two coherent* sources",
+          "tone": "key"
+        },
+        {
+          "say": "इनकी waves screen पर interfere करके बारी-बारी से bright और dark bands बनाती हैं, जिन्हें fringes कहते हैं। अठारह सौ एक में Young के experiment ने पक्का कर दिया कि light एक wave है।",
+          "show": "Bright and dark *fringes*"
+        },
+        {
+          "say": "दो पड़ोसी bright fringes के बीच की दूरी fringe width, beta, है।",
+          "show": "Fringe width *β*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Fringe width",
+      "data": {
+        "formula": "β = λ D / d",
+        "size": 100,
+        "terms": [
+          [
+            "Bright fringes",
+            "x = n λD/d"
+          ],
+          [
+            "Dark fringes",
+            "x = (n + ½) λD/d"
+          ],
+          [
+            "Wider fringes",
+            "larger λ or D, smaller d"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Slit separation d और screen distance D हो, तो bright fringes x बराबर n lambda D by d पर, और dark fringes n plus half, गुणा lambda D by d पर होती हैं। इसलिए fringes बराबर दूरी पर होती हैं।",
+          "show": "Bright: x = nλD/d",
+          "tone": "key"
+        },
+        {
+          "say": "Fringe width है beta बराबर lambda D बटा d। Wavelength लंबी हो, screen दूर हो, या slits पास-पास हों, तो fringes चौड़ी होती हैं।",
+          "show": "β = λD / d",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Where does the light go?",
+      "data": {
+        "bullets": [
+          "Dark fringe: energy goes elsewhere",
+          "Bright fringe: up to 4I₀",
+          "No gain or loss of energy",
+          "Conservation of energy holds"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Dark fringes light को नष्ट नहीं करतीं। Interference बस energy को redistribute करता है: dark fringes में कम, bright में ज़्यादा। Total energy conserved रहती है।",
+          "show": "Energy *redistributed*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "nλ → bright, (n + ½)λ → dark",
+          "I = 4I₀ cos²(φ/2)",
+          "Coherent sources needed",
+          "β = λD / d"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Waves superposition से जुड़ती हैं। n lambda का path difference bright fringe देता है; n plus half lambda dark। Steady pattern के लिए coherent sources चाहिए, जो Young ने एक ही pinhole से बनाए। Fringe width है lambda D बटा d।",
+          "show": "Interference in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: single slit से diffraction।",
+          "show": "Next: *diffraction*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-10-02-EN"
+}

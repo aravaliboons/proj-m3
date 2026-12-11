@@ -2131,6 +2131,8 @@ export const Optics: React.FC<SceneProps> = ({scene, lineStarts}) => {
           {it.label ? <text x={X(it.x as number)} y={Y(it.y as number) + 40} textAnchor="middle" fontFamily={FONT} fontSize={fs(30)} fontWeight={800} fill={col}>{it.label as string}</text> : null}
         </g>,
       );
+    } else if (it.k === 'circle') {
+      els.push(<circle key={i} cx={X(it.cx as number)} cy={Y(it.cy as number)} r={(it.r as number) * sc} fill="none" stroke={(it.color as string) ?? C.cyan} strokeWidth={(it.w as number) ?? 3} strokeDasharray={it.dash ? '10 8' : undefined} opacity={((it.op as number) ?? 1) * o} />);
     } else if (it.k === 'arc') {
       const cx = X(it.cx as number);
       const cy = Y(it.cy as number);
@@ -2151,6 +2153,123 @@ export const Optics: React.FC<SceneProps> = ({scene, lineStarts}) => {
       <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
       <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>{els}</svg>
       {tag ? <Tag x={s.x + (s.w - tagW) / 2} y={by + bh + (vert ? 40 : 6)} w={tagW} p={tp} color={tag.color ?? C.accent} size={vert ? 36 : 32}>{tag.t}</Tag> : null}
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Wave optics: animated wavefronts through a double or single slit onto a screen, with the fringe pattern and intensity curve.
+// data: {mode: 'double'|'single', white?: bool, waveLine, patternLine, markLine, labels: {s1, s2, screen, mark, slit}}
+export const WaveOptics: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const mode = (d.mode as string) ?? 'double';
+  const white = !!d.white;
+  const vert = s.vertical;
+  const box = vert ? {x: s.x, y: s.y + 170, w: s.w, h: s.h * 0.44} : {x: s.x, y: s.y + 125, w: s.w, h: s.h * 0.6};
+  const wA = interpolate(frame - at(lineStarts, (d.waveLine as number) ?? 0), [0, 20], [0, 1], clamp);
+  const pA = interpolate(frame - at(lineStarts, (d.patternLine as number) ?? 1), [0, 30], [0, 1], clamp);
+  const mLine = (d.markLine as number) ?? 99;
+  const mA = mLine < lineStarts.length ? interpolate(frame - at(lineStarts, mLine), [0, 20], [0, 1], clamp) : 0;
+  const cy = box.y + box.h / 2;
+  const barX = box.x + box.w * (vert ? 0.2 : 0.18);
+  const scrX = box.x + box.w * (vert ? 0.66 : 0.64);
+  const lam = vert ? 34 : 40;
+  const ph = (frame * 1.6) % lam;
+  const dSep = box.h * 0.2;
+  const slitW = mode === 'single' ? box.h * 0.12 : 14;
+  const halfH = box.h / 2;
+  const beta = vert ? 40 : 48;
+  const w0 = vert ? 95 : 120; // distance from centre to the first minimum (single slit)
+  const sinc2 = (x: number) => (Math.abs(x) < 1e-6 ? 1 : Math.pow(Math.sin(x) / x, 2));
+  const I = (y: number, f = 1) =>
+    mode === 'single' ? sinc2((Math.PI * y) / (w0 * f)) : Math.pow(Math.cos((Math.PI * y) / beta), 2) * (0.35 + 0.65 * sinc2((Math.PI * y) / (box.h * 0.9)));
+  const id = `wo${scene.title?.length ?? 0}`;
+  const rings: React.ReactNode[] = [];
+  // incoming waves (left of the barrier)
+  if (mode === 'single') {
+    for (let x = box.x + 10 + ph; x < barX; x += lam) rings.push(<line key={`p${x}`} x1={x} y1={cy - halfH * 0.8} x2={x} y2={cy + halfH * 0.8} stroke={C.cyan} strokeWidth={3} opacity={0.7 * wA} />);
+  } else {
+    const sx = box.x + 30;
+    for (let r = ph; r < barX - sx; r += lam) rings.push(<circle key={`s${r}`} cx={sx} cy={cy} r={r} fill="none" stroke={C.cyan} strokeWidth={3} opacity={0.7 * wA} clipPath={`url(#${id}a)`} />);
+    rings.push(<circle key="S" cx={sx} cy={cy} r={9} fill={C.accent} opacity={wA} />);
+  }
+  // outgoing wavelets (right of the barrier)
+  const srcs = mode === 'single' ? [cy] : [cy - dSep / 2, cy + dSep / 2];
+  srcs.forEach((yy, k) => {
+    for (let r = ph; r < scrX - barX + 40; r += lam) {
+      rings.push(<circle key={`o${k}_${r}`} cx={barX} cy={yy} r={r} fill="none" stroke={k ? C.accent : C.cyan} strokeWidth={2.5} opacity={(0.75 - 0.45 * (r / (scrX - barX))) * wA} clipPath={`url(#${id}b)`} />);
+    }
+  });
+  // barrier
+  const bars: React.ReactNode[] = [];
+  const gaps = mode === 'single' ? [[cy - slitW / 2, cy + slitW / 2]] : [[cy - dSep / 2 - slitW / 2, cy - dSep / 2 + slitW / 2], [cy + dSep / 2 - slitW / 2, cy + dSep / 2 + slitW / 2]];
+  let y0 = cy - halfH;
+  gaps.forEach(([g0, g1], k) => {
+    bars.push(<rect key={`b${k}`} x={barX - 6} y={y0} width={12} height={g0 - y0} fill="#e8ecff" />);
+    y0 = g1;
+  });
+  bars.push(<rect key="bl" x={barX - 6} y={y0} width={12} height={cy + halfH - y0} fill="#e8ecff" />);
+  // screen pattern
+  const strip: React.ReactNode[] = [];
+  const N = 140;
+  const stripW = vert ? 34 : 42;
+  for (let k = 0; k < N; k++) {
+    const yy = -halfH + ((k + 0.5) * box.h) / N;
+    let fill: string;
+    if (white) {
+      const rr = Math.round(255 * Math.sqrt(I(yy, 1.3)));
+      const gg = Math.round(255 * Math.sqrt(I(yy, 1.0)));
+      const bb = Math.round(255 * Math.sqrt(I(yy, 0.72)));
+      fill = `rgb(${rr},${gg},${bb})`;
+    } else fill = `rgba(255,204,51,${I(yy).toFixed(3)})`;
+    strip.push(<rect key={k} x={scrX} y={cy + yy - box.h / N / 2} width={stripW} height={box.h / N + 0.6} fill={fill} />);
+  }
+  const curveW = vert ? box.w * 0.22 : box.w * 0.2;
+  const cx0 = scrX + stripW + 24;
+  const pts: string[] = [];
+  for (let k = 0; k <= 200; k++) {
+    const yy = -halfH + (k * box.h) / 200;
+    pts.push(`${(cx0 + I(yy) * curveW).toFixed(1)},${(cy + yy).toFixed(1)}`);
+  }
+  const markW = mode === 'single' ? w0 : beta;
+  const tagW = vert ? s.w : s.w * 0.8;
+  const tagText = lb.mark;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <defs>
+          <clipPath id={`${id}a`}><rect x={box.x} y={box.y} width={barX - box.x} height={box.h} /></clipPath>
+          <clipPath id={`${id}b`}><rect x={barX} y={box.y} width={scrX - barX} height={box.h} /></clipPath>
+        </defs>
+        {rings}
+        {bars}
+        <rect x={scrX - 3} y={cy - halfH} width={stripW + 6} height={box.h} fill="#0b1026" stroke={C.sub} strokeWidth={2} />
+        <g opacity={pA}>{strip}</g>
+        <g opacity={pA}>
+          <line x1={cx0} y1={cy - halfH} x2={cx0} y2={cy + halfH} stroke={C.sub} strokeWidth={2} />
+          <polyline points={pts.join(' ')} fill="none" stroke={white ? '#ffffff' : C.accent} strokeWidth={3.5} />
+        </g>
+        <text x={scrX + stripW / 2} y={cy - halfH - 14} textAnchor="middle" fontFamily={FONT} fontSize={30} fontWeight={800} fill={C.sub}>{lb.screen ?? 'screen'}</text>
+        {mode === 'double' ? (
+          <g opacity={wA}>
+            <text x={barX - 16} y={cy - dSep / 2 + 10} textAnchor="end" fontFamily={FONT} fontSize={30} fontWeight={800} fill={C.cyan}>{lb.s1 ?? 'S₁'}</text>
+            <text x={barX - 16} y={cy + dSep / 2 + 10} textAnchor="end" fontFamily={FONT} fontSize={30} fontWeight={800} fill={C.accent}>{lb.s2 ?? 'S₂'}</text>
+            <text x={box.x + 30} y={cy - 22} textAnchor="middle" fontFamily={FONT} fontSize={30} fontWeight={800} fill={C.accent}>S</text>
+          </g>
+        ) : (
+          <text x={barX} y={cy - halfH - 14} textAnchor="middle" fontFamily={FONT} fontSize={30} fontWeight={800} fill={C.sub} opacity={wA}>{lb.slit ?? 'slit, width a'}</text>
+        )}
+        <g opacity={mA}>
+          <line x1={scrX - 26} y1={cy - (mode === 'single' ? markW : 0)} x2={scrX - 26} y2={cy + markW} stroke={POS} strokeWidth={4} />
+          <line x1={scrX - 40} y1={cy - (mode === 'single' ? markW : 0)} x2={scrX - 12} y2={cy - (mode === 'single' ? markW : 0)} stroke={POS} strokeWidth={4} />
+          <line x1={scrX - 40} y1={cy + markW} x2={scrX - 12} y2={cy + markW} stroke={POS} strokeWidth={4} />
+        </g>
+      </svg>
+      {tagText ? <Tag x={s.x + (s.w - tagW) / 2} y={box.y + box.h + (vert ? 40 : 14)} w={tagW} p={mA} color={POS} size={vert ? 36 : 32}>{tagText}</Tag> : null}
     </div>
   );
 };

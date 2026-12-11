@@ -1,0 +1,964 @@
+{
+  "id": "P12-10-01-EN",
+  "format": "long",
+  "title": "Wavefronts and Huygens' Principle: Reflection and Refraction",
+  "sources": [
+    "NCERT Physics Part II, Wave Optics (leph202, Reprint 2026-27): 10.1 Descartes (1637) corpuscular model, developed by Newton; Huygens (1678) wave theory; corpuscular model predicts light faster in the denser medium, wave model slower; Foucault (1850) showed light is slower in water than in air, confirming the wave model; Young's interference experiment (1801) firmly established the wave nature; 10.2 wavefront = locus of points oscillating in phase, a surface of constant phase; energy travels perpendicular to the wavefront; point source -> spherical wavefronts; far away a small portion is a plane wave; Huygens principle: each point of a wavefront is a source of secondary wavelets spreading with the wave speed; the common tangent (envelope) gives the new wavefront; backwave absent (Huygens assumed zero amplitude backwards); 10.3.1 refraction: BC = v1 t, AE = v2 t, sin i = BC/AC, sin r = AE/AC, sin i / sin r = v1/v2; if the ray bends towards the normal, v2 < v1 (opposite to the corpuscular prediction); n = c/v, n1 sin i = n2 sin r; in a denser medium wavelength and speed decrease, frequency unchanged; 10.3.3 reflection: AE = BC = v t, triangles EAC and BAC congruent, i = r; wavefronts through a thin prism (tilted), a convex lens (centre delayed most, becomes spherical, converges at F) and a concave mirror; total time from object point to image point is the same along every ray"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Particle or wave?",
+      "data": {
+        "emoji": "🌊"
+      },
+      "lines": [
+        {
+          "say": "Is light a stream of tiny particles, or a wave? For more than a century, scientists argued. The answer came from a simple question: does light travel faster or slower in water?",
+          "show": "Particles or *waves*?",
+          "tone": "question",
+          "audio": "videos/P12-10-01-EN/audio/s00_l00.mp3",
+          "seconds": 11.04
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: wavefronts and Huygens' principle.",
+          "show": "Wavefronts and *Huygens' principle*",
+          "audio": "videos/P12-10-01-EN/audio/s00_l01.mp3",
+          "seconds": 5.808
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Two models of light",
+      "data": {
+        "bullets": [
+          "Corpuscles (Descartes, Newton): faster in water",
+          "Waves (Huygens, 1678): slower in water",
+          "Foucault, 1850: slower — waves win",
+          "Young, 1801: interference"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Descartes and Newton described light as particles, or corpuscles. That model predicts that light bending towards the normal must speed up in the denser medium.",
+          "show": "Particles: *faster* in water",
+          "audio": "videos/P12-10-01-EN/audio/s01_l00.mp3",
+          "seconds": 8.832
+        },
+        {
+          "say": "In sixteen seventy eight, Huygens proposed a wave theory. It predicts the opposite: light is slower in the denser medium. In eighteen fifty, Foucault measured it: light is slower in water. The wave model won, and Young's interference experiment of eighteen oh one had already shown light behaves as a wave.",
+          "show": "Foucault: *slower* in water",
+          "tone": "key",
+          "audio": "videos/P12-10-01-EN/audio/s01_l01.mp3",
+          "seconds": 20.136
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "What is a wavefront?",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 120,
+            "y": 250,
+            "color": "#ffcc33",
+            "r": 9
+          },
+          {
+            "k": "circle",
+            "cx": 120,
+            "cy": 250,
+            "r": 60,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 120,
+            "cy": 250,
+            "r": 120,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 120,
+            "cy": 250,
+            "r": 180,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 120,
+            "cy": 250,
+            "r": 240,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                680,
+                60
+              ],
+              [
+                680,
+                440
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                60
+              ],
+              [
+                760,
+                440
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                840,
+                60
+              ],
+              [
+                840,
+                440
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                920,
+                60
+              ],
+              [
+                920,
+                440
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                365,
+                250
+              ],
+              [
+                480,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                150
+              ],
+              [
+                960,
+                150
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                640,
+                350
+              ],
+              [
+                960,
+                350
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 260,
+            "y": 470,
+            "t": "spherical",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 470,
+            "t": "plane (far away)",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Rays are perpendicular to the wavefronts",
+            "line": 0
+          },
+          {
+            "t": "Far from the source: plane wavefront",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Drop a stone in a calm pond: circular ripples spread out. Every point on one ring oscillates in the same phase. Such a surface of constant phase is a wavefront. Energy travels perpendicular to it, along the rays. A point source makes spherical wavefronts.",
+          "show": "Wavefront: *constant phase*",
+          "tone": "key",
+          "audio": "videos/P12-10-01-EN/audio/s02_l00.mp3",
+          "seconds": 17.928
+        },
+        {
+          "say": "Far from the source, a small part of a huge sphere is almost flat. That's a plane wavefront, with parallel rays.",
+          "show": "Far away: *plane*",
+          "audio": "videos/P12-10-01-EN/audio/s02_l01.mp3",
+          "seconds": 7.152
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Huygens' principle",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 110,
+            "y": 250,
+            "color": "#ffcc33",
+            "r": 8
+          },
+          {
+            "k": "arc",
+            "cx": 110,
+            "cy": 250,
+            "r": 200,
+            "a0": -55,
+            "a1": 55,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 195.98385284664099,
+            "y": 459.60961923128525,
+            "t": "wavefront at t = 0",
+            "color": "#4fd1ff",
+            "size": 28,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 251.4,
+            "y": 108.6,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 251.4,
+            "cy": 108.6,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 283.2,
+            "y": 150.0,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 283.2,
+            "cy": 150.0,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 303.2,
+            "y": 198.2,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 303.2,
+            "cy": 198.2,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 310.0,
+            "y": 250.0,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 310.0,
+            "cy": 250.0,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 303.2,
+            "y": 301.8,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 303.2,
+            "cy": 301.8,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 283.2,
+            "y": 350.0,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 283.2,
+            "cy": 350.0,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 251.4,
+            "y": 391.4,
+            "color": "#7ee787",
+            "r": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 251.4,
+            "cy": 391.4,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 2,
+            "op": 0.6,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 110,
+            "cy": 250,
+            "r": 300,
+            "a0": -50,
+            "a1": 50,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 440,
+            "y": 260,
+            "t": "new wavefront",
+            "color": "#ffcc33",
+            "size": 30,
+            "anchor": "start",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Secondary wavelets of radius vt from every point",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Common tangent = new wavefront",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Huygens' principle tells us where a wavefront will be later. Every point on a wavefront acts as a source of secondary wavelets, which spread out in all directions at the speed of the wave.",
+          "show": "Every point: a *new source*",
+          "tone": "key",
+          "audio": "videos/P12-10-01-EN/audio/s03_l00.mp3",
+          "seconds": 11.136
+        },
+        {
+          "say": "Draw the common tangent to all these wavelets after a time t. That envelope is the new wavefront. Huygens assumed the wavelets are zero in the backward direction, so there is no backward wave.",
+          "show": "Envelope = *new wavefront*",
+          "audio": "videos/P12-10-01-EN/audio/s03_l01.mp3",
+          "seconds": 10.992
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Refraction with wavefronts",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                310
+              ],
+              [
+                940,
+                310
+              ],
+              [
+                940,
+                480
+              ],
+              [
+                60,
+                480
+              ]
+            ],
+            "fill": "#4fa8ff22",
+            "stroke": "#4fa8ff"
+          },
+          {
+            "k": "text",
+            "x": 940,
+            "y": 60,
+            "t": "medium 1, speed v₁",
+            "color": "#b9c3ff",
+            "size": 28,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 920,
+            "y": 465,
+            "t": "medium 2, speed v₂",
+            "color": "#4fd1ff",
+            "size": 28,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                185.1,
+                213.6
+              ],
+              [
+                300,
+                310
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                344.4,
+                70.4
+              ],
+              [
+                436.3,
+                147.5
+              ],
+              [
+                630,
+                310
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                310
+              ],
+              [
+                436.3,
+                147.5
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 300,
+            "t": "A",
+            "color": "#ff6b6b",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 426.3,
+            "y": 129.5,
+            "t": "B",
+            "color": "#ff6b6b",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 573.2,
+            "y": 228.8,
+            "t": "v₁τ",
+            "color": "#ffcc33",
+            "size": 30
+          },
+          {
+            "k": "arc",
+            "cx": 300,
+            "cy": 310,
+            "r": 169.37242637360603,
+            "a0": 10,
+            "a1": 170,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                630,
+                310
+              ],
+              [
+                386.9,
+                455.4
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 298,
+            "t": "C",
+            "color": "#b48cff",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 350.9,
+            "y": 481.4,
+            "t": "E",
+            "color": "#b48cff",
+            "size": 30
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                300,
+                310
+              ],
+              [
+                386.9,
+                455.4
+              ],
+              [
+                433.1,
+                532.6
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 293.5,
+            "y": 392.7,
+            "t": "v₂τ",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Refracted wavefront CE is tangent to the wavelet from A",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A plane wavefront A B meets the boundary. While point B travels the distance v one tau to C, the wavelet from A grows in the second medium only to v two tau.",
+          "show": "BC = v₁τ,  AE = v₂τ",
+          "audio": "videos/P12-10-01-EN/audio/s04_l00.mp3",
+          "seconds": 9.72
+        },
+        {
+          "say": "The tangent from C to that wavelet is the refracted wavefront, C E. From the two triangles, sine i equals v one tau over A C, and sine r equals v two tau over A C. So sine i over sine r equals v one over v two.",
+          "show": "sin i / sin r = v₁ / v₂",
+          "tone": "key",
+          "audio": "videos/P12-10-01-EN/audio/s04_l01.mp3",
+          "seconds": 16.704
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Snell's law from waves",
+      "data": {
+        "formula": "sin i / sin r = v₁ / v₂ = n₂ / n₁",
+        "size": 80,
+        "terms": [
+          [
+            "Refractive index",
+            "n = c / v"
+          ],
+          [
+            "Denser medium",
+            "v and λ decrease"
+          ],
+          [
+            "Frequency",
+            "unchanged"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Since the refractive index is n equals c over v, this becomes n one sine i equals n two sine r: Snell's law. If the ray bends towards the normal, v two is less than v one: light is slower in the denser medium, just as Foucault found.",
+          "show": "n₁ sin i = n₂ sin r",
+          "tone": "key",
+          "audio": "videos/P12-10-01-EN/audio/s05_l00.mp3",
+          "seconds": 16.536
+        },
+        {
+          "say": "Going into a denser medium, the speed and the wavelength both decrease, but the frequency stays the same.",
+          "show": "Frequency *unchanged*",
+          "tone": "emph",
+          "audio": "videos/P12-10-01-EN/audio/s05_l01.mp3",
+          "seconds": 6.552
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Reflection with wavefronts",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                400
+              ],
+              [
+                900,
+                400
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 7
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                147.2,
+                277.4
+              ],
+              [
+                250,
+                400
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                414.0,
+                118.8
+              ],
+              [
+                484.7,
+                203.0
+              ],
+              [
+                650,
+                400
+              ]
+            ],
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                400
+              ],
+              [
+                484.7,
+                203.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 220,
+            "y": 434,
+            "t": "A",
+            "color": "#ff6b6b",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 498.7,
+            "y": 193.0,
+            "t": "B",
+            "color": "#ff6b6b",
+            "size": 30
+          },
+          {
+            "k": "arc",
+            "cx": 250,
+            "cy": 400,
+            "r": 257.1150438746157,
+            "a0": -170,
+            "a1": -10,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                650,
+                400
+              ],
+              [
+                415.3,
+                203.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 434,
+            "t": "C",
+            "color": "#b48cff",
+            "size": 30
+          },
+          {
+            "k": "text",
+            "x": 375.3,
+            "y": 193.0,
+            "t": "E",
+            "color": "#b48cff",
+            "size": 30
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                400
+              ],
+              [
+                415.3,
+                203.0
+              ],
+              [
+                492.4,
+                111.1
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Triangles EAC and BAC are congruent, so i = r",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now a plane wavefront A B meets a mirror. While B travels v tau to C, the wavelet from A grows to the same radius, v tau, back in the same medium.",
+          "show": "AE = BC = vτ",
+          "audio": "videos/P12-10-01-EN/audio/s06_l00.mp3",
+          "seconds": 9.408
+        },
+        {
+          "say": "The tangent from C gives the reflected wavefront C E. Triangles E A C and B A C are congruent, so the angle of reflection equals the angle of incidence.",
+          "show": "Congruent triangles → *i = r*",
+          "tone": "key",
+          "audio": "videos/P12-10-01-EN/audio/s06_l01.mp3",
+          "seconds": 10.872
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Lenses and mirrors, as waves",
+      "data": {
+        "bullets": [
+          "Convex lens: centre delayed most",
+          "Wavefront converges to the focus",
+          "Prism tilts the wavefront",
+          "Same travel time along every ray"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Wavefronts explain lenses too. Light is slower in glass, and the centre of a convex lens is thickest, so the middle of a plane wavefront is delayed most. It comes out curved and converges to the focus. A thin prism tilts the wavefront, and a concave mirror turns it into a converging sphere. The travel time from an object point to its image is the same along every ray.",
+          "show": "Equal *time* along every ray",
+          "audio": "videos/P12-10-01-EN/audio/s07_l00.mp3",
+          "seconds": 21.336
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Wavefront: constant phase",
+          "Secondary wavelets → envelope",
+          "sin i / sin r = v₁ / v₂",
+          "Reflection: i = r"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. A wavefront is a surface of constant phase, and rays are perpendicular to it. By Huygens' principle, every point on a wavefront sends out secondary wavelets, and their envelope is the new wavefront. This gives the laws of reflection and refraction, and shows light is slower in a denser medium, with unchanged frequency.",
+          "show": "Huygens in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P12-10-01-EN/audio/s08_l00.mp3",
+          "seconds": 18.528
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: interference and Young's double slit experiment.",
+          "show": "Next: *interference*",
+          "audio": "videos/P12-10-01-EN/audio/s09_l00.mp3",
+          "seconds": 3.648
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P12-10-01-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
