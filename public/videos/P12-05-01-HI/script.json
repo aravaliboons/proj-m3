@@ -1,0 +1,212 @@
+{
+  "id": "P12-05-01-HI",
+  "format": "long",
+  "title": "Bar Magnet, Field Lines और Magnetic Dipole",
+  "sources": [
+    "NCERT Physics Part I, Magnetism and Matter (leph105, Reprint 2026-27): 5.1 word magnet from Magnesia, Greece, ore found as early as 600 BC; freely suspended bar magnet points north-south; like poles repel, unlike attract; cutting a bar magnet gives two weaker magnets, no isolated poles (monopoles); 5.2 iron filings pattern like a dipole, similar around a solenoid; 5.2.1 field lines: continuous closed loops (unlike electric dipole), tangent gives B, density gives strength, never intersect; plot with a compass; 5.2.2 bar magnet as equivalent solenoid: circulating currents, far axial field B = mu0 2m / 4 pi r^3; 5.2.3 torque m x B, tau = mB sin theta; U = -m.B, minimum -mB at 0 (stable), maximum +mB at 180 (unstable); summary: force zero in uniform field; far field along axis mu0 2m/4 pi r^3, equator -mu0 m/4 pi r^3; 5.3 Gauss's law for magnetism: net magnetic flux through any closed surface is zero; no monopoles, simplest element a dipole or current loop"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Can you get a lone north pole?",
+      "data": {
+        "emoji": "🧲"
+      },
+      "lines": [
+        {
+          "say": "एक bar magnet को बीच से तोड़ो, इस उम्मीद में कि अकेला north pole मिल जाए। नहीं मिलेगा। आपको दो छोटे magnets मिलते हैं, हर एक का अपना north और south pole। क्यों?",
+          "show": "Cut a magnet: *two magnets*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज समझेंगे: bar magnet, उसकी field lines, solenoid जैसा magnet, और field में magnetic dipole।",
+          "show": "The bar magnet as a *dipole*"
+        }
+      ]
+    },
+    {
+      "type": "barmagnet",
+      "title": "Field lines of a bar magnet",
+      "data": {
+        "fieldLine": 0,
+        "cutLine": 1,
+        "labels": {
+          "field": "Field lines: closed loops, N → S outside, S → N inside",
+          "cut": "Cut it: two smaller magnets, each with N and S"
+        }
+      },
+      "lines": [
+        {
+          "say": "Bar magnet के चारों ओर लोहे का बुरादा उसकी field lines बना देता है। बाहर, ये north pole से south pole की ओर जाती हैं। Magnet के अंदर, ये south से वापस north की ओर जाती हैं। इसलिए हर line एक बंद loop है।",
+          "show": "Field lines: *closed loops*",
+          "tone": "key"
+        },
+        {
+          "say": "Magnet को काटो, तो loops हर टुकड़े के अंदर ही बंद हो जाते हैं। आपको दो magnets मिलते हैं, हर एक में north और south pole। अकेले poles, जिन्हें monopoles कहते हैं, आज तक नहीं मिले।",
+          "show": "No *magnetic monopoles*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Rules for field lines",
+      "data": {
+        "bullets": [
+          "Continuous closed loops",
+          "Tangent gives the direction of B",
+          "Closer lines: stronger field",
+          "Never intersect"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Magnetic field lines कुछ rules मानती हैं। किसी भी point पर tangent, B की direction बताता है। जहाँ lines पास-पास हों, वहाँ field ज़्यादा strong है। और ये कभी एक-दूसरे को नहीं काटतीं, वरना field एक साथ दो directions में होता।",
+          "show": "Tangent, density, *never cross*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "A magnet is like a solenoid",
+      "data": {
+        "formula": "B (axis) = (μ₀/4π) · 2m / r³",
+        "size": 86,
+        "terms": [
+          [
+            "On the equator",
+            "B = −(μ₀/4π) m / r³"
+          ],
+          [
+            "m",
+            "magnetic moment of the magnet"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Bar magnet का field बिल्कुल solenoid के field जैसा दिखता है। असल में, हम bar magnet को बहुत सारे छोटे घूमते currents की तरह सोच सकते हैं। Axis पर दूर, दोनों देते हैं B बराबर mu nought बटा four pi, गुणा two m बटा r cube।",
+          "show": "Bar magnet ≈ *solenoid*",
+          "tone": "key"
+        },
+        {
+          "say": "Equator पर field आधा होता है और उल्टी direction में होता है। ये बिल्कुल वही forms हैं जो हमने electric dipole के लिए देखे थे।",
+          "show": "Equator: *half*, opposite"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Dipole in a uniform field",
+      "data": {
+        "formula": "τ = m × B,   U = −m · B",
+        "size": 92,
+        "terms": [
+          [
+            "Net force",
+            "zero (uniform field)"
+          ],
+          [
+            "θ = 0°",
+            "U = −mB, stable"
+          ],
+          [
+            "θ = 180°",
+            "U = +mB, unstable"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Uniform field में magnet पर कोई net force नहीं लगता, लेकिन torque लगता है: tau बराबर m cross B, यानी m B sine theta। इसीलिए compass की सुई घूमकर field की direction में आ जाती है।",
+          "show": "τ = m × B",
+          "tone": "key"
+        },
+        {
+          "say": "इसकी potential energy है minus m dot B। ये सबसे कम, minus m B, होती है जब magnet field के साथ line में हो: stable position। सबसे ज़्यादा, plus m B, जब वो उल्टी ओर हो: unstable position।",
+          "show": "U = −m · B",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Gauss's law for magnetism",
+      "data": {
+        "formula": "Σ B · ΔS = 0",
+        "size": 110,
+        "terms": [
+          [
+            "Any closed surface",
+            "lines in = lines out"
+          ],
+          [
+            "Reason",
+            "no magnetic monopoles"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Magnet के चारों ओर कोई भी closed surface बनाओ। जो भी field line बाहर जाती है, उसे वापस अंदर आना ही पड़ता है। इसलिए किसी भी closed surface से net magnetic flux zero होता है।",
+          "show": "Net flux = *zero*",
+          "tone": "key"
+        },
+        {
+          "say": "इसकी तुलना electricity से करो, जहाँ flux, अंदर के charge बटा epsilon nought होता है। फ़र्क सीधा है: magnetic charges नहीं होते, सिर्फ़ dipoles और current loops होते हैं।",
+          "show": "No sources, only *loops*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Field lines: closed loops",
+          "No monopoles; magnet ≈ solenoid",
+          "τ = m × B;  U = −m · B",
+          "Gauss: net magnetic flux = 0"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Bar magnet की field lines बंद loops हैं, और magnet काटने पर कभी अकेला pole नहीं मिलता। Bar magnet, solenoid की तरह, एक magnetic dipole है। Uniform field में उस पर torque m cross B लगता है और energy minus m dot B होती है। और किसी भी closed surface से magnetic flux zero है।",
+          "show": "Bar magnets in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: कुछ materials magnet की ओर क्यों खिंचते हैं और कुछ दूर क्यों धकेले जाते हैं।",
+          "show": "Next: *magnetic materials*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P12-05-01-EN"
+}

@@ -1424,3 +1424,154 @@ export const Galvanometer: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// Bar magnet: field lines leave N, enter S and close inside the magnet (S → N); cutting it gives two magnets.
+// data: {fieldLine: 0, cutLine?: 1, labels: {field, cut}}
+export const BarMagnet: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const fT = at(lineStarts, (d.fieldLine as number) ?? 0);
+  const cl = (d.cutLine as number) ?? -1;
+  const cT = cl >= 0 ? at(lineStarts, cl) : 1e9;
+  const grow = interpolate(frame - fT, [0, 45], [0, 1], clamp);
+  const cut = spring({frame: frame - cT, fps, config: {damping: 14}});
+  const lines = React.useMemo(() => {
+    const raw = traceLines([[0.42, 0, 1], [-0.42, 0, -1]], 14);
+    const out: [number, number][][] = [];
+    for (const pts of raw) {
+      const [ex, ey] = pts[pts.length - 1];
+      out.push(pts);
+      // a line that escapes from N gets a mirror image that comes in to S, so the picture is symmetric
+      if (Math.hypot(ex + 0.42, ey) > 0.1) out.push(pts.map(([x, y]) => [-x, y] as [number, number]).reverse());
+    }
+    return out;
+  }, []);
+  const boxW = s.vertical ? s.w : s.w * 0.9;
+  const boxH = s.vertical ? s.h * 0.5 : s.h * 0.6;
+  const ox = s.x + s.w / 2;
+  const oy = s.y + 100 + boxH / 2;
+  const sc = boxW / 2.6;
+  const P = (x: number, y: number) => [ox + x * sc, oy + y * sc];
+  const mw = 1.0 * sc;
+  const mh = 0.2 * sc;
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const magnet = (x: number, w: number, k: number) => (
+    <g key={k}>
+      <rect x={x - w / 2} y={oy - mh / 2} width={w / 2} height={mh} fill={NEG} stroke="#ffffff" strokeWidth={3} />
+      <rect x={x} y={oy - mh / 2} width={w / 2} height={mh} fill={POS} stroke="#ffffff" strokeWidth={3} />
+      <text x={x - w * 0.4} y={oy + 16} textAnchor="middle" fontFamily={FONT} fontSize={44} fontWeight={800} fill="#ffffff">S</text>
+      <text x={x + w * 0.4} y={oy + 16} textAnchor="middle" fontFamily={FONT} fontSize={44} fontWeight={800} fill="#ffffff">N</text>
+    </g>
+  );
+  const lineO = 1 - cut;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <defs>
+          <clipPath id="bmbox"><rect x={ox - boxW / 2} y={oy - boxH / 2} width={boxW} height={boxH} /></clipPath>
+        </defs>
+        <g clipPath="url(#bmbox)" opacity={lineO}>
+          {lines.map((pts, k) => {
+            const n = Math.max(2, Math.floor(pts.length * grow));
+            const sub = pts.slice(0, n);
+            const dstr = sub.map(([x, y], i) => `${i ? 'L' : 'M'}${P(x, y)[0].toFixed(1)},${P(x, y)[1].toFixed(1)}`).join(' ');
+            const mi = Math.floor(sub.length * 0.5);
+            const [mx, my] = P(sub[mi][0], sub[mi][1]);
+            const nx2 = sub[Math.min(sub.length - 1, mi + 3)];
+            const [nx, ny] = P(nx2[0], nx2[1]);
+            const a = Math.atan2(ny - my, nx - mx);
+            return (
+              <g key={k}>
+                <path d={dstr} stroke={C.cyan} strokeWidth={3} fill="none" opacity={0.85} />
+                {grow > 0.7 && sub.length > 8 ? (
+                  <polygon points={`${mx + Math.cos(a) * 16},${my + Math.sin(a) * 16} ${mx + Math.cos(a + 2.5) * 12},${my + Math.sin(a + 2.5) * 12} ${mx + Math.cos(a - 2.5) * 12},${my + Math.sin(a - 2.5) * 12}`} fill={C.cyan} />
+                ) : null}
+              </g>
+            );
+          })}
+        </g>
+        {cut < 0.02 ? magnet(ox, mw, 0) : (
+          <>
+            {magnet(ox - mw * 0.25 - cut * 140, mw / 2, 1)}
+            {magnet(ox + mw * 0.25 + cut * 140, mw / 2, 2)}
+          </>
+        )}
+        {/* field inside the magnet runs from S to N */}
+        <g opacity={grow * lineO}>
+          <Arrow x1={ox - mw * 0.22} y1={oy} x2={ox + mw * 0.22} y2={oy} color={C.accent} w={5} />
+        </g>
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={oy + boxH / 2 + 10} w={tagW} p={grow} color={C.cyan} size={34}>{lb.field ?? 'Field lines: closed loops, N → S outside, S → N inside'}</Tag>
+      {cl >= 0 ? <Tag x={s.x + (s.w - tagW) / 2} y={oy + boxH / 2 + 95} w={tagW} p={cut} color={C.accent} size={34}>{lb.cut ?? 'Cut it: two smaller magnets, each with N and S'}</Tag> : null}
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Ferromagnetic domains: random at first, aligned by an external field; heating scrambles them again.
+// data: {randomLine: 0, alignLine?: 1, heatLine?: 2, labels: {random, align, heat}}
+export const Domains: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const rT = at(lineStarts, (d.randomLine as number) ?? 0);
+  const al = (d.alignLine as number) ?? -1;
+  const hl = (d.heatLine as number) ?? -1;
+  const aT = al >= 0 ? at(lineStarts, al) : 1e9;
+  const hT = hl >= 0 ? at(lineStarts, hl) : 1e9;
+  const rA = interpolate(frame - rT, [0, 20], [0, 1], clamp);
+  const align = interpolate(frame - aT, [0, 50], [0, 1], clamp);
+  const heat = interpolate(frame - hT, [0, 50], [0, 1], clamp);
+  const cols = s.vertical ? 5 : 8;
+  const rows = s.vertical ? 4 : 3;
+  const gw = s.vertical ? s.w * 0.7 : s.w * 0.6;
+  const cell = gw / cols;
+  const gx = s.x + (s.w - gw) / 2;
+  const gy = s.y + 130;
+  const gh = cell * rows;
+  const tagW = s.vertical ? s.w : s.w * 0.7;
+  const rand = (k: number) => {
+    const v = Math.sin(k * 12.9898 + 78.233) * 43758.5453;
+    return v - Math.floor(v);
+  };
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <rect x={gx} y={gy} width={gw} height={gh} fill={`rgba(255,107,107,${0.25 * heat})`} stroke={C.sub} strokeWidth={3} opacity={rA} />
+        {Array.from({length: rows * cols}).map((_, k) => {
+          const i = k % cols;
+          const j = Math.floor(k / cols);
+          const cx = gx + (i + 0.5) * cell;
+          const cy = gy + (j + 0.5) * cell;
+          const a0 = rand(k) * 360;
+          const a2 = rand(k + 99) * 360 + Math.sin(frame / 5 + k) * 25 * heat;
+          let a = a0 + (0 - a0) * align; // 0deg = pointing right (along B0)
+          a = a + (a2 - a) * heat;
+          const L2 = cell * 0.32;
+          const rad = (a * Math.PI) / 180;
+          return (
+            <g key={k} opacity={rA}>
+              <rect x={cx - cell / 2} y={cy - cell / 2} width={cell} height={cell} fill="none" stroke={C.sub} strokeWidth={1.5} opacity={0.5 * (1 - align * (1 - heat))} />
+              <Arrow x1={cx - Math.cos(rad) * L2} y1={cy - Math.sin(rad) * L2} x2={cx + Math.cos(rad) * L2} y2={cy + Math.sin(rad) * L2} color={heat > 0.3 ? POS : C.cyan} w={5} />
+            </g>
+          );
+        })}
+        {al >= 0 ? (
+          <g opacity={align * (1 - heat)}>
+            <Arrow x1={gx} y1={gy + gh + 50} x2={gx + gw} y2={gy + gh + 50} color={C.accent} w={7} label="B₀" />
+          </g>
+        ) : null}
+      </svg>
+      <Tag x={s.x + (s.w - tagW) / 2} y={gy + gh + 100} w={tagW} p={rA} color={C.cyan} size={34}>{lb.random ?? 'Domains point every which way: no net magnetism'}</Tag>
+      {al >= 0 ? <Tag x={s.x + (s.w - tagW) / 2} y={gy + gh + 185} w={tagW} p={align} color={C.accent} size={34}>{lb.align ?? 'In a field: domains line up'}</Tag> : null}
+      {hl >= 0 ? <Tag x={s.x + (s.w - tagW) / 2} y={gy + gh + 270} w={tagW} p={heat} color={POS} size={34}>{lb.heat ?? 'Heat it: the alignment breaks up'}</Tag> : null}
+    </div>
+  );
+};

@@ -1,0 +1,243 @@
+{
+ "id": "P12-05-02-EN",
+ "format": "long",
+ "title": "Diamagnetic, Paramagnetic & Ferromagnetic Materials",
+ "sources": [
+  "NCERT Physics Part I, Magnetism and Matter (leph105, Reprint 2026-27): 5.4 magnetisation M = net magnetic moment per unit volume (A/m); B = mu0 (H + M); M = chi H, susceptibility chi; mu_r = 1 + chi, B = mu0 mu_r H; 5.5 diamagnetic chi negative, paramagnetic small positive, ferromagnetic large positive; Table 5.2 mu_r ranges; 5.5.1 diamagnetic: moves from strong to weak field, repelled, field inside reduced (about 1 part in 1e5); atoms have zero net moment, applied field gives opposite moment; bismuth, copper, lead, silicon, nitrogen (STP), water, sodium chloride; present in all substances; superconductors chi = -1, Meissner effect, maglev trains; 5.5.2 paramagnetic: weakly attracted, atoms have permanent moments randomised by thermal motion, align in a strong field at low temperature; aluminium, sodium, calcium, oxygen (STP), copper chloride; 5.5.3 ferromagnetic: strongly attracted, domains about 1 mm with about 1e11 atoms, random at first, align and grow in a field; hard (alnico, lodestone: permanent magnets) and soft (soft iron); iron, cobalt, nickel, gadolinium; mu_r > 1000; at high enough temperature a ferromagnet becomes a paramagnet, domain structure disintegrates, gradually"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Pulled or pushed?",
+   "data": {
+    "emoji": "🧲"
+   },
+   "lines": [
+    {
+     "say": "A magnet grabs an iron nail. But bring it near water, or copper, and it actually pushes them away, ever so slightly. Every material responds to a magnet, just in different ways.",
+     "show": "Every material *responds*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: magnetisation, and diamagnetic, paramagnetic and ferromagnetic materials.",
+     "show": "Dia, para and *ferro*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Magnetisation and susceptibility",
+   "data": {
+    "formula": "B = μ₀ (H + M)",
+    "size": 100,
+    "terms": [
+     [
+      "M",
+      "magnetic moment per unit volume (A/m)"
+     ],
+     [
+      "Susceptibility",
+      "M = χ H"
+     ],
+     [
+      "Relative permeability",
+      "μr = 1 + χ"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Magnetisation, M, is a material's net magnetic moment per unit volume. Put a material inside a solenoid, and the total field becomes mu nought into H plus M, where H, the magnetic intensity, comes from the current.",
+     "show": "B = μ₀ (H + M)",
+     "tone": "key"
+    },
+    {
+     "say": "M is proportional to H: M equals chi H, where chi, the susceptibility, measures how strongly a material responds. The relative permeability is one plus chi.",
+     "show": "M = χ H,  μr = 1 + χ",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Three kinds of materials",
+   "data": {
+    "headers": [
+     "Type",
+     "χ",
+     "Near a magnet",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "Diamagnetic",
+      "small, negative",
+      "weakly repelled",
+      "Bi, Cu, Pb, water"
+     ],
+     [
+      "Paramagnetic",
+      "small, positive",
+      "weakly attracted",
+      "Al, Na, Ca, O₂"
+     ],
+     [
+      "Ferromagnetic",
+      "large (μr > 1000)",
+      "strongly attracted",
+      "Fe, Co, Ni, Gd"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Diamagnetic materials have a small negative chi. They are weakly pushed from a strong field to a weak one. Bismuth, copper, lead, water and common salt are examples.",
+     "show": "Dia: χ *negative*"
+    },
+    {
+     "say": "Paramagnetic materials have a small positive chi and are weakly attracted. Aluminium, sodium, calcium, oxygen and copper chloride are examples.",
+     "show": "Para: χ *small, positive*"
+    },
+    {
+     "say": "Ferromagnetic materials, like iron, cobalt, nickel and gadolinium, are strongly attracted. Their relative permeability can exceed a thousand!",
+     "show": "Ferro: χ *large*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Why dia and para?",
+   "data": {
+    "bullets": [
+     "Dia: moments cancel; field induces opposite moment",
+     "Superconductor: perfect diamagnet (Meissner effect)",
+     "Para: permanent atomic dipoles, aligned by B",
+     "Lower temperature: stronger alignment"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "In a diamagnetic atom, the electrons' orbital moments cancel. An applied field speeds some electrons up and slows others down, giving a small moment opposite to the field, hence repulsion. Diamagnetism is present in all substances, but it is usually hidden by stronger effects.",
+     "show": "Dia: induced *opposite* moment"
+    },
+    {
+     "say": "Superconductors are perfect diamagnets: they push the field out completely, with chi equal to minus one. This is the Meissner effect, which can be used for magnetically levitated trains.",
+     "show": "Superconductor: *χ = −1*",
+     "tone": "emph"
+    },
+    {
+     "say": "In a paramagnetic material, each atom is a tiny permanent magnet, but thermal motion keeps them random. A strong field, and a low temperature, line them up.",
+     "show": "Para: random dipoles *line up*"
+    }
+   ]
+  },
+  {
+   "type": "domains",
+   "title": "Ferromagnetic domains",
+   "data": {
+    "randomLine": 0,
+    "alignLine": 1,
+    "heatLine": 2,
+    "labels": {
+     "random": "Domains point every which way: no net magnetism",
+     "align": "In a field: domains line up",
+     "heat": "High temperature: ferro becomes para"
+    }
+   },
+   "lines": [
+    {
+     "say": "In a ferromagnet, neighbouring atoms line up together in regions called domains, about a millimetre across, each with about ten to the power eleven atoms. At first, the domains point in random directions.",
+     "show": "Domains: *random* at first"
+    },
+    {
+     "say": "In an external field, the domains turn to line up with it, and the aligned ones grow. The material becomes strongly magnetised.",
+     "show": "In a field: domains *align*",
+     "tone": "key"
+    },
+    {
+     "say": "At a high enough temperature, the domain structure breaks up and a ferromagnet becomes a paramagnet. The loss of magnetisation is gradual.",
+     "show": "Heat: ferro → *para*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Hard and soft magnets",
+   "data": {
+    "bullets": [
+     "Hard: alnico, lodestone",
+     "Used for permanent magnets",
+     "Soft: soft iron",
+     "Magnetisation vanishes without a field"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "If the magnetisation stays when the field is removed, the material is a hard ferromagnet, like alnico or natural lodestone: good for permanent magnets and compass needles. If it disappears, like in soft iron, it is a soft ferromagnet.",
+     "show": "Hard keeps it, *soft loses it*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "M = χ H;  B = μ₀(H + M)",
+     "Dia: χ < 0, repelled",
+     "Para: small χ > 0, attracted",
+     "Ferro: domains, μr ≫ 1"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Magnetisation is magnetic moment per volume, and M equals chi H. Diamagnets have negative chi and are weakly repelled; paramagnets have small positive chi and are weakly attracted; ferromagnets have domains and are strongly attracted, until heated enough to become paramagnetic.",
+     "show": "Magnetic materials in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: electromagnetic induction, how a moving magnet makes a current.",
+     "show": "Next: *induction*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

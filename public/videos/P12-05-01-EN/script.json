@@ -1,0 +1,211 @@
+{
+ "id": "P12-05-01-EN",
+ "format": "long",
+ "title": "Bar Magnet, Field Lines & the Magnetic Dipole",
+ "sources": [
+  "NCERT Physics Part I, Magnetism and Matter (leph105, Reprint 2026-27): 5.1 word magnet from Magnesia, Greece, ore found as early as 600 BC; freely suspended bar magnet points north-south; like poles repel, unlike attract; cutting a bar magnet gives two weaker magnets, no isolated poles (monopoles); 5.2 iron filings pattern like a dipole, similar around a solenoid; 5.2.1 field lines: continuous closed loops (unlike electric dipole), tangent gives B, density gives strength, never intersect; plot with a compass; 5.2.2 bar magnet as equivalent solenoid: circulating currents, far axial field B = mu0 2m / 4 pi r^3; 5.2.3 torque m x B, tau = mB sin theta; U = -m.B, minimum -mB at 0 (stable), maximum +mB at 180 (unstable); summary: force zero in uniform field; far field along axis mu0 2m/4 pi r^3, equator -mu0 m/4 pi r^3; 5.3 Gauss's law for magnetism: net magnetic flux through any closed surface is zero; no monopoles, simplest element a dipole or current loop"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Can you get a lone north pole?",
+   "data": {
+    "emoji": "🧲"
+   },
+   "lines": [
+    {
+     "say": "Snap a bar magnet in half, hoping to get a north pole on its own. You won't. You get two smaller magnets, each with its own north and south pole. Why?",
+     "show": "Cut a magnet: *two magnets*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: the bar magnet, its field lines, the magnet as a solenoid, and the magnetic dipole in a field.",
+     "show": "The bar magnet as a *dipole*"
+    }
+   ]
+  },
+  {
+   "type": "barmagnet",
+   "title": "Field lines of a bar magnet",
+   "data": {
+    "fieldLine": 0,
+    "cutLine": 1,
+    "labels": {
+     "field": "Field lines: closed loops, N → S outside, S → N inside",
+     "cut": "Cut it: two smaller magnets, each with N and S"
+    }
+   },
+   "lines": [
+    {
+     "say": "Iron filings around a bar magnet trace its field lines. Outside, they run from the north pole to the south pole. Inside the magnet, they run from south back to north. So every line is a closed loop.",
+     "show": "Field lines: *closed loops*",
+     "tone": "key"
+    },
+    {
+     "say": "Cut the magnet, and the loops simply close inside each piece. You get two magnets, each with a north and a south pole. Isolated poles, called monopoles, have never been found.",
+     "show": "No *magnetic monopoles*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Rules for field lines",
+   "data": {
+    "bullets": [
+     "Continuous closed loops",
+     "Tangent gives the direction of B",
+     "Closer lines: stronger field",
+     "Never intersect"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Magnetic field lines follow a few rules. The tangent at any point gives the direction of B. Where the lines crowd together, the field is stronger. And they never cross, or the field would point two ways at once.",
+     "show": "Tangent, density, *never cross*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "A magnet is like a solenoid",
+   "data": {
+    "formula": "B (axis) = (μ₀/4π) · 2m / r³",
+    "size": 86,
+    "terms": [
+     [
+      "On the equator",
+      "B = −(μ₀/4π) m / r³"
+     ],
+     [
+      "m",
+      "magnetic moment of the magnet"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "A bar magnet's field looks just like the field of a solenoid. In fact, we can picture a bar magnet as many tiny circulating currents. Far away along the axis, both give B equals mu nought over four pi, times two m over r cubed.",
+     "show": "Bar magnet ≈ *solenoid*",
+     "tone": "key"
+    },
+    {
+     "say": "On the equator, the field is half as big and points the other way. These are exactly the forms we met for an electric dipole.",
+     "show": "Equator: *half*, opposite"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Dipole in a uniform field",
+   "data": {
+    "formula": "τ = m × B,   U = −m · B",
+    "size": 92,
+    "terms": [
+     [
+      "Net force",
+      "zero (uniform field)"
+     ],
+     [
+      "θ = 0°",
+      "U = −mB, stable"
+     ],
+     [
+      "θ = 180°",
+      "U = +mB, unstable"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "In a uniform field, a magnet feels no net force, but it does feel a torque: tau equals m cross B, or m B sine theta. That's why a compass needle swings round to point along the field.",
+     "show": "τ = m × B",
+     "tone": "key"
+    },
+    {
+     "say": "Its potential energy is minus m dot B. It is lowest, minus m B, when the magnet lines up with the field: the stable position. It is highest, plus m B, when it points the opposite way: the unstable position.",
+     "show": "U = −m · B",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Gauss's law for magnetism",
+   "data": {
+    "formula": "Σ B · ΔS = 0",
+    "size": 110,
+    "terms": [
+     [
+      "Any closed surface",
+      "lines in = lines out"
+     ],
+     [
+      "Reason",
+      "no magnetic monopoles"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Draw any closed surface around a magnet. Every field line that goes out must come back in. So the net magnetic flux through any closed surface is zero.",
+     "show": "Net flux = *zero*",
+     "tone": "key"
+    },
+    {
+     "say": "Compare this with electricity, where the flux equals the enclosed charge over epsilon nought. The difference is simple: there are no magnetic charges, only dipoles and current loops.",
+     "show": "No sources, only *loops*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Field lines: closed loops",
+     "No monopoles; magnet ≈ solenoid",
+     "τ = m × B;  U = −m · B",
+     "Gauss: net magnetic flux = 0"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. A bar magnet's field lines are closed loops, and cutting a magnet never gives a lone pole. A bar magnet acts like a solenoid, a magnetic dipole. In a uniform field it feels a torque m cross B and has energy minus m dot B. And the magnetic flux through any closed surface is zero.",
+     "show": "Bar magnets in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: why some materials are pulled into a magnet and others are pushed away.",
+     "show": "Next: *magnetic materials*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}
