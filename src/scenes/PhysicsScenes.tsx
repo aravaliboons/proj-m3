@@ -212,3 +212,71 @@ export const Superpose: React.FC<SceneProps> = ({scene, lineStarts}) => {
     </div>
   );
 };
+
+// ---------------------------------------------------------------------------
+// A charged comb attracts neutral paper: the comb polarises the paper (induced dipole); its field is not
+// uniform, so the nearer charges feel a stronger pull than the push on the farther ones -> paper moves to comb.
+// data: {combLine: 0, polLine: 1, pullLine: 2, labels: {comb, paper, pol, pull}}
+export const Comb: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const combA = interpolate(frame - at(lineStarts, (d.combLine as number) ?? 0), [0, 20], [0, 1], clamp);
+  const pol = interpolate(frame - at(lineStarts, (d.polLine as number) ?? 1), [0, 30], [0, 1], clamp);
+  const pull = interpolate(frame - at(lineStarts, (d.pullLine as number) ?? 2), [20, 70], [0, 1], {...clamp, easing: (t) => t * t});
+  const cx = s.x + s.w / 2;
+  const combY = s.y + (s.vertical ? s.h * 0.22 : s.h * 0.2);
+  const combW = s.vertical ? s.w * 0.8 : s.w * 0.45;
+  const paperY0 = combY + (s.vertical ? s.h * 0.28 : s.h * 0.42);
+  const paperY = interpolate(pull, [0, 1], [paperY0, combY + 70]);
+  const pw = s.vertical ? 200 : 220;
+  const ph = 110;
+  const teeth = new Array(22).fill(0).map((_, i) => {
+    const x = cx - combW / 2 + 10 + (i * (combW - 20)) / 21;
+    return <rect key={i} x={x} y={combY + 10} width={8} height={46} fill="#e0b070" />;
+  });
+  const minus = new Array(7).fill(0).map((_, i) => (
+    <text key={i} x={cx - combW / 2 + 40 + (i * (combW - 80)) / 6} y={combY - 6} textAnchor="middle" fontFamily={FONT} fontSize={46} fontWeight={800} fill={NEG} opacity={combA}>
+      −
+    </text>
+  ));
+  // charges inside the paper: + move to the top (near comb), − to the bottom
+  const pc = [-1, 1, -1, 1, -1, 1].map((sg, i) => {
+    const col = i % 3;
+    const x = cx - pw / 2 + 40 + col * ((pw - 80) / 2);
+    const mixY = paperY - ph / 2 + 30 + Math.floor(i / 3) * 50;
+    const tgtY = sg > 0 ? paperY - ph / 2 + 28 : paperY + ph / 2 - 22;
+    const y = interpolate(pol, [0, 1], [mixY, tgtY]);
+    return (
+      <text key={i} x={x} y={y + 12} textAnchor="middle" fontFamily={FONT} fontSize={40} fontWeight={800} fill={sg > 0 ? POS : NEG}>
+        {sg > 0 ? '+' : '−'}
+      </text>
+    );
+  });
+  const arrowO = pol * (1 - pull);
+  const tagY = (i: number) => (s.vertical ? paperY0 + ph / 2 + 60 + i * 115 : s.y + s.h * 0.62 + i * 110);
+  const tagX = s.vertical ? s.x : s.x + s.w * 0.08;
+  const tagW = s.vertical ? s.w : s.w * 0.84;
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <g opacity={0.4 + 0.6 * combA}>
+          <rect x={cx - combW / 2} y={combY - 30} width={combW} height={44} rx={10} fill="#e0b070" />
+          {teeth}
+        </g>
+        {minus}
+        <rect x={cx - pw / 2} y={paperY - ph / 2} width={pw} height={ph} rx={6} fill="#f4f1e8" stroke="#ccc" strokeWidth={2} />
+        {pc}
+        <Arrow x1={cx + pw / 2 + 50} y1={paperY - 20} x2={cx + pw / 2 + 50} y2={paperY - 20 - 110} color={C.accent} o={arrowO} w={10} />
+        <Arrow x1={cx + pw / 2 + 50} y1={paperY + 40} x2={cx + pw / 2 + 50} y2={paperY + 40 + 50} color={C.sub} o={arrowO} w={6} />
+      </svg>
+      <Tag x={tagX} y={tagY(0)} w={tagW} p={combA} color={NEG} size={38}>{lb.comb ?? 'Comb: charged by friction.  Paper: neutral'}</Tag>
+      <Tag x={tagX} y={tagY(1)} w={tagW} p={pol} color={POS} size={38}>{lb.pol ?? 'Comb polarises the paper'}</Tag>
+      <Tag x={tagX} y={tagY(2)} w={tagW} p={Math.max(pull, interpolate(frame - at(lineStarts, (d.pullLine as number) ?? 2), [0, 15], [0, 1], clamp))} color={C.accent} size={38}>
+        {lb.pull ?? 'Field stronger nearer the comb: net pull'}
+      </Tag>
+    </div>
+  );
+};

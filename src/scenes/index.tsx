@@ -15,7 +15,7 @@ import {DBox, Ladder, Lattice, Oxoanion, Swatch, Titration} from './BlockScenes'
 import {Sn2, Sn1, Ring, Ozone, Bottles, GasFlask, Tubes, HBond, Pathway, NuAdd} from './OrganicScenes';
 import {Complex, Hybrid, Split, Synergic} from './CoordScenes';
 import {Planet, Sky, Wetting} from './GeneralScenes';
-import {Coulomb, Rubbing, Superpose} from './PhysicsScenes';
+import {Comb, Coulomb, Rubbing, Superpose} from './PhysicsScenes';
 
 // Register every scene type here. A script's scene "type" must match a key.
 export const SCENES: Record<string, React.FC<SceneProps>> = {
@@ -75,6 +75,7 @@ export const SCENES: Record<string, React.FC<SceneProps>> = {
   sky: Sky,
   rubbing: Rubbing,
   coulomb: Coulomb,
+  comb: Comb,
   superpose: Superpose,
   wetting: Wetting,
   planet: Planet,
