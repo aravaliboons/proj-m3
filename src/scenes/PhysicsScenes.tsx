@@ -1,0 +1,214 @@
+import React from 'react';
+import {interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import {C, FONT} from '../theme';
+import {SceneProps} from '../types';
+import {useStage} from '../components/stage';
+
+// Physics scenes. On-screen text comes from scene data (labels) so dubs can keep or translate it.
+
+const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+const at = (lineStarts: number[], i: number | undefined) =>
+  i === undefined || i < 0 ? 1e9 : lineStarts[Math.min(i, lineStarts.length - 1)] ?? 0;
+
+const Title: React.FC<{text?: string; x: number; y: number; w: number}> = ({text, x, y, w}) =>
+  text ? (
+    <div style={{position: 'absolute', left: x, top: y, width: w, textAlign: 'center', fontFamily: FONT, fontSize: 58, fontWeight: 800, color: C.accent}}>
+      {text}
+    </div>
+  ) : null;
+
+const Tag: React.FC<{x: number; y: number; w: number; p: number; color: string; children: React.ReactNode; size?: number}> = ({x, y, w, p, color, children, size = 34}) => (
+  <div
+    style={{
+      position: 'absolute', left: x, top: y, width: w, boxSizing: 'border-box', padding: '12px 18px', borderRadius: 18,
+      border: `3px solid ${color}`, background: '#0b1026cc', fontFamily: FONT, fontSize: size, fontWeight: 600, color: C.text,
+      textAlign: 'center', opacity: p, transform: `translateY(${interpolate(p, [0, 1], [20, 0])}px)`,
+    }}
+  >
+    {children}
+  </div>
+);
+
+const POS = '#ff6b6b';
+const NEG = '#4fa8ff';
+
+const Charge: React.FC<{x: number; y: number; r: number; sign: 1 | -1; label?: string; o?: number}> = ({x, y, r, sign, label, o = 1}) => (
+  <g opacity={o}>
+    <circle cx={x} cy={y} r={r} fill={sign > 0 ? POS : NEG} stroke="#ffffff" strokeWidth={3} />
+    <text x={x} y={y + r * 0.36} textAnchor="middle" fontFamily={FONT} fontSize={r * 1.1} fontWeight={800} fill="#ffffff">
+      {sign > 0 ? '+' : '−'}
+    </text>
+    {label ? (
+      <text x={x} y={y + r + 50} textAnchor="middle" fontFamily={FONT} fontSize={42} fontWeight={700} fill={C.text}>
+        {label}
+      </text>
+    ) : null}
+  </g>
+);
+
+const Arrow: React.FC<{x1: number; y1: number; x2: number; y2: number; color: string; w?: number; o?: number; label?: string}> = ({x1, y1, x2, y2, color, w = 8, o = 1, label}) => {
+  const len = Math.hypot(x2 - x1, y2 - y1);
+  if (len < 2) return null;
+  const a = Math.atan2(y2 - y1, x2 - x1);
+  const h = Math.min(28, len * 0.5);
+  const bx = x2 - Math.cos(a) * h;
+  const by = y2 - Math.sin(a) * h;
+  return (
+    <g opacity={o}>
+      <line x1={x1} y1={y1} x2={bx} y2={by} stroke={color} strokeWidth={w} strokeLinecap="round" />
+      <polygon points={`${x2},${y2} ${bx + Math.cos(a + Math.PI / 2) * h * 0.6},${by + Math.sin(a + Math.PI / 2) * h * 0.6} ${bx - Math.cos(a + Math.PI / 2) * h * 0.6},${by - Math.sin(a + Math.PI / 2) * h * 0.6}`} fill={color} />
+      {label ? (
+        <text x={x2 + Math.cos(a) * 14} y={y2 + Math.sin(a) * 14 - 18} textAnchor={Math.cos(a) >= 0 ? 'start' : 'end'} fontFamily={FONT} fontSize={44} fontWeight={800} fill={color}>
+          {label}
+        </text>
+      ) : null}
+    </g>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Charging by rubbing: electrons move from a glass rod to silk; rod ends up +, silk −, total unchanged.
+// data: {rubLine: 0, resultLine: 1, labels: {rod, cloth, moving, result}}
+export const Rubbing: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const rubAt = at(lineStarts, (d.rubLine as number) ?? 0);
+  const resAt = at(lineStarts, (d.resultLine as number) ?? 1);
+  const rub = interpolate(frame - rubAt, [10, 100], [0, 1], clamp);
+  const res = interpolate(frame - resAt, [0, 20], [0, 1], clamp);
+  const cx = s.x + s.w / 2;
+  const rodW = s.vertical ? s.w * 0.8 : s.w * 0.55;
+  const rodY = s.y + (s.vertical ? s.h * 0.25 : s.h * 0.24);
+  const clothY = rodY + (s.vertical ? 300 : 270);
+  const shake = Math.sin(frame / 3) * 30 * (rub > 0 && rub < 1 ? 1 : 0);
+  const n = 8;
+  const els = new Array(n).fill(0).map((_, i) => {
+    const x = cx - rodW / 2 + 60 + (i * (rodW - 120)) / (n - 1);
+    const p = interpolate(rub, [i / n, i / n + 0.25], [0, 1], clamp);
+    const y = interpolate(p, [0, 1], [rodY, clothY]);
+    return (
+      <g key={i}>
+        <circle cx={x + shake * (1 - p)} cy={y} r={26} fill={NEG} stroke="#fff" strokeWidth={2} />
+        <text x={x + shake * (1 - p)} y={y + 9} textAnchor="middle" fontFamily={FONT} fontSize={34} fontWeight={800} fill="#fff">−</text>
+        <text x={x} y={rodY + 10} textAnchor="middle" fontFamily={FONT} fontSize={56} fontWeight={800} fill={POS} opacity={p}>+</text>
+      </g>
+    );
+  });
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <rect x={cx - rodW / 2 + shake} y={rodY - 48} width={rodW} height={96} rx={48} fill="#cfe8ff" opacity={0.35} stroke="#cfe8ff" strokeWidth={3} />
+        <text x={cx - rodW / 2 - 20} y={rodY + 12} textAnchor="end" fontFamily={FONT} fontSize={44} fontWeight={700} fill={C.text}>{s.vertical ? '' : lb.rod ?? 'Glass rod'}</text>
+        <rect x={cx - rodW / 2} y={clothY - 45} width={rodW} height={90} rx={22} fill="#c9a0dc" opacity={0.45} />
+        <text x={cx - rodW / 2 - 20} y={clothY + 12} textAnchor="end" fontFamily={FONT} fontSize={44} fontWeight={700} fill={C.text}>{s.vertical ? '' : lb.cloth ?? 'Silk'}</text>
+        {els}
+      </svg>
+      {s.vertical ? (
+        <>
+          <Tag x={s.x} y={rodY - 130} w={s.w} p={1} color="#cfe8ff" size={30}>{lb.rod ?? 'Glass rod'}</Tag>
+          <Tag x={s.x} y={clothY + 60} w={s.w} p={1} color="#c9a0dc" size={30}>{lb.cloth ?? 'Silk'}</Tag>
+        </>
+      ) : null}
+      <Tag x={s.x + s.w * 0.1} y={clothY + (s.vertical ? 160 : 110)} w={s.w * 0.8} p={rub} color={NEG} size={42}>{lb.moving ?? 'Electrons move from rod to silk'}</Tag>
+      <Tag x={s.x + s.w * 0.1} y={clothY + (s.vertical ? 280 : 225)} w={s.w * 0.8} p={res} color={C.accent} size={42}>{lb.result ?? 'Rod +, silk −, total charge unchanged'}</Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Coulomb's law: like charges repel, unlike attract, halving the distance makes the force four times.
+// data: {likeLine: 0, unlikeLine: 1, distLine: 2, labels: {like, unlike, dist}}
+export const Coulomb: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const likeAt = at(lineStarts, (d.likeLine as number) ?? 0);
+  const unlikeAt = at(lineStarts, d.unlikeLine as number);
+  const distAt = at(lineStarts, d.distLine as number);
+  const like = spring({frame: frame - likeAt, fps, config: {damping: 16}});
+  const unlike = frame >= unlikeAt;
+  const near = interpolate(frame - distAt, [0, 30], [0, 1], clamp);
+  const cx = s.x + s.w / 2;
+  const cy = s.y + (s.vertical ? s.h * 0.33 : s.h * 0.42);
+  const r0 = s.vertical ? s.w * 0.36 : s.w * 0.22;
+  const half = interpolate(near, [0, 1], [r0, r0 / 2]);
+  const R = s.vertical ? 50 : 64;
+  const base = s.vertical ? 45 : 60;
+  const F = base * interpolate(near, [0, 1], [1, 4]) * like;
+  const attract = unlike && near === 0;
+  const sign2: 1 | -1 = attract ? -1 : 1;
+  const x1 = cx - half;
+  const x2 = cx + half;
+  const dir = attract ? 1 : -1; // force on charge 1: repel -> left, attract -> right
+  const fl = near > 0.5 ? '4F' : 'F';
+  const tagY = cy + (s.vertical ? 200 : 170);
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <line x1={x1} y1={cy + R + 80} x2={x2} y2={cy + R + 80} stroke={C.sub} strokeWidth={3} strokeDasharray="10 8" opacity={like} />
+        <text x={cx} y={cy + R + 70} textAnchor="middle" fontFamily={FONT} fontSize={34} fontWeight={700} fill={C.sub} opacity={like}>
+          {near > 0.5 ? 'r/2' : 'r'}
+        </text>
+        <Arrow x1={x1 + dir * (R + 6)} y1={cy} x2={x1 + dir * (R + 6 + (attract ? Math.min(F, half - R - 20) : F))} y2={cy} color={C.accent} label={attract ? undefined : fl} />
+        <Arrow x1={x2 - dir * (R + 6)} y1={cy} x2={x2 - dir * (R + 6 + (attract ? Math.min(F, half - R - 20) : F))} y2={cy} color={C.accent} label={attract ? undefined : fl} />
+        <Charge x={x1} y={cy} r={R} sign={1} label="q₁" />
+        <Charge x={x2} y={cy} r={R} sign={sign2} label="q₂" />
+      </svg>
+      <Tag x={s.x + s.w * 0.08} y={tagY} w={s.w * 0.84} p={like} color={attract ? NEG : POS} size={40}>
+        {attract ? lb.unlike ?? 'Unlike charges attract' : lb.like ?? 'Like charges repel'}
+      </Tag>
+      <Tag x={s.x + s.w * 0.08} y={tagY + (s.vertical ? 130 : 100)} w={s.w * 0.84} p={near} color={C.accent} size={40}>
+        {lb.dist ?? 'Half the distance → four times the force'}
+      </Tag>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Superposition: force on q1 from q2 and from q3, each unaffected by the other, added as vectors.
+// data: {f12Line: 0, f13Line: 1, sumLine: 2, labels: {f12, f13, sum, note}}
+export const Superpose: React.FC<SceneProps> = ({scene, lineStarts}) => {
+  const frame = useCurrentFrame();
+  const s = useStage();
+  const d = scene.data ?? {};
+  const lb = (d.labels as Record<string, string>) ?? {};
+  const a12 = interpolate(frame - at(lineStarts, (d.f12Line as number) ?? 0), [0, 20], [0, 1], clamp);
+  const a13 = interpolate(frame - at(lineStarts, (d.f13Line as number) ?? 1), [0, 20], [0, 1], clamp);
+  const sum = interpolate(frame - at(lineStarts, (d.sumLine as number) ?? 2), [0, 25], [0, 1], clamp);
+  const u = s.vertical ? s.w * 0.22 : s.h * 0.28;
+  const q1 = {x: s.x + (s.vertical ? s.w * 0.42 : s.w * 0.27), y: s.y + (s.vertical ? s.h * 0.34 : s.h * 0.66)};
+  const q2 = {x: q1.x + u * 1.6, y: q1.y}; // q2 positive on the right: pushes q1 left
+  const q3 = {x: q1.x, y: q1.y - u * 1.6}; // q3 negative above: pulls q1 up
+  const R = 50;
+  const f12 = {x: -u * 1.1, y: 0};
+  const f13 = {x: 0, y: -u * 1.1};
+  const tip = {x: q1.x + (f12.x + f13.x) * sum, y: q1.y + (f12.y + f13.y) * sum};
+  const tagX = s.vertical ? s.x : s.x + s.w * 0.56;
+  const tagW = s.vertical ? s.w : s.w * 0.44;
+  const tagY = (i: number) => (s.vertical ? q1.y + u * 1.0 + i * 120 : s.y + 150 + i * 150);
+  return (
+    <div style={{position: 'absolute', inset: 0}}>
+      <Title text={scene.title} x={s.x} y={s.y - 10} w={s.w} />
+      <svg width="100%" height="100%" style={{position: 'absolute', inset: 0}}>
+        <line x1={q1.x + f12.x} y1={q1.y} x2={q1.x + f12.x + f13.x} y2={q1.y + f13.y} stroke={C.sub} strokeWidth={3} strokeDasharray="8 8" opacity={sum} />
+        <line x1={q1.x} y1={q1.y + f13.y} x2={q1.x + f12.x + f13.x} y2={q1.y + f13.y} stroke={C.sub} strokeWidth={3} strokeDasharray="8 8" opacity={sum} />
+        <Arrow x1={q1.x} y1={q1.y} x2={q1.x + f12.x * a12} y2={q1.y} color={POS} o={a12} label="F₁₂" />
+        <Arrow x1={q1.x} y1={q1.y} x2={q1.x} y2={q1.y + f13.y * a13} color={NEG} o={a13} label="F₁₃" />
+        <Arrow x1={q1.x} y1={q1.y} x2={tip.x} y2={tip.y} color={C.accent} w={10} o={sum} label="F₁" />
+        <Charge x={q1.x} y={q1.y} r={R} sign={1} label="q₁" />
+        <Charge x={q2.x} y={q2.y} r={R} sign={1} label="q₂" />
+        <Charge x={q3.x} y={q3.y} r={R} sign={-1} />
+        <text x={q3.x + R + 16} y={q3.y + 14} fontFamily={FONT} fontSize={42} fontWeight={700} fill={C.text}>q₃</text>
+      </svg>
+      <Tag x={tagX} y={tagY(0)} w={tagW} p={a12} color={POS} size={36}>{lb.f12 ?? 'F₁₂: push from q₂ (like charge)'}</Tag>
+      <Tag x={tagX} y={tagY(1)} w={tagW} p={a13} color={NEG} size={36}>{lb.f13 ?? 'F₁₃: pull from q₃ (unlike charge)'}</Tag>
+      <Tag x={tagX} y={tagY(2)} w={tagW} p={sum} color={C.accent} size={36}>{lb.sum ?? 'Total force F₁ = F₁₂ + F₁₃ (vector sum)'}</Tag>
+    </div>
+  );
+};
