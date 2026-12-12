@@ -699,7 +699,8 @@ export const Pathway: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const v = s.vertical;
   const d = scene.data ?? {};
   type St = {text: string; via?: string; line?: number; tone?: string};
-  const steps = (d.steps as St[]) ?? [];
+  // Steps may be objects or plain strings.
+  const steps = ((d.steps as (St | string)[]) ?? []).map((x) => (typeof x === 'string' ? {text: x} : x));
   const n = Math.max(steps.length, 1);
   const titleH = scene.title ? 110 : 0;
   const noteH = d.note ? 90 : 0;
