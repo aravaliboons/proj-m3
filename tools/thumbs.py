@@ -60,7 +60,9 @@ def main(argv):
     tmp = Path(tempfile.mkdtemp())
     for vid, dst in todo:
         b, _ = base(vid)
-        props = {"videoId": vid, "text": SPEC[b]["text"], "scene": SPEC[b]["scene"], "tag": tag(vid)}
+        # the picture comes from the English version when there is one (its on-screen text is English)
+        shot = b + "-EN" if (STUDIO / "public" / "videos" / (b + "-EN") / "timeline.json").exists() else vid
+        props = {"videoId": shot, "text": SPEC[b]["text"], "scene": SPEC[b]["scene"], "tag": tag(vid)}
         pf = tmp / f"{vid}.json"
         pf.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
         dst.parent.mkdir(parents=True, exist_ok=True)
