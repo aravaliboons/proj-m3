@@ -3,7 +3,7 @@
 Usage (from the studio folder):
     python tools/make_upload.py C12-02-01 [C12-02-S01 ...]     (no ids = every video waiting in 06_Upload/_incoming)
 
-For each video it copies 06_Upload/_incoming/<id>.mp4 (a fresh render) to 06_Upload/<language>/<id> - <title>.mp4 (Hindi, or English for <id>-EN)
+For each video it copies 06_Upload/_incoming/<id>.mp4 (a fresh render) to 06_Upload/<language>/<id> - <title>.mp4 (<class>/<language>: Class 12/Hindi, Class 12/English for <id>-EN, ...)
 without re-encoding, then deletes the raw file, so 06_Upload keeps exactly one copy of every video
 (no quality loss) and moves the index to the front of the file (faststart), so YouTube can start
 processing while the upload is still running. The title comes from public/videos/<id>/script.json.
@@ -27,12 +27,15 @@ def safe(name: str) -> str:
     return re.sub(r"\s+", " ", name).strip(" .")[:150]
 
 
-# Videos go into a folder per language: 06_Upload/Hindi, 06_Upload/English (<id>-EN), ...
+# Videos go into <class>/<language> folders: 06_Upload/Class 12/Hindi, 06_Upload/Class 12/English (<id>-EN),
+# 06_Upload/Class 11/..., and 06_Upload/General Science/... for IDs without a class (GS-...).
 LANG_DIRS = {"EN": "English"}  # anything else is an original Hindi video
 
 
 def lang_dir(vid: str) -> str:
-    return LANG_DIRS.get(vid.rsplit("-", 1)[-1], "Hindi")
+    m = re.match(r"^[A-Z]+(11|12)-", vid)
+    cls = f"Class {m.group(1)}" if m else "General Science"
+    return f"{cls}/{LANG_DIRS.get(vid.rsplit('-', 1)[-1], 'Hindi')}"
 
 
 def make(vid: str) -> None:

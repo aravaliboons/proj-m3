@@ -17,9 +17,15 @@ $up = 'F:\CollegeLancer-Vids\06_Upload'
 $src = "$up\_incoming\_src"
 $out = 'F:\CollegeLancer-Vids\07_Compressed'
 New-Item -ItemType Directory -Force $out, $src | Out-Null
-# Videos live in a folder per language (Hindi, English for <id>-EN), in both 06_Upload and 07_Compressed.
+# Videos live in <class>\<language> folders in both 06_Upload and 07_Compressed:
+# class from the ID (C12-/P12- -> 'Class 12', C11-/P11- -> 'Class 11', anything else such as GS- -> 'General Science'),
+# language Hindi, or English for <id>-EN.
 $langDirs = @{ 'EN' = 'English' }
-function Get-LangDir($id) { $l = ($id -split '-')[-1]; if ($langDirs.ContainsKey($l)) { $langDirs[$l] } else { 'Hindi' } }
+function Get-LangDir($id) {
+  $l = ($id -split '-')[-1]; $lang = if ($langDirs.ContainsKey($l)) { $langDirs[$l] } else { 'Hindi' }
+  $cls = if ($id -match '^[A-Z]+(11|12)-') { "Class $($Matches[1])" } else { 'General Science' }
+  Join-Path $cls $lang
+}
 function Get-UpFile($id) { $d = Get-LangDir $id; Get-ChildItem (Join-Path $up $d) -Filter "$id - *.mp4" | Select-Object -First 1 }
 
 # The workflow expects <id>.mp4: hard-link each 06_Upload file under that name (no extra disk space).

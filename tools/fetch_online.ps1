@@ -1,4 +1,4 @@
-# Wait for online renders, download each video into 06_Upload\<language> as "<id> - <title>.mp4", then delete everything from GitHub.
+# Wait for online renders, download each video into 06_Upload\<class>\<language> as "<id> - <title>.mp4", then delete everything from GitHub.
 # Usage: powershell -File tools\fetch_online.ps1 <runId>=<videoId> [<runId>=<videoId> ...]
 $ErrorActionPreference = 'Continue'
 $env:PYTHONIOENCODING = "utf-8"
