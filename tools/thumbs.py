@@ -2,6 +2,7 @@
 
 python -X utf8 tools/thumbs.py [--scale 0.6667] <IDs...>     (run from studio/; IDs with language suffix, e.g. P12-01-02-HI)
 python -X utf8 tools/thumbs.py --all P12                      (every language version of every listed lesson with that prefix)
+Entries are per base ID; an entry keyed by a full ID (e.g. C11-01-02-HI) gives that language its own hook and scene.
 Output: 09_Thumbnails/<class>/<subject>/<language>/<ID>.jpg  (same folders as 06_Upload). Existing files are skipped unless --force.
 """
 import json, os, re, subprocess, sys, tempfile
@@ -36,7 +37,7 @@ def main(argv):
         pre = argv[1]
         ids = []
         for b in SPEC:
-            if not b.startswith(pre):
+            if not b.startswith(pre) or base(b)[1] != "HI" or b.endswith("-HI"):   # language entries override, they aren't lessons
                 continue
             for suf in ("-HI", "-EN", ""):
                 if (STUDIO / "public" / "videos" / (b + suf) / "timeline.json").exists():
@@ -46,7 +47,7 @@ def main(argv):
     todo = []
     for vid in ids:
         b, _ = base(vid)
-        if b not in SPEC:
+        if b not in SPEC and vid not in SPEC:
             print("no thumbnails.json entry:", vid); continue
         dst = OUT / lang_dir(vid) / f"{vid}.jpg"
         if dst.exists() and not force:
@@ -62,7 +63,8 @@ def main(argv):
         b, _ = base(vid)
         # the picture comes from the English version when there is one (its on-screen text is English)
         shot = b + "-EN" if (STUDIO / "public" / "videos" / (b + "-EN") / "timeline.json").exists() else vid
-        props = {"videoId": shot, "text": SPEC[b]["text"], "scene": SPEC[b]["scene"], "tag": tag(vid)}
+        sp = SPEC.get(vid) or SPEC[b]   # "<ID>-HI" entry: own hook for that language (rule 8, no shared hooks)
+        props = {"videoId": shot, "text": sp["text"], "scene": sp["scene"], "tag": tag(vid)}
         pf = tmp / f"{vid}.json"
         pf.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
         dst.parent.mkdir(parents=True, exist_ok=True)

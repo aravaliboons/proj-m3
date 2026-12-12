@@ -30,11 +30,14 @@ export const calcThumb: CalculateMetadataFunction<ThumbProps> = async ({props}) 
 const W = 1920;
 const H = 1080;
 const SHOT = 0.6; // size of the frozen frame
+const TEXT_W = 820; // width of the hook text box
 
 export const Thumbnail: React.FC<ThumbProps> = ({videoId, text, tag, timeline, freezeAt}) => {
   const parts = text.split('*');
   const len = text.replace(/\*/g, '').length;
-  const size = len <= 16 ? 178 : len <= 24 ? 156 : len <= 32 ? 136 : 120;
+  // narrower box (keeps the hook mostly off the picture); a long word shrinks the font so it still fits on one line
+  const longest = Math.max(...text.replace(/\*/g, '').split(/\s+/).map((w) => w.length));
+  const size = Math.min(len <= 16 ? 178 : len <= 24 ? 156 : len <= 32 ? 136 : 120, Math.floor(TEXT_W / (longest * 0.64)));
   const sw = W * SHOT;
   const sh = H * SHOT;
   return (
@@ -87,7 +90,7 @@ export const Thumbnail: React.FC<ThumbProps> = ({videoId, text, tag, timeline, f
           position: 'absolute',
           left: 80,
           top: 210,
-          width: 1000,
+          width: TEXT_W,
           height: 680,
           display: 'flex',
           alignItems: 'center',
