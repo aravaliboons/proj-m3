@@ -2024,7 +2024,7 @@ export const Optics: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const tags = (d.tags as {t: string; line: number; color?: string}[]) ?? [];
   const vert = s.vertical;
   const maxW = s.w;
-  const maxH = vert ? s.h * 0.5 : s.h * 0.76;
+  const maxH = vert ? s.h * 0.6 : s.h * 0.76;
   const sc = Math.min(maxW / W, maxH / H);
   const bw = W * sc;
   const bh = H * sc;
@@ -2034,7 +2034,8 @@ export const Optics: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const Y = (y: number) => by + y * sc;
   const appear = (it: OItem) => interpolate(frame - at(lineStarts, it.line ?? 0), [0, 20], [0, 1], clamp);
   const draw = (it: OItem) => interpolate(frame - at(lineStarts, it.line ?? 0), [0, 45], [0, 1], clamp);
-  const fs = (n: number) => n * Math.max(0.75, sc);
+  // Shorts: text a little larger so labels stay readable on a phone.
+  const fs = (n: number) => n * Math.max(0.75, sc) * (vert ? 1.2 : 1);
   const els: React.ReactNode[] = [];
   items.forEach((it, i) => {
     const o = appear(it);
