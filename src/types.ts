@@ -21,6 +21,7 @@ export type Timeline = {
 export type VideoProps = {
   videoId: string;
   timeline?: Timeline;
+  hideCaptions?: boolean; // used by the thumbnail, which shows one frozen frame without its caption
 };
 
 // What every scene component receives

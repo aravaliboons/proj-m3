@@ -27,7 +27,7 @@ export const layout = (t: Timeline) => {
   return {scenes, total: Math.max(cursor, 1)};
 };
 
-export const Video: React.FC<VideoProps> = ({timeline}) => {
+export const Video: React.FC<VideoProps> = ({timeline, hideCaptions}) => {
   if (!timeline) return <AbsoluteFill style={{background: 'black'}} />;
   const {scenes} = layout(timeline);
   return (
@@ -45,7 +45,7 @@ export const Video: React.FC<VideoProps> = ({timeline}) => {
               return (
                 <Sequence key={li} from={start} durationInFrames={end - start} name={`line ${li}`}>
                   {line.audio ? <Audio src={staticFile(line.audio)} /> : null}
-                  <Caption text={line.show} />
+                  {hideCaptions ? null : <Caption text={line.show} />}
                 </Sequence>
               );
             })}

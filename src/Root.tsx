@@ -2,6 +2,7 @@ import React from 'react';
 import {CalculateMetadataFunction, Composition, staticFile} from 'remotion';
 import {Video, layout} from './Video';
 import {Avatar} from './Avatar';
+import {Thumbnail, calcThumb} from './Thumbnail';
 import {FPS} from './theme';
 import {Timeline, VideoProps} from './types';
 
@@ -36,6 +37,16 @@ export const Root: React.FC = () => (
       durationInFrames={300}
       defaultProps={{videoId: 'DEMO-SHORT'}}
       calculateMetadata={calc}
+    />
+    <Composition
+      id="Thumb"
+      component={Thumbnail}
+      width={1920}
+      height={1080}
+      fps={FPS}
+      durationInFrames={1}
+      defaultProps={{videoId: 'P12-01-01-EN', text: 'Like charges *repel*. Why?', scene: 6, tag: 'PHYSICS'}}
+      calculateMetadata={calcThumb}
     />
     <Composition id="Avatar" component={Avatar} width={1080} height={1080} fps={FPS} durationInFrames={1} />
   </>
