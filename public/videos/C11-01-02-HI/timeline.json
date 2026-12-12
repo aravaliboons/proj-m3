@@ -1,0 +1,1264 @@
+{
+  "id": "C11-01-02-HI",
+  "format": "long",
+  "title": "कमरा छह लंबा? किसमें? SI Units और Significant Figures",
+  "sources": [
+    "NCERT Chemistry Part I, Some Basic Concepts of Chemistry (kech101, Reprint 2026-27): physical properties (colour, odour, melting point, boiling point, density) measured without changing identity; chemical properties (composition, combustibility, reactivity with acids and bases) need a chemical change; a measurement = number + unit (room length 6 m); English and Metric systems, metric based on decimals; SI established 1960 by the 11th General Conference on Weights and Measures; seven base quantities and units: length metre m, mass kilogram kg, time second s, electric current ampere A, thermodynamic temperature kelvin K, amount of substance mole mol, luminous intensity candela cd; prefixes pico 1e-12, nano 1e-9, micro 1e-6, milli 1e-3, centi 1e-2, deci 1e-1, kilo 1e3, mega 1e6, giga 1e9 (etc.); mass = amount of matter, constant; weight = force of gravity, varies with place; 1 kg = 1000 g; volume m3, cm3, dm3; litre not SI; 1 L = 1000 mL, 1000 cm3 = 1 dm3; density = mass/volume, SI kg m-3, usually g cm-3; higher density = particles more closely packed; temperature scales degC, degF, K; water freezes 0 degC and boils 100 degC, fahrenheit 32 to 212; degF = 9/5 degC + 32; K = degC + 273.15; negative kelvin not possible. Scientific notation N x 10^n with N between 1.000 and 9.999; 232.508 = 2.32508e2; 0.00016 = 1.6e-4; hydrogen atom mass 0.00000000000000000000000166 g; 602,200,000,000,000,000,000,000 molecules in 2 g hydrogen gas. Significant figures = certain digits + one uncertain digit (11.2 mL); rules: non-zero digits significant (285 cm: 3); leading zeros not (0.0052: 2); zeros between non-zero digits are (2.005: 4); trailing zeros after a decimal point are (0.200 g: 3); without a decimal point not (100: 1); 100.0: 4; counted numbers (20 eggs) exact, infinite. Precision = closeness of measurements to each other; accuracy = agreement with the true value; true 2.00 g; student A 1.95, 1.93 (precise, not accurate); B 1.94, 2.05 (neither); C 2.01, 1.99 (both). Addition: 12.11 + 18.0 + 1.012 = 31.122 -> 31.1; multiplication 2.5 x 1.25 = 3.125 -> 3.1; rounding 1.386 -> 1.39, 4.334 -> 4.33, 6.35 -> 6.4, 6.25 -> 6.2. Dimensional analysis (unit factor method): 1 in = 2.54 cm, 3 in = 7.62 cm; 2 days x 24 h/day x 60 min/h x 60 s/min = 172800 s"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A number needs a unit",
+      "data": {
+        "emoji": "📏"
+      },
+      "lines": [
+        {
+          "say": "अगर मैं कहूँ कि कमरा छह लंबा है, तो इसका मतलब क्या? छह metre? छह inch? अकेला number कुछ नहीं बताता।",
+          "show": "Six *what*?",
+          "tone": "question",
+          "audio": "videos/C11-01-02-HI/audio/s00_l00.mp3",
+          "seconds": 10.632
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: SI units, scientific notation, significant figures, और units को आसानी से convert करने का तरीका।",
+          "show": "Measuring in *chemistry*",
+          "audio": "videos/C11-01-02-HI/audio/s00_l01.mp3",
+          "seconds": 13.056
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Physical or chemical?",
+      "data": {
+        "headers": [
+          "Property",
+          "Examples",
+          "Measuring it"
+        ],
+        "rows": [
+          [
+            "Physical",
+            "Colour, odour, m.p., b.p., density",
+            "No change in identity"
+          ],
+          [
+            "Chemical",
+            "Combustibility, reactivity",
+            "Needs a chemical change"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "Measurement = *number + unit*  (6 m)",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "हर पदार्थ की अपनी properties होती हैं, और वो दो तरह की होती हैं। Physical properties, जैसे colour, गंध, melting point, boiling point और density, पदार्थ को बदले बिना मापी जा सकती हैं।",
+          "show": "Physical: identity *unchanged*",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s01_l00.mp3",
+          "seconds": 16.944
+        },
+        {
+          "say": "Chemical properties, जैसे composition, जलने की क्षमता, और acids व bases के साथ reactivity, तभी दिखती हैं जब कोई chemical change होता है।",
+          "show": "Chemical: needs a *chemical change*",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s01_l01.mp3",
+          "seconds": 12.6
+        },
+        {
+          "say": "किसी property को मापने के लिए हम एक number और उसके बाद एक unit लिखते हैं। छह metre लंबे कमरे को लिखते हैं छह m: छह है number, और m का मतलब metre।",
+          "show": "Number + *unit*",
+          "audio": "videos/C11-01-02-HI/audio/s01_l02.mp3",
+          "seconds": 13.2
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The seven SI base units",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Unit",
+          "Symbol"
+        ],
+        "rows": [
+          [
+            "Length",
+            "metre",
+            "m"
+          ],
+          [
+            "Mass",
+            "kilogram",
+            "kg"
+          ],
+          [
+            "Time",
+            "second",
+            "s"
+          ],
+          [
+            "Electric current",
+            "ampere",
+            "A"
+          ],
+          [
+            "Temperature",
+            "kelvin",
+            "K"
+          ],
+          [
+            "Amount of substance",
+            "mole",
+            "mol"
+          ],
+          [
+            "Luminous intensity",
+            "candela",
+            "cd"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "footer": "All other units are *derived*",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "पहले दुनिया के अलग-अलग हिस्सों में अलग systems चलते थे, जैसे English system और metric system। इसलिए उन्नीस सौ साठ में scientists ने एक common system पर सहमति बनाई: International System of Units, यानी SI।",
+          "show": "One system: *SI* (1960)",
+          "audio": "videos/C11-01-02-HI/audio/s02_l00.mp3",
+          "seconds": 16.152
+        },
+        {
+          "say": "SI में सात base units हैं: length के लिए metre, mass के लिए kilogram, time के लिए second, और electric current के लिए ampere।",
+          "show": "metre · kilogram · second · ampere",
+          "audio": "videos/C11-01-02-HI/audio/s02_l01.mp3",
+          "seconds": 9.36
+        },
+        {
+          "say": "फिर temperature के लिए kelvin, amount of substance के लिए mole, और luminous intensity के लिए candela। बाकी हर quantity, जैसे speed, volume या density, इन्हीं सात से derive होती है।",
+          "show": "kelvin · *mole* · candela",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s02_l02.mp3",
+          "seconds": 16.176
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Prefixes: big and small",
+      "data": {
+        "headers": [
+          "Prefix",
+          "Symbol",
+          "Multiple"
+        ],
+        "rows": [
+          [
+            "pico",
+            "p",
+            "10⁻¹²"
+          ],
+          [
+            "nano",
+            "n",
+            "10⁻⁹"
+          ],
+          [
+            "micro",
+            "μ",
+            "10⁻⁶"
+          ],
+          [
+            "milli",
+            "m",
+            "10⁻³"
+          ],
+          [
+            "centi",
+            "c",
+            "10⁻²"
+          ],
+          [
+            "kilo",
+            "k",
+            "10³"
+          ],
+          [
+            "mega",
+            "M",
+            "10⁶"
+          ],
+          [
+            "giga",
+            "G",
+            "10⁹"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "SI में किसी unit के multiples और fractions के लिए prefixes भी होते हैं। Milli मतलब दस की power माइनस तीन, micro दस की power माइनस छह, nano दस की power माइनस नौ, और pico दस की power माइनस बारह।",
+          "show": "Small: milli, micro, nano, *pico*",
+          "audio": "videos/C11-01-02-HI/audio/s03_l00.mp3",
+          "seconds": 16.392
+        },
+        {
+          "say": "बड़ी तरफ़, kilo मतलब एक हज़ार, mega मतलब दस लाख, और giga मतलब दस की power नौ।",
+          "show": "Large: kilo, mega, *giga*",
+          "audio": "videos/C11-01-02-HI/audio/s03_l01.mp3",
+          "seconds": 7.392
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Mass, volume and density",
+      "data": {
+        "formula": "Density = Mass / Volume",
+        "size": 96,
+        "terms": [
+          [
+            "SI unit",
+            "kg m⁻³  (lab: g cm⁻³)"
+          ],
+          [
+            "Volume",
+            "1 L = 1000 mL;  1000 cm³ = 1 dm³"
+          ],
+          [
+            "Mass",
+            "1 kg = 1000 g"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Mass किसी पदार्थ में matter की मात्रा है, और ये constant रहता है। Weight उस पर gravity का force है, इसलिए वो जगह के साथ बदल सकता है। Lab में हम ज़्यादातर grams इस्तेमाल करते हैं: एक kilogram में एक हज़ार grams होते हैं।",
+          "show": "Mass ≠ *weight*",
+          "tone": "emph",
+          "audio": "videos/C11-01-02-HI/audio/s04_l00.mp3",
+          "seconds": 20.688
+        },
+        {
+          "say": "SI में volume cubic metre में मापा जाता है, लेकिन labs में cubic centimetre और cubic decimetre चलते हैं। Litre SI unit नहीं है, पर आम है: एक litre में एक हज़ार millilitre होते हैं, और एक हज़ार cubic centimetre मिलकर एक cubic decimetre बनाते हैं।",
+          "show": "1 L = *1000 mL*",
+          "audio": "videos/C11-01-02-HI/audio/s04_l01.mp3",
+          "seconds": 19.776
+        },
+        {
+          "say": "Density मतलब प्रति unit volume mass। इसकी SI unit kilogram per cubic metre है, लेकिन chemists आमतौर पर grams per cubic centimetre लेते हैं। ज़्यादा density का मतलब particles ज़्यादा पास-पास packed हैं।",
+          "show": "Density = mass / volume",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s04_l02.mp3",
+          "seconds": 18.936
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Three temperature scales",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                128,
+                70
+              ],
+              [
+                172,
+                70
+              ],
+              [
+                172,
+                390
+              ],
+              [
+                128,
+                390
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#ffffff08",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 150,
+            "y": 405,
+            "r": 26,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                395
+              ],
+              [
+                150,
+                160
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 12,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                110
+              ],
+              [
+                190,
+                110
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                330
+              ],
+              [
+                190,
+                330
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 120,
+            "t": "100 °C",
+            "size": 28,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 340,
+            "t": "0 °C",
+            "size": 28,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 40,
+            "t": "Celsius",
+            "size": 32,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                448,
+                70
+              ],
+              [
+                492,
+                70
+              ],
+              [
+                492,
+                390
+              ],
+              [
+                448,
+                390
+              ]
+            ],
+            "stroke": "#ffcc33",
+            "fill": "#ffffff08",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 470,
+            "y": 405,
+            "r": 26,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                395
+              ],
+              [
+                470,
+                160
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 12,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430,
+                110
+              ],
+              [
+                510,
+                110
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430,
+                330
+              ],
+              [
+                510,
+                330
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 120,
+            "t": "212 °F",
+            "size": 28,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 340,
+            "t": "32 °F",
+            "size": 28,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 470,
+            "y": 40,
+            "t": "Fahrenheit",
+            "size": 32,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                768,
+                70
+              ],
+              [
+                812,
+                70
+              ],
+              [
+                812,
+                390
+              ],
+              [
+                768,
+                390
+              ]
+            ],
+            "stroke": "#7ee787",
+            "fill": "#ffffff08",
+            "op": 1,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 790,
+            "y": 405,
+            "r": 26,
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                790,
+                395
+              ],
+              [
+                790,
+                160
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 12,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                750,
+                110
+              ],
+              [
+                830,
+                110
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                750,
+                330
+              ],
+              [
+                830,
+                330
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 120,
+            "t": "373.15 K",
+            "size": 28,
+            "anchor": "start",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 340,
+            "t": "273.15 K",
+            "size": 28,
+            "anchor": "start",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 790,
+            "y": 40,
+            "t": "Kelvin",
+            "size": 32,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 470,
+            "t": "top mark: water boils  ·  bottom mark: water freezes",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Celsius: water freezes at 0, boils at 100",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "°F = (9/5) °C + 32",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "K = °C + 273.15   (never negative)",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Temperature तीन common scales पर मापा जाता है। Celsius scale पर पानी शून्य पर जमता है और सौ degree पर उबलता है।",
+          "show": "Celsius: *0* to *100*",
+          "audio": "videos/C11-01-02-HI/audio/s05_l00.mp3",
+          "seconds": 10.44
+        },
+        {
+          "say": "Fahrenheit scale पर यही दो points बत्तीस और दो सौ बारह हैं। Degree Fahrenheit बराबर है degree Celsius का नौ बटा पाँच, plus बत्तीस।",
+          "show": "°F = (9/5) °C + 32",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s05_l01.mp3",
+          "seconds": 12.744
+        },
+        {
+          "say": "Kelvin, SI unit है। Kelvin बराबर है degree Celsius plus दो सौ तिहत्तर दशमलव एक पाँच। Celsius negative हो सकता है, लेकिन negative kelvin temperature possible नहीं है।",
+          "show": "K = °C + *273.15*",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s05_l02.mp3",
+          "seconds": 16.68
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Scientific notation",
+      "data": {
+        "formula": "N × 10ⁿ",
+        "size": 120,
+        "terms": [
+          [
+            "N",
+            "between 1.000… and 9.999…"
+          ],
+          [
+            "232.508",
+            "2.32508 × 10²"
+          ],
+          [
+            "0.00016",
+            "1.6 × 10⁻⁴"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Chemists को बहुत छोटे masses और बहुत बड़ी संख्याओं से काम पड़ता है। एक hydrogen atom का mass लगभग शून्य दशमलव शून्य शून्य शून्य... दशमलव के बाद तेईस शून्य, फिर एक छह छह grams है। इतने सारे शून्य लिखना तो सिरदर्द है।",
+          "show": "Too many *zeros*!",
+          "tone": "question",
+          "audio": "videos/C11-01-02-HI/audio/s06_l00.mp3",
+          "seconds": 20.472
+        },
+        {
+          "say": "इसलिए हम scientific notation इस्तेमाल करते हैं: N गुणा दस की power n, जहाँ N एक से नौ दशमलव नौ नौ नौ के बीच हो। दो सौ बत्तीस दशमलव पाँच शून्य आठ बन जाता है दो दशमलव तीन दो पाँच शून्य आठ गुणा दस का square: दशमलव दो जगह बाईं ओर खिसका।",
+          "show": "N × 10ⁿ",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s06_l01.mp3",
+          "seconds": 22.368
+        },
+        {
+          "say": "और शून्य दशमलव शून्य शून्य शून्य एक छह बन जाता है एक दशमलव छह गुणा दस की power माइनस चार: दशमलव चार जगह दाईं ओर खिसका।",
+          "show": "0.00016 = *1.6 × 10⁻⁴*",
+          "audio": "videos/C11-01-02-HI/audio/s06_l02.mp3",
+          "seconds": 10.392
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Counting significant figures",
+      "data": {
+        "headers": [
+          "Number",
+          "Rule",
+          "Sig. figs"
+        ],
+        "rows": [
+          [
+            "285 cm",
+            "Non-zero digits count",
+            "3"
+          ],
+          [
+            "0.0052",
+            "Leading zeros don't",
+            "2"
+          ],
+          [
+            "2.005",
+            "Zeros between count",
+            "4"
+          ],
+          [
+            "0.200 g",
+            "Trailing zeros after decimal",
+            "3"
+          ],
+          [
+            "100",
+            "No decimal point",
+            "1"
+          ],
+          [
+            "20 eggs",
+            "Exact count",
+            "∞"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर measurement में कुछ uncertainty होती है। Significant figures वो digits हैं जो हमें पक्के पता हैं, plus एक आखिरी digit जो अंदाज़े से है। ग्यारह दशमलव दो millilitre में, ग्यारह पक्का है और दो uncertain है।",
+          "show": "Certain digits + *one* uncertain",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s07_l00.mp3",
+          "seconds": 20.544
+        },
+        {
+          "say": "Rules ये हैं: सारे non-zero digits गिने जाते हैं। पहले non-zero digit से पहले वाले शून्य नहीं गिने जाते; वो बस दशमलव की जगह बताते हैं। तो शून्य दशमलव शून्य शून्य पाँच दो में सिर्फ़ दो significant figures हैं।",
+          "show": "Leading zeros: *don't count*",
+          "audio": "videos/C11-01-02-HI/audio/s07_l01.mp3",
+          "seconds": 18.6
+        },
+        {
+          "say": "Non-zero digits के बीच वाले शून्य गिने जाते हैं: दो दशमलव शून्य शून्य पाँच में चार हैं। आखिर वाले शून्य तभी गिने जाते हैं जब दशमलव हो: शून्य दशमलव दो शून्य शून्य में तीन हैं, लेकिन सादे सौ में सिर्फ़ एक।",
+          "show": "Trailing zeros need a *decimal point*",
+          "tone": "emph",
+          "audio": "videos/C11-01-02-HI/audio/s07_l02.mp3",
+          "seconds": 18.024
+        },
+        {
+          "say": "और गिनी हुई चीज़ें, जैसे बीस अंडे, exact होती हैं। उनके significant figures infinite होते हैं।",
+          "show": "Counted numbers: *exact*",
+          "audio": "videos/C11-01-02-HI/audio/s07_l03.mp3",
+          "seconds": 9.528
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Precision vs accuracy",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                70
+              ],
+              [
+                500.0,
+                420
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 50,
+            "t": "true value 2.00 g",
+            "size": 26,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 100.0,
+            "y": 470,
+            "t": "1.90",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 300.0,
+            "y": 470,
+            "t": "1.95",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 470,
+            "t": "2.00",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 700.0,
+            "y": 470,
+            "t": "2.05",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 900.0,
+            "y": 470,
+            "t": "2.10",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                140
+              ],
+              [
+                900,
+                140
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 60,
+            "y": 150,
+            "t": "A",
+            "size": 32,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "dot",
+            "x": 300.0,
+            "y": 140,
+            "r": 12,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 220.0,
+            "y": 140,
+            "r": 12,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 118,
+            "t": "precise, not accurate",
+            "size": 22,
+            "anchor": "end",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                255
+              ],
+              [
+                900,
+                255
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 60,
+            "y": 265,
+            "t": "B",
+            "size": 32,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "dot",
+            "x": 260.0,
+            "y": 255,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 700.0,
+            "y": 255,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 233,
+            "t": "neither",
+            "size": 22,
+            "anchor": "end",
+            "line": 2,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                370
+              ],
+              [
+                900,
+                370
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 60,
+            "y": 380,
+            "t": "C",
+            "size": 32,
+            "anchor": "middle",
+            "line": 3,
+            "color": "#7ee787"
+          },
+          {
+            "k": "dot",
+            "x": 540.0,
+            "y": 370,
+            "r": 12,
+            "color": "#7ee787",
+            "line": 3
+          },
+          {
+            "k": "dot",
+            "x": 460.0,
+            "y": 370,
+            "r": 12,
+            "color": "#7ee787",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 348,
+            "t": "precise and accurate",
+            "size": 22,
+            "anchor": "end",
+            "line": 3,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Precision: close to each other  ·  Accuracy: close to the truth",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "A: 1.95, 1.93 g",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "B: 1.94, 2.05 g",
+            "line": 2,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "C: 2.01, 1.99 g",
+            "line": 3,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Precision बताता है कि बार-बार की measurements आपस में कितनी पास हैं। Accuracy बताती है कि value असली value के कितनी पास है। मान लो असली mass दो दशमलव शून्य शून्य grams है।",
+          "show": "Precision ≠ *accuracy*",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s08_l00.mp3",
+          "seconds": 17.76
+        },
+        {
+          "say": "Student A को मिलता है एक दशमलव नौ पाँच और एक दशमलव नौ तीन। आपस में पास, तो precise, लेकिन accurate नहीं।",
+          "show": "A: precise, *not accurate*",
+          "audio": "videos/C11-01-02-HI/audio/s08_l01.mp3",
+          "seconds": 10.44
+        },
+        {
+          "say": "Student B को मिलता है एक दशमलव नौ चार और दो दशमलव शून्य पाँच: न precise, न accurate।",
+          "show": "B: *neither*",
+          "audio": "videos/C11-01-02-HI/audio/s08_l02.mp3",
+          "seconds": 7.8
+        },
+        {
+          "say": "Student C को मिलता है दो दशमलव शून्य एक और एक दशमलव नौ नौ: precise भी और accurate भी। यही तो goal है!",
+          "show": "C: *precise and accurate*",
+          "audio": "videos/C11-01-02-HI/audio/s08_l03.mp3",
+          "seconds": 10.344
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Calculating with significant figures",
+      "data": {
+        "headers": [
+          "Calculation",
+          "Raw answer",
+          "Reported"
+        ],
+        "rows": [
+          [
+            "12.11 + 18.0 + 1.012",
+            "31.122",
+            "31.1"
+          ],
+          [
+            "2.5 × 1.25",
+            "3.125",
+            "3.1"
+          ],
+          [
+            "Round 1.386",
+            "drop 6",
+            "1.39"
+          ],
+          [
+            "Round 4.334",
+            "drop 4",
+            "4.33"
+          ],
+          [
+            "Round 6.35",
+            "drop 5, 3 is odd",
+            "6.4"
+          ],
+          [
+            "Round 6.25",
+            "drop 5, 2 is even",
+            "6.2"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "जोड़ते या घटाते समय, answer में दशमलव के बाद उतने ही digits हो सकते हैं जितने सबसे कम digits वाले number में हैं। बारह दशमलव एक एक plus अठारह दशमलव शून्य plus एक दशमलव शून्य एक दो का answer इकतीस दशमलव एक है, इकतीस दशमलव एक दो दो नहीं।",
+          "show": "Add: fewest *decimal places*",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s09_l00.mp3",
+          "seconds": 22.944
+        },
+        {
+          "say": "गुणा या भाग करते समय, उतने significant figures रखो जितने सबसे कम वाली measurement में हैं। दो दशमलव पाँच गुणा एक दशमलव दो पाँच को लिखते हैं तीन दशमलव एक।",
+          "show": "Multiply: fewest *sig. figs*",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s09_l01.mp3",
+          "seconds": 15.024
+        },
+        {
+          "say": "Round off करने के लिए: जो digit हटा रहे हो वो पाँच से ज़्यादा हो, तो उससे पहले वाला digit एक बढ़ा दो; पाँच से कम हो, तो वैसा ही छोड़ दो। और ठीक पाँच हो, तो odd digit बढ़ाओ, even को छोड़ दो। तो छह दशमलव तीन पाँच बनता है छह दशमलव चार, लेकिन छह दशमलव दो पाँच बनता है छह दशमलव दो।",
+          "show": "Drop a 5: *odd* goes up",
+          "tone": "emph",
+          "audio": "videos/C11-01-02-HI/audio/s09_l02.mp3",
+          "seconds": 25.488
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Converting units: unit factors",
+      "data": {
+        "steps": [
+          {
+            "text": "2 days",
+            "line": 1
+          },
+          {
+            "text": "48 h",
+            "via": "× 24 h/day",
+            "line": 1
+          },
+          {
+            "text": "2880 min",
+            "via": "× 60 min/h",
+            "line": 2
+          },
+          {
+            "text": "172800 s",
+            "via": "× 60 s/min",
+            "line": 2,
+            "tone": "good"
+          }
+        ],
+        "note": "Pick the factor whose numerator has the unit you want",
+        "noteLine": 0
+      },
+      "lines": [
+        {
+          "say": "Units convert करने के लिए हम unit factor method इस्तेमाल करते हैं, जिसे dimensional analysis भी कहते हैं। क्योंकि एक inch बराबर दो दशमलव पाँच चार centimetre, तो दो दशमलव पाँच चार centimetre बटा एक inch वाली fraction एक के बराबर है। तीन inch को इससे गुणा करो, और मिलते हैं सात दशमलव छह दो centimetre।",
+          "show": "3 in × (2.54 cm / 1 in) = *7.62 cm*",
+          "tone": "key",
+          "audio": "videos/C11-01-02-HI/audio/s10_l00.mp3",
+          "seconds": 28.32
+        },
+        {
+          "say": "Units भी numbers की तरह cancel होती हैं, इसलिए factors की chain बना सकते हो। दो दिनों में कितने seconds? दो दिन गुणा चौबीस घंटे प्रति दिन, यानी अड़तालीस घंटे।",
+          "show": "Chain the *unit factors*",
+          "audio": "videos/C11-01-02-HI/audio/s10_l01.mp3",
+          "seconds": 14.04
+        },
+        {
+          "say": "फिर गुणा साठ minute प्रति घंटा, और गुणा साठ second प्रति minute: एक लाख बहत्तर हज़ार आठ सौ seconds!",
+          "show": "2 days = *172800 s*",
+          "audio": "videos/C11-01-02-HI/audio/s10_l02.mp3",
+          "seconds": 8.232
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "7 SI base units + prefixes",
+          "Scientific notation: N × 10ⁿ",
+          "Sig. figs: certain digits + one estimated",
+          "Precision: repeatable;  accuracy: true value",
+          "Unit factors: units cancel like numbers"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. सात SI base units, और बड़े-छोटे के लिए prefixes। Scientific notation बड़ी संख्याओं को काबू करता है। Significant figures बताते हैं measurement कितनी पक्की है। Precision मतलब बार-बार एक जैसा, accuracy मतलब सही। और unit factors से कुछ भी convert हो जाता है।",
+          "show": "Measurement in *one minute*",
+          "tone": "quick",
+          "audio": "videos/C11-01-02-HI/audio/s11_l00.mp3",
+          "seconds": 23.664
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगले video में: laws of chemical combination, और उनसे निकली atomic theory।",
+          "show": "Next: *laws of combination*",
+          "audio": "videos/C11-01-02-HI/audio/s12_l00.mp3",
+          "seconds": 6.12
+        },
+        {
+          "say": "Comments में बताइए: अगला topic आप कौन सा चाहते हैं? CollegeLancer dot com पर ज़रूर जाइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/C11-01-02-HI/audio/s12_l01.mp3",
+          "seconds": 10.32
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-01-02-EN"
+}

@@ -1,0 +1,684 @@
+{
+  "id": "C11-05-03-HI",
+  "format": "long",
+  "title": "जो heat मापी नहीं जा सकती, उसे Hess's Law कैसे निकालता है?",
+  "sources": [
+    "NCERT Chemistry Part I, Thermodynamics (kech105, Reprint 2026-27): reaction enthalpy delta rH = sum ai Hproducts - sum bi Hreactants; needed to plan heating/cooling of industrial reactions. Standard enthalpy of reaction: all substances in standard states; standard state = pure form at 1 bar at the specified temperature, e.g. pure liquid ethanol at 298 K, pure iron at 500 K; data usually at 298 K; superscript plimsoll. Phase changes: ice melts at 273 K at constant temperature, delta fusH = 6.00 kJ/mol, freezing releases the same; melting endothermic, all fusion enthalpies positive; water vaporisation +40.79 kJ/mol; sublimation: dry ice at 195 K 25.2 kJ/mol, naphthalene 73.0 kJ/mol; magnitude depends on intermolecular forces: water's hydrogen bonds vs acetone's weaker dipole-dipole, less heat to vaporise acetone. Standard molar enthalpy of formation: one mole of compound from elements in their most stable states (reference states at 25 C and 1 bar: H2 gas, O2 gas, graphite, rhombic sulphur); water -285.8, methane -74.81, ethanol -277.7 kJ/mol; CaO + CO2 -> CaCO3 (-178.3) is not a formation enthalpy (from compounds); H2 + Br2 -> 2HBr gives 2 x formation, HBr formation -36.4 kJ/mol; elements in reference state zero. delta rH = sum ai delta fH(products) - sum bi delta fH(reactants); CaCO3 -> CaO + CO2: (-635.1) + (-393.5) - (-1206.9) = +178.3 kJ/mol, endothermic, must heat. Thermochemical equation: balanced equation with delta rH and physical states; ethanol combustion -1367 kJ/mol; coefficients are moles; Fe2O3 + 3H2 -> 2Fe + 3H2O(l): 3(-285.83) - (-824.2) = -33.3 kJ/mol; halved equation -16.6 (enthalpy extensive); reversed equation changes sign: N2 + 3H2 -> 2NH3 -91.8, reverse +91.8. Hess's law: enthalpy is a state function, same change in one step or several; C(graphite) + 1/2 O2 -> CO can't be measured directly since some CO2 always forms; C + O2 -> CO2 -393.5; CO + 1/2 O2 -> CO2 -283.0; reverse and add: -110.5 kJ/mol."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "The heat nobody can measure",
+      "data": {
+        "emoji": "🔍"
+      },
+      "lines": [
+        {
+          "say": "कम oxygen में carbon जलाकर carbon monoxide बनाओ, तो थोड़ी carbon dioxide हमेशा बन ही जाती है। इसलिए उस reaction की heat सीधे नहीं मापी जा सकती। फिर भी हम उसे बिल्कुल सही जानते हैं। कैसे?",
+          "show": "Unmeasurable heat, *known* exactly?",
+          "tone": "question",
+          "audio": "videos/C11-05-03-HI/audio/s00_l00.mp3",
+          "seconds": 18.072
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज का plan: reaction enthalpy, standard states, phase changes, enthalpy of formation, thermochemical equations, और आख़िर में वो trick जो हमारी पहेली सुलझाती है: Hess's law।",
+          "show": "From reaction enthalpy to *Hess's law*",
+          "audio": "videos/C11-05-03-HI/audio/s00_l01.mp3",
+          "seconds": 18.24
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Reaction enthalpy",
+      "data": {
+        "formula": "ΔrH = Σ aᵢH(products) − Σ bᵢH(reactants)",
+        "size": 72,
+        "terms": [
+          [
+            "aᵢ, bᵢ",
+            "coefficients in the balanced equation"
+          ],
+          [
+            "Standard state",
+            "pure form at 1 bar"
+          ],
+          [
+            "Usual data",
+            "298 K, symbol ΔrH°"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "किसी reaction का enthalpy change, delta r H, products की total enthalpy minus reactants की total enthalpy है, हर एक को balanced equation के coefficient से गुणा करके। Engineers को इससे पता चलता है कि reaction को कितनी heating या cooling चाहिए।",
+          "show": "Products *minus* reactants",
+          "tone": "key",
+          "audio": "videos/C11-05-03-HI/audio/s01_l00.mp3",
+          "seconds": 21.072
+        },
+        {
+          "say": "क्योंकि ये conditions पर depend करता है, हम values को standard states में compare करते हैं। किसी substance की standard state उसका pure रूप है, एक bar पर, चुने हुए temperature पर: दो सौ अट्ठानवे kelvin पर pure liquid ethanol, या पाँच सौ kelvin पर pure iron। Data आम तौर पर दो सौ अट्ठानवे kelvin पर दिया जाता है।",
+          "show": "Standard: *pure, 1 bar*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-HI/audio/s01_l01.mp3",
+          "seconds": 28.104
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Heat for phase changes",
+      "data": {
+        "headers": [
+          "Change",
+          "Example",
+          "ΔH° (kJ/mol)"
+        ],
+        "rows": [
+          [
+            "Fusion",
+            "ice → water",
+            "6.00"
+          ],
+          [
+            "Vaporisation",
+            "water → steam",
+            "40.79"
+          ],
+          [
+            "Sublimation",
+            "dry ice (CO₂)",
+            "25.2"
+          ],
+          [
+            "Sublimation",
+            "naphthalene",
+            "73.0"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "footer": "Water: hydrogen bonds;  acetone: weaker forces"
+      },
+      "lines": [
+        {
+          "say": "Phase बदलने में भी heat लगती है। दो सौ तिहत्तर kelvin पर बर्फ़ पिघलाने में छह kilojoule per mole लगते हैं, ये enthalpy of fusion है। जमने पर उतनी ही heat वापस मिलती है। पिघलना हमेशा heat absorb करता है, इसलिए fusion enthalpies हमेशा positive होती हैं।",
+          "show": "Fusion: *always positive*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-HI/audio/s02_l00.mp3",
+          "seconds": 25.512
+        },
+        {
+          "say": "पानी उबालने में चालीस दशमलव सात नौ kilojoule per mole लगते हैं: enthalpy of vaporisation। कुछ solids liquid बने बिना सीधे vapour बन जाते हैं, इसे sublimation कहते हैं। Dry ice एक सौ पंचानवे kelvin पर ऐसा करती है, पच्चीस दशमलव दो kilojoule per mole के साथ। Naphthalene को तिहत्तर चाहिए।",
+          "show": "Vaporisation and *sublimation*",
+          "audio": "videos/C11-05-03-HI/audio/s02_l01.mp3",
+          "seconds": 25.104
+        },
+        {
+          "say": "पानी को इतनी ज़्यादा क्यों? मज़बूत hydrogen bonds उसके molecules को कसकर पकड़ते हैं। Acetone में कमज़ोर dipole-dipole forces होते हैं, इसलिए एक mole acetone को vapour बनाने में एक mole पानी से कम heat लगती है।",
+          "show": "Stronger attraction → *more heat*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-HI/audio/s02_l02.mp3",
+          "seconds": 19.488
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Enthalpy of formation",
+      "data": {
+        "headers": [
+          "Substance",
+          "ΔfH° (kJ/mol)"
+        ],
+        "rows": [
+          [
+            "H₂O(l)",
+            "−285.8"
+          ],
+          [
+            "CH₄(g)",
+            "−74.81"
+          ],
+          [
+            "C₂H₅OH(l)",
+            "−277.7"
+          ],
+          [
+            "HBr(g)",
+            "−36.4"
+          ],
+          [
+            "H₂, O₂, C(graphite)",
+            "*0*"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Standard enthalpy of formation वो enthalpy change है जब एक mole compound अपने elements से बनता है, जो अपनी सबसे stable states में हों, जिन्हें reference states कहते हैं। जैसे: hydrogen gas, oxygen gas, graphite और rhombic sulphur।",
+          "show": "1 mole from *elements*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-HI/audio/s03_l00.mp3",
+          "seconds": 20.808
+        },
+        {
+          "say": "Liquid पानी बनने पर minus दो सौ पचासी दशमलव आठ kilojoule per mole मिलता है। Methane, minus चौहत्तर दशमलव आठ एक। Liquid ethanol, minus दो सौ सतहत्तर दशमलव सात। और reference state वाले किसी भी element के लिए convention से value zero है।",
+          "show": "Elements: *zero*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-HI/audio/s03_l01.mp3",
+          "seconds": 23.064
+        },
+        {
+          "say": "ध्यान रखो! Calcium oxide plus carbon dioxide से calcium carbonate बनना formation enthalpy नहीं है: product compounds से बना है, elements से नहीं। और hydrogen plus bromine से दो mole hydrogen bromide बनना formation enthalpy का दोगुना है। Per mole, ये minus छत्तीस दशमलव चार है।",
+          "show": "One mole, *from elements only*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-HI/audio/s03_l02.mp3",
+          "seconds": 25.56
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Formation enthalpies at work",
+      "data": {
+        "view": [
+          1000,
+          440
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 500,
+            "y": 60,
+            "t": "CaCO₃(s)  →  CaO(s) + CO₂(g)",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                80,
+                120
+              ],
+              [
+                460,
+                120
+              ],
+              [
+                460,
+                260
+              ],
+              [
+                80,
+                260
+              ]
+            ],
+            "stroke": "#7ee787",
+            "fill": "#7ee78718",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 165,
+            "t": "Products",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 220,
+            "t": "−635.1 + (−393.5)",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540,
+                120
+              ],
+              [
+                920,
+                120
+              ],
+              [
+                920,
+                260
+              ],
+              [
+                540,
+                260
+              ]
+            ],
+            "stroke": "#ff6b6b",
+            "fill": "#ff6b6b18",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 730,
+            "y": 165,
+            "t": "Reactant",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 730,
+            "y": 220,
+            "t": "−1206.9",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 205,
+            "t": "−",
+            "size": 56,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 340,
+            "t": "ΔrH° = +178.3 kJ mol⁻¹",
+            "size": 46,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 410,
+            "t": "endothermic: heat it to decompose",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "ΔrH° = Σ aᵢΔfH°(products) − Σ bᵢΔfH°(reactants)",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Positive: endothermic",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Formation enthalpies से हम reaction की enthalpy निकाल सकते हैं: products का जोड़ minus reactants का जोड़। मान लो एक engineer calcium carbonate को lime और carbon dioxide में तोड़ना चाहता है। Calcium oxide का minus छह सौ पैंतीस दशमलव एक और carbon dioxide का minus तीन सौ तिरानवे दशमलव पाँच जोड़ो, फिर minus बारह सौ छह दशमलव नौ घटाओ।",
+          "show": "ΔfH: products *minus* reactants",
+          "tone": "key",
+          "audio": "videos/C11-05-03-HI/audio/s04_l00.mp3",
+          "seconds": 31.2
+        },
+        {
+          "say": "जवाब है plus एक सौ अठहत्तर दशमलव तीन kilojoule per mole। ये endothermic है, इसलिए products पाने के लिए calcium carbonate को गरम करना पड़ता है।",
+          "show": "+178.3: must *heat* it",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-HI/audio/s04_l01.mp3",
+          "seconds": 13.152
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rules of thermochemical equations",
+      "data": {
+        "headers": [
+          "Equation",
+          "ΔrH° (kJ/mol)"
+        ],
+        "rows": [
+          [
+            "C₂H₅OH(l) + 3O₂ → 2CO₂ + 3H₂O(l)",
+            "−1367"
+          ],
+          [
+            "Fe₂O₃ + 3H₂ → 2Fe + 3H₂O(l)",
+            "−33.3"
+          ],
+          [
+            "½Fe₂O₃ + 3/2 H₂ → Fe + 3/2 H₂O(l)",
+            "*−16.6*"
+          ],
+          [
+            "N₂ + 3H₂ → 2NH₃",
+            "−91.8"
+          ],
+          [
+            "2NH₃ → N₂ + 3H₂",
+            "*+91.8*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Balanced equation, उसके delta r H और physical states के साथ, thermochemical equation कहलाती है। जैसे liquid ethanol जलने का delta r H minus तेरह सौ सड़सठ kilojoule per mole है। Coefficients हमेशा moles होते हैं, molecules कभी नहीं।",
+          "show": "Coefficients = *moles*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-HI/audio/s05_l00.mp3",
+          "seconds": 22.872
+        },
+        {
+          "say": "Value लिखी हुई equation की ही होती है। Iron three oxide और hydrogen से iron और liquid पानी बनने का minus तैंतीस दशमलव तीन kilojoule per mole है। हर coefficient आधा करो, तो ये minus सोलह दशमलव छह हो जाता है। Enthalpy extensive है।",
+          "show": "Halve the equation, *halve ΔH*",
+          "audio": "videos/C11-05-03-HI/audio/s05_l01.mp3",
+          "seconds": 22.32
+        },
+        {
+          "say": "और equation उल्टी करो, तो sign पलट जाता है। Nitrogen और hydrogen से ammonia बनने पर minus इक्यानवे दशमलव आठ kilojoule per mole मिलता है, तो उसे वापस तोड़ने में plus इक्यानवे दशमलव आठ लगता है।",
+          "show": "Reverse → *flip the sign*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-HI/audio/s05_l02.mp3",
+          "seconds": 17.856
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Hess's law",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                80
+              ],
+              [
+                920,
+                80
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 62,
+            "t": "C(graphite) + O₂(g)",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                434.15000000000003
+              ],
+              [
+                920,
+                434.15000000000003
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 476.15000000000003,
+            "t": "CO₂(g)",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                170,
+                86
+              ],
+              [
+                170,
+                428.15000000000003
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 190,
+            "y": 257.07500000000005,
+            "t": "−393.5",
+            "size": 32,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                540.0,
+                179.45
+              ],
+              [
+                920,
+                179.45
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 530.0,
+            "y": 189.45,
+            "t": "CO(g) + ½O₂(g)",
+            "size": 26,
+            "anchor": "end",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                830,
+                185.45
+              ],
+              [
+                830,
+                428.15000000000003
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 810,
+            "y": 306.8,
+            "t": "−283.0",
+            "size": 32,
+            "anchor": "end",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                830,
+                86
+              ],
+              [
+                830,
+                173.45
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 810,
+            "y": 139.725,
+            "t": "−110.5",
+            "size": 32,
+            "anchor": "end",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Direct: C + O₂ → CO₂",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Step: CO + ½O₂ → CO₂",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "−393.5 − (−283.0) = −110.5",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब असली बात। Enthalpy एक state function है, इसलिए reactants से products तक enthalpy change वही रहता है, चाहे reaction एक step में हो या कई steps में। यही Hess's law of constant heat summation है।",
+          "show": "One step or many: *same ΔH*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-HI/audio/s06_l00.mp3",
+          "seconds": 18.552
+        },
+        {
+          "say": "अब अपनी पहेली पर वापस। Graphite को पूरा जलाकर carbon dioxide बनाने पर minus तीन सौ तिरानवे दशमलव पाँच kilojoule per mole मिलता है। Carbon monoxide को जलाकर carbon dioxide बनाने पर minus दो सौ तिरासी।",
+          "show": "Two measurable reactions",
+          "audio": "videos/C11-05-03-HI/audio/s06_l01.mp3",
+          "seconds": 17.952
+        },
+        {
+          "say": "दूसरी equation उल्टी करो, जिससे वो plus दो सौ तिरासी बन जाती है, और उसे पहली में जोड़ो। निकलता है carbon से carbon monoxide: minus तीन सौ तिरानवे दशमलव पाँच plus दो सौ तिरासी, यानी minus एक सौ दस दशमलव पाँच kilojoule per mole। पहेली सुलझ गई!",
+          "show": "C → CO: *−110.5 kJ mol⁻¹*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-HI/audio/s06_l02.mp3",
+          "seconds": 22.32
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "ΔrH = products − reactants",
+          "Standard state: pure, 1 bar",
+          "ΔfH° of elements = 0",
+          "Reverse: flip sign;  halve: halve ΔH",
+          "Hess: add steps, same ΔH"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "जल्दी से दोहराते हैं। Reaction enthalpy products minus reactants है, standard states में compare की जाती है। Fusion और vaporisation जैसे phase changes में heat लगती है। Elements की formation enthalpies zero हैं, और इनसे कोई भी reaction calculate हो जाता है। Thermochemical equations में coefficients moles हैं, आधा करने से delta H आधा होता है, और उल्टा करने से sign पलटता है। और Hess's law से steps जोड़कर वो मिल जाता है जो हम माप नहीं सकते।",
+          "show": "Reaction enthalpy, *summed up*",
+          "tone": "quick",
+          "audio": "videos/C11-05-03-HI/audio/s07_l00.mp3",
+          "seconds": 36.096
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: combustion, bond enthalpy, और lattice enthalpy cycle।",
+          "show": "Next: *bond and lattice* enthalpy",
+          "audio": "videos/C11-05-03-HI/audio/s08_l00.mp3",
+          "seconds": 5.544
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/C11-05-03-HI/audio/s08_l01.mp3",
+          "seconds": 9.528
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-05-03-EN"
+}

@@ -1,0 +1,782 @@
+{
+  "id": "C11-06-03-HI",
+  "format": "long",
+  "title": "Reaction आगे जाएगा या पीछे? Q और K से पहचानो",
+  "sources": [
+    "NCERT Chemistry Part I, Equilibrium (kech106, Reprint 2026-27), applications of equilibrium constants: features: applies only when concentrations are constant at equilibrium; independent of initial concentrations; temperature dependent, one value for a balanced equation at a given temperature; reverse reaction K = inverse; related K for multiplied/divided equations. Extent: K says nothing about the rate; Kc > 10^3 products predominate (H2 + O2 at 500 K, Kc = 2.4 x 10^47; H2 + Cl2 -> 2HCl at 300 K, 4.0 x 10^31; H2 + Br2 -> 2HBr at 300 K, 5.4 x 10^18); Kc < 10^-3 reactants predominate (decomposition of H2O into H2 and O2 at 500 K, 4.1 x 10^-48; N2 + O2 -> 2NO at 298 K, 4.8 x 10^-31); 10^-3 to 10^3 appreciable amounts of both (H2 + I2 -> HI, Kc = 57.0 at 700 K; N2O4 -> NO2, Kc = 4.64 x 10^-3 at 25 C).",
+    "Direction: reaction quotient Q (Qc with molar concentrations, Qp with partial pressures), defined like Kc but with concentrations not necessarily at equilibrium; Qc > Kc reaction goes towards reactants; Qc < Kc towards products; Qc = Kc at equilibrium. H2 + I2 <=> 2HI, Kc = 57.0 at 700 K, [H2] = 0.10 M, [I2] = 0.20 M, [HI] = 0.40 M: Qc = 8.0, so more HI forms. Worked case: 2A <=> B + C, Kc = 2 x 10^-3, [A] = [B] = [C] = 3 x 10^-4 M, Qc = 1 > Kc, reverse direction.",
+    "Calculating equilibrium concentrations: write the balanced equation; table of initial, change, equilibrium concentrations with x; substitute and solve (choose the root that makes chemical sense); calculate concentrations; check. Worked case: CO + H2O <=> CO2 + H2, Kc = 4.24 at 800 K, 0.10 M CO and H2O initially: 3.24x^2 - 0.848x + 0.0424 = 0, x = 0.067 or 0.194 (rejected: more than the initial concentration); [CO2] = [H2] = 0.067 M, [CO] = [H2O] = 0.033 M.",
+    "K, Q and Gibbs energy: Kc does not depend on rate; related to delta G; delta G negative: spontaneous, forward; positive: non-spontaneous; zero: equilibrium. delta G = delta G standard + RT ln Q; at equilibrium delta G = 0 and Q = K: delta G standard = -RT ln K; K = e^(-delta G standard/RT); delta G standard < 0 gives K > 1 (products predominate); > 0 gives K < 1. Worked cases: phosphorylation of glucose in glycolysis delta G standard = 13.8 kJ/mol, Kc = 3.81 x 10^-3 at 298 K; hydrolysis of sucrose (sucrose + water -> glucose + fructose), Kc = 2 x 10^13 at 300 K, delta G standard = -7.64 x 10^4 J/mol."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Which way will it go?",
+      "data": {
+        "emoji": "🧭"
+      },
+      "lines": [
+        {
+          "say": "एक flask में hydrogen, iodine और hydrogen iodide हैं, पर equilibrium पर नहीं। क्या ये और hydrogen iodide बनाएगा, या कुछ तोड़ेगा? एक छोटी सी calculation बता देती है।",
+          "show": "More product, or *less*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। अब जब हम K जानते हैं, चलो इसे use करें: ये जानने के लिए कि reaction कितना आगे जाता है, किस तरफ़ चलता है, और Gibbs energy से कैसे जुड़ा है।",
+          "show": "Putting *K to work*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Five facts about K",
+      "data": {
+        "bullets": [
+          "Valid only at equilibrium",
+          "Independent of initial concentrations",
+          "One value per equation, per temperature",
+          "Reverse reaction: 1/K",
+          "Multiplied equation: related K"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहले कुछ facts। K का expression तभी लागू होता है जब concentrations बदलना बंद कर दें। और उसकी value शुरुआती concentrations पर depend नहीं करती।",
+          "show": "K: independent of *starting* amounts",
+          "tone": "key"
+        },
+        {
+          "say": "K temperature पर depend करता है: एक reaction, एक तरह से लिखा हुआ, तय temperature पर एक ही K रखता है। Reverse reaction का K उल्टा होता है, और equation को गुणा करने से K उसी हिसाब से बदलता है।",
+          "show": "K changes with *temperature*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "How far will it go?",
+      "data": {
+        "view": [
+          1000,
+          420
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                60,
+                200
+              ],
+              [
+                940,
+                200
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                170
+              ],
+              [
+                360,
+                170
+              ],
+              [
+                360,
+                230
+              ],
+              [
+                60,
+                230
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#4fd1ff33",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                360,
+                170
+              ],
+              [
+                640,
+                170
+              ],
+              [
+                640,
+                230
+              ],
+              [
+                360,
+                230
+              ]
+            ],
+            "stroke": "#7ee787",
+            "fill": "#7ee78733",
+            "op": 1,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                640,
+                170
+              ],
+              [
+                940,
+                170
+              ],
+              [
+                940,
+                230
+              ],
+              [
+                640,
+                230
+              ]
+            ],
+            "stroke": "#ffcc33",
+            "fill": "#ffcc3333",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 270,
+            "t": "10⁻³",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 270,
+            "t": "10³",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 130,
+            "t": "Kc  →",
+            "size": 34,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 790,
+            "y": 330,
+            "t": "products win",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 790,
+            "y": 375,
+            "t": "nearly complete",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 210,
+            "y": 330,
+            "t": "reactants win",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 210,
+            "y": 375,
+            "t": "hardly reacts",
+            "size": 24,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 330,
+            "t": "both present",
+            "size": 30,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 375,
+            "t": "appreciable amounts",
+            "size": 24,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Large K: lots of product",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Small K: mostly reactants",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "K says nothing about speed",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "K का size बताता है कि reaction कितना आगे जाता है, पर ये नहीं कि कितनी तेज़ी से। Products expression में ऊपर होते हैं, तो बड़े K का मतलब ढेर सारा product। अगर K c दस की power तीन से ज़्यादा है, तो products हावी हैं और reaction लगभग पूरा हो जाता है।",
+          "show": "Kc > 10³: *products* win",
+          "tone": "key"
+        },
+        {
+          "say": "अगर K c दस की power minus तीन से कम है, तो reactants हावी हैं, और reaction मुश्किल से आगे बढ़ता है।",
+          "show": "Kc < 10⁻³: *reactants* win"
+        },
+        {
+          "say": "और बीच में, दस की power minus तीन से दस की power तीन तक, reactants और products दोनों अच्छी मात्रा में मौजूद रहते हैं।",
+          "show": "In between: *both* present"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Real values of Kc",
+      "data": {
+        "headers": [
+          "Reaction",
+          "T",
+          "Kc"
+        ],
+        "rows": [
+          [
+            "H₂ with O₂",
+            "500 K",
+            "2.4 × 10⁴⁷"
+          ],
+          [
+            "H₂ + Cl₂ ⇌ 2HCl",
+            "300 K",
+            "4.0 × 10³¹"
+          ],
+          [
+            "H₂O into H₂ and O₂",
+            "500 K",
+            "4.1 × 10⁻⁴⁸"
+          ],
+          [
+            "N₂ + O₂ ⇌ 2NO",
+            "298 K",
+            "4.8 × 10⁻³¹"
+          ],
+          [
+            "H₂ + I₂ ⇌ 2HI",
+            "700 K",
+            "57.0"
+          ],
+          [
+            "N₂O₄ ⇌ 2NO₂",
+            "25 °C",
+            "4.64 × 10⁻³"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "असली values देखो। पाँच सौ kelvin पर hydrogen के साथ oxygen का K c दो दशमलव चार गुणा दस की power सैंतालीस है। Hydrogen के साथ chlorine, और bromine के साथ भी, K values बहुत बड़ी हैं।",
+          "show": "Huge K: *2.4 × 10⁴⁷*"
+        },
+        {
+          "say": "उल्टा case: पाँच सौ kelvin पर पानी का hydrogen और oxygen में टूटना, बहुत छोटा K रखता है, और दो सौ अट्ठानवे kelvin पर nitrogen के साथ oxygen भी।",
+          "show": "Tiny K: *10⁻⁴⁸*"
+        },
+        {
+          "say": "सात सौ kelvin पर hydrogen के साथ iodine, K c सत्तावन, और पच्चीस degree पर dinitrogen tetroxide का टूटना, बीच में आते हैं।",
+          "show": "Middle: *57.0*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The reaction quotient Q",
+      "data": {
+        "view": [
+          1000,
+          430
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                60,
+                160
+              ],
+              [
+                940,
+                160
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                600,
+                110
+              ],
+              [
+                600,
+                210
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 90,
+            "t": "K",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 160,
+            "r": 16,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 120,
+            "t": "Q < K",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                330,
+                250
+              ],
+              [
+                560,
+                250
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 445,
+            "y": 300,
+            "t": "forward →",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "dot",
+            "x": 820,
+            "y": 160,
+            "r": 16,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 120,
+            "t": "Q > K",
+            "size": 34,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                790,
+                350
+              ],
+              [
+                640,
+                350
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 715,
+            "y": 400,
+            "t": "← reverse",
+            "size": 30,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Qc uses concentrations at that moment",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Q < K: net reaction left → right",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Q > K: right → left;  Q = K: equilibrium",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दिशा predict करने के लिए हम reaction quotient, Q use करते हैं। ये बिल्कुल K की तरह लिखा जाता है, पर किसी भी पल के concentrations के साथ, ज़रूरी नहीं equilibrium पर।",
+          "show": "Q: same form, *any moment*",
+          "tone": "key"
+        },
+        {
+          "say": "अगर Q, K से कम है, तो product बहुत कम है, इसलिए net reaction आगे बढ़ता है, बाएँ से दाएँ।",
+          "show": "Q < K → *forward*",
+          "tone": "key"
+        },
+        {
+          "say": "अगर Q, K से ज़्यादा है, तो product बहुत ज़्यादा है, इसलिए reaction उल्टा चलता है। और अगर Q बराबर K, तो mixture पहले से equilibrium पर है।",
+          "show": "Q > K → *reverse*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Two quick checks",
+      "data": {
+        "headers": [
+          "Mixture",
+          "Q",
+          "K",
+          "Direction"
+        ],
+        "rows": [
+          [
+            "H₂ 0.10, I₂ 0.20, HI 0.40 M",
+            "8.0",
+            "57.0",
+            "*forward*"
+          ],
+          [
+            "2A ⇌ B + C, all 3 × 10⁻⁴ M",
+            "1",
+            "2 × 10⁻³",
+            "*reverse*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "सात सौ kelvin पर hydrogen और iodine: hydrogen शून्य दशमलव एक molar, iodine शून्य दशमलव दो, hydrogen iodide शून्य दशमलव चार। Q है शून्य दशमलव चार का square बटा शून्य दशमलव एक गुणा शून्य दशमलव दो, यानी आठ। ये सत्तावन से कम है, तो और hydrogen iodide बनेगा।",
+          "show": "Q = 8.0 < 57 → *forward*"
+        },
+        {
+          "say": "एक और: दो A से B plus C के लिए K c है दो गुणा दस की power minus तीन, और तीनों तीन गुणा दस की power minus चार molar हैं। Q एक आता है, जो K से बड़ा है, तो ये reaction उल्टा जाता है।",
+          "show": "Q = 1 > K → *reverse*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Finding equilibrium amounts",
+      "data": {
+        "steps": [
+          "Balanced equation",
+          "Initial, change, equilibrium (x)",
+          "Put into K, solve x",
+          "Check in K"
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर सिर्फ़ शुरुआती मात्राएँ पता हों तो? पहले balanced equation लिखो। फिर एक table बनाओ: initial concentrations, change, और equilibrium concentrations, सब एक unknown, x से लिखे हुए।",
+          "show": "Equation, then *table with x*"
+        },
+        {
+          "say": "Equilibrium values को K के expression में डालो और x निकालो। Quadratic आए, तो वो root रखो जो chemically सही हो। फिर हर concentration निकालो, और उन्हें वापस K में डालकर check करो।",
+          "show": "Solve, then *check*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Worked case: water gas",
+      "data": {
+        "headers": [
+          "",
+          "CO",
+          "H₂O",
+          "CO₂",
+          "H₂"
+        ],
+        "rows": [
+          [
+            "Initial (M)",
+            "0.10",
+            "0.10",
+            "0",
+            "0"
+          ],
+          [
+            "Change",
+            "−x",
+            "−x",
+            "+x",
+            "+x"
+          ],
+          [
+            "Equilibrium",
+            "0.10 − x",
+            "0.10 − x",
+            "x",
+            "x"
+          ],
+          [
+            "Answer (M)",
+            "*0.033*",
+            "*0.033*",
+            "*0.067*",
+            "*0.067*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Carbon monoxide और steam से carbon dioxide और hydrogen बनते हैं। आठ सौ kelvin पर K c चार दशमलव दो चार है, और हम carbon monoxide और steam दोनों के शून्य दशमलव एक molar से शुरू करते हैं।",
+          "show": "Kc = 4.24, start *0.10 M* each"
+        },
+        {
+          "say": "अगर हर product के x mole per litre बनें, तो हर reactant घटकर शून्य दशमलव एक minus x रह जाता है। तो x square बटा शून्य दशमलव एक minus x का square, बराबर चार दशमलव दो चार।",
+          "show": "x² / (0.1 − x)² = 4.24"
+        },
+        {
+          "say": "Quadratic से x आता है शून्य दशमलव शून्य छह सात या शून्य दशमलव एक नौ चार। दूसरा नामुमकिन है: ये शुरुआत से भी ज़्यादा है! तो carbon dioxide और hydrogen शून्य दशमलव शून्य छह सात molar हैं, और carbon monoxide और steam शून्य दशमलव शून्य तीन तीन।",
+          "show": "x = *0.067 M*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "K and Gibbs energy",
+      "data": {
+        "formula": "ΔG° = −RT ln K",
+        "size": 100,
+        "terms": [
+          [
+            "ΔG = ΔG° + RT ln Q",
+            "general mixture"
+          ],
+          [
+            "K = e^(−ΔG°/RT)",
+            "at equilibrium"
+          ],
+          [
+            "ΔG° < 0",
+            "K > 1: products predominate"
+          ],
+          [
+            "ΔG° > 0",
+            "K < 1: little product"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "K thermodynamics से भी जुड़ा है। अगर delta G negative है, तो reaction spontaneous है और आगे जाता है। अगर positive है, तो reverse reaction spontaneous है। और delta G बराबर zero पर reaction equilibrium पर है।",
+          "show": "ΔG = 0 at *equilibrium*"
+        },
+        {
+          "say": "Link है delta G बराबर delta G standard plus R T गुणा Q का natural log। Equilibrium पर delta G zero है और Q बराबर K। तो delta G standard बराबर minus R T गुणा K का natural log।",
+          "show": "ΔG° = −RT ln K",
+          "tone": "key"
+        },
+        {
+          "say": "इसे पलटो: K बराबर e की power minus delta G standard बटा R T। Negative delta G standard से K एक से बड़ा होता है, तो products हावी रहते हैं। Positive से K एक से कम होता है, थोड़े से product के साथ।",
+          "show": "ΔG° < 0 → *K > 1*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Gibbs energy at work",
+      "data": {
+        "headers": [
+          "Reaction",
+          "ΔG°",
+          "Kc"
+        ],
+        "rows": [
+          [
+            "Glucose phosphorylation (298 K)",
+            "+13.8 kJ mol⁻¹",
+            "3.81 × 10⁻³"
+          ],
+          [
+            "Sucrose hydrolysis (300 K)",
+            "−7.64 × 10⁴ J mol⁻¹",
+            "2 × 10¹³"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "ln Kc = −ΔG° / RT,  R = 8.314 J mol⁻¹ K⁻¹"
+      },
+      "lines": [
+        {
+          "say": "Glucose का phosphorylation, जो glycolysis का एक step है, उसका standard Gibbs energy change plus तेरह दशमलव आठ kilojoule per mole है। दो सौ अट्ठानवे kelvin पर इससे K c सिर्फ़ तीन दशमलव आठ एक गुणा दस की power minus तीन आता है।",
+          "show": "ΔG° > 0 → *small K*"
+        },
+        {
+          "say": "Sucrose के hydrolysis से glucose और fructose बनने का K c बहुत बड़ा है, तीन सौ kelvin पर दो गुणा दस की power तेरह। तो इसका standard Gibbs energy change बड़ा और negative है: लगभग minus सात दशमलव छह चार गुणा दस की power चार joule per mole।",
+          "show": "Huge K → *ΔG° negative*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Kc > 10³: products;  < 10⁻³: reactants",
+          "Q < K → forward;  Q > K → reverse",
+          "Initial, change, equilibrium: solve for x",
+          "ΔG° = −RT ln K"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "जल्दी से दोहराते हैं। बड़ा K मतलब ज़्यादातर products, छोटा K मतलब ज़्यादातर reactants। दिशा जानने के लिए Q को K से compare करो: Q छोटा, तो आगे; Q बड़ा, तो पीछे। Equilibrium मात्राएँ निकालने के लिए x वाली table use करो। और delta G standard बराबर minus R T गुणा K का natural log।",
+          "show": "Q, K and ΔG° *in brief*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: Le Chatelier's principle, और equilibrium को छेड़ने पर वो कैसे react करता है।",
+          "show": "Next: *Le Chatelier*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-06-03-EN"
+}

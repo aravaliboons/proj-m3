@@ -1,0 +1,602 @@
+{
+  "id": "C11-07-03-HI",
+  "format": "long",
+  "title": "Atoms, Charge, Electrons: तीनों बराबर कैसे? Redox Balancing",
+  "sources": [
+    "NCERT Chemistry Part II, Redox Reactions (kech201, Reprint 2026-27), Balancing of Redox Reactions: two methods, one based on the change in oxidation number of the reducing and oxidising agent, the other on splitting into oxidation and reduction half reactions; the choice rests with the user. Oxidation number method steps: 1 correct formulas; 2 assign oxidation numbers, find atoms that change; 3 calculate increase/decrease per atom and per molecule/ion and make them equal (if two substances are reduced and nothing is oxidised, something is wrong); 4 in water add H+ (acidic) or OH- (basic) to equalise ionic charges; 5 add water to balance hydrogen, then check oxygen.",
+    "Worked: dichromate with sulphite in acid to Cr3+ and sulphate: Cr +6 -> +3, S +4 -> +6; 2 before Cr3+ and 3 before sulphate; add 8H+ on the left; add 4H2O on the right: Cr2O7 2- + 3SO3 2- + 8H+ -> 2Cr3+ + 3SO4 2- + 4H2O. Permanganate with bromide in basic medium to MnO2 and bromate: Mn +7 -> +4, Br -1 -> +5; 2MnO4- + Br- ; add 2OH- on the right, one H2O on the left: 2MnO4- + Br- + H2O -> 2MnO2 + BrO3- + 2OH-.",
+    "Half reaction method: Fe2+ + Cr2O7 2- -> Fe3+ + Cr3+ in acid; step 2 separate: oxidation half Fe2+ -> Fe3+, reduction half Cr2O7 2- -> Cr3+; step 3 balance atoms other than O and H (2Cr3+); step 4 in acid add H2O for O and H+ for H: Cr2O7 2- + 14H+ -> 2Cr3+ + 7H2O; step 5 add electrons to balance charge: Fe2+ -> Fe3+ + e-; net twelve positive charges on the left, six on the right, add six electrons: Cr2O7 2- + 14H+ + 6e- -> 2Cr3+ + 7H2O; multiply oxidation half by 6; step 6 add and cancel electrons: 6Fe2+ + Cr2O7 2- + 14H+ -> 6Fe3+ + 2Cr3+ + 7H2O; step 7 verify atoms and charges. Basic medium: balance as in acid, then for each H+ add an equal number of OH- to both sides and combine H+ and OH- into water. Permanganate oxidises iodide in basic solution: MnO4- + 2H2O + 3e- -> MnO2 + 4OH-; 2I- -> I2 + 2e-; x2 and x3: 6I- + 2MnO4- + 4H2O -> 3I2 + 2MnO2 + 8OH-.",
+    "Redox titrations: strength of a reductant/oxidant with a redox sensitive indicator. (i) permanganate is intensely coloured and acts as self indicator: after the last of the reductant (Fe2+ or oxalate) is oxidised, the first lasting tinge of pink appears at a very low permanganate concentration, minimal overshoot beyond the equivalence point (reductant and oxidant equal in mole stoichiometry). (ii) dichromate is not a self indicator; it oxidises diphenylamine just after the equivalence point, intense blue. (iii) reagents that oxidise iodide, e.g. Cu(II): 2Cu2+ + 4I- -> Cu2I2 + I2; iodine gives intense blue with starch; thiosulphate I2 + 2S2O3 2- -> 2I- + S4O6 2-; blue disappears when iodine is consumed. Limitations: oxidation now visualised as a decrease in electron density and reduction as an increase in electron density around the atoms."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Charges, atoms and electrons",
+      "data": {
+        "emoji": "⚖️"
+      },
+      "lines": [
+        {
+          "say": "Acid में dichromate और sulphite मिलते हैं। Atoms balance होने चाहिए, charges balance होने चाहिए, और खोए हुए electrons पाए हुए electrons के बराबर। तीनों एक साथ सही कैसे करें?",
+          "show": "Atoms, charges, electrons: *all balanced*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज का lesson practical है: redox equations को step by step balance करेंगे, और फिर देखेंगे redox reactions titrations में कैसे काम आते हैं।",
+          "show": "Balance it, *step by step*"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Method one: oxidation numbers",
+      "data": {
+        "steps": [
+          {
+            "text": "Oxidation numbers",
+            "line": 0
+          },
+          {
+            "text": "Rise = fall",
+            "line": 1
+          },
+          {
+            "text": "H⁺ / OH⁻ for charge",
+            "line": 2
+          },
+          {
+            "text": "Add H₂O, check O",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो तरीक़े हैं, जो पसंद हो वो इस्तेमाल करो। पहला oxidation numbers के सहारे चलता है। सही formulas लिखो, फिर oxidation numbers लगाकर वो atoms ढूँढो जो बदलते हैं।",
+          "show": "1. Find the *changing* atoms"
+        },
+        {
+          "say": "बढ़त और घटत निकालो, और गुणा करके दोनों को बराबर करो। अगर कुछ reduce हो रहा है पर कुछ oxidise नहीं, तो कोई formula या number ग़लत है।",
+          "show": "2. Make increase = *decrease*",
+          "tone": "emph"
+        },
+        {
+          "say": "पानी में ionic charges को acid में hydrogen ions से, या base में hydroxide ions से balance करो। फिर पानी जोड़कर hydrogen balance करो, और आख़िर में oxygen check करो।",
+          "show": "3. Charges, then *water*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Dichromate meets sulphite",
+      "data": {
+        "view": [
+          1000,
+          530
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 500,
+            "y": 70,
+            "t": "Cr₂O₇²⁻  +  SO₃²⁻  →  Cr³⁺  +  SO₄²⁻",
+            "size": 36,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 130,
+            "t": "Cr: +6 → +3  (fall 3 each)        S: +4 → +6  (rise 2)",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 220,
+            "t": "Cr₂O₇²⁻  +  3SO₃²⁻  →  2Cr³⁺  +  3SO₄²⁻",
+            "size": 36,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 270,
+            "t": "fall 2 × 3 = 6    rise 3 × 2 = 6",
+            "size": 28,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 360,
+            "t": "+ 8H⁺ on the left  (charges equal)",
+            "size": 32,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 420,
+            "t": "+ 4H₂O on the right  (hydrogens equal)",
+            "size": 32,
+            "anchor": "middle",
+            "line": 3,
+            "color": "#7ee787"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40,
+                450
+              ],
+              [
+                960,
+                450
+              ],
+              [
+                960,
+                520
+              ],
+              [
+                40,
+                520
+              ]
+            ],
+            "stroke": "#7ee787",
+            "fill": "#7ee78722",
+            "op": 1,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 498,
+            "t": "Cr₂O₇²⁻ + 3SO₃²⁻ + 8H⁺ → 2Cr³⁺ + 3SO₄²⁻ + 4H₂O",
+            "size": 34,
+            "anchor": "middle",
+            "line": 3,
+            "color": "#e8ecff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Dichromate: oxidant.  Sulphite: reductant",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Increase = decrease",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Acidic medium: balance charge with H⁺",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Balance hydrogen with water",
+            "line": 3,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो try करें। Dichromate और sulphite, acid में react करके chromium three ions और sulphate देते हैं। Chromium plus छह से plus तीन पर गिरता है, और sulphur plus चार से plus छह पर चढ़ता है। तो dichromate oxidant है और sulphite reductant।",
+          "show": "Cr *+6 → +3*, S *+4 → +6*"
+        },
+        {
+          "say": "दो chromium, हर एक तीन गिरता है: कुल छह। हर sulphur दो चढ़ता है। तो हमें दो chromium ions और तीन sulphite और sulphate ions चाहिए। अब छह नीचे, छह ऊपर, बराबर।",
+          "show": "2 Cr and *3 S*",
+          "tone": "key"
+        },
+        {
+          "say": "Charges अभी भी match नहीं करते, और solution acidic है, इसलिए left में आठ hydrogen ions जोड़ते हैं।",
+          "show": "Add *8H⁺*"
+        },
+        {
+          "say": "आख़िर में hydrogens गिनो और right में चार water molecules जोड़ो। Atoms और charges दोनों balance हो गए।",
+          "show": "Add *4H₂O*: done!"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "In a basic solution",
+      "data": {
+        "headers": [
+          "Step",
+          "Equation"
+        ],
+        "rows": [
+          [
+            "Skeleton",
+            "MnO₄⁻ + Br⁻ → MnO₂ + BrO₃⁻"
+          ],
+          [
+            "Equalise",
+            "2MnO₄⁻ + Br⁻ → 2MnO₂ + BrO₃⁻"
+          ],
+          [
+            "Balanced",
+            "2MnO₄⁻ + Br⁻ + H₂O → 2MnO₂ + BrO₃⁻ + *2OH⁻*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Basic solution में हम hydroxide ions इस्तेमाल करते हैं। Permanganate, bromide को bromate में oxidise करता है और ख़ुद manganese dioxide बन जाता है। Manganese plus सात से plus चार पर गिरता है, और bromine minus एक से plus पाँच पर उछलता है।",
+          "show": "Mn *+7 → +4*, Br *−1 → +5*"
+        },
+        {
+          "say": "Bromine की छह की बढ़त, manganese की तीन-तीन की दो गिरावटों के बराबर है, तो हम दो permanganate ions लेते हैं। Right में दो hydroxide ions charge ठीक करते हैं, और left में एक water molecule hydrogens ठीक करता है।",
+          "show": "Add *2OH⁻* and *1 H₂O*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Method two: half reactions",
+      "data": {
+        "steps": [
+          {
+            "text": "Split into halves",
+            "line": 0
+          },
+          {
+            "text": "Balance O and H",
+            "line": 1
+          },
+          {
+            "text": "Add e⁻, equalise",
+            "line": 2
+          },
+          {
+            "text": "Add halves, verify",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दूसरा तरीक़ा reaction को दो half reactions में बाँटता है, एक oxidation half और एक reduction half। पहले oxygen और hydrogen के अलावा बाक़ी atoms balance करो।",
+          "show": "Split, then balance *other atoms*"
+        },
+        {
+          "say": "Acid में oxygen balance करने के लिए पानी जोड़ो, और hydrogen के लिए hydrogen ions।",
+          "show": "O with *H₂O*, H with *H⁺*"
+        },
+        {
+          "say": "Charge balance करने के लिए electrons जोड़ो, और halves को गुणा करके electrons बराबर करो। Halves जोड़ो, electrons cancel करो, और आख़िरी बार atoms और charges check करो।",
+          "show": "Equal electrons, then *add*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Iron and dichromate",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 30,
+            "y": 70,
+            "t": "Oxidation:",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 70,
+            "t": "Fe²⁺ → Fe³⁺ + e⁻",
+            "size": 32,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 30,
+            "y": 150,
+            "t": "Reduction:",
+            "size": 30,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 150,
+            "t": "Cr₂O₇²⁻ + 14H⁺ → 2Cr³⁺ + 7H₂O",
+            "size": 32,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 205,
+            "t": "charge: +12 on the left, +6 on the right",
+            "size": 26,
+            "anchor": "start",
+            "line": 2,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 260,
+            "t": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+            "size": 32,
+            "anchor": "start",
+            "line": 2,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 30,
+            "y": 330,
+            "t": "× 6:",
+            "size": 30,
+            "anchor": "start",
+            "line": 3,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 330,
+            "t": "6Fe²⁺ → 6Fe³⁺ + 6e⁻",
+            "size": 32,
+            "anchor": "start",
+            "line": 3,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                380
+              ],
+              [
+                980,
+                380
+              ],
+              [
+                980,
+                450
+              ],
+              [
+                20,
+                450
+              ]
+            ],
+            "stroke": "#7ee787",
+            "fill": "#7ee78722",
+            "op": 1,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 428,
+            "t": "6Fe²⁺ + Cr₂O₇²⁻ + 14H⁺ → 6Fe³⁺ + 2Cr³⁺ + 7H₂O",
+            "size": 32,
+            "anchor": "middle",
+            "line": 3,
+            "color": "#e8ecff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Oxidation half reaction",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Reduction half: atoms balanced",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Electrons balance the charge",
+            "line": 2,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Six electrons lost = six gained",
+            "line": 3,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Example: acid में dichromate, iron two ions को iron three में oxidise करता है। Oxidation half आसान है: हर iron two ion एक electron खोता है।",
+          "show": "Iron: *loses one* electron"
+        },
+        {
+          "say": "Reduction half में दो chromium three ions chromium balance करते हैं। सात water oxygen balance करते हैं, और चौदह hydrogen ions hydrogen balance करते हैं।",
+          "show": "Add *7H₂O* and *14H⁺*"
+        },
+        {
+          "say": "अब charges: left में बारह positive, right में सिर्फ़ छह। तो left में छह electrons जोड़ते हैं।",
+          "show": "Add *6e⁻* on the left"
+        },
+        {
+          "say": "Iron वाले half को छह से गुणा करो ताकि दोनों halves में छह electrons हों। जोड़ो, electrons cancel करो, और equation atoms और charge दोनों में balanced है।",
+          "show": "×6, add, *cancel* electrons",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Half reactions in base",
+      "data": {
+        "headers": [
+          "Half",
+          "Balanced in base"
+        ],
+        "rows": [
+          [
+            "Reduction",
+            "MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻"
+          ],
+          [
+            "Oxidation",
+            "2I⁻ → I₂ + 2e⁻"
+          ],
+          [
+            "Overall",
+            "6I⁻ + 2MnO₄⁻ + 4H₂O → 3I₂ + 2MnO₂ + *8OH⁻*"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Basic solution के लिए पहले ऐसे balance करो जैसे acid हो। फिर हर hydrogen ion के लिए, उतने ही hydroxide ions दोनों sides में जोड़ो, और हर hydrogen ion और hydroxide ion को मिलाकर पानी बना दो।",
+          "show": "Each H⁺ + OH⁻ → *H₂O*",
+          "tone": "emph"
+        },
+        {
+          "say": "तो जब base में permanganate, iodide को oxidise करता है, तो permanganate तीन electrons लेकर manganese dioxide और चार hydroxide ions बनता है, जबकि दो iodide ions दो electrons खोकर iodine बनाते हैं। दो और तीन से गुणा करो, और जोड़ दो।",
+          "show": "×2 and ×3 → *6 electrons*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Redox titrations",
+      "data": {
+        "headers": [
+          "Titrant",
+          "Indicator",
+          "End point"
+        ],
+        "rows": [
+          [
+            "Permanganate",
+            "itself",
+            "first lasting *pink*"
+          ],
+          [
+            "Dichromate",
+            "diphenylamine",
+            "intense *blue*"
+          ],
+          [
+            "Thiosulphate (for iodine)",
+            "starch",
+            "blue *disappears*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Redox reactions से concentrations भी नापी जाती हैं, titrations में, ऐसे indicator के साथ जो redox बदलाव पर react करे। Permanganate का रंग इतना गहरा है कि वो ख़ुद ही अपना indicator है। जैसे ही आख़िरी iron two या oxalate ख़त्म होता है, पहली टिकी रहने वाली हल्की गुलाबी झलक end point बताती है।",
+          "show": "Permanganate: *self indicator*",
+          "tone": "key"
+        },
+        {
+          "say": "Dichromate self indicator नहीं है। इसलिए हम diphenylamine डालते हैं, जिसे dichromate equivalence point के ठीक बाद oxidise करता है, और गहरा नीला रंग आता है।",
+          "show": "Dichromate + diphenylamine: *blue*"
+        },
+        {
+          "say": "तीसरा तरीक़ा iodine से है। Copper two ions, iodide से iodine छोड़ते हैं, और iodine starch को गहरा नीला कर देती है। फिर thiosulphate iodine को ख़त्म करता है, और end point पर ठीक नीला रंग गायब हो जाता है।",
+          "show": "Iodine + starch: blue *vanishes*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Oxidation number method: rise = fall",
+          "Charge: H⁺ in acid, OH⁻ in base; then water",
+          "Half reactions: balance, add e⁻, equalise, add",
+          "Titrations: permanganate, dichromate, iodine",
+          "Modern view: change in electron density"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो समेटते हैं। Oxidation number method में बढ़त को घटत के बराबर करो, फिर charges को hydrogen या hydroxide ions से, और hydrogens को पानी से ठीक करो। Half reaction method में हर half balance करो, electrons जोड़ो, उन्हें बराबर करो, और जोड़ दो। और ये idea आगे भी बढ़ रहा है: आज oxidation को atom के आसपास electron density का घटना भी माना जाता है, और reduction को बढ़ना।",
+          "show": "Rise = fall; electrons *lost = gained*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "दोनों तरीक़ों से कुछ equations practice करो, जल्दी ही आसान लगने लगेंगी। आगे, electrodes और cells में redox को काम करते देखेंगे।",
+          "show": "Next: *electrode processes*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-07-03-EN"
+}

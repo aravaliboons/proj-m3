@@ -1,0 +1,1868 @@
+{
+  "id": "C11-04-07-HI",
+  "format": "long",
+  "title": "Oxygen चुंबक से क्यों खिंचती है? Molecular Orbital Theory",
+  "sources": [
+    "NCERT Chemistry Part I, Chemical Bonding and Molecular Structure (kech104, Reprint 2026-27): MO theory by F. Hund and R.S. Mulliken (1932): electrons in molecular orbitals; AOs of comparable energy and proper symmetry combine; MO influenced by two or more nuclei (polycentric) vs monocentric AO; number of MOs = number of combining AOs, two AOs give bonding + antibonding MO; bonding lower energy; MO gives electron probability distribution around nuclei; filled by aufbau, Pauli exclusion and Hund's rule. LCAO: Schrodinger equation cannot be solved for more than one electron, so approximate method; H2: sigma = psiA + psiB (bonding), sigma* = psiA - psiB (antibonding); constructive vs destructive interference; bonding MO electron density between nuclei; antibonding density away, nodal plane between nuclei; bonding MO lower than either AO, antibonding raised; total energy of the two MOs same as the two AOs. Conditions: same or nearly same energy (1s with 1s, not 2s); same symmetry about the molecular axis (z): 2pz with 2pz, not 2px/2py; maximum overlap. Types: sigma symmetrical around bond axis (sigma1s, sigma*1s, sigma2pz, sigma*2pz), pi not symmetrical (from 2px, 2py; density above and below; pi* has a node between nuclei). Eight MOs from 2s and 2p. Energy order O2, F2: s1s < s*1s < s2s < s*2s < s2pz < (p2px = p2py) < (p*2px = p*2py) < s*2pz; for Li2, Be2, B2, C2, N2: s2s < s*2s < (p2px = p2py) < s2pz < (p*) < s*2pz, from spectroscopic data. Stable if Nb > Na; bond order = 1/2 (Nb - Na); positive = stable, zero or negative = unstable; 1, 2, 3 = single, double, triple; bond length decreases as bond order increases; all MOs doubly occupied = diamagnetic (repelled by magnetic field), singly occupied = paramagnetic (attracted), e.g. O2. H2 (sigma1s)2, bond order 1, diamagnetic, bond length 74 pm. He2 (sigma1s)2 (sigma*1s)2, bond order 0, does not exist; Be2 does not exist. Li2: KK(sigma2s)2, bond order 1, diamagnetic, exists in vapour. C2: 12 electrons, bond order (8-4)/2 = 2, diamagnetic, detected in vapour; its double bond is two pi bonds. O2: 16 electrons, (s1s)2(s*1s)2(s2s)2(s*2s)2(s2pz)2(p2px2 = p2py2)(p*2px1 = p*2py1); 10 bonding, 6 antibonding, bond order 2; two unpaired electrons in pi*2px and pi*2py, paramagnetic, matching experiment."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A molecule that feels a magnet",
+      "data": {
+        "emoji": "⚛️"
+      },
+      "lines": [
+        {
+          "say": "Oxygen paramagnetic है: ये magnetic field की तरफ़ खिंचती है। इसका मतलब इसमें unpaired electrons होने चाहिए। वो छिपे कहाँ हैं? उन्हें ढूँढने के लिए हमें bonding की एक बिल्कुल नई picture चाहिए।",
+          "show": "Where are the *unpaired* electrons?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज का topic है molecular orbital theory: पूरे molecule के orbitals, bond order, और oxygen का राज़।",
+          "show": "Molecular orbital *theory*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Orbitals for a whole molecule",
+      "data": {
+        "bullets": [
+          "Hund and Mulliken, 1932",
+          "MO: spread over two or more nuclei",
+          "Number of MOs = number of AOs",
+          "Bonding (lower) + antibonding (higher)",
+          "Filled by aufbau, Pauli, Hund"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Molecular orbital theory उन्नीस सौ बत्तीस में Hund और Mulliken ने दी। इसमें molecule के electrons molecular orbitals में रहते हैं, ठीक वैसे जैसे atom के electrons atomic orbitals में।",
+          "show": "Electrons in *molecular* orbitals",
+          "tone": "key"
+        },
+        {
+          "say": "Atomic orbital पर एक nucleus का असर होता है; molecular orbital पर दो या ज़्यादा का। मिलती-जुलती energy और सही symmetry वाले atomic orbitals मिलते हैं, और बनने वाले molecular orbitals की संख्या हमेशा मिलाए गए atomic orbitals के बराबर होती है।",
+          "show": "Two AOs in → *two MOs* out"
+        },
+        {
+          "say": "हर जोड़े में एक bonding orbital होता है, कम energy वाला और ज़्यादा stable, और दूसरा antibonding orbital। इन्हें atomic orbitals की तरह ही भरते हैं: aufbau principle, Pauli exclusion principle और Hund's rule से।",
+          "show": "Aufbau, Pauli, *Hund*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Adding and subtracting waves",
+      "data": {
+        "view": [
+          1000,
+          450
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                115.0,
+                250
+              ],
+              [
+                225.0,
+                250
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 170,
+            "y": 242,
+            "t": "↑",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 105.0,
+            "y": 258,
+            "t": "1s (A)",
+            "size": 22,
+            "anchor": "end",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                775.0,
+                250
+              ],
+              [
+                885.0,
+                250
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 242,
+            "t": "↑",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 300,
+            "t": "1s (B)",
+            "size": 22,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430.0,
+                370
+              ],
+              [
+                570.0,
+                370
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 362,
+            "t": "↑↓",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 378,
+            "t": "σ = ψA + ψB",
+            "size": 26,
+            "anchor": "start",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430.0,
+                120
+              ],
+              [
+                570.0,
+                120
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 128,
+            "t": "σ∗ = ψA − ψB",
+            "size": 26,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                225,
+                250
+              ],
+              [
+                430,
+                370
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                775,
+                250
+              ],
+              [
+                570,
+                370
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                225,
+                250
+              ],
+              [
+                430,
+                120
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                775,
+                250
+              ],
+              [
+                570,
+                120
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 430,
+            "t": "bonding: density between the nuclei",
+            "size": 22,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 60,
+            "t": "antibonding: nodal plane between the nuclei",
+            "size": 22,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Constructive interference",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Destructive interference",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Total energy unchanged",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक से ज़्यादा electron के लिए exact wave equation solve नहीं हो सकती, इसलिए हम एक approximation लेते हैं: linear combination of atomic orbitals। Hydrogen के लिए दोनों one s wave functions को जोड़ने से bonding orbital, sigma, मिलता है। Waves एक-दूसरे को मज़बूत करती हैं, और electron density nuclei के बीच इकट्ठा होकर उन्हें जोड़े रखती है।",
+          "show": "ψA + ψB: *bonding* σ",
+          "tone": "key"
+        },
+        {
+          "say": "घटाने से antibonding orbital, sigma star, मिलता है। Waves cancel होती हैं, और nuclei के बीच zero density वाला एक nodal plane बचता है, तो nuclei एक-दूसरे को repel करते हैं। यहाँ के electrons molecule को unstable करते हैं।",
+          "show": "ψA − ψB: *antibonding* σ∗",
+          "tone": "key"
+        },
+        {
+          "say": "Bonding orbital असली atomic orbitals से नीचे बैठता है, और antibonding ऊपर; लेकिन दोनों molecular orbitals की कुल energy, दोनों atomic orbitals जितनी ही रहती है।",
+          "show": "One down, *one up*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rules for combining",
+      "data": {
+        "headers": [
+          "Condition",
+          "Allowed",
+          "Not allowed"
+        ],
+        "rows": [
+          [
+            "Same or nearly same energy",
+            "1s + 1s",
+            "1s + 2s"
+          ],
+          [
+            "Same symmetry (z-axis)",
+            "2pz + 2pz",
+            "2pz + 2px"
+          ],
+          [
+            "Maximum overlap",
+            "more overlap",
+            "→ more density"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Atomic orbitals तभी मिलते हैं जब तीन शर्तें पूरी हों। पहली, उनकी energy same या लगभग same होनी चाहिए। One s, one s के साथ मिल सकता है, लेकिन two s के साथ नहीं, जो काफ़ी ऊपर है।",
+          "show": "Similar *energy*",
+          "tone": "key"
+        },
+        {
+          "say": "दूसरी, molecular axis, जिसे z मानते हैं, के चारों ओर same symmetry। Two p z orbital दूसरे two p z के साथ मिलता है, लेकिन two p x या two p y के साथ नहीं।",
+          "show": "Same *symmetry*"
+        },
+        {
+          "say": "तीसरी, उन्हें जितना हो सके overlap करना चाहिए। Overlap जितना ज़्यादा, nuclei के बीच electron density उतनी ज़्यादा।",
+          "show": "Maximum *overlap*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Sigma and pi orbitals",
+      "data": {
+        "view": [
+          1000,
+          400
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                420.0,
+                150.0
+              ],
+              [
+                416.3,
+                162.5
+              ],
+              [
+                405.3,
+                174.4
+              ],
+              [
+                387.5,
+                185.3
+              ],
+              [
+                363.8,
+                194.6
+              ],
+              [
+                335.0,
+                202.0
+              ],
+              [
+                302.5,
+                207.1
+              ],
+              [
+                267.8,
+                209.7
+              ],
+              [
+                232.2,
+                209.7
+              ],
+              [
+                197.5,
+                207.1
+              ],
+              [
+                165.0,
+                202.0
+              ],
+              [
+                136.2,
+                194.6
+              ],
+              [
+                112.5,
+                185.3
+              ],
+              [
+                94.7,
+                174.4
+              ],
+              [
+                83.7,
+                162.5
+              ],
+              [
+                80.0,
+                150.0
+              ],
+              [
+                83.7,
+                137.5
+              ],
+              [
+                94.7,
+                125.6
+              ],
+              [
+                112.5,
+                114.7
+              ],
+              [
+                136.2,
+                105.4
+              ],
+              [
+                165.0,
+                98.0
+              ],
+              [
+                197.5,
+                92.9
+              ],
+              [
+                232.2,
+                90.3
+              ],
+              [
+                267.8,
+                90.3
+              ],
+              [
+                302.5,
+                92.9
+              ],
+              [
+                335.0,
+                98.0
+              ],
+              [
+                363.8,
+                105.4
+              ],
+              [
+                387.5,
+                114.7
+              ],
+              [
+                405.3,
+                125.6
+              ],
+              [
+                416.3,
+                137.5
+              ]
+            ],
+            "stroke": "#7ee787",
+            "fill": "#7ee78733",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 180,
+            "y": 150,
+            "r": 8,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 320,
+            "y": 150,
+            "r": 8,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                50,
+                150
+              ],
+              [
+                450,
+                150
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 270,
+            "t": "σ: symmetric about the axis",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                900.0,
+                100.0
+              ],
+              [
+                896.7,
+                108.3
+              ],
+              [
+                887.0,
+                116.3
+              ],
+              [
+                871.4,
+                123.5
+              ],
+              [
+                850.4,
+                129.7
+              ],
+              [
+                825.0,
+                134.6
+              ],
+              [
+                796.4,
+                138.0
+              ],
+              [
+                765.7,
+                139.8
+              ],
+              [
+                734.3,
+                139.8
+              ],
+              [
+                703.6,
+                138.0
+              ],
+              [
+                675.0,
+                134.6
+              ],
+              [
+                649.6,
+                129.7
+              ],
+              [
+                628.6,
+                123.5
+              ],
+              [
+                613.0,
+                116.3
+              ],
+              [
+                603.3,
+                108.3
+              ],
+              [
+                600.0,
+                100.0
+              ],
+              [
+                603.3,
+                91.7
+              ],
+              [
+                613.0,
+                83.7
+              ],
+              [
+                628.6,
+                76.5
+              ],
+              [
+                649.6,
+                70.3
+              ],
+              [
+                675.0,
+                65.4
+              ],
+              [
+                703.6,
+                62.0
+              ],
+              [
+                734.3,
+                60.2
+              ],
+              [
+                765.7,
+                60.2
+              ],
+              [
+                796.4,
+                62.0
+              ],
+              [
+                825.0,
+                65.4
+              ],
+              [
+                850.4,
+                70.3
+              ],
+              [
+                871.4,
+                76.5
+              ],
+              [
+                887.0,
+                83.7
+              ],
+              [
+                896.7,
+                91.7
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#4fd1ff33",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                900.0,
+                200.0
+              ],
+              [
+                896.7,
+                208.3
+              ],
+              [
+                887.0,
+                216.3
+              ],
+              [
+                871.4,
+                223.5
+              ],
+              [
+                850.4,
+                229.7
+              ],
+              [
+                825.0,
+                234.6
+              ],
+              [
+                796.4,
+                238.0
+              ],
+              [
+                765.7,
+                239.8
+              ],
+              [
+                734.3,
+                239.8
+              ],
+              [
+                703.6,
+                238.0
+              ],
+              [
+                675.0,
+                234.6
+              ],
+              [
+                649.6,
+                229.7
+              ],
+              [
+                628.6,
+                223.5
+              ],
+              [
+                613.0,
+                216.3
+              ],
+              [
+                603.3,
+                208.3
+              ],
+              [
+                600.0,
+                200.0
+              ],
+              [
+                603.3,
+                191.7
+              ],
+              [
+                613.0,
+                183.7
+              ],
+              [
+                628.6,
+                176.5
+              ],
+              [
+                649.6,
+                170.3
+              ],
+              [
+                675.0,
+                165.4
+              ],
+              [
+                703.6,
+                162.0
+              ],
+              [
+                734.3,
+                160.2
+              ],
+              [
+                765.7,
+                160.2
+              ],
+              [
+                796.4,
+                162.0
+              ],
+              [
+                825.0,
+                165.4
+              ],
+              [
+                850.4,
+                170.3
+              ],
+              [
+                871.4,
+                176.5
+              ],
+              [
+                887.0,
+                183.7
+              ],
+              [
+                896.7,
+                191.7
+              ]
+            ],
+            "stroke": "#ff6b6b",
+            "fill": "#ff6b6b33",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 690,
+            "y": 150,
+            "r": 8,
+            "color": "#e8ecff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 810,
+            "y": 150,
+            "r": 8,
+            "color": "#e8ecff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                570,
+                150
+              ],
+              [
+                930,
+                150
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 106,
+            "t": "+",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 212,
+            "t": "−",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 290,
+            "t": "π: above and below the axis",
+            "size": 24,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 370,
+            "t": "σ2s  σ∗2s  σ2pz  σ∗2pz   π2px  π2py  π∗2px  π∗2py",
+            "size": 26,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ],
+        "tags": [
+          {
+            "t": "σ1s, σ∗1s, σ2pz, σ∗2pz",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "π2px, π2py and their π∗",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Eight MOs from 2s and 2p",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Molecular orbitals के types होते हैं। Sigma orbitals bond axis के चारों ओर symmetrical होते हैं: दो one s orbitals से sigma one s और sigma star one s बनते हैं, और दो two p z orbitals से sigma two p z और sigma star two p z।",
+          "show": "σ: *symmetric* around the axis"
+        },
+        {
+          "say": "Two p x और two p y orbitals से pi orbitals बनते हैं, जो axis के चारों ओर symmetrical नहीं होते: bonding pi orbital की density axis के ऊपर और नीचे होती है, और pi star orbital में nuclei के बीच एक node होता है।",
+          "show": "π: density *above and below*"
+        },
+        {
+          "say": "तो दो atoms के two s और two p orbitals से आठ molecular orbitals बनते हैं: चार bonding और चार antibonding।",
+          "show": "2s and 2p → *eight* MOs"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The energy ladder",
+      "data": {
+        "view": [
+          1000,
+          450
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 250,
+            "y": 30,
+            "t": "O₂ and F₂",
+            "size": 26,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                190.0,
+                420
+              ],
+              [
+                310.0,
+                420
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 325,
+            "y": 428,
+            "t": "σ2s",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                190.0,
+                358
+              ],
+              [
+                310.0,
+                358
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 325,
+            "y": 366,
+            "t": "σ∗2s",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                190.0,
+                296
+              ],
+              [
+                310.0,
+                296
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 325,
+            "y": 304,
+            "t": "σ2pz",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                130.0,
+                234
+              ],
+              [
+                230.0,
+                234
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                270.0,
+                234
+              ],
+              [
+                370.0,
+                234
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 242,
+            "t": "π2p",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                130.0,
+                172
+              ],
+              [
+                230.0,
+                172
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                270.0,
+                172
+              ],
+              [
+                370.0,
+                172
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 180,
+            "t": "π∗2p",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                190.0,
+                110
+              ],
+              [
+                310.0,
+                110
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 325,
+            "y": 118,
+            "t": "σ∗2pz",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 730,
+            "y": 30,
+            "t": "Li₂ to N₂",
+            "size": 26,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#b48cff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670.0,
+                420
+              ],
+              [
+                790.0,
+                420
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 805,
+            "y": 428,
+            "t": "σ2s",
+            "size": 22,
+            "anchor": "start",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670.0,
+                358
+              ],
+              [
+                790.0,
+                358
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 805,
+            "y": 366,
+            "t": "σ∗2s",
+            "size": 22,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                610.0,
+                296
+              ],
+              [
+                710.0,
+                296
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                750.0,
+                296
+              ],
+              [
+                850.0,
+                296
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 860,
+            "y": 304,
+            "t": "π2p",
+            "size": 22,
+            "anchor": "start",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670.0,
+                234
+              ],
+              [
+                790.0,
+                234
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 805,
+            "y": 242,
+            "t": "σ2pz",
+            "size": 22,
+            "anchor": "start",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                610.0,
+                172
+              ],
+              [
+                710.0,
+                172
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                750.0,
+                172
+              ],
+              [
+                850.0,
+                172
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 860,
+            "y": 180,
+            "t": "π∗2p",
+            "size": 22,
+            "anchor": "start",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670.0,
+                110
+              ],
+              [
+                790.0,
+                110
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 805,
+            "y": 118,
+            "t": "σ∗2pz",
+            "size": 22,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Order for O₂ and F₂",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Order for B₂, C₂, N₂ (and Li₂, Be₂)",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Spectroscopic data इन energy levels का क्रम बताता है। Oxygen और fluorine के लिए sigma two p z, दो बराबर pi two p orbitals से नीचे है; उनके ऊपर दो pi star orbitals आते हैं, और आख़िर में sigma star two p z।",
+          "show": "O₂, F₂: σ2pz *below* π2p"
+        },
+        {
+          "say": "लेकिन हल्के molecules में, lithium से nitrogen तक, क्रम बदल जाता है: pi two p orbitals, sigma two p z से नीचे आ जाते हैं। यही ख़ास फ़र्क याद रखना है।",
+          "show": "Li₂ to N₂: π2p *below* σ2pz",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Bond order and magnetism",
+      "data": {
+        "formula": "Bond order = ½ (Nb − Na)",
+        "size": 96,
+        "terms": [
+          [
+            "Positive",
+            "stable;  zero or negative: unstable"
+          ],
+          [
+            "All paired",
+            "diamagnetic"
+          ],
+          [
+            "Any unpaired",
+            "paramagnetic"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो N b, bonding orbitals में electrons की संख्या है, और N a, antibonding orbitals में। Bond order है N b minus N a का आधा।",
+          "show": "b.o. = ½ (Nb − Na)",
+          "tone": "key"
+        },
+        {
+          "say": "Positive bond order मतलब stable molecule; zero या negative मतलब unstable। Bond order एक, दो और तीन मतलब single, double और triple bonds, और bond order बढ़ने पर bond छोटा होता है।",
+          "show": "Positive = *stable*"
+        },
+        {
+          "say": "Magnetism मुफ़्त में मिल जाता है: अगर हर molecular orbital में दो electrons हैं, तो substance diamagnetic है, magnetic field से दूर धकेला जाता है। अगर किसी orbital में अकेला electron है, तो वो paramagnetic है, field की तरफ़ खिंचता है।",
+          "show": "Unpaired electron → *paramagnetic*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Testing the theory",
+      "data": {
+        "headers": [
+          "Molecule",
+          "Bond order",
+          "Magnetism",
+          "Exists?"
+        ],
+        "rows": [
+          [
+            "H₂",
+            "1",
+            "diamagnetic",
+            "yes"
+          ],
+          [
+            "He₂",
+            "0",
+            "—",
+            "*no*"
+          ],
+          [
+            "Be₂",
+            "0",
+            "—",
+            "*no*"
+          ],
+          [
+            "Li₂",
+            "1",
+            "diamagnetic",
+            "in vapour"
+          ],
+          [
+            "C₂",
+            "2",
+            "diamagnetic",
+            "in vapour"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Hydrogen में दो electrons हैं, दोनों sigma one s में: bond order एक, single bond, चौहत्तर picometres लंबा, और diamagnetic।",
+          "show": "H₂: bond order *1*"
+        },
+        {
+          "say": "Helium में दो electrons sigma one s में और दो sigma star one s में जाएँगे: bond order zero, इसलिए helium molecule exist नहीं करता। यही तर्क beryllium को भी बाहर कर देता है।",
+          "show": "He₂: bond order *0*: doesn't exist",
+          "tone": "emph"
+        },
+        {
+          "say": "Lithium का bond order एक है, और vapour में diamagnetic lithium molecules मिलते हैं। Carbon में बारह electrons हैं, bond order दो, diamagnetic: और इसका double bond दो pi bonds से बना है, एक sigma और एक pi से नहीं।",
+          "show": "C₂: double bond of *two π*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Why oxygen is paramagnetic",
+      "data": {
+        "view": [
+          1000,
+          450
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 500,
+            "y": 28,
+            "t": "O₂: 16 electrons",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                440.0,
+                420
+              ],
+              [
+                560.0,
+                420
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 412,
+            "t": "↑↓",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 575,
+            "y": 428,
+            "t": "σ2s",
+            "size": 24,
+            "anchor": "start",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                440.0,
+                358
+              ],
+              [
+                560.0,
+                358
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 350,
+            "t": "↑↓",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 575,
+            "y": 366,
+            "t": "σ∗2s",
+            "size": 24,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                440.0,
+                296
+              ],
+              [
+                560.0,
+                296
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 288,
+            "t": "↑↓",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 575,
+            "y": 304,
+            "t": "σ2pz",
+            "size": 24,
+            "anchor": "start",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380.0,
+                234
+              ],
+              [
+                480.0,
+                234
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 226,
+            "t": "↑↓",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520.0,
+                234
+              ],
+              [
+                620.0,
+                234
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 570,
+            "y": 226,
+            "t": "↑↓",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 242,
+            "t": "π2p",
+            "size": 24,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380.0,
+                172
+              ],
+              [
+                480.0,
+                172
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 164,
+            "t": "↑",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520.0,
+                172
+              ],
+              [
+                620.0,
+                172
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 570,
+            "y": 164,
+            "t": "↑",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 180,
+            "t": "π∗2p",
+            "size": 24,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                440.0,
+                110
+              ],
+              [
+                560.0,
+                110
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 575,
+            "y": 118,
+            "t": "σ∗2pz",
+            "size": 24,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 160,
+            "y": 120,
+            "t": "two unpaired",
+            "size": 28,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 160,
+            "y": 160,
+            "t": "electrons",
+            "size": 28,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 160,
+            "y": 330,
+            "t": "(10 − 6) / 2",
+            "size": 28,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 160,
+            "y": 370,
+            "t": "= 2",
+            "size": 32,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 130,
+            "t": "KK = σ1s², σ∗1s²",
+            "size": 22,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "O₂ energy order: σ2pz below π2p",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "π∗2px¹ π∗2py¹: paramagnetic",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Nb = 10, Na = 6",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब oxygen। हर atom में आठ electrons हैं, तो molecule में सोलह। अंदर की shells के बाद ये sigma two s, sigma star two s, sigma two p z और दोनों pi two p orbitals भरते हैं, हर एक में एक pair।",
+          "show": "Fill the ladder: *16* electrons"
+        },
+        {
+          "say": "बचे दो electrons दो बराबर pi star orbitals के लिए। Hund's rule के हिसाब से ये एक-एक करके, parallel spins के साथ जाते हैं। तो oxygen में दो unpaired electrons हैं: ये paramagnetic है, जैसा experiments दिखाते हैं!",
+          "show": "Two unpaired in *π∗*",
+          "tone": "key"
+        },
+        {
+          "say": "गिनो: दस electrons bonding orbitals में और छह antibonding में। Bond order है दस minus छह, भाग दो: दो। एक double bond, और magnet को पसंद करने वाला molecule।",
+          "show": "Bond order = *2*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "σ = ψA + ψB (bonding),  σ∗ = ψA − ψB",
+          "Order: π2p vs σ2pz depends on the molecule",
+          "Bond order = ½ (Nb − Na)",
+          "He₂: 0, doesn't exist",
+          "O₂: two unpaired e⁻ → paramagnetic"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Molecular orbitals पूरे molecule पर फैले होते हैं। Atomic orbitals को जोड़ने से नीचे वाला bonding orbital, घटाने से ऊपर वाला antibonding orbital बनता है। इन्हें aufbau, Pauli और Hund से भरो। Bond order है bonding minus antibonding electrons का आधा: zero मतलब कोई molecule नहीं, जैसे helium। और oxygen, अपने pi star orbitals में दो unpaired electrons के साथ, paramagnetic है।",
+          "show": "MO theory in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: hydrogen bonding, molecules के बीच का ख़ास पुल।",
+          "show": "Next: *hydrogen bonding*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-04-07-EN"
+}

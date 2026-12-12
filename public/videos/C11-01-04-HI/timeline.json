@@ -1,0 +1,799 @@
+{
+  "id": "C11-01-04-HI",
+  "format": "long",
+  "title": "जिसे तराज़ू न तौल सके, उसे कैसे गिनें? Atomic Mass और Mole",
+  "sources": [
+    "NCERT Chemistry Part I, Some Basic Concepts of Chemistry (kech101, Reprint 2026-27): atomic mass: atoms extremely small; mass spectrometry today; 19th century: relative masses, hydrogen (lightest) arbitrarily 1; since 1961 carbon-12 standard, assigned exactly 12 amu; 1 amu = one-twelfth of the mass of one carbon-12 atom = 1.66056e-24 g; hydrogen atom 1.6736e-24 g = 1.0080 amu; oxygen-16 15.995 amu; amu now replaced by u (unified mass). Average atomic mass: isotopes and relative abundance; carbon-12 98.892 % (12 u), carbon-13 1.108 % (13.00335 u), carbon-14 2e-10 % (14.00317 u); average 12.011 u; periodic table values are average atomic masses. Molecular mass = sum of atomic masses: methane 12.011 + 4(1.008) = 16.043 u; water 2(1.008) + 16.00 = 18.02 u; glucose 6(12.011) + 12(1.008) + 6(16.00) = 180.162 u. Formula mass: sodium chloride has no discrete molecules; Na+ and Cl- ions in a three-dimensional structure, each Na+ surrounded by six Cl- and vice versa; formula mass 23.0 + 35.5 = 58.5 u. Mole: like dozen (12), score (20), gross (144); seventh SI base quantity; one mole contains exactly 6.02214076e23 elementary entities (Avogadro constant N_A, Avogadro number); entity = atom, molecule, ion, electron, etc.; mass of a carbon-12 atom by mass spectrometer 1.992648e-23 g; 12 g / 1.992648e-23 g = 6.0221367e23 atoms/mol; written out 602213670000000000000000; 1 mol hydrogen atoms = 6.022e23 atoms; 1 mol water = 6.022e23 molecules; 1 mol sodium chloride = 6.022e23 formula units; molar mass = mass of one mole in grams, numerically equal to atomic/molecular/formula mass in u; water 18.02 g/mol, sodium chloride 58.5 g/mol"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Weighing an atom",
+      "data": {
+        "emoji": "⚛️"
+      },
+      "lines": [
+        {
+          "say": "एक hydrogen atom का mass लगभग एक दशमलव छह सात गुणा दस की power माइनस चौबीस gram होता है। कोई तराज़ू इसे नहीं तौल सकता। तो chemists atomic masses के साथ काम कैसे करते हैं, और atoms को गिनते कैसे हैं?",
+          "show": "How do you weigh an *atom*?",
+          "tone": "question",
+          "audio": "videos/C11-01-04-HI/audio/s00_l00.mp3",
+          "seconds": 18.384
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: atomic mass, molecular mass, और mole।",
+          "show": "Atomic mass and *the mole*",
+          "audio": "videos/C11-01-04-HI/audio/s00_l01.mp3",
+          "seconds": 8.928
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The atomic mass unit",
+      "data": {
+        "formula": "1 u = 1/12 × mass of ¹²C",
+        "size": 96,
+        "terms": [
+          [
+            "1 u",
+            "1.66056 × 10⁻²⁴ g"
+          ],
+          [
+            "Hydrogen atom",
+            "1.0080 u"
+          ],
+          [
+            "Oxygen-16 atom",
+            "15.995 u"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "उन्नीसवीं सदी में scientists सिर्फ़ एक atom के mass की दूसरे से तुलना कर पाते थे। सबसे हल्के atom, hydrogen, को बस एक mass दे दिया गया, और बाकी elements उसी के relative मापे गए।",
+          "show": "Relative masses: H = *1*",
+          "audio": "videos/C11-01-04-HI/audio/s01_l00.mp3",
+          "seconds": 14.688
+        },
+        {
+          "say": "उन्नीस सौ इकसठ से standard है carbon-12। एक carbon-12 atom को ठीक बारह atomic mass units का mass दिया गया है। तो एक atomic mass unit, carbon-12 atom के mass का बारहवाँ हिस्सा है: लगभग एक दशमलव छह छह गुणा दस की power माइनस चौबीस gram।",
+          "show": "1 amu = *1/12* of a carbon-12 atom",
+          "tone": "key",
+          "audio": "videos/C11-01-04-HI/audio/s01_l01.mp3",
+          "seconds": 23.52
+        },
+        {
+          "say": "इस scale पर hydrogen atom लगभग एक दशमलव शून्य शून्य आठ है, और oxygen-16 atom पंद्रह दशमलव नौ नौ पाँच। आजकल amu को सीधे u लिखते हैं, यानी unified mass।",
+          "show": "amu is now written *u*",
+          "audio": "videos/C11-01-04-HI/audio/s01_l02.mp3",
+          "seconds": 14.208
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Carbon's isotopes: how common?",
+      "data": {
+        "bars": [
+          {
+            "label": "Carbon-12",
+            "value": 98.892,
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "Carbon-13",
+            "value": 1.108,
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "label": "Carbon-14",
+            "value": 0,
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ],
+        "max": 130,
+        "unit": " %",
+        "decimals": 3
+      },
+      "lines": [
+        {
+          "say": "ज़्यादातर elements isotopes के mix के रूप में मिलते हैं। Carbon के तीन हैं। Carbon-12 है अट्ठानवे दशमलव आठ नौ दो percent, और उसका mass ठीक बारह u।",
+          "show": "Carbon-12: *98.892 %*",
+          "audio": "videos/C11-01-04-HI/audio/s02_l00.mp3",
+          "seconds": 14.52
+        },
+        {
+          "say": "Carbon-13 है एक दशमलव एक शून्य आठ percent, तेरह दशमलव शून्य शून्य तीन तीन पाँच u पर। और carbon-14 बस एक छोटा सा trace है: दो गुणा दस की power माइनस दस percent।",
+          "show": "Carbon-13: 1.108 %;  carbon-14: *trace*",
+          "audio": "videos/C11-01-04-HI/audio/s02_l01.mp3",
+          "seconds": 14.784
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Average atomic mass",
+      "data": {
+        "formula": "0.98892 × 12 + 0.01108 × 13.00335 + … = 12.011 u",
+        "size": 58,
+        "terms": [
+          [
+            "¹²C",
+            "98.892 %, 12 u"
+          ],
+          [
+            "¹³C",
+            "1.108 %, 13.00335 u"
+          ],
+          [
+            "¹⁴C",
+            "2 × 10⁻¹⁰ %, 14.00317 u"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Carbon का atomic mass निकालने के लिए हम weighted average लेते हैं: हर isotope का mass गुणा उसका fraction, और सब जोड़ दो।",
+          "show": "Weighted *average*",
+          "tone": "key",
+          "audio": "videos/C11-01-04-HI/audio/s03_l00.mp3",
+          "seconds": 10.584
+        },
+        {
+          "say": "शून्य दशमलव नौ आठ आठ नौ दो गुणा बारह, plus शून्य दशमलव शून्य एक एक शून्य आठ गुणा तेरह दशमलव शून्य शून्य तीन तीन पाँच, plus carbon-14 का ज़रा सा हिस्सा, देता है बारह दशमलव शून्य एक एक u।",
+          "show": "Carbon: *12.011 u*",
+          "audio": "videos/C11-01-04-HI/audio/s03_l01.mp3",
+          "seconds": 15.984
+        },
+        {
+          "say": "इसीलिए periodic table में atomic masses whole numbers नहीं होते: वो average atomic masses हैं।",
+          "show": "Periodic table: *average* masses",
+          "tone": "emph",
+          "audio": "videos/C11-01-04-HI/audio/s03_l02.mp3",
+          "seconds": 8.448
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Molecular mass",
+      "data": {
+        "headers": [
+          "Molecule",
+          "Atoms",
+          "Molecular mass"
+        ],
+        "rows": [
+          [
+            "Methane CH₄",
+            "12.011 + 4 × 1.008",
+            "16.043 u"
+          ],
+          [
+            "Water H₂O",
+            "2 × 1.008 + 16.00",
+            "18.02 u"
+          ],
+          [
+            "Glucose C₆H₁₂O₆",
+            "6 × 12.011 + 12 × 1.008 + 6 × 16.00",
+            "180.162 u"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Molecular mass मतलब molecule में atomic masses का जोड़: हर element का atomic mass उसके atoms की संख्या से गुणा करो, और जोड़ दो। Methane में एक carbon और चार hydrogen हैं: बारह दशमलव शून्य एक एक plus चार गुणा एक दशमलव शून्य शून्य आठ, यानी सोलह दशमलव शून्य चार तीन u।",
+          "show": "Add up the *atomic masses*",
+          "tone": "key",
+          "audio": "videos/C11-01-04-HI/audio/s04_l00.mp3",
+          "seconds": 24.216
+        },
+        {
+          "say": "पानी में दो hydrogen और एक oxygen हैं: अठारह दशमलव शून्य दो u।",
+          "show": "Water: *18.02 u*",
+          "audio": "videos/C11-01-04-HI/audio/s04_l01.mp3",
+          "seconds": 6.264
+        },
+        {
+          "say": "और glucose: छह carbon, बारह hydrogen और छह oxygen से मिलता है एक सौ अस्सी दशमलव एक छह दो u।",
+          "show": "Glucose: *180.162 u*",
+          "audio": "videos/C11-01-04-HI/audio/s04_l02.mp3",
+          "seconds": 8.784
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Formula mass",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 70,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 320,
+            "y": 70,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 70,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 70,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 70,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 680,
+            "y": 70,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 70,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 155,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 320,
+            "y": 155,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 155,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 155,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 155,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 680,
+            "y": 155,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 155,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 240,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 320,
+            "y": 240,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 240,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 240,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 240,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 680,
+            "y": 240,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 240,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 325,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 320,
+            "y": 325,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 325,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 325,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 325,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 680,
+            "y": 325,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 325,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 410,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 320,
+            "y": 410,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 410,
+            "y": 410,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 410,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 410,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 680,
+            "y": 410,
+            "r": 24,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 770,
+            "y": 410,
+            "r": 15,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 240,
+            "r": 120,
+            "color": "#ffcc33",
+            "w": 3,
+            "dash": true,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 90,
+            "y": 120,
+            "t": "Na⁺",
+            "size": 34,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b48cff"
+          },
+          {
+            "k": "text",
+            "x": 90,
+            "y": 200,
+            "t": "small",
+            "size": 22,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 910,
+            "y": 120,
+            "t": "Cl⁻",
+            "size": 34,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 910,
+            "y": 200,
+            "t": "large",
+            "size": 22,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 490,
+            "t": "no separate molecules: a 3D network of ions",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Na⁺ and Cl⁻ ions in a 3D structure",
+            "line": 0,
+            "color": "#b48cff"
+          },
+          {
+            "t": "Each Na⁺ has six Cl⁻ neighbours (and vice versa)",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "NaCl: 23.0 + 35.5 = 58.5 u",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "कुछ पदार्थों में, जैसे sodium chloride, अलग-अलग molecules होते ही नहीं। Positive sodium ions और negative chloride ions एक three-dimensional structure में packed रहते हैं।",
+          "show": "No separate *molecules*",
+          "audio": "videos/C11-01-04-HI/audio/s05_l00.mp3",
+          "seconds": 13.632
+        },
+        {
+          "say": "हर sodium ion के चारों ओर छह chloride ions होते हैं, और हर chloride ion के चारों ओर छह sodium ions।",
+          "show": "Each ion: *six* neighbours",
+          "audio": "videos/C11-01-04-HI/audio/s05_l01.mp3",
+          "seconds": 8.904
+        },
+        {
+          "say": "इसलिए molecular mass की जगह हम formula mass लेते हैं, sodium chloride formula से: तेईस दशमलव शून्य plus पैंतीस दशमलव पाँच, यानी अट्ठावन दशमलव पाँच u।",
+          "show": "Formula mass: *58.5 u*",
+          "tone": "key",
+          "audio": "videos/C11-01-04-HI/audio/s05_l02.mp3",
+          "seconds": 13.632
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The mole: a chemist's dozen",
+      "data": {
+        "headers": [
+          "Unit",
+          "How many"
+        ],
+        "rows": [
+          [
+            "Dozen",
+            "12"
+          ],
+          [
+            "Score",
+            "20"
+          ],
+          [
+            "Gross",
+            "144"
+          ],
+          [
+            "Mole",
+            "6.02214076 × 10²³"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "footer": "Atoms, molecules, ions or electrons",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "छोटे से sample में भी atoms की संख्या बहुत बड़ी होती है। अंडे हम dozen में गिनते हैं: बारह। एक score बीस होता है, और एक gross एक सौ चवालीस।",
+          "show": "Counting in *groups*",
+          "audio": "videos/C11-01-04-HI/audio/s06_l00.mp3",
+          "seconds": 13.32
+        },
+        {
+          "say": "Chemists particles को moles में गिनते हैं। Mole, amount of substance की SI unit है, और एक mole में ठीक छह दशमलव शून्य दो दो एक चार शून्य सात छह गुणा दस की power तेईस particles होते हैं।",
+          "show": "1 mol = *6.022 × 10²³*",
+          "tone": "key",
+          "audio": "videos/C11-01-04-HI/audio/s06_l01.mp3",
+          "seconds": 17.328
+        },
+        {
+          "say": "इस number को Avogadro constant, या Avogadro number कहते हैं। और particles कुछ भी हो सकते हैं: atoms, molecules, ions, या electrons।",
+          "show": "The *Avogadro* constant",
+          "audio": "videos/C11-01-04-HI/audio/s06_l02.mp3",
+          "seconds": 12.096
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Where the number comes from",
+      "data": {
+        "formula": "N = 12 g ÷ 1.992648 × 10⁻²³ g",
+        "size": 72,
+        "terms": [
+          [
+            "N",
+            "6.0221367 × 10²³ per mol"
+          ],
+          [
+            "1 mol water",
+            "6.022 × 10²³ molecules"
+          ],
+          [
+            "1 mol NaCl",
+            "6.022 × 10²³ formula units"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये number आता कहाँ से है? Mass spectrometer एक carbon-12 atom का mass देता है: एक दशमलव नौ नौ दो छह चार आठ गुणा दस की power माइनस तेईस gram।",
+          "show": "One ¹²C atom: *1.992648 × 10⁻²³ g*",
+          "audio": "videos/C11-01-04-HI/audio/s07_l00.mp3",
+          "seconds": 13.392
+        },
+        {
+          "say": "एक mole carbon-12 का वज़न बारह gram है। बारह gram को एक atom के mass से भाग दो, और मिलते हैं लगभग छह दशमलव शून्य दो दो गुणा दस की power तेईस atoms प्रति mole।",
+          "show": "12 g ÷ one atom = *N*",
+          "tone": "key",
+          "audio": "videos/C11-01-04-HI/audio/s07_l01.mp3",
+          "seconds": 15.96
+        },
+        {
+          "say": "पूरा लिखें तो: छह, शून्य, दो, दो, एक, तीन, छह, सात, और उसके बाद सोलह शून्य और! एक mole पानी में इतने ही water molecules होते हैं, और एक mole sodium chloride में इतनी ही formula units।",
+          "show": "602213670000000000000000",
+          "tone": "emph",
+          "audio": "videos/C11-01-04-HI/audio/s07_l02.mp3",
+          "seconds": 16.272
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Molar mass",
+      "data": {
+        "headers": [
+          "Substance",
+          "Mass of one particle",
+          "Molar mass"
+        ],
+        "rows": [
+          [
+            "Water",
+            "18.02 u",
+            "18.02 g mol⁻¹"
+          ],
+          [
+            "Sodium chloride",
+            "58.5 u",
+            "58.5 g mol⁻¹"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1
+        ],
+        "footer": "*1 mol* = 6.022 × 10²³ particles",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "किसी पदार्थ के एक mole का gram में mass, उसका molar mass कहलाता है। और ख़ूबसूरत बात ये है: ये numerically atomic, molecular या formula mass के बराबर होता है, जो u में है।",
+          "show": "Molar mass = mass of *1 mol*",
+          "tone": "key",
+          "audio": "videos/C11-01-04-HI/audio/s08_l00.mp3",
+          "seconds": 16.296
+        },
+        {
+          "say": "पानी का molecular mass अठारह दशमलव शून्य दो u है, तो उसका molar mass अठारह दशमलव शून्य दो gram per mole। Sodium chloride: अट्ठावन दशमलव पाँच gram per mole।",
+          "show": "Same number, now in *g/mol*",
+          "audio": "videos/C11-01-04-HI/audio/s08_l01.mp3",
+          "seconds": 13.128
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "1 u = 1/12 of a ¹²C atom",
+          "Atomic mass = isotope average",
+          "Molecular / formula mass: add atomic masses",
+          "1 mol = 6.022 × 10²³ particles",
+          "Molar mass (g/mol) = mass in u"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. एक u, carbon-12 atom का बारहवाँ हिस्सा है। Atomic masses isotopes का average होते हैं। Atomic masses जोड़कर molecular या formula mass मिलता है। एक mole में छह दशमलव शून्य दो दो गुणा दस की power तेईस particles होते हैं, और gram में उसका mass ही molar mass है।",
+          "show": "The mole in *one minute*",
+          "tone": "quick",
+          "audio": "videos/C11-01-04-HI/audio/s09_l00.mp3",
+          "seconds": 23.808
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगले video में: percentage composition, और उससे compound का formula निकालना।",
+          "show": "Next: *empirical formula*",
+          "audio": "videos/C11-01-04-HI/audio/s10_l00.mp3",
+          "seconds": 6.216
+        },
+        {
+          "say": "Comments में बताइए: अगला topic आप कौन सा चाहते हैं? CollegeLancer dot com पर ज़रूर जाइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/C11-01-04-HI/audio/s10_l01.mp3",
+          "seconds": 10.32
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-01-04-EN"
+}

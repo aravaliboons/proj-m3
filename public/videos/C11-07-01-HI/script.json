@@ -1,0 +1,1314 @@
+{
+  "id": "C11-07-01-HI",
+  "format": "long",
+  "title": "Oxygen ही नहीं, फिर भी Oxidation? Redox की असली कहानी",
+  "sources": [
+    "NCERT Chemistry Part II, Redox Reactions (kech201, Reprint 2026-27), introduction: redox reactions in burning of fuels, electrochemical extraction of reactive metals and non-metals, manufacture of caustic soda, dry and wet batteries, corrosion of metals.",
+    "Classical idea: oxidation originally = addition of oxygen (dioxygen ~20% of air, elements occur as oxides): 2Mg + O2 -> 2MgO, S + O2 -> SO2; CH4 + 2O2 -> CO2 + 2H2O (hydrogen replaced by oxygen) led to oxidation = removal of hydrogen; 2H2S + O2 -> 2S + 2H2O; extended to other electronegative elements: Mg + F2 -> MgF2, Mg + Cl2 -> MgCl2, Mg + S -> MgS; removal of electropositive element: 2K4[Fe(CN)6] + H2O2 -> 2K3[Fe(CN)6] + 2KOH (potassium removed, ferrocyanide -> ferricyanide). Reduction: removal of oxygen / electronegative element or addition of hydrogen / electropositive element: 2HgO -> 2Hg + O2; 2FeCl3 + H2 -> 2FeCl2 + 2HCl; CH2=CH2 + H2 -> H3C-CH3; 2HgCl2 + SnCl2 -> Hg2Cl2 + SnCl4 (mercury added to mercuric chloride, stannous chloride oxidised to stannic chloride by addition of chlorine). Oxidation and reduction always occur simultaneously, hence 'redox'. Problem: 2Na + H2 -> 2NaH: only via electronegativity can we infer sodium is oxidised and hydrogen reduced; prompts another definition.",
+    "Electron transfer: 2Na + Cl2 -> 2NaCl, 4Na + O2 -> 2Na2O, 2Na + S -> Na2S; products ionic (Na+Cl-, (Na+)2O2-, (Na+)2S2-); half reactions 2Na -> 2Na+ + 2e-, Cl2 + 2e- -> 2Cl-; sum gives the overall reaction; loss of electrons = oxidation, gain = reduction; sodium oxidised, acts as reducing agent (donates electrons); chlorine, oxygen, sulphur reduced, act as oxidising agents (accept electrons). Oxidising agent: acceptor of electrons; reducing agent: donor of electrons. 2Na + H2 -> 2NaH: Na+H-, H2 + 2e- -> 2H-.",
+    "Competitive electron transfer: zinc strip in aqueous copper nitrate for about one hour: strip coated with reddish metallic copper, blue colour of the solution disappears; Zn + Cu2+ -> Zn2+ + Cu; zinc loses electrons (oxidised), copper ion gains them (reduced). Copper strip in zinc sulphate: no visible reaction, Cu2+ not detected even by the very sensitive H2S test (black CuS); equilibrium greatly favours products. Copper in silver nitrate: solution turns blue (Cu2+), Ag+ reduced to Ag, products greatly favoured. Cobalt in nickel sulphate: both Ni2+ and Co2+ present at moderate concentrations, neither side greatly favoured. Zinc releases electrons to copper and copper to silver: electron releasing tendency Zn > Cu > Ag; metal activity series / electrochemical series; competition for electrons used to design galvanic cells in which chemical reactions are the source of electrical energy."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Burning without oxygen?",
+      "data": {
+        "emoji": "🔥"
+      },
+      "lines": [
+        {
+          "say": "Magnesium oxygen में जलता है। पर वो chlorine से भी react करता है, और sulphur से भी, जहाँ oxygen है ही नहीं। तो chemists इन सबको oxidation क्यों कहते हैं?",
+          "show": "No oxygen, still *oxidation*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज देखेंगे oxidation और reduction का idea कैसे बढ़ा, oxygen जोड़ने से लेकर electrons के आने-जाने तक।",
+          "show": "From *oxygen* to *electrons*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Oxidation: four old meanings",
+      "data": {
+        "headers": [
+          "Oxidation means",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Adding *oxygen*",
+            "2Mg + O₂ → 2MgO;  S + O₂ → SO₂"
+          ],
+          [
+            "Removing *hydrogen*",
+            "2H₂S + O₂ → 2S + 2H₂O"
+          ],
+          [
+            "Adding an *electronegative* element",
+            "Mg + Cl₂ → MgCl₂;  Mg + S → MgS"
+          ],
+          [
+            "Removing an *electropositive* element",
+            "K₄[Fe(CN)₆] → K₃[Fe(CN)₆]"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "हवा में लगभग बीस percent oxygen है, इसलिए बहुत से elements oxides बन जाते हैं। इसीलिए पहले oxidation का मतलब बस एक था: oxygen जोड़ना, जैसे magnesium या sulphur का जलना।",
+          "show": "Add *oxygen*"
+        },
+        {
+          "say": "फिर chemists ने methane का जलना देखा। उसकी hydrogen की जगह oxygen आ जाती है, तो hydrogen हटाने को भी oxidation कहा गया। Hydrogen sulphide का hydrogen खोकर sulphur बनना भी ऐसा ही case है।",
+          "show": "Remove *hydrogen*"
+        },
+        {
+          "say": "बाद में दूसरे electronegative elements भी list में जुड़ गए। Magnesium का fluorine, chlorine या sulphur से जुड़ना भी oxidation है।",
+          "show": "Add an *electronegative* element"
+        },
+        {
+          "say": "और electropositive element हटाना भी गिना जाता है। जब potassium ferrocyanide, potassium खोकर potassium ferricyanide बनता है, तो वो oxidise होता है।",
+          "show": "Remove an *electropositive* element",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Reduction: the mirror image",
+      "data": {
+        "headers": [
+          "Reduction means",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Removing *oxygen*",
+            "2HgO → 2Hg + O₂"
+          ],
+          [
+            "Removing an *electronegative* element",
+            "2FeCl₃ + H₂ → 2FeCl₂ + 2HCl"
+          ],
+          [
+            "Adding *hydrogen*",
+            "CH₂=CH₂ + H₂ → CH₃–CH₃"
+          ],
+          [
+            "Adding an *electropositive* element",
+            "2HgCl₂ + SnCl₂ → Hg₂Cl₂ + SnCl₄"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Reduction की शुरुआत oxygen हटाने से हुई। Mercuric oxide को गरम करो, तो mercury और oxygen मिलते हैं।",
+          "show": "Remove *oxygen*"
+        },
+        {
+          "say": "अब इसका मतलब electronegative element हटाना भी है, जैसे ferric chloride से chlorine निकलना, या hydrogen जोड़ना, जैसे ethene hydrogen लेकर ethane बनती है।",
+          "show": "Remove chlorine, *add hydrogen*"
+        },
+        {
+          "say": "Electropositive element जोड़ना भी reduction है। Mercuric chloride, stannous chloride से react करके mercury पाता है।",
+          "show": "Add an *electropositive* element"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Never one without the other",
+      "data": {
+        "view": [
+          1000,
+          580
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 180,
+            "y": 250,
+            "t": "2HgCl₂",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 250,
+            "t": "+",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 420,
+            "y": 250,
+            "t": "SnCl₂",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 530,
+            "y": 250,
+            "t": "→",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 250,
+            "t": "Hg₂Cl₂",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 745,
+            "y": 250,
+            "t": "+",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 850,
+            "y": 250,
+            "t": "SnCl₄",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "arc",
+            "cx": 410,
+            "cy": 260,
+            "r": 230,
+            "a0": 20,
+            "a1": 160,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410,
+            "y": 420,
+            "t": "mercury added: reduced",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "arc",
+            "cx": 635,
+            "cy": 220,
+            "r": 215,
+            "a0": -160,
+            "a1": -20,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 635,
+            "y": 120,
+            "t": "chlorine added: oxidised",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                490
+              ],
+              [
+                750,
+                490
+              ],
+              [
+                750,
+                560
+              ],
+              [
+                250,
+                560
+              ]
+            ],
+            "stroke": "#ffcc33",
+            "fill": "#ffcc3322",
+            "op": 1,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 537,
+            "t": "red + ox = REDOX",
+            "size": 40,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Mercury added to mercuric chloride",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Chlorine added to stannous chloride",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Reduction and oxidation are simultaneous",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "उस आख़िरी reaction को ध्यान से देखो। Mercuric chloride को mercury मिलता है, तो वो reduce होता है।",
+          "show": "Mercuric chloride: *reduced*"
+        },
+        {
+          "say": "उसी पल stannous chloride, chlorine लेकर stannic chloride बन जाता है। तो वो oxidise होता है।",
+          "show": "Stannous chloride: *oxidised*"
+        },
+        {
+          "say": "अब तक के हर reaction को check करो, एक ही बात दिखेगी: oxidation और reduction हमेशा साथ-साथ होते हैं। इसीलिए ऐसे reactions को redox reactions कहते हैं।",
+          "show": "Always together: *redox*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Follow the electrons",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 150,
+            "y": 150,
+            "r": 34,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 150,
+            "y": 330,
+            "r": 34,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 160,
+            "t": "Na",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 340,
+            "t": "Na",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "dot",
+            "x": 800,
+            "y": 210,
+            "r": 36,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 860,
+            "y": 270,
+            "r": 36,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 250,
+            "t": "Cl₂",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "dot",
+            "x": 400,
+            "y": 170,
+            "r": 12,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 400,
+            "y": 310,
+            "r": 12,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 400,
+            "y": 140,
+            "t": "e⁻",
+            "size": 28,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 400,
+            "y": 360,
+            "t": "e⁻",
+            "size": 28,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                200,
+                160
+              ],
+              [
+                740,
+                220
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                200,
+                320
+              ],
+              [
+                770,
+                290
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 440,
+            "t": "2Na → 2Na⁺ + 2e⁻",
+            "size": 32,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 440,
+            "t": "Cl₂ + 2e⁻ → 2Cl⁻",
+            "size": 32,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Sodium hydride: no oxygen, no chlorine",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Oxidation half reaction",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Reduction half reaction",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Half reactions add up to the overall reaction",
+            "line": 3,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब एक पहेली। Sodium और hydrogen मिलकर sodium hydride बनाते हैं। न oxygen, न chlorine, तो oxidise कौन हुआ? हमें एक बेहतर idea चाहिए।",
+          "show": "Sodium + hydrogen: *who's oxidised?*",
+          "tone": "question"
+        },
+        {
+          "say": "Sodium chloride के बारे में सोचो। ये ionic है: sodium ions और chloride ions। यानी हर sodium atom ने एक electron दे दिया। ये step अकेले लिखा जाए, तो half reaction कहलाता है।",
+          "show": "Sodium *loses* electrons"
+        },
+        {
+          "say": "Chlorine वो electrons लेकर chloride ions बन जाती है। ये दूसरा half reaction है। दोनों halves जोड़ो, तो पूरा reaction मिल जाता है।",
+          "show": "Chlorine *gains* electrons"
+        },
+        {
+          "say": "तो electrons खोना oxidation है, और electrons पाना reduction। Sodium hydride में भी यही होता है: sodium electrons देता है, और hydrogen उन्हें लेकर hydride ions बनती है।",
+          "show": "Lose = *oxidation*, gain = *reduction*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Who does what?",
+      "data": {
+        "headers": [
+          "Term",
+          "In electron language",
+          "With sodium"
+        ],
+        "rows": [
+          [
+            "Oxidation",
+            "loss of electrons",
+            "Na → Na⁺"
+          ],
+          [
+            "Reduction",
+            "gain of electrons",
+            "Cl₂ → 2Cl⁻"
+          ],
+          [
+            "Reducing agent",
+            "*donor* of electrons",
+            "sodium"
+          ],
+          [
+            "Oxidising agent",
+            "*acceptor* of electrons",
+            "chlorine, oxygen, sulphur"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब agents। Sodium electrons देता है और दूसरे element को reduce होने में मदद करता है। तो sodium, जो ख़ुद oxidise होता है, reducing agent है।",
+          "show": "Electron donor = *reducing agent*",
+          "tone": "key"
+        },
+        {
+          "say": "Chlorine, oxygen और sulphur, sodium से electrons लेते हैं। वो reduce होते हैं, और oxidising agents का काम करते हैं। याद रखो: oxidising agent वही है जो ख़ुद reduce होता है!",
+          "show": "Electron acceptor = *oxidising agent*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Zinc in a blue solution",
+      "data": {
+        "view": [
+          1000,
+          550
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                80,
+                150
+              ],
+              [
+                400,
+                150
+              ],
+              [
+                400,
+                400
+              ],
+              [
+                80,
+                400
+              ]
+            ],
+            "stroke": "#2f6fd677",
+            "fill": "#2f6fd677",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                90
+              ],
+              [
+                80,
+                400
+              ],
+              [
+                400,
+                400
+              ],
+              [
+                400,
+                90
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                223.0,
+                50
+              ],
+              [
+                257.0,
+                50
+              ],
+              [
+                257.0,
+                380
+              ],
+              [
+                223.0,
+                380
+              ]
+            ],
+            "stroke": "#aeb7c4",
+            "fill": "#aeb7c4",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 40,
+            "t": "zinc strip",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#aeb7c4"
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 450,
+            "t": "copper nitrate: blue",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                430,
+                240
+              ],
+              [
+                560,
+                240
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 495,
+            "y": 210,
+            "t": "~1 hour",
+            "size": 26,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                150
+              ],
+              [
+                920,
+                150
+              ],
+              [
+                920,
+                400
+              ],
+              [
+                600,
+                400
+              ]
+            ],
+            "stroke": "#cfd8e822",
+            "fill": "#cfd8e822",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                600,
+                90
+              ],
+              [
+                600,
+                400
+              ],
+              [
+                920,
+                400
+              ],
+              [
+                920,
+                90
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                743.0,
+                50
+              ],
+              [
+                777.0,
+                50
+              ],
+              [
+                777.0,
+                380
+              ],
+              [
+                743.0,
+                380
+              ]
+            ],
+            "stroke": "#aeb7c4",
+            "fill": "#aeb7c4",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 738.0,
+            "y": 176.4,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 782.0,
+            "y": 176.4,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 738.0,
+            "y": 199.2,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 782.0,
+            "y": 199.2,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 738.0,
+            "y": 221.9,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 782.0,
+            "y": 221.9,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 738.0,
+            "y": 244.7,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 782.0,
+            "y": 244.7,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 738.0,
+            "y": 267.5,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 782.0,
+            "y": 267.5,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 738.0,
+            "y": 290.3,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 782.0,
+            "y": 290.3,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 738.0,
+            "y": 313.1,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 782.0,
+            "y": 313.1,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 738.0,
+            "y": 335.8,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 782.0,
+            "y": 335.8,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 738.0,
+            "y": 358.6,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 782.0,
+            "y": 358.6,
+            "r": 8,
+            "color": "#d9824a",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 450,
+            "t": "colourless; red copper coat",
+            "size": 28,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#d9824a"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 520,
+            "t": "Zn + Cu²⁺ → Zn²⁺ + Cu",
+            "size": 36,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#e8ecff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Zinc strip in copper nitrate solution",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Copper deposits; solution loses its colour",
+            "line": 1,
+            "color": "#d9824a"
+          },
+          {
+            "t": "Zinc oxidised, copper ions reduced",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो electrons को चलते हुए देखें। Copper nitrate के नीले solution में zinc की एक strip डालो।",
+          "show": "Zinc strip, *blue* solution"
+        },
+        {
+          "say": "इसे लगभग एक घंटा छोड़ दो। Strip पर लाल-भूरा copper जम जाता है, और solution का नीला रंग गायब हो जाता है।",
+          "show": "Copper coat, blue *fades*"
+        },
+        {
+          "say": "नीला रंग copper ions से था। Zinc ने electrons खोए और zinc ions बनकर solution में चला गया, तो zinc oxidise हुआ। Copper ions ने वो electrons लिए और copper metal बन गए, तो वो reduce हुए।",
+          "show": "Zinc gives electrons to *copper ions*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A contest for electrons",
+      "data": {
+        "headers": [
+          "Metal",
+          "Solution",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "Zn",
+            "Cu²⁺ (copper nitrate)",
+            "Cu deposits, blue fades"
+          ],
+          [
+            "Cu",
+            "Zn²⁺ (zinc sulphate)",
+            "*no reaction*"
+          ],
+          [
+            "Cu",
+            "Ag⁺ (silver nitrate)",
+            "Ag deposits, solution turns blue"
+          ],
+          [
+            "Co",
+            "Ni²⁺ (nickel sulphate)",
+            "both ions at moderate amounts"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब उल्टा करो: zinc sulphate solution में copper। कुछ भी दिखाई नहीं देता। बहुत sensitive test से भी copper ions नहीं मिलते। यानी zinc वाला reaction अपने products की तरफ़ ही जाता है।",
+          "show": "Copper in zinc sulphate: *nothing*"
+        },
+        {
+          "say": "Silver nitrate में copper ज़रूर react करता है। Copper ions से solution नीला हो जाता है, और silver metal बनकर निकल आता है।",
+          "show": "Copper in silver nitrate: *blue*"
+        },
+        {
+          "say": "Nickel sulphate में cobalt का मुक़ाबला बराबरी का है: nickel ions और cobalt ions दोनों मध्यम मात्रा में रहते हैं, और कोई side नहीं जीतती।",
+          "show": "Cobalt vs nickel: *a tie*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Ranking the metals",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                430
+              ],
+              [
+                120,
+                60
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 120,
+            "y": 470,
+            "t": "electron releasing tendency",
+            "size": 26,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                65
+              ],
+              [
+                470,
+                65
+              ],
+              [
+                470,
+                155
+              ],
+              [
+                250,
+                155
+              ]
+            ],
+            "stroke": "#aeb7c4",
+            "fill": "#aeb7c433",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 124,
+            "t": "Zn",
+            "size": 44,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#aeb7c4"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                205
+              ],
+              [
+                470,
+                205
+              ],
+              [
+                470,
+                295
+              ],
+              [
+                250,
+                295
+              ]
+            ],
+            "stroke": "#d9824a",
+            "fill": "#d9824a33",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 264,
+            "t": "Cu",
+            "size": 44,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#d9824a"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                345
+              ],
+              [
+                470,
+                345
+              ],
+              [
+                470,
+                435
+              ],
+              [
+                250,
+                435
+              ]
+            ],
+            "stroke": "#dfe6f0",
+            "fill": "#dfe6f033",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 404,
+            "t": "Ag",
+            "size": 44,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#dfe6f0"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                120
+              ],
+              [
+                500,
+                240
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 190,
+            "t": "Zn reduces Cu²⁺",
+            "size": 30,
+            "anchor": "start",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                260
+              ],
+              [
+                500,
+                380
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 330,
+            "t": "Cu reduces Ag⁺",
+            "size": 30,
+            "anchor": "start",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 440,
+            "t": "→ activity series → cells",
+            "size": 28,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Electron releasing tendency: Zn > Cu > Ag",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Each metal reduces the ions of the one below",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Chemical reaction as a source of electrical energy",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "इन results की तुलना करके हम metals को इस हिसाब से rank कर सकते हैं कि वो कितनी आसानी से electrons छोड़ते हैं: पहले zinc, फिर copper, फिर silver।",
+          "show": "Zn > Cu > *Ag*",
+          "tone": "key"
+        },
+        {
+          "say": "Zinc, copper ions को electrons देता है, और copper, silver ions को। ये वैसा ही है जैसे acids protons देने में मुक़ाबला करते हैं।",
+          "show": "Like acids *competing*"
+        },
+        {
+          "say": "इस list को बहुत से metals तक बढ़ाओ, तो metal activity series, यानी electrochemical series मिलती है। Electrons का यही मुक़ाबला galvanic cells को chemical reaction से बिजली बनाने देता है।",
+          "show": "Activity series → *cells*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Oxidation: + O, − H, + electronegative, − electropositive",
+          "Reduction is the reverse; both happen together",
+          "Oxidation = losing electrons; reduction = gaining them",
+          "Reducing agent donates, oxidising agent accepts",
+          "Electron releasing order: Zn > Cu > Ag"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो recap करें। Oxidation पहले oxygen जोड़ना था, फिर इसमें hydrogen हटाना, electronegative elements जोड़ना और electropositive elements हटाना भी आ गया। Reduction इसका उल्टा है, और दोनों हमेशा साथ होते हैं। Electrons की भाषा में, oxidation यानी electrons खोना और reduction यानी electrons पाना। और metals electrons के लिए मुक़ाबला करते हैं: zinc, copper से आगे, और copper, silver से आगे।",
+          "show": "Lose: oxidised. Gain: *reduced*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "ये थी oxidation की यात्रा, oxygen से electrons तक। आगे, हम oxidation numbers से electrons का हिसाब रखना सीखेंगे।",
+          "show": "Next: *oxidation numbers*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-07-01-EN"
+}

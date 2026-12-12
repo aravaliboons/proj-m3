@@ -1,0 +1,1600 @@
+{
+  "id": "C11-02-05-HI",
+  "format": "long",
+  "title": "फेंकी गई ball की भी wavelength? de Broglie और Uncertainty",
+  "sources": [
+    "NCERT Chemistry Part I, Structure of Atom (kech102, Reprint 2026-27): 2.5 towards the quantum mechanical model: dual behaviour of matter and Heisenberg uncertainty principle. 2.5.1 de Broglie (1924): matter, like radiation, shows both particle and wave-like properties; as a photon has momentum and wavelength, electrons should too; lambda = h/(m v) = h/p; confirmed when an electron beam was found to undergo diffraction; electron microscope based on wave behaviour of electrons, magnification about 15 million times; every moving object has a wave character; ordinary objects have wavelengths too short to detect (large mass); electrons' wavelengths can be detected; de Broglie Nobel Prize 1929. Problem: ball 0.1 kg at 10 m/s -> 6.626e-34 m; electron (9.1e-31 kg) with KE 3.0e-25 J -> v = 812 m/s, lambda = 896.7 nm. 2.5.2 Heisenberg (1927): impossible to determine simultaneously the exact position and exact momentum (or velocity) of an electron; delta x * delta p >= h/4 pi; small delta x -> large delta v and vice versa; measurements give a fuzzy picture; example: measuring the thickness of a sheet of paper with an unmarked metre stick is meaningless, need units smaller than the thickness; to locate an electron, need light of wavelength smaller than its dimensions; high-momentum photons (p = h/lambda) change the electron's energy by collision, so we learn its position but little about its velocity afterwards. Significance: rules out definite paths or trajectories (trajectory needs position and velocity at each moment); effect significant only for microscopic objects; milligram object: delta v delta x ~ 1e-28 m^2/s, insignificant; electron (9.11e-31 kg): ~1e-4 m^2/s; locating it to 1e-8 m gives delta v ~ 1e4 m/s, so fixed Bohr orbits cannot hold; precise statements replaced by probability. Problem: locating an electron within 0.1 angstrom -> delta v = 5.79e6 m/s; golf ball 40 g at 45 m/s, speed known to 2% -> delta x = 1.46e-33 m, about 1e18 times smaller than the diameter of a typical nucleus. Reasons for failure of Bohr model: ignores wave character of the electron; an orbit needs exact position and velocity at the same time, which contradicts the uncertainty principle; so a model consistent with wave-particle duality and the uncertainty principle was needed: quantum mechanics"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Does a ball have a wavelength?",
+      "data": {
+        "emoji": "🌊"
+      },
+      "lines": [
+        {
+          "say": "दस metre per second से फेंकी गई ball की भी एक wavelength होती है। सच में! लेकिन वो इतनी छोटी है कि कोई instrument उसे कभी पकड़ नहीं सकता। Electron के लिए wavelength इतनी बड़ी है कि मापी जा सके। तो electron wave है या particle?",
+          "show": "Wave or *particle*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: de Broglie की matter waves और Heisenberg का uncertainty principle।",
+          "show": "De Broglie and *Heisenberg*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Matter waves",
+      "data": {
+        "formula": "λ = h / mv = h / p",
+        "size": 110,
+        "terms": [
+          [
+            "λ",
+            "wavelength of the particle"
+          ],
+          [
+            "m, v",
+            "mass and velocity"
+          ],
+          [
+            "p",
+            "momentum"
+          ],
+          [
+            "h",
+            "6.626 × 10⁻³⁴ J s"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "हमने देखा कि light wave की तरह भी behave करती है और particles की धारा की तरह भी। उन्नीस सौ चौबीस में French physicist de Broglie ने कहा कि matter को भी यही dual behaviour दिखाना चाहिए।",
+          "show": "Matter is *dual* too",
+          "tone": "key"
+        },
+        {
+          "say": "जैसे photon के पास momentum भी है और wavelength भी, वैसे ही electron के पास भी होनी चाहिए। उनका relation: lambda बराबर h बटा m v, यानी h बटा p, जहाँ m है mass, v velocity और p momentum।",
+          "show": "λ = *h/mv* = h/p",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Proof: electrons diffract",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 70,
+            "y": 250,
+            "r": 12,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 300,
+            "t": "electron beam",
+            "color": "#4fd1ff",
+            "size": 24
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                250
+              ],
+              [
+                400,
+                250
+              ]
+            ],
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                400,
+                170
+              ],
+              [
+                430,
+                170
+              ],
+              [
+                430,
+                330
+              ],
+              [
+                400,
+                330
+              ]
+            ],
+            "fill": "#b9c3ff33",
+            "stroke": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 415,
+            "y": 360,
+            "t": "target",
+            "color": "#b9c3ff",
+            "size": 24
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                430,
+                250
+              ],
+              [
+                640,
+                250
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                430,
+                250
+              ],
+              [
+                640,
+                160
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                430,
+                250
+              ],
+              [
+                640,
+                340
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 800,
+            "cy": 250,
+            "r": 30,
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 800,
+            "cy": 250,
+            "r": 70,
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 800,
+            "cy": 250,
+            "r": 110,
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 800,
+            "cy": 250,
+            "r": 150,
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 800,
+            "y": 250,
+            "r": 10,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 440,
+            "t": "diffraction pattern: a wave!",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 40,
+            "t": "electron microscope: ~15 million ×",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Diffraction: proof of the wave nature",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Electron microscope uses electron waves",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "De Broglie की prediction तब confirm हुई जब electrons की beam में diffraction होता पाया गया। Diffraction waves की property है, तो electrons सच में waves जैसे behave करते हैं।",
+          "show": "Electrons *diffract*",
+          "tone": "key"
+        },
+        {
+          "say": "यही electron microscope में इस्तेमाल होता है, जो electrons के wave behaviour पर चलता है, जैसे आम microscope light के wave nature पर। ये लगभग डेढ़ करोड़ गुना बड़ा करके दिखा सकता है।",
+          "show": "Electron microscope: *15 million ×*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Why we don't see a ball's wave",
+      "data": {
+        "headers": [
+          "Object",
+          "Mass",
+          "Speed",
+          "Wavelength"
+        ],
+        "rows": [
+          [
+            "Ball",
+            "0.1 kg",
+            "10 m s⁻¹",
+            "6.626 × 10⁻³⁴ m"
+          ],
+          [
+            "Electron",
+            "9.1 × 10⁻³¹ kg",
+            "812 m s⁻¹",
+            "896.7 nm"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "Large mass → wavelength too short to notice"
+      },
+      "lines": [
+        {
+          "say": "De Broglie के मुताबिक हर चलती चीज़ में wave character होता है। शून्य दशमलव एक kilogram mass की ball, जो दस metre per second से चल रही हो, उसका lambda लगभग छह दशमलव छह गुणा दस की power माइनस चौंतीस metre आता है: इतना छोटा कि कभी detect न हो।",
+          "show": "Ball: *6.6 × 10⁻³⁴ m*"
+        },
+        {
+          "say": "लेकिन electron का mass बहुत छोटा है। तीन गुणा दस की power माइनस पच्चीस joule kinetic energy वाला electron लगभग आठ सौ बारह metre per second से चलता है, और उसकी wavelength आठ सौ सत्तानवे nanometre है। इसे detect किया जा सकता है।",
+          "show": "Electron: *896.7 nm*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Heisenberg's uncertainty principle",
+      "data": {
+        "formula": "Δx · Δpₓ ≥ h / 4π",
+        "size": 110,
+        "terms": [
+          [
+            "Δx",
+            "uncertainty in position"
+          ],
+          [
+            "Δpₓ = m Δvₓ",
+            "uncertainty in momentum"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "उन्नीस सौ सत्ताईस में Werner Heisenberg ने इस dual behaviour का एक सीधा नतीजा बताया: किसी electron की exact position और exact momentum, या velocity, एक साथ जानना impossible है।",
+          "show": "Not both *exactly*",
+          "tone": "key"
+        },
+        {
+          "say": "Mathematically, position की uncertainty, delta x, गुणा momentum की uncertainty, delta p, कम से कम h बटा four pi होता है।",
+          "show": "Δx · Δp ≥ *h/4π*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A see-saw of certainty",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                40
+              ],
+              [
+                500,
+                460
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 250,
+            "y": 250,
+            "r": 11,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 70,
+            "t": "Δx small",
+            "color": "#4fd1ff",
+            "size": 32
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                250
+              ],
+              [
+                420,
+                250
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                250
+              ],
+              [
+                390,
+                140
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                250
+              ],
+              [
+                390,
+                360
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                250
+              ],
+              [
+                250,
+                110
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                250
+              ],
+              [
+                110,
+                160
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                250
+              ],
+              [
+                110,
+                340
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                250
+              ],
+              [
+                250,
+                390
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 450,
+            "t": "velocity uncertain",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 732.1,
+            "y": 280.7,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 734.2,
+            "y": 231.1,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 684.9,
+            "y": 237.2,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 827.8,
+            "y": 275.4,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 822.6,
+            "y": 264.9,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 777.6,
+            "y": 261.1,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 633.4,
+            "y": 301.3,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 785.4,
+            "y": 279.9,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 631.6,
+            "y": 145.4,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 687.7,
+            "y": 221.9,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 771.4,
+            "y": 247.2,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 786.5,
+            "y": 211.5,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 771.6,
+            "y": 273.6,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 703.7,
+            "y": 353.1,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 789.0,
+            "y": 321.8,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 706.6,
+            "y": 205.6,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 725.9,
+            "y": 243.6,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 794.2,
+            "y": 264.9,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 718.7,
+            "y": 192.6,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 713.6,
+            "y": 323.3,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 693.4,
+            "y": 264.7,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 779.9,
+            "y": 160.6,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 753.4,
+            "y": 328.4,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 609.0,
+            "y": 230.7,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 742.6,
+            "y": 201.0,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 784.8,
+            "y": 246.3,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 647.5,
+            "y": 299.7,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 796.9,
+            "y": 306.8,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 850.8,
+            "y": 271.7,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 758.3,
+            "y": 172.0,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 793.1,
+            "y": 213.3,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 718.3,
+            "y": 174.1,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 682.3,
+            "y": 218.1,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 840.2,
+            "y": 128.1,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 648.0,
+            "y": 264.4,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 851.0,
+            "y": 284.7,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 617.0,
+            "y": 98.9,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 775.0,
+            "y": 205.8,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 671.6,
+            "y": 308.6,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 827.1,
+            "y": 259.4,
+            "r": 5,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                700,
+                410
+              ],
+              [
+                880,
+                410
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 70,
+            "t": "Δv small",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 470,
+            "t": "position uncertain",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Δx small → Δv large",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Δv small → Δx large",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर हम position बहुत सही-सही जानते हैं, यानी delta x छोटा है, तो velocity बहुत uncertain हो जाती है।",
+          "show": "Sharp position → *fuzzy velocity*"
+        },
+        {
+          "say": "और अगर velocity ठीक-ठीक जानते हैं, तो position uncertain हो जाती है। Electron पर कोई भी measurement एक धुंधली, blurred तस्वीर देता है।",
+          "show": "Sharp velocity → *fuzzy position*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Why we can't just look",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 560,
+            "y": 250,
+            "r": 12,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 300,
+            "t": "electron",
+            "color": "#4fd1ff",
+            "size": 26
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                250.0
+              ],
+              [
+                84,
+                239.4
+              ],
+              [
+                88,
+                232.9
+              ],
+              [
+                92,
+                232.9
+              ],
+              [
+                96,
+                239.4
+              ],
+              [
+                100,
+                250.0
+              ],
+              [
+                104,
+                260.6
+              ],
+              [
+                108,
+                267.1
+              ],
+              [
+                112,
+                267.1
+              ],
+              [
+                116,
+                260.6
+              ],
+              [
+                120,
+                250.0
+              ],
+              [
+                124,
+                239.4
+              ],
+              [
+                128,
+                232.9
+              ],
+              [
+                132,
+                232.9
+              ],
+              [
+                136,
+                239.4
+              ],
+              [
+                140,
+                250.0
+              ],
+              [
+                144,
+                260.6
+              ],
+              [
+                148,
+                267.1
+              ],
+              [
+                152,
+                267.1
+              ],
+              [
+                156,
+                260.6
+              ],
+              [
+                160,
+                250.0
+              ],
+              [
+                164,
+                239.4
+              ],
+              [
+                168,
+                232.9
+              ],
+              [
+                172,
+                232.9
+              ],
+              [
+                176,
+                239.4
+              ],
+              [
+                180,
+                250.0
+              ],
+              [
+                184,
+                260.6
+              ],
+              [
+                188,
+                267.1
+              ],
+              [
+                192,
+                267.1
+              ],
+              [
+                196,
+                260.6
+              ],
+              [
+                200,
+                250.0
+              ],
+              [
+                204,
+                239.4
+              ],
+              [
+                208,
+                232.9
+              ],
+              [
+                212,
+                232.9
+              ],
+              [
+                216,
+                239.4
+              ],
+              [
+                220,
+                250.0
+              ],
+              [
+                224,
+                260.6
+              ],
+              [
+                228,
+                267.1
+              ],
+              [
+                232,
+                267.1
+              ],
+              [
+                236,
+                260.6
+              ],
+              [
+                240,
+                250.0
+              ],
+              [
+                244,
+                239.4
+              ],
+              [
+                248,
+                232.9
+              ],
+              [
+                252,
+                232.9
+              ],
+              [
+                256,
+                239.4
+              ],
+              [
+                260,
+                250.0
+              ],
+              [
+                264,
+                260.6
+              ],
+              [
+                268,
+                267.1
+              ],
+              [
+                272,
+                267.1
+              ],
+              [
+                276,
+                260.6
+              ],
+              [
+                280,
+                250.0
+              ],
+              [
+                284,
+                239.4
+              ],
+              [
+                288,
+                232.9
+              ],
+              [
+                292,
+                232.9
+              ],
+              [
+                296,
+                239.4
+              ],
+              [
+                300,
+                250.0
+              ],
+              [
+                304,
+                260.6
+              ],
+              [
+                308,
+                267.1
+              ],
+              [
+                312,
+                267.1
+              ],
+              [
+                316,
+                260.6
+              ],
+              [
+                320,
+                250.0
+              ],
+              [
+                324,
+                239.4
+              ],
+              [
+                328,
+                232.9
+              ],
+              [
+                332,
+                232.9
+              ],
+              [
+                336,
+                239.4
+              ],
+              [
+                340,
+                250.0
+              ],
+              [
+                344,
+                260.6
+              ],
+              [
+                348,
+                267.1
+              ],
+              [
+                352,
+                267.1
+              ],
+              [
+                356,
+                260.6
+              ],
+              [
+                360,
+                250.0
+              ],
+              [
+                364,
+                239.4
+              ],
+              [
+                368,
+                232.9
+              ],
+              [
+                372,
+                232.9
+              ],
+              [
+                376,
+                239.4
+              ],
+              [
+                380,
+                250.0
+              ],
+              [
+                384,
+                260.6
+              ],
+              [
+                388,
+                267.1
+              ],
+              [
+                392,
+                267.1
+              ],
+              [
+                396,
+                260.6
+              ],
+              [
+                400,
+                250.0
+              ],
+              [
+                404,
+                239.4
+              ],
+              [
+                408,
+                232.9
+              ],
+              [
+                412,
+                232.9
+              ],
+              [
+                416,
+                239.4
+              ],
+              [
+                420,
+                250.0
+              ],
+              [
+                424,
+                260.6
+              ],
+              [
+                428,
+                267.1
+              ],
+              [
+                432,
+                267.1
+              ],
+              [
+                436,
+                260.6
+              ],
+              [
+                440,
+                250.0
+              ],
+              [
+                444,
+                239.4
+              ],
+              [
+                448,
+                232.9
+              ],
+              [
+                452,
+                232.9
+              ],
+              [
+                456,
+                239.4
+              ],
+              [
+                460,
+                250.0
+              ],
+              [
+                464,
+                260.6
+              ],
+              [
+                468,
+                267.1
+              ],
+              [
+                472,
+                267.1
+              ],
+              [
+                476,
+                260.6
+              ],
+              [
+                480,
+                250.0
+              ],
+              [
+                484,
+                239.4
+              ],
+              [
+                488,
+                232.9
+              ],
+              [
+                492,
+                232.9
+              ],
+              [
+                496,
+                239.4
+              ],
+              [
+                500,
+                250.0
+              ],
+              [
+                504,
+                260.6
+              ],
+              [
+                508,
+                267.1
+              ],
+              [
+                512,
+                267.1
+              ],
+              [
+                516,
+                260.6
+              ],
+              [
+                520,
+                250.0
+              ],
+              [
+                524,
+                239.4
+              ],
+              [
+                528,
+                232.9
+              ],
+              [
+                532,
+                232.9
+              ],
+              [
+                536,
+                239.4
+              ],
+              [
+                540,
+                250.0
+              ]
+            ],
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 200,
+            "t": "short-wavelength photon",
+            "color": "#b48cff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 320,
+            "t": "high momentum p = h/λ",
+            "color": "#b48cff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                575,
+                240
+              ],
+              [
+                880,
+                90
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 80,
+            "t": "?",
+            "color": "#ff6b6b",
+            "size": 60,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 300,
+            "t": "position found,",
+            "color": "#b9c3ff",
+            "size": 26,
+            "anchor": "start",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 335,
+            "t": "velocity disturbed",
+            "color": "#ff6b6b",
+            "size": 26,
+            "anchor": "start",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Short wavelength = high-momentum photon",
+            "line": 0,
+            "color": "#b48cff"
+          },
+          {
+            "t": "The collision changes the velocity",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "सोचो, बिना निशान वाली metre stick से काग़ज़ की मोटाई मापनी हो। बेकार! आपको जिसे माप रहे हो उससे छोटे निशान चाहिए। Electron, जो एक point charge है, की जगह जानने के लिए हमें ऐसी light डालनी होगी जिसकी wavelength electron से भी छोटी हो।",
+          "show": "Need a *finer ruler*"
+        },
+        {
+          "say": "लेकिन ऐसी light के photons का momentum बहुत ज़्यादा होता है। जब वो electron से टकराता है, तो electron की energy बदल देता है। हमें पता चलता है electron कहाँ था, लेकिन टक्कर के बाद उसकी velocity के बारे में बहुत कम पता चलता है।",
+          "show": "Looking *disturbs* the electron",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Big objects vs electrons",
+      "data": {
+        "headers": [
+          "Object",
+          "Known",
+          "Uncertainty"
+        ],
+        "rows": [
+          [
+            "About 1 mg",
+            "Δv·Δx",
+            "~10⁻²⁸ m² s⁻¹"
+          ],
+          [
+            "Electron",
+            "Δx = 10⁻⁸ m",
+            "Δv ≈ 10⁴ m s⁻¹"
+          ],
+          [
+            "Electron",
+            "Δx = 0.1 Å",
+            "Δv = 5.79 × 10⁶ m s⁻¹"
+          ],
+          [
+            "Golf ball, 40 g",
+            "speed ± 2%",
+            "Δx = 1.46 × 10⁻³³ m"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये principle सिर्फ़ बहुत छोटी चीज़ों के लिए matter करता है। लगभग एक milligram की चीज़ के लिए, delta v गुणा delta x लगभग दस की power माइनस अट्ठाईस square metre per second है: बिल्कुल नगण्य।",
+          "show": "Milligram: *negligible*"
+        },
+        {
+          "say": "Electron के लिए ये लगभग दस की power माइनस चार है। Electron की जगह दस की power माइनस आठ metre तक पता करो, तो उसकी velocity लगभग दस हज़ार metre per second तक uncertain होगी। शून्य दशमलव एक angstrom तक पता करो, तो uncertainty है सत्तावन लाख नब्बे हज़ार metre per second!",
+          "show": "Electron: *huge uncertainty*",
+          "tone": "emph"
+        },
+        {
+          "say": "इसकी तुलना करो चालीस gram की golf ball से, जो पैंतालीस metre per second से चल रही है, और जिसकी speed दो percent तक पता है। उसकी position सिर्फ़ एक दशमलव चार छह गुणा दस की power माइनस तैंतीस metre तक uncertain है, यानी nucleus से लगभग दस की power अठारह गुना छोटी।",
+          "show": "Golf ball: *1.46 × 10⁻³³ m*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "No more paths",
+      "data": {
+        "bullets": [
+          "Path needs exact position + velocity",
+          "Electron: impossible to know both",
+          "→ no definite trajectory",
+          "→ use probability instead"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब बड़ा नतीजा। किसी चीज़ का trajectory, यानी रास्ता, हर पल उसकी position और velocity से तय होता है। Electron के लिए हम दोनों ठीक-ठीक नहीं जान सकते, तो उसके रास्ते की बात ही नहीं कर सकते।",
+          "show": "No definite *trajectory*",
+          "tone": "key"
+        },
+        {
+          "say": "इसकी जगह हम सिर्फ़ ये बता सकते हैं कि किसी position और momentum पर electron मिलने की probability कितनी है। Atom का quantum mechanical model ठीक यही करता है।",
+          "show": "Only *probability*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Why Bohr's model failed",
+      "data": {
+        "bullets": [
+          "Ignores dual behaviour of the electron",
+          "Fixed orbit = exact path",
+          "Contradicts the uncertainty principle",
+          "Next step: quantum mechanics"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब समझ आता है कि Bohr का model fail क्यों हुआ। वो electron को एक well defined गोल orbit में घूमता charged particle मानता है, और उसके wave character को ignore करता है।",
+          "show": "Ignores the *wave* nature",
+          "tone": "emph"
+        },
+        {
+          "say": "और orbit एक साफ़ तय रास्ता है, जिसके लिए एक साथ exact position और velocity चाहिए। ये uncertainty principle के ख़िलाफ़ है। इसलिए एक नई theory चाहिए थी: quantum mechanics।",
+          "show": "Contradicts *uncertainty*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "λ = h/mv",
+          "Electron diffraction confirms it",
+          "Δx · Δp ≥ h/4π",
+          "No paths: only probability"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. De Broglie ने कहा matter की भी waves होती हैं: lambda बराबर h बटा m v। Electron diffraction ने इसे साबित किया, और electron microscope इसी से चलता है। Heisenberg ने दिखाया कि delta x गुणा delta p कम से कम h बटा four pi है, तो electron की exact position और velocity एक साथ नहीं जान सकते। कोई fixed orbits नहीं, सिर्फ़ probabilities।",
+          "show": "Matter waves in *one minute*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगले video में: orbitals और चार quantum numbers।",
+          "show": "Next: *orbitals*"
+        },
+        {
+          "say": "Comments में बताइए: अगला topic आप कौन सा चाहते हैं? CollegeLancer dot com पर ज़रूर जाइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-02-05-EN"
+}

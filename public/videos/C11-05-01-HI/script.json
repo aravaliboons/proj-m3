@@ -1,0 +1,1389 @@
+{
+  "id": "C11-05-01-HI",
+  "format": "long",
+  "title": "Energy कभी खोती क्यों नहीं? First Law of Thermodynamics",
+  "sources": [
+    "NCERT Chemistry Part I, Thermodynamics (kech105, Reprint 2026-27): intro: chemical energy of fuels (methane, cooking gas, coal) released as heat, used for mechanical work in an engine or electrical energy in a dry cell; thermodynamics studies energy transformations of macroscopic systems, not how fast, depends on initial and final states. System = part of universe where observations are made; surroundings = rest that can interact; universe = system + surroundings; e.g. beaker with A and B is the system, the room the surroundings; boundary (real or imaginary wall). Open system (energy and matter exchanged; reactants in an open beaker), closed (energy only; closed vessel of conducting material e.g. copper or steel), isolated (neither; thermos flask or closed insulated vessel). State described by p, V, T, n; state functions depend only on the state, not how it is reached; temperature 25 to 35 C is +10 C whichever route; volume of water in a pond whether filled by rain or tubewell. Internal energy U (sum of chemical, electrical, mechanical...) changes when heat passes, work is done, matter enters/leaves. Adiabatic: no heat transfer (thermos/insulated beaker). Joule (1840-50): 1 kJ mechanical work with paddles or 1 kJ electrical work with an immersion rod gives same temperature change; delta U = wad; U is a state function; wad positive when work done on the system. Heat q from temperature difference; copper container in a heat reservoir; delta U = q at constant volume with no work; q positive when heat goes into the system. General case delta U = q + w; q and w depend on path, their sum does not; isolated system w = 0, q = 0, delta U = 0; first law: energy of an isolated system is constant (energy can neither be created nor destroyed); only changes in U measurable, not absolute U. Older/physics convention opposite sign for work; IUPAC recommends the new one. Cases: adiabatic wall delta U = wad; heat taken out, no work, thermally conducting walls delta U = -q; work done by the system and heat supplied, closed system delta U = q - w."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Where does the energy go?",
+      "data": {
+        "emoji": "🔥"
+      },
+      "lines": [
+        {
+          "say": "Methane या कोयले जैसा fuel जलाओ, तो उसकी chemical energy heat बनकर निकलती है। Engine में यही energy work करती है। Dry cell में ये बिजली बन जाती है। Energy अपना रूप बदलती रहती है, पर क्या उसका कोई हिस्सा कभी खोता है?",
+          "show": "Energy changes form. Is it *lost*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। इस lesson में हम thermodynamics शुरू करेंगे: system, उसके surroundings, internal energy, और वो first law जो energy का पूरा हिसाब बराबर रखता है।",
+          "show": "Start of *thermodynamics*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "System and surroundings",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40,
+                30
+              ],
+              [
+                960,
+                30
+              ],
+              [
+                960,
+                440
+              ],
+              [
+                40,
+                440
+              ]
+            ],
+            "stroke": "#b48cff",
+            "fill": "#b48cff14",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 75,
+            "t": "Surroundings: the room",
+            "size": 32,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#b48cff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                170
+              ],
+              [
+                430,
+                360
+              ],
+              [
+                570,
+                360
+              ],
+              [
+                580,
+                170
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                425,
+                250
+              ],
+              [
+                430,
+                358
+              ],
+              [
+                570,
+                358
+              ],
+              [
+                575,
+                250
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 315,
+            "t": "A + B",
+            "size": 34,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 150,
+            "t": "System",
+            "size": 32,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 270,
+            "r": 150,
+            "color": "#ffcc33",
+            "w": 3,
+            "dash": true,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 290,
+            "t": "Boundary",
+            "size": 30,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Macroscopic, start and end states",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Universe = system + surroundings",
+            "line": 1,
+            "color": "#b48cff"
+          },
+          {
+            "t": "Boundary: real or imaginary wall",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Thermodynamics रोज़मर्रा की बड़ी मात्रा वाले matter में energy के बदलाव देखती है, जिसमें बहुत सारे molecules होते हैं। उसे इससे मतलब नहीं कि बदलाव कितनी तेज़ी से होता है, सिर्फ़ ये कि शुरुआत कहाँ है और अंत कहाँ।",
+          "show": "Only *start and end* matter",
+          "tone": "key"
+        },
+        {
+          "say": "मान लो दो substances, A और B, एक beaker में react करते हैं। Mixture वाला beaker system है: वो हिस्सा जिसे हम देख रहे हैं। उसके आसपास का कमरा surroundings है। System और surroundings मिलकर universe बनाते हैं।",
+          "show": "Universe = *system + surroundings*",
+          "tone": "key"
+        },
+        {
+          "say": "इनके बीच एक boundary होती है, असली या काल्पनिक दीवार। इससे हम अंदर आने वाले और बाहर जाने वाले हर matter और energy का हिसाब रख पाते हैं।",
+          "show": "The *boundary* tracks traffic"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Three kinds of system",
+      "data": {
+        "view": [
+          1000,
+          420
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                140
+              ],
+              [
+                90,
+                330
+              ],
+              [
+                250,
+                330
+              ],
+              [
+                260,
+                140
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                95,
+                240
+              ],
+              [
+                95,
+                315
+              ],
+              [
+                245,
+                315
+              ],
+              [
+                245,
+                240
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                150,
+                130
+              ],
+              [
+                150,
+                40
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 30,
+            "t": "matter",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                290,
+                250
+              ],
+              [
+                320,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4.5,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                250
+              ],
+              [
+                70,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 170,
+            "y": 390,
+            "t": "Open",
+            "size": 34,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                410,
+                140
+              ],
+              [
+                590,
+                140
+              ],
+              [
+                590,
+                330
+              ],
+              [
+                410,
+                330
+              ]
+            ],
+            "stroke": "#e0915a",
+            "fill": "#e0915a22",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                425,
+                240
+              ],
+              [
+                425,
+                315
+              ],
+              [
+                575,
+                315
+              ],
+              [
+                575,
+                240
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                620,
+                250
+              ],
+              [
+                650,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4.5,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                350,
+                250
+              ],
+              [
+                380,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4.5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 90,
+            "t": "no matter",
+            "size": 24,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 390,
+            "t": "Closed",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#e0915a"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                730,
+                125
+              ],
+              [
+                930,
+                125
+              ],
+              [
+                930,
+                340
+              ],
+              [
+                730,
+                340
+              ]
+            ],
+            "stroke": "#b9c3ff",
+            "fill": "#ffffff10",
+            "op": 1,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                750,
+                145
+              ],
+              [
+                910,
+                145
+              ],
+              [
+                910,
+                320
+              ],
+              [
+                750,
+                320
+              ]
+            ],
+            "stroke": "#e8ecff",
+            "fill": "#ffffff08",
+            "op": 1,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                755,
+                240
+              ],
+              [
+                755,
+                315
+              ],
+              [
+                905,
+                315
+              ],
+              [
+                905,
+                240
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 90,
+            "t": "no matter, no energy",
+            "size": 24,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 390,
+            "t": "Isolated",
+            "size": 34,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#b48cff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Open beaker: energy and matter flow",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Sealed copper or steel vessel: energy only",
+            "line": 1,
+            "color": "#e0915a"
+          },
+          {
+            "t": "Thermos flask: no exchange",
+            "line": 2,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Open system अपने surroundings के साथ energy और matter दोनों का लेन-देन करता है। खुले beaker में रखे reactants इसका उदाहरण हैं।",
+          "show": "Open: *energy + matter*",
+          "tone": "key"
+        },
+        {
+          "say": "Closed system energy का लेन-देन करता है, पर matter का नहीं। जैसे copper या steel जैसी conducting metal के बंद बर्तन में रखे reactants।",
+          "show": "Closed: *energy only*",
+          "tone": "key"
+        },
+        {
+          "say": "Isolated system न energy का लेन-देन करता है, न matter का। Thermos flask में, या किसी भी बंद insulated बर्तन में रखे reactants, isolated system बनाते हैं।",
+          "show": "Isolated: *nothing* crosses",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "State functions",
+      "data": {
+        "view": [
+          1000,
+          450
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                120,
+                60
+              ],
+              [
+                120,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 105,
+            "y": 380,
+            "t": "25 °C",
+            "size": 28,
+            "anchor": "end",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 105,
+            "y": 90,
+            "t": "35 °C",
+            "size": 28,
+            "anchor": "end",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                120,
+                370
+              ],
+              [
+                900,
+                370
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                120,
+                80
+              ],
+              [
+                900,
+                80
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 200,
+            "y": 370,
+            "r": 12,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 820,
+            "y": 80,
+            "r": 12,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                200,
+                370
+              ],
+              [
+                820,
+                80
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 420,
+            "y": 190,
+            "t": "route 1",
+            "size": 26,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                200,
+                370
+              ],
+              [
+                420,
+                430
+              ],
+              [
+                820,
+                80
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 360,
+            "t": "route 2: cool a little first",
+            "size": 26,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#b48cff"
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 240,
+            "t": "ΔT = +10 °C",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#e8ecff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "p, V, T, n are state functions",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Change depends only on start and end",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "System को describe करने के लिए हम उसकी मापी जा सकने वाली bulk properties बताते हैं: pressure, volume, temperature और amount। इन्हें state functions कहते हैं, क्योंकि इनकी value सिर्फ़ system की state पर depend करती है, इस पर नहीं कि वो वहाँ कैसे पहुँचा।",
+          "show": "Depends on state, *not path*",
+          "tone": "key"
+        },
+        {
+          "say": "एक system को पच्चीस से पैंतीस degree Celsius तक ले जाओ। सीधे गरम करो, या पहले कुछ degree ठंडा करके फिर गरम करो। दोनों तरह बदलाव plus दस degree ही है। जैसे तालाब का पानी: उसका volume वही रहता है, चाहे बारिश ने भरा हो या tubewell ने।",
+          "show": "Any route: *+10 °C*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Changing energy by work",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                100,
+                120
+              ],
+              [
+                400,
+                120
+              ],
+              [
+                400,
+                380
+              ],
+              [
+                100,
+                380
+              ]
+            ],
+            "stroke": "#b9c3ff",
+            "fill": "#ffffff10",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                140
+              ],
+              [
+                380,
+                140
+              ],
+              [
+                380,
+                360
+              ],
+              [
+                120,
+                360
+              ]
+            ],
+            "stroke": "#e8ecff",
+            "fill": "#ffffff06",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                125,
+                200
+              ],
+              [
+                125,
+                355
+              ],
+              [
+                375,
+                355
+              ],
+              [
+                375,
+                200
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                120
+              ],
+              [
+                900,
+                120
+              ],
+              [
+                900,
+                380
+              ],
+              [
+                600,
+                380
+              ]
+            ],
+            "stroke": "#b9c3ff",
+            "fill": "#ffffff10",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                140
+              ],
+              [
+                880,
+                140
+              ],
+              [
+                880,
+                360
+              ],
+              [
+                620,
+                360
+              ]
+            ],
+            "stroke": "#e8ecff",
+            "fill": "#ffffff06",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                625,
+                200
+              ],
+              [
+                625,
+                355
+              ],
+              [
+                875,
+                355
+              ],
+              [
+                875,
+                200
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                40
+              ],
+              [
+                250,
+                300
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                200,
+                280
+              ],
+              [
+                300,
+                280
+              ],
+              [
+                300,
+                310
+              ],
+              [
+                200,
+                310
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 30,
+            "t": "paddles: 1 kJ",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                750,
+                40
+              ],
+              [
+                750,
+                220
+              ],
+              [
+                720,
+                240
+              ],
+              [
+                780,
+                260
+              ],
+              [
+                720,
+                280
+              ],
+              [
+                780,
+                300
+              ],
+              [
+                750,
+                320
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 30,
+            "t": "immersion rod: 1 kJ",
+            "size": 28,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 440,
+            "t": "same ΔT  →  ΔU = wad",
+            "size": 36,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Mechanical work: churn with paddles",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Electrical work: immersion rod",
+            "line": 2,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Work on the system: w positive",
+            "line": 3,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर system की एक total energy होती है, जिसे internal energy, U कहते हैं। ये उसकी सारी energies का जोड़ है: chemical, electrical, mechanical वगैरह। ये तब बदलती है जब heat बहती है, work होता है, या matter अंदर-बाहर जाता है।",
+          "show": "Internal energy, *U*",
+          "tone": "key"
+        },
+        {
+          "say": "एक insulated flask में थोड़ा पानी रखो, ताकि कोई heat दीवार पार न कर सके। ऐसी दीवार को adiabatic कहते हैं। अब छोटे paddles घुमाकर पानी पर एक kilojoule mechanical work करो। उसका temperature बढ़ जाता है।",
+          "show": "Adiabatic wall: *no heat* crosses"
+        },
+        {
+          "say": "इसकी जगह immersion rod से एक kilojoule electrical work करो। Temperature उतना ही बढ़ता है! Joule ने अठारह सौ चालीस के दशक में ये दिखाया: वही work, किसी भी तरीके से करो, state में वही बदलाव देता है।",
+          "show": "Same work, *same change*",
+          "tone": "emph"
+        },
+        {
+          "say": "तो internal energy का बदलाव adiabatic work के बराबर है: delta U बराबर w adiabatic। इससे पता चलता है कि internal energy एक state function है। IUPAC convention में system पर किया गया work positive होता है, क्योंकि वो U बढ़ाता है।",
+          "show": "ΔU = wad, *U* is a state function",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Changing energy by heat",
+      "data": {
+        "view": [
+          1000,
+          440
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                140,
+                40
+              ],
+              [
+                860,
+                40
+              ],
+              [
+                860,
+                420
+              ],
+              [
+                140,
+                420
+              ]
+            ],
+            "stroke": "#ff6b6b",
+            "fill": "#ff6b6b18",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 85,
+            "t": "Heat reservoir (hotter)",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                380,
+                150
+              ],
+              [
+                620,
+                150
+              ],
+              [
+                620,
+                360
+              ],
+              [
+                380,
+                360
+              ]
+            ],
+            "stroke": "#e0915a",
+            "fill": "#e0915a22",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                385,
+                220
+              ],
+              [
+                385,
+                355
+              ],
+              [
+                615,
+                355
+              ],
+              [
+                615,
+                220
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 300,
+            "t": "water",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 140,
+            "t": "copper walls",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e0915a"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                260
+              ],
+              [
+                370,
+                260
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                750,
+                260
+              ],
+              [
+                630,
+                260
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 240,
+            "t": "q",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 240,
+            "t": "q",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 400,
+            "t": "ΔU = q   (no work)",
+            "size": 32,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Conducting walls let heat through",
+            "line": 0,
+            "color": "#e0915a"
+          },
+          {
+            "t": "q > 0 in, q < 0 out",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "यही बदलाव बिना किसी work के भी कर सकते हैं। पानी को conducting copper दीवारों वाले container में रखो, जो ज़्यादा temperature वाले एक बड़े heat reservoir के अंदर हो। Temperature के फ़र्क की वजह से बहने वाली energy को heat, q कहते हैं।",
+          "show": "Heat flows from a *temperature difference*"
+        },
+        {
+          "say": "जब constant volume पर कोई work नहीं होता, तो internal energy का बदलाव सिर्फ़ heat है: delta U बराबर q। System में जाने वाली heat positive है। System से निकलने वाली heat negative है।",
+          "show": "ΔU = q;  heat in: *q positive*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The first law",
+      "data": {
+        "formula": "ΔU = q + w",
+        "size": 110,
+        "terms": [
+          [
+            "q, w",
+            "depend on the path"
+          ],
+          [
+            "ΔU",
+            "depends only on start and end"
+          ],
+          [
+            "Isolated",
+            "q = 0, w = 0, ΔU = 0"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "आम तौर पर बदलाव heat और work दोनों से होता है। तब delta U बराबर q plus w। यही first law of thermodynamics का mathematical रूप है।",
+          "show": "ΔU = q + w",
+          "tone": "key"
+        },
+        {
+          "say": "यहाँ एक बारीक बात है। q और w की values इस पर depend करती हैं कि बदलाव कैसे किया गया। लेकिन इनका जोड़, delta U, सिर्फ़ शुरुआती और आख़िरी states पर depend करता है।",
+          "show": "q, w: path.  *ΔU*: state only",
+          "tone": "emph"
+        },
+        {
+          "say": "Isolated system में boundary से न heat जाती है न work, इसलिए delta U zero है। Isolated system की energy constant रहती है। यानी energy न बनाई जा सकती है, न नष्ट की जा सकती है।",
+          "show": "Isolated: *ΔU = 0*",
+          "tone": "key"
+        },
+        {
+          "say": "एक और बात: internal energy की absolute value हम कभी नहीं जान सकते, जैसे volume जानते हैं। हम सिर्फ़ उसके बदलाव माप सकते हैं।",
+          "show": "Only *changes* in U are measured"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Signs and three cases",
+      "data": {
+        "headers": [
+          "Situation",
+          "Sign / result"
+        ],
+        "rows": [
+          [
+            "Heat into system",
+            "q *+*"
+          ],
+          [
+            "Work on system",
+            "w *+*"
+          ],
+          [
+            "Adiabatic, work on",
+            "ΔU = wad"
+          ],
+          [
+            "Conducting, heat out",
+            "ΔU = −q"
+          ],
+          [
+            "Heat in, work by system",
+            "ΔU = q − w"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Chemistry का sign rule याद रखो: system में जो कुछ जुड़ता है, वो positive है। Absorb हुई heat और system पर किया गया work positive हैं। दी गई heat और system द्वारा किया गया work negative हैं। पुरानी physics books में work का sign उल्टा होता है।",
+          "show": "Added to the system = *positive*",
+          "tone": "emph"
+        },
+        {
+          "say": "अब तीन छोटे cases। Adiabatic दीवार हो और system पर work हो, तो delta U बराबर w adiabatic। Conducting दीवारें हों, कोई work न हो, और q heat बाहर निकाली जाए, तो delta U बराबर minus q।",
+          "show": "ΔU = wad,  ΔU = −q"
+        },
+        {
+          "say": "और closed system में जहाँ q heat दी जाए और system w work करे, वहाँ delta U बराबर q minus w।",
+          "show": "Closed: *ΔU = q − w*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Universe = system + surroundings",
+          "Open, closed, isolated",
+          "State function: path doesn't matter",
+          "ΔU = q + w  (added = positive)",
+          "Isolated: ΔU = 0"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो समेटते हैं। Universe मतलब system plus surroundings, और systems open, closed या isolated होते हैं। State functions सिर्फ़ state पर depend करते हैं। Internal energy heat और work से बदलती है, और first law कहता है delta U बराबर q plus w, इसलिए isolated system की energy constant रहती है।",
+          "show": "The first law, *in brief*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: expansion का work, enthalpy, और calorimeter heat कैसे मापता है।",
+          "show": "Next: *enthalpy*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-05-01-EN"
+}

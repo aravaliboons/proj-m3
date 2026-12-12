@@ -1,0 +1,1271 @@
+{
+  "id": "C11-05-02-HI",
+  "format": "long",
+  "title": "खुले flask में नापी heat असल में क्या है? Enthalpy",
+  "sources": [
+    "NCERT Chemistry Part I, Thermodynamics (kech105, Reprint 2026-27): pressure-volume work: one mole of ideal gas in a cylinder with a frictionless piston, external pressure pex, piston moves distance l, area A, delta V = l x A; w = -pex delta V = -pex(Vf - Vi); compression: Vf - Vi negative, w positive (work done on the system). Reversible process: can be reversed at any moment by an infinitesimal change, proceeds infinitely slowly through equilibrium states; others irreversible. Isothermal reversible: w = -2.303 nRT log(Vf/Vi). Free expansion (pex = 0): no work. Worked case: 2 L ideal gas at 10 atm expands isothermally at 25 C to 10 L: into vacuum q = w = 0; against constant 1 atm q = -w = 8 litre-atm; reversibly (1 mol) q = -w = 39.366 L atm. At constant volume delta U = qV. Enthalpy: most reactions in flasks/test tubes at constant atmospheric pressure; H = U + pV (Greek enthalpien, to warm or heat content); delta H = qp, state function; delta H negative exothermic, positive endothermic; delta H = delta U + p delta V; difference small for solids/liquids, significant with gases: delta H = delta U + delta ng RT, delta ng = moles of gaseous products minus moles of gaseous reactants; water vaporisation 1 bar 100 C: delta H = 41 kJ/mol, delta U = 41.00 - 3.096 = 37.904 kJ/mol. Extensive (depends on amount: mass, volume, internal energy, enthalpy, heat capacity) vs intensive (temperature, density, pressure); gas at V, T partitioned: each half V/2, still T; molar property = extensive/n is intensive. Heat capacity: q = C delta T; large C small temperature rise; water has a large heat capacity; molar heat capacity Cm = C/n; specific heat c: q = c m delta T; Cp - CV = R for an ideal gas. Calorimetry: bomb calorimeter, steel vessel (bomb) in a water bath, substance burnt in pure dioxygen, sealed so constant volume, no work, gives delta U; 1 g graphite burnt, 298 K to 299 K, heat capacity of calorimeter 20.7 kJ/K: q = -20.7 kJ per g; times 12.0 g/mol = -2.48 x 10^2 kJ/mol; delta ng = 0 so delta H = delta U. Constant-pressure calorimeter (atmospheric pressure) measures qp = delta rH (heat or enthalpy of reaction); exothermic qp and delta rH negative, endothermic positive."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Open flask, new quantity",
+      "data": {
+        "emoji": "🧪"
+      },
+      "lines": [
+        {
+          "say": "ज़्यादातर reactions बंद डिब्बों में नहीं होते। वो खुले flasks और test tubes में होते हैं, जहाँ gases हवा को धकेल सकती हैं। तो जो heat हम मापते हैं, वो पूरी तरह internal energy का बदलाव नहीं है। तो फिर वो क्या है?",
+          "show": "Open flask: what *heat* do we measure?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज हम मिलेंगे expansion work से, enthalpy नाम की एक नई quantity से, heat capacity से, और heat मापने वाले calorimeters से।",
+          "show": "Work, *enthalpy*, calorimetry"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Work of expansion",
+      "data": {
+        "view": [
+          1000,
+          450
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                860,
+                90
+              ],
+              [
+                120,
+                90
+              ],
+              [
+                120,
+                330
+              ],
+              [
+                860,
+                330
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                560,
+                94
+              ],
+              [
+                594,
+                94
+              ],
+              [
+                594,
+                326
+              ],
+              [
+                560,
+                326
+              ]
+            ],
+            "stroke": "#e8ecff",
+            "fill": "#e8ecff55",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                594,
+                210
+              ],
+              [
+                820,
+                210
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 8,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 227.4,
+            "y": 308.0,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 186.0,
+            "y": 253.4,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 169.1,
+            "y": 156.5,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 545.6,
+            "y": 148.4,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 398.4,
+            "y": 201.3,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 320.7,
+            "y": 208.9,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 213.2,
+            "y": 280.1,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 170.9,
+            "y": 153.6,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 142.2,
+            "y": 160.6,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 302.0,
+            "y": 295.2,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 290.2,
+            "y": 128.1,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 240.4,
+            "y": 314.2,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 160.0,
+            "y": 235.5,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 289.4,
+            "y": 244.1,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 273.4,
+            "y": 250.6,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 339.0,
+            "y": 241.7,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 505.4,
+            "y": 227.3,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 192.6,
+            "y": 117.6,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                790,
+                160
+              ],
+              [
+                620,
+                160
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 710,
+            "y": 140,
+            "t": "pex",
+            "size": 32,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 380,
+            "t": "gas: volume V, pressure p",
+            "size": 26,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                560,
+                60
+              ],
+              [
+                560,
+                75
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                60
+              ],
+              [
+                420,
+                75
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                560,
+                55
+              ],
+              [
+                420,
+                55
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 490,
+            "y": 40,
+            "t": "l",
+            "size": 32,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 420,
+            "t": "w = −pex ΔV",
+            "size": 40,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "External pressure pushes the piston",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Volume change = l × A",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Compression: ΔV < 0, so w > 0",
+            "line": 2,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक cylinder में ideal gas का एक mole सोचो, जो frictionless piston से बंद है। एक external pressure, p external, piston को अंदर धकेलता है।",
+          "show": "Gas + *frictionless piston*"
+        },
+        {
+          "say": "Piston l दूरी खिसकता है, और उसका area A है, तो volume l गुणा A बदलता है। Gas पर किया गया work force गुणा distance है, जो निकलता है minus p external गुणा delta V।",
+          "show": "w = −pex ΔV",
+          "tone": "key"
+        },
+        {
+          "say": "Minus sign क्यों? Compression में final volume छोटा होता है, तो delta V negative है। Minus गुणा minus से work positive आता है: system पर work हुआ, ठीक जैसा हमारा sign rule कहता है।",
+          "show": "Compression: *w positive*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "One expansion, three ways",
+      "data": {
+        "headers": [
+          "2 L → 10 L, 25 °C",
+          "q = −w"
+        ],
+        "rows": [
+          [
+            "Into vacuum (pex = 0)",
+            "*0*"
+          ],
+          [
+            "Against 1 atm",
+            "8 L atm"
+          ],
+          [
+            "Reversible, 1 mol",
+            "≈ 39.37 L atm"
+          ]
+        ],
+        "rowLines": [
+          1,
+          2,
+          2
+        ],
+        "footer": "Isothermal reversible: w = −2.303 nRT log(Vf / Vi)"
+      },
+      "lines": [
+        {
+          "say": "कोई process reversible है अगर किसी भी पल एक बहुत ही छोटा सा बदलाव उसे उल्टा कर सके। वो बहुत ही धीरे चलता है, equilibrium states की एक chain से होकर। बाकी सब processes irreversible हैं। Isothermal reversible बदलाव के लिए w बराबर minus दो दशमलव तीन शून्य तीन n R T log, V final बटा V initial।",
+          "show": "Reversible: *infinitely slow*",
+          "tone": "key"
+        },
+        {
+          "say": "अब पच्चीस degree Celsius पर, दस atmosphere पर, दो litre ideal gas लो, और उसे isothermally दस litre तक फैलने दो। Vacuum में फैले, तो external pressure zero है। ये free expansion है: न कोई work होता है, न कोई heat absorb होती है।",
+          "show": "Free expansion: *w = 0*"
+        },
+        {
+          "say": "Constant एक atmosphere के ख़िलाफ़, absorb हुई heat minus w के बराबर है, आठ litre-atmosphere। एक mole के साथ reversibly करें, तो ये लगभग उनतालीस दशमलव तीन सात litre-atmosphere आता है। शुरुआत वही, अंत वही, पर work और heat अलग!",
+          "show": "Same change, *different q and w*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Enthalpy",
+      "data": {
+        "formula": "H = U + pV",
+        "size": 110,
+        "terms": [
+          [
+            "ΔH",
+            "= qp, heat at constant pressure"
+          ],
+          [
+            "ΔU",
+            "= qV, heat at constant volume"
+          ],
+          [
+            "Sign",
+            "exothermic −, endothermic +"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Constant volume पर expansion work नहीं होता, तो absorb हुई heat सिर्फ़ delta U है। लेकिन constant pressure पर energy का कुछ हिस्सा atmosphere को पीछे धकेलने में जाता है। इसलिए हम एक नया state function define करते हैं, enthalpy: H बराबर U plus p V। ये नाम एक Greek शब्द से आया है जिसका मतलब है गरम करना।",
+          "show": "H = U + pV",
+          "tone": "key"
+        },
+        {
+          "say": "Constant pressure पर absorb हुई heat enthalpy के बदलाव के बराबर है: delta H बराबर q p। क्योंकि U, p और V state functions हैं, H भी state function है।",
+          "show": "ΔH = qp  (constant pressure)",
+          "tone": "key"
+        },
+        {
+          "say": "Exothermic reaction, जो heat देता है, उसका delta H negative होता है। Endothermic reaction, जो heat absorb करता है, उसका delta H positive होता है।",
+          "show": "Exothermic ΔH *−*, endothermic ΔH *+*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Linking ΔH and ΔU",
+      "data": {
+        "formula": "ΔH = ΔU + ΔngRT",
+        "size": 96,
+        "terms": [
+          [
+            "Δng",
+            "gas moles: products − reactants"
+          ],
+          [
+            "Water, 100 °C",
+            "ΔH = 41 kJ mol⁻¹"
+          ],
+          [
+            "So",
+            "ΔU = 41.00 − 3.10 ≈ 37.9 kJ mol⁻¹"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Solids और liquids में volume लगभग नहीं बदलता, तो delta H और delta U लगभग बराबर होते हैं। Gases में फ़र्क मायने रखता है। Ideal gas law से, delta H बराबर delta U plus delta n g R T।",
+          "show": "ΔH = ΔU + Δng RT",
+          "tone": "key"
+        },
+        {
+          "say": "Delta n g मतलब gaseous products के moles minus gaseous reactants के moles। जैसे, एक bar और सौ degree पर एक mole पानी को vapour बनाने का delta H इकतालीस kilojoule per mole है। एक mole gas बनती है, तो delta U लगभग इकतालीस minus तीन दशमलव एक, यानी सैंतीस दशमलव नौ kilojoule per mole।",
+          "show": "Water: ΔU ≈ *37.9 kJ/mol*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Extensive or intensive?",
+      "data": {
+        "view": [
+          1000,
+          420
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                60
+              ],
+              [
+                440,
+                60
+              ],
+              [
+                440,
+                340
+              ],
+              [
+                60,
+                340
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#4fd1ff14",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 390,
+            "t": "V, T",
+            "size": 36,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "dot",
+            "x": 233.2,
+            "y": 215.1,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 399.3,
+            "y": 191.3,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 252.8,
+            "y": 222.0,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 139.0,
+            "y": 203.0,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 295.7,
+            "y": 273.8,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 107.1,
+            "y": 150.5,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 105.9,
+            "y": 278.0,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 318.1,
+            "y": 84.6,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 419.7,
+            "y": 317.1,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 304.2,
+            "y": 229.1,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 129.4,
+            "y": 77.8,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 260.0,
+            "y": 89.0,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 141.0,
+            "y": 135.0,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 84.6,
+            "y": 190.9,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 229.1,
+            "y": 286.3,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 256.7,
+            "y": 235.4,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 249.9,
+            "y": 240.9,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 235.0,
+            "y": 144.1,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                560,
+                60
+              ],
+              [
+                940,
+                60
+              ],
+              [
+                940,
+                340
+              ],
+              [
+                560,
+                340
+              ]
+            ],
+            "stroke": "#ffcc33",
+            "fill": "#ffcc3314",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                750,
+                60
+              ],
+              [
+                750,
+                340
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 655,
+            "y": 390,
+            "t": "V/2, T",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 845,
+            "y": 390,
+            "t": "V/2, T",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "dot",
+            "x": 650.9,
+            "y": 239.7,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 682.0,
+            "y": 109.9,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 575.8,
+            "y": 168.4,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 618.4,
+            "y": 278.2,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 685.9,
+            "y": 225.6,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 664.4,
+            "y": 240.7,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 597.5,
+            "y": 184.9,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 600.3,
+            "y": 302.3,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 583.5,
+            "y": 280.3,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 806.0,
+            "y": 246.7,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 874.8,
+            "y": 288.0,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 794.1,
+            "y": 132.1,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 787.8,
+            "y": 130.7,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 882.9,
+            "y": 106.8,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 850.1,
+            "y": 127.9,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 811.7,
+            "y": 182.8,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 899.7,
+            "y": 227.3,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 766.3,
+            "y": 143.5,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Split the gas: V halves, T stays",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Extensive: m, V, U, H, C.  Intensive: T, ρ, p",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "T temperature पर V volume वाली एक gas लो।",
+          "show": "Gas: volume V, temperature T"
+        },
+        {
+          "say": "अब बीच में एक partition लगाओ। हर आधे हिस्से का volume आधा है, पर temperature अब भी T है। तो volume extensive है: ये matter की मात्रा पर depend करता है। Temperature intensive है: ये नहीं करता।",
+          "show": "Volume *extensive*, temperature *intensive*",
+          "tone": "key"
+        },
+        {
+          "say": "Mass, volume, internal energy, enthalpy और heat capacity extensive हैं। Temperature, density और pressure intensive हैं। और molar quantity, यानी extensive value बटा moles, intensive बन जाती है।",
+          "show": "Per mole → *intensive*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Heat capacity",
+      "data": {
+        "formula": "q = c × m × ΔT",
+        "size": 96,
+        "terms": [
+          [
+            "C",
+            "heat capacity (q = C ΔT)"
+          ],
+          [
+            "c",
+            "specific heat, per unit mass"
+          ],
+          [
+            "Ideal gas",
+            "Cp − Cv = R"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Heat temperature बढ़ने के रूप में दिखती है, और ये बढ़त heat के proportional होती है: q बराबर C delta T। Constant C heat capacity है।",
+          "show": "q = C ΔT",
+          "tone": "key"
+        },
+        {
+          "say": "अगर C बड़ा है, तो दी गई heat से temperature थोड़ा ही बढ़ता है। पानी की heat capacity बड़ी है: उसे गरम करने में बहुत energy लगती है।",
+          "show": "Large C → *small* rise"
+        },
+        {
+          "say": "Per mole heat capacity, molar heat capacity है। Per unit mass, ये specific heat, c है, तो q बराबर c गुणा m गुणा delta T। और ideal gas के लिए, C p minus C v बराबर R।",
+          "show": "q = c m ΔT;  Cp − Cv = R",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The bomb calorimeter",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180,
+                60
+              ],
+              [
+                820,
+                60
+              ],
+              [
+                820,
+                400
+              ],
+              [
+                180,
+                400
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#4fd1ff22",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 100,
+            "t": "water bath",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                380,
+                170
+              ],
+              [
+                620,
+                170
+              ],
+              [
+                620,
+                360
+              ],
+              [
+                380,
+                360
+              ]
+            ],
+            "stroke": "#9aa4c7",
+            "fill": "#9aa4c733",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 270,
+            "t": "steel bomb",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 315,
+            "t": "sample + O₂",
+            "size": 26,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                720,
+                20
+              ],
+              [
+                720,
+                300
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 720,
+            "y": 300,
+            "r": 12,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 735,
+            "y": 30,
+            "t": "thermometer",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                20
+              ],
+              [
+                260,
+                330
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                330
+              ],
+              [
+                290,
+                330
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 255,
+            "y": 30,
+            "t": "stirrer",
+            "size": 22,
+            "anchor": "end",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 450,
+            "t": "sealed: ΔV = 0  →  measures ΔU",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Heat goes into the water",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Sealed bomb: no expansion work",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "q = −C ΔT = −20.7 kJ/K × 1 K",
+            "line": 2,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "× 12.0 g/mol, Δng = 0",
+            "line": 3,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Energy के बदलाव मापने के लिए हम calorimetry use करते हैं। Bomb calorimeter में bomb नाम का एक steel vessel पानी के bath में रखा होता है। Sample उसके अंदर pure oxygen में जलता है, और heat पानी में जाती है, जिसका temperature हम देखते हैं।",
+          "show": "Steel *bomb* in a water bath"
+        },
+        {
+          "say": "Bomb sealed है, तो उसका volume नहीं बदल सकता। कोई work नहीं होता, gases बनें तब भी। इसलिए मापी गई heat delta U है।",
+          "show": "Constant volume → *ΔU*",
+          "tone": "key"
+        },
+        {
+          "say": "उदाहरण: एक gram graphite जलता है, और temperature दो सौ अट्ठानवे से दो सौ निन्यानवे kelvin हो जाता है। Calorimeter की heat capacity बीस दशमलव सात kilojoule per kelvin है, तो reaction ने बीस दशमलव सात kilojoule दिए।",
+          "show": "1 g graphite: *−20.7 kJ*"
+        },
+        {
+          "say": "Graphite के एक mole, यानी बारह gram के लिए, ये लगभग minus दो सौ अड़तालीस kilojoule per mole है। यहाँ gas के moles नहीं बदलते, तो delta H बराबर delta U।",
+          "show": "ΔH = ΔU ≈ −2.48 × 10² kJ mol⁻¹",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Two calorimeters",
+      "data": {
+        "headers": [
+          "Calorimeter",
+          "Condition",
+          "Measures"
+        ],
+        "rows": [
+          [
+            "Bomb (sealed)",
+            "constant V",
+            "ΔU = qV"
+          ],
+          [
+            "Open to air",
+            "constant p",
+            "ΔH = qp"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0
+        ],
+        "footer": "Exothermic: ΔrH < 0.  Endothermic: ΔrH > 0"
+      },
+      "lines": [
+        {
+          "say": "Delta H सीधे मापने के लिए हम atmosphere के लिए खुला calorimeter use करते हैं, constant pressure पर। वहाँ absorb हुई या दी गई heat को heat of reaction, या enthalpy of reaction कहते हैं।",
+          "show": "Constant pressure → *ΔrH*",
+          "tone": "key"
+        },
+        {
+          "say": "Exothermic reaction में system heat खोता है, तो q p और delta r H negative हैं। Endothermic reaction में दोनों positive हैं।",
+          "show": "Lose heat → *negative*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "w = −pex ΔV;  free expansion: w = 0",
+          "H = U + pV;  ΔH = qp",
+          "ΔH = ΔU + ΔngRT",
+          "q = C ΔT;  Cp − Cv = R",
+          "Bomb → ΔU;  open → ΔH"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "छोटे में: expansion work minus p external गुणा delta V है। Enthalpy, यानी U plus p V, constant pressure पर heat है, और delta H बराबर delta U plus delta n g R T। Heat capacity heat को temperature की बढ़त से जोड़ती है। Bomb calorimeter delta U देता है, और खुला calorimeter delta H।",
+          "show": "Enthalpy in *sixty seconds*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे आ रहा है: reaction enthalpies, formation enthalpies, और Hess's law।",
+          "show": "Next: *Hess's law*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "C11-05-02-EN"
+}
