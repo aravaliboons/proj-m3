@@ -1,0 +1,1191 @@
+{
+ "id": "C11-01-02-EN",
+ "format": "long",
+ "title": "SI Units, Significant Figures & Unit Conversion",
+ "sources": [
+  "NCERT Chemistry Part I, Some Basic Concepts of Chemistry (kech101, Reprint 2026-27): physical properties (colour, odour, melting point, boiling point, density) measured without changing identity; chemical properties (composition, combustibility, reactivity with acids and bases) need a chemical change; a measurement = number + unit (room length 6 m); English and Metric systems, metric based on decimals; SI established 1960 by the 11th General Conference on Weights and Measures; seven base quantities and units: length metre m, mass kilogram kg, time second s, electric current ampere A, thermodynamic temperature kelvin K, amount of substance mole mol, luminous intensity candela cd; prefixes pico 1e-12, nano 1e-9, micro 1e-6, milli 1e-3, centi 1e-2, deci 1e-1, kilo 1e3, mega 1e6, giga 1e9 (etc.); mass = amount of matter, constant; weight = force of gravity, varies with place; 1 kg = 1000 g; volume m3, cm3, dm3; litre not SI; 1 L = 1000 mL, 1000 cm3 = 1 dm3; density = mass/volume, SI kg m-3, usually g cm-3; higher density = particles more closely packed; temperature scales degC, degF, K; water freezes 0 degC and boils 100 degC, fahrenheit 32 to 212; degF = 9/5 degC + 32; K = degC + 273.15; negative kelvin not possible. Scientific notation N x 10^n with N between 1.000 and 9.999; 232.508 = 2.32508e2; 0.00016 = 1.6e-4; hydrogen atom mass 0.00000000000000000000000166 g; 602,200,000,000,000,000,000,000 molecules in 2 g hydrogen gas. Significant figures = certain digits + one uncertain digit (11.2 mL); rules: non-zero digits significant (285 cm: 3); leading zeros not (0.0052: 2); zeros between non-zero digits are (2.005: 4); trailing zeros after a decimal point are (0.200 g: 3); without a decimal point not (100: 1); 100.0: 4; counted numbers (20 eggs) exact, infinite. Precision = closeness of measurements to each other; accuracy = agreement with the true value; true 2.00 g; student A 1.95, 1.93 (precise, not accurate); B 1.94, 2.05 (neither); C 2.01, 1.99 (both). Addition: 12.11 + 18.0 + 1.012 = 31.122 -> 31.1; multiplication 2.5 x 1.25 = 3.125 -> 3.1; rounding 1.386 -> 1.39, 4.334 -> 4.33, 6.35 -> 6.4, 6.25 -> 6.2. Dimensional analysis (unit factor method): 1 in = 2.54 cm, 3 in = 7.62 cm; 2 days x 24 h/day x 60 min/h x 60 s/min = 172800 s"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "A number needs a unit",
+   "data": {
+    "emoji": "📏"
+   },
+   "lines": [
+    {
+     "say": "If I tell you a room is six long, what does that mean? Six metres? Six inches? A number alone tells you nothing.",
+     "show": "Six *what*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today: SI units, scientific notation, significant figures, and converting units the easy way.",
+     "show": "Measuring in *chemistry*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Physical or chemical?",
+   "data": {
+    "headers": [
+     "Property",
+     "Examples",
+     "Measuring it"
+    ],
+    "rows": [
+     [
+      "Physical",
+      "Colour, odour, m.p., b.p., density",
+      "No change in identity"
+     ],
+     [
+      "Chemical",
+      "Combustibility, reactivity",
+      "Needs a chemical change"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ],
+    "footer": "Measurement = *number + unit*  (6 m)",
+    "footerLine": 2
+   },
+   "lines": [
+    {
+     "say": "Every substance has its own properties, and they come in two kinds. Physical properties, like colour, odour, melting point, boiling point and density, can be measured without changing what the substance is.",
+     "show": "Physical: identity *unchanged*",
+     "tone": "key"
+    },
+    {
+     "say": "Chemical properties, like composition, combustibility, and reactivity with acids and bases, can only be observed when a chemical change takes place.",
+     "show": "Chemical: needs a *chemical change*",
+     "tone": "key"
+    },
+    {
+     "say": "To measure a property, we write a number followed by a unit. A room six metres long is written six m: six is the number, and m stands for metre.",
+     "show": "Number + *unit*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The seven SI base units",
+   "data": {
+    "headers": [
+     "Quantity",
+     "Unit",
+     "Symbol"
+    ],
+    "rows": [
+     [
+      "Length",
+      "metre",
+      "m"
+     ],
+     [
+      "Mass",
+      "kilogram",
+      "kg"
+     ],
+     [
+      "Time",
+      "second",
+      "s"
+     ],
+     [
+      "Electric current",
+      "ampere",
+      "A"
+     ],
+     [
+      "Temperature",
+      "kelvin",
+      "K"
+     ],
+     [
+      "Amount of substance",
+      "mole",
+      "mol"
+     ],
+     [
+      "Luminous intensity",
+      "candela",
+      "cd"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "footer": "All other units are *derived*",
+    "footerLine": 2
+   },
+   "lines": [
+    {
+     "say": "Different parts of the world once used different systems, like the English system and the metric system. So in nineteen sixty, scientists agreed on one common system: the International System of Units, or SI.",
+     "show": "One system: *SI* (1960)"
+    },
+    {
+     "say": "SI has seven base units: the metre for length, the kilogram for mass, the second for time, and the ampere for electric current.",
+     "show": "metre · kilogram · second · ampere"
+    },
+    {
+     "say": "Then the kelvin for temperature, the mole for amount of substance, and the candela for luminous intensity. Every other quantity, like speed, volume or density, is derived from these seven.",
+     "show": "kelvin · *mole* · candela",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Prefixes: big and small",
+   "data": {
+    "headers": [
+     "Prefix",
+     "Symbol",
+     "Multiple"
+    ],
+    "rows": [
+     [
+      "pico",
+      "p",
+      "10⁻¹²"
+     ],
+     [
+      "nano",
+      "n",
+      "10⁻⁹"
+     ],
+     [
+      "micro",
+      "μ",
+      "10⁻⁶"
+     ],
+     [
+      "milli",
+      "m",
+      "10⁻³"
+     ],
+     [
+      "centi",
+      "c",
+      "10⁻²"
+     ],
+     [
+      "kilo",
+      "k",
+      "10³"
+     ],
+     [
+      "mega",
+      "M",
+      "10⁶"
+     ],
+     [
+      "giga",
+      "G",
+      "10⁹"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "SI also uses prefixes for multiples and fractions of a unit. Milli means ten to the minus three, micro ten to the minus six, nano ten to the minus nine, and pico ten to the minus twelve.",
+     "show": "Small: milli, micro, nano, *pico*"
+    },
+    {
+     "say": "On the large side, kilo means a thousand, mega a million, and giga ten to the power nine.",
+     "show": "Large: kilo, mega, *giga*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Mass, volume and density",
+   "data": {
+    "formula": "Density = Mass / Volume",
+    "size": 96,
+    "terms": [
+     [
+      "SI unit",
+      "kg m⁻³  (lab: g cm⁻³)"
+     ],
+     [
+      "Volume",
+      "1 L = 1000 mL;  1000 cm³ = 1 dm³"
+     ],
+     [
+      "Mass",
+      "1 kg = 1000 g"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Mass is the amount of matter in a substance, and it stays constant. Weight is the force of gravity on it, so it can change from place to place. In the lab we mostly use grams: one kilogram is a thousand grams.",
+     "show": "Mass ≠ *weight*",
+     "tone": "emph"
+    },
+    {
+     "say": "Volume is measured in cubic metres in SI, but labs use cubic centimetres and cubic decimetres. The litre is not an SI unit, but it's common: one litre is a thousand millilitres, and a thousand cubic centimetres make one cubic decimetre.",
+     "show": "1 L = *1000 mL*"
+    },
+    {
+     "say": "Density is mass per unit volume. Its SI unit is kilogram per cubic metre, but chemists usually use grams per cubic centimetre. A higher density means the particles are packed more closely.",
+     "show": "Density = mass / volume",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Three temperature scales",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        128,
+        70
+       ],
+       [
+        172,
+        70
+       ],
+       [
+        172,
+        390
+       ],
+       [
+        128,
+        390
+       ]
+      ],
+      "stroke": "#4fd1ff",
+      "fill": "#ffffff08",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 150,
+      "y": 405,
+      "r": 26,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        150,
+        395
+       ],
+       [
+        150,
+        160
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 12,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        110,
+        110
+       ],
+       [
+        190,
+        110
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        110,
+        330
+       ],
+       [
+        190,
+        330
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 200,
+      "y": 120,
+      "t": "100 °C",
+      "size": 28,
+      "anchor": "start",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "text",
+      "x": 200,
+      "y": 340,
+      "t": "0 °C",
+      "size": 28,
+      "anchor": "start",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "text",
+      "x": 150,
+      "y": 40,
+      "t": "Celsius",
+      "size": 32,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        448,
+        70
+       ],
+       [
+        492,
+        70
+       ],
+       [
+        492,
+        390
+       ],
+       [
+        448,
+        390
+       ]
+      ],
+      "stroke": "#ffcc33",
+      "fill": "#ffffff08",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 470,
+      "y": 405,
+      "r": 26,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        470,
+        395
+       ],
+       [
+        470,
+        160
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 12,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        430,
+        110
+       ],
+       [
+        510,
+        110
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        430,
+        330
+       ],
+       [
+        510,
+        330
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 520,
+      "y": 120,
+      "t": "212 °F",
+      "size": 28,
+      "anchor": "start",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 520,
+      "y": 340,
+      "t": "32 °F",
+      "size": 28,
+      "anchor": "start",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 470,
+      "y": 40,
+      "t": "Fahrenheit",
+      "size": 32,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        768,
+        70
+       ],
+       [
+        812,
+        70
+       ],
+       [
+        812,
+        390
+       ],
+       [
+        768,
+        390
+       ]
+      ],
+      "stroke": "#7ee787",
+      "fill": "#ffffff08",
+      "op": 1,
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 790,
+      "y": 405,
+      "r": 26,
+      "color": "#7ee787",
+      "line": 2
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        790,
+        395
+       ],
+       [
+        790,
+        160
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 12,
+      "line": 2
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        750,
+        110
+       ],
+       [
+        830,
+        110
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 2
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        750,
+        330
+       ],
+       [
+        830,
+        330
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 840,
+      "y": 120,
+      "t": "373.15 K",
+      "size": 28,
+      "anchor": "start",
+      "line": 2,
+      "color": "#7ee787"
+     },
+     {
+      "k": "text",
+      "x": 840,
+      "y": 340,
+      "t": "273.15 K",
+      "size": 28,
+      "anchor": "start",
+      "line": 2,
+      "color": "#7ee787"
+     },
+     {
+      "k": "text",
+      "x": 790,
+      "y": 40,
+      "t": "Kelvin",
+      "size": 32,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#7ee787"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 470,
+      "t": "top mark: water boils  ·  bottom mark: water freezes",
+      "size": 24,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#b9c3ff"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Celsius: water freezes at 0, boils at 100",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "t": "°F = (9/5) °C + 32",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "K = °C + 273.15   (never negative)",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Temperature is measured on three common scales. On the Celsius scale, water freezes at zero and boils at a hundred degrees.",
+     "show": "Celsius: *0* to *100*"
+    },
+    {
+     "say": "On the Fahrenheit scale, the same two points are thirty-two and two hundred and twelve. Degrees Fahrenheit equal nine fifths of degrees Celsius, plus thirty-two.",
+     "show": "°F = (9/5) °C + 32",
+     "tone": "key"
+    },
+    {
+     "say": "The kelvin is the SI unit. Kelvin equals degrees Celsius plus two seventy-three point one five. Celsius can go negative, but a negative kelvin temperature is not possible.",
+     "show": "K = °C + *273.15*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Scientific notation",
+   "data": {
+    "formula": "N × 10ⁿ",
+    "size": 120,
+    "terms": [
+     [
+      "N",
+      "between 1.000… and 9.999…"
+     ],
+     [
+      "232.508",
+      "2.32508 × 10²"
+     ],
+     [
+      "0.00016",
+      "1.6 × 10⁻⁴"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Chemists deal with tiny masses and huge numbers. A hydrogen atom weighs about zero point zero zero zero... with twenty-three zeros after the point, then one six six grams. Writing all those zeros is a nightmare.",
+     "show": "Too many *zeros*!",
+     "tone": "question"
+    },
+    {
+     "say": "So we use scientific notation: N times ten to the power n, where N is between one and nine point nine nine nine. Two hundred thirty-two point five zero eight becomes two point three two five zero eight times ten squared: the decimal moved two places left.",
+     "show": "N × 10ⁿ",
+     "tone": "key"
+    },
+    {
+     "say": "And zero point zero zero zero one six becomes one point six times ten to the minus four: the decimal moved four places right.",
+     "show": "0.00016 = *1.6 × 10⁻⁴*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Counting significant figures",
+   "data": {
+    "headers": [
+     "Number",
+     "Rule",
+     "Sig. figs"
+    ],
+    "rows": [
+     [
+      "285 cm",
+      "Non-zero digits count",
+      "3"
+     ],
+     [
+      "0.0052",
+      "Leading zeros don't",
+      "2"
+     ],
+     [
+      "2.005",
+      "Zeros between count",
+      "4"
+     ],
+     [
+      "0.200 g",
+      "Trailing zeros after decimal",
+      "3"
+     ],
+     [
+      "100",
+      "No decimal point",
+      "1"
+     ],
+     [
+      "20 eggs",
+      "Exact count",
+      "∞"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     2,
+     2,
+     2,
+     3
+    ]
+   },
+   "lines": [
+    {
+     "say": "Every measurement has some uncertainty. Significant figures are the digits we know for certain, plus one last digit that is estimated. In eleven point two millilitres, the eleven is certain and the two is uncertain.",
+     "show": "Certain digits + *one* uncertain",
+     "tone": "key"
+    },
+    {
+     "say": "The rules: all non-zero digits count. Zeros before the first non-zero digit don't count; they only mark the decimal point. So zero point zero zero five two has just two significant figures.",
+     "show": "Leading zeros: *don't count*"
+    },
+    {
+     "say": "Zeros between non-zero digits do count: two point zero zero five has four. Zeros at the end count only if there's a decimal point: zero point two zero zero has three, but a plain one hundred has just one.",
+     "show": "Trailing zeros need a *decimal point*",
+     "tone": "emph"
+    },
+    {
+     "say": "And counted objects, like twenty eggs, are exact. They have infinite significant figures.",
+     "show": "Counted numbers: *exact*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Precision vs accuracy",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        70
+       ],
+       [
+        500.0,
+        420
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 3,
+      "line": 0,
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 500.0,
+      "y": 50,
+      "t": "true value 2.00 g",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 100.0,
+      "y": 470,
+      "t": "1.90",
+      "size": 24,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "k": "text",
+      "x": 300.0,
+      "y": 470,
+      "t": "1.95",
+      "size": 24,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "k": "text",
+      "x": 500.0,
+      "y": 470,
+      "t": "2.00",
+      "size": 24,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "k": "text",
+      "x": 700.0,
+      "y": 470,
+      "t": "2.05",
+      "size": 24,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "k": "text",
+      "x": 900.0,
+      "y": 470,
+      "t": "2.10",
+      "size": 24,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        140
+       ],
+       [
+        900,
+        140
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 2,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 60,
+      "y": 150,
+      "t": "A",
+      "size": 32,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "dot",
+      "x": 300.0,
+      "y": 140,
+      "r": 12,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 220.0,
+      "y": 140,
+      "r": 12,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 900,
+      "y": 118,
+      "t": "precise, not accurate",
+      "size": 22,
+      "anchor": "end",
+      "line": 1,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        255
+       ],
+       [
+        900,
+        255
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 2,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 60,
+      "y": 265,
+      "t": "B",
+      "size": 32,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#ff6b6b"
+     },
+     {
+      "k": "dot",
+      "x": 260.0,
+      "y": 255,
+      "r": 12,
+      "color": "#ff6b6b",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 700.0,
+      "y": 255,
+      "r": 12,
+      "color": "#ff6b6b",
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 900,
+      "y": 233,
+      "t": "neither",
+      "size": 22,
+      "anchor": "end",
+      "line": 2,
+      "color": "#ff6b6b"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        370
+       ],
+       [
+        900,
+        370
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 2,
+      "line": 3
+     },
+     {
+      "k": "text",
+      "x": 60,
+      "y": 380,
+      "t": "C",
+      "size": 32,
+      "anchor": "middle",
+      "line": 3,
+      "color": "#7ee787"
+     },
+     {
+      "k": "dot",
+      "x": 540.0,
+      "y": 370,
+      "r": 12,
+      "color": "#7ee787",
+      "line": 3
+     },
+     {
+      "k": "dot",
+      "x": 460.0,
+      "y": 370,
+      "r": 12,
+      "color": "#7ee787",
+      "line": 3
+     },
+     {
+      "k": "text",
+      "x": 900,
+      "y": 348,
+      "t": "precise and accurate",
+      "size": 22,
+      "anchor": "end",
+      "line": 3,
+      "color": "#7ee787"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Precision: close to each other  ·  Accuracy: close to the truth",
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "A: 1.95, 1.93 g",
+      "line": 1,
+      "color": "#4fd1ff"
+     },
+     {
+      "t": "B: 1.94, 2.05 g",
+      "line": 2,
+      "color": "#ff6b6b"
+     },
+     {
+      "t": "C: 2.01, 1.99 g",
+      "line": 3,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Precision is how close repeated measurements are to each other. Accuracy is how close a value is to the true value. Say the true mass is two point zero zero grams.",
+     "show": "Precision ≠ *accuracy*",
+     "tone": "key"
+    },
+    {
+     "say": "Student A gets one point nine five and one point nine three. Close to each other, so precise, but not accurate.",
+     "show": "A: precise, *not accurate*"
+    },
+    {
+     "say": "Student B gets one point nine four and two point zero five: neither precise nor accurate.",
+     "show": "B: *neither*"
+    },
+    {
+     "say": "Student C gets two point zero one and one point nine nine: both precise and accurate. That's the goal!",
+     "show": "C: *precise and accurate*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Calculating with significant figures",
+   "data": {
+    "headers": [
+     "Calculation",
+     "Raw answer",
+     "Reported"
+    ],
+    "rows": [
+     [
+      "12.11 + 18.0 + 1.012",
+      "31.122",
+      "31.1"
+     ],
+     [
+      "2.5 × 1.25",
+      "3.125",
+      "3.1"
+     ],
+     [
+      "Round 1.386",
+      "drop 6",
+      "1.39"
+     ],
+     [
+      "Round 4.334",
+      "drop 4",
+      "4.33"
+     ],
+     [
+      "Round 6.35",
+      "drop 5, 3 is odd",
+      "6.4"
+     ],
+     [
+      "Round 6.25",
+      "drop 5, 2 is even",
+      "6.2"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "When you add or subtract, the answer can't have more digits after the decimal point than the number with the fewest. Twelve point one one plus eighteen point zero plus one point zero one two gives thirty-one point one, not thirty-one point one two two.",
+     "show": "Add: fewest *decimal places*",
+     "tone": "key"
+    },
+    {
+     "say": "When you multiply or divide, keep as many significant figures as the measurement with the fewest. Two point five times one point two five is reported as three point one.",
+     "show": "Multiply: fewest *sig. figs*",
+     "tone": "key"
+    },
+    {
+     "say": "To round off: if the digit you drop is more than five, raise the one before it; if less than five, leave it. If it is exactly five, raise an odd digit but leave an even one. So six point three five becomes six point four, but six point two five becomes six point two.",
+     "show": "Drop a 5: *odd* goes up",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Converting units: unit factors",
+   "data": {
+    "steps": [
+     {
+      "text": "2 days",
+      "line": 1
+     },
+     {
+      "text": "48 h",
+      "via": "× 24 h/day",
+      "line": 1
+     },
+     {
+      "text": "2880 min",
+      "via": "× 60 min/h",
+      "line": 2
+     },
+     {
+      "text": "172800 s",
+      "via": "× 60 s/min",
+      "line": 2,
+      "tone": "good"
+     }
+    ],
+    "note": "Pick the factor whose numerator has the unit you want",
+    "noteLine": 0
+   },
+   "lines": [
+    {
+     "say": "To convert units, we use the unit factor method, also called dimensional analysis. Since one inch equals two point five four centimetres, the fraction two point five four centimetres over one inch equals one. Multiply three inches by it, and you get seven point six two centimetres.",
+     "show": "3 in × (2.54 cm / 1 in) = *7.62 cm*",
+     "tone": "key"
+    },
+    {
+     "say": "Units cancel just like numbers, so you can chain factors. How many seconds are in two days? Two days times twenty-four hours per day gives forty-eight hours.",
+     "show": "Chain the *unit factors*"
+    },
+    {
+     "say": "Times sixty minutes per hour, and times sixty seconds per minute: one hundred seventy-two thousand eight hundred seconds!",
+     "show": "2 days = *172800 s*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "7 SI base units + prefixes",
+     "Scientific notation: N × 10ⁿ",
+     "Sig. figs: certain digits + one estimated",
+     "Precision: repeatable;  accuracy: true value",
+     "Unit factors: units cancel like numbers"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Seven SI base units, with prefixes for big and small. Scientific notation tames huge numbers. Significant figures show how certain a measurement is. Precision means repeatable, accuracy means correct. And unit factors convert anything.",
+     "show": "Measurement in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: the laws of chemical combination, and the atomic theory they led to.",
+     "show": "Next: *laws of combination*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}
