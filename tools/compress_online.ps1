@@ -17,13 +17,17 @@ $up = 'F:\CollegeLancer-Vids\06_Upload'
 $src = "$up\_incoming\_src"
 $out = 'F:\CollegeLancer-Vids\07_Compressed'
 New-Item -ItemType Directory -Force $out, $src | Out-Null
-# Videos live in <class>\<language> folders in both 06_Upload and 07_Compressed:
-# class from the ID (C12-/P12- -> 'Class 12', C11-/P11- -> 'Class 11', anything else such as GS- -> 'General Science'),
-# language Hindi, or English for <id>-EN.
+# Videos live in <class>\<subject>\<language> folders in both 06_Upload and 07_Compressed:
+# class and subject from the ID (C12- -> 'Class 12\Chemistry', P11- -> 'Class 11\Physics', M12- -> 'Class 12\Maths',
+# anything without a class such as GS- -> 'General Science'), language Hindi, or English for <id>-EN.
+$subjects = @{ 'C' = 'Chemistry'; 'P' = 'Physics'; 'M' = 'Maths'; 'B' = 'Biology' }
 $langDirs = @{ 'EN' = 'English' }
 function Get-LangDir($id) {
   $l = ($id -split '-')[-1]; $lang = if ($langDirs.ContainsKey($l)) { $langDirs[$l] } else { 'Hindi' }
-  $cls = if ($id -match '^[A-Z]+(11|12)-') { "Class $($Matches[1])" } else { 'General Science' }
+  $cls = if ($id -match '^([A-Z]+)(11|12)-') {
+    $s = if ($subjects.ContainsKey($Matches[1])) { $subjects[$Matches[1]] } else { $Matches[1] }
+    Join-Path "Class $($Matches[2])" $s
+  } else { 'General Science' }
   Join-Path $cls $lang
 }
 function Get-UpFile($id) { $d = Get-LangDir $id; Get-ChildItem (Join-Path $up $d) -Filter "$id - *.mp4" | Select-Object -First 1 }
