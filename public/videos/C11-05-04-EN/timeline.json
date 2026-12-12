@@ -1,0 +1,711 @@
+{
+  "id": "C11-05-04-EN",
+  "format": "long",
+  "title": "Combustion, Bond & Lattice Enthalpy",
+  "sources": [
+    "NCERT Chemistry Part I, Thermodynamics (kech105, Reprint 2026-27): standard enthalpy of combustion: enthalpy change per mole when a substance undergoes combustion, all in standard states; combustion exothermic, important in industry and rocketry; cooking gas mostly butane, complete combustion of 1 mol releases 2658 kJ (delta cH = -2658.0 kJ/mol); glucose -2802.0 kJ/mol; body gets energy from food by the same overall process through enzyme-controlled steps. Enthalpy of atomization: breaking one mole of bonds completely to atoms in gas phase: H2 -> 2H 435.0 kJ/mol (= bond dissociation enthalpy for diatomics); CH4 -> C + 4H 1665 kJ/mol; Na(s) -> Na(g) 108.4 kJ/mol (= sublimation). Bond dissociation enthalpy: one mole of covalent bonds of a gaseous compound broken; Cl2 242 kJ/mol; methane steps 427, 439, 452, 347 kJ/mol; all four C-H bonds identical in length and energy; mean C-H = 1665/4 = 416 kJ/mol; differs slightly between compounds. Mean bond enthalpies (kJ/mol, 298 K): H-H 435.8, C-H 414, O-H 464, C-C 347, C=C 611, C triple C 837, C=O 741, N triple N 946. Gas-phase: delta rH = sum bond enthalpies of reactants - sum bond enthalpies of products; approximate; useful when formation enthalpies are not available; energy needed to break bonds, released when bonds form. Lattice enthalpy: one mole of ionic compound dissociates into gaseous ions; NaCl(s) -> Na+(g) + Cl-(g) +788 kJ/mol; cannot be measured directly; Born-Haber cycle: sublimation of Na 108.4, ionization 496, half bond dissociation of Cl2 121, electron gain -348.6, sum round a cycle zero (Hess's law): lattice = 411.2 + 108.4 + 121 + 496 - 348.6 = +788 kJ/mol; internal energy smaller by 2RT, +783. Enthalpy of solution: one mole dissolves in a specified amount of solvent; delta solH = delta latticeH + delta hydH; NaCl: +788 - 784 = +4 kJ/mol, very little heat change; for most ionic compounds positive, so solubility increases with temperature; very high lattice enthalpy: may not dissolve at all."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "The cooking gas question",
+      "data": {
+        "emoji": "🍳"
+      },
+      "lines": [
+        {
+          "say": "Cooking gas is mostly butane. Burn just one mole of it completely, and it gives out two thousand six hundred and fifty-eight kilojoules of heat. Where does all that energy come from? From breaking and making bonds.",
+          "show": "1 mol butane: *2658 kJ*",
+          "tone": "question",
+          "audio": "videos/C11-05-04-EN/audio/s00_l00.mp3",
+          "seconds": 12.384
+        },
+        {
+          "say": "Hello and welcome to CollegeLancer, friends. In this lesson: enthalpy of combustion, of atomization, bond enthalpy, the lattice enthalpy cycle, and the enthalpy of solution.",
+          "show": "Combustion, *bonds*, lattices",
+          "audio": "videos/C11-05-04-EN/audio/s00_l01.mp3",
+          "seconds": 11.472
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Enthalpy of combustion",
+      "data": {
+        "headers": [
+          "Fuel",
+          "Products",
+          "ΔcH⦵ (kJ/mol)"
+        ],
+        "rows": [
+          [
+            "C₄H₁₀(g), butane",
+            "4CO₂ + 5H₂O(l)",
+            "−2658.0"
+          ],
+          [
+            "C₆H₁₂O₆, glucose",
+            "6CO₂ + 6H₂O(l)",
+            "−2802.0"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1
+        ],
+        "footer": "Cooking gas is mostly butane"
+      },
+      "lines": [
+        {
+          "say": "The standard enthalpy of combustion is the enthalpy change per mole of a substance when it burns, with everything in its standard state. Combustion is always exothermic, and it matters in industry, rocketry and daily life.",
+          "show": "Combustion: *exothermic*",
+          "tone": "key",
+          "audio": "videos/C11-05-04-EN/audio/s01_l00.mp3",
+          "seconds": 14.376
+        },
+        {
+          "say": "Butane gives minus two six five eight kilojoules per mole. Glucose gives minus two eight zero two.",
+          "show": "Butane −2658, glucose *−2802*",
+          "audio": "videos/C11-05-04-EN/audio/s01_l01.mp3",
+          "seconds": 6.384
+        },
+        {
+          "say": "Our body gets energy from food by the same overall process as combustion. The difference: it goes through a series of complex steps controlled by enzymes.",
+          "show": "Body: same overall process, *via enzymes*",
+          "audio": "videos/C11-05-04-EN/audio/s01_l02.mp3",
+          "seconds": 8.976
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Enthalpy of atomization",
+      "data": {
+        "formula": "CH₄(g) → C(g) + 4H(g)",
+        "size": 88,
+        "terms": [
+          [
+            "H₂ → 2H",
+            "435.0 kJ mol⁻¹"
+          ],
+          [
+            "CH₄ → C + 4H",
+            "1665 kJ mol⁻¹"
+          ],
+          [
+            "Na(s) → Na(g)",
+            "108.4 (= sublimation)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "The enthalpy of atomization is the enthalpy change for breaking one mole of a substance completely into gaseous atoms. For hydrogen gas, splitting into two hydrogen atoms needs four hundred and thirty-five kilojoules per mole.",
+          "show": "Break *all* bonds → gas atoms",
+          "tone": "key",
+          "audio": "videos/C11-05-04-EN/audio/s02_l00.mp3",
+          "seconds": 14.688
+        },
+        {
+          "say": "For methane, pulling apart one carbon and four hydrogen atoms needs sixteen hundred and sixty-five kilojoules per mole. And for sodium metal, solid to gaseous atoms takes one hundred and eight point four, which is also its enthalpy of sublimation.",
+          "show": "Methane: *1665 kJ mol⁻¹*",
+          "audio": "videos/C11-05-04-EN/audio/s02_l01.mp3",
+          "seconds": 14.784
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Four bonds, four prices",
+      "data": {
+        "bars": [
+          {
+            "label": "1st C–H",
+            "value": 427,
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "2nd",
+            "value": 439,
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "3rd",
+            "value": 452,
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "4th",
+            "value": 347,
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "Mean",
+            "value": 416,
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ],
+        "max": 480,
+        "unit": " kJ/mol"
+      },
+      "lines": [
+        {
+          "say": "Bond dissociation enthalpy is the energy to break one mole of a particular covalent bond in a gas. For a molecule with two atoms, it equals the atomization enthalpy: four hundred and thirty-five for hydrogen, two hundred and forty-two for chlorine.",
+          "show": "Diatomic: bond = *atomization*",
+          "tone": "key",
+          "audio": "videos/C11-05-04-EN/audio/s03_l00.mp3",
+          "seconds": 16.488
+        },
+        {
+          "say": "Methane is more interesting. Its four carbon-hydrogen bonds are identical in length and energy. Yet breaking them one after another costs four twenty-seven, four thirty-nine, four fifty-two and three forty-seven kilojoules per mole.",
+          "show": "Each step costs *differently*",
+          "tone": "emph",
+          "audio": "videos/C11-05-04-EN/audio/s03_l01.mp3",
+          "seconds": 14.016
+        },
+        {
+          "say": "So we use the mean bond enthalpy: sixteen sixty-five divided by four, which is four hundred and sixteen kilojoules per mole. Mean carbon-hydrogen values change only slightly from one compound to another.",
+          "show": "Mean C–H = 1665 ÷ 4 = *416*",
+          "tone": "key",
+          "audio": "videos/C11-05-04-EN/audio/s03_l02.mp3",
+          "seconds": 14.544
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Reaction enthalpy from bonds",
+      "data": {
+        "headers": [
+          "Bond",
+          "kJ/mol",
+          "Bond",
+          "kJ/mol"
+        ],
+        "rows": [
+          [
+            "H–H",
+            "435.8",
+            "C–C",
+            "347"
+          ],
+          [
+            "C–H",
+            "414",
+            "C=C",
+            "611"
+          ],
+          [
+            "O–H",
+            "464",
+            "C≡C",
+            "837"
+          ],
+          [
+            "C=O",
+            "741",
+            "N≡N",
+            "946"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "ΔrH⦵ = Σ bond enthalpies (reactants) − Σ bond enthalpies (products)"
+      },
+      "lines": [
+        {
+          "say": "Breaking a bond needs energy, and forming one releases energy. So for a reaction in the gas phase, delta r H is roughly the sum of bond enthalpies of the reactants minus the sum for the products.",
+          "show": "Bonds broken *minus* bonds formed",
+          "tone": "key",
+          "audio": "videos/C11-05-04-EN/audio/s04_l00.mp3",
+          "seconds": 12.648
+        },
+        {
+          "say": "This is handy when formation enthalpies aren't available. But remember, it's approximate, and it works only when everything is a gas. Here are some mean bond enthalpies to use.",
+          "show": "Approximate, *gases only*",
+          "tone": "emph",
+          "audio": "videos/C11-05-04-EN/audio/s04_l01.mp3",
+          "seconds": 11.016
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The Born-Haber cycle",
+      "data": {
+        "view": [
+          1000,
+          560
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                40,
+                345.5
+              ],
+              [
+                300,
+                345.5
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140,
+                302.2
+              ],
+              [
+                400,
+                302.2
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                240,
+                103.8
+              ],
+              [
+                500,
+                103.8
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                340,
+                55.4
+              ],
+              [
+                640,
+                55.4
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                560,
+                194.8
+              ],
+              [
+                960,
+                194.8
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                40,
+                510.0
+              ],
+              [
+                960,
+                510.0
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 45,
+            "y": 375.5,
+            "t": "Na(s) + ½Cl₂(g)",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 145,
+            "y": 292.2,
+            "t": "Na(g) + ½Cl₂(g)",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 290,
+            "y": 131.8,
+            "t": "Na⁺(g) + ½Cl₂(g)",
+            "size": 22,
+            "anchor": "start",
+            "line": 1,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 345,
+            "y": 45.4,
+            "t": "Na⁺(g) + Cl(g)",
+            "size": 22,
+            "anchor": "start",
+            "line": 1,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 224.8,
+            "t": "Na⁺(g) + Cl⁻(g)",
+            "size": 22,
+            "anchor": "start",
+            "line": 2,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 542.0,
+            "t": "NaCl(s)",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                250,
+                347.5
+              ],
+              [
+                250,
+                506.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 4,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 260,
+            "y": 450,
+            "t": "−411.2",
+            "size": 24,
+            "anchor": "start",
+            "line": 3,
+            "color": "#b48cff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                170,
+                343.5
+              ],
+              [
+                170,
+                304.2
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 180,
+            "y": 333,
+            "t": "+108.4",
+            "size": 22,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                270,
+                300.2
+              ],
+              [
+                270,
+                105.8
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 215,
+            "t": "+496",
+            "size": 24,
+            "anchor": "start",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                370,
+                101.8
+              ],
+              [
+                370,
+                57.4
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 88,
+            "t": "+121",
+            "size": 22,
+            "anchor": "start",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                610,
+                57.4
+              ],
+              [
+                610,
+                192.8
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 130,
+            "t": "−348.6",
+            "size": 24,
+            "anchor": "start",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                508.0
+              ],
+              [
+                920,
+                196.8
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 905,
+            "y": 370,
+            "t": "lattice +788",
+            "size": 28,
+            "anchor": "end",
+            "line": 3,
+            "color": "#ffcc33"
+          }
+        ],
+        "tags": [
+          {
+            "t": "NaCl(s) → Na⁺(g) + Cl⁻(g): can't be measured directly",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "+108.4 + 496 + 121 ...",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "... − 348.6",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "t": "411.2 + 108.4 + 121 + 496 − 348.6 = 788",
+            "line": 3,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Lattice enthalpy is the enthalpy change when one mole of an ionic solid breaks into its gaseous ions. For sodium chloride, it's plus seven eighty-eight kilojoules per mole. It can't be measured directly, so we go round a cycle.",
+          "show": "Solid → *gaseous ions*",
+          "tone": "key",
+          "audio": "videos/C11-05-04-EN/audio/s05_l00.mp3",
+          "seconds": 15.432
+        },
+        {
+          "say": "Start with solid sodium and chlorine gas. Sublime the sodium: plus one hundred and eight point four. Ionize the sodium atoms: plus four ninety-six. Split half a mole of chlorine into atoms: plus one twenty-one, half the bond enthalpy.",
+          "show": "Sublime, ionize, *split*",
+          "audio": "videos/C11-05-04-EN/audio/s05_l01.mp3",
+          "seconds": 15.048
+        },
+        {
+          "say": "Then each chlorine atom gains an electron, releasing three forty-eight point six. Now we have the gaseous ions.",
+          "show": "Electron gain: *−348.6*",
+          "audio": "videos/C11-05-04-EN/audio/s05_l02.mp3",
+          "seconds": 6.816
+        },
+        {
+          "say": "By Hess's law, the enthalpy changes round a closed cycle add up to zero. Using minus four eleven point two for forming the solid from its elements, the lattice enthalpy comes out at plus seven eighty-eight kilojoules per mole. This is the Born-Haber cycle.",
+          "show": "Round the cycle = *0* → +788",
+          "tone": "emph",
+          "audio": "videos/C11-05-04-EN/audio/s05_l03.mp3",
+          "seconds": 15.936
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Enthalpy of solution",
+      "data": {
+        "formula": "ΔsolH⦵ = ΔlatticeH⦵ + ΔhydH⦵",
+        "size": 80,
+        "terms": [
+          [
+            "NaCl lattice",
+            "+788 kJ mol⁻¹"
+          ],
+          [
+            "NaCl hydration",
+            "−784 kJ mol⁻¹"
+          ],
+          [
+            "NaCl solution",
+            "+4 kJ mol⁻¹"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "The enthalpy of solution is the enthalpy change when one mole of a substance dissolves in a specified amount of solvent. When an ionic solid dissolves, the ions leave the lattice, and at the same time water molecules surround them: hydration.",
+          "show": "Leave the lattice, get *hydrated*",
+          "tone": "key",
+          "audio": "videos/C11-05-04-EN/audio/s06_l00.mp3",
+          "seconds": 15.24
+        },
+        {
+          "say": "So the enthalpy of solution is the lattice enthalpy plus the hydration enthalpy. For sodium chloride: plus seven eighty-eight, plus minus seven eighty-four, gives just plus four kilojoules per mole. Very little heat change.",
+          "show": "NaCl: 788 − 784 = *+4*",
+          "audio": "videos/C11-05-04-EN/audio/s06_l01.mp3",
+          "seconds": 14.016
+        },
+        {
+          "say": "For most ionic compounds, the enthalpy of solution is positive, so their solubility increases as temperature rises. And if the lattice enthalpy is very high, the compound may not dissolve at all.",
+          "show": "Positive → more soluble when *hot*",
+          "tone": "emph",
+          "audio": "videos/C11-05-04-EN/audio/s06_l02.mp3",
+          "seconds": 12.792
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "ΔcH⦵: always negative",
+          "ΔaH⦵: all bonds → gas atoms",
+          "Mean C–H in CH₄ = 416 kJ mol⁻¹",
+          "Born-Haber: NaCl lattice +788",
+          "ΔsolH = lattice + hydration"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here's the summary. Combustion enthalpies are negative: butane gives two six five eight kilojoules per mole. Atomization breaks everything into gas atoms. Mean bond enthalpy averages unequal steps, like four sixteen for carbon-hydrogen in methane. The Born-Haber cycle gives lattice enthalpy, seven eighty-eight for sodium chloride. And solution enthalpy is lattice plus hydration.",
+          "show": "Five enthalpies, *one recap*",
+          "tone": "quick",
+          "audio": "videos/C11-05-04-EN/audio/s07_l00.mp3",
+          "seconds": 21.792
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Up next: entropy and Gibbs energy, and what really decides if a reaction goes.",
+          "show": "Next: *entropy and Gibbs energy*",
+          "audio": "videos/C11-05-04-EN/audio/s08_l00.mp3",
+          "seconds": 5.184
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/C11-05-04-EN/audio/s08_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

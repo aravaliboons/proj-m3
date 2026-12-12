@@ -1,0 +1,683 @@
+{
+  "id": "C11-05-03-EN",
+  "format": "long",
+  "title": "Reaction Enthalpy & Hess's Law",
+  "sources": [
+    "NCERT Chemistry Part I, Thermodynamics (kech105, Reprint 2026-27): reaction enthalpy delta rH = sum ai Hproducts - sum bi Hreactants; needed to plan heating/cooling of industrial reactions. Standard enthalpy of reaction: all substances in standard states; standard state = pure form at 1 bar at the specified temperature, e.g. pure liquid ethanol at 298 K, pure iron at 500 K; data usually at 298 K; superscript plimsoll. Phase changes: ice melts at 273 K at constant temperature, delta fusH = 6.00 kJ/mol, freezing releases the same; melting endothermic, all fusion enthalpies positive; water vaporisation +40.79 kJ/mol; sublimation: dry ice at 195 K 25.2 kJ/mol, naphthalene 73.0 kJ/mol; magnitude depends on intermolecular forces: water's hydrogen bonds vs acetone's weaker dipole-dipole, less heat to vaporise acetone. Standard molar enthalpy of formation: one mole of compound from elements in their most stable states (reference states at 25 C and 1 bar: H2 gas, O2 gas, graphite, rhombic sulphur); water -285.8, methane -74.81, ethanol -277.7 kJ/mol; CaO + CO2 -> CaCO3 (-178.3) is not a formation enthalpy (from compounds); H2 + Br2 -> 2HBr gives 2 x formation, HBr formation -36.4 kJ/mol; elements in reference state zero. delta rH = sum ai delta fH(products) - sum bi delta fH(reactants); CaCO3 -> CaO + CO2: (-635.1) + (-393.5) - (-1206.9) = +178.3 kJ/mol, endothermic, must heat. Thermochemical equation: balanced equation with delta rH and physical states; ethanol combustion -1367 kJ/mol; coefficients are moles; Fe2O3 + 3H2 -> 2Fe + 3H2O(l): 3(-285.83) - (-824.2) = -33.3 kJ/mol; halved equation -16.6 (enthalpy extensive); reversed equation changes sign: N2 + 3H2 -> 2NH3 -91.8, reverse +91.8. Hess's law: enthalpy is a state function, same change in one step or several; C(graphite) + 1/2 O2 -> CO can't be measured directly since some CO2 always forms; C + O2 -> CO2 -393.5; CO + 1/2 O2 -> CO2 -283.0; reverse and add: -110.5 kJ/mol."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "The heat nobody can measure",
+      "data": {
+        "emoji": "🔍"
+      },
+      "lines": [
+        {
+          "say": "Burn carbon in limited oxygen to make carbon monoxide, and some carbon dioxide always sneaks in. So the heat of that reaction can't be measured directly. Yet we know it exactly. How?",
+          "show": "Unmeasurable heat, *known* exactly?",
+          "tone": "question",
+          "audio": "videos/C11-05-03-EN/audio/s00_l00.mp3",
+          "seconds": 11.52
+        },
+        {
+          "say": "Hi friends, this is CollegeLancer. Today's plan: reaction enthalpy, standard states, phase changes, enthalpy of formation, thermochemical equations, and finally the trick that answers our puzzle: Hess's law.",
+          "show": "From reaction enthalpy to *Hess's law*",
+          "audio": "videos/C11-05-03-EN/audio/s00_l01.mp3",
+          "seconds": 13.944
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Reaction enthalpy",
+      "data": {
+        "formula": "ΔrH = Σ aᵢH(products) − Σ bᵢH(reactants)",
+        "size": 72,
+        "terms": [
+          [
+            "aᵢ, bᵢ",
+            "coefficients in the balanced equation"
+          ],
+          [
+            "Standard state",
+            "pure form at 1 bar"
+          ],
+          [
+            "Usual data",
+            "298 K, symbol ΔrH⦵"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "The enthalpy change of a reaction, delta r H, is the total enthalpy of the products minus the total enthalpy of the reactants, each multiplied by its coefficient in the balanced equation. Engineers need it to plan how much heating or cooling a reaction will need.",
+          "show": "Products *minus* reactants",
+          "tone": "key",
+          "audio": "videos/C11-05-03-EN/audio/s01_l00.mp3",
+          "seconds": 16.8
+        },
+        {
+          "say": "Because it depends on conditions, we compare values in standard states. The standard state of a substance is its pure form at one bar, at the chosen temperature: pure liquid ethanol at two ninety-eight kelvin, or pure iron at five hundred kelvin. Data are usually given at two ninety-eight kelvin.",
+          "show": "Standard: *pure, 1 bar*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-EN/audio/s01_l01.mp3",
+          "seconds": 19.224
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Heat for phase changes",
+      "data": {
+        "headers": [
+          "Change",
+          "Example",
+          "ΔH⦵ (kJ/mol)"
+        ],
+        "rows": [
+          [
+            "Fusion",
+            "ice → water",
+            "6.00"
+          ],
+          [
+            "Vaporisation",
+            "water → steam",
+            "40.79"
+          ],
+          [
+            "Sublimation",
+            "dry ice (CO₂)",
+            "25.2"
+          ],
+          [
+            "Sublimation",
+            "naphthalene",
+            "73.0"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "footer": "Water: hydrogen bonds;  acetone: weaker forces"
+      },
+      "lines": [
+        {
+          "say": "Changes of phase also involve heat. Melting ice at two seventy-three kelvin needs six kilojoules per mole, the enthalpy of fusion. Freezing gives the same amount back. Melting always absorbs heat, so fusion enthalpies are always positive.",
+          "show": "Fusion: *always positive*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-EN/audio/s02_l00.mp3",
+          "seconds": 16.128
+        },
+        {
+          "say": "Boiling water needs forty point seven nine kilojoules per mole: the enthalpy of vaporisation. Some solids skip the liquid and turn straight to vapour, called sublimation. Dry ice does this at one ninety-five kelvin, with twenty-five point two kilojoules per mole. Naphthalene needs seventy-three.",
+          "show": "Vaporisation and *sublimation*",
+          "audio": "videos/C11-05-03-EN/audio/s02_l01.mp3",
+          "seconds": 17.328
+        },
+        {
+          "say": "Why so much for water? Strong hydrogen bonds hold its molecules tightly. Acetone has weaker dipole-dipole forces, so vaporising a mole of acetone takes less heat than a mole of water.",
+          "show": "Stronger attraction → *more heat*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-EN/audio/s02_l02.mp3",
+          "seconds": 12.432
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Enthalpy of formation",
+      "data": {
+        "headers": [
+          "Substance",
+          "ΔfH⦵ (kJ/mol)"
+        ],
+        "rows": [
+          [
+            "H₂O(l)",
+            "−285.8"
+          ],
+          [
+            "CH₄(g)",
+            "−74.81"
+          ],
+          [
+            "C₂H₅OH(l)",
+            "−277.7"
+          ],
+          [
+            "HBr(g)",
+            "−36.4"
+          ],
+          [
+            "H₂, O₂, C(graphite)",
+            "*0*"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "The standard enthalpy of formation is the enthalpy change when one mole of a compound forms from its elements in their most stable states, called reference states. For example: hydrogen gas, oxygen gas, graphite and rhombic sulphur.",
+          "show": "1 mole from *elements*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-EN/audio/s03_l00.mp3",
+          "seconds": 15.96
+        },
+        {
+          "say": "Forming liquid water gives minus two eighty-five point eight kilojoules per mole. Methane, minus seventy-four point eight one. Liquid ethanol, minus two seventy-seven point seven. And for any element in its reference state, the value is zero by convention.",
+          "show": "Elements: *zero*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-EN/audio/s03_l01.mp3",
+          "seconds": 16.104
+        },
+        {
+          "say": "Careful! Calcium oxide plus carbon dioxide giving calcium carbonate is not a formation enthalpy: the product comes from compounds, not elements. And hydrogen plus bromine giving two moles of hydrogen bromide is twice the formation enthalpy. Per mole, it's minus thirty-six point four.",
+          "show": "One mole, *from elements only*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-EN/audio/s03_l02.mp3",
+          "seconds": 19.608
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Formation enthalpies at work",
+      "data": {
+        "view": [
+          1000,
+          440
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 500,
+            "y": 60,
+            "t": "CaCO₃(s)  →  CaO(s) + CO₂(g)",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                80,
+                120
+              ],
+              [
+                460,
+                120
+              ],
+              [
+                460,
+                260
+              ],
+              [
+                80,
+                260
+              ]
+            ],
+            "stroke": "#7ee787",
+            "fill": "#7ee78718",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 165,
+            "t": "Products",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 220,
+            "t": "−635.1 + (−393.5)",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540,
+                120
+              ],
+              [
+                920,
+                120
+              ],
+              [
+                920,
+                260
+              ],
+              [
+                540,
+                260
+              ]
+            ],
+            "stroke": "#ff6b6b",
+            "fill": "#ff6b6b18",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 730,
+            "y": 165,
+            "t": "Reactant",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 730,
+            "y": 220,
+            "t": "−1206.9",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 205,
+            "t": "−",
+            "size": 56,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 340,
+            "t": "ΔrH⦵ = +178.3 kJ mol⁻¹",
+            "size": 46,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 410,
+            "t": "endothermic: heat it to decompose",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "ΔrH⦵ = Σ aᵢΔfH⦵(products) − Σ bᵢΔfH⦵(reactants)",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Positive: endothermic",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Formation enthalpies let us calculate a reaction's enthalpy: the sum for the products minus the sum for the reactants. Suppose an engineer wants to break calcium carbonate into lime and carbon dioxide. Add minus six thirty-five point one for calcium oxide and minus three ninety-three point five for carbon dioxide, then subtract minus twelve oh six point nine.",
+          "show": "ΔfH: products *minus* reactants",
+          "tone": "key",
+          "audio": "videos/C11-05-03-EN/audio/s04_l00.mp3",
+          "seconds": 24.024
+        },
+        {
+          "say": "The answer is plus one seventy-eight point three kilojoules per mole. It's endothermic, so you have to heat calcium carbonate to get the products.",
+          "show": "+178.3: must *heat* it",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-EN/audio/s04_l01.mp3",
+          "seconds": 8.928
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rules of thermochemical equations",
+      "data": {
+        "headers": [
+          "Equation",
+          "ΔrH⦵ (kJ/mol)"
+        ],
+        "rows": [
+          [
+            "C₂H₅OH(l) + 3O₂ → 2CO₂ + 3H₂O(l)",
+            "−1367"
+          ],
+          [
+            "Fe₂O₃ + 3H₂ → 2Fe + 3H₂O(l)",
+            "−33.3"
+          ],
+          [
+            "½Fe₂O₃ + 3/2 H₂ → Fe + 3/2 H₂O(l)",
+            "*−16.6*"
+          ],
+          [
+            "N₂ + 3H₂ → 2NH₃",
+            "−91.8"
+          ],
+          [
+            "2NH₃ → N₂ + 3H₂",
+            "*+91.8*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "A balanced equation with its delta r H and the physical states is a thermochemical equation. Burning liquid ethanol, for example, has delta r H of minus thirteen sixty-seven kilojoules per mole. The coefficients always mean moles, never molecules.",
+          "show": "Coefficients = *moles*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-EN/audio/s05_l00.mp3",
+          "seconds": 17.328
+        },
+        {
+          "say": "The value belongs to the equation as written. Iron three oxide with hydrogen, giving iron and liquid water, has minus thirty-three point three kilojoules per mole. Halve every coefficient, and it becomes minus sixteen point six. Enthalpy is extensive.",
+          "show": "Halve the equation, *halve ΔH*",
+          "audio": "videos/C11-05-03-EN/audio/s05_l01.mp3",
+          "seconds": 15.648
+        },
+        {
+          "say": "And reverse an equation, and the sign flips. Forming ammonia from nitrogen and hydrogen gives minus ninety-one point eight kilojoules per mole, so breaking it back needs plus ninety-one point eight.",
+          "show": "Reverse → *flip the sign*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-EN/audio/s05_l02.mp3",
+          "seconds": 12.48
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Hess's law",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                80
+              ],
+              [
+                920,
+                80
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 62,
+            "t": "C(graphite) + O₂(g)",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                434.15000000000003
+              ],
+              [
+                920,
+                434.15000000000003
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 476.15000000000003,
+            "t": "CO₂(g)",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                170,
+                86
+              ],
+              [
+                170,
+                428.15000000000003
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 190,
+            "y": 257.07500000000005,
+            "t": "−393.5",
+            "size": 32,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                540.0,
+                179.45
+              ],
+              [
+                920,
+                179.45
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 530.0,
+            "y": 189.45,
+            "t": "CO(g) + ½O₂(g)",
+            "size": 26,
+            "anchor": "end",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                830,
+                185.45
+              ],
+              [
+                830,
+                428.15000000000003
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 810,
+            "y": 306.8,
+            "t": "−283.0",
+            "size": 32,
+            "anchor": "end",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                830,
+                86
+              ],
+              [
+                830,
+                173.45
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 810,
+            "y": 139.725,
+            "t": "−110.5",
+            "size": 32,
+            "anchor": "end",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Direct: C + O₂ → CO₂",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Step: CO + ½O₂ → CO₂",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "−393.5 − (−283.0) = −110.5",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the key idea. Enthalpy is a state function, so the enthalpy change from reactants to products is the same whether the reaction happens in one step or in many. That's Hess's law of constant heat summation.",
+          "show": "One step or many: *same ΔH*",
+          "tone": "key",
+          "audio": "videos/C11-05-03-EN/audio/s06_l00.mp3",
+          "seconds": 13.608
+        },
+        {
+          "say": "Back to our puzzle. Burning graphite fully to carbon dioxide gives minus three ninety-three point five kilojoules per mole. Burning carbon monoxide to carbon dioxide gives minus two eighty-three.",
+          "show": "Two measurable reactions",
+          "audio": "videos/C11-05-03-EN/audio/s06_l01.mp3",
+          "seconds": 11.88
+        },
+        {
+          "say": "Reverse the second equation, which makes it plus two eighty-three, and add it to the first. Out comes carbon to carbon monoxide: minus three ninety-three point five plus two eighty-three, which is minus one hundred and ten point five kilojoules per mole. Puzzle solved!",
+          "show": "C → CO: *−110.5 kJ mol⁻¹*",
+          "tone": "emph",
+          "audio": "videos/C11-05-03-EN/audio/s06_l02.mp3",
+          "seconds": 17.088
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "ΔrH = products − reactants",
+          "Standard state: pure, 1 bar",
+          "ΔfH⦵ of elements = 0",
+          "Reverse: flip sign;  halve: halve ΔH",
+          "Hess: add steps, same ΔH"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Reaction enthalpy is products minus reactants, compared in standard states. Phase changes like fusion and vaporisation need heat. Formation enthalpies of elements are zero, and they let us calculate any reaction. In thermochemical equations, coefficients are moles, halving halves delta H, and reversing flips its sign. And Hess's law lets us add steps to get what we can't measure.",
+          "show": "Reaction enthalpy, *summed up*",
+          "tone": "quick",
+          "audio": "videos/C11-05-03-EN/audio/s07_l00.mp3",
+          "seconds": 22.752
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next time: combustion, bond enthalpy, and the lattice enthalpy cycle.",
+          "show": "Next: *bond and lattice* enthalpy",
+          "audio": "videos/C11-05-03-EN/audio/s08_l00.mp3",
+          "seconds": 4.872
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/C11-05-03-EN/audio/s08_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
