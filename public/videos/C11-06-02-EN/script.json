@@ -1,0 +1,1141 @@
+{
+ "id": "C11-06-02-EN",
+ "format": "long",
+ "title": "Equilibrium Constant: Kc and Kp",
+ "sources": [
+  "NCERT Chemistry Part I, Equilibrium (kech106, Reprint 2026-27), law of chemical equilibrium and equilibrium constant: Guldberg and Waage (Norwegian chemists), 1864; Kc = [C][D]/[A][B]; law of mass action because concentration was once called 'active mass'. H2(g) + I2(g) <=> 2HI(g) in a sealed vessel at 731 K: six experiments, 1-4 starting with H2 and I2, 5-6 with HI only; purple colour constant at equilibrium; [HI]/[H2][I2] far from constant, [HI]^2/[H2][I2] constant in all six cases; powers = stoichiometric coefficients. Equilibrium law: at a given temperature, product of product concentrations raised to their coefficients divided by product of reactant concentrations raised to theirs is constant. General aA + bB <=> cC + dD: Kc = [C]^c[D]^d/[A]^a[B]^b. 4NH3 + 5O2 <=> 4NO + 6H2O: Kc = [NO]^4[H2O]^6/[NH3]^4[O2]^5. Reverse reaction: K = 1/Kc; equation halved: Kc^(1/2); multiplied by n: Kc^n; specify the balanced equation when quoting K. Worked case: N2 + 3H2 <=> 2NH3 at 500 K, [N2] = 1.5 x 10^-2 M, [H2] = 3.0 x 10^-2 M, [NH3] = 1.2 x 10^-2 M: Kc = 3.55 x 10^2.",
+  "Homogeneous equilibria: all reactants and products in the same phase: N2 + 3H2 <=> 2NH3 (gases); CH3COOC2H5(aq) + H2O(l) <=> CH3COOH(aq) + C2H5OH(aq); Fe3+(aq) + SCN-(aq) <=> Fe(SCN)2+(aq). Gaseous systems: p = cRT, R = 0.0831 bar litre/mol K; H2 + I2: Kp = Kc; N2 + 3H2: Kp = Kc(RT)^-2; general Kp = Kc(RT)^dn, dn = moles of gaseous products - moles of gaseous reactants; pressure in bar (standard state 1 bar); 1 bar = 10^5 Pa. Worked case: 2NOCl(g) <=> 2NO(g) + Cl2(g), Kc = 3.75 x 10^-6 at 1069 K, dn = 1, Kp = 0.033.",
+  "Heterogeneous equilibria: more than one phase: H2O(l) <=> H2O(g); Ca(OH)2(s) <=> Ca2+ + 2OH-. Molar concentration of a pure solid or liquid is constant; CaCO3(s) <=> CaO(s) + CO2(g): K'c = [CO2(g)], Kp = pCO2; at 1100 K pCO2 = 2.0 x 10^5 Pa, Kp = 2.00. Ni(s) + 4CO(g) <=> Ni(CO)4(g), Kc = [Ni(CO)4]/[CO]^4 (used in purification of nickel). Pure solids or liquids must be present but do not appear in K. Units: H2 + I2 <=> 2HI: Kc and Kp have no unit; N2O4 <=> 2NO2: Kc in mol/L, Kp in bar; with standard states (1 bar, 1 M) K is dimensionless."
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "One number, six experiments",
+   "data": {
+    "emoji": "⚖️"
+   },
+   "lines": [
+    {
+     "say": "Six flasks of hydrogen and iodine, each started with different amounts. Each one settles into a different mixture. Yet one special ratio comes out the same every time. Which ratio?",
+     "show": "Different mixes, *same number*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hi friends, CollegeLancer here. In this lesson we turn equilibrium into a number: the equilibrium constant, first with concentrations and then with pressures.",
+     "show": "Meet *Kc* and *Kp*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Hunting for the constant",
+   "data": {
+    "headers": [
+     "Expression (at equilibrium)",
+     "Six experiments give"
+    ],
+    "rows": [
+     [
+      "[HI] / ([H₂][I₂])",
+      "different values"
+     ],
+     [
+      "[HI]² / ([H₂][I₂])",
+      "*the same value*"
+     ]
+    ],
+    "rowLines": [
+     1,
+     2
+    ],
+    "footer": "Powers = coefficients in the balanced equation"
+   },
+   "lines": [
+    {
+     "say": "In a sealed vessel at seven hundred thirty-one kelvin, hydrogen and iodine form hydrogen iodide. Four experiments started from hydrogen and iodine, and two from hydrogen iodide alone. In each one, the purple colour finally stopped changing.",
+     "show": "H₂ + I₂ ⇌ 2HI at *731 K*"
+    },
+    {
+     "say": "Try hydrogen iodide divided by hydrogen times iodine, at equilibrium. The answers are far from constant.",
+     "show": "Simple ratio: *varies*"
+    },
+    {
+     "say": "Now square the hydrogen iodide term. This time, all six experiments give the same value! The power two is just the coefficient of hydrogen iodide in the balanced equation.",
+     "show": "Squared: *constant*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The law of chemical equilibrium",
+   "data": {
+    "formula": "Kc = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ",
+    "size": 92,
+    "terms": [
+     [
+      "[ ]",
+      "equilibrium concentration, mol L⁻¹"
+     ],
+     [
+      "Constant",
+      "at a given temperature"
+     ],
+     [
+      "4NH₃ + 5O₂ ⇌ 4NO + 6H₂O",
+      "Kc = [NO]⁴[H₂O]⁶ / [NH₃]⁴[O₂]⁵"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "The general rule was proposed by Guldberg and Waage in eighteen sixty-four. For a reaction a A plus b B giving c C plus d D, K c equals the concentration of C to the power c, times D to the power d, divided by A to the power a, times B to the power b.",
+     "show": "Kc = products / reactants",
+     "tone": "key"
+    },
+    {
+     "say": "Every concentration is the equilibrium value in moles per litre, so the subscript c stands for concentration. At a given temperature, this ratio is constant. It's also called the law of mass action, because concentration was once called active mass.",
+     "show": "Law of *mass action*"
+    },
+    {
+     "say": "For example, when ammonia burns in oxygen to give nitric oxide and steam, K c is nitric oxide to the fourth, times water to the sixth, over ammonia to the fourth, times oxygen to the fifth.",
+     "show": "Powers from the *equation*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Flip it or scale it",
+   "data": {
+    "headers": [
+     "Equation written as",
+     "Equilibrium constant"
+    ],
+    "rows": [
+     [
+      "H₂ + I₂ ⇌ 2HI",
+      "Kc"
+     ],
+     [
+      "2HI ⇌ H₂ + I₂",
+      "1 / Kc"
+     ],
+     [
+      "½H₂ + ½I₂ ⇌ HI",
+      "Kc^½"
+     ],
+     [
+      "nH₂ + nI₂ ⇌ 2nHI",
+      "Kcⁿ"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Write the reaction backwards, and the new constant is one over the old one.",
+     "show": "Reverse: *1/Kc*",
+     "tone": "key"
+    },
+    {
+     "say": "Halve all the coefficients, and K becomes the square root of K c. Multiply the equation by n, and K becomes K c to the power n. So always say which balanced equation your K belongs to!",
+     "show": "Multiply by n: *Kcⁿ*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Worked case: ammonia",
+   "data": {
+    "headers": [
+     "Species",
+     "At equilibrium (M)",
+     "Power in Kc"
+    ],
+    "rows": [
+     [
+      "N₂",
+      "1.5 × 10⁻²",
+      "1"
+     ],
+     [
+      "H₂",
+      "3.0 × 10⁻²",
+      "3"
+     ],
+     [
+      "NH₃",
+      "1.2 × 10⁻²",
+      "2"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0
+    ],
+    "footer": "Kc = [NH₃]² / ([N₂][H₂]³) = 3.55 × 10²"
+   },
+   "lines": [
+    {
+     "say": "Let's use it. At five hundred kelvin, an equilibrium mixture has nitrogen at one point five times ten to the minus two molar, hydrogen at three point zero times ten to the minus two, and ammonia at one point two times ten to the minus two.",
+     "show": "Ammonia at *500 K*"
+    },
+    {
+     "say": "K c is ammonia squared, over nitrogen times hydrogen cubed. Put in the numbers, and K c comes to about three point five five times ten to the power two.",
+     "show": "Kc ≈ *3.55 × 10²*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "One phase or more?",
+   "data": {
+    "view": [
+     1000,
+     420
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        30,
+        50
+       ],
+       [
+        310,
+        50
+       ],
+       [
+        310,
+        300
+       ],
+       [
+        30,
+        300
+       ]
+      ],
+      "stroke": "#4fd1ff",
+      "fill": "#4fd1ff10",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 170,
+      "y": 340,
+      "t": "all gases",
+      "size": 28,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "text",
+      "x": 170,
+      "y": 385,
+      "t": "N₂ + 3H₂ ⇌ 2NH₃",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "dot",
+      "x": 125.6,
+      "y": 201.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 46.1,
+      "y": 282.2,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 251.2,
+      "y": 285.8,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 110.4,
+      "y": 108.3,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 57.8,
+      "y": 107.0,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 50.1,
+      "y": 217.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 136.1,
+      "y": 245.1,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 235.7,
+      "y": 141.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 86.0,
+      "y": 141.2,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 51.6,
+      "y": 207.9,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 62.5,
+      "y": 195.9,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 293.3,
+      "y": 140.4,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 181.1,
+      "y": 147.1,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 230.4,
+      "y": 216.2,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 194.9,
+      "y": 280.7,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        360,
+        50
+       ],
+       [
+        640,
+        50
+       ],
+       [
+        640,
+        300
+       ],
+       [
+        360,
+        300
+       ]
+      ],
+      "stroke": "#7ee787",
+      "fill": "#7ee78726",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 340,
+      "t": "all in solution",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#7ee787"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 385,
+      "t": "Fe³⁺ + SCN⁻ ⇌ [Fe(SCN)]²⁺",
+      "size": 24,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "dot",
+      "x": 444.5,
+      "y": 185.4,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 516.2,
+      "y": 177.1,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 521.9,
+      "y": 182.4,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 504.5,
+      "y": 124.9,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 401.8,
+      "y": 135.5,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 570.5,
+      "y": 89.1,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 462.8,
+      "y": 169.3,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 513.4,
+      "y": 171.6,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 589.6,
+      "y": 273.3,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 517.3,
+      "y": 124.9,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 594.5,
+      "y": 256.8,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 491.0,
+      "y": 245.2,
+      "r": 8,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        690,
+        50
+       ],
+       [
+        970,
+        50
+       ],
+       [
+        970,
+        300
+       ],
+       [
+        690,
+        300
+       ]
+      ],
+      "stroke": "#ffcc33",
+      "fill": "#ffcc3310",
+      "op": 1,
+      "line": 2
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        740,
+        300
+       ],
+       [
+        920,
+        300
+       ],
+       [
+        900,
+        250
+       ],
+       [
+        760,
+        250
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecff99",
+      "op": 1,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 830,
+      "y": 340,
+      "t": "solid + gas",
+      "size": 28,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 830,
+      "y": 385,
+      "t": "CaCO₃(s) ⇌ CaO(s) + CO₂(g)",
+      "size": 22,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "dot",
+      "x": 920.7,
+      "y": 147.2,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 732.6,
+      "y": 91.1,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 781.9,
+      "y": 198.3,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 939.3,
+      "y": 123.9,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 815.3,
+      "y": 138.9,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 936.9,
+      "y": 137.3,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 783.0,
+      "y": 145.4,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 704.8,
+      "y": 147.0,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     }
+    ],
+    "tags": [
+     {
+      "t": "Homogeneous: gas phase",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "t": "Homogeneous: solution phase",
+      "line": 1,
+      "color": "#7ee787"
+     },
+     {
+      "t": "Heterogeneous: solids and a gas",
+      "line": 2,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "When all the reactants and products are in the same phase, the equilibrium is homogeneous. Nitrogen, hydrogen and ammonia, all gases, are one example.",
+     "show": "Same phase: *homogeneous*",
+     "tone": "key"
+    },
+    {
+     "say": "Solutions count too: the hydrolysis of ethyl acetate, or iron three ions with thiocyanate ions, all in one solution.",
+     "show": "All in *one solution*"
+    },
+    {
+     "say": "When more than one phase is present, it's a heterogeneous equilibrium, like water with its vapour, or calcium carbonate breaking down to calcium oxide and carbon dioxide.",
+     "show": "Several phases: *heterogeneous*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Using pressures: Kp",
+   "data": {
+    "formula": "Kp = Kc (RT)^Δn",
+    "size": 100,
+    "terms": [
+     [
+      "Δn",
+      "gas moles: products − reactants"
+     ],
+     [
+      "p",
+      "in bar (standard state 1 bar)"
+     ],
+     [
+      "R",
+      "0.0831 bar L mol⁻¹ K⁻¹"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "For gases, it's handier to use partial pressures. Since p equals c R T, at a fixed temperature the pressure of a gas is proportional to its concentration. With pressures in bar, R is zero point zero eight three one bar litre per mole per kelvin.",
+     "show": "p = cRT",
+     "tone": "key"
+    },
+    {
+     "say": "Writing K with partial pressures gives K p, and it links to K c through K p equals K c times R T to the power delta n. Delta n is the moles of gaseous products minus the moles of gaseous reactants.",
+     "show": "Kp = Kc (RT)^Δn",
+     "tone": "key"
+    },
+    {
+     "say": "For hydrogen plus iodine, delta n is zero, so K p equals K c. For ammonia synthesis, four moles of gas become two, so K p is K c times R T to the minus two.",
+     "show": "Δn = 0 → *Kp = Kc*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Worked case: Kp from Kc",
+   "data": {
+    "headers": [
+     "Step",
+     "Value"
+    ],
+    "rows": [
+     [
+      "2NOCl(g) ⇌ 2NO(g) + Cl₂(g)",
+      "T = 1069 K"
+     ],
+     [
+      "Kc",
+      "3.75 × 10⁻⁶"
+     ],
+     [
+      "Δn = (2 + 1) − 2",
+      "1"
+     ],
+     [
+      "Kp = Kc × (0.0831 × 1069)",
+      "*0.033*"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Try one. Two nitrosyl chloride molecules break into two nitric oxide molecules and one chlorine molecule. At one thousand sixty-nine kelvin, K c is three point seven five times ten to the minus six.",
+     "show": "Kc = *3.75 × 10⁻⁶*"
+    },
+    {
+     "say": "Three moles of gas come from two, so delta n is one. Multiply K c by zero point zero eight three one times one thousand sixty-nine, and K p comes to about zero point zero three three.",
+     "show": "Kp ≈ *0.033*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Solids drop out",
+   "data": {
+    "view": [
+     1000,
+     450
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        300,
+        60
+       ],
+       [
+        300,
+        380
+       ],
+       [
+        700,
+        380
+       ],
+       [
+        700,
+        60
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        290,
+        60
+       ],
+       [
+        710,
+        60
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        340,
+        380
+       ],
+       [
+        480,
+        380
+       ],
+       [
+        470,
+        330
+       ],
+       [
+        350,
+        330
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 410,
+      "y": 420,
+      "t": "CaCO₃(s)",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        530,
+        380
+       ],
+       [
+        660,
+        380
+       ],
+       [
+        650,
+        340
+       ],
+       [
+        540,
+        340
+       ]
+      ],
+      "stroke": "#9aa4c7",
+      "fill": "#9aa4c7aa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 595,
+      "y": 420,
+      "t": "CaO(s)",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#9aa4c7"
+     },
+     {
+      "k": "dot",
+      "x": 502.2,
+      "y": 180.1,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 521.6,
+      "y": 165.5,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 624.4,
+      "y": 117.8,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 481.5,
+      "y": 245.7,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 539.5,
+      "y": 276.0,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 421.4,
+      "y": 159.9,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 427.4,
+      "y": 112.0,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 342.0,
+      "y": 193.0,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 424.8,
+      "y": 206.9,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 671.5,
+      "y": 294.9,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 603.6,
+      "y": 154.2,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 456.8,
+      "y": 274.5,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 830,
+      "y": 150,
+      "t": "Kp = pCO₂",
+      "size": 40,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 830,
+      "y": 230,
+      "t": "1100 K:",
+      "size": 30,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#7ee787"
+     },
+     {
+      "k": "text",
+      "x": 830,
+      "y": 280,
+      "t": "2.0 × 10⁵ Pa",
+      "size": 30,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#7ee787"
+     },
+     {
+      "k": "text",
+      "x": 830,
+      "y": 330,
+      "t": "Kp = 2.00",
+      "size": 34,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ],
+    "tags": [
+     {
+      "t": "CaCO₃(s) ⇌ CaO(s) + CO₂(g)",
+      "line": 0,
+      "color": "#e8ecff"
+     },
+     {
+      "t": "Solids are left out of K",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "At 1100 K: Kp = 2.00",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Heat calcium carbonate in a closed vessel. It gives solid calcium oxide and carbon dioxide gas. A pure solid or a pure liquid has a constant concentration, however much of it there is.",
+     "show": "Pure solid: *constant* concentration"
+    },
+    {
+     "say": "So the solids drop out of the expression. K c becomes just the concentration of carbon dioxide, and K p is just its partial pressure.",
+     "show": "Kp = *pCO₂*",
+     "tone": "key"
+    },
+    {
+     "say": "At eleven hundred kelvin, that pressure is two times ten to the power five pascal. Divide by one bar, ten to the five pascal, and K p is two. One catch: the solids must still be present, however small the amount.",
+     "show": "Solids must be *present*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Does K have units?",
+   "data": {
+    "headers": [
+     "Reaction",
+     "Kc unit",
+     "Kp unit"
+    ],
+    "rows": [
+     [
+      "H₂ + I₂ ⇌ 2HI",
+      "none",
+      "none"
+     ],
+     [
+      "N₂O₄ ⇌ 2NO₂",
+      "mol L⁻¹",
+      "bar"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ],
+    "footer": "Standard state: 1 bar for a gas, 1 M for a solute"
+   },
+   "lines": [
+    {
+     "say": "When the powers on top and bottom match, as in the hydrogen iodide reaction, K has no units.",
+     "show": "Powers match: *no units*"
+    },
+    {
+     "say": "For dinitrogen tetroxide breaking into two nitrogen dioxide molecules, K c has units of moles per litre and K p has units of bar. And if every pressure is divided by its standard state of one bar, and every concentration by one molar, K becomes a pure number.",
+     "show": "Standard states → *dimensionless*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Kc = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ, fixed at given T",
+     "Reverse: 1/Kc;  × n: Kcⁿ",
+     "Kp = Kc (RT)^Δn",
+     "Homogeneous: one phase;  heterogeneous: more",
+     "Pure solids, liquids: not in K"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's wrap up. K c is products over reactants, each raised to its coefficient. Reverse the equation and K inverts; multiply it by n and K is raised to n. For gases, K p equals K c times R T to the delta n. And pure solids and liquids are left out of K.",
+     "show": "K in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "See you next time!",
+   "lines": [
+    {
+     "say": "In the next lesson, we put K to work: the reaction quotient, the direction of a reaction, and Gibbs energy.",
+     "show": "Next: *Q, K and Gibbs energy*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

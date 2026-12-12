@@ -1,0 +1,1430 @@
+{
+ "id": "C11-06-07-EN",
+ "format": "long",
+ "title": "Buffers & Solubility Product",
+ "sources": [
+  "NCERT Chemistry Part I, Equilibrium (kech106, Reprint 2026-27), buffer solutions: body fluids like blood or urine have definite pH, deviation indicates malfunctioning; pH control important in chemical, biochemical, medical and cosmetic formulations; solutions that resist change in pH on dilution or on adding small amounts of acid or alkali; acetic acid + sodium acetate buffer around pH 4.75; ammonium chloride + ammonium hydroxide around 9.25. Acidic buffer: weak acid + its salt with a strong base; Henderson-Hasselbalch: pH = pKa + log([A-]/[HA]) = pKa + log([Salt]/[Acid]); equal concentrations give pH = pKa; choose an acid with pKa close to the required pH; acetic acid pKa 4.76. Basic buffer: pOH = pKb + log([BH+]/[B]); pH = pKa + log([BH+]/[B]); pKa for ammonia (ammonium) 9.25; pH not affected by dilution because the ratio is unchanged. Common ion: adding H+ to acetic acid moves the equilibrium towards undissociated acetic acid, reducing [H+]. Worked case: 0.10 M ammonia, Kb 1.77 x 10^-5, pH 11.12; 50.0 mL of it + 25.0 mL of 0.10 M HCl: 2.5 mmol NH3 neutralised, 75 mL contains 2.5 mmol NH3 and 2.5 mmol NH4+ (0.033 M each); [OH-] = 1.77 x 10^-5, pH 9.24.",
+  "Solubility equilibria of sparingly soluble salts: calcium chloride so soluble it is hygroscopic; lithium fluoride so little it is called insoluble; solubility depends on lattice enthalpy and solvation enthalpy; solvation enthalpy always negative; non-polar solvent: small solvation enthalpy, salt does not dissolve; solvation enthalpy must exceed lattice enthalpy; categories: soluble > 0.1 M, slightly soluble 0.01-0.1 M, sparingly soluble < 0.01 M. Ksp: BaSO4(s) <=> Ba2+ + SO4 2-, Ksp = [Ba2+][SO4 2-] = 1.1 x 10^-10 at 298 K, S = 1.05 x 10^-5 mol/L. Zirconium phosphate: Ksp = (3S)^3(4S)^4 = 6912 S^7. General MxXy: Ksp = x^x y^y S^(x+y). Qsp: equals Ksp at equilibrium, otherwise gives the direction of precipitation or dissolution. Worked cases: A2X3, Ksp = 1.1 x 10^-23 = 108 S^5, S = 1.0 x 10^-5 mol/L; Ni(OH)2 Ksp 2.0 x 10^-15 and AgCN 6 x 10^-17: S(AgCN) = 7.8 x 10^-9, S(Ni(OH)2) = 0.58 x 10^-4, Ni(OH)2 more soluble.",
+  "Common ion effect on solubility: increasing one ion makes salt precipitate till Ksp = Qsp; decreasing one dissolves more; passing HCl gas through saturated sodium chloride precipitates very pure NaCl (removes sodium and magnesium sulphate impurities); used for almost complete precipitation in gravimetric estimation: silver as silver chloride, ferric ion as hydroxide, barium as sulphate. Worked case: Ni(OH)2 in 0.10 M NaOH: S = 2.0 x 10^-13 M. Salts of weak acids like phosphates are more soluble at lower pH because the anion is protonated."
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "A solution that resists",
+   "data": {
+    "emoji": "🛡️"
+   },
+   "lines": [
+    {
+     "say": "Blood and urine each have a definite p H, and any shift signals that something's wrong in the body. So how can a solution hold its p H steady when acid or alkali is added?",
+     "show": "How does pH *stay put*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hey friends, welcome to CollegeLancer. This lesson covers two equilibria in action: buffer solutions, and the solubility product of salts that barely dissolve.",
+     "show": "Buffers and *Ksp*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "What a buffer does",
+   "data": {
+    "view": [
+     1000,
+     450
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        250,
+        110
+       ],
+       [
+        750,
+        110
+       ],
+       [
+        750,
+        380
+       ],
+       [
+        250,
+        380
+       ]
+      ],
+      "stroke": "#4fd1ff33",
+      "fill": "#4fd1ff33",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        60
+       ],
+       [
+        250,
+        380
+       ],
+       [
+        750,
+        380
+       ],
+       [
+        750,
+        60
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 317.6,
+      "y": 267.8,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 454.8,
+      "y": 337.9,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 550.6,
+      "y": 254.8,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 693.7,
+      "y": 204.6,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 654.1,
+      "y": 233.5,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 577.8,
+      "y": 349.4,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 635.6,
+      "y": 272.2,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 635.1,
+      "y": 149.2,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 468.4,
+      "y": 326.2,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 504.4,
+      "y": 270.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 412.6,
+      "y": 341.2,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 601.5,
+      "y": 305.3,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 481.5,
+      "y": 321.1,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 603.4,
+      "y": 269.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 325.9,
+      "y": 239.4,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 707.9,
+      "y": 262.3,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 446.3,
+      "y": 277.2,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 341.8,
+      "y": 213.7,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 380,
+      "y": 30,
+      "r": 9,
+      "color": "#ff6b6b",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 470,
+      "y": 20,
+      "r": 9,
+      "color": "#ff6b6b",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 560,
+      "y": 35,
+      "r": 9,
+      "color": "#ff6b6b",
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        470,
+        40
+       ],
+       [
+        470,
+        100
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 600,
+      "y": 30,
+      "t": "added H⁺",
+      "size": 26,
+      "anchor": "start",
+      "line": 1,
+      "color": "#ff6b6b"
+     },
+     {
+      "k": "dot",
+      "x": 302.1,
+      "y": 162.5,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 459.0,
+      "y": 166.8,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 677.3,
+      "y": 152.1,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 516.0,
+      "y": 214.4,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 425,
+      "t": "H⁺ + acetate → acetic acid",
+      "size": 30,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#7ee787"
+     },
+     {
+      "k": "dot",
+      "x": 810,
+      "y": 150,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 830,
+      "y": 160,
+      "t": "acetic acid",
+      "size": 24,
+      "anchor": "start",
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "dot",
+      "x": 810,
+      "y": 200,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 830,
+      "y": 210,
+      "t": "acetate ion",
+      "size": 24,
+      "anchor": "start",
+      "line": 0,
+      "color": "#4fd1ff"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Weak acid + its salt",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "t": "Small amount of acid added",
+      "line": 1,
+      "color": "#ff6b6b"
+     },
+     {
+      "t": "Equilibrium shifts to un-ionized acid",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A buffer solution resists a change in p H when it's diluted, or when a little acid or alkali is added. A mixture of acetic acid and sodium acetate is one, holding p H around four point seven five.",
+     "show": "Buffer: *resists* pH change",
+     "tone": "key"
+    },
+    {
+     "say": "Now add some hydrogen ions to it.",
+     "show": "Add a little *acid*"
+    },
+    {
+     "say": "The solution is full of acetate ions. Adding hydrogen ions shifts the equilibrium towards un-ionized acetic acid, so most of the added hydrogen ions are used up. That's the common ion effect at work.",
+     "show": "Extra H⁺ → *acetic acid*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Designing a buffer",
+   "data": {
+    "formula": "pH = pKa + log ( [Salt] / [Acid] )",
+    "size": 80,
+    "terms": [
+     [
+      "Acidic buffer",
+      "weak acid + its salt with a strong base"
+     ],
+     [
+      "[Salt] = [Acid]",
+      "pH = pKa"
+     ],
+     [
+      "Acetic acid",
+      "pKa = 4.76"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "To make an acidic buffer, take a weak acid and its salt with a strong base. The Henderson-Hasselbalch equation gives the p H: p K a plus the log of the salt concentration over the acid concentration.",
+     "show": "pH = pKa + log([Salt]/[Acid])",
+     "tone": "key"
+    },
+    {
+     "say": "If salt and acid have equal concentrations, the log term is log one, which is zero, so the p H equals p K a. So to get a buffer of a chosen p H, pick an acid whose p K a is close to it.",
+     "show": "Equal amounts → *pH = pKa*",
+     "tone": "emph"
+    },
+    {
+     "say": "Acetic acid has a p K a of four point seven six. So equal molar amounts of acetic acid and sodium acetate give a buffer of p H about four point seven six.",
+     "show": "Acetic acid: *pH ≈ 4.76*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "A basic buffer",
+   "data": {
+    "formula": "pH = pKa + log ( [BH⁺] / [B] )",
+    "size": 80,
+    "terms": [
+     [
+      "Basic buffer",
+      "weak base + its conjugate acid"
+     ],
+     [
+      "NH₄Cl + NH₃",
+      "pKa = 9.25"
+     ],
+     [
+      "Dilution",
+      "pH unchanged"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "A basic buffer uses a weak base and its conjugate acid, like ammonia with ammonium chloride. Here p O H equals p K b plus log of the conjugate acid over the base.",
+     "show": "pOH = pKb + log([BH⁺]/[B])",
+     "tone": "key"
+    },
+    {
+     "say": "Using p H plus p O H equals fourteen, this becomes p H equals p K a plus the same log term, where p K a belongs to the ammonium ion: nine point two five. So equal amounts give a buffer near p H nine point two five.",
+     "show": "Ammonia buffer: *pH ≈ 9.25*"
+    },
+    {
+     "say": "And dilution? Adding water changes both concentrations equally, so their ratio, and the p H, stay the same.",
+     "show": "Dilution: *ratio unchanged*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Worked case: ammonia meets acid",
+   "data": {
+    "headers": [
+     "Stage",
+     "Contents",
+     "pH"
+    ],
+    "rows": [
+     [
+      "Before",
+      "50 mL of 0.10 M NH₃",
+      "11.12"
+     ],
+     [
+      "Add",
+      "25 mL of 0.10 M HCl (2.5 mmol)",
+      ""
+     ],
+     [
+      "After (75 mL)",
+      "2.5 mmol NH₃ + 2.5 mmol NH₄⁺",
+      "*9.24*"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ],
+    "footer": "[OH⁻] = Kb = 1.77 × 10⁻⁵"
+   },
+   "lines": [
+    {
+     "say": "Zero point one molar ammonia, with K b one point seven seven times ten to the minus five, has a p H of eleven point one two.",
+     "show": "NH₃ alone: *pH 11.12*"
+    },
+    {
+     "say": "Now mix fifty millilitres of it with twenty-five millilitres of zero point one molar hydrochloric acid. Half the ammonia is neutralised. The seventy-five millilitres now hold two point five millimoles of ammonia and two point five millimoles of ammonium ions.",
+     "show": "Half neutralised: *equal* NH₃ and NH₄⁺"
+    },
+    {
+     "say": "With equal amounts, hydroxide ion concentration equals K b, and the p H comes to nine point two four. That's a buffer, right at the value we expected.",
+     "show": "pH = *9.24*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Soluble, slightly, sparingly",
+   "data": {
+    "headers": [
+     "Category",
+     "Solubility"
+    ],
+    "rows": [
+     [
+      "Soluble",
+      "> 0.1 M"
+     ],
+     [
+      "Slightly soluble",
+      "0.01 M to 0.1 M"
+     ],
+     [
+      "Sparingly soluble",
+      "< 0.01 M"
+     ]
+    ],
+    "rowLines": [
+     2,
+     2,
+     2
+    ],
+    "footer": "Dissolves if solvation enthalpy > lattice enthalpy"
+   },
+   "lines": [
+    {
+     "say": "Now to salts that barely dissolve. Solubility varies a lot: calcium chloride is so soluble it even pulls water vapour from the air, while lithium fluoride dissolves so little that we call it insoluble.",
+     "show": "From *hygroscopic* to insoluble"
+    },
+    {
+     "say": "For a salt to dissolve, the solvation enthalpy of its ions must be greater than its lattice enthalpy. Solvation enthalpy is always negative, and in a non-polar solvent it's too small, so salts don't dissolve there.",
+     "show": "Solvation must beat *lattice* enthalpy",
+     "tone": "key"
+    },
+    {
+     "say": "By solubility, salts fall into three groups: soluble, above zero point one molar; slightly soluble, between zero point zero one and zero point one; and sparingly soluble, below zero point zero one molar.",
+     "show": "Sparingly soluble: *< 0.01 M*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The solubility product",
+   "data": {
+    "view": [
+     1000,
+     470
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        200,
+        110
+       ],
+       [
+        620,
+        110
+       ],
+       [
+        620,
+        400
+       ],
+       [
+        200,
+        400
+       ]
+      ],
+      "stroke": "#4fd1ff33",
+      "fill": "#4fd1ff33",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        200,
+        60
+       ],
+       [
+        200,
+        400
+       ],
+       [
+        620,
+        400
+       ],
+       [
+        620,
+        60
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        240,
+        360
+       ],
+       [
+        282,
+        360
+       ],
+       [
+        282,
+        396
+       ],
+       [
+        240,
+        396
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        288,
+        360
+       ],
+       [
+        330,
+        360
+       ],
+       [
+        330,
+        396
+       ],
+       [
+        288,
+        396
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        336,
+        360
+       ],
+       [
+        378,
+        360
+       ],
+       [
+        378,
+        396
+       ],
+       [
+        336,
+        396
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        384,
+        360
+       ],
+       [
+        426,
+        360
+       ],
+       [
+        426,
+        396
+       ],
+       [
+        384,
+        396
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        432,
+        360
+       ],
+       [
+        474,
+        360
+       ],
+       [
+        474,
+        396
+       ],
+       [
+        432,
+        396
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        480,
+        360
+       ],
+       [
+        522,
+        360
+       ],
+       [
+        522,
+        396
+       ],
+       [
+        480,
+        396
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        528,
+        360
+       ],
+       [
+        570,
+        360
+       ],
+       [
+        570,
+        396
+       ],
+       [
+        528,
+        396
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        288,
+        322
+       ],
+       [
+        330,
+        322
+       ],
+       [
+        330,
+        358
+       ],
+       [
+        288,
+        358
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        336,
+        322
+       ],
+       [
+        378,
+        322
+       ],
+       [
+        378,
+        358
+       ],
+       [
+        336,
+        358
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        384,
+        322
+       ],
+       [
+        426,
+        322
+       ],
+       [
+        426,
+        358
+       ],
+       [
+        384,
+        358
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        432,
+        322
+       ],
+       [
+        474,
+        322
+       ],
+       [
+        474,
+        358
+       ],
+       [
+        432,
+        358
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        480,
+        322
+       ],
+       [
+        522,
+        322
+       ],
+       [
+        522,
+        358
+       ],
+       [
+        480,
+        358
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecffaa",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 410,
+      "y": 440,
+      "t": "BaSO₄(s)",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "dot",
+      "x": 343.2,
+      "y": 253.3,
+      "r": 11,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 260.7,
+      "y": 184.7,
+      "r": 11,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 370.4,
+      "y": 271.2,
+      "r": 11,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 355.0,
+      "y": 228.3,
+      "r": 11,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 265.3,
+      "y": 168.4,
+      "r": 11,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 482.1,
+      "y": 222.5,
+      "r": 11,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 378.3,
+      "y": 201.9,
+      "r": 11,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 554.0,
+      "y": 271.5,
+      "r": 11,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 340.2,
+      "y": 264.5,
+      "r": 11,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 575.9,
+      "y": 262.7,
+      "r": 11,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 238.0,
+      "y": 283.2,
+      "r": 11,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 323.0,
+      "y": 257.5,
+      "r": 11,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 680,
+      "y": 150,
+      "r": 11,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 160,
+      "t": "Ba²⁺",
+      "size": 26,
+      "anchor": "start",
+      "line": 1,
+      "color": "#7ee787"
+     },
+     {
+      "k": "dot",
+      "x": 680,
+      "y": 200,
+      "r": 11,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 210,
+      "t": "SO₄²⁻",
+      "size": 26,
+      "anchor": "start",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 800,
+      "y": 290,
+      "t": "Ksp = [Ba²⁺][SO₄²⁻]",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "text",
+      "x": 800,
+      "y": 340,
+      "t": "= 1.1 × 10⁻¹⁰",
+      "size": 30,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "text",
+      "x": 800,
+      "y": 390,
+      "t": "S = 1.05 × 10⁻⁵ M",
+      "size": 30,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#4fd1ff"
+     }
+    ],
+    "tags": [
+     {
+      "t": "BaSO₄(s) ⇌ Ba²⁺(aq) + SO₄²⁻(aq)",
+      "line": 0,
+      "color": "#e8ecff"
+     },
+     {
+      "t": "The pure solid is left out",
+      "line": 1,
+      "color": "#7ee787"
+     },
+     {
+      "t": "Ksp = S × S = S²",
+      "line": 2,
+      "color": "#4fd1ff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take solid barium sulphate in contact with its saturated solution. Undissolved solid is in equilibrium with barium ions and sulphate ions in the water.",
+     "show": "Solid ⇌ *its ions*"
+    },
+    {
+     "say": "The solid's concentration is constant, so it's folded into the constant. We get K s p, the solubility product: barium ion concentration times sulphate ion concentration.",
+     "show": "Ksp = [Ba²⁺][SO₄²⁻]",
+     "tone": "key"
+    },
+    {
+     "say": "At two ninety-eight kelvin, K s p is one point one times ten to the minus ten. Both ion concentrations equal the molar solubility, S. So S squared equals K s p, and S is one point zero five times ten to the minus five moles per litre.",
+     "show": "S = *1.05 × 10⁻⁵* mol L⁻¹"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "More ions, bigger powers",
+   "data": {
+    "formula": "Ksp = xˣ · yʸ · S⁽ˣ⁺ʸ⁾",
+    "size": 96,
+    "terms": [
+     [
+      "Salt giving x cations, y anions",
+      "Ksp = (xS)ˣ (yS)ʸ"
+     ],
+     [
+      "Zr₃(PO₄)₄",
+      "(3S)³(4S)⁴ = 6912 S⁷"
+     ],
+     [
+      "A₂X₃",
+      "(2S)²(3S)³ = 108 S⁵"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "A salt can give several ions. Zirconium phosphate gives three zirconium ions and four phosphate ions. With molar solubility S, those concentrations are three S and four S, so K s p is three S cubed times four S to the fourth: six thousand nine hundred twelve S to the seventh.",
+     "show": "Zr₃(PO₄)₄: Ksp = *6912 S⁷*"
+    },
+    {
+     "say": "In general, for a salt that gives x cations and y anions, K s p equals x to the x, times y to the y, times S to the power x plus y.",
+     "show": "Ksp = xˣ yʸ S⁽ˣ⁺ʸ⁾",
+     "tone": "key"
+    },
+    {
+     "say": "Example: a salt A two X three, with K s p one point one times ten to the minus twenty-three. Two S and three S give one hundred eight S to the fifth, so S is one point zero times ten to the minus five moles per litre.",
+     "show": "A₂X₃: S = *1.0 × 10⁻⁵ M*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Smaller Ksp, less soluble?",
+   "data": {
+    "headers": [
+     "Salt",
+     "Ksp",
+     "Ksp in terms of S",
+     "Solubility S (M)"
+    ],
+    "rows": [
+     [
+      "AgCN",
+      "6 × 10⁻¹⁷",
+      "S²",
+      "7.8 × 10⁻⁹"
+     ],
+     [
+      "Ni(OH)₂",
+      "2.0 × 10⁻¹⁵",
+      "S (2S)²",
+      "*0.58 × 10⁻⁴*"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Careful with this one. Nickel hydroxide has K s p two times ten to the minus fifteen, and silver cyanide six times ten to the minus seventeen.",
+     "show": "Compare *Ni(OH)₂* and *AgCN*"
+    },
+    {
+     "say": "Work out the solubilities. Silver cyanide gives S squared, so S is seven point eight times ten to the minus nine. Nickel hydroxide gives S times two S squared, so S is about zero point five eight times ten to the minus four. Nickel hydroxide is the more soluble one. Different formulas need actual solubilities, not just K s p values!",
+     "show": "Compare *S*, not just Ksp",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Common ions cut solubility",
+   "data": {
+    "view": [
+     1000,
+     420
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        40,
+        60
+       ],
+       [
+        460,
+        60
+       ],
+       [
+        460,
+        330
+       ],
+       [
+        40,
+        330
+       ]
+      ],
+      "stroke": "#4fd1ff",
+      "fill": "#4fd1ff10",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 250,
+      "y": 40,
+      "t": "Ni(OH)₂ in pure water",
+      "size": 28,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "text",
+      "x": 250,
+      "y": 200,
+      "t": "S ≈ 0.58 × 10⁻⁴ M",
+      "size": 34,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        540,
+        60
+       ],
+       [
+        960,
+        60
+       ],
+       [
+        960,
+        330
+       ],
+       [
+        540,
+        330
+       ]
+      ],
+      "stroke": "#ffcc33",
+      "fill": "#ffcc3310",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 750,
+      "y": 40,
+      "t": "Ni(OH)₂ in 0.10 M NaOH",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 750,
+      "y": 180,
+      "t": "S (0.10)² = 2.0 × 10⁻¹⁵",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "text",
+      "x": 750,
+      "y": 240,
+      "t": "S = 2.0 × 10⁻¹³ M",
+      "size": 36,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 390,
+      "t": "Common ion → less dissolves",
+      "size": 32,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Qsp > Ksp: precipitation until equal again",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "t": "Hydroxide from NaOH suppresses dissolving",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "HCl gas → pure NaCl;  Ag⁺ → AgCl",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Le Chatelier applies here too. Raise the concentration of one of the ions, and it combines with the other ion, so some salt precipitates until Q s p equals K s p again. Lower one of them, and more salt dissolves.",
+     "show": "Extra ion → *precipitate*",
+     "tone": "key"
+    },
+    {
+     "say": "Nickel hydroxide in zero point one molar sodium hydroxide already has plenty of hydroxide. Its solubility falls to just two times ten to the minus thirteen molar.",
+     "show": "In NaOH: S = *2.0 × 10⁻¹³ M*"
+    },
+    {
+     "say": "This is useful. Pass hydrogen chloride gas through saturated salt solution, and very pure sodium chloride crystallises out. And chemists use it to precipitate ions almost completely: silver as silver chloride, iron three as its hydroxide, barium as its sulphate.",
+     "show": "Pure NaCl, *complete* precipitation"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "pH can raise solubility",
+   "data": {
+    "bullets": [
+     "Salt of a weak acid: MX ⇌ M⁺ + X⁻",
+     "Low pH: X⁻ + H⁺ → HX",
+     "[X⁻] falls → more salt dissolves"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "One last twist: salts of weak acids, like phosphates, become more soluble at lower p H. The acid protonates the anion, lowering its concentration, so more salt dissolves to keep K s p satisfied.",
+     "show": "Lower pH → *more* soluble",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Buffer: weak acid + salt, or weak base + salt",
+     "pH = pKa + log([Salt]/[Acid])",
+     "Ksp = xˣ yʸ S⁽ˣ⁺ʸ⁾",
+     "Compare solubilities, not just Ksp",
+     "Common ion → lower solubility"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "To recap: buffers resist p H change. For an acidic buffer, p H equals p K a plus log of salt over acid, and equal amounts give p H equal to p K a. For sparingly soluble salts, K s p is the product of ion concentrations, each raised to its count. And a common ion lowers solubility.",
+     "show": "Buffers and Ksp *recapped*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "That completes equilibrium. Next, we move on to redox reactions.",
+     "show": "Next: *redox reactions*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

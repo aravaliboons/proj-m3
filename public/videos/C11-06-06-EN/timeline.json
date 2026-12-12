@@ -1,0 +1,1448 @@
+{
+  "id": "C11-06-06-EN",
+  "format": "long",
+  "title": "pH, Ka & Kb: How Strong Is an Acid?",
+  "sources": [
+    "NCERT Chemistry Part I, Equilibrium (kech106, Reprint 2026-27), ionization of acids and bases: strong acids HClO4, HCl, HBr, HI, HNO3, H2SO4 almost completely dissociated; strong bases LiOH, NaOH, KOH, CsOH, Ba(OH)2; weak acids HNO2, HF, CH3COOH; equilibrium moves towards the weaker acid and weaker base; strong acids have very weak conjugate bases; indicators (phenolphthalein, bromothymol blue) are weak acids with different colours for HIn and In-. Ionic product of water: H2O + H2O <=> H3O+ + OH-; Kw = [H+][OH-]; [H+] = 1.0 x 10^-7 M at 298 K; Kw = 1 x 10^-14 at 298 K, temperature dependent; [H2O] = 55.55 M; ratio ~2 in 10^9; acidic [H3O+] > [OH-], neutral equal, basic less.",
+    "pH scale: pH = -log of activity of H+, equal to [H+] in dilute solution (< 0.01 M); 10^-2 M HCl pH 2; NaOH with [OH-] = 10^-4 M, [H3O+] = 10^-10 M, pH 10; pure water at 25 C [H+] = 10^-7, pH 7; acidic < 7, basic > 7; pKw = pH + pOH = 14; one pH unit = factor 10 in [H+], factor 100 = 2 units; pH paper with four strips, range 1-14, accuracy ~0.5; pH meter 0.001 precision. pH of common substances: saturated NaOH ~15, 0.1 M NaOH 13, lime water 10.5, milk of magnesia 10, egg white and sea water 7.8, human blood 7.4, milk 6.8, human saliva 6.4, black coffee 5.0, tomato juice ~4.2, soft drinks and vinegar ~3.0, lemon juice ~2.2, gastric juice ~1.2, 1 M HCl ~0, concentrated HCl ~-1.0. Worked case: soft drink [H+] = 3.8 x 10^-3 M, pH 2.42.",
+    "Weak acids: HX + H2O <=> H3O+ + X-; Ka = c alpha^2/(1 - alpha) = [H+][X-]/[HX]; larger Ka stronger acid; pKa = -log Ka; Ka at 298 K: HF 3.5 x 10^-4, HNO2 4.5 x 10^-4, HCOOH 1.8 x 10^-4, acetic 1.74 x 10^-5, benzoic 6.5 x 10^-5, HClO 3.0 x 10^-8, HCN 4.9 x 10^-10, phenol 1.3 x 10^-10. Worked case: HOCl 0.08 M, Ka 2.5 x 10^-5, x = 1.41 x 10^-3 M, percent dissociation 1.76%, pH 2.85. Percent dissociation = dissociated/initial x 100. Weak bases: Kb = [M+][OH-]/[MOH], pKb = -log Kb; Kb at 298 K: dimethylamine 5.4 x 10^-4, ammonia 1.77 x 10^-5, pyridine 1.77 x 10^-9, aniline 4.27 x 10^-10, urea 1.3 x 10^-14. Ka x Kb = Kw: NH4+ Ka 5.6 x 10^-10, NH3 Kb 1.8 x 10^-5, product 1.0 x 10^-14; pKa + pKb = 14 at 298 K; K for a net reaction = product of the K values added.",
+    "Polybasic acids: oxalic, sulphuric, phosphoric acids; Ka1, Ka2; higher order constants smaller: harder to remove a proton from a negative ion (H2CO3 vs HCO3-, H2PO4- vs HPO4 2-). Acid strength: weaker H-A bond and more polar bond give stronger acid; same group: bond strength dominates, HF << HCl << HBr << HI, H2S stronger than H2O; same row: electronegativity, CH4 < NH3 < H2O < HF. Common ion effect: adding acetate to acetic acid lowers [H+]; 0.05 M acetic acid + 0.05 M acetate: [H+] = 1.8 x 10^-5, pH 4.74. Salt hydrolysis: cations of strong bases (Na+, K+, Ca2+, Ba2+) and anions of strong acids (Cl-, Br-, NO3-, ClO4-) do not hydrolyse, solution neutral pH 7; CH3COONa (weak acid, strong base) pH > 7; NH4Cl (strong acid, weak base) pH < 7; CH3COONH4 (weak, weak): pH = 7 + 1/2(pKa - pKb); pKa 4.76, pKb 4.75, pH 7.005."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Two in a billion",
+      "data": {
+        "emoji": "🧪"
+      },
+      "lines": [
+        {
+          "say": "In pure water, only about two molecules in every billion split into ions. Yet that tiny split sets the whole pH scale. How?",
+          "show": "Only *2 in 10⁹* split",
+          "tone": "question",
+          "audio": "videos/C11-06-06-EN/audio/s00_l00.mp3",
+          "seconds": 8.304
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. Our plan: water's own ions, the pH scale, and the constants K a and K b that tell us how strong an acid or base is.",
+          "show": "pH, *Ka* and *Kb*",
+          "audio": "videos/C11-06-06-EN/audio/s00_l01.mp3",
+          "seconds": 11.04
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Water ionizes itself",
+      "data": {
+        "view": [
+          1000,
+          450
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 150,
+            "y": 200,
+            "r": 24,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 110,
+            "y": 238,
+            "r": 13,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 190,
+            "y": 238,
+            "r": 13,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 300,
+            "t": "H₂O",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 245,
+            "y": 210,
+            "t": "+",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "dot",
+            "x": 340,
+            "y": 200,
+            "r": 24,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 238,
+            "r": 13,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 380,
+            "y": 238,
+            "r": 13,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 340,
+            "y": 300,
+            "t": "H₂O",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                435.0,
+                191
+              ],
+              [
+                525.0,
+                191
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4.5,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                525.0,
+                219
+              ],
+              [
+                435.0,
+                219
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4.5,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 200,
+            "r": 24,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 600,
+            "y": 238,
+            "r": 13,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 680,
+            "y": 238,
+            "r": 13,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 152,
+            "r": 13,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 300,
+            "t": "H₃O⁺",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 745,
+            "y": 210,
+            "t": "+",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "dot",
+            "x": 840,
+            "y": 200,
+            "r": 24,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 880,
+            "y": 238,
+            "r": 13,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 300,
+            "t": "OH⁻",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 370,
+            "t": "Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴  (298 K)",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 425,
+            "t": "[H⁺] = [OH⁻] = 1.0 × 10⁻⁷ M",
+            "size": 30,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ],
+        "tags": [
+          {
+            "t": "One water gives H⁺, one accepts",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Acidic: [H₃O⁺] > [OH⁻].  Basic: [H₃O⁺] < [OH⁻]",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Neutral: equal, 10⁻⁷ M each at 298 K",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Water can act as an acid and a base at the same time. One water molecule gives a proton to another, forming a hydronium ion and a hydroxide ion.",
+          "show": "Water + water ⇌ *H₃O⁺ + OH⁻*",
+          "audio": "videos/C11-06-06-EN/audio/s01_l00.mp3",
+          "seconds": 9.552
+        },
+        {
+          "say": "Water is a pure liquid, so its concentration is folded into the constant. We get K w, the ionic product of water: hydrogen ion concentration times hydroxide ion concentration. Being an equilibrium constant, it changes with temperature.",
+          "show": "Kw = [H⁺][OH⁻]",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s01_l01.mp3",
+          "seconds": 16.92
+        },
+        {
+          "say": "At two ninety-eight kelvin, both ions are one times ten to the minus seven molar, so K w is ten to the minus fourteen. Pure water is fifty-five point five five molar, so only about two in a billion molecules are split.",
+          "show": "Kw = *1.0 × 10⁻¹⁴*",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s01_l02.mp3",
+          "seconds": 15.744
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The pH scale",
+      "data": {
+        "formula": "pH = −log [H⁺]",
+        "size": 110,
+        "terms": [
+          [
+            "pH + pOH",
+            "= pKw = 14 (298 K)"
+          ],
+          [
+            "Acidic",
+            "pH < 7"
+          ],
+          [
+            "Basic",
+            "pH > 7"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Numbers like ten to the minus seven are clumsy, so we use a logarithmic scale. p H is minus the log, to base ten, of the hydrogen ion concentration in moles per litre, for dilute solutions.",
+          "show": "pH = −log[H⁺]",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s02_l00.mp3",
+          "seconds": 13.152
+        },
+        {
+          "say": "So ten to the minus two molar hydrochloric acid has a p H of two. A sodium hydroxide solution with hydronium at ten to the minus ten molar has a p H of ten. And pure water at twenty-five degrees has p H seven.",
+          "show": "Pure water: *pH 7*",
+          "audio": "videos/C11-06-06-EN/audio/s02_l01.mp3",
+          "seconds": 14.208
+        },
+        {
+          "say": "Taking logs of K w gives p H plus p O H equals fourteen. And because the scale is logarithmic, one p H unit means a tenfold change in hydrogen ions, and two units mean a hundredfold.",
+          "show": "1 pH unit = *10 ×* [H⁺]",
+          "tone": "emph",
+          "audio": "videos/C11-06-06-EN/audio/s02_l02.mp3",
+          "seconds": 13.416
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "pH around us",
+      "data": {
+        "view": [
+          1000,
+          440
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40.0,
+                200
+              ],
+              [
+                101.33333333333334,
+                200
+              ],
+              [
+                101.33333333333334,
+                250
+              ],
+              [
+                40.0,
+                250
+              ]
+            ],
+            "stroke": "#e8343b",
+            "fill": "#e8343b",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                101.33333333333334,
+                200
+              ],
+              [
+                162.66666666666669,
+                200
+              ],
+              [
+                162.66666666666669,
+                250
+              ],
+              [
+                101.33333333333334,
+                250
+              ]
+            ],
+            "stroke": "#f0523a",
+            "fill": "#f0523a",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                162.66666666666669,
+                200
+              ],
+              [
+                224.0,
+                200
+              ],
+              [
+                224.0,
+                250
+              ],
+              [
+                162.66666666666669,
+                250
+              ]
+            ],
+            "stroke": "#f47a35",
+            "fill": "#f47a35",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                224.0,
+                200
+              ],
+              [
+                285.33333333333337,
+                200
+              ],
+              [
+                285.33333333333337,
+                250
+              ],
+              [
+                224.0,
+                250
+              ]
+            ],
+            "stroke": "#f8a531",
+            "fill": "#f8a531",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                285.33333333333337,
+                200
+              ],
+              [
+                346.6666666666667,
+                200
+              ],
+              [
+                346.6666666666667,
+                250
+              ],
+              [
+                285.33333333333337,
+                250
+              ]
+            ],
+            "stroke": "#f9cd2e",
+            "fill": "#f9cd2e",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                346.6666666666667,
+                200
+              ],
+              [
+                408.0,
+                200
+              ],
+              [
+                408.0,
+                250
+              ],
+              [
+                346.6666666666667,
+                250
+              ]
+            ],
+            "stroke": "#d9de2c",
+            "fill": "#d9de2c",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                408.0,
+                200
+              ],
+              [
+                469.33333333333337,
+                200
+              ],
+              [
+                469.33333333333337,
+                250
+              ],
+              [
+                408.0,
+                250
+              ]
+            ],
+            "stroke": "#9ad53a",
+            "fill": "#9ad53a",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                469.33333333333337,
+                200
+              ],
+              [
+                530.6666666666667,
+                200
+              ],
+              [
+                530.6666666666667,
+                250
+              ],
+              [
+                469.33333333333337,
+                250
+              ]
+            ],
+            "stroke": "#4cc552",
+            "fill": "#4cc552",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                530.6666666666667,
+                200
+              ],
+              [
+                592.0,
+                200
+              ],
+              [
+                592.0,
+                250
+              ],
+              [
+                530.6666666666667,
+                250
+              ]
+            ],
+            "stroke": "#36b88a",
+            "fill": "#36b88a",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                592.0,
+                200
+              ],
+              [
+                653.3333333333334,
+                200
+              ],
+              [
+                653.3333333333334,
+                250
+              ],
+              [
+                592.0,
+                250
+              ]
+            ],
+            "stroke": "#2ba3b5",
+            "fill": "#2ba3b5",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                653.3333333333334,
+                200
+              ],
+              [
+                714.6666666666667,
+                200
+              ],
+              [
+                714.6666666666667,
+                250
+              ],
+              [
+                653.3333333333334,
+                250
+              ]
+            ],
+            "stroke": "#2f86d3",
+            "fill": "#2f86d3",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                714.6666666666667,
+                200
+              ],
+              [
+                776.0,
+                200
+              ],
+              [
+                776.0,
+                250
+              ],
+              [
+                714.6666666666667,
+                250
+              ]
+            ],
+            "stroke": "#3d68d6",
+            "fill": "#3d68d6",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                776.0,
+                200
+              ],
+              [
+                837.3333333333334,
+                200
+              ],
+              [
+                837.3333333333334,
+                250
+              ],
+              [
+                776.0,
+                250
+              ]
+            ],
+            "stroke": "#4b4dc8",
+            "fill": "#4b4dc8",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                837.3333333333334,
+                200
+              ],
+              [
+                898.6666666666667,
+                200
+              ],
+              [
+                898.6666666666667,
+                250
+              ],
+              [
+                837.3333333333334,
+                250
+              ]
+            ],
+            "stroke": "#5a3bb4",
+            "fill": "#5a3bb4",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                898.6666666666667,
+                200
+              ],
+              [
+                960.0,
+                200
+              ],
+              [
+                960.0,
+                250
+              ],
+              [
+                898.6666666666667,
+                250
+              ]
+            ],
+            "stroke": "#5b2c9a",
+            "fill": "#5b2c9a",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 70.66666666666667,
+            "y": 286,
+            "t": "0",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 286,
+            "t": "7",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 929.3333333333334,
+            "y": 286,
+            "t": "14",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                144.26666666666665,
+                158
+              ],
+              [
+                144.26666666666665,
+                198
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 144.26666666666665,
+            "y": 150,
+            "t": "gastric juice 1.2",
+            "size": 22,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                205.60000000000002,
+                103
+              ],
+              [
+                205.60000000000002,
+                198
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 205.60000000000002,
+            "y": 95,
+            "t": "lemon 2.2",
+            "size": 22,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                254.66666666666669,
+                48
+              ],
+              [
+                254.66666666666669,
+                198
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 254.66666666666669,
+            "y": 40,
+            "t": "vinegar 3",
+            "size": 22,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                377.33333333333337,
+                158
+              ],
+              [
+                377.33333333333337,
+                198
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 377.33333333333337,
+            "y": 150,
+            "t": "black coffee 5",
+            "size": 22,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                487.73333333333335,
+                103
+              ],
+              [
+                487.73333333333335,
+                198
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 487.73333333333335,
+            "y": 95,
+            "t": "milk 6.8",
+            "size": 22,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                524.5333333333333,
+                252
+              ],
+              [
+                524.5333333333333,
+                290
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 524.5333333333333,
+            "y": 318,
+            "t": "blood 7.4",
+            "size": 22,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                549.0666666666667,
+                252
+              ],
+              [
+                549.0666666666667,
+                334
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 549.0666666666667,
+            "y": 362,
+            "t": "sea water 7.8",
+            "size": 22,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                684.0,
+                252
+              ],
+              [
+                684.0,
+                378
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 684.0,
+            "y": 406,
+            "t": "milk of magnesia 10",
+            "size": 22,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                868.0,
+                252
+              ],
+              [
+                868.0,
+                290
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 868.0,
+            "y": 318,
+            "t": "0.1 M NaOH 13",
+            "size": 22,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 280.0,
+            "y": 420,
+            "t": "neutral: pure water, 7",
+            "size": 26,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Logarithmic scale: each step = 10 ×",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Acidic: more H⁺ than pure water",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "pH paper ±0.5;  pH meter ±0.001",
+            "line": 2,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here's the p H scale, from strongly acidic on the left to strongly basic on the right, with seven in the middle.",
+          "show": "0 → *7* → 14",
+          "audio": "videos/C11-06-06-EN/audio/s03_l00.mp3",
+          "seconds": 6.384
+        },
+        {
+          "say": "Gastric juice is about one point two, lemon juice about two point two, vinegar and soft drinks about three, black coffee five, and milk six point eight.",
+          "show": "Acidic side: *below 7*",
+          "audio": "videos/C11-06-06-EN/audio/s03_l01.mp3",
+          "seconds": 9.864
+        },
+        {
+          "say": "On the basic side: human blood is seven point four, sea water seven point eight, milk of magnesia ten, and zero point one molar sodium hydroxide thirteen. You can read p H roughly with p H paper, to about half a unit, or precisely with a p H meter.",
+          "show": "Basic side: *above 7*",
+          "audio": "videos/C11-06-06-EN/audio/s03_l02.mp3",
+          "seconds": 17.4
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Weak acids: Ka",
+      "data": {
+        "formula": "Ka = [H⁺][X⁻] / [HX]",
+        "size": 96,
+        "terms": [
+          [
+            "α",
+            "degree of ionization"
+          ],
+          [
+            "pKa",
+            "= −log Ka"
+          ],
+          [
+            "% dissociation",
+            "= dissociated / initial × 100"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "A weak acid ionizes only partly. If c is its starting concentration and alpha is the fraction that ionizes, the ionization constant K a equals c alpha squared over one minus alpha.",
+          "show": "Ka = cα² / (1 − α)",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s04_l00.mp3",
+          "seconds": 13.44
+        },
+        {
+          "say": "It's the same as hydrogen ions times the anion, over the un-ionized acid. At a given temperature, the larger the K a, the stronger the acid. And like p H, we define p K a as minus the log of K a.",
+          "show": "Larger Ka → *stronger* acid",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s04_l01.mp3",
+          "seconds": 14.544
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Ka of some weak acids",
+      "data": {
+        "headers": [
+          "Acid",
+          "Ka (298 K)"
+        ],
+        "rows": [
+          [
+            "Nitrous acid",
+            "4.5 × 10⁻⁴"
+          ],
+          [
+            "Hydrofluoric acid",
+            "3.5 × 10⁻⁴"
+          ],
+          [
+            "Formic acid",
+            "1.8 × 10⁻⁴"
+          ],
+          [
+            "Acetic acid",
+            "1.74 × 10⁻⁵"
+          ],
+          [
+            "Hydrocyanic acid",
+            "4.9 × 10⁻¹⁰"
+          ],
+          [
+            "Phenol",
+            "1.3 × 10⁻¹⁰"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here are some values at two ninety-eight kelvin. Nitrous acid and hydrofluoric acid are the strongest here, at a few times ten to the minus four. Acetic acid is about one point seven four times ten to the minus five.",
+          "show": "Acetic acid: *1.74 × 10⁻⁵*",
+          "audio": "videos/C11-06-06-EN/audio/s05_l00.mp3",
+          "seconds": 13.08
+        },
+        {
+          "say": "Hydrocyanic acid and phenol are far weaker, around ten to the minus ten.",
+          "show": "Phenol: *1.3 × 10⁻¹⁰*",
+          "audio": "videos/C11-06-06-EN/audio/s05_l01.mp3",
+          "seconds": 4.968
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Worked case: hypochlorous acid",
+      "data": {
+        "headers": [
+          "",
+          "HOCl",
+          "H₃O⁺",
+          "ClO⁻"
+        ],
+        "rows": [
+          [
+            "Initial (M)",
+            "0.08",
+            "0",
+            "0"
+          ],
+          [
+            "Equilibrium",
+            "0.08 − x",
+            "x",
+            "x"
+          ],
+          [
+            "Result",
+            "≈ 0.08",
+            "*1.41 × 10⁻³*",
+            "1.41 × 10⁻³"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ],
+        "footer": "pH = 2.85;  dissociation = 1.76 %"
+      },
+      "lines": [
+        {
+          "say": "Find the p H of zero point zero eight molar hypochlorous acid, with K a two point five times ten to the minus five. Let x be the hydronium formed. Then K a equals x squared over zero point zero eight minus x.",
+          "show": "x² / (0.08 − x) = 2.5 × 10⁻⁵",
+          "audio": "videos/C11-06-06-EN/audio/s06_l00.mp3",
+          "seconds": 14.568
+        },
+        {
+          "say": "Since x is tiny compared with zero point zero eight, we drop it. x squared is two times ten to the minus six, so x is one point four one times ten to the minus three molar. The p H is two point eight five, and only one point seven six percent of the acid has dissociated.",
+          "show": "pH = *2.85*",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s06_l01.mp3",
+          "seconds": 19.488
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Weak bases and Kb",
+      "data": {
+        "formula": "Ka × Kb = Kw",
+        "size": 110,
+        "terms": [
+          [
+            "NH₄⁺ (acid)",
+            "Ka = 5.6 × 10⁻¹⁰"
+          ],
+          [
+            "NH₃ (base)",
+            "Kb = 1.8 × 10⁻⁵"
+          ],
+          [
+            "Product",
+            "1.0 × 10⁻¹⁴ = Kw"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Weak bases work the same way. For a base that partly gives hydroxide ions, the base ionization constant K b is the ions over the un-ionized base, and p K b is minus log K b. Ammonia has K b one point seven seven times ten to the minus five. Aniline and urea are much weaker.",
+          "show": "Kb = [M⁺][OH⁻] / [MOH]",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s07_l00.mp3",
+          "seconds": 20.76
+        },
+        {
+          "say": "For a conjugate pair, the two constants are linked. Ammonium has K a five point six times ten to the minus ten, ammonia has K b one point eight times ten to the minus five. Multiply them, and you get exactly K w, ten to the minus fourteen.",
+          "show": "Ka × Kb = *Kw*",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s07_l01.mp3",
+          "seconds": 18.12
+        },
+        {
+          "say": "Taking logs: p K a plus p K b equals fourteen at two ninety-eight kelvin. Know one, and you know the other. This is why a strong acid always has a weak conjugate base.",
+          "show": "pKa + pKb = *14*",
+          "tone": "emph",
+          "audio": "videos/C11-06-06-EN/audio/s07_l02.mp3",
+          "seconds": 12.528
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What makes an acid stronger?",
+      "data": {
+        "headers": [
+          "Comparison",
+          "Order of acid strength",
+          "Deciding factor"
+        ],
+        "rows": [
+          [
+            "Polyprotic steps",
+            "Ka1 > Ka2 (> Ka3)",
+            "charge on the ion"
+          ],
+          [
+            "Same group",
+            "HF << HCl << HBr << HI",
+            "H–A bond strength"
+          ],
+          [
+            "Same row",
+            "CH₄ < NH₃ < H₂O < HF",
+            "electronegativity of A"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Some acids, like oxalic, sulphuric and phosphoric acids, can give more than one proton: they're polybasic. Each step has its own constant, and each later constant is smaller, because pulling a positive proton away from a negative ion is harder.",
+          "show": "Ka1 > Ka2 > Ka3",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s08_l00.mp3",
+          "seconds": 17.136
+        },
+        {
+          "say": "In general, a weaker, more polar H-A bond makes a stronger acid. Down a group, bond strength decides: as A gets bigger, the bond weakens, so hydroiodic acid is much stronger than hydrofluoric acid, and hydrogen sulphide is stronger than water.",
+          "show": "Down a group: *bond strength*",
+          "audio": "videos/C11-06-06-EN/audio/s08_l01.mp3",
+          "seconds": 16.032
+        },
+        {
+          "say": "Along a row, polarity decides: as A becomes more electronegative, acid strength rises, from methane, to ammonia, to water, to hydrogen fluoride.",
+          "show": "Along a row: *electronegativity*",
+          "audio": "videos/C11-06-06-EN/audio/s08_l02.mp3",
+          "seconds": 10.056
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The common ion effect",
+      "data": {
+        "headers": [
+          "",
+          "Acetic acid",
+          "H⁺",
+          "Acetate"
+        ],
+        "rows": [
+          [
+            "Initial (M)",
+            "0.05",
+            "0",
+            "0.05"
+          ],
+          [
+            "Equilibrium",
+            "0.05 − x ≈ 0.05",
+            "x",
+            "0.05 + x ≈ 0.05"
+          ],
+          [
+            "Result",
+            "",
+            "*1.8 × 10⁻⁵*",
+            ""
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ],
+        "footer": "[H⁺] = Ka → pH = 4.74"
+      },
+      "lines": [
+        {
+          "say": "Add acetate ions to acetic acid solution, and the hydrogen ion concentration drops. Add hydrogen ions instead, and more acetic acid stays un-ionized. Adding an ion that's already in the equilibrium shifts it, just as Le Chatelier predicts. This is the common ion effect.",
+          "show": "Shared ion → *equilibrium shifts*",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s09_l00.mp3",
+          "seconds": 19.344
+        },
+        {
+          "say": "Mix zero point zero five molar acetic acid with zero point zero five molar acetate. The ionization is so small that both stay about zero point zero five. So hydrogen ion concentration equals K a, one point eight times ten to the minus five, and the p H is four point seven four.",
+          "show": "pH = *4.74*",
+          "audio": "videos/C11-06-06-EN/audio/s09_l01.mp3",
+          "seconds": 19.032
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Salts that change pH",
+      "data": {
+        "headers": [
+          "Salt",
+          "Made from",
+          "pH"
+        ],
+        "rows": [
+          [
+            "NaCl",
+            "strong acid + strong base",
+            "7"
+          ],
+          [
+            "CH₃COONa",
+            "weak acid + strong base",
+            "*> 7*"
+          ],
+          [
+            "NH₄Cl",
+            "strong acid + weak base",
+            "*< 7*"
+          ],
+          [
+            "CH₃COONH₄",
+            "weak acid + weak base",
+            "7 + ½(pKa − pKb)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Salts can change p H too. Ions from strong acids and strong bases, like sodium and chloride, just get hydrated, so their solutions stay neutral, at p H seven.",
+          "show": "Strong + strong: *pH 7*",
+          "audio": "videos/C11-06-06-EN/audio/s10_l00.mp3",
+          "seconds": 10.896
+        },
+        {
+          "say": "But other ions react with water: this is hydrolysis. Sodium acetate gives a basic solution, above seven, while ammonium chloride gives an acidic one, below seven.",
+          "show": "Hydrolysis *shifts* pH",
+          "audio": "videos/C11-06-06-EN/audio/s10_l01.mp3",
+          "seconds": 10.824
+        },
+        {
+          "say": "For a salt of a weak acid and a weak base, like ammonium acetate, p H equals seven plus half of p K a minus p K b. With four point seven six and four point seven five, that's seven point zero zero five.",
+          "show": "pH = 7 + ½(pKa − pKb)",
+          "tone": "key",
+          "audio": "videos/C11-06-06-EN/audio/s10_l02.mp3",
+          "seconds": 15.096
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Kw = 10⁻¹⁴ (298 K);  pure water pH 7",
+          "pH = −log[H⁺];  pH + pOH = 14",
+          "Larger Ka → stronger acid",
+          "Ka × Kb = Kw",
+          "Common ion effect; salt hydrolysis"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's recap. K w is ten to the minus fourteen at two ninety-eight kelvin, and pure water has p H seven. p H is minus log of hydrogen ion concentration, and p H plus p O H is fourteen. A larger K a means a stronger acid, and K a times K b equals K w. Common ions suppress ionization, and salts can hydrolyse to change p H.",
+          "show": "pH toolkit *recapped*",
+          "tone": "quick",
+          "audio": "videos/C11-06-06-EN/audio/s11_l00.mp3",
+          "seconds": 22.224
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: buffer solutions, and the solubility product of sparingly soluble salts.",
+          "show": "Next: *buffers and Ksp*",
+          "audio": "videos/C11-06-06-EN/audio/s12_l00.mp3",
+          "seconds": 5.424
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/C11-06-06-EN/audio/s12_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

@@ -1,0 +1,1914 @@
+{
+ "id": "C11-06-04-EN",
+ "format": "long",
+ "title": "Le Chatelier's Principle: How Equilibrium Fights Back",
+ "sources": [
+  "NCERT Chemistry Part I, Equilibrium (kech106, Reprint 2026-27), factors affecting equilibria: goal of maximum yield at mild conditions; Haber process, annual world production of ammonia about a hundred million tonnes, mainly for fertilisers. Le Chatelier's principle: a change in any factor that determines the equilibrium conditions makes the system change so as to reduce or counteract the effect of the change; applies to all physical and chemical equilibria. Concentration: added substance is consumed, removed substance is replenished; H2 added to H2 + I2 <=> 2HI: more H2 and I2 react to form HI, shift to the right; new [H2] less than just after addition but more than originally; Qc < Kc after adding H2. Removing a product keeps Qc < Kc: ammonia liquefied and removed; CO2 removed from the kiln drives CaCO3 -> CaO to completion. Experiment: Fe3+ (yellow) + SCN- (colourless) <=> [Fe(SCN)]2+ (deep red); 2 drops of 0.002 M potassium thiocyanate to 1 mL of 0.2 M iron(III) nitrate gives red; oxalic acid removes Fe3+ (complex [Fe(C2O4)3]3-), red fades; aqueous HgCl2 removes SCN- ([Hg(SCN)4]2-), red fades; potassium thiocyanate deepens the colour.",
+  "Pressure: matters for gaseous reactions with different moles of gas on each side; solids and liquids ignored. CO(g) + 3H2(g) <=> CH4(g) + H2O(g): 4 mol gas to 2; compress to half volume, total pressure doubles, equilibrium shifts forward (fewer moles); with concentrations doubled Qc < Kc. C(s) + CO2(g) <=> 2CO(g): pressure increase sends it in reverse. Inert gas such as argon at constant volume: equilibrium undisturbed, partial pressures and concentrations unchanged. Temperature: changes the value of K; exothermic (negative delta H): K decreases as T rises; endothermic: K increases. N2 + 3H2 <=> 2NH3, delta H = -92.38 kJ/mol: raising T shifts left; low temperature favours yield but very low temperatures slow the reaction, so a catalyst is used. Experiment: 2NO2 (brown) <=> N2O4 (colourless), delta H = -57.2 kJ/mol; NO2 from copper turnings and concentrated nitric acid in two sealed 5 mL tubes; beakers with freezing mixture, room-temperature water, hot water (363 K); cold: brown fades; hot: brown deepens. Endothermic: [Co(H2O)6]3+ (pink) + 4Cl- <=> [CoCl4]2- (blue) + 6H2O: blue at room temperature, pink in a freezing mixture.",
+  "Catalyst: new lower-energy pathway; increases rates of forward and reverse reactions through the same transition state; lowers activation energy of both by exactly the same amount; does not affect equilibrium composition or appear in K. Ammonia: low temperature slow, high temperature poor yield; Fritz Haber's iron catalyst; yield improved by increasing pressure; optimum about 500 C and 200 atm. Contact process: 2SO2 + O2 <=> 2SO3, Kc = 1.7 x 10^26 but very slow; platinum or divanadium pentoxide catalyst. A catalyst is of little help if K is exceedingly small."
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "It pushes back",
+   "data": {
+    "emoji": "🔁"
+   },
+   "lines": [
+    {
+     "say": "Add extra hydrogen to a mixture at equilibrium, and the mixture quietly uses some of it up. Squeeze it, heat it, and it shifts again. Why does an equilibrium always seem to fight back?",
+     "show": "Why does it *fight back*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello and welcome to CollegeLancer, friends. This time: Le Chatelier's principle, and how concentration, pressure, temperature and catalysts affect an equilibrium.",
+     "show": "*Le Chatelier's* principle"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Le Chatelier's principle",
+   "data": {
+    "view": [
+     1000,
+     420
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        220,
+        230
+       ],
+       [
+        175,
+        310
+       ],
+       [
+        265,
+        310
+       ]
+      ],
+      "stroke": "#9aa4c7",
+      "fill": "#9aa4c744",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        74.45564105860052,
+        266.28828433995017
+       ],
+       [
+        365.5443589413995,
+        193.71171566004983
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 8,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        4.45564105860052,
+        196.28828433995017
+       ],
+       [
+        144.45564105860052,
+        196.28828433995017
+       ],
+       [
+        144.45564105860052,
+        260.28828433995017
+       ],
+       [
+        4.45564105860052,
+        260.28828433995017
+       ]
+      ],
+      "stroke": "#4fd1ff",
+      "fill": "#4fd1ff33",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        295.5443589413995,
+        123.71171566004983
+       ],
+       [
+        435.5443589413995,
+        123.71171566004983
+       ],
+       [
+        435.5443589413995,
+        187.71171566004983
+       ],
+       [
+        295.5443589413995,
+        187.71171566004983
+       ]
+      ],
+      "stroke": "#ffcc33",
+      "fill": "#ffcc3333",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 74.45564105860052,
+      "y": 240.28828433995017,
+      "t": "H₂ + I₂",
+      "size": 28,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "text",
+      "x": 365.5443589413995,
+      "y": 167.71171566004983,
+      "t": "2HI",
+      "size": 28,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 220,
+      "y": 380,
+      "t": "extra H₂ added",
+      "size": 28,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#ff6b6b"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        440,
+        300
+       ],
+       [
+        560,
+        300
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 280,
+      "t": "shift",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#7ee787"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        790,
+        230
+       ],
+       [
+        745,
+        310
+       ],
+       [
+        835,
+        310
+       ]
+      ],
+      "stroke": "#9aa4c7",
+      "fill": "#9aa4c744",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        640.0,
+        230.0
+       ],
+       [
+        940.0,
+        230.0
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 8,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        570.0,
+        160.0
+       ],
+       [
+        710.0,
+        160.0
+       ],
+       [
+        710.0,
+        224.0
+       ],
+       [
+        570.0,
+        224.0
+       ]
+      ],
+      "stroke": "#4fd1ff",
+      "fill": "#4fd1ff33",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        870.0,
+        160.0
+       ],
+       [
+        1010.0,
+        160.0
+       ],
+       [
+        1010.0,
+        224.0
+       ],
+       [
+        870.0,
+        224.0
+       ]
+      ],
+      "stroke": "#ffcc33",
+      "fill": "#ffcc3333",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 640.0,
+      "y": 204.0,
+      "t": "H₂ + I₂",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "text",
+      "x": 940.0,
+      "y": 204.0,
+      "t": "2HI",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 790,
+      "y": 380,
+      "t": "new equilibrium",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#7ee787"
+     }
+    ],
+    "tags": [
+     {
+      "t": "A change disturbs the equilibrium",
+      "line": 0,
+      "color": "#ff6b6b"
+     },
+     {
+      "t": "Net reaction undoes part of the change",
+      "line": 1,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Le Chatelier's principle says: if you change any factor that decides an equilibrium, the system changes in a way that reduces, or counteracts, that change. It works for every physical and chemical equilibrium.",
+     "show": "Change → system *counteracts*",
+     "tone": "key"
+    },
+    {
+     "say": "Add a reactant, and the reaction runs forward to use some of it up, until a new equilibrium is set up.",
+     "show": "Reaction *uses up* the extra"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "Adding hydrogen",
+   "data": {
+    "xLabel": "time",
+    "yLabel": "concentration",
+    "originX": 0.0,
+    "originY": 0.0,
+    "curves": [
+     {
+      "points": [
+       [
+        0.03,
+        0.3
+       ],
+       [
+        0.3,
+        0.3
+       ],
+       [
+        0.301,
+        0.74
+       ],
+       [
+        0.341,
+        0.665
+       ],
+       [
+        0.381,
+        0.61
+       ],
+       [
+        0.422,
+        0.57
+       ],
+       [
+        0.463,
+        0.54
+       ],
+       [
+        0.503,
+        0.519
+       ],
+       [
+        0.544,
+        0.503
+       ],
+       [
+        0.584,
+        0.491
+       ],
+       [
+        0.625,
+        0.483
+       ],
+       [
+        0.666,
+        0.477
+       ],
+       [
+        0.706,
+        0.472
+       ],
+       [
+        0.747,
+        0.469
+       ],
+       [
+        0.788,
+        0.467
+       ],
+       [
+        0.828,
+        0.465
+       ],
+       [
+        0.869,
+        0.464
+       ],
+       [
+        0.909,
+        0.463
+       ],
+       [
+        0.95,
+        0.462
+       ]
+      ],
+      "label": "H₂",
+      "line": 0,
+      "labelAt": 1.0,
+      "color": "#4fd1ff"
+     },
+     {
+      "points": [
+       [
+        0.03,
+        0.3
+       ],
+       [
+        0.3,
+        0.3
+       ],
+       [
+        0.341,
+        0.257
+       ],
+       [
+        0.381,
+        0.226
+       ],
+       [
+        0.422,
+        0.203
+       ],
+       [
+        0.463,
+        0.186
+       ],
+       [
+        0.503,
+        0.174
+       ],
+       [
+        0.544,
+        0.165
+       ],
+       [
+        0.584,
+        0.158
+       ],
+       [
+        0.625,
+        0.153
+       ],
+       [
+        0.666,
+        0.15
+       ],
+       [
+        0.706,
+        0.147
+       ],
+       [
+        0.747,
+        0.145
+       ],
+       [
+        0.788,
+        0.144
+       ],
+       [
+        0.828,
+        0.143
+       ],
+       [
+        0.869,
+        0.142
+       ],
+       [
+        0.909,
+        0.141
+       ],
+       [
+        0.95,
+        0.141
+       ]
+      ],
+      "label": "I₂",
+      "line": 1,
+      "labelAt": 1.0,
+      "color": "#b48cff"
+     },
+     {
+      "points": [
+       [
+        0.03,
+        0.62
+       ],
+       [
+        0.3,
+        0.62
+       ],
+       [
+        0.341,
+        0.663
+       ],
+       [
+        0.381,
+        0.694
+       ],
+       [
+        0.422,
+        0.717
+       ],
+       [
+        0.463,
+        0.734
+       ],
+       [
+        0.503,
+        0.746
+       ],
+       [
+        0.544,
+        0.755
+       ],
+       [
+        0.584,
+        0.762
+       ],
+       [
+        0.625,
+        0.767
+       ],
+       [
+        0.666,
+        0.77
+       ],
+       [
+        0.706,
+        0.773
+       ],
+       [
+        0.747,
+        0.775
+       ],
+       [
+        0.788,
+        0.776
+       ],
+       [
+        0.828,
+        0.777
+       ],
+       [
+        0.869,
+        0.778
+       ],
+       [
+        0.909,
+        0.779
+       ],
+       [
+        0.95,
+        0.779
+       ]
+      ],
+      "label": "HI",
+      "line": 1,
+      "labelAt": 1.0,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here's the hydrogen, iodine and hydrogen iodide mixture at equilibrium. Then we add hydrogen, and its concentration jumps up.",
+     "show": "Add *H₂*: it jumps"
+    },
+    {
+     "say": "Hydrogen and iodine now react to make more hydrogen iodide. Hydrogen falls back, but it stays higher than it was at first. In terms of Q: adding hydrogen made Q c less than K c, so the reaction moved forward until Q c equalled K c again.",
+     "show": "Qc < Kc → *forward* shift",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Take the product away",
+   "data": {
+    "headers": [
+     "Process",
+     "Product removed",
+     "Result"
+    ],
+    "rows": [
+     [
+      "N₂ + 3H₂ ⇌ 2NH₃",
+      "NH₃ liquefied, taken out",
+      "keeps going forward"
+     ],
+     [
+      "CaCO₃ ⇌ CaO + CO₂",
+      "CO₂ swept out of the kiln",
+      "driven to completion"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Removing a product works the same way: the reaction moves forward to replace it. In making ammonia, the ammonia is liquefied and removed, so the reaction keeps going forward.",
+     "show": "Remove product → *forward*",
+     "tone": "key"
+    },
+    {
+     "say": "And when calcium oxide, an important building material, is made from calcium carbonate, carbon dioxide is constantly removed from the kiln. Q c stays below K c, so the reaction is driven to completion.",
+     "show": "Qc kept *below* Kc"
+    }
+   ]
+  },
+  {
+   "type": "swatch",
+   "title": "A colour experiment",
+   "data": {
+    "items": [
+     {
+      "label": "Mixture",
+      "color": "#c0392b",
+      "name": "at equilibrium",
+      "line": 0
+     },
+     {
+      "label": "+ oxalic acid",
+      "color": "#e6a07a",
+      "name": "Fe³⁺ removed",
+      "line": 1
+     },
+     {
+      "label": "+ HgCl₂",
+      "color": "#e8b08f",
+      "name": "SCN⁻ removed",
+      "line": 1
+     },
+     {
+      "label": "+ KSCN",
+      "color": "#7a0d0d",
+      "name": "more SCN⁻",
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "You can see this in a test tube. Yellow iron three ions and colourless thiocyanate ions form a deep red complex ion. Two drops of dilute potassium thiocyanate in iron three nitrate solution turn it reddish, and the colour settles once equilibrium is reached.",
+     "show": "Yellow + colourless ⇌ *deep red*"
+    },
+    {
+     "say": "Add oxalic acid: it locks up the iron three ions. The red complex breaks up to replace them, so the red colour fades. Mercury two chloride does the same by removing thiocyanate ions.",
+     "show": "Remove a reactant → *paler*"
+    },
+    {
+     "say": "Add more potassium thiocyanate instead, and the colour gets deeper, as the equilibrium shifts to the right.",
+     "show": "Add a reactant → *deeper red*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Squeeze the gas",
+   "data": {
+    "view": [
+     1000,
+     450
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        420,
+        60
+       ],
+       [
+        40,
+        60
+       ],
+       [
+        40,
+        260
+       ],
+       [
+        420,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        390,
+        64
+       ],
+       [
+        416,
+        64
+       ],
+       [
+        416,
+        256
+       ],
+       [
+        390,
+        256
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecff55",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 80.9,
+      "y": 103.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 274.2,
+      "y": 101.8,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 359.6,
+      "y": 219.2,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 293.0,
+      "y": 154.1,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 320.3,
+      "y": 115.9,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 248.3,
+      "y": 137.7,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 211.9,
+      "y": 239.8,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 123.8,
+      "y": 203.8,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 300.8,
+      "y": 89.0,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 373.6,
+      "y": 151.2,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 229.0,
+      "y": 125.9,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 233.4,
+      "y": 239.1,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 166.4,
+      "y": 200.1,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 306.5,
+      "y": 223.4,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 276.5,
+      "y": 148.3,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 163.2,
+      "y": 140.1,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 189.6,
+      "y": 171.2,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 233.7,
+      "y": 175.3,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 311.9,
+      "y": 240.3,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 270.6,
+      "y": 213.1,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 215,
+      "y": 300,
+      "t": "volume V",
+      "size": 28,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        960,
+        60
+       ],
+       [
+        580,
+        60
+       ],
+       [
+        580,
+        260
+       ],
+       [
+        960,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        755,
+        64
+       ],
+       [
+        781,
+        64
+       ],
+       [
+        781,
+        256
+       ],
+       [
+        755,
+        256
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecff55",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        900,
+        160
+       ],
+       [
+        790,
+        160
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 728.1,
+      "y": 159.0,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 677.2,
+      "y": 134.8,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 610.7,
+      "y": 135.1,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 619.4,
+      "y": 95.0,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 617.7,
+      "y": 79.7,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 675.4,
+      "y": 94.5,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 685.4,
+      "y": 137.3,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 727.3,
+      "y": 186.8,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 707.3,
+      "y": 185.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 704.5,
+      "y": 236.0,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 674.4,
+      "y": 95.3,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 635.2,
+      "y": 148.1,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 596.5,
+      "y": 159.7,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 733.9,
+      "y": 147.7,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 716.6,
+      "y": 239.1,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 597.0,
+      "y": 76.2,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 658.1,
+      "y": 239.1,
+      "r": 9,
+      "color": "#ffcc33",
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 770,
+      "y": 300,
+      "t": "V/2: pressure doubled",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ff6b6b"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 370,
+      "t": "CO + 3H₂ (4 mol gas) ⇌ CH₄ + H₂O (2 mol gas)",
+      "size": 28,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 420,
+      "t": "shift to fewer gas moles",
+      "size": 30,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Moles of gas differ on the two sides",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "t": "Volume halved at constant temperature",
+      "line": 1,
+      "color": "#ff6b6b"
+     },
+     {
+      "t": "Forward: 4 mol of gas → 2 mol",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Pressure matters when the moles of gas on the two sides differ. Take carbon monoxide and hydrogen making methane and steam: four moles of gas become two.",
+     "show": "4 mol gas ⇌ *2 mol gas*"
+    },
+    {
+     "say": "Push the piston in to half the volume, at constant temperature. The total pressure doubles, and every concentration doubles too.",
+     "show": "Half volume → *double pressure*"
+    },
+    {
+     "say": "To counteract the squeeze, the equilibrium shifts forward, towards fewer gas molecules and lower pressure. With every concentration doubled, Q c is less than K c, which confirms it.",
+     "show": "Shift to *fewer* moles",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Pressure and inert gas",
+   "data": {
+    "headers": [
+     "Change",
+     "Reaction",
+     "Shift"
+    ],
+    "rows": [
+     [
+      "Pressure ↑",
+      "CO + 3H₂ ⇌ CH₄ + H₂O",
+      "*forward*"
+     ],
+     [
+      "Pressure ↑",
+      "C(s) + CO₂ ⇌ 2CO",
+      "*reverse*"
+     ],
+     [
+      "Argon added, V fixed",
+      "any",
+      "*none*"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "The other way round: carbon and carbon dioxide make two moles of carbon monoxide. More gas forms going forward, so raising the pressure pushes this reaction in reverse. Solids and liquids are ignored, since pressure hardly changes their volume.",
+     "show": "More gas forward → *reverse*",
+     "tone": "emph"
+    },
+    {
+     "say": "What about adding an inert gas like argon, keeping the volume constant? Nothing happens. The partial pressures and concentrations of the reacting gases don't change, so the equilibrium stays undisturbed.",
+     "show": "Inert gas, fixed V: *no change*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Heat it up",
+   "data": {
+    "headers": [
+     "Reaction type",
+     "ΔH",
+     "On heating, K"
+    ],
+    "rows": [
+     [
+      "Exothermic",
+      "negative",
+      "*decreases*"
+     ],
+     [
+      "Endothermic",
+      "positive",
+      "*increases*"
+     ],
+     [
+      "N₂ + 3H₂ ⇌ 2NH₃",
+      "−92.38 kJ mol⁻¹",
+      "decreases: less NH₃"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Temperature is different. Concentration and pressure changes leave K alone, but a temperature change alters K itself, depending on the sign of delta H.",
+     "show": "Temperature changes *K itself*",
+     "tone": "key"
+    },
+    {
+     "say": "For an exothermic reaction, K decreases as temperature rises. For an endothermic reaction, K increases.",
+     "show": "Exothermic: K *falls* on heating",
+     "tone": "emph"
+    },
+    {
+     "say": "Making ammonia gives out ninety-two point three eight kilojoules per mole. So heating shifts it to the left and lowers the ammonia yield. Low temperature favours a high yield, but a very low temperature makes the reaction too slow.",
+     "show": "Ammonia: *low T* favours yield"
+    }
+   ]
+  },
+  {
+   "type": "swatch",
+   "title": "Brown gas, hot and cold",
+   "data": {
+    "items": [
+     {
+      "label": "Ice-cold",
+      "color": "#e0b48a",
+      "name": "pale",
+      "line": 1
+     },
+     {
+      "label": "Room temp.",
+      "color": "#b5652a",
+      "name": "brown",
+      "line": 0
+     },
+     {
+      "label": "363 K",
+      "color": "#6e2d0c",
+      "name": "deep brown",
+      "line": 1
+     },
+     {
+      "label": "Co, room temp.",
+      "color": "#3c6ee0",
+      "name": "blue",
+      "line": 2
+     },
+     {
+      "label": "Co, cooled",
+      "color": "#f08cc0",
+      "name": "pink",
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Watch it happen. Brown nitrogen dioxide pairs up into colourless dinitrogen tetroxide, giving out heat. Two sealed tubes of the brown gas start at room temperature.",
+     "show": "Brown NO₂ ⇌ *colourless* N₂O₄"
+    },
+    {
+     "say": "Put one in a freezing mixture: the forward, exothermic reaction is favoured, and the brown colour fades. Put the other in hot water at three sixty-three kelvin: the reverse reaction wins, and the brown deepens.",
+     "show": "Cold: *paler*.  Hot: *browner*",
+     "tone": "key"
+    },
+    {
+     "say": "An endothermic example: a cobalt complex with water is pink, and with chloride ions it's blue. The mixture is blue at room temperature, but turns pink when cooled.",
+     "show": "Cobalt: blue warm, *pink* cold"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "What a catalyst does",
+   "data": {
+    "view": [
+     1000,
+     430
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        60,
+        40
+       ],
+       [
+        60,
+        400
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 40,
+      "y": 220,
+      "t": "energy",
+      "size": 24,
+      "anchor": "end",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        80.0,
+        260.1
+       ],
+       [
+        101.5,
+        260.1
+       ],
+       [
+        123.0,
+        260.1
+       ],
+       [
+        144.5,
+        260.2
+       ],
+       [
+        166.0,
+        260.2
+       ],
+       [
+        187.5,
+        260.3
+       ],
+       [
+        209.0,
+        260.2
+       ],
+       [
+        230.5,
+        260.0
+       ],
+       [
+        252.0,
+        259.3
+       ],
+       [
+        273.5,
+        257.7
+       ],
+       [
+        295.0,
+        254.5
+       ],
+       [
+        316.5,
+        248.9
+       ],
+       [
+        338.0,
+        239.9
+       ],
+       [
+        359.5,
+        226.5
+       ],
+       [
+        381.0,
+        208.4
+       ],
+       [
+        402.5,
+        186.2
+       ],
+       [
+        424.0,
+        161.8
+       ],
+       [
+        445.5,
+        138.1
+       ],
+       [
+        467.0,
+        119.3
+       ],
+       [
+        488.5,
+        109.0
+       ],
+       [
+        510.0,
+        110.0
+       ],
+       [
+        531.5,
+        122.9
+       ],
+       [
+        553.0,
+        146.2
+       ],
+       [
+        574.5,
+        176.7
+       ],
+       [
+        596.0,
+        210.1
+       ],
+       [
+        617.5,
+        242.5
+       ],
+       [
+        639.0,
+        271.0
+       ],
+       [
+        660.5,
+        293.8
+       ],
+       [
+        682.0,
+        310.7
+       ],
+       [
+        703.5,
+        322.4
+       ],
+       [
+        725.0,
+        329.8
+       ],
+       [
+        746.5,
+        334.3
+       ],
+       [
+        768.0,
+        336.9
+       ],
+       [
+        789.5,
+        338.3
+       ],
+       [
+        811.0,
+        339.0
+       ],
+       [
+        832.5,
+        339.4
+       ],
+       [
+        854.0,
+        339.7
+       ],
+       [
+        875.5,
+        339.8
+       ],
+       [
+        897.0,
+        339.8
+       ],
+       [
+        918.5,
+        339.9
+       ],
+       [
+        940.0,
+        339.9
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        80.0,
+        260.1
+       ],
+       [
+        101.5,
+        260.1
+       ],
+       [
+        123.0,
+        260.1
+       ],
+       [
+        144.5,
+        260.2
+       ],
+       [
+        166.0,
+        260.3
+       ],
+       [
+        187.5,
+        260.3
+       ],
+       [
+        209.0,
+        260.4
+       ],
+       [
+        230.5,
+        260.4
+       ],
+       [
+        252.0,
+        260.3
+       ],
+       [
+        273.5,
+        259.8
+       ],
+       [
+        295.0,
+        258.6
+       ],
+       [
+        316.5,
+        256.5
+       ],
+       [
+        338.0,
+        252.9
+       ],
+       [
+        359.5,
+        247.5
+       ],
+       [
+        381.0,
+        240.2
+       ],
+       [
+        402.5,
+        231.3
+       ],
+       [
+        424.0,
+        221.8
+       ],
+       [
+        445.5,
+        213.2
+       ],
+       [
+        467.0,
+        207.3
+       ],
+       [
+        488.5,
+        205.9
+       ],
+       [
+        510.0,
+        210.0
+       ],
+       [
+        531.5,
+        219.8
+       ],
+       [
+        553.0,
+        234.2
+       ],
+       [
+        574.5,
+        251.7
+       ],
+       [
+        596.0,
+        270.1
+       ],
+       [
+        617.5,
+        287.6
+       ],
+       [
+        639.0,
+        302.7
+       ],
+       [
+        660.5,
+        314.8
+       ],
+       [
+        682.0,
+        323.7
+       ],
+       [
+        703.5,
+        329.9
+       ],
+       [
+        725.0,
+        333.9
+       ],
+       [
+        746.5,
+        336.4
+       ],
+       [
+        768.0,
+        337.9
+       ],
+       [
+        789.5,
+        338.8
+       ],
+       [
+        811.0,
+        339.2
+       ],
+       [
+        832.5,
+        339.5
+       ],
+       [
+        854.0,
+        339.7
+       ],
+       [
+        875.5,
+        339.8
+       ],
+       [
+        897.0,
+        339.9
+       ],
+       [
+        918.5,
+        339.9
+       ],
+       [
+        940.0,
+        339.9
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 5,
+      "line": 1,
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 140,
+      "y": 245,
+      "t": "reactants",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "text",
+      "x": 870,
+      "y": 380,
+      "t": "products",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#e8ecff"
+     },
+     {
+      "k": "text",
+      "x": 510,
+      "y": 55,
+      "t": "uncatalysed",
+      "size": 26,
+      "anchor": "start",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "text",
+      "x": 560,
+      "y": 165,
+      "t": "catalysed",
+      "size": 26,
+      "anchor": "start",
+      "line": 1,
+      "color": "#7ee787"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        380,
+        255
+       ],
+       [
+        380,
+        175
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 4,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 370,
+      "y": 220,
+      "t": "lower",
+      "size": 24,
+      "anchor": "end",
+      "line": 2,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        640,
+        335
+       ],
+       [
+        640,
+        175
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 4,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 655,
+      "y": 270,
+      "t": "lower by the same amount",
+      "size": 24,
+      "anchor": "start",
+      "line": 2,
+      "color": "#ffcc33"
+     }
+    ],
+    "tags": [
+     {
+      "t": "New pathway, lower activation energy",
+      "line": 1,
+      "color": "#7ee787"
+     },
+     {
+      "t": "Catalyst: no change in equilibrium",
+      "line": 2,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A catalyst speeds up a reaction by opening a new, lower-energy pathway from reactants to products.",
+     "show": "A *lower-energy* path"
+    },
+    {
+     "say": "But it speeds up the forward and the reverse reactions together, since both pass through the same transition state.",
+     "show": "Forward *and* reverse faster"
+    },
+    {
+     "say": "It lowers the activation energy of both by exactly the same amount. So equilibrium is reached sooner, but its composition doesn't change, and the catalyst never appears in the K expression.",
+     "show": "Same K, *same* composition",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Choosing conditions in industry",
+   "data": {
+    "headers": [
+     "Process",
+     "Catalyst",
+     "Why it's needed"
+    ],
+    "rows": [
+     [
+      "Haber: N₂ + 3H₂ ⇌ 2NH₃",
+      "iron",
+      "low T: good yield, but slow"
+     ],
+     [
+      "~500 °C, 200 atm",
+      "",
+      "pressure ↑ → more NH₃"
+     ],
+     [
+      "Contact: 2SO₂ + O₂ ⇌ 2SO₃",
+      "Pt or V₂O₅",
+      "Kc = 1.7 × 10²⁶, but slow"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Ammonia, made at about a hundred million tonnes a year mostly for fertilisers, shows the balancing act. Low temperature gives a good yield but slowly; high temperature is fast but gives a poor yield. Fritz Haber found an iron catalyst that works at a temperature where the yield is still reasonable.",
+     "show": "Iron catalyst: *rate + yield*"
+    },
+    {
+     "say": "Fewer gas moles form, so high pressure improves the yield. The best conditions are around five hundred degrees Celsius and two hundred atmospheres.",
+     "show": "About *500 °C, 200 atm*",
+     "tone": "key"
+    },
+    {
+     "say": "In the contact process for sulphuric acid, sulphur dioxide and oxygen make sulphur trioxide with a huge K c, one point seven times ten to the twenty-six, but the reaction is very slow. So platinum or divanadium pentoxide is used as a catalyst. But remember: if K is extremely small, a catalyst won't help much.",
+     "show": "Tiny K: catalyst *can't help*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Add → used up;  remove → replaced",
+     "Pressure ↑ → side with fewer gas moles",
+     "Inert gas at fixed V: no effect",
+     "Heating: exothermic K ↓, endothermic K ↑",
+     "Catalyst: faster, same composition"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here's the summary. An equilibrium shifts to counteract any change. Add a substance and it's used up; remove one and it's replaced. More pressure favours fewer gas moles. An inert gas at fixed volume does nothing. Heat lowers K for exothermic reactions and raises it for endothermic ones. And a catalyst changes only the speed.",
+     "show": "Le Chatelier *summed up*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next, we move to ions in solution: acids and bases in the Arrhenius, Bronsted-Lowry and Lewis pictures.",
+     "show": "Next: *acids and bases*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

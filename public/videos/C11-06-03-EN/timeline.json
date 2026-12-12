@@ -1,0 +1,837 @@
+{
+  "id": "C11-06-03-EN",
+  "format": "long",
+  "title": "Using K: Q, Direction & Gibbs Energy",
+  "sources": [
+    "NCERT Chemistry Part I, Equilibrium (kech106, Reprint 2026-27), applications of equilibrium constants: features: applies only when concentrations are constant at equilibrium; independent of initial concentrations; temperature dependent, one value for a balanced equation at a given temperature; reverse reaction K = inverse; related K for multiplied/divided equations. Extent: K says nothing about the rate; Kc > 10^3 products predominate (H2 + O2 at 500 K, Kc = 2.4 x 10^47; H2 + Cl2 -> 2HCl at 300 K, 4.0 x 10^31; H2 + Br2 -> 2HBr at 300 K, 5.4 x 10^18); Kc < 10^-3 reactants predominate (decomposition of H2O into H2 and O2 at 500 K, 4.1 x 10^-48; N2 + O2 -> 2NO at 298 K, 4.8 x 10^-31); 10^-3 to 10^3 appreciable amounts of both (H2 + I2 -> HI, Kc = 57.0 at 700 K; N2O4 -> NO2, Kc = 4.64 x 10^-3 at 25 C).",
+    "Direction: reaction quotient Q (Qc with molar concentrations, Qp with partial pressures), defined like Kc but with concentrations not necessarily at equilibrium; Qc > Kc reaction goes towards reactants; Qc < Kc towards products; Qc = Kc at equilibrium. H2 + I2 <=> 2HI, Kc = 57.0 at 700 K, [H2] = 0.10 M, [I2] = 0.20 M, [HI] = 0.40 M: Qc = 8.0, so more HI forms. Worked case: 2A <=> B + C, Kc = 2 x 10^-3, [A] = [B] = [C] = 3 x 10^-4 M, Qc = 1 > Kc, reverse direction.",
+    "Calculating equilibrium concentrations: write the balanced equation; table of initial, change, equilibrium concentrations with x; substitute and solve (choose the root that makes chemical sense); calculate concentrations; check. Worked case: CO + H2O <=> CO2 + H2, Kc = 4.24 at 800 K, 0.10 M CO and H2O initially: 3.24x^2 - 0.848x + 0.0424 = 0, x = 0.067 or 0.194 (rejected: more than the initial concentration); [CO2] = [H2] = 0.067 M, [CO] = [H2O] = 0.033 M.",
+    "K, Q and Gibbs energy: Kc does not depend on rate; related to delta G; delta G negative: spontaneous, forward; positive: non-spontaneous; zero: equilibrium. delta G = delta G standard + RT ln Q; at equilibrium delta G = 0 and Q = K: delta G standard = -RT ln K; K = e^(-delta G standard/RT); delta G standard < 0 gives K > 1 (products predominate); > 0 gives K < 1. Worked cases: phosphorylation of glucose in glycolysis delta G standard = 13.8 kJ/mol, Kc = 3.81 x 10^-3 at 298 K; hydrolysis of sucrose (sucrose + water -> glucose + fructose), Kc = 2 x 10^13 at 300 K, delta G standard = -7.64 x 10^4 J/mol."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Which way will it go?",
+      "data": {
+        "emoji": "🧭"
+      },
+      "lines": [
+        {
+          "say": "A flask holds hydrogen, iodine and hydrogen iodide, but not at equilibrium. Will it make more hydrogen iodide, or break some down? One quick calculation tells you.",
+          "show": "More product, or *less*?",
+          "tone": "question",
+          "audio": "videos/C11-06-03-EN/audio/s00_l00.mp3",
+          "seconds": 10.464
+        },
+        {
+          "say": "Hey everyone, welcome to CollegeLancer. Now that we know K, let's use it: to judge how far a reaction goes, which way it moves, and how it links to Gibbs energy.",
+          "show": "Putting *K to work*",
+          "audio": "videos/C11-06-03-EN/audio/s00_l01.mp3",
+          "seconds": 9.744
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Five facts about K",
+      "data": {
+        "bullets": [
+          "Valid only at equilibrium",
+          "Independent of initial concentrations",
+          "One value per equation, per temperature",
+          "Reverse reaction: 1/K",
+          "Multiplied equation: related K"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "First, a few facts. The expression for K applies only once concentrations have stopped changing. And its value doesn't depend on the starting concentrations.",
+          "show": "K: independent of *starting* amounts",
+          "tone": "key",
+          "audio": "videos/C11-06-03-EN/audio/s01_l00.mp3",
+          "seconds": 10.968
+        },
+        {
+          "say": "K does depend on temperature: one reaction, written one way, has one K at a given temperature. The reverse reaction has the inverse K, and multiplying the equation changes K in a related way.",
+          "show": "K changes with *temperature*",
+          "tone": "emph",
+          "audio": "videos/C11-06-03-EN/audio/s01_l01.mp3",
+          "seconds": 12.84
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "How far will it go?",
+      "data": {
+        "view": [
+          1000,
+          420
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                60,
+                200
+              ],
+              [
+                940,
+                200
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                170
+              ],
+              [
+                360,
+                170
+              ],
+              [
+                360,
+                230
+              ],
+              [
+                60,
+                230
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#4fd1ff33",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                360,
+                170
+              ],
+              [
+                640,
+                170
+              ],
+              [
+                640,
+                230
+              ],
+              [
+                360,
+                230
+              ]
+            ],
+            "stroke": "#7ee787",
+            "fill": "#7ee78733",
+            "op": 1,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                640,
+                170
+              ],
+              [
+                940,
+                170
+              ],
+              [
+                940,
+                230
+              ],
+              [
+                640,
+                230
+              ]
+            ],
+            "stroke": "#ffcc33",
+            "fill": "#ffcc3333",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 270,
+            "t": "10⁻³",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 270,
+            "t": "10³",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 130,
+            "t": "Kc  →",
+            "size": 34,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 790,
+            "y": 330,
+            "t": "products win",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 790,
+            "y": 375,
+            "t": "nearly complete",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 210,
+            "y": 330,
+            "t": "reactants win",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 210,
+            "y": 375,
+            "t": "hardly reacts",
+            "size": 24,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 330,
+            "t": "both present",
+            "size": 30,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 375,
+            "t": "appreciable amounts",
+            "size": 24,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Large K: lots of product",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Small K: mostly reactants",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "K says nothing about speed",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "The size of K tells you the extent of a reaction, though not how fast it gets there. Products sit on top of the expression, so a large K means lots of product. If K c is more than ten to the power three, products predominate and the reaction goes nearly to completion.",
+          "show": "Kc > 10³: *products* win",
+          "tone": "key",
+          "audio": "videos/C11-06-03-EN/audio/s02_l00.mp3",
+          "seconds": 17.568
+        },
+        {
+          "say": "If K c is less than ten to the minus three, reactants predominate, and the reaction hardly proceeds.",
+          "show": "Kc < 10⁻³: *reactants* win",
+          "audio": "videos/C11-06-03-EN/audio/s02_l01.mp3",
+          "seconds": 6.48
+        },
+        {
+          "say": "And in between, from ten to the minus three to ten to the three, both reactants and products are present in appreciable amounts.",
+          "show": "In between: *both* present",
+          "audio": "videos/C11-06-03-EN/audio/s02_l02.mp3",
+          "seconds": 7.224
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Real values of Kc",
+      "data": {
+        "headers": [
+          "Reaction",
+          "T",
+          "Kc"
+        ],
+        "rows": [
+          [
+            "H₂ with O₂",
+            "500 K",
+            "2.4 × 10⁴⁷"
+          ],
+          [
+            "H₂ + Cl₂ ⇌ 2HCl",
+            "300 K",
+            "4.0 × 10³¹"
+          ],
+          [
+            "H₂O into H₂ and O₂",
+            "500 K",
+            "4.1 × 10⁻⁴⁸"
+          ],
+          [
+            "N₂ + O₂ ⇌ 2NO",
+            "298 K",
+            "4.8 × 10⁻³¹"
+          ],
+          [
+            "H₂ + I₂ ⇌ 2HI",
+            "700 K",
+            "57.0"
+          ],
+          [
+            "N₂O₄ ⇌ 2NO₂",
+            "25 °C",
+            "4.64 × 10⁻³"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Look at real values. Hydrogen with oxygen at five hundred kelvin has K c of two point four times ten to the power forty-seven. Hydrogen with chlorine, and with bromine, also have huge K values.",
+          "show": "Huge K: *2.4 × 10⁴⁷*",
+          "audio": "videos/C11-06-03-EN/audio/s03_l00.mp3",
+          "seconds": 12.624
+        },
+        {
+          "say": "The reverse case: water splitting into hydrogen and oxygen at five hundred kelvin has a tiny K, and so does nitrogen with oxygen at two ninety-eight kelvin.",
+          "show": "Tiny K: *10⁻⁴⁸*",
+          "audio": "videos/C11-06-03-EN/audio/s03_l01.mp3",
+          "seconds": 9.6
+        },
+        {
+          "say": "Hydrogen with iodine at seven hundred kelvin, K c fifty-seven, and dinitrogen tetroxide splitting at twenty-five degrees sit in the middle.",
+          "show": "Middle: *57.0*",
+          "audio": "videos/C11-06-03-EN/audio/s03_l02.mp3",
+          "seconds": 8.88
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The reaction quotient Q",
+      "data": {
+        "view": [
+          1000,
+          430
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                60,
+                160
+              ],
+              [
+                940,
+                160
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                600,
+                110
+              ],
+              [
+                600,
+                210
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 90,
+            "t": "K",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 160,
+            "r": 16,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 120,
+            "t": "Q < K",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                330,
+                250
+              ],
+              [
+                560,
+                250
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 445,
+            "y": 300,
+            "t": "forward →",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "dot",
+            "x": 820,
+            "y": 160,
+            "r": 16,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 120,
+            "t": "Q > K",
+            "size": 34,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                790,
+                350
+              ],
+              [
+                640,
+                350
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 715,
+            "y": 400,
+            "t": "← reverse",
+            "size": 30,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Qc uses concentrations at that moment",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Q < K: net reaction left → right",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Q > K: right → left;  Q = K: equilibrium",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "To predict direction, we use the reaction quotient, Q. It's written exactly like K, but with the concentrations at any moment, not necessarily at equilibrium.",
+          "show": "Q: same form, *any moment*",
+          "tone": "key",
+          "audio": "videos/C11-06-03-EN/audio/s04_l00.mp3",
+          "seconds": 11.088
+        },
+        {
+          "say": "If Q is less than K, there's too little product, so the net reaction moves forward, from left to right.",
+          "show": "Q < K → *forward*",
+          "tone": "key",
+          "audio": "videos/C11-06-03-EN/audio/s04_l01.mp3",
+          "seconds": 7.08
+        },
+        {
+          "say": "If Q is more than K, there's too much product, so the reaction runs in reverse. And if Q equals K, the mixture is already at equilibrium.",
+          "show": "Q > K → *reverse*",
+          "tone": "key",
+          "audio": "videos/C11-06-03-EN/audio/s04_l02.mp3",
+          "seconds": 9.864
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Two quick checks",
+      "data": {
+        "headers": [
+          "Mixture",
+          "Q",
+          "K",
+          "Direction"
+        ],
+        "rows": [
+          [
+            "H₂ 0.10, I₂ 0.20, HI 0.40 M",
+            "8.0",
+            "57.0",
+            "*forward*"
+          ],
+          [
+            "2A ⇌ B + C, all 3 × 10⁻⁴ M",
+            "1",
+            "2 × 10⁻³",
+            "*reverse*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Hydrogen and iodine at seven hundred kelvin: hydrogen zero point one molar, iodine zero point two, hydrogen iodide zero point four. Q is zero point four squared over zero point one times zero point two, which is eight. That's less than fifty-seven, so more hydrogen iodide will form.",
+          "show": "Q = 8.0 < 57 → *forward*",
+          "audio": "videos/C11-06-03-EN/audio/s05_l00.mp3",
+          "seconds": 18.864
+        },
+        {
+          "say": "Another: for two A giving B plus C, K c is two times ten to the minus three, and all three are three times ten to the minus four molar. Q works out to one, bigger than K, so this reaction goes in reverse.",
+          "show": "Q = 1 > K → *reverse*",
+          "tone": "emph",
+          "audio": "videos/C11-06-03-EN/audio/s05_l01.mp3",
+          "seconds": 14.712
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Finding equilibrium amounts",
+      "data": {
+        "steps": [
+          "Balanced equation",
+          "Initial, change, equilibrium (x)",
+          "Put into K, solve x",
+          "Check in K"
+        ]
+      },
+      "lines": [
+        {
+          "say": "What if we know only the starting amounts? First, write the balanced equation. Then make a table: initial concentrations, the change, and the equilibrium concentrations, all written using one unknown, x.",
+          "show": "Equation, then *table with x*",
+          "audio": "videos/C11-06-03-EN/audio/s06_l00.mp3",
+          "seconds": 12.84
+        },
+        {
+          "say": "Put the equilibrium values into the K expression and solve for x. If you get a quadratic, keep the root that makes chemical sense. Then work out each concentration, and check by putting them back into K.",
+          "show": "Solve, then *check*",
+          "tone": "key",
+          "audio": "videos/C11-06-03-EN/audio/s06_l01.mp3",
+          "seconds": 12.816
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Worked case: water gas",
+      "data": {
+        "headers": [
+          "",
+          "CO",
+          "H₂O",
+          "CO₂",
+          "H₂"
+        ],
+        "rows": [
+          [
+            "Initial (M)",
+            "0.10",
+            "0.10",
+            "0",
+            "0"
+          ],
+          [
+            "Change",
+            "−x",
+            "−x",
+            "+x",
+            "+x"
+          ],
+          [
+            "Equilibrium",
+            "0.10 − x",
+            "0.10 − x",
+            "x",
+            "x"
+          ],
+          [
+            "Answer (M)",
+            "*0.033*",
+            "*0.033*",
+            "*0.067*",
+            "*0.067*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Carbon monoxide and steam make carbon dioxide and hydrogen. At eight hundred kelvin, K c is four point two four, and we start with zero point one molar each of carbon monoxide and steam.",
+          "show": "Kc = 4.24, start *0.10 M* each",
+          "audio": "videos/C11-06-03-EN/audio/s07_l00.mp3",
+          "seconds": 11.592
+        },
+        {
+          "say": "If x moles per litre of each product form, each reactant drops to zero point one minus x. So x squared over zero point one minus x, all squared, equals four point two four.",
+          "show": "x² / (0.1 − x)² = 4.24",
+          "audio": "videos/C11-06-03-EN/audio/s07_l01.mp3",
+          "seconds": 11.136
+        },
+        {
+          "say": "The quadratic gives x as zero point zero six seven or zero point one nine four. The second is impossible: it's more than we started with! So carbon dioxide and hydrogen are zero point zero six seven molar, and carbon monoxide and steam are zero point zero three three.",
+          "show": "x = *0.067 M*",
+          "tone": "emph",
+          "audio": "videos/C11-06-03-EN/audio/s07_l02.mp3",
+          "seconds": 18.504
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "K and Gibbs energy",
+      "data": {
+        "formula": "ΔG° = −RT ln K",
+        "size": 100,
+        "terms": [
+          [
+            "ΔG = ΔG° + RT ln Q",
+            "general mixture"
+          ],
+          [
+            "K = e^(−ΔG°/RT)",
+            "at equilibrium"
+          ],
+          [
+            "ΔG° < 0",
+            "K > 1: products predominate"
+          ],
+          [
+            "ΔG° > 0",
+            "K < 1: little product"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "K is also tied to thermodynamics. If delta G is negative, the reaction is spontaneous and goes forward. If it's positive, the reverse reaction is the spontaneous one. And at delta G equals zero, the reaction is at equilibrium.",
+          "show": "ΔG = 0 at *equilibrium*",
+          "audio": "videos/C11-06-03-EN/audio/s08_l00.mp3",
+          "seconds": 14.856
+        },
+        {
+          "say": "The link is delta G equals delta G standard plus R T times the natural log of Q. At equilibrium, delta G is zero and Q equals K. So delta G standard equals minus R T times the natural log of K.",
+          "show": "ΔG° = −RT ln K",
+          "tone": "key",
+          "audio": "videos/C11-06-03-EN/audio/s08_l01.mp3",
+          "seconds": 15.432
+        },
+        {
+          "say": "Turn it around: K equals e to the power minus delta G standard over R T. A negative delta G standard makes K bigger than one, so products predominate. A positive one makes K less than one, with only a little product.",
+          "show": "ΔG° < 0 → *K > 1*",
+          "tone": "key",
+          "audio": "videos/C11-06-03-EN/audio/s08_l02.mp3",
+          "seconds": 15.816
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Gibbs energy at work",
+      "data": {
+        "headers": [
+          "Reaction",
+          "ΔG°",
+          "Kc"
+        ],
+        "rows": [
+          [
+            "Glucose phosphorylation (298 K)",
+            "+13.8 kJ mol⁻¹",
+            "3.81 × 10⁻³"
+          ],
+          [
+            "Sucrose hydrolysis (300 K)",
+            "−7.64 × 10⁴ J mol⁻¹",
+            "2 × 10¹³"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "ln Kc = −ΔG° / RT,  R = 8.314 J mol⁻¹ K⁻¹"
+      },
+      "lines": [
+        {
+          "say": "Phosphorylation of glucose, a step in glycolysis, has a standard Gibbs energy change of plus thirteen point eight kilojoules per mole. At two ninety-eight kelvin, that gives K c of just three point eight one times ten to the minus three.",
+          "show": "ΔG° > 0 → *small K*",
+          "audio": "videos/C11-06-03-EN/audio/s09_l00.mp3",
+          "seconds": 14.112
+        },
+        {
+          "say": "The hydrolysis of sucrose into glucose and fructose has a huge K c, two times ten to the power thirteen at three hundred kelvin. So its standard Gibbs energy change is large and negative: about minus seven point six four times ten to the four joules per mole.",
+          "show": "Huge K → *ΔG° negative*",
+          "tone": "key",
+          "audio": "videos/C11-06-03-EN/audio/s09_l01.mp3",
+          "seconds": 18.024
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Kc > 10³: products;  < 10⁻³: reactants",
+          "Q < K → forward;  Q > K → reverse",
+          "Initial, change, equilibrium: solve for x",
+          "ΔG° = −RT ln K"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. A big K means mostly products, a tiny K mostly reactants. Compare Q with K to find the direction: Q smaller, go forward; Q bigger, go back. Use a table with x to find equilibrium amounts. And delta G standard equals minus R T times the natural log of K.",
+          "show": "Q, K and ΔG° *in brief*",
+          "tone": "quick",
+          "audio": "videos/C11-06-03-EN/audio/s10_l00.mp3",
+          "seconds": 17.952
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next time: Le Chatelier's principle, and how an equilibrium reacts when we change it.",
+          "show": "Next: *Le Chatelier*",
+          "audio": "videos/C11-06-03-EN/audio/s11_l00.mp3",
+          "seconds": 5.16
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/C11-06-03-EN/audio/s11_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
