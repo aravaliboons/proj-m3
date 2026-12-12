@@ -49,6 +49,10 @@ export const Bars: React.FC<SceneProps> = ({scene, lineStarts}) => {
   );
 };
 
+// Text with *stars*: starred parts are highlighted (yellow, or white on an already-yellow cell).
+const starRich = (text: string, base: string): React.ReactNode =>
+  text.includes('*') ? text.split('*').map((p, i) => <span key={i} style={{color: i % 2 ? (base === C.accent ? '#ffffff' : C.accent) : base}}>{rich(p)}</span>) : rich(text);
+
 // Table with rows revealed one per line. data: {headers: string[], rows: string[][], rowLines?: number[], footer?}
 export const Table: React.FC<SceneProps> = ({scene, lineStarts}) => {
   const frame = useCurrentFrame();
@@ -91,7 +95,7 @@ export const Table: React.FC<SceneProps> = ({scene, lineStarts}) => {
               <tr key={ri} style={{opacity: p, transform: `translateX(${interpolate(p, [0, 1], [-60, 0])}px)`}}>
                 {r.map((c, ci) => (
                   <td key={ci} style={{...cell, textAlign: ci ? 'center' : 'left', fontWeight: ci === r.length - 1 ? 800 : 500, color: ci === r.length - 1 ? C.accent : C.text}}>
-                    {rich(c)}
+                    {starRich(c, ci === r.length - 1 ? C.accent : C.text)}
                   </td>
                 ))}
               </tr>
@@ -101,7 +105,7 @@ export const Table: React.FC<SceneProps> = ({scene, lineStarts}) => {
       </table>
       {footer ? (
         <div style={{marginTop: 30, fontSize: font * 1.1, fontWeight: 800, color: C.accent, opacity: f, transform: `scale(${interpolate(f, [0, 1], [0.8, 1])})`}}>
-          {rich(footer)}
+          {starRich(footer, C.accent)}
         </div>
       ) : null}
     </div>
