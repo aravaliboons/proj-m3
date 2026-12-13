@@ -1,0 +1,41 @@
+# Lesson thumbnails (1280x720 JPEG) on GitHub's computers.
+#   gh workflow run thumbs.yml -f prefix=P11 -f spec="$(base64 -w0 thumbnails.json)"
+# spec = the hooks file, base64; the JPEGs come back as artifact "thumbs" (delete after download).
+name: Render thumbnails
+
+on:
+  workflow_dispatch:
+    inputs:
+      prefix:
+        description: Video id prefix (thumbs.py --all <prefix>)
+        required: true
+      spec:
+        description: thumbnails.json, base64
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: studio}
+      - uses: actions/setup-node@v4
+        with: {node-version: 24, cache: npm, cache-dependency-path: studio/package-lock.json}
+      - run: |
+          sudo rm -f /etc/apt/sources.list.d/*microsoft* || true
+          for i in 1 2 3; do sudo apt-get update -qq; sudo apt-get install -y -qq fonts-noto-color-emoji && break; sleep 15; done
+      - run: npm ci --no-audit --no-fund
+        working-directory: studio
+      - name: Hooks file
+        env: {SPEC: "${{ inputs.spec }}"}
+        run: mkdir -p 01_Video_Plan && echo "$SPEC" | base64 -d > 01_Video_Plan/thumbnails.json
+      - run: python3 tools/thumbs.py --all "${{ inputs.prefix }}"
+        working-directory: studio
+      - uses: actions/upload-artifact@v4
+        with:
+          name: thumbs
+          path: 09_Thumbnails
+          retention-days: 1
