@@ -1,0 +1,616 @@
+{
+ "id": "P11-08-03-EN",
+ "format": "long",
+ "title": "Young's, Bulk and Shear Modulus and Poisson's Ratio",
+ "sources": [
+  "NCERT Physics Part II, Mechanical Properties of Solids (keph201, Reprint 2026-27): Elastic moduli: ratio of stress to strain in the proportional region is characteristic of the material; Young's modulus Y = tensile (or compressive) stress / longitudinal strain = (F x L)/(A x delta L), strain same for tension and compression, unit Pa; metals have large Y; thin steel wire of 0.1 cm^2 by 0.1% needs 2000 N, aluminium 690 N, brass 900 N, copper 1100 N; steel preferred in heavy-duty machines and structural designs; wood, bone, concrete, glass have rather small Y; Example: structural steel rod radius 10 mm, length 1.0 m, 100 kN, Y = 2.0e11 Pa: stress 3.18e8 N/m^2, elongation 1.59 mm, strain 0.16%; Shear modulus (modulus of rigidity) G = shearing stress / shearing strain = F/(A x theta), G generally less than Y, G ~ Y/3; Table 8.2: steel 84, copper 42, aluminium 25, lead 5.6 GPa; Bulk modulus B = -p/(delta V/V), negative sign: pressure up, volume down, B positive; compressibility k = 1/B; Table 8.3 (GPa): steel 160, copper 140, glass 37, mercury 25, water 2.2, air 1.0e-4; solids much larger than liquids, liquids much larger than gases; gases about a million times more compressible than solids; tight coupling of neighbouring atoms in solids, weaker in liquids, very poor in gases; Example: ocean 3000 m deep, water B = 2.2e9, fractional compression 1.36%; Poisson's ratio = lateral strain / longitudinal strain = (delta d/d)/(delta L/L), pure number, steels 0.28 to 0.30, aluminium alloys about 0.33; elastic potential energy of stretched wire: work against inter-atomic forces stored, U = 1/2 x Y x strain^2 x volume = 1/2 x stress x strain x volume, energy per unit volume u = 1/2 sigma epsilon; Table 8.4 and Points to ponder: Y and G relevant only for solids, B for solids, liquids and gases"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "One number per material",
+   "data": {
+    "emoji": "🏗️"
+   },
+   "lines": [
+    {
+     "say": "Stretch a thin steel wire by just a tenth of a percent, and you need two thousand newtons. An aluminium wire of the same size needs only about seven hundred. Which single number captures that difference?",
+     "show": "Steel *vs* aluminium",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Our topic: the elastic moduli. Young's modulus, the shear modulus, the bulk modulus, Poisson's ratio, and the energy stored in a stretched wire.",
+     "show": "The *elastic moduli*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Young's modulus",
+   "data": {
+    "formula": "Y = σ / ε = (F × L) / (A × ΔL)",
+    "size": 84,
+    "terms": [
+     [
+      "σ",
+      "tensile or compressive stress"
+     ],
+     [
+      "ε",
+      "longitudinal strain ΔL / L"
+     ],
+     [
+      "Unit",
+      "N m⁻² = Pa"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "In the straight part of the stress-strain curve, the ratio of stress to strain is a property of the material, called a modulus of elasticity.",
+     "show": "Stress ÷ strain = *modulus*"
+    },
+    {
+     "say": "For stretching or squeezing, it is Young's modulus, Y: tensile or compressive stress divided by longitudinal strain. Written out, Y equals F times L, over A times delta L.",
+     "show": "Y = *(F × L) / (A × ΔL)*",
+     "tone": "key"
+    },
+    {
+     "say": "Experiments show the strain is the same whether the stress is tensile or compressive. And since strain has no units, Y has the unit of stress: the pascal.",
+     "show": "Unit: *pascal*"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Force to stretch 0.1 cm² wire by 0.1%",
+   "data": {
+    "bars": [
+     {
+      "label": "Steel",
+      "value": 2000,
+      "line": 0
+     },
+     {
+      "label": "Copper",
+      "value": 1100,
+      "line": 0,
+      "color": "#ff9f43"
+     },
+     {
+      "label": "Brass",
+      "value": 900,
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "label": "Aluminium",
+      "value": 690,
+      "line": 0,
+      "color": "#b9c3ff"
+     }
+    ],
+    "unit": " N"
+   },
+   "lines": [
+    {
+     "say": "Take wires of the same cross-section, a tenth of a square centimetre, and stretch each by a tenth of a percent. Steel needs two thousand newtons, copper eleven hundred, brass nine hundred and aluminium six hundred ninety.",
+     "show": "Steel needs the *most force*"
+    },
+    {
+     "say": "Metals have large Young's moduli, and steel's is among the largest. That's why steel is preferred in heavy-duty machines and in structures. Wood, bone, concrete and glass have rather small Young's moduli.",
+     "show": "Large Y: *heavy-duty* steel"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "A steel rod under load",
+   "data": {
+    "headers": [
+     "Quantity",
+     "How",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Stress",
+      "F / πr²",
+      "3.18 × 10⁸ N m⁻²"
+     ],
+     [
+      "Elongation",
+      "(F/A) × L / Y",
+      "1.59 mm"
+     ],
+     [
+      "Strain",
+      "ΔL / L",
+      "0.16 %"
+     ]
+    ],
+    "rowLines": [
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's try one. A structural steel rod, radius ten millimetres and one metre long, is pulled with one hundred kilonewtons. Young's modulus of this steel is two times ten to the power eleven pascal.",
+     "show": "Rod: r = 10 mm, L = 1 m, *100 kN*"
+    },
+    {
+     "say": "The stress is force over area, pi r squared: about three point one eight times ten to the power eight pascal.",
+     "show": "Stress ≈ *3.18 × 10⁸ Pa*"
+    },
+    {
+     "say": "The elongation is stress times length over Y: one point five nine millimetres. So the strain is only about zero point one six percent.",
+     "show": "Stretch: just *1.59 mm*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Shear modulus",
+   "data": {
+    "formula": "G = (F / A) / θ",
+    "size": 110,
+    "terms": [
+     [
+      "Also called",
+      "modulus of rigidity"
+     ],
+     [
+      "Steel / copper",
+      "84 / 42 GPa"
+     ],
+     [
+      "Aluminium / lead",
+      "25 / 5.6 GPa"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "For shear, the ratio of shearing stress to shearing strain is the shear modulus, G, also called the modulus of rigidity. Since the shearing strain is the angle theta, G equals F over A times theta.",
+     "show": "G = *F / (A × θ)*",
+     "tone": "key"
+    },
+    {
+     "say": "The shear modulus is generally less than Young's modulus. For most materials, G is about one third of Y. Steel's is eighty four gigapascal, copper's forty two, aluminium's twenty five, and lead's only five point six.",
+     "show": "G ≈ *Y / 3*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Bulk modulus",
+   "data": {
+    "formula": "B = − p / (ΔV / V)",
+    "size": 110,
+    "terms": [
+     [
+      "Unit",
+      "Pa"
+     ],
+     [
+      "Compressibility",
+      "k = 1 / B"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "For a body squeezed from all sides by a fluid, the ratio of hydraulic stress to volume strain is the bulk modulus, B. It equals minus p over delta V by V.",
+     "show": "B = *−p / (ΔV / V)*",
+     "tone": "key"
+    },
+    {
+     "say": "Why the minus sign? More pressure means less volume, so delta V is negative. The minus sign keeps B positive.",
+     "show": "Minus sign keeps *B positive*"
+    },
+    {
+     "say": "The reciprocal of the bulk modulus is the compressibility, k: the fractional change in volume per unit increase in pressure.",
+     "show": "Compressibility *k = 1 / B*"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Bulk modulus (GPa)",
+   "data": {
+    "bars": [
+     {
+      "label": "Steel",
+      "value": 160,
+      "line": 0
+     },
+     {
+      "label": "Copper",
+      "value": 140,
+      "line": 0,
+      "color": "#ff9f43"
+     },
+     {
+      "label": "Glass",
+      "value": 37,
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "label": "Mercury",
+      "value": 25,
+      "line": 0,
+      "color": "#b48cff"
+     },
+     {
+      "label": "Water",
+      "value": 2.2,
+      "line": 0,
+      "color": "#7ee787"
+     }
+    ],
+    "unit": " GPa",
+    "decimals": 1
+   },
+   "lines": [
+    {
+     "say": "Compare the bulk moduli. Solids like steel and copper are far ahead, liquids like mercury and water are much smaller, and air, at about one ten-thousandth of a gigapascal, is too small even to show.",
+     "show": "Solids ≫ liquids ≫ *gases*"
+    },
+    {
+     "say": "So gases are about a million times more compressible than solids. The reason: atoms in a solid are tightly coupled to their neighbours, in a liquid less so, and in a gas very poorly.",
+     "show": "Gases: *10⁶ ×* more compressible",
+     "tone": "key"
+    },
+    {
+     "say": "Even water does squeeze. At the bottom of an ocean three thousand metres deep, the pressure is about three times ten to the power seven pascal, and water's volume shrinks by about one point three six percent.",
+     "show": "Deep ocean: water shrinks *1.36%*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Poisson's ratio",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        180,
+        190
+       ],
+       [
+        680,
+        190
+       ],
+       [
+        680,
+        260
+       ],
+       [
+        180,
+        260
+       ]
+      ],
+      "fill": "#4fd1ff22",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 430,
+      "y": 175,
+      "t": "original: length L, diameter d",
+      "color": "#4fd1ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        180,
+        205
+       ],
+       [
+        780,
+        205
+       ],
+       [
+        780,
+        245
+       ],
+       [
+        180,
+        245
+       ],
+       [
+        180,
+        205
+       ]
+      ],
+      "color": "#b48cff",
+      "w": 4,
+      "line": 1,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        180,
+        225
+       ],
+       [
+        98.0,
+        225.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        80,
+        225
+       ],
+       [
+        98.0,
+        214.2
+       ],
+       [
+        98.0,
+        235.8
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        780,
+        225
+       ],
+       [
+        882.0,
+        225.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        900,
+        225
+       ],
+       [
+        882.0,
+        235.8
+       ],
+       [
+        882.0,
+        214.2
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        680,
+        320
+       ],
+       [
+        780,
+        320
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 730,
+      "y": 360,
+      "t": "ΔL",
+      "color": "#ff6b6b",
+      "size": 32,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        180,
+        320
+       ],
+       [
+        680,
+        320
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 3,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 430,
+      "y": 360,
+      "t": "L",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 430,
+      "y": 430,
+      "t": "stretched: longer and thinner (d − Δd)",
+      "color": "#b48cff",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Poisson's ratio = (Δd / d) ÷ (ΔL / L):  steel 0.28–0.30,  aluminium alloys ≈ 0.33",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Stretch a wire and it gets longer, but also a little thinner. The strain perpendicular to the force is the lateral strain, delta d over d.",
+     "show": "Longer *and* thinner"
+    },
+    {
+     "say": "Within the elastic limit, the lateral strain is proportional to the longitudinal strain. Their ratio is Poisson's ratio. Being a ratio of two strains, it is a pure number with no units, and it depends only on the material: zero point two eight to zero point three for steels, and about zero point three three for aluminium alloys.",
+     "show": "Poisson's ratio = *(Δd/d) / (ΔL/L)*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Energy in a stretched wire",
+   "data": {
+    "formula": "u = ½ σ ε",
+    "size": 120,
+    "terms": [
+     [
+      "U",
+      "½ × Y × strain² × volume"
+     ],
+     [
+      "Also",
+      "½ × stress × strain × volume"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Stretching a wire takes work against the forces between its atoms. That work is stored in the wire as elastic potential energy.",
+     "show": "Work stored as *elastic energy*"
+    },
+    {
+     "say": "Adding up the work as the wire stretches gives U equals one half times Young's modulus times strain squared times the volume, which is also one half times stress times strain times volume.",
+     "show": "U = *½ × stress × strain × volume*",
+     "tone": "key"
+    },
+    {
+     "say": "So the energy stored per unit volume is one half sigma epsilon.",
+     "show": "Per volume: *u = ½ σ ε*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The three moduli",
+   "data": {
+    "headers": [
+     "Modulus",
+     "Formula",
+     "Applies to"
+    ],
+    "rows": [
+     [
+      "Young's, Y",
+      "(F × L) / (A × ΔL)",
+      "solids"
+     ],
+     [
+      "Shear, G",
+      "F / (A × θ)",
+      "solids"
+     ],
+     [
+      "Bulk, B",
+      "−p / (ΔV / V)",
+      "solids, liquids, gases"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here they are together. Young's modulus and the shear modulus matter only for solids, because only solids have their own length and shape.",
+     "show": "Y and G: *solids only*"
+    },
+    {
+     "say": "The bulk modulus applies to solids, liquids and gases alike.",
+     "show": "B: *all three* states"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Y = stress / longitudinal strain",
+     "G ≈ Y / 3;  B = −p / (ΔV / V);  k = 1 / B",
+     "Poisson's ratio: steel ≈ 0.3",
+     "Stored energy per volume = ½ σ ε"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Young's modulus for stretching, the shear modulus for sliding faces, the bulk modulus for squeezing from all sides. Poisson's ratio compares sideways and lengthwise strain. And a stretched wire stores half stress times strain per unit volume.",
+     "show": "Moduli in *one look*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next, we move from solids to fluids: pressure, and Pascal's law.",
+     "show": "Next: *pressure in fluids*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

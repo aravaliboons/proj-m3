@@ -1,0 +1,852 @@
+{
+ "id": "P11-02-01-EN",
+ "format": "long",
+ "title": "Speed or Velocity? Motion Along a Line",
+ "sources": [
+  "NCERT Physics Part I, Motion in a Straight Line (keph102, Reprint 2026-27): 2.1 motion = change in position of an object with time; rectilinear motion; objects treated as point objects when their size is much smaller than the distance moved; kinematics describes motion without its causes; summary 1: position specified from a conveniently chosen origin, right of origin positive, left negative; average speed >= magnitude of average velocity; points to ponder 1: origin and positive direction are a matter of choice; 2.2 average velocity over an interval = slope of the chord P1P2 on the x-t graph, Example 2.1 average velocity = [x(4.0) - x(2.0)] / (4.0 - 2.0); for uniform motion velocity equals the average velocity at all instants; speed = magnitude of velocity: +24.0 m/s and -24.0 m/s both have speed 24.0 m/s; summary 4: uniform motion: x-t graph a straight line inclined to the time axis; exercise text: magnitude of displacement vs total path length, average speed = total path length / time interval, the second is greater than or equal to the first; a woman walks 2.5 km to her office at 5 km/h from 9.00 am, stays till 5.00 pm, returns by auto at 25 km/h (x-t graph)",
+  "NCERT Physics Part I, Motion in a Plane (keph103): 3.2.1 displacement is the straight line from initial to final position, independent of the path; magnitude of displacement <= path length",
+  "CBSE Physics (042) syllabus 2026-27, Class XI Unit II: frame of reference, motion in a straight line, uniform and non-uniform motion, average speed and average velocity, position-time graphs"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Two kinds of 'how fast'",
+   "data": {
+    "emoji": "🚗"
+   },
+   "lines": [
+    {
+     "say": "After a trip, you can describe how fast you went in two different ways, and the two answers can be wildly different, one of them even zero. Which one is speed, and which is velocity?",
+     "show": "Speed vs velocity: *two answers*",
+     "tone": "question"
+    },
+    {
+     "say": "Hey there, and welcome to CollegeLancer. Let's begin the study of motion along a straight line.",
+     "show": "Motion in a *straight line*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "What counts as motion?",
+   "data": {
+    "bullets": [
+     "Motion: position changes with time",
+     "Straight line = rectilinear motion",
+     "Small object, long trip → point object",
+     "Kinematics: describe motion, not its causes"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "An object is in motion when its position changes with time. Here we stick to motion along a straight line, also called rectilinear motion.",
+     "show": "Motion = position *changing* with time",
+     "tone": "key"
+    },
+    {
+     "say": "We treat moving objects as points. That works whenever the object's size is much smaller than the distance it moves in a reasonable time.",
+     "show": "Treat it as a *point*"
+    },
+    {
+     "say": "And we only describe the motion, without asking what causes it. That description is called kinematics.",
+     "show": "Describe, don't explain: *kinematics*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Position on a line",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        30,
+        260
+       ],
+       [
+        970,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 300,
+      "y": 260,
+      "color": "#e8ecff",
+      "line": 0,
+      "r": 10
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 312,
+      "t": "O",
+      "color": "#e8ecff",
+      "size": 36,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        300,
+        190
+       ],
+       [
+        498.0,
+        190.0
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        520,
+        190
+       ],
+       [
+        498.0,
+        201.0
+       ],
+       [
+        498.0,
+        179.0
+       ]
+      ],
+      "fill": "#7ee787",
+      "stroke": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 410.0,
+      "y": 168.0,
+      "t": "+ x",
+      "color": "#7ee787",
+      "size": 34,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        300,
+        370
+       ],
+       [
+        142.0,
+        370.0
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        120,
+        370
+       ],
+       [
+        142.0,
+        359.0
+       ],
+       [
+        142.0,
+        381.0
+       ]
+      ],
+      "fill": "#ff6b6b",
+      "stroke": "#ff6b6b",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 210.0,
+      "y": 418.0,
+      "t": "− x",
+      "color": "#ff6b6b",
+      "size": 34,
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 600,
+      "y": 260,
+      "color": "#ffcc33",
+      "line": 2,
+      "r": 12
+     },
+     {
+      "k": "dot",
+      "x": 100,
+      "y": 260,
+      "color": "#4fd1ff",
+      "line": 2,
+      "r": 12
+     },
+     {
+      "k": "text",
+      "x": 600,
+      "y": 226,
+      "t": "x = +3 m",
+      "color": "#ffcc33",
+      "size": 34,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 100,
+      "y": 226,
+      "t": "x = −2 m",
+      "color": "#4fd1ff",
+      "size": 34,
+      "line": 2
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        248
+       ],
+       [
+        100,
+        272
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        200,
+        248
+       ],
+       [
+        200,
+        272
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        300,
+        248
+       ],
+       [
+        300,
+        272
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        400,
+        248
+       ],
+       [
+        400,
+        272
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        248
+       ],
+       [
+        500,
+        272
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        600,
+        248
+       ],
+       [
+        600,
+        272
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        700,
+        248
+       ],
+       [
+        700,
+        272
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        800,
+        248
+       ],
+       [
+        800,
+        272
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        900,
+        248
+       ],
+       [
+        900,
+        272
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     }
+    ],
+    "tags": [
+     {
+      "t": "Frame of reference: origin + chosen positive direction",
+      "line": 0
+     },
+     {
+      "t": "The positive direction is a matter of choice",
+      "line": 1,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "To say where something is, we need a frame of reference: pick an origin, O, and lay an axis through it.",
+     "show": "Choose an *origin*"
+    },
+    {
+     "say": "Positions to the right of the origin are positive, and positions to the left are negative. Which way is positive is our own choice, but we must state it before giving any sign.",
+     "show": "Right *+*, left *−*",
+     "tone": "key"
+    },
+    {
+     "say": "So an object three metres to the right is at plus three metres, and two metres to the left is at minus two metres.",
+     "show": "x = +3 m  or  *x = −2 m*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Path length and displacement",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        60,
+        260
+       ],
+       [
+        940,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 260,
+      "y": 260,
+      "color": "#e8ecff",
+      "line": 0,
+      "r": 8,
+      "label": "home"
+     },
+     {
+      "k": "dot",
+      "x": 800,
+      "y": 260,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 8,
+      "label": "office"
+     },
+     {
+      "k": "text",
+      "x": 530.0,
+      "y": 320,
+      "t": "2.5 km",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        260,
+        190
+       ],
+       [
+        776.0,
+        190.0
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        800,
+        190
+       ],
+       [
+        776.0,
+        202.0
+       ],
+       [
+        776.0,
+        178.0
+       ]
+      ],
+      "fill": "#7ee787",
+      "stroke": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 530.0,
+      "y": 166.0,
+      "t": "walk out: 2.5 km",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        800,
+        110
+       ],
+       [
+        284.0,
+        110.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        260,
+        110
+       ],
+       [
+        284.0,
+        98.0
+       ],
+       [
+        284.0,
+        122.0
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 530.0,
+      "y": 86.0,
+      "t": "auto back: 2.5 km",
+      "color": "#4fd1ff",
+      "size": 32,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 410,
+      "t": "path length = 5 km",
+      "color": "#ffcc33",
+      "size": 40,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 470,
+      "t": "displacement = 0",
+      "color": "#ff6b6b",
+      "size": 40,
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "Displacement = final position − initial position",
+      "line": 0
+     },
+     {
+      "t": "|Displacement| ≤ path length",
+      "line": 1,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A woman walks two point five kilometres along a straight road from home to her office. On the way there, her path length and her displacement are both two point five kilometres.",
+     "show": "One way: *both 2.5 km*"
+    },
+    {
+     "say": "In the evening she rides back home. Now her total path length is five kilometres, but her displacement, the change in position from start to finish, is zero. She ended where she began.",
+     "show": "Round trip: *displacement 0*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Average velocity and average speed",
+   "data": {
+    "formula": "v̄ = Δx / Δt",
+    "size": 110,
+    "terms": [
+     [
+      "Average speed",
+      "total path length ÷ time"
+     ],
+     [
+      "Sign of v̄",
+      "direction of motion"
+     ],
+     [
+      "Rule",
+      "average speed ≥ |v̄|"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Average velocity is displacement divided by the time taken: delta x over delta t. Its sign tells you the direction.",
+     "show": "v̄ = Δx / Δt",
+     "tone": "key"
+    },
+    {
+     "say": "Average speed is total path length divided by the time taken. It has no sign, and it is always greater than or equal to the size of the average velocity. They are equal only when the object never turns back.",
+     "show": "Avg speed ≥ *|avg velocity|*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "Her day on a position-time graph",
+   "data": {
+    "xLabel": "t (hours from 9 am)",
+    "yLabel": "x (km)",
+    "originX": 0.0,
+    "originY": 0.0,
+    "curves": [
+     {
+      "points": [
+       [
+        0.03,
+        0.06
+       ],
+       [
+        0.0841,
+        0.86
+       ]
+      ],
+      "label": "walk, 5 km/h",
+      "line": 0,
+      "labelAt": 0.5
+     },
+     {
+      "points": [
+       [
+        0.0841,
+        0.86
+       ],
+       [
+        0.8951,
+        0.86
+       ]
+      ],
+      "label": "at the office",
+      "line": 1,
+      "labelAt": 0.45
+     },
+     {
+      "points": [
+       [
+        0.8951,
+        0.86
+       ],
+       [
+        0.9059,
+        0.06
+       ]
+      ],
+      "label": "auto, 25 km/h",
+      "line": 2,
+      "labelAt": 0.5
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Plot her position against time. From nine in the morning she walks at five kilometres per hour, so the line climbs steadily for half an hour.",
+     "show": "Walking: *steady slope*"
+    },
+    {
+     "say": "From half past nine until five in the evening she is at the office. Position doesn't change, so the graph is flat.",
+     "show": "At rest: *flat line*"
+    },
+    {
+     "say": "At five she rides home at twenty five kilometres per hour, five times faster, so the line drops far more steeply. On a position-time graph, steeper means faster.",
+     "show": "Steeper = *faster*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Signs on the way home",
+   "data": {
+    "headers": [
+     "Part of the day",
+     "Displacement",
+     "Time",
+     "Avg velocity"
+    ],
+    "rows": [
+     [
+      "Walk to office",
+      "+2.5 km",
+      "0.5 h",
+      "+5 km/h"
+     ],
+     [
+      "Auto home",
+      "−2.5 km",
+      "0.1 h",
+      "−25 km/h"
+     ],
+     [
+      "Whole day",
+      "0",
+      "about 8 h",
+      "0"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's put numbers on her trip, taking the direction from home to office as positive. Walking out, she covers plus two point five kilometres in half an hour: average velocity plus five kilometres per hour.",
+     "show": "Going out: *+5 km/h*"
+    },
+    {
+     "say": "Riding back, her displacement is minus two point five kilometres in a tenth of an hour, which is six minutes: average velocity minus twenty five kilometres per hour. The minus sign just means she is moving towards the origin.",
+     "show": "Coming back: *−25 km/h*",
+     "tone": "key"
+    },
+    {
+     "say": "And for the whole day, from leaving home to getting back, her displacement is zero, so her average velocity is zero, even though she travelled five kilometres.",
+     "show": "Whole day: *v̄ = 0*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Slope means velocity",
+   "data": {
+    "formula": "slope of x-t line = Δx / Δt",
+    "size": 84,
+    "terms": [
+     [
+      "Straight, inclined line",
+      "uniform motion"
+     ],
+     [
+      "Flat line",
+      "at rest"
+     ],
+     [
+      "Steeper line",
+      "faster"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "On a position-time graph, the average velocity between two moments is the slope of the straight line joining those two points.",
+     "show": "Average velocity = *slope of chord*",
+     "tone": "key"
+    },
+    {
+     "say": "For uniform motion, the velocity never changes, so the graph is a straight line inclined to the time axis, and the velocity at every instant equals the average velocity.",
+     "show": "Uniform motion: *straight line*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Speed has no direction",
+   "data": {
+    "headers": [
+     "Velocity",
+     "Direction",
+     "Speed"
+    ],
+    "rows": [
+     [
+      "+24.0 m/s",
+      "along +x",
+      "24.0 m/s"
+     ],
+     [
+      "−24.0 m/s",
+      "along −x",
+      "24.0 m/s"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Speed is the size of velocity. A velocity of plus twenty four metres per second and one of minus twenty four metres per second point in opposite directions, but both have a speed of twenty four metres per second.",
+     "show": "+24 and −24: *same speed*",
+     "tone": "key"
+    },
+    {
+     "say": "At any single instant, speed equals the magnitude of velocity exactly. Only over an interval, when the object may turn around, can average speed beat the size of average velocity.",
+     "show": "At an instant: *speed = |v|*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Origin + positive direction = frame of reference",
+     "Displacement ≤ path length",
+     "v̄ = Δx/Δt;  avg speed = path/time",
+     "x-t slope = velocity;  flat = at rest"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Choose an origin and a positive direction first. Displacement is the change in position; path length is the total distance covered. Average velocity is displacement over time, average speed is path length over time, and on a position-time graph, slope gives velocity.",
+     "show": "Line motion: *the basics*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: velocity at a single instant, and acceleration read straight from graphs.",
+     "show": "Next: *instantaneous velocity*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

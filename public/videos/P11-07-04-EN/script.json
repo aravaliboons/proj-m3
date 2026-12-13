@@ -1,0 +1,1963 @@
+{
+ "id": "P11-07-04-EN",
+ "format": "long",
+ "title": "Gravitational Potential Energy and Escape Speed",
+ "sources": [
+  "NCERT Physics Class XI Part I, Gravitation (keph107, Reprint 2026-27; page 134 decoded from the PDF): 7.7 potential energy: change equals the work done by the force; gravity is conservative; near the surface force mg constant, W12 = mg(h2 - h1), W(h) = mgh + Wo, only differences matter; far away F = G ME m / r^2, work from r1 to r2 = G ME m (1/r1 - 1/r2), W(r) = -G ME m / r + W_inf, conventionally W_inf = 0 so PE = work done in bringing the particle from infinity; gravitational potential = PE of unit mass; two particles V = -G m1 m2 / r; system: sum over all pairs (superposition); Example 7.3: four masses m at the corners of a square of side l: four pairs at l, two at root 2 l, W = -5.41 G m^2 / l, potential at the centre -4 root 2 G m / l; Points to ponder: mgh is an approximation to the difference in potential energy; 7.8 escape speed: energy at infinity m Vf^2/2 >= 0; (1/2) m Vi^2 - G m ME/(h + RE) >= 0; from the surface Vi min = root(2 G ME/RE) = root(2 g RE) about 11.2 km/s, also loosely called escape velocity; Moon: g and radius smaller, escape speed 2.3 km/s, about five times smaller; this is why the Moon has no atmosphere: gas molecules formed on its surface with larger speeds escape; Example 7.4: spheres of radius R, masses M and 4M, centres 6R apart; neutral point N where the pulls cancel at 2R from the centre of M; minimum projection speed from M's surface v = (3 G M / 5 R)^(1/2), enough to reach N"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Never coming back",
+   "data": {
+    "emoji": "🚀"
+   },
+   "lines": [
+    {
+     "say": "Throw a stone up and it falls back down. Throw it harder and it climbs higher before it returns. Is there a speed so great that it never comes back at all?",
+     "show": "A speed of *no return*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, welcome to CollegeLancer! To answer this we need gravitational potential energy, and then energy conservation hands us the escape speed.",
+     "show": "Potential energy → *escape speed*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Near the ground: m g h",
+   "data": {
+    "formula": "W₁₂ = m g (h₂ − h₁)",
+    "size": 100,
+    "terms": [
+     [
+      "Valid when",
+      "h ≪ Earth's radius"
+     ],
+     [
+      "Potential energy",
+      "W(h) = mgh + W₀"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Gravity is a conservative force: the work it does doesn't depend on the path. So we can define a potential energy, whose change is the work done.",
+     "show": "Conservative force → *PE*"
+    },
+    {
+     "say": "Close to the Earth's surface, the force is practically constant, m g. Lifting a mass from height h one to h two takes work m g times h two minus h one. So the potential energy at height h is m g h plus a constant.",
+     "show": "W(h) = mgh + W₀",
+     "tone": "key"
+    },
+    {
+     "say": "That constant always cancels when we take differences, and only differences of potential energy have real meaning.",
+     "show": "Only *differences* matter"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Far from the ground",
+   "data": {
+    "formula": "W(r) = − G M m / r",
+    "size": 110,
+    "terms": [
+     [
+      "Zero at",
+      "r = infinity"
+     ],
+     [
+      "Near the surface",
+      "differences ≈ m g h"
+     ],
+     [
+      "Valid for",
+      "r > Earth's radius"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Farther away, the force isn't constant: it's G M m over r squared, where M is the Earth's mass and r the distance from its centre. Lifting a mass from r one to r two then takes work G M m times one over r one minus one over r two.",
+     "show": "W₁₂ = GMm (1/r₁ − 1/r₂)"
+    },
+    {
+     "say": "So the potential energy at distance r is minus G M m over r, plus a constant. We choose that constant, the energy at infinity, to be zero.",
+     "show": "W(r) = −G M m / r",
+     "tone": "key"
+    },
+    {
+     "say": "With that choice, the potential energy is negative everywhere, and equals the work done in bringing the mass in from infinity. The familiar m g h is only an approximation to differences in this energy near the surface.",
+     "show": "Zero at infinity, *negative* here",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "The potential energy curve",
+   "data": {
+    "xLabel": "r",
+    "yLabel": "potential energy",
+    "originX": 0.0,
+    "originY": 0.85,
+    "curves": [
+     {
+      "points": [
+       [
+        0.11,
+        0.1681818181818182
+       ],
+       [
+        0.14,
+        0.3142857142857143
+       ],
+       [
+        0.17,
+        0.40882352941176475
+       ],
+       [
+        0.2,
+        0.47500000000000003
+       ],
+       [
+        0.23,
+        0.5239130434782608
+       ],
+       [
+        0.26,
+        0.5615384615384615
+       ],
+       [
+        0.29,
+        0.5913793103448275
+       ],
+       [
+        0.32,
+        0.615625
+       ]
+      ],
+      "label": "near the Earth",
+      "line": 0,
+      "labelAt": 0.3,
+      "color": "#4fd1ff"
+     },
+     {
+      "points": [
+       [
+        0.32,
+        0.615625
+       ],
+       [
+        0.35,
+        0.6357142857142857
+       ],
+       [
+        0.38,
+        0.6526315789473685
+       ],
+       [
+        0.41,
+        0.6670731707317072
+       ],
+       [
+        0.44,
+        0.6795454545454546
+       ],
+       [
+        0.47,
+        0.6904255319148935
+       ],
+       [
+        0.5,
+        0.7
+       ],
+       [
+        0.53,
+        0.7084905660377359
+       ],
+       [
+        0.56,
+        0.7160714285714286
+       ],
+       [
+        0.59,
+        0.7228813559322034
+       ],
+       [
+        0.62,
+        0.7290322580645161
+       ],
+       [
+        0.65,
+        0.7346153846153846
+       ],
+       [
+        0.68,
+        0.7397058823529412
+       ],
+       [
+        0.71,
+        0.7443661971830986
+       ],
+       [
+        0.74,
+        0.7486486486486487
+       ],
+       [
+        0.77,
+        0.7525974025974026
+       ],
+       [
+        0.8,
+        0.75625
+       ],
+       [
+        0.83,
+        0.7596385542168674
+       ],
+       [
+        0.86,
+        0.7627906976744185
+       ],
+       [
+        0.89,
+        0.7657303370786517
+       ],
+       [
+        0.92,
+        0.7684782608695652
+       ],
+       [
+        0.95,
+        0.7710526315789473
+       ],
+       [
+        0.98,
+        0.773469387755102
+       ]
+      ],
+      "label": "→ 0 far away",
+      "line": 1,
+      "labelAt": 0.7,
+      "color": "#ff9f43"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here's how it looks. Starting at the Earth's surface, the potential energy is large and negative.",
+     "show": "Deep and *negative*"
+    },
+    {
+     "say": "As r increases, it rises towards zero, getting closer and closer but never crossing. Climbing out of this well is what escape means.",
+     "show": "Rises towards *zero*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Potential, and many particles",
+   "data": {
+    "view": [
+     1000,
+     540
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        300,
+        120
+       ],
+       [
+        600,
+        120
+       ],
+       [
+        600,
+        420
+       ],
+       [
+        300,
+        420
+       ]
+      ],
+      "fill": "#4fd1ff10",
+      "stroke": "#7ee787",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        320.0,
+        120.0
+       ],
+       [
+        319.7,
+        123.5
+       ],
+       [
+        318.8,
+        126.8
+       ],
+       [
+        317.3,
+        130.0
+       ],
+       [
+        315.3,
+        132.9
+       ],
+       [
+        312.9,
+        135.3
+       ],
+       [
+        310.0,
+        137.3
+       ],
+       [
+        306.8,
+        138.8
+       ],
+       [
+        303.5,
+        139.7
+       ],
+       [
+        300.0,
+        140.0
+       ],
+       [
+        296.5,
+        139.7
+       ],
+       [
+        293.2,
+        138.8
+       ],
+       [
+        290.0,
+        137.3
+       ],
+       [
+        287.1,
+        135.3
+       ],
+       [
+        284.7,
+        132.9
+       ],
+       [
+        282.7,
+        130.0
+       ],
+       [
+        281.2,
+        126.8
+       ],
+       [
+        280.3,
+        123.5
+       ],
+       [
+        280.0,
+        120.0
+       ],
+       [
+        280.3,
+        116.5
+       ],
+       [
+        281.2,
+        113.2
+       ],
+       [
+        282.7,
+        110.0
+       ],
+       [
+        284.7,
+        107.1
+       ],
+       [
+        287.1,
+        104.7
+       ],
+       [
+        290.0,
+        102.7
+       ],
+       [
+        293.2,
+        101.2
+       ],
+       [
+        296.5,
+        100.3
+       ],
+       [
+        300.0,
+        100.0
+       ],
+       [
+        303.5,
+        100.3
+       ],
+       [
+        306.8,
+        101.2
+       ],
+       [
+        310.0,
+        102.7
+       ],
+       [
+        312.9,
+        104.7
+       ],
+       [
+        315.3,
+        107.1
+       ],
+       [
+        317.3,
+        110.0
+       ],
+       [
+        318.8,
+        113.2
+       ],
+       [
+        319.7,
+        116.5
+       ]
+      ],
+      "fill": "#4fd1ff55",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        620.0,
+        120.0
+       ],
+       [
+        619.7,
+        123.5
+       ],
+       [
+        618.8,
+        126.8
+       ],
+       [
+        617.3,
+        130.0
+       ],
+       [
+        615.3,
+        132.9
+       ],
+       [
+        612.9,
+        135.3
+       ],
+       [
+        610.0,
+        137.3
+       ],
+       [
+        606.8,
+        138.8
+       ],
+       [
+        603.5,
+        139.7
+       ],
+       [
+        600.0,
+        140.0
+       ],
+       [
+        596.5,
+        139.7
+       ],
+       [
+        593.2,
+        138.8
+       ],
+       [
+        590.0,
+        137.3
+       ],
+       [
+        587.1,
+        135.3
+       ],
+       [
+        584.7,
+        132.9
+       ],
+       [
+        582.7,
+        130.0
+       ],
+       [
+        581.2,
+        126.8
+       ],
+       [
+        580.3,
+        123.5
+       ],
+       [
+        580.0,
+        120.0
+       ],
+       [
+        580.3,
+        116.5
+       ],
+       [
+        581.2,
+        113.2
+       ],
+       [
+        582.7,
+        110.0
+       ],
+       [
+        584.7,
+        107.1
+       ],
+       [
+        587.1,
+        104.7
+       ],
+       [
+        590.0,
+        102.7
+       ],
+       [
+        593.2,
+        101.2
+       ],
+       [
+        596.5,
+        100.3
+       ],
+       [
+        600.0,
+        100.0
+       ],
+       [
+        603.5,
+        100.3
+       ],
+       [
+        606.8,
+        101.2
+       ],
+       [
+        610.0,
+        102.7
+       ],
+       [
+        612.9,
+        104.7
+       ],
+       [
+        615.3,
+        107.1
+       ],
+       [
+        617.3,
+        110.0
+       ],
+       [
+        618.8,
+        113.2
+       ],
+       [
+        619.7,
+        116.5
+       ]
+      ],
+      "fill": "#4fd1ff55",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        620.0,
+        420.0
+       ],
+       [
+        619.7,
+        423.5
+       ],
+       [
+        618.8,
+        426.8
+       ],
+       [
+        617.3,
+        430.0
+       ],
+       [
+        615.3,
+        432.9
+       ],
+       [
+        612.9,
+        435.3
+       ],
+       [
+        610.0,
+        437.3
+       ],
+       [
+        606.8,
+        438.8
+       ],
+       [
+        603.5,
+        439.7
+       ],
+       [
+        600.0,
+        440.0
+       ],
+       [
+        596.5,
+        439.7
+       ],
+       [
+        593.2,
+        438.8
+       ],
+       [
+        590.0,
+        437.3
+       ],
+       [
+        587.1,
+        435.3
+       ],
+       [
+        584.7,
+        432.9
+       ],
+       [
+        582.7,
+        430.0
+       ],
+       [
+        581.2,
+        426.8
+       ],
+       [
+        580.3,
+        423.5
+       ],
+       [
+        580.0,
+        420.0
+       ],
+       [
+        580.3,
+        416.5
+       ],
+       [
+        581.2,
+        413.2
+       ],
+       [
+        582.7,
+        410.0
+       ],
+       [
+        584.7,
+        407.1
+       ],
+       [
+        587.1,
+        404.7
+       ],
+       [
+        590.0,
+        402.7
+       ],
+       [
+        593.2,
+        401.2
+       ],
+       [
+        596.5,
+        400.3
+       ],
+       [
+        600.0,
+        400.0
+       ],
+       [
+        603.5,
+        400.3
+       ],
+       [
+        606.8,
+        401.2
+       ],
+       [
+        610.0,
+        402.7
+       ],
+       [
+        612.9,
+        404.7
+       ],
+       [
+        615.3,
+        407.1
+       ],
+       [
+        617.3,
+        410.0
+       ],
+       [
+        618.8,
+        413.2
+       ],
+       [
+        619.7,
+        416.5
+       ]
+      ],
+      "fill": "#4fd1ff55",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        320.0,
+        420.0
+       ],
+       [
+        319.7,
+        423.5
+       ],
+       [
+        318.8,
+        426.8
+       ],
+       [
+        317.3,
+        430.0
+       ],
+       [
+        315.3,
+        432.9
+       ],
+       [
+        312.9,
+        435.3
+       ],
+       [
+        310.0,
+        437.3
+       ],
+       [
+        306.8,
+        438.8
+       ],
+       [
+        303.5,
+        439.7
+       ],
+       [
+        300.0,
+        440.0
+       ],
+       [
+        296.5,
+        439.7
+       ],
+       [
+        293.2,
+        438.8
+       ],
+       [
+        290.0,
+        437.3
+       ],
+       [
+        287.1,
+        435.3
+       ],
+       [
+        284.7,
+        432.9
+       ],
+       [
+        282.7,
+        430.0
+       ],
+       [
+        281.2,
+        426.8
+       ],
+       [
+        280.3,
+        423.5
+       ],
+       [
+        280.0,
+        420.0
+       ],
+       [
+        280.3,
+        416.5
+       ],
+       [
+        281.2,
+        413.2
+       ],
+       [
+        282.7,
+        410.0
+       ],
+       [
+        284.7,
+        407.1
+       ],
+       [
+        287.1,
+        404.7
+       ],
+       [
+        290.0,
+        402.7
+       ],
+       [
+        293.2,
+        401.2
+       ],
+       [
+        296.5,
+        400.3
+       ],
+       [
+        300.0,
+        400.0
+       ],
+       [
+        303.5,
+        400.3
+       ],
+       [
+        306.8,
+        401.2
+       ],
+       [
+        310.0,
+        402.7
+       ],
+       [
+        312.9,
+        404.7
+       ],
+       [
+        315.3,
+        407.1
+       ],
+       [
+        317.3,
+        410.0
+       ],
+       [
+        318.8,
+        413.2
+       ],
+       [
+        319.7,
+        416.5
+       ]
+      ],
+      "fill": "#4fd1ff55",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 450,
+      "y": 100,
+      "t": "l",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        300,
+        120
+       ],
+       [
+        600,
+        420
+       ]
+      ],
+      "color": "#ff9f43",
+      "line": 1,
+      "w": 3,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        600,
+        120
+       ],
+       [
+        300,
+        420
+       ]
+      ],
+      "color": "#ff9f43",
+      "line": 1,
+      "w": 3,
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 200,
+      "t": "4 pairs at distance l",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 260,
+      "t": "2 pairs at √2 l",
+      "color": "#ff9f43",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "dot",
+      "x": 450,
+      "y": 270,
+      "color": "#ffcc33",
+      "line": 2,
+      "r": 9
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 340,
+      "t": "W = −5.41 G m² / l",
+      "color": "#ffcc33",
+      "size": 30,
+      "line": 2,
+      "anchor": "start"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Two particles: V = −G m₁m₂ / r",
+      "line": 0,
+      "color": "#7ee787"
+     },
+     {
+      "t": "Sum over all six pairs",
+      "line": 1,
+      "color": "#ff9f43"
+     },
+     {
+      "t": "Centre potential: −4√2 G m / l",
+      "line": 2,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The gravitational potential at a point is the potential energy of a unit mass placed there. For two particles a distance r apart, the potential energy is minus G m one m two over r.",
+     "show": "V = −G m₁m₂ / r",
+     "tone": "key"
+    },
+    {
+     "say": "For a group of particles, add one such term for every pair. Four equal masses on the corners of a square of side l make four pairs at distance l and two diagonal pairs at root two l.",
+     "show": "One term *per pair*"
+    },
+    {
+     "say": "Adding them gives minus five point four one G m squared over l. And the potential at the centre of the square is minus four root two G m over l.",
+     "show": "W = −5.41 G m²/l"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The escape speed",
+   "data": {
+    "formula": "vₑ = √(2 G M / R) = √(2 g R)",
+    "size": 90,
+    "terms": [
+     [
+      "Earth",
+      "about 11.2 km/s"
+     ],
+     [
+      "Also called",
+      "escape velocity (loosely)"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now launch an object from the surface with speed v. Its energy is one half m v squared, minus G m M over R, with R the Earth's radius.",
+     "show": "E = ½ m v² − G m M / R"
+    },
+    {
+     "say": "To reach infinity, where the potential energy is zero, its kinetic energy there can't be negative. So energy conservation needs one half m v squared minus G m M over R to be at least zero.",
+     "show": "½ m v² ≥ G m M / R",
+     "tone": "key"
+    },
+    {
+     "say": "The smallest such speed is the escape speed: the square root of two G M over R, which equals the square root of two g R. Putting in numbers, it's about eleven point two kilometres per second.",
+     "show": "vₑ = √(2gR) ≈ 11.2 km/s",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Try it: the neutral point",
+   "data": {
+    "view": [
+     1000,
+     460
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        230.0,
+        260.0
+       ],
+       [
+        228.8,
+        273.9
+       ],
+       [
+        225.2,
+        287.4
+       ],
+       [
+        219.3,
+        300.0
+       ],
+       [
+        211.3,
+        311.4
+       ],
+       [
+        201.4,
+        321.3
+       ],
+       [
+        190.0,
+        329.3
+       ],
+       [
+        177.4,
+        335.2
+       ],
+       [
+        163.9,
+        338.8
+       ],
+       [
+        150.0,
+        340.0
+       ],
+       [
+        136.1,
+        338.8
+       ],
+       [
+        122.6,
+        335.2
+       ],
+       [
+        110.0,
+        329.3
+       ],
+       [
+        98.6,
+        321.3
+       ],
+       [
+        88.7,
+        311.4
+       ],
+       [
+        80.7,
+        300.0
+       ],
+       [
+        74.8,
+        287.4
+       ],
+       [
+        71.2,
+        273.9
+       ],
+       [
+        70.0,
+        260.0
+       ],
+       [
+        71.2,
+        246.1
+       ],
+       [
+        74.8,
+        232.6
+       ],
+       [
+        80.7,
+        220.0
+       ],
+       [
+        88.7,
+        208.6
+       ],
+       [
+        98.6,
+        198.7
+       ],
+       [
+        110.0,
+        190.7
+       ],
+       [
+        122.6,
+        184.8
+       ],
+       [
+        136.1,
+        181.2
+       ],
+       [
+        150.0,
+        180.0
+       ],
+       [
+        163.9,
+        181.2
+       ],
+       [
+        177.4,
+        184.8
+       ],
+       [
+        190.0,
+        190.7
+       ],
+       [
+        201.4,
+        198.7
+       ],
+       [
+        211.3,
+        208.6
+       ],
+       [
+        219.3,
+        220.0
+       ],
+       [
+        225.2,
+        232.6
+       ],
+       [
+        228.8,
+        246.1
+       ]
+      ],
+      "fill": "#4fd1ff55",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 150,
+      "y": 270,
+      "t": "M",
+      "color": "#e8ecff",
+      "size": 34,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        710.0,
+        260.0
+       ],
+       [
+        708.8,
+        273.9
+       ],
+       [
+        705.2,
+        287.4
+       ],
+       [
+        699.3,
+        300.0
+       ],
+       [
+        691.3,
+        311.4
+       ],
+       [
+        681.4,
+        321.3
+       ],
+       [
+        670.0,
+        329.3
+       ],
+       [
+        657.4,
+        335.2
+       ],
+       [
+        643.9,
+        338.8
+       ],
+       [
+        630.0,
+        340.0
+       ],
+       [
+        616.1,
+        338.8
+       ],
+       [
+        602.6,
+        335.2
+       ],
+       [
+        590.0,
+        329.3
+       ],
+       [
+        578.6,
+        321.3
+       ],
+       [
+        568.7,
+        311.4
+       ],
+       [
+        560.7,
+        300.0
+       ],
+       [
+        554.8,
+        287.4
+       ],
+       [
+        551.2,
+        273.9
+       ],
+       [
+        550.0,
+        260.0
+       ],
+       [
+        551.2,
+        246.1
+       ],
+       [
+        554.8,
+        232.6
+       ],
+       [
+        560.7,
+        220.0
+       ],
+       [
+        568.7,
+        208.6
+       ],
+       [
+        578.6,
+        198.7
+       ],
+       [
+        590.0,
+        190.7
+       ],
+       [
+        602.6,
+        184.8
+       ],
+       [
+        616.1,
+        181.2
+       ],
+       [
+        630.0,
+        180.0
+       ],
+       [
+        643.9,
+        181.2
+       ],
+       [
+        657.4,
+        184.8
+       ],
+       [
+        670.0,
+        190.7
+       ],
+       [
+        681.4,
+        198.7
+       ],
+       [
+        691.3,
+        208.6
+       ],
+       [
+        699.3,
+        220.0
+       ],
+       [
+        705.2,
+        232.6
+       ],
+       [
+        708.8,
+        246.1
+       ]
+      ],
+      "fill": "#ff9f4355",
+      "stroke": "#ff9f43",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 630,
+      "y": 270,
+      "t": "4M",
+      "color": "#e8ecff",
+      "size": 34,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        150,
+        380
+       ],
+       [
+        630,
+        380
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "text",
+      "x": 390,
+      "y": 415,
+      "t": "6R between centres",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "dot",
+      "x": 310,
+      "y": 260,
+      "color": "#ffcc33",
+      "line": 1,
+      "r": 10
+     },
+     {
+      "k": "text",
+      "x": 310,
+      "y": 200,
+      "t": "N",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        310,
+        260
+       ],
+       [
+        240,
+        260
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 1,
+      "w": 5
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        310,
+        260
+       ],
+       [
+        380,
+        260
+       ]
+      ],
+      "color": "#ff9f43",
+      "line": 1,
+      "w": 5
+     },
+     {
+      "k": "text",
+      "x": 310,
+      "y": 330,
+      "t": "2R from M: pulls cancel",
+      "color": "#ffcc33",
+      "size": 26,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 820,
+      "y": 150,
+      "t": "v = √(3GM / 5R)",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 2,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Two spheres, radius R, centres 6R apart",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "t": "Pulls cancel at N, 2R from M",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "Just reach N: v = √(3GM/5R)",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Two fixed spheres of the same radius R, with masses M and four M, have centres six R apart. A projectile is fired from the surface of M straight towards the other sphere.",
+     "show": "M and 4M, *6R apart*"
+    },
+    {
+     "say": "Somewhere between them the two pulls cancel. Setting G M over r squared equal to G times four M over six R minus r, squared, gives r equals two R. That's the neutral point N.",
+     "show": "Neutral point at *2R*",
+     "tone": "key"
+    },
+    {
+     "say": "The projectile only needs to reach N; after that, the bigger sphere pulls it in. Energy conservation gives a minimum speed of the square root of three G M over five R.",
+     "show": "v = √(3GM / 5R)"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Why the Moon has no air",
+   "data": {
+    "view": [
+     1100,
+     520
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        550.0,
+        300.0
+       ],
+       [
+        547.7,
+        326.0
+       ],
+       [
+        541.0,
+        351.3
+       ],
+       [
+        529.9,
+        375.0
+       ],
+       [
+        514.9,
+        396.4
+       ],
+       [
+        496.4,
+        414.9
+       ],
+       [
+        475.0,
+        429.9
+       ],
+       [
+        451.3,
+        441.0
+       ],
+       [
+        426.0,
+        447.7
+       ],
+       [
+        400.0,
+        450.0
+       ],
+       [
+        374.0,
+        447.7
+       ],
+       [
+        348.7,
+        441.0
+       ],
+       [
+        325.0,
+        429.9
+       ],
+       [
+        303.6,
+        414.9
+       ],
+       [
+        285.1,
+        396.4
+       ],
+       [
+        270.1,
+        375.0
+       ],
+       [
+        259.0,
+        351.3
+       ],
+       [
+        252.3,
+        326.0
+       ],
+       [
+        250.0,
+        300.0
+       ],
+       [
+        252.3,
+        274.0
+       ],
+       [
+        259.0,
+        248.7
+       ],
+       [
+        270.1,
+        225.0
+       ],
+       [
+        285.1,
+        203.6
+       ],
+       [
+        303.6,
+        185.1
+       ],
+       [
+        325.0,
+        170.1
+       ],
+       [
+        348.7,
+        159.0
+       ],
+       [
+        374.0,
+        152.3
+       ],
+       [
+        400.0,
+        150.0
+       ],
+       [
+        426.0,
+        152.3
+       ],
+       [
+        451.3,
+        159.0
+       ],
+       [
+        475.0,
+        170.1
+       ],
+       [
+        496.4,
+        185.1
+       ],
+       [
+        514.9,
+        203.6
+       ],
+       [
+        529.9,
+        225.0
+       ],
+       [
+        541.0,
+        248.7
+       ],
+       [
+        547.7,
+        274.0
+       ]
+      ],
+      "fill": "#b9c3ff55",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 400,
+      "y": 310,
+      "t": "Moon",
+      "color": "#e8ecff",
+      "size": 34,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "dot",
+      "x": 257.1,
+      "y": 217.5,
+      "color": "#ff6b6b",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        257.1,
+        217.5
+       ],
+       [
+        109.9,
+        132.5
+       ]
+      ],
+      "color": "#ff6b6b",
+      "line": 1,
+      "w": 4
+     },
+     {
+      "k": "dot",
+      "x": 371.3,
+      "y": 137.5,
+      "color": "#ff6b6b",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        371.3,
+        137.5
+       ],
+       [
+        341.8,
+        -29.9
+       ]
+      ],
+      "color": "#ff6b6b",
+      "line": 1,
+      "w": 4
+     },
+     {
+      "k": "dot",
+      "x": 506.1,
+      "y": 173.6,
+      "color": "#ff6b6b",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        506.1,
+        173.6
+       ],
+       [
+        615.3,
+        43.4
+       ]
+      ],
+      "color": "#ff6b6b",
+      "line": 1,
+      "w": 4
+     },
+     {
+      "k": "dot",
+      "x": 562.5,
+      "y": 271.3,
+      "color": "#ff6b6b",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        562.5,
+        271.3
+       ],
+       [
+        729.9,
+        241.8
+       ]
+      ],
+      "color": "#ff6b6b",
+      "line": 1,
+      "w": 4
+     },
+     {
+      "k": "dot",
+      "x": 305.4,
+      "y": 164.8,
+      "color": "#7ee787",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        305.4,
+        164.8
+       ],
+       [
+        265.2,
+        107.5
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1,
+      "w": 4
+     },
+     {
+      "k": "dot",
+      "x": 442.7,
+      "y": 140.6,
+      "color": "#7ee787",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        442.7,
+        140.6
+       ],
+       [
+        460.8,
+        73.0
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1,
+      "w": 4
+     },
+     {
+      "k": "dot",
+      "x": 549.5,
+      "y": 230.3,
+      "color": "#7ee787",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        549.5,
+        230.3
+       ],
+       [
+        613.0,
+        200.7
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1,
+      "w": 4
+     },
+     {
+      "k": "text",
+      "x": 820,
+      "y": 150,
+      "t": "escape speed 2.3 km/s",
+      "color": "#ffcc33",
+      "size": 30,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 820,
+      "y": 260,
+      "t": "faster molecules",
+      "color": "#ff6b6b",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 820,
+      "y": 300,
+      "t": "leave for good",
+      "color": "#ff6b6b",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Smaller g and radius: escape speed 2.3 km/s",
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "Faster molecules escape: no atmosphere",
+      "line": 1,
+      "color": "#ff6b6b"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The same formula works on the Moon, with the Moon's g and radius. Both are smaller, and the Moon's escape speed is only about two point three kilometres per second, roughly five times less than the Earth's.",
+     "show": "Moon: *2.3 km/s*"
+    },
+    {
+     "say": "So any gas molecules on the Moon moving faster than that simply escape its gravity. That's why the Moon has no atmosphere.",
+     "show": "Fast molecules *escape*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Near the surface: ΔW = mg(h₂ − h₁)",
+     "In general: W = −G M m / r",
+     "vₑ = √(2gR) ≈ 11.2 km/s",
+     "Moon: 2.3 km/s, no atmosphere"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Near the ground, potential energy is m g h plus a constant. In general it's minus G M m over r, zero at infinity. For many particles, add a term for each pair. Escape speed is root two g R, eleven point two kilometres per second for the Earth, and just two point three for the Moon.",
+     "show": "Energy and escape, *recapped*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: satellites, their orbital speed, their period and their energy.",
+     "show": "Next: *satellites*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

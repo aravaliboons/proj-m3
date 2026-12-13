@@ -1,0 +1,1418 @@
+{
+ "id": "P11-09-03-EN",
+ "format": "long",
+ "title": "Viscosity, Stokes' Law and Terminal Velocity",
+ "sources": [
+  "NCERT Physics Part II, Mechanical Properties of Fluids (keph202, Reprint 2026-27): Viscosity: resistance to fluid motion, internal friction between layers in relative motion; oil between two glass plates, bottom fixed, top moved at constant v; honey needs a greater force than oil, more viscous; layer touching a surface moves with it; layer velocities increase uniformly from zero at the bottom to v at the top; laminar flow, layers slide like pages of a book; in a pipe velocity is maximum along the axis and zero at the walls; stress depends on the rate of strain (v/l), coefficient of viscosity eta = shearing stress / strain rate = (F/A)/(v/l); SI unit poiseuille (Pl) = N s m^-2 = Pa s, dimensions [M L^-1 T^-1]; thin liquids (water, alcohol) less viscous than thick ones (coal tar, blood, glycerine); Table 9.2 (mPl): water 1.0 at 20 C and 0.3 at 100 C, blood 2.7 at 37 C, machine oil 113 at 16 C and 34 at 38 C, glycerine 830 at 20 C, honey 200, air 0.017 at 0 C and 0.019 at 40 C; blood thicker than water, relative viscosity of blood constant between 0 and 37 C; viscosity of liquids decreases with temperature, of gases increases (atoms of a liquid more mobile; random motion of gas atoms increases); Stokes' law: body falling through a fluid drags the layer in contact, retarding force proportional to velocity, opposite to motion, F = 6 pi eta a v (raindrop, swinging pendulum bob); raindrop accelerates, retarding force grows until viscous force + buoyant force = weight, then constant terminal velocity vt = 2 a^2 (rho - sigma) g / (9 eta), depends on the square of the radius and inversely on viscosity; Example: copper ball radius 2.0 mm, terminal velocity 6.5 cm/s in oil at 20 C, oil viscosity 9.9e-1 kg m^-1 s^-1; Example: metal block of area 0.10 m^2 pulled by a 0.010 kg mass over an ideal pulley on a liquid film 0.30 mm thick moves at constant 0.085 m/s, viscosity 3.46e-3 Pa s"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "The steady raindrop",
+   "data": {
+    "emoji": "🌧️"
+   },
+   "lines": [
+    {
+     "say": "A raindrop falls under gravity. So why doesn't it keep speeding up all the way down? At some point, it falls at a steady speed.",
+     "show": "Why a *steady* speed?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today's subject: the friction inside fluids. Viscosity, Stokes' law and terminal velocity.",
+     "show": "Viscosity and *terminal velocity*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Friction between layers",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        200,
+        380
+       ],
+       [
+        800,
+        380
+       ],
+       [
+        800,
+        402
+       ],
+       [
+        200,
+        402
+       ]
+      ],
+      "fill": "#b9c3ff55",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 820,
+      "y": 398,
+      "t": "fixed",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        200,
+        90
+       ],
+       [
+        800,
+        90
+       ],
+       [
+        800,
+        112
+       ],
+       [
+        200,
+        112
+       ]
+      ],
+      "fill": "#b9c3ff55",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        70
+       ],
+       [
+        682.0,
+        70.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        700,
+        70
+       ],
+       [
+        682.0,
+        80.8
+       ],
+       [
+        682.0,
+        59.2
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 720,
+      "y": 78,
+      "t": "v",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        200,
+        112
+       ],
+       [
+        800,
+        112
+       ],
+       [
+        800,
+        380
+       ],
+       [
+        200,
+        380
+       ]
+      ],
+      "fill": "#ffcc3322",
+      "stroke": "#ffcc3300",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        260,
+        335
+       ],
+       [
+        317.0,
+        335.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        335,
+        335
+       ],
+       [
+        317.0,
+        345.8
+       ],
+       [
+        317.0,
+        324.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        260,
+        290
+       ],
+       [
+        392.0,
+        290.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        410,
+        290
+       ],
+       [
+        392.0,
+        300.8
+       ],
+       [
+        392.0,
+        279.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        260,
+        245
+       ],
+       [
+        467.0,
+        245.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        485,
+        245
+       ],
+       [
+        467.0,
+        255.8
+       ],
+       [
+        467.0,
+        234.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        260,
+        200
+       ],
+       [
+        542.0,
+        200.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        560,
+        200
+       ],
+       [
+        542.0,
+        210.8
+       ],
+       [
+        542.0,
+        189.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        260,
+        155
+       ],
+       [
+        617.0,
+        155.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        635,
+        155
+       ],
+       [
+        617.0,
+        165.8
+       ],
+       [
+        617.0,
+        144.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 250,
+      "t": "faster layers higher up",
+      "color": "#4fd1ff",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Layers slide over each other, like the pages of a book",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Trap a thin layer of oil between two glass plates. Keep the bottom plate fixed and slide the top one at a steady speed v. Replace the oil with honey, and you need a bigger force for the same speed. Honey is more viscous.",
+     "show": "Honey: *more viscous*"
+    },
+    {
+     "say": "The liquid touching each plate moves with that plate, so the layers' speeds rise steadily from zero at the bottom to v at the top. Each layer is pulled forward by the one above and held back by the one below. This internal friction is viscosity.",
+     "show": "Internal friction: *viscosity*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Coefficient of viscosity",
+   "data": {
+    "formula": "η = (F / A) / (v / l)",
+    "size": 110,
+    "terms": [
+     [
+      "v / l",
+      "strain rate"
+     ],
+     [
+      "Unit",
+      "poiseuille (Pl) = N s m⁻² = Pa s"
+     ],
+     [
+      "Dimensions",
+      "[M L⁻¹ T⁻¹]"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "In a solid, stress depends on strain. In a flowing liquid, the strain keeps growing, so the stress depends on the rate of strain, v over l.",
+     "show": "Depends on *rate* of strain"
+    },
+    {
+     "say": "The coefficient of viscosity, eta, is the shearing stress divided by the strain rate: F over A, divided by v over l.",
+     "show": "η = *(F / A) / (v / l)*",
+     "tone": "key"
+    },
+    {
+     "say": "Its unit is the poiseuille, which is the same as a newton second per square metre, or a pascal second.",
+     "show": "Unit: *poiseuille* (Pa s)"
+    },
+    {
+     "say": "For example, a metal block of area zero point one square metre slides on a liquid film zero point three millimetres thick, pulled by a ten gram mass over a pulley. It moves at a steady eight point five centimetres per second. That gives a viscosity of about three point four six times ten to the minus three pascal second.",
+     "show": "Sliding block: η ≈ *3.46 × 10⁻³ Pa s*"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Viscosity (millipoiseuille)",
+   "data": {
+    "bars": [
+     {
+      "label": "Glycerine, 20 °C",
+      "value": 830,
+      "line": 0
+     },
+     {
+      "label": "Honey",
+      "value": 200,
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "label": "Machine oil, 16 °C",
+      "value": 113,
+      "line": 0,
+      "color": "#ff9f43"
+     },
+     {
+      "label": "Blood, 37 °C",
+      "value": 2.7,
+      "line": 1,
+      "color": "#ff6b6b"
+     },
+     {
+      "label": "Water, 20 °C",
+      "value": 1.0,
+      "line": 1,
+      "color": "#4fd1ff"
+     }
+    ],
+    "decimals": 1
+   },
+   "lines": [
+    {
+     "say": "Thin liquids like water and alcohol are less viscous than thick ones like glycerine and blood. Glycerine, at eight hundred thirty millipoiseuille, is far ahead of honey and machine oil.",
+     "show": "Glycerine ≫ *water*"
+    },
+    {
+     "say": "And blood, at about two point seven, really is thicker than water, which is about one at twenty degrees Celsius.",
+     "show": "Blood is *thicker* than water"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Heat it up",
+   "data": {
+    "headers": [
+     "Fluid",
+     "Cooler",
+     "Hotter"
+    ],
+    "rows": [
+     [
+      "Water",
+      "1.0 at 20 °C",
+      "0.3 at 100 °C"
+     ],
+     [
+      "Machine oil",
+      "113 at 16 °C",
+      "34 at 38 °C"
+     ],
+     [
+      "Air",
+      "0.017 at 0 °C",
+      "0.019 at 40 °C"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1
+    ],
+    "footer": "Viscosity in mPl"
+   },
+   "lines": [
+    {
+     "say": "Temperature changes viscosity. For liquids it falls as they warm up: water drops from one to zero point three millipoiseuille between twenty and a hundred degrees, and machine oil from one hundred thirteen to thirty four.",
+     "show": "Liquids: viscosity *falls*",
+     "tone": "key"
+    },
+    {
+     "say": "Gases do the opposite: air's viscosity rises slightly when it is heated. In a hot liquid, the atoms become more mobile; in a hot gas, their random motion increases.",
+     "show": "Gases: viscosity *rises*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Flow in a pipe",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        150,
+        110
+       ],
+       [
+        850,
+        110
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        150,
+        390
+       ],
+       [
+        850,
+        390
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        130
+       ],
+       [
+        332.8163265306123,
+        130.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        350.8163265306123,
+        130
+       ],
+       [
+        332.8163265306123,
+        140.8
+       ],
+       [
+        332.8163265306123,
+        119.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        170
+       ],
+       [
+        487.9183673469388,
+        170.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        505.9183673469388,
+        170
+       ],
+       [
+        487.9183673469388,
+        180.8
+       ],
+       [
+        487.9183673469388,
+        159.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        210
+       ],
+       [
+        580.9795918367347,
+        210.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        598.9795918367347,
+        210
+       ],
+       [
+        580.9795918367347,
+        220.8
+       ],
+       [
+        580.9795918367347,
+        199.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        250
+       ],
+       [
+        612.0,
+        250.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        630.0,
+        250
+       ],
+       [
+        612.0,
+        260.8
+       ],
+       [
+        612.0,
+        239.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        290
+       ],
+       [
+        580.9795918367347,
+        290.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        598.9795918367347,
+        290
+       ],
+       [
+        580.9795918367347,
+        300.8
+       ],
+       [
+        580.9795918367347,
+        279.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        330
+       ],
+       [
+        487.9183673469388,
+        330.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        505.9183673469388,
+        330
+       ],
+       [
+        487.9183673469388,
+        340.8
+       ],
+       [
+        487.9183673469388,
+        319.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        370
+       ],
+       [
+        332.8163265306123,
+        370.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        350.8163265306123,
+        370
+       ],
+       [
+        332.8163265306123,
+        380.8
+       ],
+       [
+        332.8163265306123,
+        359.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        130
+       ],
+       [
+        250,
+        370
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 2,
+      "line": 0,
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 660,
+      "y": 245,
+      "t": "fastest on the axis",
+      "color": "#ffcc33",
+      "size": 28,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 440,
+      "t": "zero at the walls",
+      "color": "#ff6b6b",
+      "size": 28,
+      "line": 0,
+      "anchor": "middle"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "When a liquid flows smoothly through a tube, the layer along the axis moves fastest. The speed falls gradually towards the walls, where it becomes zero. This smooth, layered flow is called laminar flow.",
+     "show": "Fastest at the *centre*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Stokes' law",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        280,
+        40
+       ],
+       [
+        720,
+        40
+       ],
+       [
+        720,
+        480
+       ],
+       [
+        280,
+        480
+       ]
+      ],
+      "fill": "#4fd1ff33",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        555.0,
+        240.0
+       ],
+       [
+        554.1644264156714,
+        249.55064977168118
+       ],
+       [
+        551.6830941432249,
+        258.81110788291176
+       ],
+       [
+        547.6313972081441,
+        267.5
+       ],
+       [
+        542.1324443715438,
+        275.35331853275966
+       ],
+       [
+        535.3533185327597,
+        282.1324443715438
+       ],
+       [
+        527.5,
+        287.6313972081441
+       ],
+       [
+        518.8111078829118,
+        291.68309414322493
+       ],
+       [
+        509.55064977168115,
+        294.1644264156714
+       ],
+       [
+        500.0,
+        295.0
+       ],
+       [
+        490.44935022831885,
+        294.1644264156714
+       ],
+       [
+        481.18889211708824,
+        291.68309414322493
+       ],
+       [
+        472.5,
+        287.6313972081441
+       ],
+       [
+        464.64668146724034,
+        282.1324443715438
+       ],
+       [
+        457.8675556284562,
+        275.35331853275966
+       ],
+       [
+        452.3686027918559,
+        267.5
+       ],
+       [
+        448.31690585677507,
+        258.8111078829118
+       ],
+       [
+        445.8355735843286,
+        249.55064977168115
+       ],
+       [
+        445.0,
+        240.0
+       ],
+       [
+        445.83557358432853,
+        230.44935022831885
+       ],
+       [
+        448.31690585677507,
+        221.18889211708822
+       ],
+       [
+        452.3686027918559,
+        212.5
+       ],
+       [
+        457.8675556284562,
+        204.64668146724037
+       ],
+       [
+        464.64668146724034,
+        197.86755562845622
+       ],
+       [
+        472.5,
+        192.3686027918559
+       ],
+       [
+        481.18889211708824,
+        188.31690585677504
+       ],
+       [
+        490.44935022831885,
+        185.83557358432856
+       ],
+       [
+        500.0,
+        185.0
+       ],
+       [
+        509.55064977168115,
+        185.83557358432856
+       ],
+       [
+        518.8111078829118,
+        188.31690585677504
+       ],
+       [
+        527.5,
+        192.36860279185584
+       ],
+       [
+        535.3533185327597,
+        197.86755562845622
+       ],
+       [
+        542.1324443715438,
+        204.6466814672403
+       ],
+       [
+        547.6313972081441,
+        212.50000000000003
+       ],
+       [
+        551.6830941432249,
+        221.18889211708822
+       ],
+       [
+        554.1644264156714,
+        230.44935022831882
+       ]
+      ],
+      "fill": "#ff9f4399",
+      "stroke": "#ff9f43",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        300
+       ],
+       [
+        500.0,
+        422.0
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500,
+        440
+       ],
+       [
+        489.2,
+        422.0
+       ],
+       [
+        510.8,
+        422.0
+       ]
+      ],
+      "fill": "#ff6b6b",
+      "stroke": "#ff6b6b",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 520,
+      "y": 420,
+      "t": "weight",
+      "color": "#ff6b6b",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        470,
+        180
+       ],
+       [
+        470.0,
+        88.0
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        470,
+        70
+       ],
+       [
+        480.8,
+        88.0
+       ],
+       [
+        459.2,
+        88.0
+       ]
+      ],
+      "fill": "#7ee787",
+      "stroke": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 450,
+      "y": 90,
+      "t": "viscous drag",
+      "color": "#7ee787",
+      "size": 30,
+      "line": 1,
+      "anchor": "end"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        530,
+        180
+       ],
+       [
+        530.0,
+        128.0
+       ]
+      ],
+      "color": "#b48cff",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        530,
+        110
+       ],
+       [
+        540.8,
+        128.0
+       ],
+       [
+        519.2,
+        128.0
+       ]
+      ],
+      "fill": "#b48cff",
+      "stroke": "#b48cff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 550,
+      "y": 130,
+      "t": "buoyancy",
+      "color": "#b48cff",
+      "size": 30,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 248,
+      "t": "a",
+      "color": "#0b1026",
+      "size": 32,
+      "line": 0,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Stokes' law: F = 6π η a v",
+      "line": 0
+     },
+     {
+      "t": "Viscous drag + buoyancy act upward",
+      "line": 1,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A body falling through a fluid drags along the layer touching it, so it feels a retarding force. For a sphere of radius a moving at speed v through a fluid of viscosity eta, Stokes found the drag to be six pi eta a v.",
+     "show": "F = *6π η a v*",
+     "tone": "key"
+    },
+    {
+     "say": "This drag grows with speed. A falling raindrop or a swinging pendulum bob both feel it. Along with the drag, the fluid also gives a buoyant push upward.",
+     "show": "Drag grows *with speed*"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "Terminal velocity",
+   "data": {
+    "xLabel": "time",
+    "yLabel": "speed",
+    "originX": 0.0,
+    "originY": 0.0,
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.03333333333333333,
+        0.10446901768120664
+       ],
+       [
+        0.06666666666666667,
+        0.1943863344887116
+       ],
+       [
+        0.1,
+        0.27177888628367
+       ],
+       [
+        0.13333333333333333,
+        0.3383912729294801
+       ],
+       [
+        0.16666666666666666,
+        0.395725085444239
+       ],
+       [
+        0.2,
+        0.4450727551945507
+       ],
+       [
+        0.23333333333333334,
+        0.48754668816663355
+       ],
+       [
+        0.26666666666666666,
+        0.5241043410658484
+       ],
+       [
+        0.3,
+        0.5555698045155815
+       ],
+       [
+        0.3333333333333333,
+        0.5826523798886777
+       ],
+       [
+        0.36666666666666664,
+        0.6059625685344344
+       ],
+       [
+        0.4,
+        0.62602583383381
+       ],
+       [
+        0.43333333333333335,
+        0.6432944463101148
+       ],
+       [
+        0.4666666666666667,
+        0.6581576788102637
+       ],
+       [
+        0.5,
+        0.6709505815786018
+       ],
+       [
+        0.5333333333333333,
+        0.6819615350329407
+       ],
+       [
+        0.5666666666666667,
+        0.6914387504991351
+       ],
+       [
+        0.6,
+        0.6995958654451877
+       ],
+       [
+        0.6333333333333333,
+        0.7066167593438711
+       ],
+       [
+        0.6666666666666666,
+        0.7126596987241021
+       ],
+       [
+        0.7,
+        0.7178609048497199
+       ],
+       [
+        0.7333333333333333,
+        0.72233762444907
+       ],
+       [
+        0.7666666666666667,
+        0.726190772716449
+       ],
+       [
+        0.8,
+        0.7295072081645306
+       ],
+       [
+        0.8333333333333334,
+        0.7323616906079932
+       ],
+       [
+        0.8666666666666667,
+        0.7348185664156468
+       ],
+       [
+        0.9,
+        0.7369332190203799
+       ],
+       [
+        0.9333333333333333,
+        0.7387533173846417
+       ],
+       [
+        0.9666666666666667,
+        0.7403198905646401
+       ],
+       [
+        1.0,
+        0.7416682525963183
+       ]
+      ],
+      "label": "falling sphere",
+      "line": 0,
+      "labelAt": 0.35
+     },
+     {
+      "points": [
+       [
+        0,
+        0.75
+       ],
+       [
+        1,
+        0.75
+       ]
+      ],
+      "label": "terminal velocity",
+      "line": 1,
+      "labelAt": 1.0,
+      "dash": true,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now our raindrop. At first it speeds up under gravity. As it gets faster, the drag gets bigger. Finally, viscous drag plus buoyancy equals the weight. The net force is zero, so the drop falls at a constant speed: the terminal velocity.",
+     "show": "Forces balance: *terminal velocity*",
+     "tone": "key"
+    },
+    {
+     "say": "Working it out gives v t equals two a squared, times rho minus sigma, times g, over nine eta. Rho is the sphere's density and sigma the fluid's. So the terminal velocity grows with the square of the radius and falls as the viscosity rises.",
+     "show": "vt = *2a²(ρ − σ)g / 9η*"
+    },
+    {
+     "say": "This is also how viscosity is measured. A copper ball two millimetres in radius falls through an oil at six point five centimetres per second. That makes the oil's viscosity about nought point nine nine pascal second.",
+     "show": "Oil: η ≈ *0.99 Pa s*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "η = (F/A) / (v/l)  in Pa s",
+     "Hot liquid: η falls;  hot gas: η rises",
+     "Stokes: F = 6π η a v",
+     "Terminal: vt = 2a²(ρ − σ)g / 9η"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Viscosity is friction between fluid layers. Eta is shearing stress over strain rate, in pascal second. Liquids get runnier when hot, gases more viscous. Stokes' law gives a drag of six pi eta a v, and when drag and buoyancy balance the weight, a falling sphere reaches its terminal velocity.",
+     "show": "Viscosity in *one go*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: surface tension, drops, bubbles and capillary rise.",
+     "show": "Next: *surface tension*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

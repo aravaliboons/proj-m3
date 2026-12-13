@@ -1,0 +1,37 @@
+# Still frames for checking layouts: one per scene, for every video whose id starts with each prefix.
+#   gh workflow run stills.yml -f prefixes='["P11-01-","P11-02-"]'
+# Download the artifacts, then delete them.
+name: Render stills
+
+on:
+  workflow_dispatch:
+    inputs:
+      prefixes:
+        description: JSON list of video id prefixes
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        prefix: ${{ fromJson(inputs.prefixes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 24, cache: npm}
+      - run: |
+          sudo rm -f /etc/apt/sources.list.d/*microsoft* || true
+          for i in 1 2 3; do sudo apt-get update -qq; sudo apt-get install -y -qq fonts-noto-color-emoji && break; sleep 15; done
+      - run: npm ci --no-audit --no-fund
+      - run: npx remotion bundle --out-dir out/bundle --log=error
+      - run: node tools/stills.js "${{ matrix.prefix }}" stills
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stills-${{ matrix.prefix }}
+          path: stills
+          retention-days: 1

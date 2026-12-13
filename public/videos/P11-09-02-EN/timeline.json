@@ -1,0 +1,1203 @@
+{
+  "id": "P11-09-02-EN",
+  "format": "long",
+  "title": "Streamlines and Bernoulli's Principle",
+  "sources": [
+    "NCERT Physics Part II, Mechanical Properties of Fluids (keph202, Reprint 2026-27): Streamline flow: a tap turned on slowly flows smoothly, loses smoothness at higher speed; steady flow: velocity of each passing particle at a given point constant in time; streamline = path in steady flow, tangent gives the fluid velocity; no two streamlines cross; equation of continuity A_P v_P = A_R v_R = A_Q v_Q, Av = constant (volume flux), conservation of mass for incompressible fluids; narrower portions, streamlines closer, velocity larger; beyond a critical speed flow becomes turbulent (white water rapids); Bernoulli's principle (Daniel Bernoulli, 1738): work-energy theorem, P1 + 1/2 rho v1^2 + rho g h1 = P2 + 1/2 rho v2^2 + rho g h2, P + 1/2 rho v^2 + rho g h = constant along a streamline; assumes no energy lost to friction (non-viscous), incompressible, not for non-steady or turbulent flow; at rest it reduces to P1 - P2 = rho g (h2 - h1); Torricelli's law: speed of efflux from a hole at depth h below the surface of an open tank v = sqrt(2 g h), same as a freely falling body; if the container pressure P >> Pa the efflux speed is set by the container pressure (rocket propulsion); Dynamic lift: force on an aeroplane wing, hydrofoil or spinning ball moving through a fluid; non-spinning ball: symmetric streamlines, no net force; spinning ball drags air, air speed relative to the ball larger above, smaller below, streamlines crowded above, pressure difference, net upward force = Magnus effect; aerofoil: streamlines crowd above the wing, flow faster on top, upward dynamic lift balances the plane's weight; Example: Boeing mass 3.3e5 kg, wing area 500 m^2, 960 km/h, pressure difference 6.5e3 N/m^2, speed above the wing only about 8% higher than below"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "How do jets stay up?",
+      "data": {
+        "emoji": "✈️"
+      },
+      "lines": [
+        {
+          "say": "A fully loaded jet of three hundred thirty tonnes stays up in the air. And the air rushing over its wings needs to be only about eight percent faster than the air underneath. How does that work?",
+          "show": "Just *8%* faster air?",
+          "tone": "question",
+          "audio": "videos/P11-09-02-EN/audio/s00_l00.mp3",
+          "seconds": 10.128
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Here's the plan: fluids in motion. Streamlines, the equation of continuity, Bernoulli's principle, and how it helps explain lift.",
+          "show": "Fluids *in motion*",
+          "audio": "videos/P11-09-02-EN/audio/s00_l01.mp3",
+          "seconds": 11.52
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Streamlines",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                110
+              ],
+              [
+                380,
+                110
+              ],
+              [
+                620,
+                190
+              ],
+              [
+                920,
+                190
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                390
+              ],
+              [
+                380,
+                390
+              ],
+              [
+                620,
+                310
+              ],
+              [
+                920,
+                310
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                156.66666666666666
+              ],
+              [
+                380,
+                156.66666666666666
+              ],
+              [
+                620,
+                210.0
+              ],
+              [
+                910,
+                210.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                203.33333333333331
+              ],
+              [
+                380,
+                203.33333333333331
+              ],
+              [
+                620,
+                230.0
+              ],
+              [
+                910,
+                230.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                250.0
+              ],
+              [
+                380,
+                250.0
+              ],
+              [
+                620,
+                250.0
+              ],
+              [
+                910,
+                250.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                296.66666666666663
+              ],
+              [
+                380,
+                296.66666666666663
+              ],
+              [
+                620,
+                270.0
+              ],
+              [
+                910,
+                270.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                343.33333333333337
+              ],
+              [
+                380,
+                343.33333333333337
+              ],
+              [
+                620,
+                290.0
+              ],
+              [
+                910,
+                290.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 450,
+            "t": "wide: A₁, slow v₁",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 370,
+            "t": "narrow: A₂, fast v₂",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 470,
+            "t": "A₁ v₁ = A₂ v₂",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Narrower pipe: streamlines closer, flow faster",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Turn a tap on slowly, and the water flows smoothly. The flow is steady when every particle passing a given point has the same velocity there. The path each particle follows is a streamline, and the tangent to it shows the velocity.",
+          "show": "Steady flow: *streamlines*",
+          "audio": "videos/P11-09-02-EN/audio/s01_l00.mp3",
+          "seconds": 13.32
+        },
+        {
+          "say": "In steady flow, no two streamlines can cross. If they did, a particle at the crossing could go either way, and the flow would not be steady.",
+          "show": "Streamlines *never cross*",
+          "tone": "emph",
+          "audio": "videos/P11-09-02-EN/audio/s01_l01.mp3",
+          "seconds": 9.264
+        },
+        {
+          "say": "Now count the fluid. Whatever goes in at the wide end must come out at the narrow end. For an incompressible fluid, A times v stays the same. This is the equation of continuity.",
+          "show": "Continuity: *A v = constant*",
+          "tone": "key",
+          "audio": "videos/P11-09-02-EN/audio/s01_l02.mp3",
+          "seconds": 11.736
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Smooth or turbulent?",
+      "data": {
+        "bullets": [
+          "A v = constant (volume flow rate)",
+          "Narrower section: higher speed",
+          "Above the critical speed: turbulent flow"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "So where the pipe narrows and the streamlines crowd together, the fluid speeds up. It is mass being conserved.",
+          "show": "Narrow → *faster*",
+          "audio": "videos/P11-09-02-EN/audio/s02_l00.mp3",
+          "seconds": 6.384
+        },
+        {
+          "say": "Steady flow happens only at low speeds. Beyond a limiting value, called the critical speed, the flow loses its steadiness and becomes turbulent, like the foamy white water rapids where a fast stream hits rocks.",
+          "show": "Past critical speed: *turbulent*",
+          "tone": "emph",
+          "audio": "videos/P11-09-02-EN/audio/s02_l01.mp3",
+          "seconds": 13.32
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Bernoulli's principle",
+      "data": {
+        "formula": "P + ½ ρ v² + ρ g h = constant",
+        "size": 84,
+        "terms": [
+          [
+            "P",
+            "pressure"
+          ],
+          [
+            "½ ρ v²",
+            "kinetic energy per unit volume"
+          ],
+          [
+            "ρ g h",
+            "potential energy per unit volume"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "If the fluid speeds up, something must push it: so the pressure must change along the pipe. Daniel Bernoulli worked out the relation in seventeen thirty eight, using the work-energy theorem.",
+          "show": "Energy *conservation* for fluids",
+          "audio": "videos/P11-09-02-EN/audio/s03_l00.mp3",
+          "seconds": 10.944
+        },
+        {
+          "say": "Along a streamline, the pressure, plus the kinetic energy per unit volume, one half rho v squared, plus the potential energy per unit volume, rho g h, stays constant.",
+          "show": "P + ½ρv² + ρgh = *constant*",
+          "tone": "key",
+          "audio": "videos/P11-09-02-EN/audio/s03_l01.mp3",
+          "seconds": 11.904
+        },
+        {
+          "say": "So where a fluid flows faster at the same height, its pressure is lower. And for a fluid at rest, the equation turns back into the familiar rho g h for the pressure difference with depth.",
+          "show": "Faster flow → *lower pressure*",
+          "audio": "videos/P11-09-02-EN/audio/s03_l02.mp3",
+          "seconds": 10.608
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "When Bernoulli works",
+      "data": {
+        "headers": [
+          "Condition",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Non-viscous",
+            "no energy lost to internal friction"
+          ],
+          [
+            "Incompressible",
+            "elastic energy is ignored"
+          ],
+          [
+            "Steady flow",
+            "turbulence: P and v fluctuate"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Bernoulli's equation assumes no energy is lost to internal friction. Real fluids lose some, because of viscosity, so it works best for fluids of low viscosity.",
+          "show": "Needs *no viscosity*",
+          "audio": "videos/P11-09-02-EN/audio/s04_l00.mp3",
+          "seconds": 9.96
+        },
+        {
+          "say": "The fluid must also be incompressible, since the elastic energy of the fluid is left out. And it does not hold for turbulent flow, where velocity and pressure keep fluctuating.",
+          "show": "Incompressible, *steady* flow",
+          "audio": "videos/P11-09-02-EN/audio/s04_l01.mp3",
+          "seconds": 10.704
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Torricelli's law",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                60
+              ],
+              [
+                300,
+                440
+              ],
+              [
+                650,
+                440
+              ],
+              [
+                650,
+                60
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                120
+              ],
+              [
+                650,
+                120
+              ],
+              [
+                650,
+                440
+              ],
+              [
+                300,
+                440
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                650,
+                370
+              ],
+              [
+                650,
+                390
+              ]
+            ],
+            "color": "#0b1026",
+            "w": 8,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                650,
+                380.0
+              ],
+              [
+                668,
+                381.458
+              ],
+              [
+                686,
+                385.832
+              ],
+              [
+                704,
+                393.122
+              ],
+              [
+                722,
+                403.328
+              ],
+              [
+                740,
+                416.45
+              ],
+              [
+                758,
+                432.488
+              ],
+              [
+                776,
+                451.442
+              ],
+              [
+                794,
+                473.312
+              ],
+              [
+                812,
+                498.09799999999996
+              ],
+              [
+                830,
+                525.8
+              ],
+              [
+                848,
+                556.418
+              ],
+              [
+                866,
+                589.952
+              ],
+              [
+                884,
+                626.402
+              ],
+              [
+                902,
+                665.768
+              ],
+              [
+                920,
+                708.05
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 6
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                120
+              ],
+              [
+                260,
+                380
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                245,
+                120
+              ],
+              [
+                275,
+                120
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                245,
+                380
+              ],
+              [
+                275,
+                380
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 260,
+            "t": "h",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 330,
+            "t": "v = √(2gh)",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Efflux speed = free-fall speed from height h",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here's a neat use. An open tank has a small hole at a depth h below the water surface. How fast does the water shoot out?",
+          "show": "Speed of *efflux*?",
+          "tone": "question",
+          "audio": "videos/P11-09-02-EN/audio/s05_l00.mp3",
+          "seconds": 7.608
+        },
+        {
+          "say": "Applying Bernoulli between the surface and the hole gives v equals the square root of two g h. That's exactly the speed of a body falling freely through height h! This is Torricelli's law.",
+          "show": "v = *√(2gh)*",
+          "tone": "key",
+          "audio": "videos/P11-09-02-EN/audio/s05_l01.mp3",
+          "seconds": 12.384
+        },
+        {
+          "say": "If the gas above the liquid is at a pressure far greater than the atmosphere, the outflow speed is set mostly by that pressure. That's what happens in rocket propulsion.",
+          "show": "High pressure: *rocket propulsion*",
+          "audio": "videos/P11-09-02-EN/audio/s05_l02.mp3",
+          "seconds": 9.264
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The spinning ball",
+      "data": {
+        "items": [
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 255,
+            "r": 90,
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 255,
+            "r": 55,
+            "a0": 200,
+            "a1": 340,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 265,
+            "t": "spin",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                105
+              ],
+              [
+                720,
+                105
+              ],
+              [
+                500,
+                95
+              ],
+              [
+                280,
+                105
+              ],
+              [
+                80,
+                105
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                125
+              ],
+              [
+                720,
+                125
+              ],
+              [
+                500,
+                118
+              ],
+              [
+                280,
+                125
+              ],
+              [
+                80,
+                125
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                145
+              ],
+              [
+                720,
+                145
+              ],
+              [
+                500,
+                140
+              ],
+              [
+                280,
+                145
+              ],
+              [
+                80,
+                145
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                380
+              ],
+              [
+                720,
+                380
+              ],
+              [
+                500,
+                395
+              ],
+              [
+                280,
+                380
+              ],
+              [
+                80,
+                380
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                430
+              ],
+              [
+                720,
+                430
+              ],
+              [
+                500,
+                440
+              ],
+              [
+                280,
+                430
+              ],
+              [
+                80,
+                430
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 80,
+            "y": 85,
+            "t": "fast air: lower pressure",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 80,
+            "y": 480,
+            "t": "slow air: higher pressure",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620,
+                255
+              ],
+              [
+                620.0,
+                168.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                150
+              ],
+              [
+                630.8,
+                168.0
+              ],
+              [
+                609.2,
+                168.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 210,
+            "t": "lift",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Pressure below > pressure above: upward force",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Dynamic lift is the force on a body moving through a fluid, like a wing, a hydrofoil or a spinning ball. A ball moving without spin has symmetric streamlines, so the air gives no up or down force.",
+          "show": "No spin: *no lift*",
+          "audio": "videos/P11-09-02-EN/audio/s06_l00.mp3",
+          "seconds": 11.808
+        },
+        {
+          "say": "A spinning ball drags air along with it. Relative to the ball, the air above moves faster and the air below moves slower. The streamlines crowd together above and spread out below.",
+          "show": "Spin: *faster air above*",
+          "audio": "videos/P11-09-02-EN/audio/s06_l01.mp3",
+          "seconds": 10.608
+        },
+        {
+          "say": "That speed difference creates a pressure difference, and a net upward force on the ball. This is the Magnus effect, and it's partly why a spinning cricket or tennis ball curves away from its expected path.",
+          "show": "The *Magnus effect*",
+          "tone": "key",
+          "audio": "videos/P11-09-02-EN/audio/s06_l02.mp3",
+          "seconds": 12.264
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Lift on a wing",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                290
+              ],
+              [
+                300,
+                255
+              ],
+              [
+                380,
+                232
+              ],
+              [
+                480,
+                225
+              ],
+              [
+                600,
+                232
+              ],
+              [
+                720,
+                252
+              ],
+              [
+                800,
+                275
+              ],
+              [
+                720,
+                290
+              ],
+              [
+                600,
+                298
+              ],
+              [
+                480,
+                302
+              ],
+              [
+                380,
+                302
+              ],
+              [
+                300,
+                300
+              ]
+            ],
+            "fill": "#b9c3ff44",
+            "stroke": "#e8ecff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                200
+              ],
+              [
+                260,
+                190
+              ],
+              [
+                480,
+                160
+              ],
+              [
+                720,
+                178
+              ],
+              [
+                920,
+                200
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                225
+              ],
+              [
+                260,
+                215
+              ],
+              [
+                480,
+                185
+              ],
+              [
+                720,
+                203
+              ],
+              [
+                920,
+                225
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                245
+              ],
+              [
+                260,
+                235
+              ],
+              [
+                480,
+                205
+              ],
+              [
+                720,
+                223
+              ],
+              [
+                920,
+                245
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                340
+              ],
+              [
+                480,
+                360
+              ],
+              [
+                920,
+                350
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                400
+              ],
+              [
+                480,
+                420
+              ],
+              [
+                920,
+                410
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520,
+                290
+              ],
+              [
+                520.0,
+                138.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                520,
+                120
+              ],
+              [
+                530.8,
+                138.0
+              ],
+              [
+                509.2,
+                138.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 110,
+            "t": "dynamic lift",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Lift balances the weight of the plane",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "An aeroplane wing is shaped as an aerofoil. As it moves through the air, its shape and tilt make the streamlines crowd above it more than below. The air flows faster on top, so the pressure on top is lower, and the wing is pushed up.",
+          "show": "Faster on top: *lift*",
+          "tone": "key",
+          "audio": "videos/P11-09-02-EN/audio/s07_l00.mp3",
+          "seconds": 14.568
+        },
+        {
+          "say": "Back to our jet: three point three times ten to the power five kilograms, wing area five hundred square metres, flying at nine hundred sixty kilometres per hour. The pressure difference needed is about six point five times ten cubed pascal, and the air above needs to be only about eight percent faster than below.",
+          "show": "ΔP ≈ 6.5 × 10³ Pa,  *8% faster*",
+          "audio": "videos/P11-09-02-EN/audio/s07_l01.mp3",
+          "seconds": 18.48
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Steady flow: streamlines never cross",
+          "A v = constant",
+          "P + ½ρv² + ρgh = constant",
+          "Efflux: v = √(2gh);  Magnus effect;  wing lift"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Streamlines map a steady flow and never cross. A times v is constant, so narrow means fast. Bernoulli says P plus half rho v squared plus rho g h is constant along a streamline. That gives Torricelli's root two g h, the Magnus effect on a spinning ball, and lift on a wing.",
+          "show": "Moving fluids *recap*",
+          "tone": "quick",
+          "audio": "videos/P11-09-02-EN/audio/s08_l00.mp3",
+          "seconds": 17.448
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next we meet the friction inside fluids: viscosity, Stokes' law and terminal velocity.",
+          "show": "Next: *viscosity*",
+          "audio": "videos/P11-09-02-EN/audio/s09_l00.mp3",
+          "seconds": 6.12
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-09-02-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

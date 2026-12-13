@@ -1,0 +1,1455 @@
+{
+  "id": "P11-06-04-EN",
+  "format": "long",
+  "title": "Moment of Inertia and Radius of Gyration",
+  "sources": [
+    "NCERT Physics Class XI Part I, System of Particles and Rotational Motion (keph106, Reprint 2026-27): 6.9 analogue of mass in rotation; particle at distance ri moves with vi = omega ri, kinetic energy (1/2) mi ri^2 omega^2; K = (1/2) I omega^2 with I = sum mi ri^2; I does not depend on omega, it is a property of the body and the axis; compare K = (1/2) m v^2, so I is the rotational analogue of mass; thin ring radius R about its centre, perpendicular to its plane: I = M R^2; light rod of length l with masses M/2 at each end, axis through the centre perpendicular to the rod: I = M l^2/4; Table 6.1: ring perpendicular axis M R^2, ring diameter M R^2/2, thin rod perpendicular at the midpoint M L^2/12, disc perpendicular at centre M R^2/2, disc diameter M R^2/4, hollow cylinder axis M R^2, solid cylinder axis M R^2/2, solid sphere diameter 2 M R^2/5; I measures rotational inertia; unlike mass it is not fixed: it depends on the distribution of mass about the axis and on the position and orientation of the axis; radius of gyration: I = M k^2, rod about midpoint k = L/root 12, disc about a diameter k = R/2; k = distance from the axis of a point mass of the whole mass with the same moment of inertia; dimensions M L^2, unit kg m^2; flywheel: disc with a large moment of inertia in steam and automobile engines, resists sudden increase or decrease of speed, gradual change, prevents jerky motion, smooth ride"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "The heavy wheel inside engines",
+      "data": {
+        "emoji": "⚙️"
+      },
+      "lines": [
+        {
+          "say": "Steam engines and car engines carry a heavy disc called a flywheel. It doesn't drive anything by itself. So what's it doing there?",
+          "show": "Why a *flywheel*?",
+          "tone": "question",
+          "audio": "videos/P11-06-04-EN/audio/s00_l00.mp3",
+          "seconds": 7.656
+        },
+        {
+          "say": "Welcome to CollegeLancer, friends! The answer lies in moment of inertia, the quantity that plays the role of mass when things rotate. Let's build it from scratch.",
+          "show": "Mass, but *for rotation*",
+          "audio": "videos/P11-06-04-EN/audio/s00_l01.mp3",
+          "seconds": 9.336
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Where it comes from",
+      "data": {
+        "formula": "I = Σ mᵢ rᵢ²",
+        "size": 120,
+        "terms": [
+          [
+            "Rotational KE",
+            "K = ½ I ω²"
+          ],
+          [
+            "Translational KE",
+            "K = ½ m v²"
+          ],
+          [
+            "rᵢ",
+            "distance of each particle from the axis"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Take a body spinning about a fixed axis with angular velocity omega. A particle at distance r from the axis moves with speed omega r, so its kinetic energy is one half m r squared omega squared.",
+          "show": "kᵢ = ½ mᵢ rᵢ² ω²",
+          "audio": "videos/P11-06-04-EN/audio/s01_l00.mp3",
+          "seconds": 12.048
+        },
+        {
+          "say": "Add these up for every particle. Omega is the same for all of them, so it comes out of the sum, leaving one half times the sum of m r squared, times omega squared.",
+          "show": "K = ½ (Σ mᵢrᵢ²) ω²",
+          "audio": "videos/P11-06-04-EN/audio/s01_l01.mp3",
+          "seconds": 9.624
+        },
+        {
+          "say": "That sum is the moment of inertia, I equals the sum of m r squared. Then the kinetic energy of rotation is one half I omega squared.",
+          "show": "I = Σ mᵢ rᵢ²",
+          "tone": "key",
+          "audio": "videos/P11-06-04-EN/audio/s01_l02.mp3",
+          "seconds": 8.832
+        },
+        {
+          "say": "Compare it with one half m v squared. Omega plays the part of v, so I plays the part of mass. Moment of inertia is the rotational analogue of mass.",
+          "show": "K = ½ I ω²",
+          "tone": "key",
+          "audio": "videos/P11-06-04-EN/audio/s01_l03.mp3",
+          "seconds": 10.296
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A thin ring",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 260,
+            "r": 170,
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 7
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 260,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 310,
+            "t": "axis (⊥ to the ring)",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                260
+              ],
+              [
+                639.3,
+                162.5
+              ]
+            ],
+            "color": "#e8ecff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 225,
+            "t": "R",
+            "color": "#e8ecff",
+            "size": 32,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "dot",
+            "x": 667.4,
+            "y": 289.5,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 597.5,
+            "y": 399.3,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 470.5,
+            "y": 427.4,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 360.7,
+            "y": 357.5,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 332.6,
+            "y": 230.5,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 402.5,
+            "y": 120.7,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 529.5,
+            "y": 92.6,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 639.3,
+            "y": 162.5,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 120,
+            "t": "every bit at distance R",
+            "color": "#ff9f43",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Thin ring, mass M, radius R",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "I = M R²",
+            "line": 1,
+            "color": "#ff9f43"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's use it. Spin a thin ring of mass M and radius R about its centre, with the axis perpendicular to the ring.",
+          "show": "Ring about its centre",
+          "audio": "videos/P11-06-04-EN/audio/s02_l00.mp3",
+          "seconds": 7.152
+        },
+        {
+          "say": "Every bit of the ring is the same distance R from the axis. So the sum is simply M R squared: I equals M R squared.",
+          "show": "I = M R²",
+          "tone": "key",
+          "audio": "videos/P11-06-04-EN/audio/s02_l01.mp3",
+          "seconds": 8.16
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Two masses on a light rod",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                200,
+                250
+              ],
+              [
+                800,
+                250
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                234.0,
+                250.0
+              ],
+              [
+                233.5,
+                255.9
+              ],
+              [
+                231.9,
+                261.6
+              ],
+              [
+                229.4,
+                267.0
+              ],
+              [
+                226.0,
+                271.9
+              ],
+              [
+                221.9,
+                276.0
+              ],
+              [
+                217.0,
+                279.4
+              ],
+              [
+                211.6,
+                281.9
+              ],
+              [
+                205.9,
+                283.5
+              ],
+              [
+                200.0,
+                284.0
+              ],
+              [
+                194.1,
+                283.5
+              ],
+              [
+                188.4,
+                281.9
+              ],
+              [
+                183.0,
+                279.4
+              ],
+              [
+                178.1,
+                276.0
+              ],
+              [
+                174.0,
+                271.9
+              ],
+              [
+                170.6,
+                267.0
+              ],
+              [
+                168.1,
+                261.6
+              ],
+              [
+                166.5,
+                255.9
+              ],
+              [
+                166.0,
+                250.0
+              ],
+              [
+                166.5,
+                244.1
+              ],
+              [
+                168.1,
+                238.4
+              ],
+              [
+                170.6,
+                233.0
+              ],
+              [
+                174.0,
+                228.1
+              ],
+              [
+                178.1,
+                224.0
+              ],
+              [
+                183.0,
+                220.6
+              ],
+              [
+                188.4,
+                218.1
+              ],
+              [
+                194.1,
+                216.5
+              ],
+              [
+                200.0,
+                216.0
+              ],
+              [
+                205.9,
+                216.5
+              ],
+              [
+                211.6,
+                218.1
+              ],
+              [
+                217.0,
+                220.6
+              ],
+              [
+                221.9,
+                224.0
+              ],
+              [
+                226.0,
+                228.1
+              ],
+              [
+                229.4,
+                233.0
+              ],
+              [
+                231.9,
+                238.4
+              ],
+              [
+                233.5,
+                244.1
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                834.0,
+                250.0
+              ],
+              [
+                833.5,
+                255.9
+              ],
+              [
+                831.9,
+                261.6
+              ],
+              [
+                829.4,
+                267.0
+              ],
+              [
+                826.0,
+                271.9
+              ],
+              [
+                821.9,
+                276.0
+              ],
+              [
+                817.0,
+                279.4
+              ],
+              [
+                811.6,
+                281.9
+              ],
+              [
+                805.9,
+                283.5
+              ],
+              [
+                800.0,
+                284.0
+              ],
+              [
+                794.1,
+                283.5
+              ],
+              [
+                788.4,
+                281.9
+              ],
+              [
+                783.0,
+                279.4
+              ],
+              [
+                778.1,
+                276.0
+              ],
+              [
+                774.0,
+                271.9
+              ],
+              [
+                770.6,
+                267.0
+              ],
+              [
+                768.1,
+                261.6
+              ],
+              [
+                766.5,
+                255.9
+              ],
+              [
+                766.0,
+                250.0
+              ],
+              [
+                766.5,
+                244.1
+              ],
+              [
+                768.1,
+                238.4
+              ],
+              [
+                770.6,
+                233.0
+              ],
+              [
+                774.0,
+                228.1
+              ],
+              [
+                778.1,
+                224.0
+              ],
+              [
+                783.0,
+                220.6
+              ],
+              [
+                788.4,
+                218.1
+              ],
+              [
+                794.1,
+                216.5
+              ],
+              [
+                800.0,
+                216.0
+              ],
+              [
+                805.9,
+                216.5
+              ],
+              [
+                811.6,
+                218.1
+              ],
+              [
+                817.0,
+                220.6
+              ],
+              [
+                821.9,
+                224.0
+              ],
+              [
+                826.0,
+                228.1
+              ],
+              [
+                829.4,
+                233.0
+              ],
+              [
+                831.9,
+                238.4
+              ],
+              [
+                833.5,
+                244.1
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 190,
+            "t": "M/2",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 190,
+            "t": "M/2",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                70
+              ],
+              [
+                500,
+                430
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "w": 4,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 460,
+            "t": "axis through the centre",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                205,
+                330
+              ],
+              [
+                495,
+                330
+              ]
+            ],
+            "color": "#e8ecff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 350,
+            "y": 365,
+            "t": "l/2",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                505,
+                330
+              ],
+              [
+                795,
+                330
+              ]
+            ],
+            "color": "#e8ecff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 650,
+            "y": 365,
+            "t": "l/2",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Masses M/2 at each end",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "I = M l² / 4",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now a light rod of length l, with a small mass M over two at each end, turning about an axis through its centre, perpendicular to the rod.",
+          "show": "Two masses, *M/2 each*",
+          "audio": "videos/P11-06-04-EN/audio/s03_l00.mp3",
+          "seconds": 8.16
+        },
+        {
+          "say": "Each mass is l over two from the axis. Adding M over two times l over two squared, twice, gives I equals M l squared over four.",
+          "show": "I = M l² / 4",
+          "tone": "key",
+          "audio": "videos/P11-06-04-EN/audio/s03_l01.mp3",
+          "seconds": 9.624
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rings and discs",
+      "data": {
+        "headers": [
+          "Body",
+          "Axis",
+          "I"
+        ],
+        "rows": [
+          [
+            "Thin ring, radius R",
+            "⊥ to plane, at centre",
+            "M R²"
+          ],
+          [
+            "Thin ring, radius R",
+            "Diameter",
+            "M R²/2"
+          ],
+          [
+            "Disc, radius R",
+            "⊥ to disc, at centre",
+            "M R²/2"
+          ],
+          [
+            "Disc, radius R",
+            "Diameter",
+            "M R²/4"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "footer": "Same mass and radius: the ring has more I"
+      },
+      "lines": [
+        {
+          "say": "For other regular shapes the results are worked out with calculus, so we simply use them. A thin ring is M R squared about the perpendicular axis through its centre, but only M R squared over two about a diameter.",
+          "show": "Ring: M R²  or  M R²/2",
+          "audio": "videos/P11-06-04-EN/audio/s04_l00.mp3",
+          "seconds": 12.456
+        },
+        {
+          "say": "A disc of the same mass and radius is M R squared over two about its perpendicular axis, and M R squared over four about a diameter. Same mass, different spread, different I.",
+          "show": "Disc: M R²/2  or  M R²/4",
+          "audio": "videos/P11-06-04-EN/audio/s04_l01.mp3",
+          "seconds": 11.688
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rods, cylinders and a sphere",
+      "data": {
+        "headers": [
+          "Body",
+          "Axis",
+          "I"
+        ],
+        "rows": [
+          [
+            "Thin rod, length L",
+            "⊥ to rod, at midpoint",
+            "M L²/12"
+          ],
+          [
+            "Hollow cylinder",
+            "Axis of cylinder",
+            "M R²"
+          ],
+          [
+            "Solid cylinder",
+            "Axis of cylinder",
+            "M R²/2"
+          ],
+          [
+            "Solid sphere",
+            "Diameter",
+            "2/5 M R²"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "footer": "Unit of I: kg m²;  dimensions M L²"
+      },
+      "lines": [
+        {
+          "say": "A thin rod of length L, turning about its midpoint, has M L squared over twelve.",
+          "show": "Rod: M L²/12",
+          "audio": "videos/P11-06-04-EN/audio/s05_l00.mp3",
+          "seconds": 4.968
+        },
+        {
+          "say": "A hollow cylinder about its own axis has M R squared, just like a ring, while a solid cylinder has M R squared over two. And a solid sphere about a diameter has two fifths M R squared.",
+          "show": "Sphere: 2/5 M R²",
+          "tone": "key",
+          "audio": "videos/P11-06-04-EN/audio/s05_l01.mp3",
+          "seconds": 12.792
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "What decides I?",
+      "data": {
+        "bullets": [
+          "Mass of the body",
+          "Shape and size",
+          "Distribution of mass about the axis",
+          "Position and direction of the axis"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Mass resists a change in linear motion. In the same way, moment of inertia resists a change in rotation, so it measures rotational inertia.",
+          "show": "Measure of *rotational inertia*",
+          "audio": "videos/P11-06-04-EN/audio/s06_l00.mp3",
+          "seconds": 8.736
+        },
+        {
+          "say": "But unlike mass, it isn't a fixed number for a body. It depends on the mass, the shape and size, how the mass is spread around the axis, and where the axis is and which way it points. Its unit is the kilogram metre squared.",
+          "show": "Change the axis, *change I*",
+          "tone": "emph",
+          "audio": "videos/P11-06-04-EN/audio/s06_l01.mp3",
+          "seconds": 14.016
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Radius of gyration",
+      "data": {
+        "formula": "I = M k²",
+        "size": 130,
+        "terms": [
+          [
+            "k",
+            "radius of gyration"
+          ],
+          [
+            "Rod, midpoint",
+            "k = L / √12"
+          ],
+          [
+            "Disc, diameter",
+            "k = R / 2"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In every case we can write I equals M k squared, where k is a length. This k is called the radius of gyration.",
+          "show": "I = M k²",
+          "tone": "key",
+          "audio": "videos/P11-06-04-EN/audio/s07_l00.mp3",
+          "seconds": 8.568
+        },
+        {
+          "say": "Picture a single point holding the whole mass of the body. The radius of gyration is how far from the axis that point must sit to have the same moment of inertia.",
+          "show": "Whole mass at *distance k*",
+          "audio": "videos/P11-06-04-EN/audio/s07_l01.mp3",
+          "seconds": 9.288
+        },
+        {
+          "say": "For a rod about its midpoint, k is L over root twelve. For a disc about a diameter, k is R over two. Like I, it depends on the body's shape and on the axis.",
+          "show": "Rod: L/√12,  disc: R/2",
+          "audio": "videos/P11-06-04-EN/audio/s07_l02.mp3",
+          "seconds": 10.584
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Back to the flywheel",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                630.0,
+                250.0
+              ],
+              [
+                627.3,
+                281.3
+              ],
+              [
+                619.1,
+                311.6
+              ],
+              [
+                605.9,
+                340.0
+              ],
+              [
+                587.9,
+                365.7
+              ],
+              [
+                565.7,
+                387.9
+              ],
+              [
+                540.0,
+                405.9
+              ],
+              [
+                511.6,
+                419.1
+              ],
+              [
+                481.3,
+                427.3
+              ],
+              [
+                450.0,
+                430.0
+              ],
+              [
+                418.7,
+                427.3
+              ],
+              [
+                388.4,
+                419.1
+              ],
+              [
+                360.0,
+                405.9
+              ],
+              [
+                334.3,
+                387.9
+              ],
+              [
+                312.1,
+                365.7
+              ],
+              [
+                294.1,
+                340.0
+              ],
+              [
+                280.9,
+                311.6
+              ],
+              [
+                272.7,
+                281.3
+              ],
+              [
+                270.0,
+                250.0
+              ],
+              [
+                272.7,
+                218.7
+              ],
+              [
+                280.9,
+                188.4
+              ],
+              [
+                294.1,
+                160.0
+              ],
+              [
+                312.1,
+                134.3
+              ],
+              [
+                334.3,
+                112.1
+              ],
+              [
+                360.0,
+                94.1
+              ],
+              [
+                388.4,
+                80.9
+              ],
+              [
+                418.7,
+                72.7
+              ],
+              [
+                450.0,
+                70.0
+              ],
+              [
+                481.3,
+                72.7
+              ],
+              [
+                511.6,
+                80.9
+              ],
+              [
+                540.0,
+                94.1
+              ],
+              [
+                565.7,
+                112.1
+              ],
+              [
+                587.9,
+                134.3
+              ],
+              [
+                605.9,
+                160.0
+              ],
+              [
+                619.1,
+                188.4
+              ],
+              [
+                627.3,
+                218.7
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 450,
+            "cy": 250,
+            "r": 150,
+            "color": "#ff9f43",
+            "line": 0,
+            "w": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                490.0,
+                250.0
+              ],
+              [
+                489.4,
+                256.9
+              ],
+              [
+                487.6,
+                263.7
+              ],
+              [
+                484.6,
+                270.0
+              ],
+              [
+                480.6,
+                275.7
+              ],
+              [
+                475.7,
+                280.6
+              ],
+              [
+                470.0,
+                284.6
+              ],
+              [
+                463.7,
+                287.6
+              ],
+              [
+                456.9,
+                289.4
+              ],
+              [
+                450.0,
+                290.0
+              ],
+              [
+                443.1,
+                289.4
+              ],
+              [
+                436.3,
+                287.6
+              ],
+              [
+                430.0,
+                284.6
+              ],
+              [
+                424.3,
+                280.6
+              ],
+              [
+                419.4,
+                275.7
+              ],
+              [
+                415.4,
+                270.0
+              ],
+              [
+                412.4,
+                263.7
+              ],
+              [
+                410.6,
+                256.9
+              ],
+              [
+                410.0,
+                250.0
+              ],
+              [
+                410.6,
+                243.1
+              ],
+              [
+                412.4,
+                236.3
+              ],
+              [
+                415.4,
+                230.0
+              ],
+              [
+                419.4,
+                224.3
+              ],
+              [
+                424.3,
+                219.4
+              ],
+              [
+                430.0,
+                215.4
+              ],
+              [
+                436.3,
+                212.4
+              ],
+              [
+                443.1,
+                210.6
+              ],
+              [
+                450.0,
+                210.0
+              ],
+              [
+                456.9,
+                210.6
+              ],
+              [
+                463.7,
+                212.4
+              ],
+              [
+                470.0,
+                215.4
+              ],
+              [
+                475.7,
+                219.4
+              ],
+              [
+                480.6,
+                224.3
+              ],
+              [
+                484.6,
+                230.0
+              ],
+              [
+                487.6,
+                236.3
+              ],
+              [
+                489.4,
+                243.1
+              ]
+            ],
+            "fill": "#b9c3ff55",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                250
+              ],
+              [
+                750,
+                250
+              ]
+            ],
+            "color": "#e8ecff",
+            "line": 0,
+            "w": 10
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                268.1,
+                145.0
+              ],
+              [
+                289.1,
+                115.0
+              ],
+              [
+                315.0,
+                89.1
+              ],
+              [
+                345.0,
+                68.1
+              ],
+              [
+                378.2,
+                52.7
+              ],
+              [
+                413.5,
+                43.2
+              ],
+              [
+                450.0,
+                40.0
+              ],
+              [
+                486.5,
+                43.2
+              ],
+              [
+                521.8,
+                52.7
+              ],
+              [
+                555.0,
+                68.1
+              ],
+              [
+                585.0,
+                89.1
+              ],
+              [
+                610.9,
+                115.0
+              ],
+              [
+                631.9,
+                145.0
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 200,
+            "t": "large I",
+            "color": "#ff9f43",
+            "size": 34,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 260,
+            "t": "resists sudden",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 300,
+            "t": "speed changes",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Flywheel: a disc with large I",
+            "line": 0,
+            "color": "#ff9f43"
+          },
+          {
+            "t": "Speed changes only gradually",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "So, the flywheel. It's a disc with a large moment of inertia, which means it strongly resists any sudden change in its rotation.",
+          "show": "Large I = *stubborn* spin",
+          "audio": "videos/P11-06-04-EN/audio/s08_l00.mp3",
+          "seconds": 7.896
+        },
+        {
+          "say": "If the engine's speed tries to jump up or drop suddenly, the flywheel lets it change only gradually. That stops jerky motion and gives the passengers a smooth ride.",
+          "show": "Gradual change, *smooth ride*",
+          "audio": "videos/P11-06-04-EN/audio/s08_l01.mp3",
+          "seconds": 9.456
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Try it: a spinning cylinder",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Mass M",
+            "20 kg"
+          ],
+          [
+            "Radius R",
+            "0.25 m"
+          ],
+          [
+            "Angular speed ω",
+            "100 rad/s"
+          ],
+          [
+            "I = M R²/2",
+            "0.625 kg m²"
+          ],
+          [
+            "K = ½ I ω²",
+            "3125 J"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "A solid cylinder of twenty kilograms and radius zero point two five metre spins about its axis at one hundred radians per second. Its moment of inertia is M R squared over two: half of twenty times zero point zero six two five, which is zero point six two five kilogram metre squared.",
+          "show": "I = ½ × 20 × 0.25² = 0.625 kg m²",
+          "audio": "videos/P11-06-04-EN/audio/s09_l00.mp3",
+          "seconds": 18.12
+        },
+        {
+          "say": "So its rotational kinetic energy is one half times zero point six two five times one hundred squared: three thousand one hundred and twenty-five joules. All of that energy is stored in the spin alone.",
+          "show": "K = ½ I ω² = *3125 J*",
+          "tone": "key",
+          "audio": "videos/P11-06-04-EN/audio/s09_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "I = Σ mᵢrᵢ²;  K = ½ I ω²",
+          "Ring M R², disc M R²/2",
+          "Rod M L²/12, sphere 2/5 M R²",
+          "I = M k² (radius of gyration)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Moment of inertia is the sum of m r squared, and rotational kinetic energy is one half I omega squared. A ring has M R squared, a disc M R squared over two, a rod M L squared over twelve, a solid sphere two fifths M R squared. And I equals M k squared defines the radius of gyration.",
+          "show": "Moment of inertia, *recapped*",
+          "tone": "quick",
+          "audio": "videos/P11-06-04-EN/audio/s10_l00.mp3",
+          "seconds": 18.528
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "See you soon!",
+      "lines": [
+        {
+          "say": "Next time: the equations of rotation, and how neatly they match straight-line motion.",
+          "show": "Next: *rotational kinematics*",
+          "audio": "videos/P11-06-04-EN/audio/s11_l00.mp3",
+          "seconds": 5.112
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-06-04-EN/audio/s11_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

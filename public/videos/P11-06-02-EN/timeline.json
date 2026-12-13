@@ -1,0 +1,1617 @@
+{
+  "id": "P11-06-02-EN",
+  "format": "long",
+  "title": "Vector Product, Angular Velocity and Torque",
+  "sources": [
+    "NCERT Physics Class XI Part I, System of Particles and Rotational Motion (keph106, Reprint 2026-27): 6.5 vector product c = a x b: magnitude ab sin(theta), perpendicular to the plane of a and b, direction by the right-handed screw turned from a to b, or by curling the right-hand fingers from a to b (thumb gives c); take the smaller angle (< 180 deg); not commutative, a x b = -(b x a); a x a = 0; i x j = k, j x k = i, k x i = j; j x i = -k etc.; distributive; Example 6.4: a = 3i - 4j + 5k, b = -2i + j - 3k: a.b = -25, a x b = 7i - j - 5k; 6.6 every particle of a body rotating about a fixed axis moves in a circle; average angular velocity delta-theta/delta-t, instantaneous omega = d theta/dt; v = omega r for every particle; particles on the axis are at rest; all particles have the same omega; angular velocity is a vector along the axis, direction of a right-handed screw turned with the body; v = omega x r; for a fixed axis the direction of omega is fixed; 6.6.1 angular acceleration alpha = d omega/dt; 6.7.1 door example: a force at the hinge line produces no rotation, a force at right angles at the outer edge is most effective; torque (moment of force) tau = r x F, tau = r F sin(theta) = r_perp F = r F_perp, unit N m, dimensions M L^2 T^-2 like work but a vector; zero if the line of action passes through the origin; 6.7.2 angular momentum l = r x p, l = r p sin(theta) = r_perp p; d l/dt = tau (rotational analogue of F = dp/dt); for a system dL/dt = tau_ext since internal torques cancel (forces equal, opposite and along the line joining the particles); tau_ext = 0 -> L constant; Example 6.6: a particle moving with constant velocity has constant angular momentum about any point, since r sin(theta) = OM is constant"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Same push, different result",
+      "data": {
+        "emoji": "🚪"
+      },
+      "lines": [
+        {
+          "say": "Push a door right at its hinges and it won't budge. Push the same amount at the outer edge, at right angles, and it swings open. Why should the place you push matter so much?",
+          "show": "Where you push *matters*",
+          "tone": "question",
+          "audio": "videos/P11-06-02-EN/audio/s00_l00.mp3",
+          "seconds": 9.528
+        },
+        {
+          "say": "Hi everyone, welcome to CollegeLancer! To answer that we need a new tool, the vector product, and then we'll build angular velocity, torque and angular momentum with it.",
+          "show": "Cross product → *torque*",
+          "audio": "videos/P11-06-02-EN/audio/s00_l01.mp3",
+          "seconds": 9.816
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The vector product",
+      "data": {
+        "view": [
+          1000,
+          520
+        ],
+        "items": [
+          {
+            "k": "ray",
+            "pts": [
+              [
+                380,
+                390
+              ],
+              [
+                800,
+                390
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 400,
+            "t": "a",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                380,
+                390
+              ],
+              [
+                572.8,
+                160.2
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 582.8,
+            "y": 150.2,
+            "t": "b",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 380,
+            "cy": 390,
+            "r": 90,
+            "a0": 0,
+            "a1": -50,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 495,
+            "y": 355,
+            "t": "θ",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "circle",
+            "cx": 380,
+            "cy": 390,
+            "r": 26,
+            "color": "#ff9f43",
+            "line": 1,
+            "w": 4
+          },
+          {
+            "k": "dot",
+            "x": 380,
+            "y": 390,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 340,
+            "y": 460,
+            "t": "c = a × b points out of the screen",
+            "color": "#ff9f43",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                160,
+                180
+              ],
+              [
+                230,
+                120
+              ],
+              [
+                300,
+                170
+              ]
+            ],
+            "color": "#b48cff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 110,
+            "t": "curl a → b",
+            "color": "#b48cff",
+            "size": 28,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "|c| = ab sin θ",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "c is perpendicular to the plane of a and b",
+            "line": 1,
+            "color": "#ff9f43"
+          },
+          {
+            "t": "Curl fingers from a to b: thumb gives c",
+            "line": 2,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "The vector product of a and b, written a cross b, is a new vector c. Its size is a b sine theta, where theta is the angle between them.",
+          "show": "|a × b| = ab sin θ",
+          "tone": "key",
+          "audio": "videos/P11-06-02-EN/audio/s01_l00.mp3",
+          "seconds": 10.344
+        },
+        {
+          "say": "Its direction is perpendicular to the plane holding a and b. Here, that means straight out of the screen.",
+          "show": "Perpendicular to *both*",
+          "audio": "videos/P11-06-02-EN/audio/s01_l01.mp3",
+          "seconds": 6.144
+        },
+        {
+          "say": "To find which way, curl the fingers of your right hand from a towards b, through the smaller angle. Your stretched thumb points along c. A right-handed screw turned from a to b advances the same way.",
+          "show": "Right-hand rule",
+          "tone": "key",
+          "audio": "videos/P11-06-02-EN/audio/s01_l02.mp3",
+          "seconds": 12.216
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Cross product rules",
+      "data": {
+        "headers": [
+          "Rule",
+          "Result"
+        ],
+        "rows": [
+          [
+            "a × b",
+            "−(b × a)"
+          ],
+          [
+            "a × a",
+            "0"
+          ],
+          [
+            "i × j,  j × k,  k × i",
+            "k,  i,  j"
+          ],
+          [
+            "j × i,  k × j,  i × k",
+            "−k,  −i,  −j"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "footer": "Cyclic order i → j → k gives a plus sign"
+      },
+      "lines": [
+        {
+          "say": "Order matters. b cross a has the same size as a cross b, but points the opposite way. So the cross product is not commutative.",
+          "show": "a × b = −(b × a)",
+          "tone": "emph",
+          "audio": "videos/P11-06-02-EN/audio/s02_l00.mp3",
+          "seconds": 8.712
+        },
+        {
+          "say": "A vector crossed with itself gives zero, because sine of zero is zero. For the unit vectors, i cross j is k, j cross k is i, and k cross i is j. Go the other way round and you get a minus sign.",
+          "show": "i × j = k,  j × i = −k",
+          "audio": "videos/P11-06-02-EN/audio/s02_l01.mp3",
+          "seconds": 12.936
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Try it with components",
+      "data": {
+        "formula": "a × b = 7i − j − 5k",
+        "size": 90,
+        "terms": [
+          [
+            "a",
+            "3i − 4j + 5k"
+          ],
+          [
+            "b",
+            "−2i + j − 3k"
+          ],
+          [
+            "a · b",
+            "−25"
+          ],
+          [
+            "b × a",
+            "−7i + j + 5k"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Take a equals three i minus four j plus five k, and b equals minus two i plus j minus three k. Their dot product is minus six minus four minus fifteen, which is minus twenty-five.",
+          "show": "a · b = −25",
+          "audio": "videos/P11-06-02-EN/audio/s03_l00.mp3",
+          "seconds": 11.832
+        },
+        {
+          "say": "Writing the cross product as a determinant, with i, j and k on the top row, gives a cross b equals seven i minus j minus five k. And b cross a is just the negative of that.",
+          "show": "a × b = 7i − j − 5k",
+          "tone": "key",
+          "audio": "videos/P11-06-02-EN/audio/s03_l01.mp3",
+          "seconds": 12.36
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Angular velocity",
+      "data": {
+        "view": [
+          1000,
+          520
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 480,
+            "cy": 270,
+            "r": 190,
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "circle",
+            "cx": 480,
+            "cy": 270,
+            "r": 95,
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 2,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 480,
+            "y": 270,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 460,
+            "y": 315,
+            "t": "C (on the axis)",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                480,
+                270
+              ],
+              [
+                658.5,
+                205.0
+              ]
+            ],
+            "color": "#e8ecff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "dot",
+            "x": 658.5,
+            "y": 205.0,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 676.5,
+            "y": 235.0,
+            "t": "P",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 579.3,
+            "y": 272.5,
+            "t": "r",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                480,
+                270
+              ],
+              [
+                597.0,
+                120.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 597.0,
+            "y": 120.3,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 612.0,
+            "y": 110.3,
+            "t": "P′",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 480,
+            "cy": 270,
+            "r": 70,
+            "a0": -20,
+            "a1": -52,
+            "color": "#ff9f43",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 572,
+            "y": 218,
+            "t": "Δθ",
+            "color": "#ff9f43",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                658.5,
+                205.0
+              ],
+              [
+                607.2,
+                64.1
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 637.2,
+            "y": 74.1,
+            "t": "v = ωr",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 569.3,
+            "y": 237.5,
+            "color": "#b48cff",
+            "line": 2,
+            "r": 8
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                569.3,
+                237.5
+              ],
+              [
+                543.6,
+                167.0
+              ]
+            ],
+            "color": "#b48cff",
+            "line": 2,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 430,
+            "t": "smaller r → smaller v",
+            "color": "#b48cff",
+            "size": 28,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "ω = dθ/dt",
+            "line": 0,
+            "color": "#ff9f43"
+          },
+          {
+            "t": "v = ω r, along the tangent",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Same ω everywhere; on the axis v = 0",
+            "line": 2,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "When a body turns about a fixed axis, each particle moves in a circle around the axis. In a short time, the particle at P moves to P prime, turning through an angle delta theta. The angular velocity omega is d theta by d t.",
+          "show": "ω = dθ/dt",
+          "tone": "key",
+          "audio": "videos/P11-06-02-EN/audio/s04_l00.mp3",
+          "seconds": 16.248
+        },
+        {
+          "say": "The particle's speed along the circle is v equals omega r, where r is its distance from the axis.",
+          "show": "v = ω r",
+          "audio": "videos/P11-06-02-EN/audio/s04_l01.mp3",
+          "seconds": 6.144
+        },
+        {
+          "say": "Every particle has the same omega, so omega belongs to the whole body. A particle closer to the axis moves slower, and particles on the axis don't move at all.",
+          "show": "Same ω for *all* particles",
+          "audio": "videos/P11-06-02-EN/audio/s04_l02.mp3",
+          "seconds": 10.176
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Omega is a vector",
+      "data": {
+        "formula": "v = ω × r",
+        "size": 130,
+        "terms": [
+          [
+            "ω",
+            "along the axis, right-handed screw"
+          ],
+          [
+            "Angular acceleration",
+            "α = dω/dt"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Angular velocity is actually a vector. It points along the axis, the way a right-handed screw would advance if its head turned with the body.",
+          "show": "ω lies *along the axis*",
+          "audio": "videos/P11-06-02-EN/audio/s05_l00.mp3",
+          "seconds": 8.088
+        },
+        {
+          "say": "With it, the velocity of any particle is a cross product: v equals omega cross r, which points along the tangent to its circle.",
+          "show": "v = ω × r",
+          "tone": "key",
+          "audio": "videos/P11-06-02-EN/audio/s05_l01.mp3",
+          "seconds": 9.0
+        },
+        {
+          "say": "And the rate of change of angular velocity is the angular acceleration, alpha equals d omega by d t. For a fixed axis, omega and alpha keep a fixed direction.",
+          "show": "α = dω/dt",
+          "audio": "videos/P11-06-02-EN/audio/s05_l02.mp3",
+          "seconds": 10.464
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Torque: the turning effect",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 150,
+            "y": 250,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 310,
+            "t": "hinge",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                240
+              ],
+              [
+                820,
+                240
+              ],
+              [
+                820,
+                260
+              ],
+              [
+                150,
+                260
+              ]
+            ],
+            "fill": "#ff9f4333",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 300,
+            "t": "door (top view)",
+            "color": "#ff9f43",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                175,
+                110
+              ],
+              [
+                175,
+                230
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 195,
+            "y": 100,
+            "t": "at the hinge: no turn",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                800,
+                90
+              ],
+              [
+                800,
+                230
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 70,
+            "t": "at the edge, at right angles: best",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                250
+              ],
+              [
+                520,
+                250
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 2,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 335,
+            "y": 220,
+            "t": "r",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                520,
+                250
+              ],
+              [
+                606.0,
+                127.1
+              ]
+            ],
+            "color": "#b48cff",
+            "line": 2,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 624.6,
+            "y": 114.8,
+            "t": "F",
+            "color": "#b48cff",
+            "size": 34,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 520,
+            "cy": 250,
+            "r": 55,
+            "a0": 0,
+            "a1": -55,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 215,
+            "t": "θ",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Force through the hinge: zero torque",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "τ = r × F",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "τ = r F sin θ  (unit: N m)",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the door. A force through the hinge line can't turn it at all, while the same force at the outer edge, at right angles, turns it most easily.",
+          "show": "Not just force: *where and how*",
+          "audio": "videos/P11-06-02-EN/audio/s06_l00.mp3",
+          "seconds": 8.448
+        },
+        {
+          "say": "The turning effect of a force is called torque, or moment of force. For a force F acting at position r from the origin, torque tau equals r cross F.",
+          "show": "τ = r × F",
+          "tone": "key",
+          "audio": "videos/P11-06-02-EN/audio/s06_l01.mp3",
+          "seconds": 10.08
+        },
+        {
+          "say": "Its size is r F sine theta. That equals the force times r perpendicular, the perpendicular distance of its line of action from the origin. Its unit is the newton metre.",
+          "show": "τ = r F sin θ = r⊥ F",
+          "tone": "key",
+          "audio": "videos/P11-06-02-EN/audio/s06_l02.mp3",
+          "seconds": 11.448
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Torque facts",
+      "data": {
+        "bullets": [
+          "Unit: newton metre (N m)",
+          "Dimensions M L² T⁻², like work, but a vector",
+          "τ = 0 if the line of action passes through the origin",
+          "Reverse F → reverse τ"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Torque has the same dimensions as work, but it's a very different quantity: torque is a vector, work is a scalar.",
+          "show": "Vector, *not* work",
+          "audio": "videos/P11-06-02-EN/audio/s07_l00.mp3",
+          "seconds": 6.888
+        },
+        {
+          "say": "It is zero when the force is zero, or when the line of action passes through the origin. Reverse the force, and the torque reverses too.",
+          "show": "Line through origin → *τ = 0*",
+          "tone": "emph",
+          "audio": "videos/P11-06-02-EN/audio/s07_l01.mp3",
+          "seconds": 8.376
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Angular momentum",
+      "data": {
+        "formula": "dL/dt = τ ext",
+        "size": 110,
+        "terms": [
+          [
+            "Particle",
+            "l = r × p,  |l| = r p sin θ"
+          ],
+          [
+            "Compare",
+            "F = dp/dt"
+          ],
+          [
+            "No external torque",
+            "L stays constant"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "The rotational partner of linear momentum is angular momentum. For a particle with momentum p at position r, l equals r cross p, with size r p sine theta.",
+          "show": "l = r × p",
+          "tone": "key",
+          "audio": "videos/P11-06-02-EN/audio/s08_l00.mp3",
+          "seconds": 11.664
+        },
+        {
+          "say": "Differentiate it, and you find that the rate of change of angular momentum equals the torque. That's the rotational version of F equals d p by d t.",
+          "show": "dl/dt = τ",
+          "tone": "key",
+          "audio": "videos/P11-06-02-EN/audio/s08_l01.mp3",
+          "seconds": 9.912
+        },
+        {
+          "say": "For a whole system, the internal torques cancel in pairs. So the rate of change of total angular momentum equals the total external torque. If that torque is zero, the angular momentum stays constant.",
+          "show": "τ ext = 0 → *L constant*",
+          "tone": "emph",
+          "audio": "videos/P11-06-02-EN/audio/s08_l02.mp3",
+          "seconds": 12.288
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Moving in a straight line",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                150
+              ],
+              [
+                940,
+                150
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 430,
+            "y": 430,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 475,
+            "t": "O",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                236.0,
+                150.0
+              ],
+              [
+                235.8,
+                152.8
+              ],
+              [
+                235.0,
+                155.5
+              ],
+              [
+                233.9,
+                158.0
+              ],
+              [
+                232.3,
+                160.3
+              ],
+              [
+                230.3,
+                162.3
+              ],
+              [
+                228.0,
+                163.9
+              ],
+              [
+                225.5,
+                165.0
+              ],
+              [
+                222.8,
+                165.8
+              ],
+              [
+                220.0,
+                166.0
+              ],
+              [
+                217.2,
+                165.8
+              ],
+              [
+                214.5,
+                165.0
+              ],
+              [
+                212.0,
+                163.9
+              ],
+              [
+                209.7,
+                162.3
+              ],
+              [
+                207.7,
+                160.3
+              ],
+              [
+                206.1,
+                158.0
+              ],
+              [
+                205.0,
+                155.5
+              ],
+              [
+                204.2,
+                152.8
+              ],
+              [
+                204.0,
+                150.0
+              ],
+              [
+                204.2,
+                147.2
+              ],
+              [
+                205.0,
+                144.5
+              ],
+              [
+                206.1,
+                142.0
+              ],
+              [
+                207.7,
+                139.7
+              ],
+              [
+                209.7,
+                137.7
+              ],
+              [
+                212.0,
+                136.1
+              ],
+              [
+                214.5,
+                135.0
+              ],
+              [
+                217.2,
+                134.2
+              ],
+              [
+                220.0,
+                134.0
+              ],
+              [
+                222.8,
+                134.2
+              ],
+              [
+                225.5,
+                135.0
+              ],
+              [
+                228.0,
+                136.1
+              ],
+              [
+                230.3,
+                137.7
+              ],
+              [
+                232.3,
+                139.7
+              ],
+              [
+                233.9,
+                142.0
+              ],
+              [
+                235.0,
+                144.5
+              ],
+              [
+                235.8,
+                147.2
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                240,
+                150
+              ],
+              [
+                330,
+                150
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430,
+                430
+              ],
+              [
+                220,
+                150
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 1,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                496.0,
+                150.0
+              ],
+              [
+                495.8,
+                152.8
+              ],
+              [
+                495.0,
+                155.5
+              ],
+              [
+                493.9,
+                158.0
+              ],
+              [
+                492.3,
+                160.3
+              ],
+              [
+                490.3,
+                162.3
+              ],
+              [
+                488.0,
+                163.9
+              ],
+              [
+                485.5,
+                165.0
+              ],
+              [
+                482.8,
+                165.8
+              ],
+              [
+                480.0,
+                166.0
+              ],
+              [
+                477.2,
+                165.8
+              ],
+              [
+                474.5,
+                165.0
+              ],
+              [
+                472.0,
+                163.9
+              ],
+              [
+                469.7,
+                162.3
+              ],
+              [
+                467.7,
+                160.3
+              ],
+              [
+                466.1,
+                158.0
+              ],
+              [
+                465.0,
+                155.5
+              ],
+              [
+                464.2,
+                152.8
+              ],
+              [
+                464.0,
+                150.0
+              ],
+              [
+                464.2,
+                147.2
+              ],
+              [
+                465.0,
+                144.5
+              ],
+              [
+                466.1,
+                142.0
+              ],
+              [
+                467.7,
+                139.7
+              ],
+              [
+                469.7,
+                137.7
+              ],
+              [
+                472.0,
+                136.1
+              ],
+              [
+                474.5,
+                135.0
+              ],
+              [
+                477.2,
+                134.2
+              ],
+              [
+                480.0,
+                134.0
+              ],
+              [
+                482.8,
+                134.2
+              ],
+              [
+                485.5,
+                135.0
+              ],
+              [
+                488.0,
+                136.1
+              ],
+              [
+                490.3,
+                137.7
+              ],
+              [
+                492.3,
+                139.7
+              ],
+              [
+                493.9,
+                142.0
+              ],
+              [
+                495.0,
+                144.5
+              ],
+              [
+                495.8,
+                147.2
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                150
+              ],
+              [
+                590,
+                150
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430,
+                430
+              ],
+              [
+                480,
+                150
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 1,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                756.0,
+                150.0
+              ],
+              [
+                755.8,
+                152.8
+              ],
+              [
+                755.0,
+                155.5
+              ],
+              [
+                753.9,
+                158.0
+              ],
+              [
+                752.3,
+                160.3
+              ],
+              [
+                750.3,
+                162.3
+              ],
+              [
+                748.0,
+                163.9
+              ],
+              [
+                745.5,
+                165.0
+              ],
+              [
+                742.8,
+                165.8
+              ],
+              [
+                740.0,
+                166.0
+              ],
+              [
+                737.2,
+                165.8
+              ],
+              [
+                734.5,
+                165.0
+              ],
+              [
+                732.0,
+                163.9
+              ],
+              [
+                729.7,
+                162.3
+              ],
+              [
+                727.7,
+                160.3
+              ],
+              [
+                726.1,
+                158.0
+              ],
+              [
+                725.0,
+                155.5
+              ],
+              [
+                724.2,
+                152.8
+              ],
+              [
+                724.0,
+                150.0
+              ],
+              [
+                724.2,
+                147.2
+              ],
+              [
+                725.0,
+                144.5
+              ],
+              [
+                726.1,
+                142.0
+              ],
+              [
+                727.7,
+                139.7
+              ],
+              [
+                729.7,
+                137.7
+              ],
+              [
+                732.0,
+                136.1
+              ],
+              [
+                734.5,
+                135.0
+              ],
+              [
+                737.2,
+                134.2
+              ],
+              [
+                740.0,
+                134.0
+              ],
+              [
+                742.8,
+                134.2
+              ],
+              [
+                745.5,
+                135.0
+              ],
+              [
+                748.0,
+                136.1
+              ],
+              [
+                750.3,
+                137.7
+              ],
+              [
+                752.3,
+                139.7
+              ],
+              [
+                753.9,
+                142.0
+              ],
+              [
+                755.0,
+                144.5
+              ],
+              [
+                755.8,
+                147.2
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                760,
+                150
+              ],
+              [
+                850,
+                150
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430,
+                430
+              ],
+              [
+                740,
+                150
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 1,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430,
+                430
+              ],
+              [
+                430,
+                150
+              ]
+            ],
+            "color": "#ff9f43",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "dot",
+            "x": 430,
+            "y": 150,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 445,
+            "y": 130,
+            "t": "M",
+            "color": "#ff9f43",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 450,
+            "y": 300,
+            "t": "OM = r sin θ: constant",
+            "color": "#ff9f43",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Constant velocity along one line",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "l = m v × OM: constant",
+            "line": 1,
+            "color": "#ff9f43"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here's a surprise. A particle moving with constant velocity along a straight line has angular momentum about a point O, and it never changes.",
+          "show": "Straight line, *constant l*",
+          "audio": "videos/P11-06-02-EN/audio/s09_l00.mp3",
+          "seconds": 8.664
+        },
+        {
+          "say": "Its size is m v times r sine theta, and r sine theta is just O M, the perpendicular distance to the line, which stays the same. Its direction stays fixed too.",
+          "show": "r sin θ = OM, fixed",
+          "audio": "videos/P11-06-02-EN/audio/s09_l01.mp3",
+          "seconds": 10.2
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "|a × b| = ab sin θ;  right-hand rule",
+          "v = ω × r;  α = dω/dt",
+          "τ = r × F;  τ = r⊥ F",
+          "l = r × p;  dL/dt = τ ext"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. a cross b has size a b sine theta and follows the right-hand rule. v equals omega cross r. Torque is r cross F, angular momentum is r cross p, and torque is the rate of change of angular momentum.",
+          "show": "Cross products in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P11-06-02-EN/audio/s10_l00.mp3",
+          "seconds": 12.936
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "See you in the next one!",
+      "lines": [
+        {
+          "say": "Next up: when the forces and the torques all balance, and a body stays in equilibrium.",
+          "show": "Next: *equilibrium*",
+          "audio": "videos/P11-06-02-EN/audio/s11_l00.mp3",
+          "seconds": 5.232
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-06-02-EN/audio/s11_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

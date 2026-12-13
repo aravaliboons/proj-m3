@@ -1,0 +1,1961 @@
+{
+  "id": "P11-05-02-EN",
+  "format": "long",
+  "title": "Work Done by a Variable Force",
+  "sources": [
+    "NCERT Physics Class XI Part I, Work, Energy and Power (keph105, Reprint 2026-27): 5.5 a constant force is rare, variable forces are common; for a small displacement dx the force F(x) is nearly constant, dW = F(x) dx; adding the rectangles gives W approx sum F(x) dx from xi to xf; as dx -> 0 the sum tends to the area under the curve, W = integral of F(x) dx from xi to xf (definite integral); example: a woman pushes a trunk on a rough platform with 100 N over 10 m, then her force falls linearly to 50 N over the next 10 m; friction 50 N opposes; work by her = 100 x 10 + (1/2)(100 + 50) x 10 = 1000 + 750 = 1750 J; work by friction = (-50) x 20 = -1000 J; area on the negative side of the force axis is negative; 5.6 work-energy theorem for a variable force (one dimension): dK/dt = m v dv/dt = F v = F dx/dt, so dK = F dx, Kf - Ki = integral F dx = W; WE theorem is an integral form of the second law; the second law relates force and acceleration at each instant, the WE theorem involves an integral over an interval, so time information is integrated over; the second law is a vector law, the WE theorem is scalar, so direction information is not present; 5.9 ideal spring Fs = -k x (Hooke), work by the spring force for an extension xm = -k xm^2/2 = area of the triangle under the Fs-x line, work by the external pulling force +k xm^2/2; example: block 1 kg at 2 m/s enters a rough patch from x = 0.10 m to x = 2.01 m, retarding force F = -k/x with k = 0.5 J; Kf = (1/2) m vi^2 - k ln(2.01/0.1) = 2 - 0.5 ln(20.1) = 2 - 1.5 = 0.5 J; vf = sqrt(2 Kf / m) = 1 m/s"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "When the force won't stay still",
+      "data": {
+        "emoji": "📈"
+      },
+      "lines": [
+        {
+          "say": "Work is force times displacement. Easy, if the force stays constant. But what if the force keeps changing as the object moves, like a tired person pushing weaker and weaker? Which force do you multiply by?",
+          "show": "Which force do you *multiply*?",
+          "tone": "question",
+          "audio": "videos/P11-05-02-EN/audio/s00_l00.mp3",
+          "seconds": 12.12
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. This time: how to find the work done by a variable force, and why the work-energy theorem still holds.",
+          "show": "Work by a *variable force*",
+          "audio": "videos/P11-05-02-EN/audio/s00_l01.mp3",
+          "seconds": 8.88
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Slice it into strips",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                440
+              ],
+              [
+                960,
+                440
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                440
+              ],
+              [
+                110,
+                40
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 950,
+            "y": 480,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 100,
+            "y": 40,
+            "t": "F(x)",
+            "color": "#b9c3ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                290.0
+              ],
+              [
+                180,
+                282.2
+              ],
+              [
+                190,
+                274.4
+              ],
+              [
+                200,
+                266.7
+              ],
+              [
+                210,
+                259.0
+              ],
+              [
+                220,
+                251.4
+              ],
+              [
+                230,
+                243.9
+              ],
+              [
+                240,
+                236.5
+              ],
+              [
+                250,
+                229.3
+              ],
+              [
+                260,
+                222.1
+              ],
+              [
+                270,
+                215.2
+              ],
+              [
+                280,
+                208.4
+              ],
+              [
+                290,
+                201.9
+              ],
+              [
+                300,
+                195.5
+              ],
+              [
+                310,
+                189.4
+              ],
+              [
+                320,
+                183.6
+              ],
+              [
+                330,
+                177.9
+              ],
+              [
+                340,
+                172.6
+              ],
+              [
+                350,
+                167.6
+              ],
+              [
+                360,
+                162.8
+              ],
+              [
+                370,
+                158.4
+              ],
+              [
+                380,
+                154.3
+              ],
+              [
+                390,
+                150.5
+              ],
+              [
+                400,
+                147.0
+              ],
+              [
+                410,
+                143.9
+              ],
+              [
+                420,
+                141.2
+              ],
+              [
+                430,
+                138.8
+              ],
+              [
+                440,
+                136.8
+              ],
+              [
+                450,
+                135.1
+              ],
+              [
+                460,
+                133.8
+              ],
+              [
+                470,
+                132.9
+              ],
+              [
+                480,
+                132.3
+              ],
+              [
+                490,
+                132.2
+              ],
+              [
+                500,
+                132.4
+              ],
+              [
+                510,
+                132.9
+              ],
+              [
+                520,
+                133.9
+              ],
+              [
+                530,
+                135.2
+              ],
+              [
+                540,
+                136.8
+              ],
+              [
+                550,
+                138.8
+              ],
+              [
+                560,
+                141.2
+              ],
+              [
+                570,
+                143.9
+              ],
+              [
+                580,
+                146.9
+              ],
+              [
+                590,
+                150.2
+              ],
+              [
+                600,
+                153.9
+              ],
+              [
+                610,
+                157.8
+              ],
+              [
+                620,
+                162.0
+              ],
+              [
+                630,
+                166.5
+              ],
+              [
+                640,
+                171.3
+              ],
+              [
+                650,
+                176.3
+              ],
+              [
+                660,
+                181.5
+              ],
+              [
+                670,
+                186.9
+              ],
+              [
+                680,
+                192.6
+              ],
+              [
+                690,
+                198.4
+              ],
+              [
+                700,
+                204.4
+              ],
+              [
+                710,
+                210.5
+              ],
+              [
+                720,
+                216.8
+              ],
+              [
+                730,
+                223.2
+              ],
+              [
+                740,
+                229.7
+              ],
+              [
+                750,
+                236.2
+              ],
+              [
+                760,
+                242.8
+              ],
+              [
+                770,
+                249.4
+              ],
+              [
+                780,
+                256.1
+              ],
+              [
+                790,
+                262.7
+              ],
+              [
+                800,
+                269.4
+              ],
+              [
+                810,
+                275.9
+              ],
+              [
+                820,
+                282.5
+              ],
+              [
+                830,
+                288.9
+              ],
+              [
+                840,
+                295.3
+              ],
+              [
+                850,
+                301.5
+              ],
+              [
+                860,
+                307.6
+              ],
+              [
+                870,
+                313.6
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 170,
+            "y": 480,
+            "t": "xi",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 870,
+            "y": 480,
+            "t": "xf",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                450,
+                132.8923899651919
+              ],
+              [
+                490,
+                132.8923899651919
+              ],
+              [
+                490,
+                440.0
+              ],
+              [
+                450,
+                440.0
+              ]
+            ],
+            "fill": "#4fd1ff66",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                42.9
+              ],
+              [
+                470.0,
+                98.9
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                470,
+                122.9
+              ],
+              [
+                483.2,
+                98.9
+              ],
+              [
+                456.8,
+                98.9
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 470,
+            "y": 27.9,
+            "t": "ΔW = F(x) Δx",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                276.7606986811526
+              ],
+              [
+                205,
+                276.7606986811526
+              ],
+              [
+                205,
+                440.0
+              ],
+              [
+                170,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                205,
+                249.90456318250637
+              ],
+              [
+                240,
+                249.90456318250637
+              ],
+              [
+                240,
+                440.0
+              ],
+              [
+                205,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                240,
+                224.25654470996457
+              ],
+              [
+                275,
+                224.25654470996457
+              ],
+              [
+                275,
+                440.0
+              ],
+              [
+                240,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                275,
+                200.5862146298771
+              ],
+              [
+                310,
+                200.5862146298771
+              ],
+              [
+                310,
+                440.0
+              ],
+              [
+                275,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                310,
+                179.5987849052823
+              ],
+              [
+                345,
+                179.5987849052823
+              ],
+              [
+                345,
+                440.0
+              ],
+              [
+                310,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                345,
+                161.912158564867
+              ],
+              [
+                380,
+                161.912158564867
+              ],
+              [
+                380,
+                440.0
+              ],
+              [
+                345,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                380,
+                148.0368214440611
+              ],
+              [
+                415,
+                148.0368214440611
+              ],
+              [
+                415,
+                440.0
+              ],
+              [
+                380,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                415,
+                138.3592295761486
+              ],
+              [
+                450,
+                138.3592295761486
+              ],
+              [
+                450,
+                440.0
+              ],
+              [
+                415,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                450,
+                133.12923285324308
+              ],
+              [
+                485,
+                133.12923285324308
+              ],
+              [
+                485,
+                440.0
+              ],
+              [
+                450,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                485,
+                132.45194422568483
+              ],
+              [
+                520,
+                132.45194422568483
+              ],
+              [
+                520,
+                440.0
+              ],
+              [
+                485,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                520,
+                136.28431903840664
+              ],
+              [
+                555,
+                136.28431903840664
+              ],
+              [
+                555,
+                440.0
+              ],
+              [
+                520,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                555,
+                144.43655582204212
+              ],
+              [
+                590,
+                144.43655582204212
+              ],
+              [
+                590,
+                440.0
+              ],
+              [
+                555,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                590,
+                156.5782729531938
+              ],
+              [
+                625,
+                156.5782729531938
+              ],
+              [
+                625,
+                440.0
+              ],
+              [
+                590,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                625,
+                172.2492601783984
+              ],
+              [
+                660,
+                172.2492601783984
+              ],
+              [
+                660,
+                440.0
+              ],
+              [
+                625,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                660,
+                190.87445511771736
+              ],
+              [
+                695,
+                190.87445511771736
+              ],
+              [
+                695,
+                440.0
+              ],
+              [
+                660,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                695,
+                211.7826573714588
+              ],
+              [
+                730,
+                211.7826573714588
+              ],
+              [
+                730,
+                440.0
+              ],
+              [
+                695,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                730,
+                234.22837122168357
+              ],
+              [
+                765,
+                234.22837122168357
+              ],
+              [
+                765,
+                440.0
+              ],
+              [
+                730,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                765,
+                257.41606610709067
+              ],
+              [
+                800,
+                257.41606610709067
+              ],
+              [
+                800,
+                440.0
+              ],
+              [
+                765,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                800,
+                280.52606536890727
+              ],
+              [
+                835,
+                280.52606536890727
+              ],
+              [
+                835,
+                440.0
+              ],
+              [
+                800,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                835,
+                302.74122077700184
+              ],
+              [
+                870,
+                302.74122077700184
+              ],
+              [
+                870,
+                440.0
+              ],
+              [
+                835,
+                440.0
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                440
+              ],
+              [
+                170,
+                290.0
+              ],
+              [
+                180,
+                282.2
+              ],
+              [
+                190,
+                274.4
+              ],
+              [
+                200,
+                266.7
+              ],
+              [
+                210,
+                259.0
+              ],
+              [
+                220,
+                251.4
+              ],
+              [
+                230,
+                243.9
+              ],
+              [
+                240,
+                236.5
+              ],
+              [
+                250,
+                229.3
+              ],
+              [
+                260,
+                222.1
+              ],
+              [
+                270,
+                215.2
+              ],
+              [
+                280,
+                208.4
+              ],
+              [
+                290,
+                201.9
+              ],
+              [
+                300,
+                195.5
+              ],
+              [
+                310,
+                189.4
+              ],
+              [
+                320,
+                183.6
+              ],
+              [
+                330,
+                177.9
+              ],
+              [
+                340,
+                172.6
+              ],
+              [
+                350,
+                167.6
+              ],
+              [
+                360,
+                162.8
+              ],
+              [
+                370,
+                158.4
+              ],
+              [
+                380,
+                154.3
+              ],
+              [
+                390,
+                150.5
+              ],
+              [
+                400,
+                147.0
+              ],
+              [
+                410,
+                143.9
+              ],
+              [
+                420,
+                141.2
+              ],
+              [
+                430,
+                138.8
+              ],
+              [
+                440,
+                136.8
+              ],
+              [
+                450,
+                135.1
+              ],
+              [
+                460,
+                133.8
+              ],
+              [
+                470,
+                132.9
+              ],
+              [
+                480,
+                132.3
+              ],
+              [
+                490,
+                132.2
+              ],
+              [
+                500,
+                132.4
+              ],
+              [
+                510,
+                132.9
+              ],
+              [
+                520,
+                133.9
+              ],
+              [
+                530,
+                135.2
+              ],
+              [
+                540,
+                136.8
+              ],
+              [
+                550,
+                138.8
+              ],
+              [
+                560,
+                141.2
+              ],
+              [
+                570,
+                143.9
+              ],
+              [
+                580,
+                146.9
+              ],
+              [
+                590,
+                150.2
+              ],
+              [
+                600,
+                153.9
+              ],
+              [
+                610,
+                157.8
+              ],
+              [
+                620,
+                162.0
+              ],
+              [
+                630,
+                166.5
+              ],
+              [
+                640,
+                171.3
+              ],
+              [
+                650,
+                176.3
+              ],
+              [
+                660,
+                181.5
+              ],
+              [
+                670,
+                186.9
+              ],
+              [
+                680,
+                192.6
+              ],
+              [
+                690,
+                198.4
+              ],
+              [
+                700,
+                204.4
+              ],
+              [
+                710,
+                210.5
+              ],
+              [
+                720,
+                216.8
+              ],
+              [
+                730,
+                223.2
+              ],
+              [
+                740,
+                229.7
+              ],
+              [
+                750,
+                236.2
+              ],
+              [
+                760,
+                242.8
+              ],
+              [
+                770,
+                249.4
+              ],
+              [
+                780,
+                256.1
+              ],
+              [
+                790,
+                262.7
+              ],
+              [
+                800,
+                269.4
+              ],
+              [
+                810,
+                275.9
+              ],
+              [
+                820,
+                282.5
+              ],
+              [
+                830,
+                288.9
+              ],
+              [
+                840,
+                295.3
+              ],
+              [
+                850,
+                301.5
+              ],
+              [
+                860,
+                307.6
+              ],
+              [
+                870,
+                313.6
+              ],
+              [
+                870,
+                440
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 380,
+            "t": "area = work",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Narrower strips → the exact area under F(x)",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A constant force is rare. Plot a varying force F of x against the position x. Over a tiny displacement delta x, the force hardly changes, so the work is just F of x times delta x: the area of one thin rectangle.",
+          "show": "ΔW = F(x) Δx",
+          "tone": "key",
+          "audio": "videos/P11-05-02-EN/audio/s01_l00.mp3",
+          "seconds": 15.504
+        },
+        {
+          "say": "Add up all the thin rectangles from the start position to the final position, and you get the total work, approximately.",
+          "show": "Add the *strips*",
+          "audio": "videos/P11-05-02-EN/audio/s01_l01.mp3",
+          "seconds": 6.744
+        },
+        {
+          "say": "Now make the strips narrower and narrower. In the limit, the sum becomes exactly the area under the curve. That area is the work done.",
+          "show": "Work = *area under the curve*",
+          "tone": "key",
+          "audio": "videos/P11-05-02-EN/audio/s01_l02.mp3",
+          "seconds": 9.0
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Work as an integral",
+      "data": {
+        "formula": "W = ∫ F(x) dx   (from xi to xf)",
+        "size": 80,
+        "terms": [
+          [
+            "Picture",
+            "area under the F–x graph"
+          ],
+          [
+            "Constant force",
+            "W = F × (xf − xi)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In calculus language, this limit of the sum is a definite integral: the work equals the integral of F of x d x, from x initial to x final.",
+          "show": "W = ∫ F(x) dx",
+          "tone": "key",
+          "audio": "videos/P11-05-02-EN/audio/s02_l00.mp3",
+          "seconds": 9.624
+        },
+        {
+          "say": "For a constant force, the area is just a rectangle, and we get back force times displacement.",
+          "show": "Constant F: *a rectangle*",
+          "audio": "videos/P11-05-02-EN/audio/s02_l01.mp3",
+          "seconds": 5.616
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Pushing a heavy trunk",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                40
+              ],
+              [
+                150,
+                440
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                290
+              ],
+              [
+                920,
+                290
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 920,
+            "y": 330,
+            "t": "x (m)",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 135,
+            "y": 54,
+            "t": "F (N)",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 138,
+            "y": 100,
+            "t": "100",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 138,
+            "y": 200,
+            "t": "50",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 138,
+            "y": 400,
+            "t": "−50",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 322,
+            "t": "10",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 850,
+            "y": 322,
+            "t": "20",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                90
+              ],
+              [
+                500,
+                90
+              ],
+              [
+                850,
+                190
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                90
+              ],
+              [
+                500,
+                90
+              ],
+              [
+                500,
+                290
+              ],
+              [
+                150,
+                290
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 325,
+            "y": 200,
+            "t": "1000 J",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                90
+              ],
+              [
+                850,
+                190
+              ],
+              [
+                850,
+                290
+              ],
+              [
+                500,
+                290
+              ]
+            ],
+            "fill": "#7ee78744",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 675,
+            "y": 220,
+            "t": "750 J",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                290
+              ],
+              [
+                850,
+                290
+              ],
+              [
+                850,
+                390
+              ],
+              [
+                150,
+                390
+              ]
+            ],
+            "fill": "#ff6b6b44",
+            "stroke": "#ff6b6b",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 352,
+            "t": "friction: −1000 J",
+            "color": "#e8ecff",
+            "size": 32,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Her work: 1000 + 750 = 1750 J",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Below the axis: negative work, −1000 J",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A woman pushes a trunk along a rough railway platform. She pushes with one hundred newtons for the first ten metres, then she gets tired, and her force falls steadily to fifty newtons over the next ten metres.",
+          "show": "100 N, then down to *50 N*",
+          "audio": "videos/P11-05-02-EN/audio/s03_l00.mp3",
+          "seconds": 11.664
+        },
+        {
+          "say": "Her work is the area under her force line: a rectangle of one hundred times ten, that's one thousand joules, plus a trapezium of seven hundred and fifty joules. One thousand seven hundred and fifty joules in all.",
+          "show": "Her work: *1750 J*",
+          "tone": "key",
+          "audio": "videos/P11-05-02-EN/audio/s03_l01.mp3",
+          "seconds": 13.8
+        },
+        {
+          "say": "Friction of fifty newtons opposes her all the way, so it sits below the axis. Its area is minus fifty times twenty: minus one thousand joules. Area below the force axis counts as negative work.",
+          "show": "Friction: *−1000 J*",
+          "tone": "emph",
+          "audio": "videos/P11-05-02-EN/audio/s03_l02.mp3",
+          "seconds": 12.912
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A spring: work as a triangle",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                120,
+                250
+              ],
+              [
+                900,
+                250
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                460
+              ],
+              [
+                500,
+                40
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 290,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 485,
+            "y": 50,
+            "t": "Fs",
+            "color": "#b9c3ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                122
+              ],
+              [
+                820,
+                378
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 110,
+            "t": "Fs = −k x",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                250
+              ],
+              [
+                800,
+                250
+              ],
+              [
+                800,
+                370
+              ]
+            ],
+            "fill": "#ff6b6b55",
+            "stroke": "#ff6b6b",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                800,
+                240
+              ],
+              [
+                800,
+                260
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 228,
+            "t": "xm",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 420,
+            "t": "area = −½ k xm²",
+            "color": "#ff6b6b",
+            "size": 32,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Triangle area: ½ × xm × k xm, below the axis",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A spring gives another varying force. Stretch an ideal spring by x, and it pulls back with a force minus k x, growing steadily with the stretch. On a graph, that is a straight sloping line.",
+          "show": "Fs = −k x",
+          "audio": "videos/P11-05-02-EN/audio/s04_l00.mp3",
+          "seconds": 11.88
+        },
+        {
+          "say": "Pull the block out to x m. The spring's work is the area between the line and the axis: a triangle below the axis, so the work is minus half k x m squared. The force that pulls the spring does the same amount of positive work.",
+          "show": "Spring's work: *−½ k xm²*",
+          "tone": "key",
+          "audio": "videos/P11-05-02-EN/audio/s04_l01.mp3",
+          "seconds": 15.432
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Work-energy theorem, again",
+      "data": {
+        "formula": "Kf − Ki = ∫ F dx = W",
+        "size": 96,
+        "terms": [
+          [
+            "Step 1",
+            "dK/dt = m v (dv/dt) = F v"
+          ],
+          [
+            "Step 2",
+            "dK = F dx"
+          ],
+          [
+            "Step 3",
+            "integrate from xi to xf"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Does the work-energy theorem survive a variable force? Take the rate of change of kinetic energy. The time derivative of half m v squared is m v times d v by d t.",
+          "show": "dK/dt = m v dv/dt",
+          "audio": "videos/P11-05-02-EN/audio/s05_l00.mp3",
+          "seconds": 10.344
+        },
+        {
+          "say": "By the second law, m d v by d t is F, so this is F times v, which is F times d x by d t. Cancel d t, and d K equals F d x.",
+          "show": "dK = F dx",
+          "audio": "videos/P11-05-02-EN/audio/s05_l01.mp3",
+          "seconds": 11.088
+        },
+        {
+          "say": "Integrate from the initial position to the final one, and K final minus K initial equals the integral of F d x, which is the work. The theorem holds for any varying force.",
+          "show": "Kf − Ki = ∫ F dx = W",
+          "tone": "key",
+          "audio": "videos/P11-05-02-EN/audio/s05_l02.mp3",
+          "seconds": 12.072
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Theorem versus second law",
+      "data": {
+        "bullets": [
+          "Work-energy theorem = integral form of the second law",
+          "Second law: at each instant; theorem: over an interval",
+          "Second law: vector; theorem: scalar"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "The work-energy theorem is really an integral form of Newton's second law. But it carries less information. The second law links force and acceleration at every instant. The theorem adds up over a whole interval, so the timing details are lost.",
+          "show": "Timing is *integrated away*",
+          "audio": "videos/P11-05-02-EN/audio/s06_l00.mp3",
+          "seconds": 14.136
+        },
+        {
+          "say": "Also, the second law is a vector law, while the theorem is a scalar statement. Information about direction is not there.",
+          "show": "Scalar: *no direction*",
+          "tone": "key",
+          "audio": "videos/P11-05-02-EN/audio/s06_l01.mp3",
+          "seconds": 8.28
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A block on a rough patch",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Ki = ½ m vi²",
+            "2 J"
+          ],
+          [
+            "W = −k ln(2.01/0.1)",
+            "−0.5 × ln 20.1 ≈ −1.5 J"
+          ],
+          [
+            "Kf = Ki + W",
+            "0.5 J"
+          ],
+          [
+            "vf = √(2Kf/m)",
+            "1 m/s"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          2
+        ],
+        "footer": "Block: m = 1 kg, vi = 2 m/s, k = 0.5 J"
+      },
+      "lines": [
+        {
+          "say": "One more. A one kilogram block slides at two metres per second onto a rough patch, from x equals zero point one zero to two point zero one metres. On the patch, the retarding force is minus k over x, with k equal to zero point five joules.",
+          "show": "F = −k/x on the patch",
+          "audio": "videos/P11-05-02-EN/audio/s07_l00.mp3",
+          "seconds": 16.392
+        },
+        {
+          "say": "The block starts with two joules of kinetic energy. The work of the force is minus k times the natural log of two point zero one over zero point one, which is minus zero point five times the log of twenty point one: about minus one point five joules.",
+          "show": "Work ≈ *−1.5 J*",
+          "audio": "videos/P11-05-02-EN/audio/s07_l01.mp3",
+          "seconds": 15.192
+        },
+        {
+          "say": "So the block leaves the patch with zero point five joules of kinetic energy, which means a speed of one metre per second.",
+          "show": "Leaves at *1 m/s*",
+          "tone": "key",
+          "audio": "videos/P11-05-02-EN/audio/s07_l02.mp3",
+          "seconds": 7.608
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "ΔW = F(x) Δx for a tiny step",
+          "W = ∫ F dx = area under the F–x graph",
+          "Area below the axis: negative work",
+          "Kf − Ki = W still holds"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. For a varying force, slice the motion into tiny steps: the work is the area under the force-displacement graph, the integral of F d x. Area below the axis is negative work. And the work-energy theorem still holds: K final minus K initial equals that work.",
+          "show": "Variable force, *summed up*",
+          "tone": "quick",
+          "audio": "videos/P11-05-02-EN/audio/s08_l00.mp3",
+          "seconds": 16.344
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: potential energy, and when mechanical energy is conserved.",
+          "show": "Next: *potential energy*",
+          "audio": "videos/P11-05-02-EN/audio/s09_l00.mp3",
+          "seconds": 4.104
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-05-02-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

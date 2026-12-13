@@ -1,0 +1,1510 @@
+{
+  "id": "P11-05-04-EN",
+  "format": "long",
+  "title": "Power and Collisions: Elastic or Inelastic?",
+  "sources": [
+    "NCERT Physics Class XI Part I, Work, Energy and Power (keph105, Reprint 2026-27): 5.10 a person is physically fit if he climbs four floors fast; power = time rate of doing work or transferring energy; P_av = W/t; instantaneous P = dW/dt = F.v; scalar, dimensions [M L^2 T^-3], unit watt = 1 J/s (after James Watt); 1 hp = 746 W, still used for automobiles and motorbikes; a 100 W bulb on for 10 hours uses 1 kWh = 3.6 x 10^6 J; kWh is a unit of energy, not power, used on electricity bills; example: elevator, maximum load 1800 kg, moving up at a constant 2 m/s, friction 4000 N: F = 1800 x 10 + 4000 = 22000 N, P = F v = 44000 W = 59 hp; 5.11 in collisions momentum and energy conservation; billiards, marbles, carrom; 5.11.1 total linear momentum conserved in all collisions: dp1 = F12 dt, dp2 = F21 dt, F12 = -F21 (third law at every instant), so dp1 + dp2 = 0; total kinetic energy not necessarily conserved: impact and deformation generate heat and sound; 'compressed spring' picture; elastic collision: final K = initial K (K not constant during the collision); completely inelastic: bodies move together; inelastic: deformation partly relieved, some K lost; 5.11.2 completely inelastic 1D: m1 v1i = (m1 + m2) vf, loss of K = (1/2) m1 m2 v1i^2 / (m1 + m2), positive; elastic 1D: v1f = (m1 - m2) v1i / (m1 + m2), v2f = 2 m1 v1i / (m1 + m2); equal masses: first stops, second moves off with v1i; m2 >> m1: heavy mass undisturbed, light mass reverses; example: neutron slowed by elastic collision with deuterium (m2 = 2 m1): keeps 1/9 of its kinetic energy, 8/9 transferred; carbon: f1 = 71.6%, f2 = 28.4%; head-on collisions rare in practice; 5.11.3 2D: momentum conserved along x and y; example: equal billiard balls, elastic glancing collision, target at 37 degrees, cue at 53 degrees: two equal masses, one at rest, move at right angles after an elastic glancing collision"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Where does the energy go?",
+      "data": {
+        "emoji": "🎱"
+      },
+      "lines": [
+        {
+          "say": "Two balls crash into each other. Their total momentum comes out exactly the same, every single time. But their kinetic energy often doesn't. Where does it go? And how fast can a machine deliver energy?",
+          "show": "Momentum stays. *Energy?*",
+          "tone": "question",
+          "audio": "videos/P11-05-04-EN/audio/s00_l00.mp3",
+          "seconds": 11.976
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today we cover two ideas: power, the rate of doing work, and collisions, elastic and inelastic.",
+          "show": "Power and *collisions*",
+          "audio": "videos/P11-05-04-EN/audio/s00_l01.mp3",
+          "seconds": 9.792
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Power",
+      "data": {
+        "formula": "P = W / t   →   P = F · v",
+        "size": 88,
+        "terms": [
+          [
+            "Average power",
+            "P = W / t"
+          ],
+          [
+            "Instantaneous power",
+            "P = dW/dt = F · v"
+          ],
+          [
+            "Units",
+            "watt (J/s); 1 hp = 746 W"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Climbing four floors is one thing. Climbing them fast shows you are fit. Physics captures this with power: the rate at which work is done, or energy is transferred.",
+          "show": "Power = *rate of work*",
+          "audio": "videos/P11-05-04-EN/audio/s01_l00.mp3",
+          "seconds": 9.864
+        },
+        {
+          "say": "Average power is the work done divided by the time taken. Instantaneous power is the limit as the time interval shrinks: d W by d t. Since a small bit of work is F dot d r, the power is also F dot v.",
+          "show": "P = dW/dt = F · v",
+          "tone": "key",
+          "audio": "videos/P11-05-04-EN/audio/s01_l01.mp3",
+          "seconds": 15.288
+        },
+        {
+          "say": "Power is a scalar. Its SI unit is the watt, one joule per second, named after James Watt, one of the innovators of the steam engine. Car and motorbike outputs are often given in horse-power: one horse-power is seven hundred and forty-six watts.",
+          "show": "1 W = 1 J/s;  1 hp = 746 W",
+          "audio": "videos/P11-05-04-EN/audio/s01_l02.mp3",
+          "seconds": 14.856
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Watts and kilowatt hours",
+      "data": {
+        "headers": [
+          "Example",
+          "Result"
+        ],
+        "rows": [
+          [
+            "100 W bulb for 10 h",
+            "1 kWh = 3.6 × 10⁶ J"
+          ],
+          [
+            "Elevator force: 1800 × 10 + 4000",
+            "22000 N"
+          ],
+          [
+            "Power P = F v = 22000 × 2",
+            "44000 W ≈ 59 hp"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Electricity bills count energy in kilowatt hours. A one hundred watt bulb glowing for ten hours uses one thousand watt hours, which is one kilowatt hour, or three point six million joules. Careful: the kilowatt hour is a unit of energy, not of power.",
+          "show": "1 kWh = *3.6 × 10⁶ J*",
+          "tone": "emph",
+          "audio": "videos/P11-05-04-EN/audio/s02_l00.mp3",
+          "seconds": 16.152
+        },
+        {
+          "say": "Now an elevator carrying eighteen hundred kilograms moves up at a steady two metres per second, against a friction of four thousand newtons. The motor must supply a force of eighteen thousand plus four thousand: twenty-two thousand newtons.",
+          "show": "F = 22000 N",
+          "audio": "videos/P11-05-04-EN/audio/s02_l01.mp3",
+          "seconds": 13.608
+        },
+        {
+          "say": "Power is force times velocity: twenty-two thousand times two, which is forty-four thousand watts, or about fifty-nine horse-power.",
+          "show": "P = *44000 W ≈ 59 hp*",
+          "tone": "key",
+          "audio": "videos/P11-05-04-EN/audio/s02_l02.mp3",
+          "seconds": 8.664
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "What every collision keeps",
+      "data": {
+        "bullets": [
+          "Momentum: conserved in every collision",
+          "Kinetic energy: some may become heat and sound",
+          "Elastic: final K = initial K",
+          "Completely inelastic: bodies stick together"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now collisions. When two bodies collide, they push each other with forces that are equal and opposite at every instant, acting for the same time. So their momentum changes cancel: total linear momentum is conserved in every collision.",
+          "show": "Momentum: *always* conserved",
+          "tone": "key",
+          "audio": "videos/P11-05-04-EN/audio/s03_l00.mp3",
+          "seconds": 15.0
+        },
+        {
+          "say": "Kinetic energy is a different story. The impact deforms the bodies and produces heat and sound, so part of the kinetic energy turns into other forms.",
+          "show": "Kinetic energy: *not always*",
+          "audio": "videos/P11-05-04-EN/audio/s03_l01.mp3",
+          "seconds": 8.832
+        },
+        {
+          "say": "Picture the bodies squeezing a spring between them. If the spring springs back without loss, the final kinetic energy equals the initial: an elastic collision. If they stay stuck and move together, it is completely inelastic. In between, with some energy lost, it is simply inelastic, the most common case.",
+          "show": "Elastic, inelastic, *completely inelastic*",
+          "audio": "videos/P11-05-04-EN/audio/s03_l02.mp3",
+          "seconds": 18.408
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Sticking together",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 70,
+            "y": 120,
+            "t": "before",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 340,
+            "t": "after",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340.0,
+                160.0
+              ],
+              [
+                339.4,
+                166.9
+              ],
+              [
+                337.6,
+                173.7
+              ],
+              [
+                334.6,
+                180.0
+              ],
+              [
+                330.6,
+                185.7
+              ],
+              [
+                325.7,
+                190.6
+              ],
+              [
+                320.0,
+                194.6
+              ],
+              [
+                313.7,
+                197.6
+              ],
+              [
+                306.9,
+                199.4
+              ],
+              [
+                300.0,
+                200.0
+              ],
+              [
+                293.1,
+                199.4
+              ],
+              [
+                286.3,
+                197.6
+              ],
+              [
+                280.0,
+                194.6
+              ],
+              [
+                274.3,
+                190.6
+              ],
+              [
+                269.4,
+                185.7
+              ],
+              [
+                265.4,
+                180.0
+              ],
+              [
+                262.4,
+                173.7
+              ],
+              [
+                260.6,
+                166.9
+              ],
+              [
+                260.0,
+                160.0
+              ],
+              [
+                260.6,
+                153.1
+              ],
+              [
+                262.4,
+                146.3
+              ],
+              [
+                265.4,
+                140.0
+              ],
+              [
+                269.4,
+                134.3
+              ],
+              [
+                274.3,
+                129.4
+              ],
+              [
+                280.0,
+                125.4
+              ],
+              [
+                286.3,
+                122.4
+              ],
+              [
+                293.1,
+                120.6
+              ],
+              [
+                300.0,
+                120.0
+              ],
+              [
+                306.9,
+                120.6
+              ],
+              [
+                313.7,
+                122.4
+              ],
+              [
+                320.0,
+                125.4
+              ],
+              [
+                325.7,
+                129.4
+              ],
+              [
+                330.6,
+                134.3
+              ],
+              [
+                334.6,
+                140.0
+              ],
+              [
+                337.6,
+                146.3
+              ],
+              [
+                339.4,
+                153.1
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 169.8,
+            "t": "m₁",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                670.0,
+                160.0
+              ],
+              [
+                669.2,
+                168.7
+              ],
+              [
+                667.0,
+                177.1
+              ],
+              [
+                663.3,
+                185.0
+              ],
+              [
+                658.3,
+                192.1
+              ],
+              [
+                652.1,
+                198.3
+              ],
+              [
+                645.0,
+                203.3
+              ],
+              [
+                637.1,
+                207.0
+              ],
+              [
+                628.7,
+                209.2
+              ],
+              [
+                620.0,
+                210.0
+              ],
+              [
+                611.3,
+                209.2
+              ],
+              [
+                602.9,
+                207.0
+              ],
+              [
+                595.0,
+                203.3
+              ],
+              [
+                587.9,
+                198.3
+              ],
+              [
+                581.7,
+                192.1
+              ],
+              [
+                576.7,
+                185.0
+              ],
+              [
+                573.0,
+                177.1
+              ],
+              [
+                570.8,
+                168.7
+              ],
+              [
+                570.0,
+                160.0
+              ],
+              [
+                570.8,
+                151.3
+              ],
+              [
+                573.0,
+                142.9
+              ],
+              [
+                576.7,
+                135.0
+              ],
+              [
+                581.7,
+                127.9
+              ],
+              [
+                587.9,
+                121.7
+              ],
+              [
+                595.0,
+                116.7
+              ],
+              [
+                602.9,
+                113.0
+              ],
+              [
+                611.3,
+                110.8
+              ],
+              [
+                620.0,
+                110.0
+              ],
+              [
+                628.7,
+                110.8
+              ],
+              [
+                637.1,
+                113.0
+              ],
+              [
+                645.0,
+                116.7
+              ],
+              [
+                652.1,
+                121.7
+              ],
+              [
+                658.3,
+                127.9
+              ],
+              [
+                663.3,
+                135.0
+              ],
+              [
+                667.0,
+                142.9
+              ],
+              [
+                669.2,
+                151.3
+              ]
+            ],
+            "fill": "#b48cff55",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 169.8,
+            "t": "m₂",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                350,
+                160
+              ],
+              [
+                476.0,
+                160.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                160
+              ],
+              [
+                476.0,
+                146.8
+              ],
+              [
+                476.0,
+                173.2
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 425,
+            "y": 125,
+            "t": "v₁ᵢ",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 245,
+            "t": "at rest",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                510.0,
+                380.0
+              ],
+              [
+                509.4,
+                386.9
+              ],
+              [
+                507.6,
+                393.7
+              ],
+              [
+                504.6,
+                400.0
+              ],
+              [
+                500.6,
+                405.7
+              ],
+              [
+                495.7,
+                410.6
+              ],
+              [
+                490.0,
+                414.6
+              ],
+              [
+                483.7,
+                417.6
+              ],
+              [
+                476.9,
+                419.4
+              ],
+              [
+                470.0,
+                420.0
+              ],
+              [
+                463.1,
+                419.4
+              ],
+              [
+                456.3,
+                417.6
+              ],
+              [
+                450.0,
+                414.6
+              ],
+              [
+                444.3,
+                410.6
+              ],
+              [
+                439.4,
+                405.7
+              ],
+              [
+                435.4,
+                400.0
+              ],
+              [
+                432.4,
+                393.7
+              ],
+              [
+                430.6,
+                386.9
+              ],
+              [
+                430.0,
+                380.0
+              ],
+              [
+                430.6,
+                373.1
+              ],
+              [
+                432.4,
+                366.3
+              ],
+              [
+                435.4,
+                360.0
+              ],
+              [
+                439.4,
+                354.3
+              ],
+              [
+                444.3,
+                349.4
+              ],
+              [
+                450.0,
+                345.4
+              ],
+              [
+                456.3,
+                342.4
+              ],
+              [
+                463.1,
+                340.6
+              ],
+              [
+                470.0,
+                340.0
+              ],
+              [
+                476.9,
+                340.6
+              ],
+              [
+                483.7,
+                342.4
+              ],
+              [
+                490.0,
+                345.4
+              ],
+              [
+                495.7,
+                349.4
+              ],
+              [
+                500.6,
+                354.3
+              ],
+              [
+                504.6,
+                360.0
+              ],
+              [
+                507.6,
+                366.3
+              ],
+              [
+                509.4,
+                373.1
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 470,
+            "y": 389.8,
+            "t": "m₁",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                610.0,
+                380.0
+              ],
+              [
+                609.2,
+                388.7
+              ],
+              [
+                607.0,
+                397.1
+              ],
+              [
+                603.3,
+                405.0
+              ],
+              [
+                598.3,
+                412.1
+              ],
+              [
+                592.1,
+                418.3
+              ],
+              [
+                585.0,
+                423.3
+              ],
+              [
+                577.1,
+                427.0
+              ],
+              [
+                568.7,
+                429.2
+              ],
+              [
+                560.0,
+                430.0
+              ],
+              [
+                551.3,
+                429.2
+              ],
+              [
+                542.9,
+                427.0
+              ],
+              [
+                535.0,
+                423.3
+              ],
+              [
+                527.9,
+                418.3
+              ],
+              [
+                521.7,
+                412.1
+              ],
+              [
+                516.7,
+                405.0
+              ],
+              [
+                513.0,
+                397.1
+              ],
+              [
+                510.8,
+                388.7
+              ],
+              [
+                510.0,
+                380.0
+              ],
+              [
+                510.8,
+                371.3
+              ],
+              [
+                513.0,
+                362.9
+              ],
+              [
+                516.7,
+                355.0
+              ],
+              [
+                521.7,
+                347.9
+              ],
+              [
+                527.9,
+                341.7
+              ],
+              [
+                535.0,
+                336.7
+              ],
+              [
+                542.9,
+                333.0
+              ],
+              [
+                551.3,
+                330.8
+              ],
+              [
+                560.0,
+                330.0
+              ],
+              [
+                568.7,
+                330.8
+              ],
+              [
+                577.1,
+                333.0
+              ],
+              [
+                585.0,
+                336.7
+              ],
+              [
+                592.1,
+                341.7
+              ],
+              [
+                598.3,
+                347.9
+              ],
+              [
+                603.3,
+                355.0
+              ],
+              [
+                607.0,
+                362.9
+              ],
+              [
+                609.2,
+                371.3
+              ]
+            ],
+            "fill": "#b48cff55",
+            "stroke": "#b48cff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 389.8,
+            "t": "m₂",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620,
+                380
+              ],
+              [
+                766.0,
+                380.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                790,
+                380
+              ],
+              [
+                766.0,
+                366.8
+              ],
+              [
+                766.0,
+                393.2
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 705,
+            "y": 345,
+            "t": "v(f)",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 460,
+            "t": "moving together",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "m₁ v₁ᵢ = (m₁ + m₂) v(f)",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Take a completely inelastic collision in a straight line. Mass m one moves at v one i towards m two, at rest.",
+          "show": "m₁ hits *m₂ at rest*",
+          "audio": "videos/P11-05-04-EN/audio/s04_l00.mp3",
+          "seconds": 6.696
+        },
+        {
+          "say": "They stick and move off together. Momentum conservation gives m one v one i equals, m one plus m two, times v f. Work out the kinetic energy before and after, and there is always a loss: half m one m two v one i squared, over m one plus m two.",
+          "show": "Kinetic energy is *lost*",
+          "tone": "key",
+          "audio": "videos/P11-05-04-EN/audio/s04_l01.mp3",
+          "seconds": 18.384
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Elastic collision in a line",
+      "data": {
+        "formula": "v₁f = (m₁ − m₂) v₁ᵢ / (m₁ + m₂)",
+        "size": 72,
+        "terms": [
+          [
+            "Second body",
+            "v₂f = 2 m₁ v₁ᵢ / (m₁ + m₂)"
+          ],
+          [
+            "Conserved",
+            "momentum and kinetic energy"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In an elastic head-on collision, both momentum and kinetic energy are conserved. Solving the two equations together gives the final velocities.",
+          "show": "Two laws, *two unknowns*",
+          "audio": "videos/P11-05-04-EN/audio/s05_l00.mp3",
+          "seconds": 8.424
+        },
+        {
+          "say": "The first body ends with m one minus m two, over m one plus m two, times v one i. The second moves off with two m one over m one plus m two, times v one i.",
+          "show": "v₂f = 2m₁v₁ᵢ / (m₁ + m₂)",
+          "tone": "key",
+          "audio": "videos/P11-05-04-EN/audio/s05_l01.mp3",
+          "seconds": 12.384
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Special cases",
+      "data": {
+        "headers": [
+          "Case",
+          "After an elastic collision"
+        ],
+        "rows": [
+          [
+            "m₁ = m₂",
+            "v₁f = 0, v₂f = v₁ᵢ"
+          ],
+          [
+            "m₂ ≫ m₁",
+            "v₁f ≈ −v₁ᵢ, v₂f ≈ 0"
+          ],
+          [
+            "Neutron on deuterium",
+            "keeps 1/9, gives 8/9"
+          ],
+          [
+            "Neutron on carbon",
+            "keeps 71.6%, gives 28.4%"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "If the masses are equal, the first body stops dead, and the second moves off with the first one's speed. They simply exchange velocities.",
+          "show": "Equal masses: *swap speeds*",
+          "tone": "key",
+          "audio": "videos/P11-05-04-EN/audio/s06_l00.mp3",
+          "seconds": 9.528
+        },
+        {
+          "say": "If the second body is far heavier, it hardly moves, and the light one bounces straight back.",
+          "show": "Very heavy target: *bounce back*",
+          "audio": "videos/P11-05-04-EN/audio/s06_l01.mp3",
+          "seconds": 5.64
+        },
+        {
+          "say": "This explains how a nuclear reactor slows its fast neutrons. In an elastic head-on collision with deuterium, twice the neutron's mass, the neutron keeps only one ninth of its kinetic energy. With carbon, it keeps seventy-one point six percent. In practice the loss is smaller, since head-on collisions are rare.",
+          "show": "Deuterium: neutron keeps *1/9*",
+          "audio": "videos/P11-05-04-EN/audio/s06_l02.mp3",
+          "seconds": 18.312
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A glancing blow",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500.0,
+                260.0
+              ],
+              [
+                499.5,
+                265.2
+              ],
+              [
+                498.2,
+                270.3
+              ],
+              [
+                496.0,
+                275.0
+              ],
+              [
+                493.0,
+                279.3
+              ],
+              [
+                489.3,
+                283.0
+              ],
+              [
+                485.0,
+                286.0
+              ],
+              [
+                480.3,
+                288.2
+              ],
+              [
+                475.2,
+                289.5
+              ],
+              [
+                470.0,
+                290.0
+              ],
+              [
+                464.8,
+                289.5
+              ],
+              [
+                459.7,
+                288.2
+              ],
+              [
+                455.0,
+                286.0
+              ],
+              [
+                450.7,
+                283.0
+              ],
+              [
+                447.0,
+                279.3
+              ],
+              [
+                444.0,
+                275.0
+              ],
+              [
+                441.8,
+                270.3
+              ],
+              [
+                440.5,
+                265.2
+              ],
+              [
+                440.0,
+                260.0
+              ],
+              [
+                440.5,
+                254.8
+              ],
+              [
+                441.8,
+                249.7
+              ],
+              [
+                444.0,
+                245.0
+              ],
+              [
+                447.0,
+                240.7
+              ],
+              [
+                450.7,
+                237.0
+              ],
+              [
+                455.0,
+                234.0
+              ],
+              [
+                459.7,
+                231.8
+              ],
+              [
+                464.8,
+                230.5
+              ],
+              [
+                470.0,
+                230.0
+              ],
+              [
+                475.2,
+                230.5
+              ],
+              [
+                480.3,
+                231.8
+              ],
+              [
+                485.0,
+                234.0
+              ],
+              [
+                489.3,
+                237.0
+              ],
+              [
+                493.0,
+                240.7
+              ],
+              [
+                496.0,
+                245.0
+              ],
+              [
+                498.2,
+                249.7
+              ],
+              [
+                499.5,
+                254.8
+              ]
+            ],
+            "fill": "#b48cff55",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                90,
+                260
+              ],
+              [
+                401.0,
+                260.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                425,
+                260
+              ],
+              [
+                401.0,
+                246.8
+              ],
+              [
+                401.0,
+                273.2
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 235,
+            "t": "cue ball",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                260
+              ],
+              [
+                920,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                488.1,
+                236.0
+              ],
+              [
+                654.2,
+                15.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                668.6,
+                -3.5
+              ],
+              [
+                643.6,
+                7.7
+              ],
+              [
+                664.7,
+                23.6
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 718.6,
+            "y": 16.5,
+            "t": "cue",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                494.0,
+                278.1
+              ],
+              [
+                770.3,
+                486.3
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                789.5,
+                500.7
+              ],
+              [
+                778.2,
+                475.7
+              ],
+              [
+                762.3,
+                496.8
+              ]
+            ],
+            "fill": "#b48cff",
+            "stroke": "#b48cff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 759.5,
+            "y": 480.7,
+            "t": "target",
+            "color": "#b48cff",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "arc",
+            "cx": 470,
+            "cy": 260,
+            "r": 110,
+            "a0": 0,
+            "a1": -53,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 205,
+            "t": "53°",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "arc",
+            "cx": 470,
+            "cy": 260,
+            "r": 140,
+            "a0": 0,
+            "a1": 37,
+            "color": "#b48cff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 645,
+            "y": 330,
+            "t": "37°",
+            "color": "#b48cff",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 440,
+            "t": "53° + 37° = 90°",
+            "color": "#ffcc33",
+            "size": 36,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Elastic, equal masses, one at rest: paths at 90°",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Most collisions are not head-on. In two dimensions, momentum is conserved separately along x and along y. A billiard player strikes a target ball, at rest, with a cue ball of the same mass.",
+          "show": "Momentum along *x and y*",
+          "audio": "videos/P11-05-04-EN/audio/s07_l00.mp3",
+          "seconds": 11.4
+        },
+        {
+          "say": "The target heads for a corner pocket at thirty-seven degrees. If the collision is elastic, the cue ball goes off at fifty-three degrees on the other side.",
+          "show": "37° and *53°*",
+          "audio": "videos/P11-05-04-EN/audio/s07_l01.mp3",
+          "seconds": 8.832
+        },
+        {
+          "say": "Thirty-seven plus fifty-three is ninety. That's a general rule: when two equal masses have a glancing elastic collision, with one at rest, they move off at right angles to each other.",
+          "show": "Equal masses: *right angles*",
+          "tone": "key",
+          "audio": "videos/P11-05-04-EN/audio/s07_l02.mp3",
+          "seconds": 11.544
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "P = W/t;  P = F · v;  1 hp = 746 W",
+          "Momentum: conserved in all collisions",
+          "Elastic: K conserved;  sticking: K lost",
+          "Equal masses: swap speeds, or 90° apart"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Power is the rate of doing work, P equals F dot v, measured in watts, and a kilowatt hour is energy. In every collision, momentum is conserved. In an elastic one, kinetic energy is conserved too. When bodies stick together, kinetic energy is always lost. And equal masses swap speeds head-on, or fly apart at right angles in a glancing elastic collision.",
+          "show": "Power and collisions, *recapped*",
+          "tone": "quick",
+          "audio": "videos/P11-05-04-EN/audio/s08_l00.mp3",
+          "seconds": 21.72
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "That wraps up work, energy and power.",
+          "show": "Work, energy, *power*: done!",
+          "audio": "videos/P11-05-04-EN/audio/s09_l00.mp3",
+          "seconds": 2.712
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-05-04-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

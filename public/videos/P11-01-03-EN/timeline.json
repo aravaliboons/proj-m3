@@ -1,0 +1,607 @@
+{
+  "id": "P11-01-03-EN",
+  "format": "long",
+  "title": "Dimensions: Check Any Formula in Seconds",
+  "sources": [
+    "NCERT Physics Part I, Units and Measurement (keph101, Reprint 2026-27): 1.4 dimensions describe the nature of a quantity; seven base quantities = seven dimensions [L], [M], [T], [A], [K], [cd], [mol]; dimensions = powers to which base quantities are raised; mechanics needs only [L], [M], [T]; volume [L^3], zero dimension in mass and time; force = mass x length / time^2 = [M L T^-2]; magnitudes not considered: change in velocity, initial, average, final velocity and speed all [L T^-1]; 1.5 dimensional formula: volume [M0 L3 T0], speed [M0 L T-1], acceleration [M0 L T-2], mass density [M L-3 T0]; dimensional equation [V] = ..., [F] = [M L T-2]; 1.6 only quantities with the same dimensions can be added or subtracted; units and dimensions treated like algebraic symbols; 1.6.1 principle of homogeneity: if the dimensions of all terms are not the same, the equation is wrong; check x = x0 + v0 t + (1/2) a t^2: every term [L]; consistency does not guarantee correctness (uncertain to the extent of dimensionless factors); arguments of trigonometric, logarithmic, exponential functions must be dimensionless; pure numbers, ratios like angle, refractive index have no dimensions; Example 1.3: (1/2) m v^2 = m g h, both sides [M L2 T-2]; Example 1.4: K = m^2 v^3 [M2 L3 T-3], (1/2) m v^2 and (3/16) m v^2 [M L2 T-2], m a [M L T-2], (1/2) m v^2 + m a no proper dimensions; (a), (c), (e) ruled out; dimensions can't choose between (b) and (d); 1.6.2 deducing relations (up to three quantities, product form): Example 1.5 pendulum T = k l^x g^y m^z, x + y = 0, -2y = 1, z = 0, so x = 1/2, y = -1/2, z = 0, T = k sqrt(l/g), actually k = 2 pi; dimensionless constants can't be found; the method can't distinguish quantities with the same dimensions"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Test a formula with no numbers",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "Somebody hands you a formula and you can't remember if it's right. Is there a way to catch a wrong one without plugging in a single number? There is, and it only needs three letters: M, L and T.",
+          "show": "Catch a wrong formula *fast*",
+          "tone": "question",
+          "audio": "videos/P11-01-03-EN/audio/s00_l00.mp3",
+          "seconds": 11.088
+        },
+        {
+          "say": "Welcome to CollegeLancer, friends. Our subject today is dimensions, and how to use them to check and even build equations.",
+          "show": "The power of *dimensions*",
+          "audio": "videos/P11-01-03-EN/audio/s00_l01.mp3",
+          "seconds": 7.152
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Seven dimensions",
+      "data": {
+        "headers": [
+          "Base quantity",
+          "Dimension"
+        ],
+        "rows": [
+          [
+            "Length",
+            "[L]"
+          ],
+          [
+            "Mass",
+            "[M]"
+          ],
+          [
+            "Time",
+            "[T]"
+          ],
+          [
+            "Electric current",
+            "[A]"
+          ],
+          [
+            "Thermodynamic temperature",
+            "[K]"
+          ],
+          [
+            "Luminous intensity",
+            "[cd]"
+          ],
+          [
+            "Amount of substance",
+            "[mol]"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Every derived quantity is a combination of seven base quantities. We call them the seven dimensions of the physical world, and write each in square brackets: length L, mass M, time T, electric current A, temperature K, luminous intensity c d, and amount of substance mol.",
+          "show": "Seven base *dimensions*",
+          "tone": "key",
+          "audio": "videos/P11-01-03-EN/audio/s01_l00.mp3",
+          "seconds": 19.056
+        },
+        {
+          "say": "The dimensions of a quantity are the powers to which these base quantities are raised. And in mechanics, we only ever need three of them: L, M and T.",
+          "show": "Mechanics: just *M, L, T*",
+          "audio": "videos/P11-01-03-EN/audio/s01_l01.mp3",
+          "seconds": 9.192
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Building a dimensional formula",
+      "data": {
+        "formula": "[F] = [M L T⁻²]",
+        "size": 110,
+        "terms": [
+          [
+            "Volume",
+            "[M⁰ L³ T⁰]"
+          ],
+          [
+            "Speed",
+            "[M⁰ L T⁻¹]"
+          ],
+          [
+            "Acceleration",
+            "[M⁰ L T⁻²]"
+          ],
+          [
+            "Mass density",
+            "[M L⁻³ T⁰]"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Volume is length times breadth times height: three lengths. So its dimensions are L cubed, with zero power of mass and zero power of time.",
+          "show": "Volume: *[M⁰ L³ T⁰]*",
+          "audio": "videos/P11-01-03-EN/audio/s02_l00.mp3",
+          "seconds": 8.736
+        },
+        {
+          "say": "Force is mass times acceleration, that is, mass times length divided by time squared. So force has dimensions M L T to the minus two: one in mass, one in length, minus two in time.",
+          "show": "[F] = [M L T⁻²]",
+          "tone": "key",
+          "audio": "videos/P11-01-03-EN/audio/s02_l01.mp3",
+          "seconds": 13.008
+        },
+        {
+          "say": "Notice that size doesn't matter here, only the kind of quantity. Initial velocity, final velocity, average velocity, a change in velocity and speed are all length over time: L T to the minus one.",
+          "show": "All velocities: *[L T⁻¹]*",
+          "audio": "videos/P11-01-03-EN/audio/s02_l02.mp3",
+          "seconds": 12.576
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "One rule: like with like",
+      "data": {
+        "headers": [
+          "Term",
+          "Dimensions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "x",
+            "[L]",
+            "[L]"
+          ],
+          [
+            "x₀",
+            "[L]",
+            "[L]"
+          ],
+          [
+            "v₀ t",
+            "[L T⁻¹] [T]",
+            "[L]"
+          ],
+          [
+            "½ a t²",
+            "[L T⁻²] [T²]",
+            "[L]"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "x = x₀ + v₀t + ½at²  ✓"
+      },
+      "lines": [
+        {
+          "say": "Here is the key rule. You can add or subtract two quantities only if they have the same dimensions. You can't add a velocity to a force. This is the principle of homogeneity of dimensions.",
+          "show": "Add only *like quantities*",
+          "tone": "key",
+          "audio": "videos/P11-01-03-EN/audio/s03_l00.mp3",
+          "seconds": 11.928
+        },
+        {
+          "say": "Let's test x equals x nought plus v nought t plus one half a t squared. x and x nought are lengths. v nought t is L T to the minus one times T: a length. One half a t squared is L T to the minus two times T squared: again a length.",
+          "show": "Every term: *[L]*",
+          "audio": "videos/P11-01-03-EN/audio/s03_l01.mp3",
+          "seconds": 15.744
+        },
+        {
+          "say": "Every term has the dimension of length, the same as the left side. So the equation is dimensionally correct.",
+          "show": "Dimensionally *consistent*",
+          "audio": "videos/P11-01-03-EN/audio/s03_l02.mp3",
+          "seconds": 6.288
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Is ½ m v² = m g h possible?",
+      "data": {
+        "headers": [
+          "Side",
+          "Dimensions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "½ m v²",
+            "[M] [L T⁻¹]²",
+            "[M L² T⁻²]"
+          ],
+          [
+            "m g h",
+            "[M] [L T⁻²] [L]",
+            "[M L² T⁻²]"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the puzzle from the start. The left side, one half m v squared, is M times L T to the minus one, squared: M L squared T to the minus two.",
+          "show": "Left: *[M L² T⁻²]*",
+          "audio": "videos/P11-01-03-EN/audio/s04_l00.mp3",
+          "seconds": 9.432
+        },
+        {
+          "say": "The right side, m g h, is M times L T to the minus two times L: also M L squared T to the minus two. Both sides match, so the equation passes the test.",
+          "show": "Right: *[M L² T⁻²]*  ✓",
+          "audio": "videos/P11-01-03-EN/audio/s04_l01.mp3",
+          "seconds": 10.872
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Five guesses for kinetic energy",
+      "data": {
+        "headers": [
+          "Formula",
+          "Dimensions",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "m² v³",
+            "[M² L³ T⁻³]",
+            "✗"
+          ],
+          [
+            "m a",
+            "[M L T⁻²]",
+            "✗"
+          ],
+          [
+            "½ m v² + m a",
+            "mixed",
+            "✗"
+          ],
+          [
+            "½ m v²",
+            "[M L² T⁻²]",
+            "passes ✓"
+          ],
+          [
+            "(3/16) m v²",
+            "[M L² T⁻²]",
+            "passes ✓"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "footer": "Kinetic energy: [M L² T⁻²]"
+      },
+      "lines": [
+        {
+          "say": "Kinetic energy has dimensions M L squared T to the minus two. Five formulas are proposed. m squared v cubed gives M squared L cubed T to the minus three: wrong. m a gives M L T to the minus two: wrong.",
+          "show": "Wrong dimensions: *ruled out*",
+          "audio": "videos/P11-01-03-EN/audio/s05_l00.mp3",
+          "seconds": 13.656
+        },
+        {
+          "say": "One half m v squared plus m a adds two different kinds of quantity, so it has no proper dimensions at all: ruled out.",
+          "show": "Mixed terms: *ruled out*",
+          "audio": "videos/P11-01-03-EN/audio/s05_l01.mp3",
+          "seconds": 7.44
+        },
+        {
+          "say": "But one half m v squared and three sixteenths m v squared both pass! Dimensions can't tell which is right. Only the definition of kinetic energy can: it is one half m v squared. So a wrong-dimension equation must be wrong, but passing the test doesn't prove an equation right.",
+          "show": "Passing ≠ *proved right*",
+          "tone": "emph",
+          "audio": "videos/P11-01-03-EN/audio/s05_l02.mp3",
+          "seconds": 17.496
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Building the pendulum formula",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                70
+              ],
+              [
+                480,
+                70
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                70
+              ],
+              [
+                330,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                70
+              ],
+              [
+                442.4,
+                348.2
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 442.4,
+            "cy": 348.2,
+            "r": 30,
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 370,
+            "y": 220,
+            "t": "l",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 492.4,
+            "y": 360.2,
+            "t": "m",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442.4,
+                388.2
+              ],
+              [
+                442.4,
+                468.2
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                442.4,
+                488.2
+              ],
+              [
+                432.4,
+                468.2
+              ],
+              [
+                452.4,
+                468.2
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 468.4,
+            "y": 458.2,
+            "t": "g",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 130,
+            "t": "T = k lˣ gʸ mᶻ",
+            "color": "#ffcc33",
+            "size": 50,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 230,
+            "t": "x + y = 0",
+            "color": "#e8ecff",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 285,
+            "t": "−2y = 1",
+            "color": "#e8ecff",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 340,
+            "t": "z = 0",
+            "color": "#e8ecff",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 440,
+            "t": "T = k √(l / g)",
+            "color": "#7ee787",
+            "size": 52,
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Assume T depends on l, g and m",
+            "line": 0
+          },
+          {
+            "t": "Equate the powers of L, T and M",
+            "line": 1
+          },
+          {
+            "t": "The mass drops out;  in fact k = 2π",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Dimensions can even build a formula. Suppose a pendulum's period T depends on the string's length l, the bob's mass m, and the acceleration due to gravity g. Write T as k times l to the x, g to the y, m to the z, where k has no dimensions.",
+          "show": "Guess a *product form*",
+          "audio": "videos/P11-01-03-EN/audio/s06_l00.mp3",
+          "seconds": 15.864
+        },
+        {
+          "say": "Match powers on both sides. Length: x plus y equals zero. Time: minus two y equals one. Mass: z equals zero. So x is one half, y is minus one half, and z is zero.",
+          "show": "Match the *powers*",
+          "tone": "key",
+          "audio": "videos/P11-01-03-EN/audio/s06_l01.mp3",
+          "seconds": 14.904
+        },
+        {
+          "say": "That gives T equals k times the square root of l over g. The mass drops out completely! The actual value of k is two pi, but dimensions can't tell us that.",
+          "show": "T = k √(l/g)",
+          "tone": "key",
+          "audio": "videos/P11-01-03-EN/audio/s06_l02.mp3",
+          "seconds": 11.28
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "What dimensions can't do",
+      "data": {
+        "bullets": [
+          "Can't find dimensionless constants (like 2π)",
+          "Can't tell apart quantities with the same dimensions",
+          "Arguments of sin, log, exp: dimensionless",
+          "Angle, refractive index: no dimensions"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "So dimensional analysis has limits. It can't find pure-number constants like two pi. And it can't tell apart two quantities that happen to have the same dimensions.",
+          "show": "Can't find *k*",
+          "audio": "videos/P11-01-03-EN/audio/s07_l00.mp3",
+          "seconds": 9.144
+        },
+        {
+          "say": "Also, whatever goes inside a sine, a log or an exponential must be dimensionless. Pure numbers and ratios of like quantities, such as an angle or a refractive index, have no dimensions at all.",
+          "show": "Inside sin, log, exp: *no dimensions*",
+          "tone": "emph",
+          "audio": "videos/P11-01-03-EN/audio/s07_l01.mp3",
+          "seconds": 12.96
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Force: [M L T⁻²],  speed: [L T⁻¹]",
+          "Homogeneity: all terms, same dimensions",
+          "Fails → wrong;  passes → not proved",
+          "Pendulum: T = k √(l/g)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Dimensions are the powers of the base quantities in a quantity, like M L T to the minus two for force. Only like quantities can be added, so every term in a correct equation has the same dimensions. A failed test proves an equation wrong; a passed test proves nothing more. And with a product guess, dimensions can even give a relation, like the pendulum's period, up to a constant.",
+          "show": "Dimensions, *wrapped up*",
+          "tone": "quick",
+          "audio": "videos/P11-01-03-EN/audio/s08_l00.mp3",
+          "seconds": 21.504
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "That's it for today!",
+      "lines": [
+        {
+          "say": "Next we start moving: speed, velocity and motion along a straight line.",
+          "show": "Next: *motion in a line*",
+          "audio": "videos/P11-01-03-EN/audio/s09_l00.mp3",
+          "seconds": 4.8
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-01-03-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

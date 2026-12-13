@@ -1,0 +1,1319 @@
+{
+ "id": "P11-08-02-EN",
+ "format": "long",
+ "title": "Reading the Stress-Strain Curve",
+ "sources": [
+  "NCERT Physics Part II, Mechanical Properties of Solids (keph201, Reprint 2026-27): Introduction asks why glass is brittle while brass is not; Stress-strain curve: standard tensile test, a test cylinder or wire is stretched, applied force increased in steps, change in length noted, stress plotted against strain; analogous graphs for compression and shear; curves vary from material to material; typical metal: O to A linear, Hooke's law obeyed, body regains original dimensions (elastic); A to B stress and strain not proportional but body still returns; B = yield point (elastic limit), stress = yield strength sigma_y; beyond B strain increases rapidly even for a small change in stress (B to D); load removed at C between B and D: body does not regain dimensions, strain not zero at zero stress, permanent set, plastic deformation; D = ultimate tensile strength sigma_u; beyond D additional strain even with reduced force, fracture at E; D and E close = brittle, far apart = ductile; rubber can be pulled to several times its length and still return; elastic tissue of aorta: very large elastic region, does not obey Hooke's law over most of it, no well-defined plastic region; tissue of aorta, rubber = elastomers; Points to ponder: Hooke's law valid only in the linear part; Applications: crane of 10 tonne capacity, extension must not exceed the elastic limit, mild steel yield strength about 300e6 N/m^2, A >= Mg/sigma_y = 3.3e-4 m^2, radius about 1 cm, safety margin about ten times the load -> radius about 3 cm, ropes are thin wires braided together for ease in manufacture, flexibility and strength; maximum height of a mountain ~10 km: base stress h rho g with a shear component, elastic limit of typical rock 30e7 N/m^2, rho = 3e3 kg/m^3, h = 10 km, more than the height of Mt. Everest"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Snap or stretch?",
+   "data": {
+    "emoji": "📈"
+   },
+   "lines": [
+    {
+     "say": "Why does glass snap suddenly, while brass is not brittle at all? The answer begins with one graph: how a material stretches as the load grows.",
+     "show": "Why is glass *brittle*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Let's read the stress-strain curve, point by point, from the first stretch to the final break.",
+     "show": "Reading the *stress-strain curve*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The tensile test",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        380,
+        30
+       ],
+       [
+        620,
+        30
+       ],
+       [
+        620,
+        60
+       ],
+       [
+        380,
+        60
+       ]
+      ],
+      "fill": "#b9c3ff44",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        60
+       ],
+       [
+        500,
+        300
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        450,
+        300
+       ],
+       [
+        550,
+        300
+       ],
+       [
+        550,
+        360
+       ],
+       [
+        450,
+        360
+       ]
+      ],
+      "fill": "#ffcc3344",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 342,
+      "t": "F",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        450,
+        360
+       ],
+       [
+        550,
+        360
+       ],
+       [
+        550,
+        400
+       ],
+       [
+        450,
+        400
+       ]
+      ],
+      "fill": "#ffcc3344",
+      "stroke": "#ffcc33",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        450,
+        400
+       ],
+       [
+        550,
+        400
+       ],
+       [
+        550,
+        440
+       ],
+       [
+        450,
+        440
+       ]
+      ],
+      "fill": "#ffcc3344",
+      "stroke": "#ffcc33",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 600,
+      "y": 180,
+      "t": "length grows by ΔL",
+      "color": "#4fd1ff",
+      "size": 30,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 400,
+      "y": 400,
+      "t": "load added step by step",
+      "color": "#ffcc33",
+      "size": 28,
+      "line": 1,
+      "anchor": "end"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Stress = F / A against strain = ΔL / L",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "In a standard test, a wire or a test cylinder is stretched by an applied force. The force is increased in steps, and each time the change in length is noted.",
+     "show": "Load it *step by step*"
+    },
+    {
+     "say": "Then stress is plotted against strain. Similar graphs can be made for compression and for shear, and the curve is different for every material.",
+     "show": "Plot *stress vs strain*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The elastic region",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        440
+       ],
+       [
+        932.0,
+        440.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        950,
+        440
+       ],
+       [
+        932.0,
+        450.8
+       ],
+       [
+        932.0,
+        429.2
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        440
+       ],
+       [
+        100.0,
+        48.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        100,
+        30
+       ],
+       [
+        110.8,
+        48.0
+       ],
+       [
+        89.2,
+        48.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 940,
+      "y": 485,
+      "t": "strain",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 115,
+      "y": 40,
+      "t": "stress",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        440
+       ],
+       [
+        250,
+        200
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 100,
+      "y": 440,
+      "color": "#b9c3ff",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 80,
+      "y": 470,
+      "t": "O",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "dot",
+      "x": 250,
+      "y": 200,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 275,
+      "y": 225,
+      "t": "A",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        200
+       ],
+       [
+        270,
+        180
+       ],
+       [
+        290,
+        168
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 290,
+      "y": 168,
+      "color": "#7ee787",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 290,
+      "y": 145,
+      "t": "B",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        168
+       ],
+       [
+        290,
+        168
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 2,
+      "line": 1,
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 110,
+      "y": 158,
+      "t": "σy",
+      "color": "#7ee787",
+      "size": 30,
+      "line": 1,
+      "anchor": "start"
+     }
+    ],
+    "tags": [
+     {
+      "t": "O to A: straight line, Hooke's law",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "t": "B: yield point;  stress there = yield strength σy",
+      "line": 1,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here is a typical curve for a metal. From O to A it is a straight line. Hooke's law is obeyed, and when the load is removed, the wire goes back to its original length. The solid behaves as an elastic body.",
+     "show": "O to A: *Hooke's law*",
+     "tone": "key"
+    },
+    {
+     "say": "From A to B, stress and strain are no longer proportional, but the body still returns to its original size when unloaded. Point B is the yield point, also called the elastic limit. The stress there is the yield strength.",
+     "show": "B: *yield point* (elastic limit)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Into the plastic region",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        440
+       ],
+       [
+        932.0,
+        440.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        950,
+        440
+       ],
+       [
+        932.0,
+        450.8
+       ],
+       [
+        932.0,
+        429.2
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        440
+       ],
+       [
+        100.0,
+        48.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        100,
+        30
+       ],
+       [
+        110.8,
+        48.0
+       ],
+       [
+        89.2,
+        48.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 940,
+      "y": 485,
+      "t": "strain",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 115,
+      "y": 40,
+      "t": "stress",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        440
+       ],
+       [
+        250,
+        200
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250,
+        200
+       ],
+       [
+        270,
+        180
+       ],
+       [
+        290,
+        168
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 250,
+      "y": 228,
+      "t": "A",
+      "color": "#ffcc33",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 290,
+      "y": 145,
+      "t": "B",
+      "color": "#7ee787",
+      "size": 30,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        290,
+        168
+       ],
+       [
+        330,
+        155
+       ],
+       [
+        380,
+        142
+       ],
+       [
+        420,
+        133
+       ],
+       [
+        480,
+        118
+       ],
+       [
+        540,
+        106
+       ],
+       [
+        600,
+        98
+       ],
+       [
+        650,
+        95
+       ]
+      ],
+      "color": "#ff9f43",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 420,
+      "y": 133,
+      "color": "#b48cff",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 420,
+      "y": 112,
+      "t": "C",
+      "color": "#b48cff",
+      "size": 32,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        420,
+        133
+       ],
+       [
+        228,
+        440
+       ]
+      ],
+      "color": "#b48cff",
+      "w": 3,
+      "line": 1,
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 228,
+      "y": 480,
+      "t": "permanent set",
+      "color": "#b48cff",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "dot",
+      "x": 650,
+      "y": 95,
+      "color": "#ffcc33",
+      "line": 2,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 650,
+      "y": 70,
+      "t": "D",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 2,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        100,
+        95
+       ],
+       [
+        650,
+        95
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 2,
+      "line": 2,
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 110,
+      "y": 85,
+      "t": "σu",
+      "color": "#ffcc33",
+      "size": 30,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        650,
+        95
+       ],
+       [
+        700,
+        100
+       ],
+       [
+        750,
+        115
+       ],
+       [
+        800,
+        140
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 6,
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 800,
+      "y": 140,
+      "color": "#ff6b6b",
+      "line": 2,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 830,
+      "y": 140,
+      "t": "E",
+      "color": "#ff6b6b",
+      "size": 32,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 800,
+      "y": 185,
+      "t": "fracture",
+      "color": "#ff6b6b",
+      "size": 28,
+      "line": 2,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "B to D: plastic region",
+      "line": 0,
+      "color": "#ff9f43"
+     },
+     {
+      "t": "Unloaded at C: strain stays, permanent set",
+      "line": 1,
+      "color": "#b48cff"
+     },
+     {
+      "t": "D: ultimate tensile strength σu;  E: fracture",
+      "line": 2,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Push the load past B, and the strain shoots up, even for a small rise in stress. That's the stretch from B to D.",
+     "show": "Past B: strain *shoots up*"
+    },
+    {
+     "say": "Remove the load at some point C, and the wire does not come back. Even at zero stress, some strain remains. This is called a permanent set, and the deformation is plastic.",
+     "show": "Unload at C: *permanent set*",
+     "tone": "emph"
+    },
+    {
+     "say": "Point D is the highest stress, the ultimate tensile strength. Beyond D, the wire keeps stretching even with a smaller force, and finally it breaks at E. That's fracture.",
+     "show": "D: *ultimate strength*;  E: fracture",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "Brittle or ductile?",
+   "data": {
+    "xLabel": "strain",
+    "yLabel": "stress",
+    "originX": 0.0,
+    "originY": 0.0,
+    "curves": [
+     {
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.25,
+        0.7
+       ],
+       [
+        0.29,
+        0.77
+       ],
+       [
+        0.33,
+        0.8
+       ],
+       [
+        0.36,
+        0.76
+       ]
+      ],
+      "label": "brittle",
+      "line": 0,
+      "labelAt": 1.0,
+      "color": "#4fd1ff"
+     },
+     {
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.18,
+        0.45
+       ],
+       [
+        0.24,
+        0.52
+       ],
+       [
+        0.4,
+        0.58
+       ],
+       [
+        0.55,
+        0.62
+       ],
+       [
+        0.7,
+        0.63
+       ],
+       [
+        0.82,
+        0.6
+       ],
+       [
+        0.92,
+        0.52
+       ]
+      ],
+      "label": "ductile",
+      "line": 1,
+      "labelAt": 1.0,
+      "color": "#ff9f43"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now compare where D and E sit. If the ultimate strength and the fracture point are close together, the material is brittle: it breaks soon after its strongest point.",
+     "show": "D and E close: *brittle*",
+     "tone": "key"
+    },
+    {
+     "say": "If they are far apart, the material is ductile: it can stretch a long way in the plastic region before it breaks.",
+     "show": "D and E far apart: *ductile*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "Elastomers",
+   "data": {
+    "xLabel": "strain",
+    "yLabel": "stress",
+    "originX": 0.0,
+    "originY": 0.0,
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.045,
+        0.00210625
+       ],
+       [
+        0.09,
+        0.00485
+       ],
+       [
+        0.135,
+        0.00886875
+       ],
+       [
+        0.18,
+        0.0148
+       ],
+       [
+        0.225,
+        0.02328125
+       ],
+       [
+        0.27,
+        0.034949999999999995
+       ],
+       [
+        0.315,
+        0.05044374999999999
+       ],
+       [
+        0.36,
+        0.07040000000000002
+       ],
+       [
+        0.40499999999999997,
+        0.09545625
+       ],
+       [
+        0.45,
+        0.12625
+       ],
+       [
+        0.495,
+        0.16341875000000003
+       ],
+       [
+        0.54,
+        0.20759999999999995
+       ],
+       [
+        0.5850000000000001,
+        0.25943125
+       ],
+       [
+        0.63,
+        0.3195499999999999
+       ],
+       [
+        0.675,
+        0.38859374999999996
+       ],
+       [
+        0.72,
+        0.46720000000000006
+       ],
+       [
+        0.765,
+        0.5560062499999999
+       ],
+       [
+        0.8099999999999999,
+        0.6556500000000001
+       ],
+       [
+        0.8550000000000001,
+        0.7667687499999999
+       ],
+       [
+        0.9,
+        0.89
+       ]
+      ],
+      "label": "aorta tissue",
+      "line": 1,
+      "labelAt": 0.75
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Not every material behaves like a metal. Rubber can be pulled to several times its original length and still return to its original shape.",
+     "show": "Rubber: stretches *several times*"
+    },
+    {
+     "say": "The elastic tissue of the aorta, the large vessel carrying blood from the heart, gives a curve like this. Its elastic region is very large, yet it does not obey Hooke's law over most of it, and there is no well-defined plastic region.",
+     "show": "Huge elastic range, *not* Hooke's law"
+    },
+    {
+     "say": "Materials like this, which can be stretched to large strains, are called elastomers.",
+     "show": "These are *elastomers*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The curve at a glance",
+   "data": {
+    "headers": [
+     "Part",
+     "What happens"
+    ],
+    "rows": [
+     [
+      "O to A",
+      "straight line: Hooke's law"
+     ],
+     [
+      "A to B",
+      "not proportional, still elastic"
+     ],
+     [
+      "B",
+      "yield point (elastic limit)"
+     ],
+     [
+      "B to D",
+      "plastic: permanent set"
+     ],
+     [
+      "D",
+      "ultimate tensile strength"
+     ],
+     [
+      "E",
+      "fracture"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here is the whole curve in one table. One exam point: Hooke's law holds only in the straight, linear part of the curve, from O to A.",
+     "show": "Hooke's law: *only O to A*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Why the yield point matters",
+   "data": {
+    "steps": [
+     {
+      "text": "Load 10⁴ kg",
+      "line": 0
+     },
+     {
+      "text": "A ≥ Mg / σy",
+      "via": "σy ≈ 3×10⁸ Pa",
+      "line": 1
+     },
+     {
+      "text": "r ≈ 1 cm",
+      "line": 1
+     },
+     {
+      "text": "r ≈ 3 cm",
+      "via": "safety ×10",
+      "line": 2
+     }
+    ],
+    "note": "Many thin wires braided together",
+    "noteLine": 2
+   },
+   "lines": [
+    {
+     "say": "The yield strength is what engineers design with. Say a crane must lift ten tonnes, that's ten thousand kilograms. The load must never stretch its steel rope past the elastic limit, or the rope would be permanently deformed.",
+     "show": "Stay below the *elastic limit*"
+    },
+    {
+     "say": "So the rope's area must be at least the weight divided by the yield strength. Mild steel yields at about three hundred million pascal, which gives about three point three times ten to the minus four square metres: a radius of about one centimetre.",
+     "show": "A ≥ *Mg / σy*",
+     "tone": "key"
+    },
+    {
+     "say": "Engineers add a safety margin of about ten times the load, so a rope of radius about three centimetres is used. And a single wire that thick would be a rigid rod, so ropes are made of many thin wires braided together, for flexibility and strength.",
+     "show": "Safety margin: radius *≈ 3 cm*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "How tall can a mountain be?",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        230,
+        440
+       ],
+       [
+        500,
+        70
+       ],
+       [
+        770,
+        440
+       ]
+      ],
+      "fill": "#7ee78722",
+      "stroke": "#7ee787",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        150,
+        440
+       ],
+       [
+        850,
+        440
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        830,
+        70
+       ],
+       [
+        830,
+        440
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        810,
+        70
+       ],
+       [
+        850,
+        70
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 845,
+      "y": 260,
+      "t": "h",
+      "color": "#ffcc33",
+      "size": 34,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        300
+       ],
+       [
+        500.0,
+        407.0
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500,
+        425
+       ],
+       [
+        489.2,
+        407.0
+       ],
+       [
+        510.8,
+        407.0
+       ]
+      ],
+      "fill": "#ff6b6b",
+      "stroke": "#ff6b6b",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 520,
+      "y": 380,
+      "t": "stress ≈ hρg",
+      "color": "#ff6b6b",
+      "size": 30,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 40,
+      "t": "elastic limit of rock ≈ 30 × 10⁷ N m⁻²",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "hρg = elastic limit  →  h ≈ 10 km",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The same idea limits mountains. At the base of a mountain of height h, the weight of the rock above gives a stress of about h rho g, and it acts with a shear component, so the rock could flow.",
+     "show": "Base stress *≈ h ρ g*"
+    },
+    {
+     "say": "A typical rock has an elastic limit of about thirty times ten to the power seven newton per square metre. With a rock density of three thousand kilograms per cubic metre, h comes out to about ten kilometres. That's more than the height of Mount Everest!",
+     "show": "Maximum height *≈ 10 km*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "O–A: linear;  B: yield point",
+     "Past B: plastic, permanent set",
+     "D: ultimate strength;  E: fracture",
+     "Brittle: D, E close;  ductile: far apart",
+     "Elastomers: rubber, aorta tissue"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. A straight start where Hooke's law holds, then the yield point, the plastic region with its permanent set, the ultimate strength at D and fracture at E. Close D and E means brittle, far apart means ductile. And elastomers stretch hugely without following Hooke's law.",
+     "show": "One curve, *whole story*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next up: Young's modulus, shear modulus, bulk modulus and Poisson's ratio.",
+     "show": "Next: the *elastic moduli*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

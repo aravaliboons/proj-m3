@@ -1,0 +1,255 @@
+{
+ "id": "P11-02-S02-EN",
+ "format": "short",
+ "title": "Why Does Stopping Distance Grow So Fast?",
+ "sources": [
+  "NCERT Physics Part I, Motion in a Straight Line (keph102, Reprint 2026-27): Example 2.6 stopping distance = distance travelled after the brakes are applied, depends on initial velocity v0 and deceleration; from v^2 = v0^2 + 2 a x with v = 0: ds = -v0^2 / 2a; proportional to the square of the initial velocity; doubling the initial velocity increases the stopping distance by a factor of 4 (same deceleration); car data: 10 m, 20 m, 34 m, 50 m at 11, 15, 20, 25 m/s, nearly consistent; important for speed limits, e.g. school zones"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Twice as fast, how far to stop?",
+   "data": {
+    "emoji": "🛑"
+   },
+   "lines": [
+    {
+     "say": "Drive twice as fast, and you might guess you need twice the distance to stop. Physics says it's much worse than that.",
+     "show": "2× speed = 2× distance? *No!*",
+     "tone": "question"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The square law",
+   "data": {
+    "items": [
+     {
+      "k": "text",
+      "x": 40,
+      "y": 90,
+      "t": "speed v",
+      "color": "#4fd1ff",
+      "size": 36,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        40,
+        120
+       ],
+       [
+        190,
+        120
+       ],
+       [
+        190,
+        180
+       ],
+       [
+        40,
+        180
+       ]
+      ],
+      "fill": "#4fd1ff66",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 210,
+      "y": 162,
+      "t": "d",
+      "color": "#4fd1ff",
+      "size": 40,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 40,
+      "y": 290,
+      "t": "speed 2v",
+      "color": "#ff6b6b",
+      "size": 36,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        40,
+        320
+       ],
+       [
+        640,
+        320
+       ],
+       [
+        640,
+        380
+       ],
+       [
+        40,
+        380
+       ]
+      ],
+      "fill": "#ff6b6b66",
+      "stroke": "#ff6b6b",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 560,
+      "y": 290,
+      "t": "4d",
+      "color": "#ff6b6b",
+      "size": 44,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        190,
+        316
+       ],
+       [
+        190,
+        384
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 2,
+      "line": 1,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        340,
+        316
+       ],
+       [
+        340,
+        384
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 2,
+      "line": 1,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        490,
+        316
+       ],
+       [
+        490,
+        384
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 2,
+      "line": 1,
+      "dash": true
+     }
+    ],
+    "view": [
+     700,
+     420
+    ],
+    "tags": [
+     {
+      "t": "Same brakes, same deceleration",
+      "line": 0
+     },
+     {
+      "t": "2v → 4d",
+      "line": 1,
+      "color": "#ff6b6b"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "While braking, the car decelerates until its velocity is zero. Put v equal to zero in v squared equals v nought squared plus two a x, and the stopping distance is v nought squared divided by twice the deceleration.",
+     "show": "d = v₀² / 2|a|",
+     "tone": "key"
+    },
+    {
+     "say": "Distance depends on speed squared. So with the same brakes, doubling the speed makes the stopping distance four times longer.",
+     "show": "Double speed → *4× distance*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Real braking tests",
+   "data": {
+    "headers": [
+     "Speed",
+     "Braking distance"
+    ],
+    "rows": [
+     [
+      "11 m/s",
+      "10 m"
+     ],
+     [
+      "15 m/s",
+      "20 m"
+     ],
+     [
+      "20 m/s",
+      "34 m"
+     ],
+     [
+      "25 m/s",
+      "50 m"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Braking tests on one car fit this rule closely: ten metres at eleven metres per second, but fifty metres at twenty five. That's why speed limits are strict near schools.",
+     "show": "11 m/s: 10 m;  *25 m/s: 50 m*"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Stopping distance",
+   "lines": [
+    {
+     "say": "The three equations of motion behind this are in our full lesson on the channel.",
+     "show": "Full lesson on *our channel*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

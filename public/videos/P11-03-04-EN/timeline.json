@@ -1,0 +1,1253 @@
+{
+  "id": "P11-03-04-EN",
+  "format": "long",
+  "title": "Why Does Circular Motion Need Acceleration?",
+  "sources": [
+    "NCERT Physics Part I, Motion in a Plane (keph103, Reprint 2026-27): 3.10 uniform circular motion = circular path at constant speed, 'uniform' refers to the speed; velocity changes continuously in direction, so the object accelerates; velocity is along the tangent, perpendicular to the position vector; delta v found by the triangle law, perpendicular to delta r, directed towards the centre; as dt -> 0 the acceleration points to the centre at every point; similar triangles: |dv|/v = |dr|/R, |dr| = v dt, so ac = v^2/R; 'centripetal' (term proposed by Newton) from Greek 'centre-seeking'; analysis first published in 1673 by Christiaan Huygens; magnitude constant, direction changes, so not a constant vector; angular distance d theta, angular speed omega = d theta / dt; ds = R d theta, v = R omega; ac = omega^2 R; period T, frequency nu = 1/T; v = 2 pi R / T = 2 pi R nu; omega = 2 pi nu; ac = 4 pi^2 nu^2 R; Example 3.9: insect in a circular groove R = 12 cm, 7 revolutions in 100 s: omega = 0.44 rad/s, v = 5.3 cm/s, a = 2.3 cm/s^2 towards the centre, acceleration not a constant vector; points to ponder / 3.7: velocity is tangent to the path"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Steady speed, still accelerating?",
+      "data": {
+        "emoji": "🎡"
+      },
+      "lines": [
+        {
+          "say": "An object goes round and round a circle, and its speed never changes, not even a little. Physics still insists it is accelerating, every single moment. Where can that acceleration possibly come from?",
+          "show": "No speed change, *yet accelerating*",
+          "tone": "question",
+          "audio": "videos/P11-03-04-EN/audio/s00_l00.mp3",
+          "seconds": 12.072
+        },
+        {
+          "say": "Welcome to CollegeLancer, friends! Today: uniform circular motion and centripetal acceleration.",
+          "show": "Uniform *circular motion*",
+          "audio": "videos/P11-03-04-EN/audio/s00_l01.mp3",
+          "seconds": 6.432
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "What 'uniform' means",
+      "data": {
+        "bullets": [
+          "Circular path, constant speed",
+          "Velocity's direction changes continuously",
+          "Changing velocity = acceleration"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "When an object goes round a circle at constant speed, we call it uniform circular motion. The word uniform refers only to the speed.",
+          "show": "Uniform = *constant speed*",
+          "tone": "key",
+          "audio": "videos/P11-03-04-EN/audio/s01_l00.mp3",
+          "seconds": 9.216
+        },
+        {
+          "say": "But the velocity is a vector, and its direction keeps changing all the way round. A changing velocity means acceleration, so the object must be accelerating, even though its speed never changes.",
+          "show": "Direction changes → *acceleration*",
+          "tone": "emph",
+          "audio": "videos/P11-03-04-EN/audio/s01_l01.mp3",
+          "seconds": 12.288
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Velocity along the tangent",
+      "data": {
+        "items": [
+          {
+            "k": "circle",
+            "cx": 380,
+            "cy": 290,
+            "r": 170,
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 380,
+            "y": 290,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8,
+            "label": "C"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                290
+              ],
+              [
+                455.0,
+                160.1
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                465.0,
+                142.8
+              ],
+              [
+                463.7,
+                165.1
+              ],
+              [
+                446.3,
+                155.1
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 442.5,
+            "y": 240.4,
+            "t": "r",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                465.0,
+                142.8
+              ],
+              [
+                390.5,
+                99.8
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                369.7,
+                87.8
+              ],
+              [
+                396.5,
+                89.4
+              ],
+              [
+                384.5,
+                110.2
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 443.4,
+            "y": 105.3,
+            "t": "v",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 465.0,
+            "y": 142.8,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 491.0,
+            "y": 172.8,
+            "t": "P",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                290
+              ],
+              [
+                265.1,
+                193.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                249.8,
+                180.7
+              ],
+              [
+                271.5,
+                185.9
+              ],
+              [
+                258.7,
+                201.2
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 290.9,
+            "y": 265.4,
+            "t": "r′",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                249.8,
+                180.7
+              ],
+              [
+                194.5,
+                246.6
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                179.1,
+                265.0
+              ],
+              [
+                185.3,
+                238.9
+              ],
+              [
+                203.7,
+                254.3
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 174.4,
+            "y": 222.9,
+            "t": "v′",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 249.8,
+            "y": 180.7,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 271.8,
+            "y": 168.7,
+            "t": "P′",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 200,
+            "t": "|v| = |v′|",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 260,
+            "t": "direction differs",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Velocity: tangent to the path",
+            "line": 0
+          },
+          {
+            "t": "Speed same, direction changed",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "At any point P, the velocity is along the tangent to the circle, in the direction of motion. On a circle the tangent is perpendicular to the radius, so v is perpendicular to the position vector r.",
+          "show": "v ⊥ r: *along the tangent*",
+          "tone": "key",
+          "audio": "videos/P11-03-04-EN/audio/s02_l00.mp3",
+          "seconds": 13.296
+        },
+        {
+          "say": "A moment later, at P prime, the velocity v prime has the same size, but it has turned.",
+          "show": "Same size, *new direction*",
+          "audio": "videos/P11-03-04-EN/audio/s02_l01.mp3",
+          "seconds": 6.024
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Which way does Δv point?",
+      "data": {
+        "items": [
+          {
+            "k": "circle",
+            "cx": 380,
+            "cy": 290,
+            "r": 170,
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 380,
+            "y": 290,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8,
+            "label": "C"
+          },
+          {
+            "k": "dot",
+            "x": 465.0,
+            "y": 142.8,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "dot",
+            "x": 249.8,
+            "y": 180.7,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                465.0,
+                142.8
+              ],
+              [
+                390.5,
+                99.8
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                369.7,
+                87.8
+              ],
+              [
+                396.5,
+                89.4
+              ],
+              [
+                384.5,
+                110.2
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                249.8,
+                180.7
+              ],
+              [
+                194.5,
+                246.6
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                179.1,
+                265.0
+              ],
+              [
+                185.3,
+                238.9
+              ],
+              [
+                203.7,
+                254.3
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                800,
+                200
+              ],
+              [
+                682.2,
+                132.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                661.4,
+                120.0
+              ],
+              [
+                688.2,
+                121.6
+              ],
+              [
+                676.2,
+                142.4
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 740.7,
+            "y": 134.0,
+            "t": "v",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                800,
+                200
+              ],
+              [
+                712.6,
+                304.2
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                697.2,
+                322.6
+              ],
+              [
+                703.4,
+                296.5
+              ],
+              [
+                721.8,
+                311.9
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 788.6,
+            "y": 271.3,
+            "t": "v′",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                661.4,
+                120.0
+              ],
+              [
+                693.3,
+                300.9
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                697.2,
+                322.6
+              ],
+              [
+                682.5,
+                302.8
+              ],
+              [
+                704.2,
+                299.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 725.3,
+            "y": 227.3,
+            "t": "Δv",
+            "color": "#ff6b6b",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550.0,
+                290.0
+              ],
+              [
+                462.0,
+                290.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                440.0,
+                290.0
+              ],
+              [
+                462.0,
+                279.0
+              ],
+              [
+                462.0,
+                301.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380.0,
+                120.0
+              ],
+              [
+                380.0,
+                208.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                380.0,
+                230.0
+              ],
+              [
+                369.0,
+                208.0
+              ],
+              [
+                391.0,
+                208.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                210.0,
+                290.0
+              ],
+              [
+                298.0,
+                290.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                320.0,
+                290.0
+              ],
+              [
+                298.0,
+                301.0
+              ],
+              [
+                298.0,
+                279.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380.0,
+                460.0
+              ],
+              [
+                380.0,
+                372.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                380.0,
+                350.0
+              ],
+              [
+                391.0,
+                372.0
+              ],
+              [
+                369.0,
+                372.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.2,
+                169.8
+              ],
+              [
+                438.0,
+                232.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                422.4,
+                247.6
+              ],
+              [
+                430.2,
+                224.2
+              ],
+              [
+                445.8,
+                239.8
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                259.8,
+                169.8
+              ],
+              [
+                322.0,
+                232.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                337.6,
+                247.6
+              ],
+              [
+                314.2,
+                239.8
+              ],
+              [
+                329.8,
+                224.2
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                259.8,
+                410.2
+              ],
+              [
+                322.0,
+                348.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                337.6,
+                332.4
+              ],
+              [
+                329.8,
+                355.8
+              ],
+              [
+                314.2,
+                340.2
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.2,
+                410.2
+              ],
+              [
+                438.0,
+                348.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                422.4,
+                332.4
+              ],
+              [
+                445.8,
+                340.2
+              ],
+              [
+                430.2,
+                355.8
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 492,
+            "t": "a points to the centre",
+            "color": "#ff6b6b",
+            "size": 32,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Δv by the triangle law",
+            "line": 0
+          },
+          {
+            "t": "Acceleration points to the centre at every point",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Draw v and v prime from one point. The change, delta v, closes the triangle. Since each velocity is perpendicular to its radius, delta v turns out perpendicular to delta r, and it points towards the centre of the circle.",
+          "show": "Δv points *inward*",
+          "tone": "key",
+          "audio": "videos/P11-03-04-EN/audio/s03_l00.mp3",
+          "seconds": 16.296
+        },
+        {
+          "say": "Shrink the time interval to zero, and the average acceleration becomes the instantaneous acceleration. At every point of the circle, it points straight at the centre.",
+          "show": "a → *the centre*, always",
+          "audio": "videos/P11-03-04-EN/audio/s03_l01.mp3",
+          "seconds": 9.096
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "How big is it?",
+      "data": {
+        "formula": "a = v² / R",
+        "size": 120,
+        "terms": [
+          [
+            "Direction",
+            "towards the centre"
+          ],
+          [
+            "Similar triangles",
+            "|Δv| / v  =  |Δr| / R"
+          ],
+          [
+            "Constant vector?",
+            "no: direction turns"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "The triangle of position vectors and the triangle of velocities are similar, so delta v over v equals delta r over R. For a tiny interval, delta r is v delta t. Put it together, and the acceleration is v squared over R.",
+          "show": "a = v² / R",
+          "tone": "key",
+          "audio": "videos/P11-03-04-EN/audio/s04_l00.mp3",
+          "seconds": 16.44
+        },
+        {
+          "say": "Newton called it centripetal acceleration, from a Greek word meaning centre-seeking. Christiaan Huygens published a full analysis in sixteen seventy three.",
+          "show": "Centripetal = *centre-seeking*",
+          "audio": "videos/P11-03-04-EN/audio/s04_l01.mp3",
+          "seconds": 9.048
+        },
+        {
+          "say": "Its size, v squared over R, stays constant, but its direction keeps turning towards the centre. So centripetal acceleration is not a constant vector.",
+          "show": "Constant size, *not a constant vector*",
+          "tone": "emph",
+          "audio": "videos/P11-03-04-EN/audio/s04_l02.mp3",
+          "seconds": 10.248
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Angular speed",
+      "data": {
+        "items": [
+          {
+            "k": "circle",
+            "cx": 380,
+            "cy": 290,
+            "r": 170,
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 380,
+            "y": 290,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8,
+            "label": "C"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                290
+              ],
+              [
+                539.7,
+                231.9
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                290
+              ],
+              [
+                438.1,
+                130.3
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 380,
+            "cy": 290,
+            "r": 60,
+            "a0": -20,
+            "a1": -70,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 450,
+            "y": 240,
+            "t": "Δθ",
+            "color": "#ff6b6b",
+            "size": 36,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 380,
+            "cy": 290,
+            "r": 170,
+            "a0": -20,
+            "a1": -70,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 528.5,
+            "y": 141.5,
+            "t": "Δs = R Δθ",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 170,
+            "t": "ω = Δθ / Δt",
+            "color": "#ff6b6b",
+            "size": 44,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 270,
+            "t": "v = R ω",
+            "color": "#ffcc33",
+            "size": 48,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 360,
+            "t": "a = ω² R",
+            "color": "#7ee787",
+            "size": 48,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Angular speed: angle turned per second",
+            "line": 0
+          },
+          {
+            "t": "v = R ω   and   a = ω² R",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "There's another way to describe it. As the object moves, the radius turns through an angle delta theta. The rate of turning, delta theta over delta t, is the angular speed, omega.",
+          "show": "ω = Δθ / Δt",
+          "tone": "key",
+          "audio": "videos/P11-03-04-EN/audio/s05_l00.mp3",
+          "seconds": 12.528
+        },
+        {
+          "say": "The arc covered is R delta theta, so the speed v equals R omega. And the centripetal acceleration becomes omega squared R.",
+          "show": "v = Rω,  *a = ω²R*",
+          "tone": "key",
+          "audio": "videos/P11-03-04-EN/audio/s05_l01.mp3",
+          "seconds": 8.832
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Period and frequency",
+      "data": {
+        "formula": "v = 2πR / T = 2πRν",
+        "size": 96,
+        "terms": [
+          [
+            "Angular speed, ω",
+            "2πν"
+          ],
+          [
+            "Centripetal acceleration",
+            "4π²ν²R"
+          ],
+          [
+            "Frequency, ν",
+            "1/T"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "The time for one full revolution is the period, T. The number of revolutions per second is the frequency, nu, equal to one over T.",
+          "show": "ν = 1 / T",
+          "audio": "videos/P11-03-04-EN/audio/s06_l00.mp3",
+          "seconds": 8.424
+        },
+        {
+          "say": "In one period the object covers the circumference, two pi R. So v equals two pi R over T, or two pi R nu; omega equals two pi nu; and the centripetal acceleration equals four pi squared nu squared R.",
+          "show": "ω = 2πν",
+          "tone": "key",
+          "audio": "videos/P11-03-04-EN/audio/s06_l01.mp3",
+          "seconds": 15.0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "An insect in a groove",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Formula",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Angular speed",
+            "ω = 2π × 7/100",
+            "0.44 rad/s"
+          ],
+          [
+            "Speed",
+            "v = ω R",
+            "5.3 cm/s"
+          ],
+          [
+            "Acceleration",
+            "a = ω² R",
+            "2.3 cm/s²"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ],
+        "footer": "R = 12 cm;  acceleration always points to the centre"
+      },
+      "lines": [
+        {
+          "say": "An insect trapped in a circular groove of radius twelve centimetres moves steadily round, making seven revolutions in one hundred seconds.",
+          "show": "7 turns in *100 s*",
+          "audio": "videos/P11-03-04-EN/audio/s07_l00.mp3",
+          "seconds": 7.968
+        },
+        {
+          "say": "Its angular speed is two pi times seven over a hundred: about zero point four four radians per second. Its speed is omega R: about five point three centimetres per second. Its acceleration is omega squared R: about two point three centimetres per second squared, always towards the centre, so not a constant vector.",
+          "show": "a ≈ *2.3 cm/s²* inward",
+          "tone": "key",
+          "audio": "videos/P11-03-04-EN/audio/s07_l01.mp3",
+          "seconds": 22.32
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Constant speed, changing velocity",
+          "a = v²/R = ω²R, towards the centre",
+          "v = Rω;  ω = 2πν = 2π/T",
+          "Not a constant vector"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. In uniform circular motion the speed is constant but the velocity turns, so there is an acceleration. It points to the centre and has size v squared over R, or omega squared R. Angular speed omega links to speed by v equals R omega, and omega equals two pi times the frequency.",
+          "show": "Circles, *in short*",
+          "tone": "quick",
+          "audio": "videos/P11-03-04-EN/audio/s08_l00.mp3",
+          "seconds": 17.592
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: forces and Newton's laws of motion, the reasons behind all this motion.",
+          "show": "Next: *laws of motion*",
+          "audio": "videos/P11-03-04-EN/audio/s09_l00.mp3",
+          "seconds": 4.992
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-03-04-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

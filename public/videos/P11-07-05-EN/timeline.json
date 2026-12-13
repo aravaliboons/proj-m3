@@ -1,0 +1,926 @@
+{
+  "id": "P11-07-05-EN",
+  "format": "long",
+  "title": "How Do Satellites Stay Up? Orbital Speed and Energy",
+  "sources": [
+    "NCERT Physics Class XI Part I, Gravitation (keph107, Reprint 2026-27): 7.9 earth satellites revolve round the earth; Kepler's laws apply; orbits circular or elliptic; the Moon is the only natural satellite, near circular orbit, period about 27.3 days, roughly equal to its rotation period; since 1957 many countries including India have launched artificial satellites for telecommunication, geophysics and meteorology; circular orbit at distance RE + h: centripetal force m V^2/(RE + h) supplied by gravity G m ME/(RE + h)^2; V^2 = G ME/(RE + h), V decreases as h increases; for h = 0, V = root(g RE); T = 2 pi (RE + h)/V = 2 pi (RE + h)^(3/2)/root(G ME); T^2 = k (RE + h)^3 with k = 4 pi^2/(G ME): Kepler's law of periods; near the surface T0 = 2 pi root(RE/g), with g = 9.8 and RE = 6400 km about 85 minutes; Example 7.5: Phobos period 7 h 39 min, orbital radius 9.4 x 10^3 km -> mass of Mars 6.48 x 10^23 kg; Mars orbit 1.52 times the Earth's -> Martian year (1.52)^(3/2) x 365 = 684 days; Example 7.7: k = 10^-13 s^2 m^-3 = 1.33 x 10^-14 d^2 km^-3, Moon at 3.84 x 10^5 km -> T = 27.3 d; (7.38) also holds for elliptical orbits with the semi-major axis; 7.10 K.E. = G m ME/(2(RE + h)), P.E. = -G m ME/(RE + h), K.E. half the magnitude of P.E., total E = -G m ME/(2(RE + h)), negative; elliptic orbit: K and PE vary, total constant and negative; zero or positive total energy means escape to infinity; Points to ponder 4: astronaut weightless because astronaut and satellite are both in free fall towards the Earth, not because gravity is small there"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Up there for years",
+      "data": {
+        "emoji": "🛰️"
+      },
+      "lines": [
+        {
+          "say": "A satellite can circle the Earth for years with no engine pushing it along. What keeps it up there, and exactly how fast does it have to go?",
+          "show": "No engine, *still orbiting*",
+          "tone": "question",
+          "audio": "videos/P11-07-05-EN/audio/s00_l00.mp3",
+          "seconds": 7.92
+        },
+        {
+          "say": "Hi friends, welcome to CollegeLancer. Today we work out a satellite's orbital speed, its period, and its energy, all from Newton's law of gravitation.",
+          "show": "Speed, period, *energy*",
+          "audio": "videos/P11-07-05-EN/audio/s00_l01.mp3",
+          "seconds": 9.456
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Gravity provides the pull",
+      "data": {
+        "view": [
+          1100,
+          540
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                490.0,
+                290.0
+              ],
+              [
+                488.3,
+                309.1
+              ],
+              [
+                483.4,
+                327.6
+              ],
+              [
+                475.3,
+                345.0
+              ],
+              [
+                464.3,
+                360.7
+              ],
+              [
+                450.7,
+                374.3
+              ],
+              [
+                435.0,
+                385.3
+              ],
+              [
+                417.6,
+                393.4
+              ],
+              [
+                399.1,
+                398.3
+              ],
+              [
+                380.0,
+                400.0
+              ],
+              [
+                360.9,
+                398.3
+              ],
+              [
+                342.4,
+                393.4
+              ],
+              [
+                325.0,
+                385.3
+              ],
+              [
+                309.3,
+                374.3
+              ],
+              [
+                295.7,
+                360.7
+              ],
+              [
+                284.7,
+                345.0
+              ],
+              [
+                276.6,
+                327.6
+              ],
+              [
+                271.7,
+                309.1
+              ],
+              [
+                270.0,
+                290.0
+              ],
+              [
+                271.7,
+                270.9
+              ],
+              [
+                276.6,
+                252.4
+              ],
+              [
+                284.7,
+                235.0
+              ],
+              [
+                295.7,
+                219.3
+              ],
+              [
+                309.3,
+                205.7
+              ],
+              [
+                325.0,
+                194.7
+              ],
+              [
+                342.4,
+                186.6
+              ],
+              [
+                360.9,
+                181.7
+              ],
+              [
+                380.0,
+                180.0
+              ],
+              [
+                399.1,
+                181.7
+              ],
+              [
+                417.6,
+                186.6
+              ],
+              [
+                435.0,
+                194.7
+              ],
+              [
+                450.7,
+                205.7
+              ],
+              [
+                464.3,
+                219.3
+              ],
+              [
+                475.3,
+                235.0
+              ],
+              [
+                483.4,
+                252.4
+              ],
+              [
+                488.3,
+                270.9
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 300,
+            "t": "Earth",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "circle",
+            "cx": 380,
+            "cy": 290,
+            "r": 230,
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                572.2,
+                142.2
+              ],
+              [
+                571.9,
+                144.9
+              ],
+              [
+                571.2,
+                147.6
+              ],
+              [
+                570.0,
+                150.2
+              ],
+              [
+                568.4,
+                152.4
+              ],
+              [
+                566.5,
+                154.4
+              ],
+              [
+                564.2,
+                156.0
+              ],
+              [
+                561.7,
+                157.2
+              ],
+              [
+                559.0,
+                157.9
+              ],
+              [
+                556.2,
+                158.2
+              ],
+              [
+                553.4,
+                157.9
+              ],
+              [
+                550.7,
+                157.2
+              ],
+              [
+                548.2,
+                156.0
+              ],
+              [
+                545.9,
+                154.4
+              ],
+              [
+                543.9,
+                152.4
+              ],
+              [
+                542.3,
+                150.2
+              ],
+              [
+                541.2,
+                147.6
+              ],
+              [
+                540.4,
+                144.9
+              ],
+              [
+                540.2,
+                142.2
+              ],
+              [
+                540.4,
+                139.4
+              ],
+              [
+                541.2,
+                136.7
+              ],
+              [
+                542.3,
+                134.2
+              ],
+              [
+                543.9,
+                131.9
+              ],
+              [
+                545.9,
+                129.9
+              ],
+              [
+                548.2,
+                128.3
+              ],
+              [
+                550.7,
+                127.1
+              ],
+              [
+                553.4,
+                126.4
+              ],
+              [
+                556.2,
+                126.2
+              ],
+              [
+                559.0,
+                126.4
+              ],
+              [
+                561.7,
+                127.1
+              ],
+              [
+                564.2,
+                128.3
+              ],
+              [
+                566.5,
+                129.9
+              ],
+              [
+                568.4,
+                131.9
+              ],
+              [
+                570.0,
+                134.2
+              ],
+              [
+                571.2,
+                136.7
+              ],
+              [
+                571.9,
+                139.4
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 586.2,
+            "y": 122.2,
+            "t": "satellite, mass m",
+            "color": "#ff9f43",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                290
+              ],
+              [
+                150,
+                290
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 265.0,
+            "y": 330,
+            "t": "Rₑ + h",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                556.2,
+                142.2
+              ],
+              [
+                476.9,
+                208.7
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 486.2,
+            "y": 227.2,
+            "t": "gravity",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                556.2,
+                142.2
+              ],
+              [
+                459.8,
+                27.3
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 479.8,
+            "y": 27.3,
+            "t": "V",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 430,
+            "t": "m V²/(Rₑ+h) = G m Mₑ/(Rₑ+h)²",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Circular orbit, radius Rₑ + h",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Gravity points to the centre",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "m V²/(Rₑ + h) = G m Mₑ/(Rₑ + h)²",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Satellites move round the Earth much as planets move round the Sun, so Kepler's laws apply to them too. The Moon is our only natural satellite, and since nineteen fifty-seven many countries, including India, have launched artificial ones for communication, weather and earth science.",
+          "show": "Natural and *artificial* satellites",
+          "audio": "videos/P11-07-05-EN/audio/s01_l00.mp3",
+          "seconds": 16.488
+        },
+        {
+          "say": "Take a satellite of mass m in a circular orbit at height h, so its distance from the Earth's centre is R plus h, where R is the Earth's radius. To move in a circle it needs a centripetal force, m V squared over R plus h, pointing to the centre.",
+          "show": "Needs a *centripetal* force",
+          "audio": "videos/P11-07-05-EN/audio/s01_l01.mp3",
+          "seconds": 15.216
+        },
+        {
+          "say": "Gravity supplies exactly that: G m M over R plus h, squared, where M is the Earth's mass. Setting the two equal is the key to everything that follows.",
+          "show": "Gravity = centripetal force",
+          "tone": "key",
+          "audio": "videos/P11-07-05-EN/audio/s01_l02.mp3",
+          "seconds": 11.328
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Orbital speed",
+      "data": {
+        "formula": "V = √(G Mₑ / (Rₑ + h))",
+        "size": 90,
+        "terms": [
+          [
+            "Independent of",
+            "the satellite's mass"
+          ],
+          [
+            "h ≈ 0",
+            "V = √(g Rₑ)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Cancel m, and V squared equals G M over R plus h. The satellite's own mass doesn't matter.",
+          "show": "V = √(G Mₑ / (Rₑ + h))",
+          "tone": "key",
+          "audio": "videos/P11-07-05-EN/audio/s02_l00.mp3",
+          "seconds": 7.296
+        },
+        {
+          "say": "The higher the orbit, the slower the satellite moves. For an orbit just above the surface, h is nearly zero, and V becomes the square root of g R.",
+          "show": "Higher orbit → *slower*",
+          "audio": "videos/P11-07-05-EN/audio/s02_l01.mp3",
+          "seconds": 8.976
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The period",
+      "data": {
+        "formula": "T² = k (Rₑ + h)³",
+        "size": 110,
+        "terms": [
+          [
+            "k",
+            "4π² / (G Mₑ)"
+          ],
+          [
+            "Near the surface",
+            "T₀ = 2π √(Rₑ/g) ≈ 85 min"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In one orbit, the satellite covers two pi times R plus h at speed V. So its period T is two pi times R plus h, to the power three halves, divided by the square root of G M.",
+          "show": "T = 2π (Rₑ + h)^(3/2) / √(G Mₑ)",
+          "audio": "videos/P11-07-05-EN/audio/s03_l00.mp3",
+          "seconds": 11.976
+        },
+        {
+          "say": "Square it: T squared equals a constant k times R plus h cubed, with k equal to four pi squared over G M. That's Kepler's law of periods again, now for satellites. It also works for elliptical orbits, using the semi-major axis.",
+          "show": "T² = k (Rₑ + h)³",
+          "tone": "key",
+          "audio": "videos/P11-07-05-EN/audio/s03_l01.mp3",
+          "seconds": 16.824
+        },
+        {
+          "say": "For a satellite skimming the surface, T is two pi times the square root of R over g. With g equal to nine point eight and R equal to six thousand four hundred kilometres, that's about eighty-five minutes.",
+          "show": "Near the surface: *≈ 85 min*",
+          "tone": "emph",
+          "audio": "videos/P11-07-05-EN/audio/s03_l02.mp3",
+          "seconds": 12.696
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Try it: the law of periods at work",
+      "data": {
+        "headers": [
+          "Question",
+          "Data",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "Moon's period",
+            "R = 3.84 × 10⁵ km",
+            "27.3 days"
+          ],
+          [
+            "Mass of Mars",
+            "Phobos: T = 7 h 39 min, R = 9.4 × 10³ km",
+            "6.48 × 10²³ kg"
+          ],
+          [
+            "Martian year",
+            "orbit 1.52 × Earth's",
+            "684 days"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ],
+        "footer": "All from T² ∝ R³"
+      },
+      "lines": [
+        {
+          "say": "Use it on the Moon. With k equal to one point three three times ten to the power minus fourteen, in days squared per kilometre cubed, and the Moon three point eight four times ten to the power five kilometres away, T comes out as twenty-seven point three days.",
+          "show": "Moon: *27.3 days*",
+          "audio": "videos/P11-07-05-EN/audio/s04_l00.mp3",
+          "seconds": 15.168
+        },
+        {
+          "say": "Mars has a moon called Phobos, with a period of seven hours thirty-nine minutes and an orbit radius of nine point four times ten to the power three kilometres. Using the same law gives the mass of Mars: six point four eight times ten to the power twenty-three kilograms.",
+          "show": "Mass of Mars from *Phobos*",
+          "audio": "videos/P11-07-05-EN/audio/s04_l01.mp3",
+          "seconds": 15.936
+        },
+        {
+          "say": "And since Mars orbits the Sun at one point five two times the Earth's distance, its year is one point five two to the power three halves times three hundred and sixty-five days: about six hundred and eighty-four days.",
+          "show": "Martian year ≈ *684 days*",
+          "tone": "key",
+          "audio": "videos/P11-07-05-EN/audio/s04_l02.mp3",
+          "seconds": 13.704
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The energy of an orbiting satellite",
+      "data": {
+        "view": [
+          1000,
+          580
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                120,
+                300
+              ],
+              [
+                900,
+                300
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 110,
+            "y": 310,
+            "t": "0",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                200,
+                200
+              ],
+              [
+                340,
+                200
+              ],
+              [
+                340,
+                300
+              ],
+              [
+                200,
+                300
+              ]
+            ],
+            "fill": "#7ee78788",
+            "stroke": "#7ee787",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 180,
+            "t": "K = +x",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                440,
+                300
+              ],
+              [
+                580,
+                300
+              ],
+              [
+                580,
+                500
+              ],
+              [
+                440,
+                500
+              ]
+            ],
+            "fill": "#ff6b6b88",
+            "stroke": "#ff6b6b",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 510,
+            "y": 540,
+            "t": "PE = −2x",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                680,
+                300
+              ],
+              [
+                820,
+                300
+              ],
+              [
+                820,
+                400
+              ],
+              [
+                680,
+                400
+              ]
+            ],
+            "fill": "#ffcc3388",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 440,
+            "t": "E = −x",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 510,
+            "y": 70,
+            "t": "x = G m Mₑ / 2(Rₑ + h)",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "K positive, PE negative and twice as large",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Total energy E = −K: negative",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Using the orbital speed, the kinetic energy is G m M over two times R plus h: positive. Taking potential energy as zero at infinity, the potential energy is minus G m M over R plus h: negative, and twice as big.",
+          "show": "PE = −2 × KE",
+          "tone": "key",
+          "audio": "videos/P11-07-05-EN/audio/s05_l00.mp3",
+          "seconds": 16.728
+        },
+        {
+          "say": "Add them, and the total energy is minus G m M over two times R plus h. It's negative.",
+          "show": "E = −G m Mₑ / 2(Rₑ + h)",
+          "tone": "key",
+          "audio": "videos/P11-07-05-EN/audio/s05_l01.mp3",
+          "seconds": 7.008
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Why negative matters",
+      "data": {
+        "bullets": [
+          "K changes, PE changes, total E stays fixed",
+          "E ≥ 0 → escapes to infinity",
+          "Satellite: E < 0, bound to the Earth"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "In an elliptical orbit, the kinetic and potential energies change from point to point, but the total stays constant, and still negative.",
+          "show": "Ellipse: total *constant*",
+          "audio": "videos/P11-07-05-EN/audio/s06_l00.mp3",
+          "seconds": 8.04
+        },
+        {
+          "say": "That's no accident. If the total energy were zero or positive, the object would escape to infinity. A satellite stays at a finite distance, so its energy has to be negative: it is bound to the Earth.",
+          "show": "Negative = *bound*",
+          "tone": "emph",
+          "audio": "videos/P11-07-05-EN/audio/s06_l01.mp3",
+          "seconds": 12.984
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Floating astronauts",
+      "data": {
+        "bullets": [
+          "Gravity in orbit is still strong",
+          "Astronaut and satellite fall together",
+          "Weightless ≠ no gravity"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "And here's a common mix-up. Astronauts in an orbiting satellite feel weightless. That's not because gravity is weak up there.",
+          "show": "Not *weak gravity*",
+          "audio": "videos/P11-07-05-EN/audio/s07_l00.mp3",
+          "seconds": 7.104
+        },
+        {
+          "say": "It's because the astronaut and the satellite are both in free fall towards the Earth, together.",
+          "show": "Both in *free fall*",
+          "tone": "key",
+          "audio": "videos/P11-07-05-EN/audio/s07_l01.mp3",
+          "seconds": 5.736
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "V = √(G Mₑ / (Rₑ + h))",
+          "T² = k (Rₑ + h)³;  T₀ ≈ 85 min",
+          "K = −E;  PE = 2E",
+          "E = −G m Mₑ / 2(Rₑ + h) < 0"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Gravity provides the centripetal force. Orbital speed is root G M over R plus h, slower for higher orbits. T squared is proportional to R plus h cubed, about eighty-five minutes near the surface. And the total energy is minus G m M over two R plus h: negative, so the satellite is bound.",
+          "show": "Satellites, *recapped*",
+          "tone": "quick",
+          "audio": "videos/P11-07-05-EN/audio/s08_l00.mp3",
+          "seconds": 19.344
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "That completes our tour of gravitation, from falling apples to orbiting satellites.",
+          "show": "Gravitation: *done!*",
+          "audio": "videos/P11-07-05-EN/audio/s09_l00.mp3",
+          "seconds": 4.752
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-07-05-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

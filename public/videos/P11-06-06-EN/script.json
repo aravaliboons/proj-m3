@@ -1,0 +1,1703 @@
+{
+ "id": "P11-06-06-EN",
+ "format": "long",
+ "title": "Why Does a Spinning Skater Speed Up?",
+ "sources": [
+  "NCERT Physics Class XI Part I, System of Particles and Rotational Motion (keph106, Reprint 2026-27): 6.12 for a particle of a body rotating about a fixed axis, the part of l along the axis is m r_perp^2 omega; summing, L_z = I omega along the axis; for a particle l and omega are not necessarily parallel; for bodies symmetric about the axis, each particle with velocity v has a partner with -v diametrically opposite, so the perpendicular part cancels and L = I omega; for non-symmetric bodies L is not along the axis; d(I omega)/dt = tau (axial component); with I constant this gives tau = I alpha; 6.12.1 conservation: external torque zero -> L_z = I omega = constant; analogue of conservation of linear momentum; swivel chair experiment: sit with arms folded, feet off the ground, friend spins the chair; stretching the arms increases I and reduces the angular speed; bringing them in increases it again (friction in the pivot neglected, no external torque about the axis); a circus acrobat and a diver use this principle; skaters and classical Indian or western dancers performing a pirouette on the toes of one foot show mastery over it; 6.7: dL/dt = tau_ext, tau_ext = 0 -> L constant; Exercise 6.12: child on a frictionless turntable at 40 rev/min folds the arms, reducing I to 2/5 of its value -> I omega constant gives 100 rev/min (computed from I1 omega1 = I2 omega2), and the rotational kinetic energy increases"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Faster, with no push",
+   "data": {
+    "emoji": "⛸️"
+   },
+   "lines": [
+    {
+     "say": "A skater spinning on one foot pulls her arms in close, and suddenly she's whirling much faster. Nobody pushed her. So where did the extra spin come from?",
+     "show": "Arms in → *faster spin*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hi friends, and welcome to CollegeLancer. Today's idea is one of the most beautiful in mechanics: the conservation of angular momentum, for bodies turning about a fixed axis.",
+     "show": "Angular momentum *conserved*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Angular momentum of a spinning body",
+   "data": {
+    "view": [
+     1000,
+     520
+    ],
+    "items": [
+     {
+      "k": "circle",
+      "cx": 500,
+      "cy": 250,
+      "r": 190,
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 4
+     },
+     {
+      "k": "circle",
+      "cx": 500,
+      "cy": 250,
+      "r": 24,
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 4
+     },
+     {
+      "k": "dot",
+      "x": 500,
+      "y": 250,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 40,
+      "t": "axis points out of the screen",
+      "color": "#ffcc33",
+      "size": 26,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        646.0,
+        250.0
+       ],
+       [
+        645.8,
+        252.8
+       ],
+       [
+        645.0,
+        255.5
+       ],
+       [
+        643.9,
+        258.0
+       ],
+       [
+        642.3,
+        260.3
+       ],
+       [
+        640.3,
+        262.3
+       ],
+       [
+        638.0,
+        263.9
+       ],
+       [
+        635.5,
+        265.0
+       ],
+       [
+        632.8,
+        265.8
+       ],
+       [
+        630.0,
+        266.0
+       ],
+       [
+        627.2,
+        265.8
+       ],
+       [
+        624.5,
+        265.0
+       ],
+       [
+        622.0,
+        263.9
+       ],
+       [
+        619.7,
+        262.3
+       ],
+       [
+        617.7,
+        260.3
+       ],
+       [
+        616.1,
+        258.0
+       ],
+       [
+        615.0,
+        255.5
+       ],
+       [
+        614.2,
+        252.8
+       ],
+       [
+        614.0,
+        250.0
+       ],
+       [
+        614.2,
+        247.2
+       ],
+       [
+        615.0,
+        244.5
+       ],
+       [
+        616.1,
+        242.0
+       ],
+       [
+        617.7,
+        239.7
+       ],
+       [
+        619.7,
+        237.7
+       ],
+       [
+        622.0,
+        236.1
+       ],
+       [
+        624.5,
+        235.0
+       ],
+       [
+        627.2,
+        234.2
+       ],
+       [
+        630.0,
+        234.0
+       ],
+       [
+        632.8,
+        234.2
+       ],
+       [
+        635.5,
+        235.0
+       ],
+       [
+        638.0,
+        236.1
+       ],
+       [
+        640.3,
+        237.7
+       ],
+       [
+        642.3,
+        239.7
+       ],
+       [
+        643.9,
+        242.0
+       ],
+       [
+        645.0,
+        244.5
+       ],
+       [
+        645.8,
+        247.2
+       ]
+      ],
+      "fill": "#ff9f4355",
+      "stroke": "#ff9f43",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        630,
+        250
+       ],
+       [
+        630,
+        140
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1,
+      "w": 6
+     },
+     {
+      "k": "text",
+      "x": 655,
+      "y": 150,
+      "t": "v",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        386.0,
+        250.0
+       ],
+       [
+        385.8,
+        252.8
+       ],
+       [
+        385.0,
+        255.5
+       ],
+       [
+        383.9,
+        258.0
+       ],
+       [
+        382.3,
+        260.3
+       ],
+       [
+        380.3,
+        262.3
+       ],
+       [
+        378.0,
+        263.9
+       ],
+       [
+        375.5,
+        265.0
+       ],
+       [
+        372.8,
+        265.8
+       ],
+       [
+        370.0,
+        266.0
+       ],
+       [
+        367.2,
+        265.8
+       ],
+       [
+        364.5,
+        265.0
+       ],
+       [
+        362.0,
+        263.9
+       ],
+       [
+        359.7,
+        262.3
+       ],
+       [
+        357.7,
+        260.3
+       ],
+       [
+        356.1,
+        258.0
+       ],
+       [
+        355.0,
+        255.5
+       ],
+       [
+        354.2,
+        252.8
+       ],
+       [
+        354.0,
+        250.0
+       ],
+       [
+        354.2,
+        247.2
+       ],
+       [
+        355.0,
+        244.5
+       ],
+       [
+        356.1,
+        242.0
+       ],
+       [
+        357.7,
+        239.7
+       ],
+       [
+        359.7,
+        237.7
+       ],
+       [
+        362.0,
+        236.1
+       ],
+       [
+        364.5,
+        235.0
+       ],
+       [
+        367.2,
+        234.2
+       ],
+       [
+        370.0,
+        234.0
+       ],
+       [
+        372.8,
+        234.2
+       ],
+       [
+        375.5,
+        235.0
+       ],
+       [
+        378.0,
+        236.1
+       ],
+       [
+        380.3,
+        237.7
+       ],
+       [
+        382.3,
+        239.7
+       ],
+       [
+        383.9,
+        242.0
+       ],
+       [
+        385.0,
+        244.5
+       ],
+       [
+        385.8,
+        247.2
+       ]
+      ],
+      "fill": "#ff9f4355",
+      "stroke": "#ff9f43",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        370,
+        250
+       ],
+       [
+        370,
+        360
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1,
+      "w": 6
+     },
+     {
+      "k": "text",
+      "x": 345,
+      "y": 360,
+      "t": "−v",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 1,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 490,
+      "t": "pairs cancel sideways parts: L = I ω",
+      "color": "#ff9f43",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Each particle adds m r² ω along the axis",
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "Symmetric about the axis: L = I ω",
+      "line": 1,
+      "color": "#ff9f43"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take a body turning about a fixed axis. Each particle contributes angular momentum along the axis equal to its mass, times its distance from the axis squared, times omega. Add them all, and the part along the axis is I omega.",
+     "show": "L along axis = I ω",
+     "tone": "key"
+    },
+    {
+     "say": "If the body is symmetric about the axis, every particle moving with velocity v has a partner on the opposite side moving with minus v. Their sideways contributions cancel, so the whole angular momentum lies along the axis: L equals I omega.",
+     "show": "Symmetric body: *L = I ω*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Torque changes it",
+   "data": {
+    "formula": "d(I ω)/dt = τ",
+    "size": 110,
+    "terms": [
+     [
+      "Symmetric body",
+      "L = I ω"
+     ],
+     [
+      "I constant",
+      "τ = I α"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "The rate of change of angular momentum equals the external torque. For a fixed axis, that means d by d t of I omega equals tau.",
+     "show": "d(Iω)/dt = τ",
+     "tone": "key"
+    },
+    {
+     "say": "If I stays the same, this is just tau equals I alpha again. But if the body changes shape, I can change, and then this more general form is the one to use.",
+     "show": "I constant → τ = I α"
+    },
+    {
+     "say": "One caution: for a body that isn't symmetric about its axis, L doesn't point along the axis, so L equals I omega doesn't hold as a vector.",
+     "show": "Not symmetric: *L not along axis*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "When there's no torque",
+   "data": {
+    "formula": "I₁ ω₁ = I₂ ω₂",
+    "size": 120,
+    "terms": [
+     [
+      "Condition",
+      "no external torque about the axis"
+     ],
+     [
+      "Smaller I",
+      "faster spin"
+     ],
+     [
+      "Larger I",
+      "slower spin"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now suppose the external torque is zero. Then I omega cannot change: I omega equals a constant.",
+     "show": "τ ext = 0 → *Iω constant*",
+     "tone": "key"
+    },
+    {
+     "say": "This is the rotational partner of the conservation of linear momentum. And notice what it allows: if I goes down, omega must go up, and if I goes up, omega must go down.",
+     "show": "I down → *ω up*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Try it on a swivel chair",
+   "data": {
+    "view": [
+     1000,
+     480
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        80,
+        250
+       ],
+       [
+        460,
+        250
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 12
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        320.0,
+        250.0
+       ],
+       [
+        319.2,
+        258.7
+       ],
+       [
+        317.0,
+        267.1
+       ],
+       [
+        313.3,
+        275.0
+       ],
+       [
+        308.3,
+        282.1
+       ],
+       [
+        302.1,
+        288.3
+       ],
+       [
+        295.0,
+        293.3
+       ],
+       [
+        287.1,
+        297.0
+       ],
+       [
+        278.7,
+        299.2
+       ],
+       [
+        270.0,
+        300.0
+       ],
+       [
+        261.3,
+        299.2
+       ],
+       [
+        252.9,
+        297.0
+       ],
+       [
+        245.0,
+        293.3
+       ],
+       [
+        237.9,
+        288.3
+       ],
+       [
+        231.7,
+        282.1
+       ],
+       [
+        226.7,
+        275.0
+       ],
+       [
+        223.0,
+        267.1
+       ],
+       [
+        220.8,
+        258.7
+       ],
+       [
+        220.0,
+        250.0
+       ],
+       [
+        220.8,
+        241.3
+       ],
+       [
+        223.0,
+        232.9
+       ],
+       [
+        226.7,
+        225.0
+       ],
+       [
+        231.7,
+        217.9
+       ],
+       [
+        237.9,
+        211.7
+       ],
+       [
+        245.0,
+        206.7
+       ],
+       [
+        252.9,
+        203.0
+       ],
+       [
+        261.3,
+        200.8
+       ],
+       [
+        270.0,
+        200.0
+       ],
+       [
+        278.7,
+        200.8
+       ],
+       [
+        287.1,
+        203.0
+       ],
+       [
+        295.0,
+        206.7
+       ],
+       [
+        302.1,
+        211.7
+       ],
+       [
+        308.3,
+        217.9
+       ],
+       [
+        313.3,
+        225.0
+       ],
+       [
+        317.0,
+        232.9
+       ],
+       [
+        319.2,
+        241.3
+       ]
+      ],
+      "fill": "#4fd1ff55",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "dot",
+      "x": 80,
+      "y": 250,
+      "color": "#e8ecff",
+      "line": 0,
+      "r": 12
+     },
+     {
+      "k": "dot",
+      "x": 460,
+      "y": 250,
+      "color": "#e8ecff",
+      "line": 0,
+      "r": 12
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        247.4,
+        122.0
+       ],
+       [
+        270.0,
+        120.0
+       ],
+       [
+        292.6,
+        122.0
+       ],
+       [
+        314.5,
+        127.8
+       ],
+       [
+        335.0,
+        137.4
+       ],
+       [
+        353.6,
+        150.4
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "text",
+      "x": 270,
+      "y": 440,
+      "t": "arms out: large I, slow",
+      "color": "#4fd1ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        700,
+        250
+       ],
+       [
+        820,
+        250
+       ]
+      ],
+      "color": "#ff9f43",
+      "line": 1,
+      "w": 12
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        810.0,
+        250.0
+       ],
+       [
+        809.2,
+        258.7
+       ],
+       [
+        807.0,
+        267.1
+       ],
+       [
+        803.3,
+        275.0
+       ],
+       [
+        798.3,
+        282.1
+       ],
+       [
+        792.1,
+        288.3
+       ],
+       [
+        785.0,
+        293.3
+       ],
+       [
+        777.1,
+        297.0
+       ],
+       [
+        768.7,
+        299.2
+       ],
+       [
+        760.0,
+        300.0
+       ],
+       [
+        751.3,
+        299.2
+       ],
+       [
+        742.9,
+        297.0
+       ],
+       [
+        735.0,
+        293.3
+       ],
+       [
+        727.9,
+        288.3
+       ],
+       [
+        721.7,
+        282.1
+       ],
+       [
+        716.7,
+        275.0
+       ],
+       [
+        713.0,
+        267.1
+       ],
+       [
+        710.8,
+        258.7
+       ],
+       [
+        710.0,
+        250.0
+       ],
+       [
+        710.8,
+        241.3
+       ],
+       [
+        713.0,
+        232.9
+       ],
+       [
+        716.7,
+        225.0
+       ],
+       [
+        721.7,
+        217.9
+       ],
+       [
+        727.9,
+        211.7
+       ],
+       [
+        735.0,
+        206.7
+       ],
+       [
+        742.9,
+        203.0
+       ],
+       [
+        751.3,
+        200.8
+       ],
+       [
+        760.0,
+        200.0
+       ],
+       [
+        768.7,
+        200.8
+       ],
+       [
+        777.1,
+        203.0
+       ],
+       [
+        785.0,
+        206.7
+       ],
+       [
+        792.1,
+        211.7
+       ],
+       [
+        798.3,
+        217.9
+       ],
+       [
+        803.3,
+        225.0
+       ],
+       [
+        807.0,
+        232.9
+       ],
+       [
+        809.2,
+        241.3
+       ]
+      ],
+      "fill": "#ff9f4355",
+      "stroke": "#ff9f43",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "dot",
+      "x": 700,
+      "y": 250,
+      "color": "#e8ecff",
+      "line": 1,
+      "r": 12
+     },
+     {
+      "k": "dot",
+      "x": 820,
+      "y": 250,
+      "color": "#e8ecff",
+      "line": 1,
+      "r": 12
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        742.6,
+        151.5
+       ],
+       [
+        760.0,
+        150.0
+       ],
+       [
+        777.4,
+        151.5
+       ],
+       [
+        794.2,
+        156.0
+       ],
+       [
+        810.0,
+        163.4
+       ],
+       [
+        824.3,
+        173.4
+       ],
+       [
+        836.6,
+        185.7
+       ],
+       [
+        846.6,
+        200.0
+       ],
+       [
+        854.0,
+        215.8
+       ],
+       [
+        858.5,
+        232.6
+       ],
+       [
+        860.0,
+        250.0
+       ],
+       [
+        858.5,
+        267.4
+       ],
+       [
+        854.0,
+        284.2
+       ],
+       [
+        846.6,
+        300.0
+       ],
+       [
+        836.6,
+        314.3
+       ],
+       [
+        824.3,
+        326.6
+       ],
+       [
+        810.0,
+        336.6
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 1,
+      "w": 6
+     },
+     {
+      "k": "text",
+      "x": 760,
+      "y": 440,
+      "t": "arms in: small I, fast",
+      "color": "#ff9f43",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Arms out: I up, ω down",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "t": "Arms in: I down, ω up",
+      "line": 1,
+      "color": "#ff9f43"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "You can test this yourself. Sit on a swivel chair with your arms folded and your feet off the ground, and ask a friend to spin the chair fast. Then stretch your arms out sideways. Your moment of inertia goes up, so your spin slows down.",
+     "show": "Arms out → *slower*"
+    },
+    {
+     "say": "Pull your arms back in, and you speed up again. If we ignore friction at the pivot, there's no external torque about the axis, so I omega stays constant all along.",
+     "show": "Arms in → *faster*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Try it: a child on a turntable",
+   "data": {
+    "headers": [
+     "",
+     "Before",
+     "After"
+    ],
+    "rows": [
+     [
+      "Moment of inertia",
+      "I",
+      "2/5 I"
+     ],
+     [
+      "Angular speed",
+      "40 rev/min",
+      "100 rev/min"
+     ],
+     [
+      "I ω",
+      "40 I",
+      "40 I"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     1
+    ],
+    "footer": "No external torque: I ω stays the same"
+   },
+   "lines": [
+    {
+     "say": "A child stands on a frictionless turntable spinning at forty revolutions per minute, arms outstretched. Then the child folds the arms, cutting the moment of inertia to two fifths of what it was.",
+     "show": "40 rev/min, I → 2/5 I"
+    },
+    {
+     "say": "Since I omega stays constant, the new speed is forty divided by two fifths, which is one hundred revolutions per minute.",
+     "show": "ω = 40 × 5/2 = *100 rev/min*",
+     "tone": "key"
+    },
+    {
+     "say": "Here's a curious twist. Work out one half I omega squared before and after: the rotational kinetic energy goes up, by a factor of five halves, even though the angular momentum stays exactly the same.",
+     "show": "KE rises, *L doesn't change*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Two conservation laws side by side",
+   "data": {
+    "headers": [
+     "",
+     "Straight line",
+     "Rotation"
+    ],
+    "rows": [
+     [
+      "Law",
+      "dP/dt = F ext",
+      "dL/dt = τ ext"
+     ],
+     [
+      "If zero",
+      "F ext = 0",
+      "τ ext = 0"
+     ],
+     [
+      "Conserved",
+      "P = M V",
+      "L = I ω (fixed axis)"
+     ],
+     [
+      "Components",
+      "Px, Py, Pz constant",
+      "Lx, Ly, Lz constant"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Put the two laws next to each other. With zero external force, the total linear momentum of a system stays constant. With zero external torque, its total angular momentum stays constant.",
+     "show": "No force → P fixed;  no torque → L fixed",
+     "tone": "key"
+    },
+    {
+     "say": "Both hold for any system of particles, a rigid body or not, and each vector law is really three: every component is conserved separately.",
+     "show": "Each component *conserved*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "A spinning bicycle rim",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        590.0,
+        300.0
+       ],
+       [
+        589.2,
+        322.2
+       ],
+       [
+        586.9,
+        344.0
+       ],
+       [
+        583.1,
+        365.1
+       ],
+       [
+        577.9,
+        385.0
+       ],
+       [
+        571.4,
+        403.5
+       ],
+       [
+        563.6,
+        420.2
+       ],
+       [
+        554.8,
+        434.9
+       ],
+       [
+        545.0,
+        447.2
+       ],
+       [
+        534.4,
+        457.1
+       ],
+       [
+        523.3,
+        464.2
+       ],
+       [
+        511.7,
+        468.5
+       ],
+       [
+        500.0,
+        470.0
+       ],
+       [
+        488.3,
+        468.5
+       ],
+       [
+        476.7,
+        464.2
+       ],
+       [
+        465.6,
+        457.1
+       ],
+       [
+        455.0,
+        447.2
+       ],
+       [
+        445.2,
+        434.9
+       ],
+       [
+        436.4,
+        420.2
+       ],
+       [
+        428.6,
+        403.5
+       ],
+       [
+        422.1,
+        385.0
+       ],
+       [
+        416.9,
+        365.1
+       ],
+       [
+        413.1,
+        344.0
+       ],
+       [
+        410.8,
+        322.2
+       ],
+       [
+        410.0,
+        300.0
+       ],
+       [
+        410.8,
+        277.8
+       ],
+       [
+        413.1,
+        256.0
+       ],
+       [
+        416.9,
+        234.9
+       ],
+       [
+        422.1,
+        215.0
+       ],
+       [
+        428.6,
+        196.5
+       ],
+       [
+        436.4,
+        179.8
+       ],
+       [
+        445.2,
+        165.1
+       ],
+       [
+        455.0,
+        152.8
+       ],
+       [
+        465.6,
+        142.9
+       ],
+       [
+        476.7,
+        135.8
+       ],
+       [
+        488.3,
+        131.5
+       ],
+       [
+        500.0,
+        130.0
+       ],
+       [
+        511.7,
+        131.5
+       ],
+       [
+        523.3,
+        135.8
+       ],
+       [
+        534.4,
+        142.9
+       ],
+       [
+        545.0,
+        152.8
+       ],
+       [
+        554.8,
+        165.1
+       ],
+       [
+        563.6,
+        179.8
+       ],
+       [
+        571.4,
+        196.5
+       ],
+       [
+        577.9,
+        215.0
+       ],
+       [
+        583.1,
+        234.9
+       ],
+       [
+        586.9,
+        256.0
+       ],
+       [
+        589.2,
+        277.8
+       ],
+       [
+        590.0,
+        300.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 7
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        330,
+        300
+       ],
+       [
+        670,
+        300
+       ]
+      ],
+      "color": "#e8ecff",
+      "line": 0,
+      "w": 8
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        330,
+        300
+       ],
+       [
+        500,
+        50
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        670,
+        300
+       ],
+       [
+        500,
+        50
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 0,
+      "w": 3,
+      "dash": true
+     },
+     {
+      "k": "dot",
+      "x": 500,
+      "y": 50,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 10
+     },
+     {
+      "k": "text",
+      "x": 310,
+      "y": 320,
+      "t": "A",
+      "color": "#e8ecff",
+      "size": 32,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 690,
+      "y": 320,
+      "t": "B",
+      "color": "#e8ecff",
+      "size": 32,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 520,
+      "y": 40,
+      "t": "hand",
+      "color": "#ffcc33",
+      "size": 26,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        570.0,
+        178.8
+       ],
+       [
+        590.0,
+        192.8
+       ],
+       [
+        607.2,
+        210.0
+       ],
+       [
+        621.2,
+        230.0
+       ],
+       [
+        631.6,
+        252.1
+       ],
+       [
+        637.9,
+        275.7
+       ],
+       [
+        640.0,
+        300.0
+       ],
+       [
+        637.9,
+        324.3
+       ],
+       [
+        631.6,
+        347.9
+       ],
+       [
+        621.2,
+        370.0
+       ],
+       [
+        607.2,
+        390.0
+       ],
+       [
+        590.0,
+        407.2
+       ],
+       [
+        570.0,
+        421.2
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1,
+      "w": 5
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        217.2,
+        139.7
+       ],
+       [
+        226.1,
+        135.0
+       ],
+       [
+        238.1,
+        130.7
+       ],
+       [
+        252.9,
+        127.0
+       ],
+       [
+        270.0,
+        124.0
+       ],
+       [
+        289.0,
+        121.8
+       ],
+       [
+        309.2,
+        120.5
+       ],
+       [
+        330.0,
+        120.0
+       ],
+       [
+        350.8,
+        120.5
+       ],
+       [
+        371.0,
+        121.8
+       ],
+       [
+        390.0,
+        124.0
+       ],
+       [
+        407.1,
+        127.0
+       ],
+       [
+        421.9,
+        130.7
+       ],
+       [
+        433.9,
+        135.0
+       ],
+       [
+        442.8,
+        139.7
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 1,
+      "w": 5
+     },
+     {
+      "k": "text",
+      "x": 150,
+      "y": 110,
+      "t": "plane turns round A",
+      "color": "#ffcc33",
+      "size": 26,
+      "line": 1,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Hold both strings: rim upright",
+      "line": 0,
+      "color": "#b9c3ff"
+     },
+     {
+      "t": "Spinning rim turns around string A",
+      "line": 1,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here's an experiment to try. Extend the axle of a bicycle rim on both sides, tie a string to each end, and hold both strings in one hand with the rim upright. Let go of one string, and the rim simply tilts.",
+     "show": "Not spinning: *it tilts*"
+    },
+    {
+     "say": "Now spin the rim fast and let go of string B. This time the rim keeps rotating upright, and its plane slowly turns around string A. The torque makes the angular momentum swing round, or precess, about an axis perpendicular to both.",
+     "show": "Spinning: it *precesses*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Where you see it",
+   "data": {
+    "bullets": [
+     "Swivel chair: arms in, spin faster",
+     "Diver and acrobat: tuck in to spin",
+     "Skater: arms in for a fast spin",
+     "Dancer's pirouette on one toe"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Circus acrobats and divers use this every time they tuck in to spin faster, then open out to slow down.",
+     "show": "Acrobats and *divers*"
+    },
+    {
+     "say": "Skaters, and classical dancers, Indian or western, spinning on the toes of one foot in a pirouette, show complete mastery over the same principle.",
+     "show": "Skaters and *dancers*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "L = I ω (symmetric body, fixed axis)",
+     "d(Iω)/dt = τ",
+     "τ ext = 0 → I ω constant",
+     "Smaller I → larger ω"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. For a symmetric body turning about a fixed axis, L equals I omega. Torque is the rate of change of I omega. With no external torque, I omega stays constant, so shrinking I speeds up the spin. That's the skater's secret.",
+     "show": "The skater's secret, *recapped*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for spinning along!",
+   "lines": [
+    {
+     "say": "Next, we look up: Kepler's laws and the paths of the planets.",
+     "show": "Next: *Kepler's laws*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

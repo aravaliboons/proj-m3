@@ -1,0 +1,655 @@
+{
+  "id": "P11-01-02-EN",
+  "format": "long",
+  "title": "How Many Digits Can You Trust? Significant Figures",
+  "sources": [
+    "NCERT Physics Part I, Units and Measurement (keph101, Reprint 2026-27): 1.3 every measurement involves errors; significant figures = reliable digits plus the first uncertain digit; pendulum period 1.62 s (1 and 6 certain, 2 uncertain, three significant figures); 287.5 cm has four; extra digits are superfluous and misleading; precision depends on least count; change of units does not change the number: 2.308 cm = 0.02308 m = 23.08 mm (four); rules: non-zero digits significant; zeros between non-zero digits significant; leading zeros in a number less than 1 not significant (0.002308); trailing zeros without decimal point not significant (123 m = 12300 cm = 123000 mm, three); trailing zeros with decimal point significant (3.500, 0.06900: four); 4.700 m = 470.0 cm = 4700 mm = 0.004700 km, still four; scientific notation a x 10^b removes the ambiguity, all zeros in a significant; order of magnitude: earth diameter 1.28e7 m (order 10^7), hydrogen atom diameter 1.06e-10 m (order 10^-10), 17 orders apart; exact numbers (2 in 2 pi r) have infinite significant figures; 1.3.1 multiplication/division: keep as many significant figures as the least; density 4.237 g / 2.51 cm^3 = 1.68804780876 -> 1.69 g cm^-3; light year 9.47e15 m from 3.00e8 m/s and 3.1557e7 s; addition/subtraction: least decimal places: 436.32 + 227.2 + 0.301 = 663.821 -> 663.8 g; 0.307 m - 0.304 m = 0.003 m; 1.3.2 rounding: 2.746 -> 2.75, 1.743 -> 1.74, 2.745 -> 2.74 (preceding digit even, drop), 2.735 -> 2.74 (odd, raise); keep one extra digit in intermediate steps: 1/9.58 = 0.104, 1/0.104 = 9.62, but 1/9.58 = 0.1044 retrieves 9.58; Example 1.2: 5.74 g / 1.2 cm^3 = 4.8 g cm^-3; 1.3.3 l = 16.2 +- 0.1 cm (0.6 %), b = 10.1 +- 0.1 cm (1 %), area 164 +- 3 cm^2; relative error of 1.02 g +- 0.01 g is 1 %, of 9.89 g +- 0.01 g is 0.1 %"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Which digits are real?",
+      "data": {
+        "emoji": "⏱️"
+      },
+      "lines": [
+        {
+          "say": "A stopwatch says a pendulum takes one point six two seconds for one swing. Three digits. But are all three equally trustworthy? One of them is a bit of a guess.",
+          "show": "1.62 s: *which digit* is a guess?",
+          "tone": "question",
+          "audio": "videos/P11-01-02-EN/audio/s00_l00.mp3",
+          "seconds": 9.72
+        },
+        {
+          "say": "Hello and welcome to CollegeLancer. This time: significant figures, the honest way to write a measured number.",
+          "show": "Honest numbers: *significant figures*",
+          "audio": "videos/P11-01-02-EN/audio/s00_l01.mp3",
+          "seconds": 6.744
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Reliable digits plus one",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 265,
+            "y": 200,
+            "t": "1",
+            "color": "#7ee787",
+            "size": 120,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 332,
+            "y": 200,
+            "t": ".",
+            "color": "#e8ecff",
+            "size": 120,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 400,
+            "y": 200,
+            "t": "6",
+            "color": "#7ee787",
+            "size": 120,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 200,
+            "t": "2",
+            "color": "#ffcc33",
+            "size": 120,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 200,
+            "t": "s",
+            "color": "#b9c3ff",
+            "size": 80,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 320,
+            "y": 270,
+            "t": "certain",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 270,
+            "t": "uncertain",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                200,
+                220
+              ],
+              [
+                440,
+                220
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                220
+              ],
+              [
+                540,
+                220
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 420,
+            "t": "2",
+            "color": "#7ee787",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 310,
+            "y": 420,
+            "t": "8",
+            "color": "#7ee787",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 420,
+            "t": "7",
+            "color": "#7ee787",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 420,
+            "t": ".",
+            "color": "#e8ecff",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 480,
+            "y": 420,
+            "t": "5",
+            "color": "#ffcc33",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 580,
+            "y": 420,
+            "t": "cm",
+            "color": "#b9c3ff",
+            "size": 56,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 200,
+            "t": "3 significant",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 410,
+            "t": "4 significant",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Significant figures show the precision of a measurement",
+            "line": 0
+          },
+          {
+            "t": "More digits than measured: misleading",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Every measurement has some error. So we report all the digits we know reliably, plus the first digit that is uncertain. Together these are the significant figures. In one point six two seconds, the one and the six are certain, and the two is uncertain: three significant figures.",
+          "show": "Reliable + *first uncertain*",
+          "tone": "key",
+          "audio": "videos/P11-01-02-EN/audio/s01_l00.mp3",
+          "seconds": 18.144
+        },
+        {
+          "say": "A length of two hundred eighty seven point five centimetres has four: two, eight and seven are certain, and the five is uncertain. Writing more digits than that is not more accurate. It is misleading, because it pretends to a precision you never had.",
+          "show": "Extra digits *mislead*",
+          "tone": "emph",
+          "audio": "videos/P11-01-02-EN/audio/s01_l01.mp3",
+          "seconds": 15.984
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Counting the digits",
+      "data": {
+        "headers": [
+          "Number",
+          "Rule",
+          "Sig. figures"
+        ],
+        "rows": [
+          [
+            "2.308",
+            "non-zero digits and zeros between them",
+            "4"
+          ],
+          [
+            "0.002308",
+            "leading zeros don't count",
+            "4"
+          ],
+          [
+            "12300",
+            "trailing zeros, no decimal point",
+            "3"
+          ],
+          [
+            "3.500",
+            "trailing zeros after a decimal point",
+            "4"
+          ],
+          [
+            "0.06900",
+            "both rules together",
+            "4"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the counting rules. All non-zero digits count, and zeros sandwiched between non-zero digits count too. So two point three zero eight has four significant figures.",
+          "show": "Non-zero and *sandwiched zeros*",
+          "tone": "key",
+          "audio": "videos/P11-01-02-EN/audio/s02_l00.mp3",
+          "seconds": 11.28
+        },
+        {
+          "say": "For a number less than one, the zeros after the decimal point but before the first non-zero digit do not count. Zero point zero zero two three zero eight still has four.",
+          "show": "Leading zeros: *don't count*",
+          "audio": "videos/P11-01-02-EN/audio/s02_l01.mp3",
+          "seconds": 10.104
+        },
+        {
+          "say": "Trailing zeros in a number without a decimal point do not count: twelve thousand three hundred centimetres has three. But trailing zeros after a decimal point do count: three point five zero zero has four.",
+          "show": "Trailing zeros: *it depends*",
+          "tone": "emph",
+          "audio": "videos/P11-01-02-EN/audio/s02_l02.mp3",
+          "seconds": 12.768
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Changing units changes nothing",
+      "data": {
+        "headers": [
+          "Written as",
+          "Looks like",
+          "Really"
+        ],
+        "rows": [
+          [
+            "4.700 m",
+            "4",
+            "4"
+          ],
+          [
+            "470.0 cm",
+            "4",
+            "4"
+          ],
+          [
+            "4700 mm",
+            "2 ?!",
+            "4"
+          ],
+          [
+            "4.700 × 10³ mm",
+            "4",
+            "4"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Changing the unit can never change the number of significant figures. Four point seven zero zero metres is four seventy point zero centimetres: still four figures.",
+          "show": "Units can't change *the count*",
+          "tone": "key",
+          "audio": "videos/P11-01-02-EN/audio/s03_l00.mp3",
+          "seconds": 11.112
+        },
+        {
+          "say": "But written as four thousand seven hundred millimetres, it looks like only two, because of the trailing zeros. That's the trap. The cure is scientific notation: four point seven zero zero times ten cubed millimetres. In that form, every digit of the base number is significant, and the power of ten doesn't matter.",
+          "show": "Cure: *scientific notation*",
+          "audio": "videos/P11-01-02-EN/audio/s03_l01.mp3",
+          "seconds": 18.408
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Order of magnitude",
+      "data": {
+        "formula": "a × 10ᵇ   (1 ≤ a < 10)",
+        "size": 96,
+        "terms": [
+          [
+            "Earth's diameter",
+            "1.28 × 10⁷ m"
+          ],
+          [
+            "Hydrogen atom",
+            "1.06 × 10⁻¹⁰ m"
+          ],
+          [
+            "Difference",
+            "17 orders of magnitude"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In scientific notation a number is a times ten to the b, with a between one and ten. For a rough idea, round a to one or to ten; then the power b is the order of magnitude.",
+          "show": "a × 10ᵇ → *order 10ᵇ*",
+          "audio": "videos/P11-01-02-EN/audio/s04_l00.mp3",
+          "seconds": 10.824
+        },
+        {
+          "say": "The earth's diameter, one point two eight times ten to the seven metres, is of order ten to the seven. A hydrogen atom, about one point zero six times ten to the minus ten metres, is of order ten to the minus ten. The earth is seventeen orders of magnitude bigger!",
+          "show": "Earth vs atom: *17 orders*",
+          "tone": "key",
+          "audio": "videos/P11-01-02-EN/audio/s04_l01.mp3",
+          "seconds": 17.928
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Multiply or divide",
+      "data": {
+        "headers": [
+          "Calculation",
+          "Calculator",
+          "Report"
+        ],
+        "rows": [
+          [
+            "4.237 g ÷ 2.51 cm³",
+            "1.68804780876…",
+            "1.69 g cm⁻³"
+          ],
+          [
+            "5.74 g ÷ 1.2 cm³",
+            "4.7833…",
+            "4.8 g cm⁻³"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "The answer can't be more precise than the weakest input"
+      },
+      "lines": [
+        {
+          "say": "When you multiply or divide, keep as many significant figures as the input with the fewest. A mass of four point two three seven grams over a volume of two point five one cubic centimetres gives a calculator answer of one point six eight eight zero four seven eight and so on. Report one point six nine grams per cubic centimetre: three figures.",
+          "show": "Fewest *significant figures*",
+          "tone": "key",
+          "audio": "videos/P11-01-02-EN/audio/s05_l00.mp3",
+          "seconds": 23.208
+        },
+        {
+          "say": "Five point seven four grams in one point two cubic centimetres? The volume has only two figures, so the density is four point eight grams per cubic centimetre.",
+          "show": "5.74 ÷ 1.2 → *4.8*",
+          "audio": "videos/P11-01-02-EN/audio/s05_l01.mp3",
+          "seconds": 9.552
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Add or subtract",
+      "data": {
+        "headers": [
+          "Calculation",
+          "On paper",
+          "Report"
+        ],
+        "rows": [
+          [
+            "436.32 + 227.2 + 0.301 g",
+            "663.821",
+            "663.8 g"
+          ],
+          [
+            "0.307 m − 0.304 m",
+            "0.003",
+            "3 × 10⁻³ m"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Adding and subtracting follow a different rule: count decimal places, not significant figures. Four thirty six point three two, plus two twenty seven point two, plus zero point three zero one grams, is six sixty three point eight two one on paper.",
+          "show": "Count *decimal places*",
+          "tone": "key",
+          "audio": "videos/P11-01-02-EN/audio/s06_l00.mp3",
+          "seconds": 16.848
+        },
+        {
+          "say": "But two twenty seven point two is known to only one decimal place, so the sum is six sixty three point eight grams. And zero point three zero seven minus zero point three zero four metres is zero point zero zero three metres. Subtracting can lose significant figures.",
+          "show": "Sum: *663.8 g*",
+          "audio": "videos/P11-01-02-EN/audio/s06_l01.mp3",
+          "seconds": 16.8
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rounding off",
+      "data": {
+        "headers": [
+          "Number",
+          "To 3 figures",
+          "Why"
+        ],
+        "rows": [
+          [
+            "2.746",
+            "2.75",
+            "dropped 6 > 5"
+          ],
+          [
+            "1.743",
+            "1.74",
+            "dropped 3 < 5"
+          ],
+          [
+            "2.745",
+            "2.74",
+            "5 after even 4: drop"
+          ],
+          [
+            "2.735",
+            "2.74",
+            "5 after odd 3: raise"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "footer": "1/9.58 → 0.104 → 9.62, but 0.1044 → 9.58"
+      },
+      "lines": [
+        {
+          "say": "To round off, look at the digit you drop. More than five: raise the digit before it, so two point seven four six becomes two point seven five. Less than five: leave it, so one point seven four three becomes one point seven four.",
+          "show": "Above 5 up, *below 5 stays*",
+          "audio": "videos/P11-01-02-EN/audio/s07_l00.mp3",
+          "seconds": 14.88
+        },
+        {
+          "say": "Exactly five? If the digit before it is even, just drop the five: two point seven four five becomes two point seven four. If it is odd, raise it: two point seven three five also becomes two point seven four.",
+          "show": "Exactly 5: *even stays, odd up*",
+          "tone": "emph",
+          "audio": "videos/P11-01-02-EN/audio/s07_l01.mp3",
+          "seconds": 15.168
+        },
+        {
+          "say": "In a long calculation, keep one extra digit in the middle steps. One over nine point five eight, rounded to zero point one zero four, turns back into nine point six two. Keep zero point one zero four four, and you get nine point five eight back.",
+          "show": "Keep *one extra digit*",
+          "audio": "videos/P11-01-02-EN/audio/s07_l02.mp3",
+          "seconds": 14.904
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Uncertainty in a result",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Value",
+          "Error"
+        ],
+        "rows": [
+          [
+            "Length l",
+            "16.2 ± 0.1 cm",
+            "0.6 %"
+          ],
+          [
+            "Breadth b",
+            "10.1 ± 0.1 cm",
+            "1 %"
+          ],
+          [
+            "Area l × b",
+            "164 ± 3 cm²",
+            "1.6 %"
+          ],
+          [
+            "1.02 g ± 0.01 g",
+            "relative error",
+            "1 %"
+          ],
+          [
+            "9.89 g ± 0.01 g",
+            "relative error",
+            "0.1 %"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "A sheet measured with a metre scale is sixteen point two plus or minus zero point one centimetres long, about zero point six percent, and ten point one plus or minus zero point one wide, about one percent.",
+          "show": "Each reading has *± error*",
+          "audio": "videos/P11-01-02-EN/audio/s08_l00.mp3",
+          "seconds": 12.984
+        },
+        {
+          "say": "Multiply them and the percentage errors add, to about one point six percent. So the area is quoted as one hundred sixty four plus or minus three square centimetres.",
+          "show": "Area: *164 ± 3 cm²*",
+          "tone": "key",
+          "audio": "videos/P11-01-02-EN/audio/s08_l01.mp3",
+          "seconds": 11.28
+        },
+        {
+          "say": "Also, the same plus or minus zero point zero one gram is a one percent error on one point zero two grams, but only zero point one percent on nine point eight nine grams.",
+          "show": "Same ±, *different* % error",
+          "audio": "videos/P11-01-02-EN/audio/s08_l02.mp3",
+          "seconds": 10.704
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Reliable digits + first uncertain digit",
+          "Leading zeros: no;  trailing after a point: yes",
+          "× ÷ : fewest significant figures",
+          "+ − : fewest decimal places",
+          "Exactly 5: even stays, odd goes up"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Significant figures are the reliable digits plus one uncertain digit. Leading zeros never count; trailing zeros count only after a decimal point; scientific notation removes the doubt. Multiply or divide: fewest significant figures. Add or subtract: fewest decimal places. Round fives to the even neighbour, and carry an extra digit in between.",
+          "show": "Trustworthy digits: *the rules*",
+          "tone": "quick",
+          "audio": "videos/P11-01-02-EN/audio/s09_l00.mp3",
+          "seconds": 21.384
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Up next: dimensions, a quick way to test whether a formula can possibly be right.",
+          "show": "Next: *dimensions*",
+          "audio": "videos/P11-01-02-EN/audio/s10_l00.mp3",
+          "seconds": 5.208
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-01-02-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

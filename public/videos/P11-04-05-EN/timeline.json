@@ -1,0 +1,1536 @@
+{
+  "id": "P11-04-05-EN",
+  "format": "long",
+  "title": "Why Are Curved Roads Banked?",
+  "sources": [
+    "NCERT Physics Class XI Part I, Laws of Motion (keph104, Reprint 2026-27): 4.10 a body moving in a circle of radius R at uniform speed v has acceleration v^2/R towards the centre; force f_c = m v^2 / R, the centripetal force; for a stone on a string it is the tension, for a planet the sun's gravity, for a car on a horizontal road friction; points to ponder: centripetal force is not a new kind of force, look for a material force (tension, gravity, electrical force, friction); level road: weight mg, normal reaction N, friction f; N = mg; static friction provides the centripetal force and opposes the impending motion of the car away from the circle; m v^2/R <= mu_s N gives v^2 <= mu_s R g, independent of the mass; v_max = sqrt(mu_s R g); banked road: N cos(theta) = mg + f sin(theta), N sin(theta) + f cos(theta) = m v^2/R, f <= mu_s N; v_max = [R g (mu_s + tan(theta)) / (1 - mu_s tan(theta))]^(1/2), greater than on a flat road; mu_s = 0 gives the optimum speed v_o = (R g tan(theta))^(1/2), no friction needed, little wear and tear of tyres; for v < v_o friction acts up the slope; a car can be parked only if tan(theta) <= mu_s; example: cyclist at 18 km/h (5 m/s) on a level road, turn radius 3 m, mu_s = 0.1, g = 9.8: mu_s R g = 2.94, v^2 = 25, he slips; example: racetrack R = 300 m banked at 15 degrees, mu = 0.2, g = 9.8: v_o = 28.1 m/s; v_max from the same formula (computed here: 38.1 m/s)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Why do roads tilt on bends?",
+      "data": {
+        "emoji": "🏎️"
+      },
+      "lines": [
+        {
+          "say": "On the curve of a race track, the road often isn't flat. It is banked, tilted towards the inside of the turn. Why build roads like that?",
+          "show": "Why is the bend *tilted*?",
+          "tone": "question",
+          "audio": "videos/P11-04-05-EN/audio/s00_l00.mp3",
+          "seconds": 8.28
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. To answer that, we'll look at the forces behind circular motion, then follow a car round a level road and a banked one.",
+          "show": "Circular motion and *banking*",
+          "audio": "videos/P11-04-05-EN/audio/s00_l01.mp3",
+          "seconds": 9.792
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Centripetal force",
+      "data": {
+        "items": [
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 250,
+            "r": 170,
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 2,
+            "op": 1,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 250,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8,
+            "label": "centre"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                250
+              ],
+              [
+                639.3,
+                152.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                657.3,
+                152.5
+              ],
+              [
+                657.0,
+                155.6
+              ],
+              [
+                656.2,
+                158.6
+              ],
+              [
+                654.8,
+                161.5
+              ],
+              [
+                653.0,
+                164.1
+              ],
+              [
+                650.8,
+                166.3
+              ],
+              [
+                648.3,
+                168.1
+              ],
+              [
+                645.4,
+                169.4
+              ],
+              [
+                642.4,
+                170.2
+              ],
+              [
+                639.3,
+                170.5
+              ],
+              [
+                636.1,
+                170.2
+              ],
+              [
+                633.1,
+                169.4
+              ],
+              [
+                630.3,
+                168.1
+              ],
+              [
+                627.7,
+                166.3
+              ],
+              [
+                625.5,
+                164.1
+              ],
+              [
+                623.7,
+                161.5
+              ],
+              [
+                622.3,
+                158.6
+              ],
+              [
+                621.5,
+                155.6
+              ],
+              [
+                621.3,
+                152.5
+              ],
+              [
+                621.5,
+                149.4
+              ],
+              [
+                622.3,
+                146.3
+              ],
+              [
+                623.7,
+                143.5
+              ],
+              [
+                625.5,
+                140.9
+              ],
+              [
+                627.7,
+                138.7
+              ],
+              [
+                630.3,
+                136.9
+              ],
+              [
+                633.1,
+                135.6
+              ],
+              [
+                636.1,
+                134.8
+              ],
+              [
+                639.3,
+                134.5
+              ],
+              [
+                642.4,
+                134.8
+              ],
+              [
+                645.4,
+                135.6
+              ],
+              [
+                648.3,
+                136.9
+              ],
+              [
+                650.8,
+                138.7
+              ],
+              [
+                653.0,
+                140.9
+              ],
+              [
+                654.8,
+                143.5
+              ],
+              [
+                656.2,
+                146.3
+              ],
+              [
+                657.0,
+                149.4
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                653.6,
+                173.0
+              ],
+              [
+                725.9,
+                276.2
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                739.6,
+                295.8
+              ],
+              [
+                736.7,
+                268.6
+              ],
+              [
+                715.1,
+                283.8
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 764.6,
+            "y": 295.8,
+            "t": "v",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                625.3,
+                162.2
+              ],
+              [
+                561.4,
+                207.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                541.8,
+                220.7
+              ],
+              [
+                569.0,
+                217.8
+              ],
+              [
+                553.9,
+                196.2
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 160,
+            "t": "m v²/R",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 30,
+            "y": 120,
+            "t": "stone: tension",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 30,
+            "y": 165,
+            "t": "planet: gravity",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 30,
+            "y": 210,
+            "t": "car: friction",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Centripetal force = m v²/R, supplied by a real force",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A body moving in a circle of radius R at a steady speed v has an acceleration v squared over R, pointing to the centre.",
+          "show": "a = v²/R, *towards the centre*",
+          "audio": "videos/P11-04-05-EN/audio/s01_l00.mp3",
+          "seconds": 7.44
+        },
+        {
+          "say": "By the second law, that needs a force m v squared over R, towards the centre. It is called the centripetal force.",
+          "show": "f = m v² / R",
+          "tone": "key",
+          "audio": "videos/P11-04-05-EN/audio/s01_l01.mp3",
+          "seconds": 7.848
+        },
+        {
+          "say": "But it is not a new kind of force, only a name. Some real force must supply it: the tension in the string for a whirled stone, the sun's gravity for a planet, and for a car turning on a flat road, friction.",
+          "show": "A *name*, not a new force",
+          "tone": "emph",
+          "audio": "videos/P11-04-05-EN/audio/s01_l02.mp3",
+          "seconds": 12.72
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A car on a level road",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                120,
+                400
+              ],
+              [
+                880,
+                400
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                130,
+                402
+              ],
+              [
+                112,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                164,
+                402
+              ],
+              [
+                146,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                198,
+                402
+              ],
+              [
+                180,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                232,
+                402
+              ],
+              [
+                214,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                266,
+                402
+              ],
+              [
+                248,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                402
+              ],
+              [
+                282,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                334,
+                402
+              ],
+              [
+                316,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                368,
+                402
+              ],
+              [
+                350,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                402,
+                402
+              ],
+              [
+                384,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                436,
+                402
+              ],
+              [
+                418,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                402
+              ],
+              [
+                452,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                504,
+                402
+              ],
+              [
+                486,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                538,
+                402
+              ],
+              [
+                520,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                572,
+                402
+              ],
+              [
+                554,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                606,
+                402
+              ],
+              [
+                588,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                640,
+                402
+              ],
+              [
+                622,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                674,
+                402
+              ],
+              [
+                656,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                708,
+                402
+              ],
+              [
+                690,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                742,
+                402
+              ],
+              [
+                724,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                776,
+                402
+              ],
+              [
+                758,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                810,
+                402
+              ],
+              [
+                792,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                844,
+                402
+              ],
+              [
+                826,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                878,
+                402
+              ],
+              [
+                860,
+                422
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                390.0,
+                356.0
+              ],
+              [
+                610.0,
+                356.0
+              ],
+              [
+                610.0,
+                288.0
+              ],
+              [
+                570.0,
+                288.0
+              ],
+              [
+                550.0,
+                243.0
+              ],
+              [
+                450.0,
+                243.0
+              ],
+              [
+                430.0,
+                288.0
+              ],
+              [
+                390.0,
+                288.0
+              ]
+            ],
+            "fill": "#b48cff44",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 425.0,
+            "cy": 356.0,
+            "r": 20,
+            "color": "#e8ecff",
+            "line": 0,
+            "w": 5,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 575.0,
+            "cy": 356.0,
+            "r": 20,
+            "color": "#e8ecff",
+            "line": 0,
+            "w": 5,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                300
+              ],
+              [
+                470.0,
+                446.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                470,
+                470
+              ],
+              [
+                483.2,
+                446.0
+              ],
+              [
+                456.8,
+                446.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 470,
+            "t": "mg",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                530,
+                300
+              ],
+              [
+                530.0,
+                174.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                530,
+                150
+              ],
+              [
+                516.8,
+                174.0
+              ],
+              [
+                543.2,
+                174.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 160,
+            "t": "N",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                392
+              ],
+              [
+                224.0,
+                392.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                200,
+                392
+              ],
+              [
+                224.0,
+                405.2
+              ],
+              [
+                224.0,
+                378.8
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 290,
+            "y": 372,
+            "t": "friction f",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 120,
+            "t": "← centre of the turn",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Level road: friction provides m v²/R",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A car takes a circular turn on a level road. Three forces act on it: its weight m g, the normal reaction N, and friction f. Nothing accelerates vertically, so N equals m g.",
+          "show": "N = m g",
+          "audio": "videos/P11-04-05-EN/audio/s02_l00.mp3",
+          "seconds": 11.952
+        },
+        {
+          "say": "The only force along the road towards the centre is static friction from the road on the tyres. It opposes the car's tendency to slide away from the circle, and it supplies the centripetal force.",
+          "show": "Friction *turns the car*",
+          "tone": "key",
+          "audio": "videos/P11-04-05-EN/audio/s02_l01.mp3",
+          "seconds": 12.192
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Speed limit on a flat bend",
+      "data": {
+        "formula": "v(max) = √(μs R g)",
+        "size": 100,
+        "terms": [
+          [
+            "μs",
+            "static friction, tyres and road"
+          ],
+          [
+            "R",
+            "radius of the turn"
+          ],
+          [
+            "Mass",
+            "cancels out"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Friction has a limit: m v squared over R must be at most mu s times N, which is mu s m g. The mass cancels, leaving v squared at most mu s R g.",
+          "show": "v² ≤ μs R g",
+          "audio": "videos/P11-04-05-EN/audio/s03_l00.mp3",
+          "seconds": 10.056
+        },
+        {
+          "say": "So for a given road and radius there is a maximum safe speed: the square root of mu s R g. It doesn't depend on the mass of the car.",
+          "show": "v(max) = √(μs R g)",
+          "tone": "key",
+          "audio": "videos/P11-04-05-EN/audio/s03_l01.mp3",
+          "seconds": 8.928
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Will the cyclist slip?",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Value"
+        ],
+        "rows": [
+          [
+            "v²",
+            "5² = 25 m²/s²"
+          ],
+          [
+            "μs R g",
+            "0.1 × 3 × 9.8 = 2.94 m²/s²"
+          ],
+          [
+            "Is v² ≤ μs R g?",
+            "No → slips"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ],
+        "footer": "Too fast or too sharp a turn: friction is not enough"
+      },
+      "lines": [
+        {
+          "say": "A cyclist speeding at eighteen kilometres per hour, which is five metres per second, takes a sharp turn of radius three metres on a level road. The coefficient of static friction is zero point one. Will he slip?",
+          "show": "5 m/s, R = 3 m, *μs = 0.1*",
+          "tone": "question",
+          "audio": "videos/P11-04-05-EN/audio/s04_l00.mp3",
+          "seconds": 12.912
+        },
+        {
+          "say": "Mu s R g is zero point one times three times nine point eight: two point nine four. But v squared is twenty-five, far more. The condition fails, so friction can't supply enough centripetal force, and the cyclist slips.",
+          "show": "25 > 2.94: he *slips*",
+          "tone": "emph",
+          "audio": "videos/P11-04-05-EN/audio/s04_l01.mp3",
+          "seconds": 14.856
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Bank the road",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                440
+              ],
+              [
+                900,
+                440
+              ],
+              [
+                900,
+                186.6
+              ]
+            ],
+            "fill": "#ffffff14",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "arc",
+            "cx": 120,
+            "cy": 440,
+            "r": 120,
+            "a0": 0,
+            "a1": -18,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 425,
+            "t": "θ",
+            "color": "#ff6b6b",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                437.6,
+                313.7
+              ],
+              [
+                646.8,
+                245.7
+              ],
+              [
+                625.8,
+                181.0
+              ],
+              [
+                587.8,
+                193.4
+              ],
+              [
+                554.8,
+                156.8
+              ],
+              [
+                459.7,
+                187.7
+              ],
+              [
+                454.6,
+                236.6
+              ],
+              [
+                416.6,
+                249.0
+              ]
+            ],
+            "fill": "#b48cff44",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 470.8723874016147,
+            "cy": 302.8624815357109,
+            "r": 20,
+            "color": "#e8ecff",
+            "line": 0,
+            "w": 5,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 613.5308648458877,
+            "cy": 256.50993237946875,
+            "r": 20,
+            "color": "#e8ecff",
+            "line": 0,
+            "w": 5,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                525.8,
+                229.3
+              ],
+              [
+                525.8,
+                375.3
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                525.8,
+                399.3
+              ],
+              [
+                539.0,
+                375.3
+              ],
+              [
+                512.6,
+                375.3
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 555.8,
+            "y": 404.3,
+            "t": "mg",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                525.8,
+                229.3
+              ],
+              [
+                474.5,
+                71.4
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                467.1,
+                48.6
+              ],
+              [
+                462.0,
+                75.5
+              ],
+              [
+                487.1,
+                67.3
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 437.1,
+            "y": 48.6,
+            "t": "N",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                441.9,
+                327.0
+              ],
+              [
+                322.1,
+                365.9
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                299.3,
+                373.3
+              ],
+              [
+                326.2,
+                378.5
+              ],
+              [
+                318.0,
+                353.4
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 289.3,
+            "y": 351.3,
+            "t": "f",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 120,
+            "t": "← centre of the turn",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "N sin θ + f cos θ = m v²/R",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now bank the road at an angle theta. The car still has its weight m g acting straight down.",
+          "show": "Road tilted by *θ*",
+          "audio": "videos/P11-04-05-EN/audio/s05_l00.mp3",
+          "seconds": 5.496
+        },
+        {
+          "say": "But the normal force is now perpendicular to the tilted road, so it leans towards the centre. Its horizontal part, N sin theta, helps provide the centripetal force.",
+          "show": "N *leans in*",
+          "tone": "key",
+          "audio": "videos/P11-04-05-EN/audio/s05_l01.mp3",
+          "seconds": 11.16
+        },
+        {
+          "say": "Friction acts along the slope. At the highest speed it points down the slope, adding its own part towards the centre. Vertically, N cos theta equals m g plus f sin theta. Horizontally, N sin theta plus f cos theta equals m v squared over R.",
+          "show": "Both N and f *help*",
+          "audio": "videos/P11-04-05-EN/audio/s05_l02.mp3",
+          "seconds": 16.32
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Faster on a banked road",
+      "data": {
+        "formula": "v(max) = √[ R g (μs + tan θ) / (1 − μs tan θ) ]",
+        "size": 58,
+        "terms": [
+          [
+            "Flat road",
+            "v(max) = √(μs R g)"
+          ],
+          [
+            "Banked road",
+            "always higher"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Putting friction at its limit, mu s N, and solving, the maximum speed on a banked road is the square root of R g times, mu s plus tan theta, over, one minus mu s tan theta.",
+          "show": "Banked: *v(max)*",
+          "tone": "key",
+          "audio": "videos/P11-04-05-EN/audio/s06_l00.mp3",
+          "seconds": 12.624
+        },
+        {
+          "say": "Compare it with the square root of mu s R g for a flat road: the banked road always allows a higher maximum speed. That's the point of banking.",
+          "show": "Higher than on a *flat road*",
+          "audio": "videos/P11-04-05-EN/audio/s06_l01.mp3",
+          "seconds": 8.208
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The optimum speed",
+      "data": {
+        "formula": "v₀ = √(R g tan θ)",
+        "size": 100,
+        "terms": [
+          [
+            "At v₀",
+            "no friction needed"
+          ],
+          [
+            "Below v₀",
+            "friction acts up the slope"
+          ],
+          [
+            "Parking",
+            "only if tan θ ≤ μs"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Set mu s to zero and you get a special speed: v nought equals the square root of R g tan theta. At this speed the normal force alone supplies the centripetal force. No friction is needed, so the tyres suffer little wear and tear.",
+          "show": "v₀ = √(R g tan θ)",
+          "tone": "key",
+          "audio": "videos/P11-04-05-EN/audio/s07_l00.mp3",
+          "seconds": 15.648
+        },
+        {
+          "say": "Slower than v nought, friction acts up the slope instead, to stop the car sliding down. And a car can be parked on the bank only if tan theta is no more than mu s.",
+          "show": "Slower: friction acts *up the slope*",
+          "audio": "videos/P11-04-05-EN/audio/s07_l01.mp3",
+          "seconds": 9.72
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A banked race track",
+      "data": {
+        "headers": [
+          "Track",
+          "Speed"
+        ],
+        "rows": [
+          [
+            "R = 300 m, θ = 15°, μs = 0.2",
+            ""
+          ],
+          [
+            "Optimum v₀ = √(R g tan θ)",
+            "28.1 m/s"
+          ],
+          [
+            "Maximum v(max)",
+            "38.1 m/s"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ],
+        "footer": "g = 9.8 m/s²"
+      },
+      "lines": [
+        {
+          "say": "A circular race track of radius three hundred metres is banked at fifteen degrees, and the friction coefficient is zero point two. The optimum speed, to spare the tyres, is the square root of R g tan theta: about twenty-eight point one metres per second.",
+          "show": "Optimum: *28.1 m/s*",
+          "audio": "videos/P11-04-05-EN/audio/s08_l00.mp3",
+          "seconds": 15.6
+        },
+        {
+          "say": "The maximum speed before slipping comes from the banked-road formula: about thirty-eight point one metres per second.",
+          "show": "Maximum: *38.1 m/s*",
+          "tone": "key",
+          "audio": "videos/P11-04-05-EN/audio/s08_l01.mp3",
+          "seconds": 7.344
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Centripetal force = m v²/R",
+          "Level road: v(max) = √(μs R g)",
+          "Banking: N helps, v(max) rises",
+          "Optimum: v₀ = √(R g tan θ)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Circular motion needs a centripetal force, m v squared over R, from some real force. On a level road, friction supplies it, so the speed is limited to the square root of mu s R g. Banking tilts the normal force inward, raising the maximum speed, and at the optimum speed, the square root of R g tan theta, no friction is needed at all.",
+          "show": "Bends and banking, *recapped*",
+          "tone": "quick",
+          "audio": "videos/P11-04-05-EN/audio/s09_l00.mp3",
+          "seconds": 21.0
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: work and kinetic energy, and when work is really done.",
+          "show": "Next: *work and energy*",
+          "audio": "videos/P11-04-05-EN/audio/s10_l00.mp3",
+          "seconds": 4.08
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-04-05-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

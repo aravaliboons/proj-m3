@@ -1,0 +1,1567 @@
+{
+  "id": "P11-09-01-EN",
+  "format": "long",
+  "title": "Pressure in Fluids and Pascal's Law",
+  "sources": [
+    "NCERT Physics Part II, Mechanical Properties of Fluids (keph202, Reprint 2026-27): Pressure: sharp needle pierces skin, blunt object (back of a spoon) with the same force does not; smaller the area greater the impact; force by a fluid at rest is always normal to the surface; average pressure = normal force / area, P = F/A; pressure is a scalar; SI unit N m^-2 = pascal; 1 atm = 1.013e5 Pa; Pascal's law: pressure in a fluid at rest is the same at all points at the same height, same in all directions; Variation with depth: (P2 - P1) A = mg, P2 - P1 = rho g h, P = Pa + rho g h, gauge pressure P - Pa; height of the column matters, not the base area or the shape of the container; hydrostatic paradox: three vessels of different shapes connected at the bottom fill to the same level; Example: swimmer 10 m below a lake, P = 2.01e5 Pa ~ 2 atm, 100% increase; at 1 km the increase is 100 atm, submarines designed for it; Atmospheric pressure: weight of a column of air of unit area; mercury barometer (Torricelli): space above the column has only mercury vapour, negligible pressure; Pa = rho g h, about 76 cm of mercury at sea level; 1 torr = 1 mm of mercury = 133 Pa (medicine, physiology); 1 bar = 1e5 Pa (meteorology); drop of 10 mm or more of mercury is a sign of an approaching storm; open tube manometer (U-tube, oil for small, mercury for large differences) measures gauge pressure; Hydraulic machines: external pressure applied on an enclosed fluid is transmitted undiminished and equally in all directions (another form of Pascal's law); hydraulic lift: F2 = F1 A2/A1, mechanical advantage A2/A1; Example: syringes of 1.0 cm and 3.0 cm diameter, 10 N on the small one gives 90 N; hydraulic brakes: pedal -> master piston in master cylinder -> brake oil -> larger pistons, pressure transmitted equally to all four wheels"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Needle or spoon?",
+      "data": {
+        "emoji": "🪡"
+      },
+      "lines": [
+        {
+          "say": "Press a sharp needle on your skin and it pierces it. Press the back of a spoon with the very same force, and nothing happens. Same force, different result. Why?",
+          "show": "Same force, *different effect*",
+          "tone": "question",
+          "audio": "videos/P11-09-01-EN/audio/s00_l00.mp3",
+          "seconds": 10.08
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. This time we dive into fluids at rest: pressure, Pascal's law, and the hydraulic machines built on it.",
+          "show": "Pressure and *Pascal's law*",
+          "audio": "videos/P11-09-01-EN/audio/s00_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "What is pressure?",
+      "data": {
+        "formula": "P = F / A",
+        "size": 130,
+        "terms": [
+          [
+            "F",
+            "normal force"
+          ],
+          [
+            "Unit",
+            "N m⁻² = pascal (Pa)"
+          ],
+          [
+            "1 atm",
+            "1.013 × 10⁵ Pa"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "What matters is the force and the area it is spread over. The smaller the area, the greater the impact. This impact is pressure.",
+          "show": "Smaller area, *bigger impact*",
+          "audio": "videos/P11-09-01-EN/audio/s01_l00.mp3",
+          "seconds": 7.968
+        },
+        {
+          "say": "A fluid at rest pushes on any surface at right angles to it. Pressure is this normal force divided by the area: P equals F over A.",
+          "show": "P = *F / A*",
+          "tone": "key",
+          "audio": "videos/P11-09-01-EN/audio/s01_l01.mp3",
+          "seconds": 9.072
+        },
+        {
+          "say": "Pressure is a scalar. Its unit is the pascal, one newton per square metre. One atmosphere, the air pressure at sea level, is about one point zero one three times ten to the power five pascal.",
+          "show": "Unit: *pascal*;  1 atm ≈ 1.013 × 10⁵ Pa",
+          "audio": "videos/P11-09-01-EN/audio/s01_l02.mp3",
+          "seconds": 12.312
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Pascal's law",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                50
+              ],
+              [
+                250,
+                440
+              ],
+              [
+                750,
+                440
+              ],
+              [
+                750,
+                50
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                110
+              ],
+              [
+                750,
+                110
+              ],
+              [
+                750,
+                440
+              ],
+              [
+                250,
+                440
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                340
+              ],
+              [
+                740,
+                340
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 340,
+            "y": 340,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 340,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "dot",
+            "x": 660,
+            "y": 340,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 400,
+            "t": "same depth → same pressure",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                577.9422863405995,
+                265.0
+              ],
+              [
+                539.8371685740842,
+                243.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                524.2487113059643,
+                234.0
+              ],
+              [
+                545.2371685740842,
+                233.64692563912806
+              ],
+              [
+                534.4371685740842,
+                252.35307436087194
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                310.0
+              ],
+              [
+                500.0,
+                266.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500.0,
+                248.0
+              ],
+              [
+                510.8,
+                266.0
+              ],
+              [
+                489.2,
+                266.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                422.0577136594005,
+                265.0
+              ],
+              [
+                460.16283142591584,
+                243.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                475.75128869403574,
+                234.0
+              ],
+              [
+                465.5628314259158,
+                252.35307436087194
+              ],
+              [
+                454.76283142591586,
+                233.64692563912806
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                422.0577136594005,
+                175.00000000000003
+              ],
+              [
+                460.16283142591584,
+                197.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                475.75128869403574,
+                206.0
+              ],
+              [
+                454.76283142591586,
+                206.35307436087194
+              ],
+              [
+                465.5628314259158,
+                187.64692563912806
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                130.0
+              ],
+              [
+                500.0,
+                174.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500.0,
+                192.0
+              ],
+              [
+                489.2,
+                174.0
+              ],
+              [
+                510.8,
+                174.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                577.9422863405995,
+                175.00000000000003
+              ],
+              [
+                539.8371685740842,
+                197.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                524.2487113059643,
+                206.0
+              ],
+              [
+                534.4371685740842,
+                187.64692563912806
+              ],
+              [
+                545.2371685740842,
+                206.35307436087194
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 220,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 10
+          }
+        ],
+        "tags": [
+          {
+            "t": "Fluid at rest: same pressure at the same level",
+            "line": 0
+          },
+          {
+            "t": "At a point: equal in all directions",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "The French scientist Blaise Pascal noticed that in a fluid at rest, the pressure is the same at all points at the same height. If it weren't, the fluid would flow.",
+          "show": "Same height, *same pressure*",
+          "tone": "key",
+          "audio": "videos/P11-09-01-EN/audio/s02_l00.mp3",
+          "seconds": 10.128
+        },
+        {
+          "say": "And at any point, the pressure acts equally in all directions. That's another reason pressure has no direction: it is not a vector.",
+          "show": "Equal in *all directions*",
+          "audio": "videos/P11-09-01-EN/audio/s02_l01.mp3",
+          "seconds": 7.44
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Deeper means more pressure",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                40
+              ],
+              [
+                300,
+                450
+              ],
+              [
+                700,
+                450
+              ],
+              [
+                700,
+                40
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                90
+              ],
+              [
+                700,
+                90
+              ],
+              [
+                700,
+                450
+              ],
+              [
+                300,
+                450
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 90,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 530,
+            "y": 80,
+            "t": "surface: Pa",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                450,
+                90
+              ],
+              [
+                450,
+                380
+              ],
+              [
+                550,
+                380
+              ],
+              [
+                550,
+                90
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 380,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 530,
+            "y": 420,
+            "t": "P = Pa + ρgh",
+            "color": "#ff6b6b",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                90
+              ],
+              [
+                760,
+                380
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                740,
+                90
+              ],
+              [
+                780,
+                90
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                740,
+                380
+              ],
+              [
+                780,
+                380
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 790,
+            "y": 245,
+            "t": "h",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Gauge pressure = P − Pa = ρgh",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now go down. Take a column of liquid of height h. The extra push on its bottom has to hold up the weight of the liquid above. That gives P equals atmospheric pressure plus rho g h.",
+          "show": "P = *Pa + ρgh*",
+          "tone": "key",
+          "audio": "videos/P11-09-01-EN/audio/s03_l00.mp3",
+          "seconds": 12.072
+        },
+        {
+          "say": "The extra part, P minus atmospheric pressure, is called the gauge pressure.",
+          "show": "Gauge pressure = *P − Pa*",
+          "audio": "videos/P11-09-01-EN/audio/s03_l01.mp3",
+          "seconds": 4.872
+        },
+        {
+          "say": "For a swimmer ten metres below a lake, the pressure is about two atmospheres, double the surface value. At one kilometre deep, it rises by about a hundred atmospheres, and submarines are built to withstand that.",
+          "show": "10 m deep: about *2 atm*",
+          "audio": "videos/P11-09-01-EN/audio/s03_l02.mp3",
+          "seconds": 12.312
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The hydrostatic paradox",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                150
+              ],
+              [
+                230,
+                150
+              ],
+              [
+                230,
+                400
+              ],
+              [
+                150,
+                400
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                80
+              ],
+              [
+                150,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                80
+              ],
+              [
+                230,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                380,
+                150
+              ],
+              [
+                620,
+                150
+              ],
+              [
+                530,
+                400
+              ],
+              [
+                470,
+                400
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                340,
+                80
+              ],
+              [
+                470,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                660,
+                80
+              ],
+              [
+                530,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                800,
+                150
+              ],
+              [
+                840,
+                150
+              ],
+              [
+                900,
+                400
+              ],
+              [
+                740,
+                400
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                800,
+                80
+              ],
+              [
+                800,
+                150
+              ],
+              [
+                740,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                840,
+                80
+              ],
+              [
+                840,
+                150
+              ],
+              [
+                900,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                400
+              ],
+              [
+                900,
+                400
+              ],
+              [
+                900,
+                440
+              ],
+              [
+                150,
+                440
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                150
+              ],
+              [
+                950,
+                150
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 110,
+            "y": 135,
+            "t": "same level",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 190,
+            "y": 480,
+            "t": "A",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 480,
+            "t": "B",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 480,
+            "t": "C",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Notice that the area of the column dropped out. Only the height of the liquid matters, not the base area or the shape of the container.",
+          "show": "Only the *height* matters",
+          "audio": "videos/P11-09-01-EN/audio/s04_l00.mp3",
+          "seconds": 7.224
+        },
+        {
+          "say": "So three vessels of very different shapes, joined at the bottom, fill to exactly the same level, even though they hold different amounts of water. This is the hydrostatic paradox.",
+          "show": "Different shapes, *same level*",
+          "tone": "key",
+          "audio": "videos/P11-09-01-EN/audio/s04_l01.mp3",
+          "seconds": 11.64
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Weighing the air",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                380
+              ],
+              [
+                700,
+                380
+              ],
+              [
+                700,
+                460
+              ],
+              [
+                300,
+                460
+              ]
+            ],
+            "fill": "#c9d1e8aa",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                330
+              ],
+              [
+                300,
+                460
+              ],
+              [
+                700,
+                460
+              ],
+              [
+                700,
+                330
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                470,
+                60
+              ],
+              [
+                530,
+                60
+              ],
+              [
+                530,
+                420
+              ],
+              [
+                470,
+                420
+              ]
+            ],
+            "fill": "#ffffff11",
+            "stroke": "#e8ecff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                472,
+                130
+              ],
+              [
+                528,
+                130
+              ],
+              [
+                528,
+                420
+              ],
+              [
+                472,
+                420
+              ]
+            ],
+            "fill": "#c9d1e8aa",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 100,
+            "t": "almost vacuum (mercury vapour)",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                600,
+                130
+              ],
+              [
+                600,
+                380
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                585,
+                130
+              ],
+              [
+                615,
+                130
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                585,
+                380
+              ],
+              [
+                615,
+                380
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 625,
+            "y": 265,
+            "t": "h ≈ 76 cm",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                300
+              ],
+              [
+                360.0,
+                357.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                360,
+                375
+              ],
+              [
+                349.2,
+                357.0
+              ],
+              [
+                370.8,
+                357.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                650,
+                300
+              ],
+              [
+                650.0,
+                357.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                650,
+                375
+              ],
+              [
+                639.2,
+                357.0
+              ],
+              [
+                660.8,
+                357.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 285,
+            "t": "Pa",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Atmospheric pressure ≈ 76 cm of mercury at sea level",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "The atmosphere presses on us too. Torricelli measured it with a mercury barometer: a long tube full of mercury, turned upside down into a dish of mercury. Above the column there is only mercury vapour, at almost zero pressure.",
+          "show": "The *mercury barometer*",
+          "audio": "videos/P11-09-01-EN/audio/s05_l00.mp3",
+          "seconds": 13.8
+        },
+        {
+          "say": "Air pressure on the dish holds the column up, so atmospheric pressure equals rho g h. At sea level, the column is about seventy six centimetres tall.",
+          "show": "Pa = ρgh:  *76 cm* of mercury",
+          "tone": "key",
+          "audio": "videos/P11-09-01-EN/audio/s05_l01.mp3",
+          "seconds": 10.296
+        },
+        {
+          "say": "That's why pressure is often given in millimetres of mercury. One millimetre is a torr, about one hundred thirty three pascal, used in medicine. Weather experts use the bar, ten to the power five pascal. A drop of ten millimetres or more in the mercury level signals an approaching storm.",
+          "show": "1 torr = 133 Pa;  1 bar = 10⁵ Pa",
+          "audio": "videos/P11-09-01-EN/audio/s05_l02.mp3",
+          "seconds": 17.232
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The hydraulic lift",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180,
+                230
+              ],
+              [
+                260,
+                230
+              ],
+              [
+                260,
+                400
+              ],
+              [
+                180,
+                400
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                260,
+                360
+              ],
+              [
+                850,
+                360
+              ],
+              [
+                850,
+                400
+              ],
+              [
+                260,
+                400
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                550,
+                250
+              ],
+              [
+                850,
+                250
+              ],
+              [
+                850,
+                400
+              ],
+              [
+                550,
+                400
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180,
+                214
+              ],
+              [
+                260,
+                214
+              ],
+              [
+                260,
+                230
+              ],
+              [
+                180,
+                230
+              ]
+            ],
+            "fill": "#ffcc33aa",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                550,
+                234
+              ],
+              [
+                850,
+                234
+              ],
+              [
+                850,
+                250
+              ],
+              [
+                550,
+                250
+              ]
+            ],
+            "fill": "#ffcc33aa",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                220,
+                90
+              ],
+              [
+                220.0,
+                190.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                220,
+                208
+              ],
+              [
+                209.2,
+                190.0
+              ],
+              [
+                230.8,
+                190.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 220,
+            "y": 75,
+            "t": "small F₁ on A₁",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                225
+              ],
+              [
+                700.0,
+                108.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                700,
+                90
+              ],
+              [
+                710.8,
+                108.0
+              ],
+              [
+                689.2,
+                108.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 70,
+            "t": "large F₂ = F₁ × A₂ / A₁",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 220,
+            "y": 450,
+            "t": "A₁",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 450,
+            "t": "A₂",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Mechanical advantage = A₂ / A₁",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Push on an enclosed liquid, and the extra pressure is passed on undiminished to every part of it, equally in all directions. This is another form of Pascal's law.",
+          "show": "Pressure passed on *undiminished*",
+          "tone": "key",
+          "audio": "videos/P11-09-01-EN/audio/s06_l00.mp3",
+          "seconds": 10.224
+        },
+        {
+          "say": "In a hydraulic lift, a small force F one on a small piston of area A one creates a pressure F one over A one. That same pressure pushes up on a large piston of area A two, giving a force F one times A two over A one.",
+          "show": "F₂ = *F₁ × A₂ / A₁*",
+          "tone": "key",
+          "audio": "videos/P11-09-01-EN/audio/s06_l01.mp3",
+          "seconds": 15.6
+        },
+        {
+          "say": "The force is multiplied by A two over A one, the mechanical advantage. With two water-filled syringes of diameters one and three centimetres, a push of ten newtons on the small one gives ninety newtons on the big one!",
+          "show": "10 N in, *90 N* out",
+          "audio": "videos/P11-09-01-EN/audio/s06_l02.mp3",
+          "seconds": 12.744
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Hydraulic brakes",
+      "data": {
+        "steps": [
+          {
+            "text": "Pedal",
+            "line": 0
+          },
+          {
+            "text": "Master piston",
+            "line": 0
+          },
+          {
+            "text": "Brake oil",
+            "via": "pressure",
+            "line": 1
+          },
+          {
+            "text": "Large pistons at 4 wheels",
+            "line": 1
+          }
+        ],
+        "note": "Small force on the pedal → large force on the wheels",
+        "noteLine": 1
+      },
+      "lines": [
+        {
+          "say": "Car brakes use the same idea. A light push on the pedal moves the master piston in the master cylinder.",
+          "show": "Small push on the *pedal*",
+          "audio": "videos/P11-09-01-EN/audio/s07_l00.mp3",
+          "seconds": 5.928
+        },
+        {
+          "say": "The pressure travels through the brake oil to pistons of larger area, which press the brake shoes against the lining. And because the pressure reaches all four wheels equally, the braking effort is equal on every wheel.",
+          "show": "Equal braking on *all wheels*",
+          "audio": "videos/P11-09-01-EN/audio/s07_l01.mp3",
+          "seconds": 11.808
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "P = F / A  (pascal, a scalar)",
+          "Same level, same pressure;  P = Pa + ρgh",
+          "Atmosphere ≈ 76 cm of mercury",
+          "Hydraulic lift: F₂ = F₁ × A₂ / A₁"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Pressure is normal force per area, a scalar measured in pascal. In a fluid at rest it is the same at the same level and grows with depth as rho g h. The atmosphere holds up seventy six centimetres of mercury. And pressure on an enclosed liquid is passed on undiminished, which is how hydraulic lifts and brakes multiply force.",
+          "show": "Fluids at rest in *one minute*",
+          "tone": "quick",
+          "audio": "videos/P11-09-01-EN/audio/s08_l00.mp3",
+          "seconds": 19.176
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next, we let the fluid move: streamlines and Bernoulli's principle.",
+          "show": "Next: *Bernoulli's principle*",
+          "audio": "videos/P11-09-01-EN/audio/s09_l00.mp3",
+          "seconds": 4.44
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-09-01-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

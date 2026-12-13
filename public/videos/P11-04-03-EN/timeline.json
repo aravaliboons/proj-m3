@@ -1,0 +1,2010 @@
+{
+  "id": "P11-04-03-EN",
+  "format": "long",
+  "title": "Action and Reaction: Third Law and Momentum Conservation",
+  "sources": [
+    "NCERT Physics Class XI Part I, Laws of Motion (keph104, Reprint 2026-27): 4.6 the external force on a body always arises due to some other body; pressing a coiled spring, the spring presses back on the hand; the earth pulls a stone, the stone exerts an equal and opposite force on the earth, not noticed since the earth is very massive; forces always occur in pairs; third law: to every action there is always an equal and opposite reaction; action and reaction mean nothing but force; force on A by B is equal and opposite to force on B by A, F_AB = -F_BA; no cause-effect relation, they act at the same instant; act on different bodies, it is an error to add them and claim zero net force; for the system A + B they are internal forces and cancel in pairs; example (solving problems section): 2 kg block at rest on a floor: weight 20 N, normal force 20 N; with a 25 kg cylinder on top the floor yields and the system goes down at 0.1 m/s^2: weight 270 N, normal force 267.3 N; action-reaction pairs: earth on block / block on earth, floor on block / block on floor; weight and normal force on the same body are never an action-reaction pair, they happen to be equal only at rest; 4.7 gun and bullet: force F on the bullet, -F on the gun, same interval, p_bullet + p_gun = 0; isolated system: total momentum conserved; collision of A and B: p'A + p'B = pA + pB, true for elastic and inelastic collisions; 4.8 equilibrium of a particle: net external force zero; two forces equal and opposite; three concurrent forces F1 + F2 + F3 = 0, represented by the sides of a triangle with arrows in the same sense; n forces: closed polygon; components sum to zero separately; example: 6 kg mass hung by a rope, 50 N horizontal force at the midpoint, g = 10: T2 = 60 N, T1 cos(theta) = 60 N, T1 sin(theta) = 50 N (so tan(theta) = 5/6, theta about 40 degrees, T1 about 78 N), answer independent of rope length and of where the force is applied"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Does a stone pull the earth?",
+      "data": {
+        "emoji": "🌍"
+      },
+      "lines": [
+        {
+          "say": "The earth pulls a falling stone down. But does the stone pull the earth back up? Newton's answer is yes, with exactly the same force!",
+          "show": "Stone pulls the *earth*?",
+          "tone": "question",
+          "audio": "videos/P11-04-03-EN/audio/s00_l00.mp3",
+          "seconds": 7.896
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Our topic now is the third law of motion, the conservation of momentum, and how forces balance.",
+          "show": "Third law and *momentum*",
+          "audio": "videos/P11-04-03-EN/audio/s00_l01.mp3",
+          "seconds": 8.736
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Forces come in pairs",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                260,
+                220
+              ],
+              [
+                480,
+                220
+              ],
+              [
+                480,
+                350
+              ],
+              [
+                260,
+                350
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 370,
+            "y": 300,
+            "t": "A",
+            "color": "#e8ecff",
+            "size": 48,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                480,
+                220
+              ],
+              [
+                700,
+                220
+              ],
+              [
+                700,
+                350
+              ],
+              [
+                480,
+                350
+              ]
+            ],
+            "fill": "#b48cff44",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 300,
+            "t": "B",
+            "color": "#e8ecff",
+            "size": 48,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                170
+              ],
+              [
+                314.0,
+                170.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                290,
+                170
+              ],
+              [
+                314.0,
+                183.2
+              ],
+              [
+                314.0,
+                156.8
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 140,
+            "t": "force on A by B",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                490,
+                410
+              ],
+              [
+                646.0,
+                410.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                670,
+                410
+              ],
+              [
+                646.0,
+                396.8
+              ],
+              [
+                646.0,
+                423.2
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 580,
+            "y": 465,
+            "t": "force on B by A",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "F(on A by B) = − F(on B by A)",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A force on a body always comes from some other body. Press a coiled spring and it presses back on your hand: you can feel it.",
+          "show": "Press it, it *presses back*",
+          "audio": "videos/P11-04-03-EN/audio/s01_l00.mp3",
+          "seconds": 7.536
+        },
+        {
+          "say": "So forces never occur singly. They always come in pairs, and the two forces are equal and opposite. The force on A by B is equal and opposite to the force on B by A.",
+          "show": "Equal and *opposite*",
+          "tone": "key",
+          "audio": "videos/P11-04-03-EN/audio/s01_l01.mp3",
+          "seconds": 11.952
+        },
+        {
+          "say": "Newton put it as: to every action, there is always an equal and opposite reaction. The stone does pull the earth, but the earth is so massive that the effect on its motion is negligible.",
+          "show": "Action = *reaction*",
+          "tone": "key",
+          "audio": "videos/P11-04-03-EN/audio/s01_l02.mp3",
+          "seconds": 11.952
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Three common mistakes",
+      "data": {
+        "bullets": [
+          "Action and reaction are just forces, at the same instant",
+          "They act on different bodies: never add them for one body",
+          "Inside one system, the pair cancels"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Be careful with the words. Action and reaction simply mean force. Neither comes first: there is no cause and effect. Both forces act at the same instant, so either one can be called the action.",
+          "show": "No cause and effect: *same instant*",
+          "audio": "videos/P11-04-03-EN/audio/s02_l00.mp3",
+          "seconds": 12.12
+        },
+        {
+          "say": "The two forces act on different bodies. So when you study one body, only one of them matters. Adding them up and calling the net force zero is a mistake.",
+          "show": "Different bodies: *never cancel*",
+          "tone": "emph",
+          "audio": "videos/P11-04-03-EN/audio/s02_l01.mp3",
+          "seconds": 9.936
+        },
+        {
+          "say": "But if you treat A and B together as one system, the pair becomes internal and does cancel. That is why only external forces count in the second law.",
+          "show": "Inside a system: they *cancel*",
+          "audio": "videos/P11-04-03-EN/audio/s02_l02.mp3",
+          "seconds": 8.688
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Equal and opposite, but not a pair",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                380
+              ],
+              [
+                850,
+                380
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                160,
+                382
+              ],
+              [
+                142,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                194,
+                382
+              ],
+              [
+                176,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                228,
+                382
+              ],
+              [
+                210,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262,
+                382
+              ],
+              [
+                244,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                296,
+                382
+              ],
+              [
+                278,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                382
+              ],
+              [
+                312,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                364,
+                382
+              ],
+              [
+                346,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                398,
+                382
+              ],
+              [
+                380,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                432,
+                382
+              ],
+              [
+                414,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                466,
+                382
+              ],
+              [
+                448,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                382
+              ],
+              [
+                482,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                534,
+                382
+              ],
+              [
+                516,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                568,
+                382
+              ],
+              [
+                550,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                602,
+                382
+              ],
+              [
+                584,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                636,
+                382
+              ],
+              [
+                618,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670,
+                382
+              ],
+              [
+                652,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                704,
+                382
+              ],
+              [
+                686,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                738,
+                382
+              ],
+              [
+                720,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                772,
+                382
+              ],
+              [
+                754,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                806,
+                382
+              ],
+              [
+                788,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                840,
+                382
+              ],
+              [
+                822,
+                402
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                400,
+                290
+              ],
+              [
+                600,
+                290
+              ],
+              [
+                600,
+                380
+              ],
+              [
+                400,
+                380
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 345,
+            "t": "2 kg",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                450,
+                335
+              ],
+              [
+                450.0,
+                451.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                450,
+                475
+              ],
+              [
+                463.2,
+                451.0
+              ],
+              [
+                436.8,
+                451.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 470,
+            "t": "weight 20 N",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550,
+                335
+              ],
+              [
+                550.0,
+                199.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                550,
+                175
+              ],
+              [
+                536.8,
+                199.0
+              ],
+              [
+                563.2,
+                199.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 550,
+            "y": 150,
+            "t": "normal 20 N",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 230,
+            "t": "both act on",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 268,
+            "t": "the block:",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 306,
+            "t": "not a pair",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Real pairs: earth ↔ block, floor ↔ block",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Accelerating down: weight 270 N, normal force 267.3 N",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A two kilogram block rests on a floor. The earth pulls it down with twenty newtons, and the floor pushes it up with twenty newtons. Equal and opposite, but these are not an action and reaction pair.",
+          "show": "20 N and 20 N: *not a pair*",
+          "tone": "emph",
+          "audio": "videos/P11-04-03-EN/audio/s03_l00.mp3",
+          "seconds": 12.312
+        },
+        {
+          "say": "Both forces act on the same block. The real pairs are: the earth pulls the block, and the block pulls the earth; the floor pushes the block, and the block pushes the floor.",
+          "show": "Pairs act on *two bodies*",
+          "audio": "videos/P11-04-03-EN/audio/s03_l01.mp3",
+          "seconds": 10.296
+        },
+        {
+          "say": "Put a twenty-five kilogram cylinder on top, and let the soft floor give way so they sink with an acceleration of zero point one metres per second squared. Now the weight is two hundred and seventy newtons, but the normal force is only two hundred and sixty-seven point three. They were equal before only because the block was at rest.",
+          "show": "270 N vs *267.3 N*",
+          "audio": "videos/P11-04-03-EN/audio/s03_l02.mp3",
+          "seconds": 18.744
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Gun and bullet",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                230
+              ],
+              [
+                520,
+                230
+              ],
+              [
+                520,
+                275
+              ],
+              [
+                300,
+                275
+              ],
+              [
+                270,
+                360
+              ],
+              [
+                200,
+                360
+              ],
+              [
+                220,
+                275
+              ],
+              [
+                150,
+                275
+              ]
+            ],
+            "fill": "#b9c3ff33",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 215,
+            "t": "gun",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                618.0,
+                252.0
+              ],
+              [
+                617.7,
+                255.1
+              ],
+              [
+                616.9,
+                258.2
+              ],
+              [
+                615.6,
+                261.0
+              ],
+              [
+                613.8,
+                263.6
+              ],
+              [
+                611.6,
+                265.8
+              ],
+              [
+                609.0,
+                267.6
+              ],
+              [
+                606.2,
+                268.9
+              ],
+              [
+                603.1,
+                269.7
+              ],
+              [
+                600.0,
+                270.0
+              ],
+              [
+                596.9,
+                269.7
+              ],
+              [
+                593.8,
+                268.9
+              ],
+              [
+                591.0,
+                267.6
+              ],
+              [
+                588.4,
+                265.8
+              ],
+              [
+                586.2,
+                263.6
+              ],
+              [
+                584.4,
+                261.0
+              ],
+              [
+                583.1,
+                258.2
+              ],
+              [
+                582.3,
+                255.1
+              ],
+              [
+                582.0,
+                252.0
+              ],
+              [
+                582.3,
+                248.9
+              ],
+              [
+                583.1,
+                245.8
+              ],
+              [
+                584.4,
+                243.0
+              ],
+              [
+                586.2,
+                240.4
+              ],
+              [
+                588.4,
+                238.2
+              ],
+              [
+                591.0,
+                236.4
+              ],
+              [
+                593.8,
+                235.1
+              ],
+              [
+                596.9,
+                234.3
+              ],
+              [
+                600.0,
+                234.0
+              ],
+              [
+                603.1,
+                234.3
+              ],
+              [
+                606.2,
+                235.1
+              ],
+              [
+                609.0,
+                236.4
+              ],
+              [
+                611.6,
+                238.2
+              ],
+              [
+                613.8,
+                240.4
+              ],
+              [
+                615.6,
+                243.0
+              ],
+              [
+                616.9,
+                245.8
+              ],
+              [
+                617.7,
+                248.9
+              ]
+            ],
+            "fill": "#ffcc3355",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                630,
+                252
+              ],
+              [
+                776.0,
+                252.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                800,
+                252
+              ],
+              [
+                776.0,
+                238.8
+              ],
+              [
+                776.0,
+                265.2
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 720,
+            "y": 225,
+            "t": "F on bullet",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                320
+              ],
+              [
+                64.0,
+                320.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40,
+                320
+              ],
+              [
+                64.0,
+                333.2
+              ],
+              [
+                64.0,
+                306.8
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 100,
+            "y": 380,
+            "t": "−F on gun",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 440,
+            "t": "p(bullet) + p(gun) = 0",
+            "color": "#ffcc33",
+            "size": 36,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Same force, same time → equal and opposite momentum",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now combine the second and third laws. When a gun fires, the gun pushes the bullet with a force F, and the bullet pushes the gun back with minus F, for the same short time.",
+          "show": "F on bullet, *−F on gun*",
+          "audio": "videos/P11-04-03-EN/audio/s04_l00.mp3",
+          "seconds": 10.296
+        },
+        {
+          "say": "Each force changes momentum by force times time. Both started at rest, so the bullet's momentum and the gun's recoil momentum are equal and opposite. Their total stays zero: the momentum of the gun and bullet system is conserved.",
+          "show": "Total momentum stays *zero*",
+          "tone": "key",
+          "audio": "videos/P11-04-03-EN/audio/s04_l01.mp3",
+          "seconds": 15.48
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Conservation of momentum",
+      "data": {
+        "formula": "p′A + p′B = pA + pB",
+        "size": 96,
+        "terms": [
+          [
+            "Condition",
+            "isolated system, no external force"
+          ],
+          [
+            "Holds for",
+            "elastic and inelastic collisions"
+          ],
+          [
+            "Follows from",
+            "second and third laws"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In an isolated system, with no external force, the particles push and pull on each other, but every pair of forces is equal and opposite, so the momentum changes cancel in pairs.",
+          "show": "Changes cancel *in pairs*",
+          "audio": "videos/P11-04-03-EN/audio/s05_l00.mp3",
+          "seconds": 11.04
+        },
+        {
+          "say": "So the law of conservation of momentum: the total momentum of an isolated system of interacting particles is conserved.",
+          "show": "Total momentum is *conserved*",
+          "tone": "key",
+          "audio": "videos/P11-04-03-EN/audio/s05_l01.mp3",
+          "seconds": 7.8
+        },
+        {
+          "say": "In a collision between two bodies A and B, the total momentum after equals the total before. This holds whether the collision is elastic or inelastic.",
+          "show": "p′A + p′B = pA + pB",
+          "tone": "key",
+          "audio": "videos/P11-04-03-EN/audio/s05_l02.mp3",
+          "seconds": 10.608
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "When forces balance",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 260,
+            "y": 300,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                300
+              ],
+              [
+                390.0,
+                213.3
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                410,
+                200
+              ],
+              [
+                382.7,
+                202.3
+              ],
+              [
+                397.4,
+                224.3
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 435,
+            "y": 195,
+            "t": "F₁",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                300
+              ],
+              [
+                102.8,
+                247.6
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                80,
+                240
+              ],
+              [
+                98.6,
+                260.1
+              ],
+              [
+                106.9,
+                235.1
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 60,
+            "y": 225,
+            "t": "F₂",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                300
+              ],
+              [
+                285.6,
+                436.4
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                290,
+                460
+              ],
+              [
+                298.6,
+                434.0
+              ],
+              [
+                272.6,
+                438.8
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 325,
+            "y": 460,
+            "t": "F₃",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620,
+                380
+              ],
+              [
+                750.0,
+                293.3
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                770,
+                280
+              ],
+              [
+                742.7,
+                282.3
+              ],
+              [
+                757.4,
+                304.3
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 725.0,
+            "y": 355.0,
+            "t": "F₁",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                770,
+                280
+              ],
+              [
+                612.8,
+                227.6
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                590,
+                220
+              ],
+              [
+                608.6,
+                240.1
+              ],
+              [
+                616.9,
+                215.1
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 690.0,
+            "y": 225.0,
+            "t": "F₂",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                590,
+                220
+              ],
+              [
+                615.6,
+                356.4
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                380
+              ],
+              [
+                628.6,
+                354.0
+              ],
+              [
+                602.6,
+                358.8
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 565.0,
+            "y": 310.0,
+            "t": "F₃",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 460,
+            "t": "closed triangle",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Equilibrium: the force arrows close up",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A particle is in equilibrium when the net external force on it is zero. With two forces, they must be equal and opposite. With three forces acting at a point, their vector sum must be zero.",
+          "show": "F₁ + F₂ + F₃ = 0",
+          "tone": "key",
+          "audio": "videos/P11-04-03-EN/audio/s06_l00.mp3",
+          "seconds": 12.912
+        },
+        {
+          "say": "Draw them head to tail, and three forces in equilibrium make a closed triangle. Any number of forces in equilibrium make a closed polygon. In components, the x parts, the y parts and the z parts each add to zero.",
+          "show": "Head to tail: a *closed triangle*",
+          "audio": "videos/P11-04-03-EN/audio/s06_l01.mp3",
+          "seconds": 13.488
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A rope pulled sideways",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                40
+              ],
+              [
+                450,
+                40
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                155,
+                40
+              ],
+              [
+                173,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                185,
+                40
+              ],
+              [
+                203,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                215,
+                40
+              ],
+              [
+                233,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                245,
+                40
+              ],
+              [
+                263,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                275,
+                40
+              ],
+              [
+                293,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                305,
+                40
+              ],
+              [
+                323,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                335,
+                40
+              ],
+              [
+                353,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                365,
+                40
+              ],
+              [
+                383,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                395,
+                40
+              ],
+              [
+                413,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                425,
+                40
+              ],
+              [
+                443,
+                22
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                40
+              ],
+              [
+                422.1,
+                185.5
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                422.1,
+                185.5
+              ],
+              [
+                422.1,
+                330
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                377.12964584044244,
+                330
+              ],
+              [
+                467.12964584044244,
+                330
+              ],
+              [
+                467.12964584044244,
+                400
+              ],
+              [
+                377.12964584044244,
+                400
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 422.1,
+            "y": 375,
+            "t": "6 kg",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "dot",
+            "x": 422.1,
+            "y": 185.5,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                432.1,
+                185.5
+              ],
+              [
+                568.1,
+                185.5
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                592.1,
+                185.5
+              ],
+              [
+                568.1,
+                172.3
+              ],
+              [
+                568.1,
+                198.7
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 552.1,
+            "y": 165.5,
+            "t": "50 N",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                40
+              ],
+              [
+                300,
+                230
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "arc",
+            "cx": 300,
+            "cy": 40,
+            "r": 70,
+            "a0": 90,
+            "a1": 50,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 328,
+            "y": 145,
+            "t": "θ",
+            "color": "#ff6b6b",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 200,
+            "t": "T₁",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 440.1,
+            "y": 280,
+            "t": "T₂ = 60 N",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 150,
+            "t": "T₁ cos θ = 60 N",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 200,
+            "t": "T₁ sin θ = 50 N",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 280,
+            "t": "tan θ = 5/6",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 330,
+            "t": "θ ≈ 40°",
+            "color": "#ffcc33",
+            "size": 36,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 380,
+            "t": "T₁ ≈ 78 N",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Vertical: T₁ cos θ = 60 N.  Horizontal: T₁ sin θ = 50 N",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Try one. A six kilogram mass hangs from the ceiling by a rope. A horizontal force of fifty newtons pulls the rope's midpoint sideways. Take g as ten metres per second squared. What angle does the upper rope make with the vertical?",
+          "show": "6 kg, pulled by *50 N*",
+          "tone": "question",
+          "audio": "videos/P11-04-03-EN/audio/s07_l00.mp3",
+          "seconds": 13.872
+        },
+        {
+          "say": "The lower rope just holds the weight, so its tension is sixty newtons. At the midpoint, the vertical parts balance: T one cos theta equals sixty newtons. The horizontal parts balance: T one sin theta equals fifty newtons.",
+          "show": "Balance *each direction*",
+          "audio": "videos/P11-04-03-EN/audio/s07_l01.mp3",
+          "seconds": 14.064
+        },
+        {
+          "say": "Dividing, tan theta is five over six, so theta is about forty degrees, and T one is about seventy-eight newtons. The answer doesn't depend on the rope's length or on where the force is applied.",
+          "show": "θ ≈ 40°",
+          "tone": "key",
+          "audio": "videos/P11-04-03-EN/audio/s07_l02.mp3",
+          "seconds": 13.2
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "F(on A by B) = − F(on B by A)",
+          "Pairs act on different bodies",
+          "Isolated system: total momentum conserved",
+          "Equilibrium: F₁ + F₂ + F₃ = 0"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Forces come in equal and opposite pairs, acting on two different bodies at the same instant. Together with the second law, this gives conservation of momentum in an isolated system, like a gun and its bullet. And forces in equilibrium add up to zero, forming a closed triangle.",
+          "show": "Pairs, momentum, *balance*",
+          "tone": "quick",
+          "audio": "videos/P11-04-03-EN/audio/s08_l00.mp3",
+          "seconds": 16.44
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: friction, the force that both stops and starts our motion.",
+          "show": "Next: *friction*",
+          "audio": "videos/P11-04-03-EN/audio/s09_l00.mp3",
+          "seconds": 4.392
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-04-03-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

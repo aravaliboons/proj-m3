@@ -1,0 +1,1442 @@
+{
+  "id": "P11-08-01-EN",
+  "format": "long",
+  "title": "Stress, Strain and Hooke's Law",
+  "sources": [
+    "NCERT Physics Part II, Mechanical Properties of Solids (keph201, Reprint 2026-27): Introduction: solids are not perfectly rigid, even a steel bar deforms under a large enough force; elasticity = property of regaining original size and shape when the force is removed (helical spring); plasticity: putty and mud do not regain shape, close to ideal plastics; Stress and strain: deforming force -> restoring force equal and opposite; stress = restoring force per unit area = F/A, SI unit N m^-2 = pascal, dimensions [M L^-1 T^-2]; tensile and compressive (longitudinal) stress, longitudinal strain = delta L / L; tangential forces parallel to cross-section -> shearing stress, shearing strain = delta x / L = tan theta ~ theta (at 10 degrees only 1% difference), book pressed and pushed horizontally; solid sphere in fluid under high pressure: hydraulic stress = hydraulic pressure, volume strain delta V / V, no change of shape; strain has no units; Table 8.4: tensile/shear change shape not volume, hydraulic changes volume not shape; Hooke's law: for small deformations stress proportional to strain, stress = k x strain, k = modulus of elasticity, empirical, valid for most materials, some materials do not show this linear relation; Points to ponder: wire hung from the ceiling with weight F: tension at any cross-section is F not 2F, tensile stress F/A; stress is not a vector"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Are solids really rigid?",
+      "data": {
+        "emoji": "🔩"
+      },
+      "lines": [
+        {
+          "say": "A steel bar feels perfectly rigid. Yet apply a large enough force and even steel stretches, squeezes or bends. So how do solids change shape, and how do we measure it?",
+          "show": "Even *steel* deforms",
+          "tone": "question",
+          "audio": "videos/P11-08-01-EN/audio/s00_l00.mp3",
+          "seconds": 10.368
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. In this lesson: elastic and plastic behaviour, the different kinds of stress and strain, and Hooke's law.",
+          "show": "Stress, strain and *Hooke's law*",
+          "audio": "videos/P11-08-01-EN/audio/s00_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Elastic or plastic?",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                60
+              ],
+              [
+                350,
+                60
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                60
+              ],
+              [
+                270.0,
+                71.875
+              ],
+              [
+                230.0,
+                83.75
+              ],
+              [
+                270.0,
+                95.625
+              ],
+              [
+                230.0,
+                107.5
+              ],
+              [
+                270.0,
+                119.375
+              ],
+              [
+                230.0,
+                131.25
+              ],
+              [
+                270.0,
+                143.125
+              ],
+              [
+                230.0,
+                155.0
+              ],
+              [
+                270.0,
+                166.875
+              ],
+              [
+                230.0,
+                178.75
+              ],
+              [
+                270.0,
+                190.625
+              ],
+              [
+                230.0,
+                202.5
+              ],
+              [
+                270.0,
+                214.375
+              ],
+              [
+                230.0,
+                226.25
+              ],
+              [
+                270.0,
+                238.125
+              ],
+              [
+                250,
+                250
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                262
+              ],
+              [
+                250.0,
+                342.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                360
+              ],
+              [
+                239.2,
+                342.0
+              ],
+              [
+                260.8,
+                342.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 420,
+            "t": "spring: springs back",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                330
+              ],
+              [
+                640,
+                250
+              ],
+              [
+                700,
+                230
+              ],
+              [
+                780,
+                245
+              ],
+              [
+                840,
+                300
+              ],
+              [
+                820,
+                340
+              ],
+              [
+                700,
+                350
+              ]
+            ],
+            "fill": "#ff6b6b33",
+            "stroke": "#ff6b6b",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                720,
+                90
+              ],
+              [
+                720.0,
+                197.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                215
+              ],
+              [
+                709.2,
+                197.0
+              ],
+              [
+                730.8,
+                197.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 720,
+            "y": 420,
+            "t": "putty: stays squashed",
+            "color": "#ff6b6b",
+            "size": 32,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Elastic: regains its size and shape",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Plastic: permanently deformed",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Pull a helical spring gently and it gets a little longer. Let go, and it returns to its original size and shape. This tendency to regain the original shape when the force is removed is called elasticity.",
+          "show": "Springs back: *elasticity*",
+          "tone": "key",
+          "audio": "videos/P11-08-01-EN/audio/s01_l00.mp3",
+          "seconds": 13.32
+        },
+        {
+          "say": "Press a lump of putty or mud, and it stays squashed. It has no tendency to go back. Such substances are called plastic, and putty and mud are close to ideal plastics.",
+          "show": "Stays deformed: *plasticity*",
+          "audio": "videos/P11-08-01-EN/audio/s01_l01.mp3",
+          "seconds": 10.704
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Stress",
+      "data": {
+        "formula": "Stress = F / A",
+        "size": 110,
+        "terms": [
+          [
+            "Unit",
+            "N m⁻² = pascal (Pa)"
+          ],
+          [
+            "Dimensions",
+            "[M L⁻¹ T⁻²]"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "When a deforming force acts on a body, the body develops a restoring force inside it, equal in size and opposite in direction.",
+          "show": "Restoring force *inside* the body",
+          "audio": "videos/P11-08-01-EN/audio/s02_l00.mp3",
+          "seconds": 7.464
+        },
+        {
+          "say": "The restoring force per unit area is called stress. For a force F acting normal to a cross-section of area A, the stress is F over A.",
+          "show": "Stress = *F / A*",
+          "tone": "key",
+          "audio": "videos/P11-08-01-EN/audio/s02_l01.mp3",
+          "seconds": 9.72
+        },
+        {
+          "say": "Its unit is newton per square metre, also called the pascal.",
+          "show": "Unit: *pascal*",
+          "audio": "videos/P11-08-01-EN/audio/s02_l02.mp3",
+          "seconds": 3.888
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Pull it or push it",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                80
+              ],
+              [
+                700,
+                80
+              ],
+              [
+                700,
+                160
+              ],
+              [
+                300,
+                160
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                80
+              ],
+              [
+                760,
+                80
+              ],
+              [
+                760,
+                160
+              ],
+              [
+                300,
+                160
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                120
+              ],
+              [
+                188.0,
+                120.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                120
+              ],
+              [
+                188.0,
+                109.2
+              ],
+              [
+                188.0,
+                130.8
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                120
+              ],
+              [
+                872.0,
+                120.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                890,
+                120
+              ],
+              [
+                872.0,
+                130.8
+              ],
+              [
+                872.0,
+                109.2
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 530,
+            "y": 60,
+            "t": "tensile: pulled",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                290
+              ],
+              [
+                700,
+                290
+              ],
+              [
+                700,
+                370
+              ],
+              [
+                300,
+                370
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                290
+              ],
+              [
+                640,
+                290
+              ],
+              [
+                640,
+                370
+              ],
+              [
+                300,
+                370
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                160,
+                330
+              ],
+              [
+                277.0,
+                330.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                295,
+                330
+              ],
+              [
+                277.0,
+                340.8
+              ],
+              [
+                277.0,
+                319.2
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                830,
+                330
+              ],
+              [
+                663.0,
+                330.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                645,
+                330
+              ],
+              [
+                663.0,
+                319.2
+              ],
+              [
+                663.0,
+                340.8
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 470,
+            "y": 420,
+            "t": "compressive: squeezed",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                200
+              ],
+              [
+                700,
+                200
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 240,
+            "t": "L",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                200
+              ],
+              [
+                760,
+                200
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 240,
+            "t": "ΔL",
+            "color": "#ff6b6b",
+            "size": 32,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Longitudinal strain = ΔL / L",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Stretch a cylinder with two equal forces at its ends, and the stress is called tensile stress.",
+          "show": "Pulled: *tensile* stress",
+          "audio": "videos/P11-08-01-EN/audio/s03_l00.mp3",
+          "seconds": 5.544
+        },
+        {
+          "say": "Squeeze it instead, and it is compressive stress. Both are called longitudinal stress, because the length changes.",
+          "show": "Squeezed: *compressive* stress",
+          "audio": "videos/P11-08-01-EN/audio/s03_l01.mp3",
+          "seconds": 7.032
+        },
+        {
+          "say": "The change in length divided by the original length is the longitudinal strain: delta L over L.",
+          "show": "Longitudinal strain = *ΔL / L*",
+          "tone": "key",
+          "audio": "videos/P11-08-01-EN/audio/s03_l02.mp3",
+          "seconds": 6.312
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Sliding the faces: shear",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                352
+              ],
+              [
+                670,
+                352
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                400,
+                150
+              ],
+              [
+                600,
+                150
+              ],
+              [
+                600,
+                350
+              ],
+              [
+                400,
+                350
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                130
+              ],
+              [
+                582.0,
+                130.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                130
+              ],
+              [
+                582.0,
+                140.8
+              ],
+              [
+                582.0,
+                119.2
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                580,
+                372
+              ],
+              [
+                418.0,
+                372.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                400,
+                372
+              ],
+              [
+                418.0,
+                361.2
+              ],
+              [
+                418.0,
+                382.8
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                400,
+                350
+              ],
+              [
+                460,
+                150
+              ],
+              [
+                660,
+                150
+              ],
+              [
+                600,
+                350
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 4,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 630,
+            "y": 125,
+            "t": "Δx",
+            "color": "#b48cff",
+            "size": 32,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "arc",
+            "cx": 400,
+            "cy": 350,
+            "r": 90,
+            "a0": -90,
+            "a1": -73.30075576600639,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 422,
+            "y": 240,
+            "t": "θ",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 370,
+            "y": 260,
+            "t": "L",
+            "color": "#b9c3ff",
+            "size": 32,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Shearing strain = Δx / L = tan θ ≈ θ",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now apply two equal and opposite forces parallel to the faces. The top face slides relative to the bottom one. The restoring force per unit area is the shearing stress.",
+          "show": "Parallel forces: *shearing* stress",
+          "audio": "videos/P11-08-01-EN/audio/s04_l00.mp3",
+          "seconds": 10.176
+        },
+        {
+          "say": "The shearing strain is the sideways shift delta x divided by the length L, which equals tan theta. Theta is usually tiny, so the strain is almost exactly theta. Even at ten degrees, the difference is only about one percent.",
+          "show": "Shearing strain = *Δx / L ≈ θ*",
+          "tone": "key",
+          "audio": "videos/P11-08-01-EN/audio/s04_l01.mp3",
+          "seconds": 15.288
+        },
+        {
+          "say": "You can see this when you press a book with your hand and push it sideways.",
+          "show": "Like pushing a *book* sideways",
+          "audio": "videos/P11-08-01-EN/audio/s04_l02.mp3",
+          "seconds": 3.984
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Squeezed from all sides",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                15
+              ],
+              [
+                830,
+                15
+              ],
+              [
+                830,
+                485
+              ],
+              [
+                170,
+                485
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 250,
+            "r": 120,
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                698.6340994899267,
+                332.2769379584943
+              ],
+              [
+                634.8864117466479,
+                305.8717811253031
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                618.2565801614447,
+                298.98347934273147
+              ],
+              [
+                639.0193928161909,
+                295.89388217418116
+              ],
+              [
+                630.7534306771049,
+                315.849680076425
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                582.2769379584943,
+                448.63409948992665
+              ],
+              [
+                555.8717811253031,
+                384.88641174664787
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                548.9834793427315,
+                368.25658016144473
+              ],
+              [
+                565.849680076425,
+                380.7534306771049
+              ],
+              [
+                545.8938821741812,
+                389.0193928161908
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                417.7230620415057,
+                448.63409948992665
+              ],
+              [
+                444.1282188746969,
+                384.88641174664787
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                451.01652065726853,
+                368.25658016144473
+              ],
+              [
+                454.10611782581884,
+                389.0193928161908
+              ],
+              [
+                434.150319923575,
+                380.7534306771049
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                301.36590051007335,
+                332.27693795849433
+              ],
+              [
+                365.11358825335213,
+                305.87178112530313
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                381.74341983855527,
+                298.9834793427315
+              ],
+              [
+                369.2465693228951,
+                315.84968007642505
+              ],
+              [
+                360.9806071838092,
+                295.8938821741812
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                301.3659005100733,
+                167.72306204150573
+              ],
+              [
+                365.1135882533521,
+                194.12821887469693
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                381.74341983855527,
+                201.01652065726853
+              ],
+              [
+                360.9806071838091,
+                204.1061178258188
+              ],
+              [
+                369.246569322895,
+                184.15031992357504
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                417.72306204150556,
+                51.3659005100734
+              ],
+              [
+                444.1282188746968,
+                115.11358825335216
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                451.0165206572684,
+                131.74341983855533
+              ],
+              [
+                434.1503199235749,
+                119.24656932289514
+              ],
+              [
+                454.1061178258187,
+                110.98060718380918
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                582.2769379584944,
+                51.365900510073374
+              ],
+              [
+                555.8717811253031,
+                115.11358825335216
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                548.9834793427315,
+                131.74341983855533
+              ],
+              [
+                545.8938821741812,
+                110.98060718380918
+              ],
+              [
+                565.849680076425,
+                119.24656932289514
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                698.6340994899266,
+                167.72306204150556
+              ],
+              [
+                634.8864117466478,
+                194.12821887469678
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                618.2565801614446,
+                201.01652065726842
+              ],
+              [
+                630.7534306771048,
+                184.1503199235749
+              ],
+              [
+                639.0193928161908,
+                204.10611782581867
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 250,
+            "r": 100,
+            "color": "#7ee787",
+            "w": 3,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 260,
+            "t": "smaller V, same shape",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Hydraulic stress = pressure;  volume strain = ΔV / V",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Place a solid sphere in a fluid under high pressure. The fluid pushes perpendicular to the surface at every point, so the sphere is compressed evenly from all sides. This is hydraulic compression.",
+          "show": "Pressed from *every side*",
+          "audio": "videos/P11-08-01-EN/audio/s05_l00.mp3",
+          "seconds": 11.856
+        },
+        {
+          "say": "The restoring force per unit area here is the hydraulic stress, equal to the hydraulic pressure. The volume shrinks, but the shape stays the same. The strain is the volume strain, delta V over V.",
+          "show": "Volume strain = *ΔV / V*",
+          "tone": "key",
+          "audio": "videos/P11-08-01-EN/audio/s05_l01.mp3",
+          "seconds": 13.344
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Three kinds of stress",
+      "data": {
+        "headers": [
+          "Stress",
+          "Strain",
+          "Shape?",
+          "Volume?"
+        ],
+        "rows": [
+          [
+            "Tensile / compressive",
+            "ΔL / L",
+            "changes",
+            "same"
+          ],
+          [
+            "Shearing",
+            "Δx / L = θ",
+            "changes",
+            "same"
+          ],
+          [
+            "Hydraulic",
+            "ΔV / V",
+            "same",
+            "changes"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ],
+        "footer": "Strain is a ratio: *no units*"
+      },
+      "lines": [
+        {
+          "say": "Let's put them side by side. Tensile or compressive stress changes the length, so the shape changes but not the volume.",
+          "show": "Longitudinal: *shape* changes",
+          "audio": "videos/P11-08-01-EN/audio/s06_l00.mp3",
+          "seconds": 6.936
+        },
+        {
+          "say": "Shearing stress also changes the shape, not the volume.",
+          "show": "Shear: *shape* changes",
+          "audio": "videos/P11-08-01-EN/audio/s06_l01.mp3",
+          "seconds": 3.528
+        },
+        {
+          "say": "Hydraulic stress changes the volume but not the shape. And since every strain is a ratio of two similar quantities, strain has no units at all.",
+          "show": "Strain has *no units*",
+          "tone": "emph",
+          "audio": "videos/P11-08-01-EN/audio/s06_l02.mp3",
+          "seconds": 9.384
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Hooke's law",
+      "data": {
+        "xLabel": "strain",
+        "yLabel": "stress",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.8,
+                0.8
+              ]
+            ],
+            "label": "stress = k × strain",
+            "line": 0,
+            "labelAt": 0.55
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "For small deformations, stress and strain are proportional to each other. This is Hooke's law: stress equals k times strain.",
+          "show": "Stress *∝* strain",
+          "tone": "key",
+          "audio": "videos/P11-08-01-EN/audio/s07_l00.mp3",
+          "seconds": 8.928
+        },
+        {
+          "say": "The constant k is called the modulus of elasticity. Hooke's law comes from experiment. It works for most materials, but some materials do not show this straight-line behaviour.",
+          "show": "k = *modulus of elasticity*",
+          "audio": "videos/P11-08-01-EN/audio/s07_l01.mp3",
+          "seconds": 10.656
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Two common traps",
+      "data": {
+        "bullets": [
+          "Wire hanging from a ceiling, weight F: tension F, stress F / A",
+          "Stress has no single direction: not a vector"
+        ],
+        "bulletLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Two traps to avoid. First: a wire hangs from the ceiling with a weight F at its end. The ceiling pulls up with F too, but the tension at any cross-section is just F, not two F. So the tensile stress is F over A.",
+          "show": "Hanging wire: stress = *F / A*, not 2F / A",
+          "tone": "emph",
+          "audio": "videos/P11-08-01-EN/audio/s08_l00.mp3",
+          "seconds": 14.4
+        },
+        {
+          "say": "Second: stress is not a vector. Unlike a force, you cannot assign it one specific direction.",
+          "show": "Stress is *not a vector*",
+          "tone": "emph",
+          "audio": "videos/P11-08-01-EN/audio/s08_l01.mp3",
+          "seconds": 6.528
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Elastic: springs back;  plastic: stays deformed",
+          "Stress = F / A  (pascal)",
+          "Strains: ΔL / L,  Δx / L ≈ θ,  ΔV / V",
+          "Hooke's law: stress = k × strain"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Elastic bodies spring back, plastic ones don't. Stress is restoring force per area, measured in pascal. Tensile and compressive stress change length, shear slides the faces, and hydraulic stress changes volume. And for small strains, Hooke's law says stress is proportional to strain.",
+          "show": "Solids under *stress*",
+          "tone": "quick",
+          "audio": "videos/P11-08-01-EN/audio/s09_l00.mp3",
+          "seconds": 17.376
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next, we read the full stress-strain curve, from the elastic limit all the way to fracture.",
+          "show": "Next: the *stress-strain curve*",
+          "audio": "videos/P11-08-01-EN/audio/s10_l00.mp3",
+          "seconds": 5.376
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-08-01-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
