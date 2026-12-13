@@ -1,0 +1,1787 @@
+{
+  "id": "P11-11-03-HI",
+  "format": "long",
+  "title": "Table ठंडी होकर book उछाल दे? Second Law और Carnot Engine",
+  "sources": [
+    "NCERT Physics Class XI Part II, Thermodynamics (keph204, Reprint 2026-27): 11.9 many processes allowed by the first law are never observed, e.g. a book on a table jumping up by itself as the table cools; second law: efficiency of a heat engine can never be unity, coefficient of performance of a refrigerator can never be infinite; Kelvin-Planck statement: no process is possible whose sole result is absorption of heat from a reservoir and complete conversion of the heat into work; Clausius statement: no process is possible whose sole result is transfer of heat from a colder object to a hotter object; the two are equivalent; 11.10 spontaneous processes are irreversible: vessel base cooling after removal from oven, free expansion, petrol-air combustion, cooking gas diffusing in a room, stirring a liquid; causes: non-equilibrium states, dissipative effects (friction, viscosity); reversible = quasi-static and no dissipative effects, e.g. quasi-static isothermal expansion of an ideal gas with a frictionless piston; reversible engine gives the highest efficiency; 11.11 Carnot (1824): reversible engine between T1 and T2: heat absorbed and released isothermally, temperature changed adiabatically; Carnot cycle: 1->2 isothermal expansion at T1 (absorbs Q1), 2->3 adiabatic expansion to T2, 3->4 isothermal compression at T2 (releases Q2), 4->1 adiabatic compression; efficiency eta = W/Q1 = 1 - Q2/Q1 = 1 - T2/T1; reversed it is a refrigerator; Carnot's theorem: no engine between two temperatures is more efficient than a Carnot engine, and its efficiency is independent of the working substance; Q2/Q1 = T2/T1 is universal and defines a thermodynamic temperature scale"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "The book that never jumps",
+      "data": {
+        "emoji": "📕"
+      },
+      "lines": [
+        {
+          "say": "सोचो, table पर एक book रखी है। Table ज़रा सी ठंडी होती है, और वो energy book को हवा में उछाल देती है। Energy तो पूरी तरह conserve रहेगी। फिर ऐसा आज तक किसी ने होते क्यों नहीं देखा?",
+          "show": "Energy conserved, yet *never happens*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका फिर से स्वागत है। आज का topic: second law of thermodynamics, reversible processes, और Carnot engine।",
+          "show": "Second law and *Carnot*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Allowed, but never seen",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                300
+              ],
+              [
+                750,
+                300
+              ],
+              [
+                750,
+                330
+              ],
+              [
+                250,
+                330
+              ]
+            ],
+            "stroke": "#ff9f43",
+            "fill": "#ff9f4355",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                290,
+                330
+              ],
+              [
+                290,
+                470
+              ]
+            ],
+            "color": "#ff9f43",
+            "w": 8,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                710,
+                330
+              ],
+              [
+                710,
+                470
+              ]
+            ],
+            "color": "#ff9f43",
+            "w": 8,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                430,
+                250
+              ],
+              [
+                570,
+                250
+              ],
+              [
+                570,
+                298
+              ],
+              [
+                430,
+                298
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#4fd1ff55",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 285,
+            "t": "book",
+            "size": 26,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                430,
+                70
+              ],
+              [
+                570,
+                70
+              ],
+              [
+                570,
+                118
+              ],
+              [
+                430,
+                118
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#4fd1ff22",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 105,
+            "t": "book?",
+            "size": 26,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                240
+              ],
+              [
+                500,
+                130
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 380,
+            "t": "table cools",
+            "size": 28,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 420,
+            "t": "a little?",
+            "size": 28,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 160,
+            "t": "energy balances,",
+            "size": 28,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 200,
+            "t": "yet never seen",
+            "size": 28,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Allowed by energy conservation…",
+            "line": 0
+          },
+          {
+            "t": "…but forbidden by the second law",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "First law बस इतना माँगता है कि energy conserve रहे। Table, सिद्धांत में, अपनी कुछ internal energy को book की mechanical energy में बदल सकती है।",
+          "show": "First law: *energy balance*"
+        },
+        {
+          "say": "तब book ऊपर उछलेगी, और उसकी potential energy उतनी होगी जितनी energy table ने खोई।",
+          "show": "Book jumps *by itself*?"
+        },
+        {
+          "say": "लेकिन ऐसा कभी नहीं होता। Nature का कोई और basic principle ऐसे बहुत से processes को रोकता है जिन्हें first law allow करता है। वो principle है second law of thermodynamics।",
+          "show": "Forbidden by the *second law*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Two statements of the second law",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                90.0,
+                40
+              ],
+              [
+                510.0,
+                40
+              ],
+              [
+                510.0,
+                110
+              ],
+              [
+                90.0,
+                110
+              ]
+            ],
+            "stroke": "#ff6b6b",
+            "fill": "#ff6b6b33",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 86,
+            "t": "Hot reservoir T₁",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "circle",
+            "cx": 300,
+            "cy": 225,
+            "r": 52,
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 235,
+            "t": "Engine",
+            "size": 24,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                300,
+                112
+              ],
+              [
+                300,
+                170
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 318,
+            "y": 158,
+            "t": "Q₁",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                356,
+                225
+              ],
+              [
+                550,
+                225
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 562,
+            "y": 235,
+            "t": "W = Q₁ − Q₂",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                90.0,
+                340
+              ],
+              [
+                510.0,
+                340
+              ],
+              [
+                510.0,
+                410
+              ],
+              [
+                90.0,
+                410
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#4fd1ff33",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 386,
+            "t": "Cold reservoir T₂",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                300,
+                280
+              ],
+              [
+                300,
+                336
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 318,
+            "y": 320,
+            "t": "Q₂",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                770,
+                150
+              ],
+              [
+                990,
+                150
+              ],
+              [
+                990,
+                260
+              ],
+              [
+                770,
+                260
+              ]
+            ],
+            "stroke": "#ff6b6b",
+            "fill": "#ff6b6b11",
+            "op": 1,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 195,
+            "t": "Q₂ = 0 ?",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 235,
+            "t": "impossible",
+            "size": 26,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 340,
+            "t": "heat cold → hot",
+            "size": 26,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 380,
+            "t": "by itself?",
+            "size": 26,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 420,
+            "t": "impossible",
+            "size": 26,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Kelvin-Planck: some heat Q₂ must be rejected",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Clausius: heat won't flow cold → hot by itself",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Heat engine गरम reservoir से heat Q one लेता है, work W करता है, और ठंडे reservoir को heat Q two देता है। Kelvin-Planck statement: ऐसा कोई process मुमकिन नहीं जिसका अकेला result हो reservoir से heat लेकर पूरी की पूरी work में बदलना। तो Q two कभी zero नहीं हो सकता।",
+          "show": "Kelvin-Planck: *no perfect engine*",
+          "tone": "key"
+        },
+        {
+          "say": "Clausius statement: ऐसा कोई process मुमकिन नहीं जिसका अकेला result हो ठंडी चीज़ से गरम चीज़ में heat पहुँचाना। तो perfect refrigerator भी नामुमकिन है। दोनों statements असल में पूरी तरह equivalent हैं।",
+          "show": "Clausius: *no perfect refrigerator*",
+          "tone": "key"
+        },
+        {
+          "say": "छोटे में, heat engine की efficiency कभी एक नहीं हो सकती, और refrigerator का coefficient of performance कभी infinite नहीं हो सकता।",
+          "show": "Efficiency *never 1*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Nature runs one way",
+      "data": {
+        "bullets": [
+          "Vessel off the oven: heat spreads, never returns",
+          "Free expansion, combustion, gas diffusing",
+          "Cause 1: non-equilibrium states",
+          "Cause 2: friction, viscosity (dissipation)"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Nature के ज़्यादातर processes irreversible हैं। Oven से बर्तन उतारो: उसका गरम तला बाकी हिस्सों को heat देता है, जब तक पूरे बर्तन का temperature एक न हो जाए। तला अपने आप दोबारा गरम नहीं होता।",
+          "show": "Hot base → *even temperature*"
+        },
+        {
+          "say": "Vacuum में आज़ादी से फैलती gas, spark के बाद जलता petrol और हवा, kitchen में leak होकर फैलती cooking gas: इनमें से कोई भी अपने आप उल्टा नहीं चलता।",
+          "show": "Spreads out, *never returns*"
+        },
+        {
+          "say": "Irreversibility के दो मुख्य कारण हैं। बहुत से processes non-equilibrium states से गुज़रते हैं, और ज़्यादातर में friction, viscosity और दूसरे dissipative effects होते हैं जो mechanical energy को internal energy में बदल देते हैं।",
+          "show": "Causes: *non-equilibrium, friction*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "What makes a process reversible?",
+      "data": {
+        "formula": "Reversible = quasi-static + no dissipation",
+        "size": 64,
+        "terms": [
+          [
+            "Example",
+            "slow isothermal expansion, frictionless piston"
+          ],
+          [
+            "Why it matters",
+            "highest possible efficiency"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "कोई process reversible है अगर उसे ऐसे पलटा जा सके कि system और surroundings दोनों अपनी original states में लौट आएँ, और universe में कहीं कोई और बदलाव न हो।",
+          "show": "Undo it *completely*",
+          "tone": "key"
+        },
+        {
+          "say": "इसके लिए दो चीज़ें चाहिए: process quasi-static हो, और कोई dissipation न हो। Ideal gas का धीमा isothermal expansion, frictionless piston के साथ, reversible है। ये एक idealisation है, पर ज़रूरी: reversible processes पर बना engine सबसे ज़्यादा मुमकिन efficiency देता है।",
+          "show": "Quasi-static + *no friction*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The Carnot cycle",
+      "data": {
+        "view": [
+          1000,
+          600
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                550
+              ],
+              [
+                956,
+                550
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                970,
+                550
+              ],
+              [
+                952,
+                541
+              ],
+              [
+                952,
+                559
+              ]
+            ],
+            "stroke": "#b9c3ff",
+            "fill": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                550
+              ],
+              [
+                100,
+                34
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                100,
+                20
+              ],
+              [
+                91,
+                38
+              ],
+              [
+                109,
+                38
+              ]
+            ],
+            "stroke": "#b9c3ff",
+            "fill": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 955,
+            "y": 590,
+            "t": "V",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 130,
+            "y": 40,
+            "t": "P",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                226.0,
+                50.0
+              ],
+              [
+                229.2,
+                53.8
+              ],
+              [
+                232.3,
+                57.6
+              ],
+              [
+                235.5,
+                61.3
+              ],
+              [
+                238.6,
+                64.8
+              ],
+              [
+                241.8,
+                68.3
+              ],
+              [
+                244.9,
+                71.8
+              ],
+              [
+                248.0,
+                75.1
+              ],
+              [
+                251.2,
+                78.4
+              ],
+              [
+                254.3,
+                81.6
+              ],
+              [
+                257.5,
+                84.7
+              ],
+              [
+                260.6,
+                87.8
+              ],
+              [
+                263.8,
+                90.8
+              ],
+              [
+                266.9,
+                93.8
+              ],
+              [
+                270.1,
+                96.7
+              ],
+              [
+                273.2,
+                99.6
+              ],
+              [
+                276.4,
+                102.4
+              ],
+              [
+                279.5,
+                105.1
+              ],
+              [
+                282.7,
+                107.8
+              ],
+              [
+                285.9,
+                110.5
+              ],
+              [
+                289.0,
+                113.1
+              ],
+              [
+                292.1,
+                115.7
+              ],
+              [
+                295.3,
+                118.2
+              ],
+              [
+                298.4,
+                120.7
+              ],
+              [
+                301.6,
+                123.2
+              ],
+              [
+                304.8,
+                125.6
+              ],
+              [
+                307.9,
+                128.0
+              ],
+              [
+                311.0,
+                130.3
+              ],
+              [
+                314.2,
+                132.6
+              ],
+              [
+                317.4,
+                134.9
+              ],
+              [
+                320.5,
+                137.1
+              ],
+              [
+                323.6,
+                139.3
+              ],
+              [
+                326.8,
+                141.5
+              ],
+              [
+                329.9,
+                143.7
+              ],
+              [
+                333.1,
+                145.8
+              ],
+              [
+                336.2,
+                147.9
+              ],
+              [
+                339.4,
+                149.9
+              ],
+              [
+                342.5,
+                152.0
+              ],
+              [
+                345.7,
+                154.0
+              ],
+              [
+                348.9,
+                156.0
+              ],
+              [
+                352.0,
+                157.9
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 226.0,
+            "y": 50.0,
+            "r": 9,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 352.0,
+            "y": 157.9,
+            "r": 9,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 208.0,
+            "y": 60.0,
+            "t": "1",
+            "size": 30,
+            "anchor": "end",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 368.0,
+            "y": 147.91560995565914,
+            "t": "2",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 295,
+            "y": 92,
+            "t": "1 → 2: isothermal, T₁",
+            "size": 28,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                352.0,
+                157.9
+              ],
+              [
+                363.5,
+                169.5
+              ],
+              [
+                375.0,
+                180.6
+              ],
+              [
+                386.6,
+                191.3
+              ],
+              [
+                398.1,
+                201.5
+              ],
+              [
+                409.6,
+                211.3
+              ],
+              [
+                421.1,
+                220.8
+              ],
+              [
+                432.6,
+                230.0
+              ],
+              [
+                444.2,
+                238.8
+              ],
+              [
+                455.7,
+                247.3
+              ],
+              [
+                467.2,
+                255.6
+              ],
+              [
+                478.7,
+                263.6
+              ],
+              [
+                490.2,
+                271.4
+              ],
+              [
+                501.7,
+                278.9
+              ],
+              [
+                513.3,
+                286.3
+              ],
+              [
+                524.8,
+                293.4
+              ],
+              [
+                536.3,
+                300.3
+              ],
+              [
+                547.8,
+                307.1
+              ],
+              [
+                559.3,
+                313.7
+              ],
+              [
+                570.9,
+                320.1
+              ],
+              [
+                582.4,
+                326.4
+              ],
+              [
+                593.9,
+                332.5
+              ],
+              [
+                605.4,
+                338.5
+              ],
+              [
+                616.9,
+                344.4
+              ],
+              [
+                628.5,
+                350.1
+              ],
+              [
+                640.0,
+                355.7
+              ],
+              [
+                651.5,
+                361.1
+              ],
+              [
+                663.0,
+                366.5
+              ],
+              [
+                674.5,
+                371.8
+              ],
+              [
+                686.1,
+                376.9
+              ],
+              [
+                697.6,
+                382.0
+              ],
+              [
+                709.1,
+                386.9
+              ],
+              [
+                720.6,
+                391.8
+              ],
+              [
+                732.1,
+                396.6
+              ],
+              [
+                743.6,
+                401.2
+              ],
+              [
+                755.2,
+                405.8
+              ],
+              [
+                766.7,
+                410.4
+              ],
+              [
+                778.2,
+                414.8
+              ],
+              [
+                789.7,
+                419.2
+              ],
+              [
+                801.2,
+                423.5
+              ],
+              [
+                812.8,
+                427.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 812.8,
+            "y": 427.7,
+            "r": 9,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 830.7636354360397,
+            "y": 437.704634844807,
+            "t": "3",
+            "size": 30,
+            "anchor": "start",
+            "line": 1,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 250,
+            "t": "2 → 3: adiabatic",
+            "size": 28,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                812.8,
+                427.7
+              ],
+              [
+                803.9,
+                425.7
+              ],
+              [
+                794.9,
+                423.8
+              ],
+              [
+                786.0,
+                421.8
+              ],
+              [
+                777.1,
+                419.7
+              ],
+              [
+                768.2,
+                417.7
+              ],
+              [
+                759.3,
+                415.6
+              ],
+              [
+                750.4,
+                413.4
+              ],
+              [
+                741.5,
+                411.3
+              ],
+              [
+                732.6,
+                409.1
+              ],
+              [
+                723.7,
+                406.9
+              ],
+              [
+                714.8,
+                404.7
+              ],
+              [
+                705.8,
+                402.4
+              ],
+              [
+                696.9,
+                400.1
+              ],
+              [
+                688.0,
+                397.8
+              ],
+              [
+                679.1,
+                395.4
+              ],
+              [
+                670.2,
+                393.0
+              ],
+              [
+                661.3,
+                390.5
+              ],
+              [
+                652.4,
+                388.0
+              ],
+              [
+                643.5,
+                385.5
+              ],
+              [
+                634.6,
+                382.9
+              ],
+              [
+                625.7,
+                380.3
+              ],
+              [
+                616.8,
+                377.6
+              ],
+              [
+                607.8,
+                374.9
+              ],
+              [
+                598.9,
+                372.2
+              ],
+              [
+                590.0,
+                369.4
+              ],
+              [
+                581.1,
+                366.5
+              ],
+              [
+                572.2,
+                363.6
+              ],
+              [
+                563.3,
+                360.6
+              ],
+              [
+                554.4,
+                357.6
+              ],
+              [
+                545.5,
+                354.5
+              ],
+              [
+                536.6,
+                351.4
+              ],
+              [
+                527.7,
+                348.2
+              ],
+              [
+                518.7,
+                344.9
+              ],
+              [
+                509.8,
+                341.5
+              ],
+              [
+                500.9,
+                338.1
+              ],
+              [
+                492.0,
+                334.6
+              ],
+              [
+                483.1,
+                331.0
+              ],
+              [
+                474.2,
+                327.4
+              ],
+              [
+                465.3,
+                323.6
+              ],
+              [
+                456.4,
+                319.8
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 456.4,
+            "y": 319.8,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 448.3818177180199,
+            "y": 363.78902488914787,
+            "t": "4",
+            "size": 30,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 470,
+            "t": "3 → 4: isothermal, T₂",
+            "size": 28,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                456.4,
+                319.8
+              ],
+              [
+                450.6,
+                315.6
+              ],
+              [
+                444.9,
+                311.3
+              ],
+              [
+                439.1,
+                306.9
+              ],
+              [
+                433.3,
+                302.4
+              ],
+              [
+                427.6,
+                297.9
+              ],
+              [
+                421.8,
+                293.3
+              ],
+              [
+                416.1,
+                288.6
+              ],
+              [
+                410.3,
+                283.9
+              ],
+              [
+                404.5,
+                279.0
+              ],
+              [
+                398.8,
+                274.0
+              ],
+              [
+                393.0,
+                269.0
+              ],
+              [
+                387.3,
+                263.8
+              ],
+              [
+                381.5,
+                258.6
+              ],
+              [
+                375.7,
+                253.2
+              ],
+              [
+                370.0,
+                247.8
+              ],
+              [
+                364.2,
+                242.2
+              ],
+              [
+                358.5,
+                236.4
+              ],
+              [
+                352.7,
+                230.6
+              ],
+              [
+                347.0,
+                224.6
+              ],
+              [
+                341.2,
+                218.5
+              ],
+              [
+                335.4,
+                212.2
+              ],
+              [
+                329.7,
+                205.8
+              ],
+              [
+                323.9,
+                199.2
+              ],
+              [
+                318.2,
+                192.4
+              ],
+              [
+                312.4,
+                185.5
+              ],
+              [
+                306.6,
+                178.4
+              ],
+              [
+                300.9,
+                171.0
+              ],
+              [
+                295.1,
+                163.5
+              ],
+              [
+                289.4,
+                155.7
+              ],
+              [
+                283.6,
+                147.7
+              ],
+              [
+                277.8,
+                139.4
+              ],
+              [
+                272.1,
+                130.9
+              ],
+              [
+                266.3,
+                122.0
+              ],
+              [
+                260.6,
+                112.9
+              ],
+              [
+                254.8,
+                103.4
+              ],
+              [
+                249.0,
+                93.6
+              ],
+              [
+                243.3,
+                83.3
+              ],
+              [
+                237.5,
+                72.7
+              ],
+              [
+                231.8,
+                61.6
+              ],
+              [
+                226.0,
+                50.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 385,
+            "y": 310,
+            "t": "4 → 1: adiabatic",
+            "size": 28,
+            "anchor": "end",
+            "line": 3,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Heat Q₁ taken in at T₁",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Heat Q₂ given out at T₂",
+            "line": 2,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अठारह सौ चौबीस में French engineer Sadi Carnot ने पूछा: T one वाले गरम reservoir और T two वाले ठंडे reservoir के बीच सबसे अच्छा engine कौन सा? वो reversible होना चाहिए, तो heat constant temperature पर ही अंदर-बाहर जाए। Step one से two: T one पर isothermal expansion, heat Q one सोखते हुए।",
+          "show": "1 → 2: isothermal at *T₁*"
+        },
+        {
+          "say": "Step two से three: adiabatic expansion, कोई heat flow नहीं, gas T one से T two तक ठंडी होती है।",
+          "show": "2 → 3: *adiabatic* cooling"
+        },
+        {
+          "say": "Step three से four: T two पर isothermal compression, ठंडे reservoir को heat Q two देते हुए।",
+          "show": "3 → 4: isothermal at *T₂*"
+        },
+        {
+          "say": "Step four से one: adiabatic compression, gas वापस T one तक गरम होती है। Gas वहीं लौट आई जहाँ से चली थी, और cycle पूरा।",
+          "show": "4 → 1: back to *start*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Carnot efficiency",
+      "data": {
+        "formula": "η = W/Q₁ = 1 − T₂/T₁",
+        "size": 96,
+        "terms": [
+          [
+            "T₁, T₂",
+            "absolute temperatures of hot and cold reservoirs"
+          ],
+          [
+            "Universal",
+            "Q₂/Q₁ = T₂/T₁"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Efficiency है किया गया work बटा सोखी गई heat: W over Q one, यानी one minus Q two over Q one। Carnot engine के लिए ये बनता है one minus T two over T one।",
+          "show": "η = 1 − T₂/T₁",
+          "tone": "key"
+        },
+        {
+          "say": "जब तक T two zero न हो, efficiency हमेशा एक से कम है, ठीक जैसा second law कहता है। Ideal engine को भी ठंडे reservoir को कुछ heat देनी ही पड़ती है।",
+          "show": "Always *less than 1*",
+          "tone": "emph"
+        },
+        {
+          "say": "Carnot's theorem: उन्हीं दो temperatures के बीच चलने वाला कोई भी engine, Carnot engine को हरा नहीं सकता, और इसकी efficiency working substance पर depend नहीं करती। तो हर Carnot engine के लिए Q two over Q one बराबर T two over T one, और इससे एक universal temperature scale भी define होता है।",
+          "show": "Nothing beats *Carnot*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Run it backwards",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                290.0,
+                30
+              ],
+              [
+                710.0,
+                30
+              ],
+              [
+                710.0,
+                100
+              ],
+              [
+                290.0,
+                100
+              ]
+            ],
+            "stroke": "#ff6b6b",
+            "fill": "#ff6b6b33",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 76,
+            "t": "Hot reservoir T₁",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 215,
+            "r": 52,
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 225,
+            "t": "Refrigerator",
+            "size": 30,
+            "anchor": "end",
+            "line": 0,
+            "color": "#e8ecff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                102
+              ],
+              [
+                500,
+                160
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 518,
+            "y": 148,
+            "t": "Q₁ out",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                556,
+                215
+              ],
+              [
+                750,
+                215
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 762,
+            "y": 225,
+            "t": "W (put in)",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                290.0,
+                330
+              ],
+              [
+                710.0,
+                330
+              ],
+              [
+                710.0,
+                400
+              ],
+              [
+                290.0,
+                400
+              ]
+            ],
+            "stroke": "#4fd1ff",
+            "fill": "#4fd1ff33",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 376,
+            "t": "Cold reservoir T₂",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                270
+              ],
+              [
+                500,
+                326
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 518,
+            "y": 310,
+            "t": "Q₂ in",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#4fd1ff"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Reversed Carnot cycle: heat moved cold → hot, using work",
+            "line": 0,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "क्योंकि Carnot cycle का हर step reversible है, इसे उल्टा चला सकते हो: ठंडे reservoir से heat Q two लो, system पर work W करो, और गरम reservoir को heat Q one दो। यही है reversible refrigerator।",
+          "show": "Reversed: a *refrigerator*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Kelvin-Planck: no perfect engine",
+          "Clausius: no perfect refrigerator",
+          "Natural processes are irreversible",
+          "Carnot: η = 1 − T₂/T₁, the maximum"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Recap का time। Second law उन processes को रोकता है जिन्हें सिर्फ़ energy conservation allow कर देता। Kelvin-Planck: कोई engine सारी heat को work नहीं बनाता। Clausius: heat अपने आप ठंडे से गरम की तरफ़ नहीं बहती। Natural processes irreversible हैं। और Carnot engine, दो isothermals और दो adiabatics, की efficiency है one minus T two over T one, सबसे अच्छी मुमकिन।",
+          "show": "Second law: *the essentials*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार हम molecules के अंदर झाँकेंगे: kinetic theory of gases।",
+          "show": "Next: *kinetic theory*"
+        },
+        {
+          "say": "Comment में बताइए, आप अगला topic कौन सा चाहते हैं? CollegeLancer dot com पर visit कीजिए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-11-03-EN"
+}

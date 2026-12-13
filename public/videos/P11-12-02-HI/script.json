@@ -1,0 +1,1367 @@
+{
+  "id": "P11-12-02-HI",
+  "format": "long",
+  "title": "बंद bottle में शांत दिखती gas दीवारों को कैसे धकेलती है?",
+  "sources": [
+    "NCERT Physics Class XI Part II, Kinetic Theory (keph205, Reprint 2026-27): 12.4 kinetic theory: a gas is a large number of molecules (order of Avogadro's number) in incessant random motion; average distance between molecules 10 times or more the molecular size (2 angstrom), interactions negligible, they move in straight lines (Newton's first law) except in collisions; collisions with each other and the walls are elastic (KE and momentum conserved); 12.4.1 cube of side l, molecule (vx, vy, vz) hits wall, rebounds (-vx, vy, vz), momentum change -2m vx, momentum to wall 2m vx; molecules within vx dt can hit in time dt, half moving toward the wall: (1/2) A vx dt n; Q = (2m vx)(1/2 n A vx dt); P = n m vx^2; averaging: P = n m <vx^2>; isotropy <vx^2> = <vy^2> = <vz^2> = (1/3)<v^2>; P = (1/3) n m <v^2>; shape of vessel immaterial (Pascal), collisions do not affect result; 12.4.2 PV = (2/3) N (1/2 m <v^2>) = (2/3) E; with PV = N kB T: E/N = (1/2) m <v^2> = (3/2) kB T: average KE of a molecule proportional to absolute temperature, independent of pressure, volume, nature of gas; internal energy of ideal gas depends only on T; mixture: equal average KE -> Dalton's law P = (n1 + n2 + ...) kB T; nitrogen at 300 K: m = 28/6.02e26 = 4.65e-26 kg, <v^2> = 3 kB T/m = (516)^2, vrms = 516 m/s, order of the speed of sound; lighter molecules faster; Example 12.5 argon:chlorine KE ratio 1:1, vrms(Ar)/vrms(Cl) = sqrt(70.9/39.9) = 1.33; Example 12.6 uranium hexafluoride 349 vs 352 units: speed ratio 1.0044, 0.44% difference; lighter molecule leaks faster through a porous cylinder (enrichment)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A push from nowhere?",
+      "data": {
+        "emoji": "🫧"
+      },
+      "lines": [
+        {
+          "say": "Gas की बंद bottle बिल्कुल शांत दिखती है। अंदर कुछ हिलता नहीं लगता। फिर भी gas दीवारों के हर हिस्से को लगातार धकेलती रहती है। ये धक्का आता कहाँ से है?",
+          "show": "Still gas, *steady push*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज हम molecules की motion से gas का pressure बनाएँगे: ideal gas की kinetic theory।",
+          "show": "Pressure from *molecules*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "The kinetic picture",
+      "data": {
+        "bullets": [
+          "Huge number of molecules, random motion",
+          "Spacing ≥ 10 × molecular size",
+          "Straight lines between collisions",
+          "Elastic collisions: KE and momentum conserved"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Kinetic theory gas को बहुत सारे molecules की तरह देखती है, लगभग Avogadro number जितने, जो लगातार random motion में हैं। Gas का शांत दिखना धोखा है: अंदर ज़बरदस्त हलचल है।",
+          "show": "Molecules in *random motion*",
+          "tone": "key"
+        },
+        {
+          "say": "Normal pressure और temperature पर molecules अपने size से दस या उससे ज़्यादा गुना दूर होते हैं। तो वो मुश्किल से interact करते हैं, और सीधी lines में चलते हैं, जब तक पास आकर टकरा न जाएँ।",
+          "show": "Straight lines *between collisions*"
+        },
+        {
+          "say": "सारी collisions, आपस में और दीवारों से, elastic हैं: कुल kinetic energy और momentum दोनों conserve रहते हैं।",
+          "show": "Collisions are *elastic*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "One molecule hits the wall",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                60
+              ],
+              [
+                760,
+                440
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                60
+              ],
+              [
+                778,
+                46
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                82
+              ],
+              [
+                778,
+                68
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                104
+              ],
+              [
+                778,
+                90
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                126
+              ],
+              [
+                778,
+                112
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                148
+              ],
+              [
+                778,
+                134
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                170
+              ],
+              [
+                778,
+                156
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                192
+              ],
+              [
+                778,
+                178
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                214
+              ],
+              [
+                778,
+                200
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                236
+              ],
+              [
+                778,
+                222
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                258
+              ],
+              [
+                778,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                280
+              ],
+              [
+                778,
+                266
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                302
+              ],
+              [
+                778,
+                288
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                324
+              ],
+              [
+                778,
+                310
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                346
+              ],
+              [
+                778,
+                332
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                368
+              ],
+              [
+                778,
+                354
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                390
+              ],
+              [
+                778,
+                376
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                412
+              ],
+              [
+                778,
+                398
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                434
+              ],
+              [
+                778,
+                420
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                780,
+                200
+              ],
+              [
+                840,
+                200
+              ],
+              [
+                840,
+                300
+              ],
+              [
+                780,
+                300
+              ]
+            ],
+            "stroke": "#9aa4c7",
+            "fill": "#9aa4c722",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 880,
+            "y": 255,
+            "t": "A",
+            "size": 30,
+            "anchor": "start",
+            "line": 0,
+            "color": "#9aa4c7"
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 420,
+            "r": 14,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                300,
+                420
+              ],
+              [
+                745,
+                250
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 440,
+            "y": 450,
+            "t": "in: (vx, vy, vz)",
+            "size": 28,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                745,
+                250
+              ],
+              [
+                300,
+                80
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 60,
+            "t": "out: (−vx, vy, vz)",
+            "size": 28,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                760,
+                360
+              ],
+              [
+                900,
+                360
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 410,
+            "t": "2m vx",
+            "size": 32,
+            "anchor": "middle",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Elastic bounce: vx → −vx",
+            "line": 1
+          },
+          {
+            "t": "Momentum given to the wall: 2m vx",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Gas को एक cube में रखो और एक molecule को देखो, जिसका mass m है और velocity components v x, v y और v z, जो area A वाली दीवार से टकराता है।",
+          "show": "Velocity: *(vx, vy, vz)*"
+        },
+        {
+          "say": "Collision elastic है, तो वो v x उल्टा करके वापस उछलता है, जबकि v y और v z वैसे ही रहते हैं।",
+          "show": "Only *vx* flips"
+        },
+        {
+          "say": "उसका momentum minus two m v x बदलता है। Momentum conservation से दीवार को two m v x मिलता है। यही molecule का दीवार को धक्का है।",
+          "show": "Kick to the wall: *2m vx*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Counting the hits",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                60
+              ],
+              [
+                760,
+                440
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                60
+              ],
+              [
+                778,
+                46
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                82
+              ],
+              [
+                778,
+                68
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                104
+              ],
+              [
+                778,
+                90
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                126
+              ],
+              [
+                778,
+                112
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                148
+              ],
+              [
+                778,
+                134
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                170
+              ],
+              [
+                778,
+                156
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                192
+              ],
+              [
+                778,
+                178
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                214
+              ],
+              [
+                778,
+                200
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                236
+              ],
+              [
+                778,
+                222
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                258
+              ],
+              [
+                778,
+                244
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                280
+              ],
+              [
+                778,
+                266
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                302
+              ],
+              [
+                778,
+                288
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                324
+              ],
+              [
+                778,
+                310
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                346
+              ],
+              [
+                778,
+                332
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                368
+              ],
+              [
+                778,
+                354
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                390
+              ],
+              [
+                778,
+                376
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                412
+              ],
+              [
+                778,
+                398
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                760,
+                434
+              ],
+              [
+                778,
+                420
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                560,
+                60
+              ],
+              [
+                760,
+                60
+              ],
+              [
+                760,
+                440
+              ],
+              [
+                560,
+                440
+              ]
+            ],
+            "stroke": "#ffcc33",
+            "fill": "#ffcc3322",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 40,
+            "t": "vx Δt",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "dot",
+            "x": 659.1,
+            "y": 270.0,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 713.3,
+            "y": 186.9,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 629.2,
+            "y": 318.0,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 657.6,
+            "y": 200.5,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 643.7,
+            "y": 190.1,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 602.8,
+            "y": 296.4,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 727.7,
+            "y": 316.5,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 683.2,
+            "y": 192.8,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 648.6,
+            "y": 124.7,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 699.3,
+            "y": 178.4,
+            "r": 9,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 516.3,
+            "y": 134.9,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 533.9,
+            "y": 157.8,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 325.5,
+            "y": 390.0,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 280.6,
+            "y": 252.8,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 200.5,
+            "y": 412.3,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 539.9,
+            "y": 134.4,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 184.6,
+            "y": 240.3,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 347.7,
+            "y": 346.9,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 275.2,
+            "y": 281.7,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 200.1,
+            "y": 148.8,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 166.5,
+            "y": 266.1,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 365.9,
+            "y": 291.2,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 519.5,
+            "y": 181.9,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 275.2,
+            "y": 237.0,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 523.8,
+            "y": 182.2,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 253.7,
+            "y": 224.2,
+            "r": 9,
+            "color": "#9aa4c7",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                600,
+                120
+              ],
+              [
+                645,
+                120
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                690,
+                220
+              ],
+              [
+                645,
+                220
+              ]
+            ],
+            "color": "#9aa4c7",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                620,
+                330
+              ],
+              [
+                665,
+                330
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                710,
+                400
+              ],
+              [
+                665,
+                400
+              ]
+            ],
+            "color": "#9aa4c7",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 470,
+            "t": "half move toward the wall",
+            "size": 26,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Only molecules in the slab can hit in time Δt",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Number of hits = ½ n A vx Δt",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "छोटे से time delta t में सिर्फ़ वही molecules दीवार तक पहुँच सकते हैं जो उससे v x delta t की दूरी के अंदर हैं। ये A v x delta t volume की एक slab है।",
+          "show": "Slab: *A vx Δt*"
+        },
+        {
+          "say": "Average में उनमें से आधे दीवार की तरफ़ चल रहे हैं। Unit volume में n molecules हों, तो टकराने वालों की संख्या है one half n A v x delta t।",
+          "show": "Hits: *½ n A vx Δt*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Pressure of an ideal gas",
+      "data": {
+        "formula": "P = ⅓ n m ⟨v²⟩",
+        "size": 110,
+        "terms": [
+          [
+            "n",
+            "number of molecules per unit volume"
+          ],
+          [
+            "m",
+            "mass of one molecule"
+          ],
+          [
+            "⟨v²⟩",
+            "mean of the squared speed"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "कुल दिया गया momentum है two m v x गुणा one half n A v x delta t। Force है momentum transfer की rate, और pressure है force per area। तो P बराबर n m v x squared।",
+          "show": "P = n m vx²",
+          "tone": "key"
+        },
+        {
+          "say": "Molecules की velocities अलग-अलग हैं, तो हम v x squared का average लेते हैं। और क्योंकि कोई direction ख़ास नहीं, v x squared, v y squared और v z squared के averages बराबर हैं, हर एक mean square speed का एक तिहाई।",
+          "show": "No preferred *direction*"
+        },
+        {
+          "say": "तो P बराबर one third n m गुणा v squared का mean। Container की shape से फ़र्क नहीं पड़ता, और molecules की आपसी collisions result नहीं बदलतीं।",
+          "show": "P = ⅓ n m v̄²",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "What temperature really is",
+      "data": {
+        "formula": "½ m⟨v²⟩ = (3/2) kB T",
+        "size": 96,
+        "terms": [
+          [
+            "Kinetic energy",
+            "P V = ⅔ E"
+          ],
+          [
+            "Meaning",
+            "average KE ∝ absolute temperature"
+          ],
+          [
+            "Mixtures",
+            "each gas: same average KE"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "दोनों sides को volume से गुणा करो। P V बराबर two thirds गुणा N गुणा one half m v squared का average। ये bracket एक molecule की average translational kinetic energy है, तो P V बराबर two thirds E, जहाँ E कुल kinetic energy है।",
+          "show": "P V = ⅔ E"
+        },
+        {
+          "say": "Ideal gas law, P V बराबर N k B T, से मिलाओ। कुछ बहुत सुंदर निकलता है: एक molecule की average kinetic energy, one half m v squared, बराबर three halves k B T।",
+          "show": "½ m⟨v²⟩ = 3/2 kB T",
+          "tone": "key"
+        },
+        {
+          "say": "तो temperature, molecules की average kinetic energy का माप है। ये pressure, volume या gas के type पर depend नहीं करता। और ideal gas की internal energy सिर्फ़ temperature पर depend करती है।",
+          "show": "Temperature = *average KE*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "How fast are the molecules?",
+      "data": {
+        "formula": "vrms = √(3 kB T / m)",
+        "size": 100,
+        "terms": [
+          [
+            "Nitrogen at 300 K",
+            "vrms ≈ 516 m/s"
+          ],
+          [
+            "Same T",
+            "lighter molecules faster"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Mean square speed का square root है root mean square speed, v r m s, जो बराबर है square root of three k B T over m।",
+          "show": "vrms = √(3kBT/m)",
+          "tone": "key"
+        },
+        {
+          "say": "तीन सौ kelvin पर nitrogen के एक molecule का mass लगभग चार point छह पाँच गुणा दस की power minus छब्बीस kilogram है। इससे root mean square speed मिलती है पाँच सौ सोलह metre per second, लगभग हवा में sound की speed जितनी!",
+          "show": "Nitrogen, 300 K: *516 m/s*"
+        },
+        {
+          "say": "एक ही temperature पर हल्के molecules तेज़ चलते हैं, क्योंकि m denominator में है।",
+          "show": "Lighter → *faster*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Same temperature, different speeds",
+      "data": {
+        "headers": [
+          "Comparison",
+          "Average KE",
+          "vrms ratio"
+        ],
+        "rows": [
+          [
+            "Argon : chlorine",
+            "1 : 1",
+            "1.33"
+          ],
+          [
+            "UF₆: mass 349 : 352",
+            "1 : 1",
+            "1.0044"
+          ]
+        ],
+        "rowLines": [
+          0,
+          2
+        ],
+        "footer": "vrms ∝ 1/√m at the same temperature"
+      },
+      "lines": [
+        {
+          "say": "एक flask में argon और chlorine एक ही temperature पर हैं। उनकी per molecule average kinetic energies बिल्कुल बराबर हैं: एक अनुपात एक, mixture का अनुपात चाहे जो हो।",
+          "show": "Same T → *same average KE*"
+        },
+        {
+          "say": "लेकिन chlorine molecules भारी हैं, सत्तर point नौ units, जबकि argon उनतालीस point नौ। तो argon atoms तेज़ हैं: उनकी root mean square speed, chlorine की लगभग एक point तीन तीन गुना है।",
+          "show": "Argon *1.33×* faster"
+        },
+        {
+          "say": "Mass का छोटा सा फ़र्क भी दिखता है। Uranium hexafluoride में, हल्के uranium isotope वाले molecules, जिनका mass तीन सौ उनचास units है, तीन सौ बावन वाले molecules से लगभग शून्य point चार चार percent तेज़ हैं। वो porous दीवार से थोड़ा तेज़ बाहर निकलते हैं, और इसी से हल्के isotope को enrich किया जाता है।",
+          "show": "349 vs 352: *0.44%* faster"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Wall kick: 2m vx",
+          "P = ⅓ n m ⟨v²⟩",
+          "½ m⟨v²⟩ = 3/2 kB T",
+          "vrms = √(3kBT/m)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Molecules दीवारों से elastically उछलते हैं, हर एक two m v x का धक्का देता है। सबको जोड़ो तो P बराबर one third n m गुणा v squared का mean। Gas law से मिलाओ, तो एक molecule की average kinetic energy है three halves k B T, यानी temperature molecular motion को मापता है। और root mean square speed है root of three k B T over m।",
+          "show": "Kinetic theory *recap*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार: degrees of freedom, और energy उनमें खुद को कैसे बाँटती है।",
+          "show": "Next: *equipartition*"
+        },
+        {
+          "say": "Comment में बताइए, आप अगला topic कौन सा चाहते हैं? CollegeLancer dot com पर visit कीजिए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-12-02-EN"
+}
