@@ -1,0 +1,664 @@
+{
+  "id": "P11-10-04-HI",
+  "format": "long",
+  "title": "गरम खाना पहले तेज़, फिर धीरे ठंडा क्यों? Newton का Cooling Law",
+  "sources": [
+    "NCERT Physics Part II, Thermal Properties of Matter (keph203, Reprint 2026-27): Newton's law of cooling: hot water or milk left on a table cools gradually to the temperature of the surroundings; activity: about 300 mL water in a calorimeter with a stirrer and a thermometer through a two-holed lid; room reading T1; heat the water to about 40 C above room temperature, stop heating, note the temperature every minute while stirring gently until about 5 C above room; plot delta T = T2 - T1 against t; rate of cooling is higher at first and decreases as the body cools; rate of loss of heat -dQ/dt = k (T2 - T1), k positive constant depending on the area and nature of the surface; holds only for small temperature differences; dQ = m s dT2, dT2/(T2 - T1) = -K dt with K = k/(m s); log_e(T2 - T1) = -K t + c; T2 = T1 + C' e^(-K t); for small differences cooling by conduction, convection and radiation combined is proportional to the temperature difference: valid for heat transfer from a radiator to a room, heat loss through the wall of a room, cooling of a cup of tea on a table; verification: double-walled vessel with water between the walls, copper calorimeter with hot water inside, two thermometers; plot of log_e(T2 - T1) against t is a straight line with negative slope; Example: a pan of hot food cools from 94 C to 86 C in 2 minutes with the room at 20 C; average 90 C is 70 C above room; cooling from 71 C to 69 C (average 70 C, 50 C above room) takes 0.7 min = 42 s"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "The cooling pan",
+      "data": {
+        "emoji": "🍲"
+      },
+      "lines": [
+        {
+          "say": "गरम खाने का एक pan दो minute में चौरानवे से छियासी degree Celsius तक ठंडा होता है। इकहत्तर से उनहत्तर तक ठंडा होने में कितना time लगेगा? Rate same नहीं है, और Newton's law of cooling बताता है क्यों।",
+          "show": "How long to *cool*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। हमारा topic: Newton's law of cooling, एक simple experiment से लेकर exponential curve और एक solved example तक।",
+          "show": "Newton's law of *cooling*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A cooling experiment",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                140
+              ],
+              [
+                670,
+                140
+              ],
+              [
+                670,
+                440
+              ],
+              [
+                330,
+                440
+              ]
+            ],
+            "fill": "#ff9f4322",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                332,
+                190
+              ],
+              [
+                668,
+                190
+              ],
+              [
+                668,
+                438
+              ],
+              [
+                332,
+                438
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                310,
+                120
+              ],
+              [
+                690,
+                120
+              ],
+              [
+                690,
+                142
+              ],
+              [
+                310,
+                142
+              ]
+            ],
+            "fill": "#b9c3ff55",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 330,
+            "t": "hot water",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                600,
+                40
+              ],
+              [
+                600,
+                380
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 50,
+            "t": "thermometer",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                400,
+                40
+              ],
+              [
+                400,
+                400
+              ],
+              [
+                450,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 50,
+            "t": "stirrer",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 480,
+            "t": "start: about 40 °C above the room",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 200,
+            "t": "read every minute",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 240,
+            "t": "until about",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 280,
+            "t": "5 °C above room",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक calorimeter में करीब तीन सौ millilitre पानी लो, ढक्कन से होकर stirrer और thermometer। पहले room temperature note करो। फिर पानी को उससे करीब चालीस degree ऊपर तक गरम करो, और heat हटा दो।",
+          "show": "Heat to *40 °C above* room"
+        },
+        {
+          "say": "अब धीरे-धीरे हिलाते हुए हर minute temperature पढ़ो, जब तक पानी room से सिर्फ़ करीब पाँच degree ऊपर न रह जाए। फिर temperature के फ़र्क को time के against plot करो।",
+          "show": "Read *every minute*"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "The cooling curve",
+      "data": {
+        "xLabel": "time",
+        "yLabel": "T₂ − T₁",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.03,
+                0.85
+              ],
+              [
+                0.053,
+                0.8045123757604612
+              ],
+              [
+                0.076,
+                0.7614590150020489
+              ],
+              [
+                0.099,
+                0.7207096484747285
+              ],
+              [
+                0.122,
+                0.6821409782681067
+              ],
+              [
+                0.14500000000000002,
+                0.6456363047412231
+              ],
+              [
+                0.168,
+                0.6110851734171372
+              ],
+              [
+                0.191,
+                0.5783830407738995
+              ],
+              [
+                0.214,
+                0.5474309579206701
+              ],
+              [
+                0.23700000000000002,
+                0.5181352712018629
+              ],
+              [
+                0.26,
+                0.49040733882341364
+              ],
+              [
+                0.28300000000000003,
+                0.46416326264375296
+              ],
+              [
+                0.30600000000000005,
+                0.4393236343179443
+              ],
+              [
+                0.32900000000000007,
+                0.41581329502688175
+              ],
+              [
+                0.352,
+                0.3935611080645438
+              ],
+              [
+                0.375,
+                0.3724997435952068
+              ],
+              [
+                0.398,
+                0.3525654749293441
+              ],
+              [
+                0.42100000000000004,
+                0.33369798570179054
+              ],
+              [
+                0.44400000000000006,
+                0.31584018736873887
+              ],
+              [
+                0.46699999999999997,
+                0.2989380464713568
+              ],
+              [
+                0.4900000000000001,
+                0.2829404211433676
+              ],
+              [
+                0.513,
+                0.2677989063679013
+              ],
+              [
+                0.536,
+                0.2534676875154042
+              ],
+              [
+                0.559,
+                0.2399034017194448
+              ],
+              [
+                0.5820000000000001,
+                0.2270650066709728
+              ],
+              [
+                0.605,
+                0.21491365643403443
+              ],
+              [
+                0.6280000000000001,
+                0.20341258390719133
+              ],
+              [
+                0.651,
+                0.19252698957499842
+              ],
+              [
+                0.674,
+                0.1822239362129312
+              ],
+              [
+                0.6970000000000001,
+                0.1724722492271624
+              ],
+              [
+                0.7200000000000001,
+                0.163242422327641
+              ],
+              [
+                0.743,
+                0.15450652824906239
+              ],
+              [
+                0.766,
+                0.1462381342495929
+              ],
+              [
+                0.7890000000000001,
+                0.1384122221316674
+              ],
+              [
+                0.812,
+                0.13100511254286165
+              ],
+              [
+                0.8350000000000001,
+                0.12399439332779326
+              ],
+              [
+                0.8580000000000001,
+                0.1173588517142589
+              ],
+              [
+                0.881,
+                0.11107841012842128
+              ],
+              [
+                0.904,
+                0.10513406544483656
+              ],
+              [
+                0.927,
+                0.09950783148750737
+              ],
+              [
+                0.9500000000000002,
+                0.09418268460798379
+              ]
+            ],
+            "label": "hot water cooling",
+            "line": 0,
+            "labelAt": 0.25
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Curve पहले तेज़ी से गिरता है, फिर धीरे और धीरे। जब पानी room से बहुत ज़्यादा गरम हो, तो जल्दी ठंडा होता है। फ़र्क घटने पर ठंडा होना धीमा पड़ जाता है।",
+          "show": "Fast at first, then *slower*",
+          "tone": "key"
+        },
+        {
+          "say": "तो ठंडा होने की rate इस पर depend करती है कि body अपने आसपास से कितनी ज़्यादा गरम है।",
+          "show": "Rate depends on *ΔT*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Newton's law of cooling",
+      "data": {
+        "formula": "− dQ/dt = k (T₂ − T₁)",
+        "size": 100,
+        "terms": [
+          [
+            "T₂",
+            "temperature of the body"
+          ],
+          [
+            "T₁",
+            "temperature of the surroundings"
+          ],
+          [
+            "k",
+            "depends on area and nature of surface"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Newton ने सबसे पहले इसे systematically study किया। उनका law: heat खोने की rate, minus d Q by d t, body और आसपास के temperature difference के directly proportional है।",
+          "show": "Rate of heat loss *∝ ΔT*",
+          "tone": "key"
+        },
+        {
+          "say": "यहाँ T two body का temperature है और T one आसपास का। Constant k positive है, और body की surface के area और nature पर depend करता है।",
+          "show": "k: *area and surface*"
+        },
+        {
+          "say": "याद रखो: ये law सिर्फ़ छोटे temperature differences के लिए सही है।",
+          "show": "Only for *small* ΔT",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Exponential cooling",
+      "data": {
+        "formula": "T₂ = T₁ + C′ e^(−K t)",
+        "size": 100,
+        "terms": [
+          [
+            "Log form",
+            "ln(T₂ − T₁) = − K t + c"
+          ],
+          [
+            "K",
+            "k / (m s)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Mass m और specific heat s वाली body, temperature गिरने पर heat खोती है d Q बराबर m s d T two। इसे Newton के law में डालो, तो मिलता है d T two by T two minus T one बराबर minus K d t, जहाँ K है k by m s।",
+          "show": "K = *k / (m s)*"
+        },
+        {
+          "say": "Integrate करने पर T two minus T one का natural log बराबर minus K t plus एक constant। यानी T two बराबर T one plus C prime e की power minus K t। Extra temperature exponentially खत्म होता है, और इससे हम निकाल सकते हैं कि body किसी भी range में ठंडा होने में कितना time लेगी।",
+          "show": "T₂ = *T₁ + C′ e⁻ᴷᵗ*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Checking the law",
+      "data": {
+        "xLabel": "time",
+        "yLabel": "ln (T₂ − T₁)",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.03,
+                0.85
+              ],
+              [
+                0.92,
+                0.15
+              ]
+            ],
+            "label": "slope = − K",
+            "line": 1,
+            "labelAt": 0.5,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "इसे check करने के लिए, गरम पानी वाला copper calorimeter एक double-walled बर्तन में रखो, जिसकी walls के बीच पानी हो, और बराबर time intervals पर दोनों temperatures पढ़ो।",
+          "show": "Double-walled *vessel*"
+        },
+        {
+          "say": "T two minus T one का log, time के against plot करो। Graph negative slope वाली सीधी line आता है, बिल्कुल वैसा जैसा law बताता है।",
+          "show": "ln(T₂ − T₁): a *straight line*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Solving the pan puzzle",
+      "data": {
+        "steps": [
+          {
+            "text": "8 °C in 2 min",
+            "line": 0
+          },
+          {
+            "text": "Excess 70 °C",
+            "line": 0
+          },
+          {
+            "text": "Excess 50 °C",
+            "line": 1
+          },
+          {
+            "text": "2 °C in 42 s",
+            "line": 2
+          }
+        ],
+        "note": "Rate of cooling ∝ temperature excess",
+        "noteLine": 1
+      },
+      "lines": [
+        {
+          "say": "वापस pan पर, बीस degree वाले कमरे में। चौरानवे और छियासी के बीच उसका average नब्बे degree है, यानी room से सत्तर degree ऊपर। वो दो minute में आठ degree ठंडा होता है।",
+          "show": "Average 90 °C: *70 °C* above room"
+        },
+        {
+          "say": "इकहत्तर और उनहत्तर के बीच average सत्तर degree है, room से सिर्फ़ पचास ऊपर। ठंडा होने की rate उस extra के proportional है, same constant K के साथ।",
+          "show": "Average 70 °C: *50 °C* above room"
+        },
+        {
+          "say": "एक case को दूसरे से divide करो, तो दो degree की गिरावट में zero point seven minute लगता है, यानी बयालीस second।",
+          "show": "Answer: *42 seconds*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Where it applies",
+      "data": {
+        "bullets": [
+          "Heat from a radiator to a room",
+          "Heat lost through the wall of a room",
+          "A cup of tea cooling on a table"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "छोटे temperature differences के लिए, conduction, convection और radiation से मिलकर ठंडा होना, temperature difference के proportional है। तो Newton's law, radiator से कमरे में जाती heat, कमरे की दीवार से खोती heat, या table पर ठंडी होती चाय के cup के लिए अच्छे से चलता है।",
+          "show": "Radiators, walls, *tea cups*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Exam tips",
+      "data": {
+        "bullets": [
+          "Law holds for small temperature differences",
+          "k depends on surface area and nature",
+          "Use the average temperature of each interval",
+          "Same body: same K, so divide the two cases"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "कुछ exam tips। पहला, ये law छोटे temperature differences के लिए सिर्फ़ एक approximation है, तो बहुत बड़े extra पर इसे मत लगाओ।",
+          "show": "Small ΔT *only*",
+          "tone": "emph"
+        },
+        {
+          "say": "दूसरा, k universal नहीं है: ये body की surface के area और nature पर depend करता है। और तीसरा, pan जैसे सवालों में हर interval का average temperature लेकर आसपास से extra निकालो, फिर दोनों cases compare करो, क्योंकि K same रहता है।",
+          "show": "Use the *average* temperature",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "−dQ/dt = k (T₂ − T₁)",
+          "Valid for small temperature differences",
+          "T₂ = T₁ + C′ e^(−Kt)",
+          "ln(T₂ − T₁) vs t: straight line"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. गरम body पहले जल्दी और बाद में धीरे ठंडी होती है। Newton's law: heat खोने की rate, k गुणा extra temperature है, छोटे फ़र्क के लिए। Extra exponentially घटता है, और उसका log time के against सीधी line है। Pan की दो degree गिरावट: बयालीस second।",
+          "show": "Cooling *in brief*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "इसी के साथ heat और temperature पूरा हुआ। हमारे साथ सीखने के लिए शुक्रिया!",
+          "show": "Heat and temperature: *done*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-10-04-EN"
+}

@@ -1,0 +1,616 @@
+{
+  "id": "P11-10-02-HI",
+  "format": "long",
+  "title": "उबलते पानी से ज़्यादा Steam क्यों जलाती है? Latent Heat",
+  "sources": [
+    "NCERT Physics Part II, Thermal Properties of Matter (keph203, Reprint 2026-27): Specific heat capacity: heating water by 40 C instead of 20 C takes about twice the time (twice the heat); double the water also twice; the same amount of mustard oil needs less heat; heat needed depends on mass, temperature change and the substance; heat capacity S = delta Q / delta T; specific heat capacity s = delta Q / (m delta T), unit J/kg K; molar specific heat C = delta Q / (mu delta T), J/mol K; for gases Cp (constant pressure) and Cv (constant volume); Table 10.3 (J/kg K): water 4186, kerosene 2118, ice 2060, edible oil 1965, aluminium 900, glass 840, iron 450, copper 386.4, mercury 140; water has the highest specific heat: coolant in automobile radiators, hot water bags; water warms more slowly than land in summer, wind from the sea cools; deserts warm quickly by day and cool quickly at night; Calorimetry: isolated system, heat lost by the hotter part = heat gained by the colder part; calorimeter: metal vessel and stirrer of the same material (copper or aluminium), inside a wooden jacket with insulating material like glass wool, thermometer through an opening; Example: 0.047 kg aluminium sphere at 100 C into a 0.14 kg copper calorimeter with 0.25 kg water at 20 C, final 23 C, s(Al) = 0.911 kJ/kg K; Change of state: heating ice, temperature stays constant while ice melts, then rises, then constant at boiling; melting (fusion), freezing, melting point depends on pressure; regelation: wire with blocks passes through an ice slab, ice melts below the wire at lower temperature due to increased pressure and refreezes; skating on snow; vaporisation, boiling point; sublimation: solid to vapour directly, dry ice (solid carbon dioxide), iodine; Latent heat: heat per unit mass during a change of state, Q = m L, unit J/kg, depends on pressure; latent heat of fusion Lf and vaporisation Lv; water Lf = 3.33e5 J/kg, Lv = 22.6e5 J/kg; steam at 100 C carries 22.6e5 J/kg more heat than water at 100 C, so steam burns are usually more serious; Example: 3 kg ice at -12 C to steam at 100 C: 75600 J + 1005000 J + 1255800 J + 6768000 J = 9.1e6 J"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Steam or boiling water?",
+      "data": {
+        "emoji": "♨️"
+      },
+      "lines": [
+        {
+          "say": "सौ degree की steam और सौ degree का उबलता पानी: temperature same। तो steam से जलना आमतौर पर कहीं ज़्यादा गंभीर क्यों होता है?",
+          "show": "Same 100 °C, *worse burn*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज की थाली में: चीज़ों को गरम करने में कितनी heat लगती है, heat कैसे नापते हैं, और पिघलने और उबलने की छुपी हुई heat।",
+          "show": "Specific heat and *latent heat*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What decides the heat needed?",
+      "data": {
+        "headers": [
+          "Change",
+          "Heat needed"
+        ],
+        "rows": [
+          [
+            "Twice the temperature rise",
+            "twice"
+          ],
+          [
+            "Twice the mass of water",
+            "twice"
+          ],
+          [
+            "Same mass of oil, same rise",
+            "less"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ],
+        "footer": "Depends on *m*, *ΔT* and the *substance*"
+      },
+      "lines": [
+        {
+          "say": "Same burner पर पानी गरम करके देखो। उसका temperature बीस की जगह चालीस degree बढ़ाने में करीब दोगुना time लगता है, यानी दोगुनी heat।",
+          "show": "Double ΔT: *double heat*"
+        },
+        {
+          "say": "पानी की मात्रा दोगुनी करो, तो same बढ़त के लिए फिर दोगुनी heat लगती है।",
+          "show": "Double mass: *double heat*"
+        },
+        {
+          "say": "अब उतना ही सरसों का तेल गरम करो। वो जल्दी गरम होता है, तो कम heat चाहिए। ज़रूरी heat mass, temperature के बदलाव, और खुद पदार्थ पर depend करती है।",
+          "show": "Oil: *less* heat than water"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Specific heat capacity",
+      "data": {
+        "formula": "s = ΔQ / (m ΔT)",
+        "size": 110,
+        "terms": [
+          [
+            "Unit",
+            "J kg⁻¹ K⁻¹"
+          ],
+          [
+            "Molar",
+            "C = ΔQ / (μ ΔT),  J mol⁻¹ K⁻¹"
+          ],
+          [
+            "Gases",
+            "Cp at constant P,  Cv at constant V"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "किसी body की heat capacity, temperature की हर degree बढ़त के लिए ज़रूरी heat है: delta Q by delta T।",
+          "show": "Heat capacity = *ΔQ / ΔT*"
+        },
+        {
+          "say": "Mass से divide करो, तो specific heat capacity, s, मिलती है: एक kilogram को एक kelvin बढ़ाने के लिए ज़रूरी heat। ये पदार्थ की property है, joule per kilogram kelvin में नापी जाती है।",
+          "show": "s = *ΔQ / (m ΔT)*",
+          "tone": "key"
+        },
+        {
+          "say": "Per kilogram की जगह per mole लो, तो ये molar specific heat capacity, C, है। Gases के लिए ये इस पर depend करती है कि pressure constant रखा गया या volume, इससे C p और C v मिलते हैं।",
+          "show": "Per mole: *C*;  gases: Cp, Cv"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Specific heat (J kg⁻¹ K⁻¹)",
+      "data": {
+        "bars": [
+          {
+            "label": "Water",
+            "value": 4186,
+            "line": 0
+          },
+          {
+            "label": "Kerosene",
+            "value": 2118,
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "Ice",
+            "value": 2060,
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "label": "Aluminium",
+            "value": 900,
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "label": "Iron",
+            "value": 450,
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "label": "Copper",
+            "value": 386.4,
+            "line": 0,
+            "color": "#ff9f43"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "इन पदार्थों में पानी की specific heat capacity सबसे ज़्यादा है, चार हज़ार एक सौ छियासी joule per kilogram kelvin, aluminium, iron और copper जैसे metals से कहीं ऊपर।",
+          "show": "Water: *highest*"
+        },
+        {
+          "say": "इसीलिए car radiators में और गरम पानी की थैलियों में पानी use होता है। इसीलिए गर्मियों में समुद्र ज़मीन से धीरे गरम होता है, तो समुद्री हवा ठंडी लगती है, और रेगिस्तान दिन में जल्दी गरम और रात में जल्दी ठंडे होते हैं।",
+          "show": "Radiators, *hot water bags*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Calorimetry",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                260,
+                70
+              ],
+              [
+                740,
+                70
+              ],
+              [
+                740,
+                470
+              ],
+              [
+                260,
+                470
+              ]
+            ],
+            "fill": "#8b5a2b55",
+            "stroke": "#c08a50",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 455,
+            "t": "wooden jacket + glass wool",
+            "color": "#e0b080",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                350,
+                170
+              ],
+              [
+                650,
+                170
+              ],
+              [
+                650,
+                410
+              ],
+              [
+                350,
+                410
+              ]
+            ],
+            "fill": "#ff9f4322",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                352,
+                230
+              ],
+              [
+                648,
+                230
+              ],
+              [
+                648,
+                408
+              ],
+              [
+                352,
+                408
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 330,
+            "t": "water",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 200,
+            "t": "copper vessel",
+            "color": "#ff9f43",
+            "size": 24,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620,
+                40
+              ],
+              [
+                620,
+                380
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 50,
+            "t": "thermometer",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                40
+              ],
+              [
+                380,
+                370
+              ],
+              [
+                430,
+                370
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 50,
+            "t": "stirrer",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Heat lost by hot body = heat gained by cold body",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Calorimetry मतलब heat नापना। Calorimeter एक metal का बर्तन है, उसी metal के stirrer के साथ, जैसे copper या aluminium, जो glass wool जैसे insulator से भरे लकड़ी के jacket में रखा होता है। एक opening से thermometer अंदर जाता है।",
+          "show": "The *calorimeter*"
+        },
+        {
+          "say": "गरम body को ठंडी body से मिलाओ, और अगर कोई heat बाहर न जाए, तो गरम body की खोई heat, ठंडी body की पाई heat के बराबर होती है।",
+          "show": "Heat lost = *heat gained*",
+          "tone": "key"
+        },
+        {
+          "say": "जैसे, सौ degree पर सैंतालीस gram का aluminium sphere, बीस degree पर ढाई सौ gram पानी वाले copper calorimeter में डालो। पानी तेईस degree पर ठहरता है। Heat balance करने से aluminium की specific heat मिलती है: करीब zero point nine one one kilojoule per kilogram kelvin।",
+          "show": "Aluminium: s ≈ *0.911 kJ kg⁻¹ K⁻¹*"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Heating ice",
+      "data": {
+        "xLabel": "heat supplied",
+        "yLabel": "T",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.05,
+                0.08
+              ],
+              [
+                0.12,
+                0.28
+              ]
+            ],
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "points": [
+              [
+                0.12,
+                0.28
+              ],
+              [
+                0.45,
+                0.28
+              ]
+            ],
+            "line": 0,
+            "color": "#4fd1ff",
+            "label": "melting at 0 °C",
+            "labelAt": 0.0
+          },
+          {
+            "points": [
+              [
+                0.45,
+                0.28
+              ],
+              [
+                0.6,
+                0.75
+              ]
+            ],
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "points": [
+              [
+                0.6,
+                0.75
+              ],
+              [
+                0.93,
+                0.75
+              ]
+            ],
+            "line": 1,
+            "color": "#ff9f43",
+            "label": "boiling at 100 °C",
+            "labelAt": 0.0
+          },
+          {
+            "points": [
+              [
+                0.93,
+                0.75
+              ],
+              [
+                0.98,
+                0.86
+              ]
+            ],
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब थोड़ी बर्फ़ धीरे-धीरे गरम करो और हिलाते रहो। उसका temperature zero degree तक बढ़ता है, और फिर रुक जाता है, जब तक थोड़ी भी बर्फ़ बची है। Heat गरम करने में नहीं, पिघलाने में जा रही है। Melting point पर बर्फ़ और पानी साथ रहते हैं।",
+          "show": "Melting: temperature *stays put*",
+          "tone": "key"
+        },
+        {
+          "say": "सारी बर्फ़ पिघल जाए, तो temperature फिर चढ़ता है, जब तक सौ degree के पास वो फिर नहीं रुक जाता। अब heat पानी को vapour में बदलती है। यही उबलना है, और सारा पानी खत्म होने तक temperature fixed रहता है।",
+          "show": "Boiling: *flat* again"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Latent heat",
+      "data": {
+        "formula": "Q = m L",
+        "size": 130,
+        "terms": [
+          [
+            "Water: fusion",
+            "Lf = 3.33 × 10⁵ J kg⁻¹"
+          ],
+          [
+            "Water: vaporisation",
+            "Lv = 22.6 × 10⁵ J kg⁻¹"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Temperature बदले बिना state बदलने के लिए per kilogram ज़रूरी heat, latent heat है। Q बराबर m L। Solid से liquid के लिए ये latent heat of fusion है; liquid से gas के लिए latent heat of vaporisation।",
+          "show": "Q = *m L*",
+          "tone": "key"
+        },
+        {
+          "say": "पानी के लिए पिघलने में तीन दशमलव तीन तीन गुणा दस की power पाँच joule per kilogram लगते हैं। उबलते पानी को steam बनाने में बाईस दशमलव छह गुणा दस की power पाँच, लगभग सात गुना।",
+          "show": "Lv ≈ *22.6 × 10⁵ J/kg*"
+        },
+        {
+          "say": "तो सौ degree की steam में, सौ degree के पानी से बाईस दशमलव छह गुणा दस की power पाँच joule per kilogram ज़्यादा होते हैं। इसीलिए steam से जलना आमतौर पर उबलते पानी से जलने से ज़्यादा गंभीर होता है!",
+          "show": "Steam carries *extra* heat",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "3 kg ice at −12 °C → steam (× 10⁶ J)",
+      "data": {
+        "bars": [
+          {
+            "label": "Warm the ice",
+            "value": 0.0756,
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "label": "Melt it",
+            "value": 1.005,
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "Heat the water",
+            "value": 1.256,
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "label": "Boil it away",
+            "value": 6.768,
+            "line": 1,
+            "color": "#ff9f43"
+          }
+        ],
+        "decimals": 3
+      },
+      "lines": [
+        {
+          "say": "Minus बारह degree पर तीन kilogram बर्फ़ के लिए सब जोड़ते हैं। बर्फ़ को zero तक गरम करने में करीब पचहत्तर हज़ार छह सौ joule लगते हैं। उसे पिघलाने में करीब दस लाख joule।",
+          "show": "Warm, then *melt*"
+        },
+        {
+          "say": "पानी को सौ degree तक गरम करने में करीब बारह लाख साठ हज़ार joule, और उसे उबालकर उड़ाने में सड़सठ लाख सत्तर हज़ार। Total करीब इक्यानवे लाख joule है, और अकेला उबालना इसका करीब तीन चौथाई है!",
+          "show": "Total ≈ *9.1 × 10⁶ J*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Changes of state",
+      "data": {
+        "headers": [
+          "Change",
+          "Name"
+        ],
+        "rows": [
+          [
+            "Solid → liquid",
+            "melting (fusion)"
+          ],
+          [
+            "Liquid → solid",
+            "freezing"
+          ],
+          [
+            "Liquid → vapour",
+            "vaporisation"
+          ],
+          [
+            "Solid → vapour",
+            "sublimation"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "footer": "Pressure lowers the melting point of ice: *regelation*"
+      },
+      "lines": [
+        {
+          "say": "अब नाम। Solid से liquid melting, या fusion है; उल्टा freezing। Liquid से vapour, vaporisation है। और कुछ पदार्थ, जैसे dry ice, यानी solid carbon dioxide, और iodine, सीधे solid से vapour बन जाते हैं। इसे sublimation कहते हैं।",
+          "show": "Solid → vapour: *sublimation*"
+        },
+        {
+          "say": "Melting point pressure पर भी depend करता है। बर्फ़ की slab पर wire डालकर भारी blocks लटकाओ: wire के नीचे की बर्फ़ pressure की वजह से कम temperature पर पिघलती है, wire नीचे धँसता जाता है, और उसके ऊपर का पानी फिर जम जाता है। यही regelation है।",
+          "show": "Pressure melts ice: *regelation*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "s = ΔQ / (m ΔT);  water: 4186 J kg⁻¹ K⁻¹",
+          "Calorimetry: heat lost = heat gained",
+          "Change of state: T constant, Q = m L",
+          "Water: Lf = 3.33 × 10⁵,  Lv = 22.6 × 10⁵ J kg⁻¹"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Specific heat, per kilogram per kelvin heat है, और पानी की सबसे ज़्यादा है। Calorimeter में खोई heat बराबर पाई heat। पिघलने और उबलने के दौरान temperature constant रहता है, और ज़रूरी heat है Q बराबर m L। Steam में बहुत latent heat होती है, इसलिए steam से जलना ज़्यादा बुरा है।",
+          "show": "Heat *in one line*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: heat कैसे सफ़र करती है, conduction, convection और radiation से।",
+          "show": "Next: *heat transfer*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-10-02-EN"
+}

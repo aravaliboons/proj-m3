@@ -1,0 +1,3294 @@
+{
+  "id": "P11-06-01-HI",
+  "format": "long",
+  "title": "Shell फटा, फिर भी एक Point उसी रास्ते पर: Centre of Mass",
+  "sources": [
+    "NCERT Physics Class XI Part I, System of Particles and Rotational Motion (keph106, Reprint 2026-27): 6.1 rigid body = distances between all pairs of particles do not change; no real body is truly rigid, but deformations are often negligible (wheels, tops, steel beams, molecules, planets); 6.1.1 block sliding down an incline = pure translation, all particles same velocity; ceiling fan, potter's wheel = rotation about a fixed axis; rolling cylinder = translation plus rotation, point of contact has zero velocity when rolling without slipping; 6.2 centre of mass of two particles X = (m1x1 + m2x2)/(m1 + m2), mass-weighted mean, equal masses -> midway; n particles X = sum mi xi / M; three equal masses -> centroid of the triangle; vector form R = sum mi ri / M; homogeneous rod, ring, disc, sphere: by reflection symmetry (element dm at x paired with dm at -x) the centre of mass is at the geometric centre; Example 6.1: 100 g, 150 g, 200 g at the vertices of an equilateral triangle of side 0.5 m -> X = 5/18 m, Y = 1/(3 root 3) m, not the geometric centre; Example 6.3: uniform L-shaped lamina of 3 kg = three 1 m squares of 1 kg, centres (1/2,1/2), (3/2,1/2), (1/2,3/2) -> centre of mass (5/6 m, 5/6 m), on the line OD; 6.3 M A = F1 + F2 + ...; internal forces cancel in pairs by the third law, so M A = F_ext: the centre of mass moves as if all the mass were concentrated there and all external forces applied there; no knowledge of internal forces needed; projectile exploding in mid-air: the centre of mass of the fragments continues along the same parabola; 6.4 P = M V, dP/dt = F_ext, if F_ext = 0 then P is constant and the centre of mass moves with constant velocity; radium nucleus decays into radon and an alpha particle: centre of mass keeps moving along the original path; in the centre of mass frame the products fly back to back; binary stars: centre of mass moves like a free particle"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One point that never loses its way",
+      "data": {
+        "emoji": "💥"
+      },
+      "lines": [
+        {
+          "say": "हवा में एक shell फटता है और उसके टुकड़े हर दिशा में बिखर जाते हैं। फिर भी एक खास point ठीक उसी curve पर चलता रहता है, जैसे कुछ हुआ ही न हो। वो point कौन सा है?",
+          "show": "Pieces scatter, *one point doesn't*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। इस lesson में हम उसी point से मिलेंगे: centre of mass, और देखेंगे कि ये बड़ी, उलझी हुई चीज़ों को आसानी से describe करने में कैसे मदद करता है।",
+          "show": "Meet the *centre of mass*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Three ways a rigid body moves",
+      "data": {
+        "view": [
+          1200,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                70,
+                200
+              ],
+              [
+                290,
+                200
+              ],
+              [
+                290,
+                300
+              ],
+              [
+                70,
+                300
+              ]
+            ],
+            "fill": "#b48cff33",
+            "stroke": "#b48cff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 120,
+            "y": 250,
+            "color": "#e8ecff",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 240,
+            "y": 230,
+            "color": "#e8ecff",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                250
+              ],
+              [
+                230,
+                250
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                240,
+                230
+              ],
+              [
+                350,
+                230
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 420,
+            "t": "translation",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "circle",
+            "cx": 600,
+            "cy": 250,
+            "r": 120,
+            "color": "#4fd1ff",
+            "line": 2,
+            "w": 4
+          },
+          {
+            "k": "dot",
+            "x": 600,
+            "y": 250,
+            "color": "#ffcc33",
+            "line": 2,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 300,
+            "t": "axis",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                600,
+                130
+              ],
+              [
+                690,
+                130
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                720,
+                250
+              ],
+              [
+                720,
+                330
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                540,
+                354
+              ],
+              [
+                470,
+                314
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 420,
+            "t": "rotation",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                860,
+                370
+              ],
+              [
+                1150,
+                370
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 3,
+            "w": 4
+          },
+          {
+            "k": "circle",
+            "cx": 1000,
+            "cy": 260,
+            "r": 110,
+            "color": "#ff9f43",
+            "line": 3,
+            "w": 4
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                1000,
+                150
+              ],
+              [
+                1150,
+                150
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                1000,
+                260
+              ],
+              [
+                1075,
+                260
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 3
+          },
+          {
+            "k": "dot",
+            "x": 1000,
+            "y": 370,
+            "color": "#ff6b6b",
+            "line": 3,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 1000,
+            "y": 420,
+            "t": "rolling",
+            "color": "#ff9f43",
+            "size": 34,
+            "line": 3,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 1000,
+            "y": 470,
+            "t": "contact point: at rest",
+            "color": "#ff6b6b",
+            "size": 24,
+            "line": 3,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Rigid body: particles keep fixed distances",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Pure translation",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Rotation about a fixed axis",
+            "line": 2,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Rolling: translation plus rotation",
+            "line": 3,
+            "color": "#ff9f43"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहले, rigid body वो है जिसके particles के बीच की दूरी हमेशा same रहती है। कोई भी असली body पूरी तरह rigid नहीं होती, लेकिन wheels, lattu, steel beams और planets तक में मुड़ना इतना कम है कि उसे ignore कर सकते हैं।",
+          "show": "Rigid: *distances don't change*",
+          "tone": "key"
+        },
+        {
+          "say": "Slope पर फिसलता block pure translation में है: किसी भी पल उसके हर particle की velocity same होती है।",
+          "show": "Translation: *same velocity*"
+        },
+        {
+          "say": "किसी body को एक line पर fix कर दो, जैसे ceiling fan या कुम्हार का चाक, तो वो सिर्फ़ rotate कर सकती है। हर particle axis को centre मानकर circle में घूमता है।",
+          "show": "Rotation about a *fixed axis*"
+        },
+        {
+          "say": "Rolling cylinder दोनों करता है: translate भी और rotate भी। उसके points की velocities अलग-अलग होती हैं, और बिना फिसले rolling में ज़मीन को छूने वाला point उस पल rest पर होता है।",
+          "show": "Rolling = *translation + rotation*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Centre of mass of two particles",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "ray",
+            "pts": [
+              [
+                60,
+                260
+              ],
+              [
+                960,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 100,
+            "y": 260,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 100,
+            "y": 310,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                282.0,
+                260.0
+              ],
+              [
+                281.5,
+                265.6
+              ],
+              [
+                280.1,
+                270.9
+              ],
+              [
+                277.7,
+                276.0
+              ],
+              [
+                274.5,
+                280.6
+              ],
+              [
+                270.6,
+                284.5
+              ],
+              [
+                266.0,
+                287.7
+              ],
+              [
+                260.9,
+                290.1
+              ],
+              [
+                255.6,
+                291.5
+              ],
+              [
+                250.0,
+                292.0
+              ],
+              [
+                244.4,
+                291.5
+              ],
+              [
+                239.1,
+                290.1
+              ],
+              [
+                234.0,
+                287.7
+              ],
+              [
+                229.4,
+                284.5
+              ],
+              [
+                225.5,
+                280.6
+              ],
+              [
+                222.3,
+                276.0
+              ],
+              [
+                219.9,
+                270.9
+              ],
+              [
+                218.5,
+                265.6
+              ],
+              [
+                218.0,
+                260.0
+              ],
+              [
+                218.5,
+                254.4
+              ],
+              [
+                219.9,
+                249.1
+              ],
+              [
+                222.3,
+                244.0
+              ],
+              [
+                225.5,
+                239.4
+              ],
+              [
+                229.4,
+                235.5
+              ],
+              [
+                234.0,
+                232.3
+              ],
+              [
+                239.1,
+                229.9
+              ],
+              [
+                244.4,
+                228.5
+              ],
+              [
+                250.0,
+                228.0
+              ],
+              [
+                255.6,
+                228.5
+              ],
+              [
+                260.9,
+                229.9
+              ],
+              [
+                266.0,
+                232.3
+              ],
+              [
+                270.6,
+                235.5
+              ],
+              [
+                274.5,
+                239.4
+              ],
+              [
+                277.7,
+                244.0
+              ],
+              [
+                280.1,
+                249.1
+              ],
+              [
+                281.5,
+                254.4
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 200,
+            "t": "m₁",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                802.0,
+                260.0
+              ],
+              [
+                801.2,
+                269.0
+              ],
+              [
+                798.9,
+                277.8
+              ],
+              [
+                795.0,
+                286.0
+              ],
+              [
+                789.8,
+                293.4
+              ],
+              [
+                783.4,
+                299.8
+              ],
+              [
+                776.0,
+                305.0
+              ],
+              [
+                767.8,
+                308.9
+              ],
+              [
+                759.0,
+                311.2
+              ],
+              [
+                750.0,
+                312.0
+              ],
+              [
+                741.0,
+                311.2
+              ],
+              [
+                732.2,
+                308.9
+              ],
+              [
+                724.0,
+                305.0
+              ],
+              [
+                716.6,
+                299.8
+              ],
+              [
+                710.2,
+                293.4
+              ],
+              [
+                705.0,
+                286.0
+              ],
+              [
+                701.1,
+                277.8
+              ],
+              [
+                698.8,
+                269.0
+              ],
+              [
+                698.0,
+                260.0
+              ],
+              [
+                698.8,
+                251.0
+              ],
+              [
+                701.1,
+                242.2
+              ],
+              [
+                705.0,
+                234.0
+              ],
+              [
+                710.2,
+                226.6
+              ],
+              [
+                716.6,
+                220.2
+              ],
+              [
+                724.0,
+                215.0
+              ],
+              [
+                732.2,
+                211.1
+              ],
+              [
+                741.0,
+                208.8
+              ],
+              [
+                750.0,
+                208.0
+              ],
+              [
+                759.0,
+                208.8
+              ],
+              [
+                767.8,
+                211.1
+              ],
+              [
+                776.0,
+                215.0
+              ],
+              [
+                783.4,
+                220.2
+              ],
+              [
+                789.8,
+                226.6
+              ],
+              [
+                795.0,
+                234.0
+              ],
+              [
+                798.9,
+                242.2
+              ],
+              [
+                801.2,
+                251.0
+              ]
+            ],
+            "fill": "#b48cff55",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 180,
+            "t": "m₂ (3 × m₁)",
+            "color": "#b48cff",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                340
+              ],
+              [
+                250,
+                340
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 175,
+            "y": 375,
+            "t": "x₁",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                400
+              ],
+              [
+                750,
+                400
+              ]
+            ],
+            "color": "#b48cff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 425,
+            "y": 435,
+            "t": "x₂",
+            "color": "#b48cff",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "dot",
+            "x": 625,
+            "y": 260,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "x": 625,
+            "y": 120,
+            "t": "C",
+            "color": "#ffcc33",
+            "size": 36,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                625,
+                135
+              ],
+              [
+                625,
+                245
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 260,
+            "color": "#7ee787",
+            "line": 2,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 330,
+            "t": "equal masses: midway",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Masses m₁ and m₂ at x₁ and x₂",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "X = (m₁x₁ + m₂x₂) / (m₁ + m₂)",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Equal masses: centre of mass midway",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक line पर दो particles रखो, masses m one और m two, origin से दूरी x one और x two।",
+          "show": "Two masses on a line"
+        },
+        {
+          "say": "इनका centre of mass है X बराबर m one x one plus m two x two, divided by m one plus m two। ये positions का mass-weighted average है, इसलिए भारी particle के ज़्यादा पास होता है।",
+          "show": "X = (m₁x₁ + m₂x₂)/(m₁ + m₂)",
+          "tone": "key"
+        },
+        {
+          "say": "अगर दोनों masses बराबर हों, तो formula देता है x one plus x two by two: यानी centre of mass ठीक दोनों के बीच में।",
+          "show": "Equal masses: *midway*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Any number of particles",
+      "data": {
+        "formula": "X = Σ mᵢ xᵢ / M",
+        "size": 100,
+        "terms": [
+          [
+            "Y",
+            "Σ mᵢyᵢ / M"
+          ],
+          [
+            "Z",
+            "Σ mᵢzᵢ / M"
+          ],
+          [
+            "R (vector form)",
+            "Σ mᵢ rᵢ / M"
+          ],
+          [
+            "M (total mass)",
+            "Σ mᵢ"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "बहुत सारे particles के लिए, हर mass को उसकी position से multiply करो, सबको जोड़ो, और total mass M से divide करो। y और z coordinates के साथ भी यही करो।",
+          "show": "X = Σ mᵢxᵢ / M",
+          "tone": "key"
+        },
+        {
+          "say": "Vector form में, centre of mass की position R बराबर है m i r i का sum, divided by M।",
+          "show": "R = Σ mᵢ rᵢ / M"
+        },
+        {
+          "say": "Triangle के corners पर तीन बराबर masses हों, तो centre of mass ठीक triangle के centroid पर आता है।",
+          "show": "3 equal masses → *centroid*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Try it: three unequal masses",
+      "data": {
+        "view": [
+          1000,
+          540
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                480
+              ],
+              [
+                750,
+                480
+              ],
+              [
+                500,
+                47
+              ]
+            ],
+            "fill": "#4fd1ff14",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                268.0,
+                480.0
+              ],
+              [
+                267.7,
+                483.1
+              ],
+              [
+                266.9,
+                486.2
+              ],
+              [
+                265.6,
+                489.0
+              ],
+              [
+                263.8,
+                491.6
+              ],
+              [
+                261.6,
+                493.8
+              ],
+              [
+                259.0,
+                495.6
+              ],
+              [
+                256.2,
+                496.9
+              ],
+              [
+                253.1,
+                497.7
+              ],
+              [
+                250.0,
+                498.0
+              ],
+              [
+                246.9,
+                497.7
+              ],
+              [
+                243.8,
+                496.9
+              ],
+              [
+                241.0,
+                495.6
+              ],
+              [
+                238.4,
+                493.8
+              ],
+              [
+                236.2,
+                491.6
+              ],
+              [
+                234.4,
+                489.0
+              ],
+              [
+                233.1,
+                486.2
+              ],
+              [
+                232.3,
+                483.1
+              ],
+              [
+                232.0,
+                480.0
+              ],
+              [
+                232.3,
+                476.9
+              ],
+              [
+                233.1,
+                473.8
+              ],
+              [
+                234.4,
+                471.0
+              ],
+              [
+                236.2,
+                468.4
+              ],
+              [
+                238.4,
+                466.2
+              ],
+              [
+                241.0,
+                464.4
+              ],
+              [
+                243.8,
+                463.1
+              ],
+              [
+                246.9,
+                462.3
+              ],
+              [
+                250.0,
+                462.0
+              ],
+              [
+                253.1,
+                462.3
+              ],
+              [
+                256.2,
+                463.1
+              ],
+              [
+                259.0,
+                464.4
+              ],
+              [
+                261.6,
+                466.2
+              ],
+              [
+                263.8,
+                468.4
+              ],
+              [
+                265.6,
+                471.0
+              ],
+              [
+                266.9,
+                473.8
+              ],
+              [
+                267.7,
+                476.9
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 490,
+            "t": "100 g",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                772.0,
+                480.0
+              ],
+              [
+                771.7,
+                483.8
+              ],
+              [
+                770.7,
+                487.5
+              ],
+              [
+                769.1,
+                491.0
+              ],
+              [
+                766.9,
+                494.1
+              ],
+              [
+                764.1,
+                496.9
+              ],
+              [
+                761.0,
+                499.1
+              ],
+              [
+                757.5,
+                500.7
+              ],
+              [
+                753.8,
+                501.7
+              ],
+              [
+                750.0,
+                502.0
+              ],
+              [
+                746.2,
+                501.7
+              ],
+              [
+                742.5,
+                500.7
+              ],
+              [
+                739.0,
+                499.1
+              ],
+              [
+                735.9,
+                496.9
+              ],
+              [
+                733.1,
+                494.1
+              ],
+              [
+                730.9,
+                491.0
+              ],
+              [
+                729.3,
+                487.5
+              ],
+              [
+                728.3,
+                483.8
+              ],
+              [
+                728.0,
+                480.0
+              ],
+              [
+                728.3,
+                476.2
+              ],
+              [
+                729.3,
+                472.5
+              ],
+              [
+                730.9,
+                469.0
+              ],
+              [
+                733.1,
+                465.9
+              ],
+              [
+                735.9,
+                463.1
+              ],
+              [
+                739.0,
+                460.9
+              ],
+              [
+                742.5,
+                459.3
+              ],
+              [
+                746.2,
+                458.3
+              ],
+              [
+                750.0,
+                458.0
+              ],
+              [
+                753.8,
+                458.3
+              ],
+              [
+                757.5,
+                459.3
+              ],
+              [
+                761.0,
+                460.9
+              ],
+              [
+                764.1,
+                463.1
+              ],
+              [
+                766.9,
+                465.9
+              ],
+              [
+                769.1,
+                469.0
+              ],
+              [
+                770.7,
+                472.5
+              ],
+              [
+                771.7,
+                476.2
+              ]
+            ],
+            "fill": "#7ee78755",
+            "stroke": "#7ee787",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 784,
+            "y": 490,
+            "t": "150 g",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                526.0,
+                47.0
+              ],
+              [
+                525.6,
+                51.5
+              ],
+              [
+                524.4,
+                55.9
+              ],
+              [
+                522.5,
+                60.0
+              ],
+              [
+                519.9,
+                63.7
+              ],
+              [
+                516.7,
+                66.9
+              ],
+              [
+                513.0,
+                69.5
+              ],
+              [
+                508.9,
+                71.4
+              ],
+              [
+                504.5,
+                72.6
+              ],
+              [
+                500.0,
+                73.0
+              ],
+              [
+                495.5,
+                72.6
+              ],
+              [
+                491.1,
+                71.4
+              ],
+              [
+                487.0,
+                69.5
+              ],
+              [
+                483.3,
+                66.9
+              ],
+              [
+                480.1,
+                63.7
+              ],
+              [
+                477.5,
+                60.0
+              ],
+              [
+                475.6,
+                55.9
+              ],
+              [
+                474.4,
+                51.5
+              ],
+              [
+                474.0,
+                47.0
+              ],
+              [
+                474.4,
+                42.5
+              ],
+              [
+                475.6,
+                38.1
+              ],
+              [
+                477.5,
+                34.0
+              ],
+              [
+                480.1,
+                30.3
+              ],
+              [
+                483.3,
+                27.1
+              ],
+              [
+                487.0,
+                24.5
+              ],
+              [
+                491.1,
+                22.6
+              ],
+              [
+                495.5,
+                21.4
+              ],
+              [
+                500.0,
+                21.0
+              ],
+              [
+                504.5,
+                21.4
+              ],
+              [
+                508.9,
+                22.6
+              ],
+              [
+                513.0,
+                24.5
+              ],
+              [
+                516.7,
+                27.1
+              ],
+              [
+                519.9,
+                30.3
+              ],
+              [
+                522.5,
+                34.0
+              ],
+              [
+                524.4,
+                38.1
+              ],
+              [
+                525.6,
+                42.5
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 57,
+            "t": "200 g",
+            "color": "#ff9f43",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 520,
+            "t": "side 0.5 m",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "dot",
+            "x": 527.8,
+            "y": 287.5,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 280,
+            "t": "C (5/18 m, 1/(3√3) m)",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 335.7,
+            "color": "#ff6b6b",
+            "line": 2,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 470,
+            "y": 360,
+            "t": "centroid",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 2,
+            "anchor": "end"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Equilateral triangle, side 0.5 m",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Centre of mass: X = 5/18 m, Y = 1/(3√3) m",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Unequal masses: not the centroid",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक example करते हैं। सौ, एक सौ पचास और दो सौ gram के masses, आधे metre की sides वाले equilateral triangle के corners पर रखे हैं।",
+          "show": "100 g, 150 g, 200 g"
+        },
+        {
+          "say": "Weighted averages निकालने पर X बराबर पाँच by अठारह metre, और Y बराबर एक over तीन root तीन metre आता है।",
+          "show": "X = 5/18 m,  Y = 1/(3√3) m",
+          "tone": "key"
+        },
+        {
+          "say": "ध्यान दो, ये triangle का centroid नहीं है। भारी masses centre of mass को अपनी तरफ़ खींच लेते हैं।",
+          "show": "Not the *centroid*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Symmetry finds it for you",
+      "data": {
+        "view": [
+          1000,
+          530
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                180
+              ],
+              [
+                850,
+                180
+              ],
+              [
+                850,
+                220
+              ],
+              [
+                150,
+                220
+              ]
+            ],
+            "fill": "#b9c3ff22",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                680,
+                178
+              ],
+              [
+                720,
+                178
+              ],
+              [
+                720,
+                222
+              ],
+              [
+                680,
+                222
+              ]
+            ],
+            "fill": "#ffcc3388",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                178
+              ],
+              [
+                320,
+                178
+              ],
+              [
+                320,
+                222
+              ],
+              [
+                280,
+                222
+              ]
+            ],
+            "fill": "#ffcc3388",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 160,
+            "t": "dm at x",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 160,
+            "t": "dm at −x",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                780,
+                178
+              ],
+              [
+                815,
+                178
+              ],
+              [
+                815,
+                222
+              ],
+              [
+                780,
+                222
+              ]
+            ],
+            "fill": "#7ee78788",
+            "stroke": "#7ee787",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                185,
+                178
+              ],
+              [
+                220,
+                178
+              ],
+              [
+                220,
+                222
+              ],
+              [
+                185,
+                222
+              ]
+            ],
+            "fill": "#7ee78788",
+            "stroke": "#7ee787",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 200,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 270,
+            "t": "centre of mass = middle",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "circle",
+            "cx": 230,
+            "cy": 410,
+            "r": 60,
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 410,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 500,
+            "t": "ring",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                490.0,
+                410.0
+              ],
+              [
+                489.1,
+                420.4
+              ],
+              [
+                486.4,
+                430.5
+              ],
+              [
+                482.0,
+                440.0
+              ],
+              [
+                476.0,
+                448.6
+              ],
+              [
+                468.6,
+                456.0
+              ],
+              [
+                460.0,
+                462.0
+              ],
+              [
+                450.5,
+                466.4
+              ],
+              [
+                440.4,
+                469.1
+              ],
+              [
+                430.0,
+                470.0
+              ],
+              [
+                419.6,
+                469.1
+              ],
+              [
+                409.5,
+                466.4
+              ],
+              [
+                400.0,
+                462.0
+              ],
+              [
+                391.4,
+                456.0
+              ],
+              [
+                384.0,
+                448.6
+              ],
+              [
+                378.0,
+                440.0
+              ],
+              [
+                373.6,
+                430.5
+              ],
+              [
+                370.9,
+                420.4
+              ],
+              [
+                370.0,
+                410.0
+              ],
+              [
+                370.9,
+                399.6
+              ],
+              [
+                373.6,
+                389.5
+              ],
+              [
+                378.0,
+                380.0
+              ],
+              [
+                384.0,
+                371.4
+              ],
+              [
+                391.4,
+                364.0
+              ],
+              [
+                400.0,
+                358.0
+              ],
+              [
+                409.5,
+                353.6
+              ],
+              [
+                419.6,
+                350.9
+              ],
+              [
+                430.0,
+                350.0
+              ],
+              [
+                440.4,
+                350.9
+              ],
+              [
+                450.5,
+                353.6
+              ],
+              [
+                460.0,
+                358.0
+              ],
+              [
+                468.6,
+                364.0
+              ],
+              [
+                476.0,
+                371.4
+              ],
+              [
+                482.0,
+                380.0
+              ],
+              [
+                486.4,
+                389.5
+              ],
+              [
+                489.1,
+                399.6
+              ]
+            ],
+            "fill": "#b48cff55",
+            "stroke": "#b48cff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 430,
+            "y": 410,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 500,
+            "t": "disc",
+            "color": "#b48cff",
+            "size": 26,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                690.0,
+                410.0
+              ],
+              [
+                689.1,
+                420.4
+              ],
+              [
+                686.4,
+                430.5
+              ],
+              [
+                682.0,
+                440.0
+              ],
+              [
+                676.0,
+                448.6
+              ],
+              [
+                668.6,
+                456.0
+              ],
+              [
+                660.0,
+                462.0
+              ],
+              [
+                650.5,
+                466.4
+              ],
+              [
+                640.4,
+                469.1
+              ],
+              [
+                630.0,
+                470.0
+              ],
+              [
+                619.6,
+                469.1
+              ],
+              [
+                609.5,
+                466.4
+              ],
+              [
+                600.0,
+                462.0
+              ],
+              [
+                591.4,
+                456.0
+              ],
+              [
+                584.0,
+                448.6
+              ],
+              [
+                578.0,
+                440.0
+              ],
+              [
+                573.6,
+                430.5
+              ],
+              [
+                570.9,
+                420.4
+              ],
+              [
+                570.0,
+                410.0
+              ],
+              [
+                570.9,
+                399.6
+              ],
+              [
+                573.6,
+                389.5
+              ],
+              [
+                578.0,
+                380.0
+              ],
+              [
+                584.0,
+                371.4
+              ],
+              [
+                591.4,
+                364.0
+              ],
+              [
+                600.0,
+                358.0
+              ],
+              [
+                609.5,
+                353.6
+              ],
+              [
+                619.6,
+                350.9
+              ],
+              [
+                630.0,
+                350.0
+              ],
+              [
+                640.4,
+                350.9
+              ],
+              [
+                650.5,
+                353.6
+              ],
+              [
+                660.0,
+                358.0
+              ],
+              [
+                668.6,
+                364.0
+              ],
+              [
+                676.0,
+                371.4
+              ],
+              [
+                682.0,
+                380.0
+              ],
+              [
+                686.4,
+                389.5
+              ],
+              [
+                689.1,
+                399.6
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 630,
+            "cy": 410,
+            "r": 60,
+            "color": "#ff9f43",
+            "line": 1,
+            "w": 2
+          },
+          {
+            "k": "dot",
+            "x": 630,
+            "y": 410,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 630,
+            "y": 500,
+            "t": "sphere",
+            "color": "#ff9f43",
+            "size": 26,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                760,
+                380
+              ],
+              [
+                880,
+                380
+              ],
+              [
+                880,
+                440
+              ],
+              [
+                760,
+                440
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 820,
+            "y": 410,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 500,
+            "t": "thick rod",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Uniform rod: centre of mass at the middle",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Ring, disc, sphere: at the geometric centre",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Solid body में इतने atoms होते हैं कि एक-एक करके जोड़ना नामुमकिन है, इसलिए हम उसे mass का smooth फैलाव मानते हैं। Uniform पतली rod में x पर हर छोटे टुकड़े का, minus x पर उतने ही mass का जोड़ीदार टुकड़ा होता है। जोड़े balance हो जाते हैं, इसलिए centre of mass ठीक बीच में होता है।",
+          "show": "Pairs balance → *middle*",
+          "tone": "key"
+        },
+        {
+          "say": "यही symmetry uniform rings, discs, spheres और मोटी rods पर भी लागू होती है: इनका centre of mass geometric centre पर होता है।",
+          "show": "Uniform shapes: *geometric centre*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "An L-shaped plate",
+      "data": {
+        "view": [
+          1000,
+          520
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                480
+              ],
+              [
+                700,
+                480
+              ],
+              [
+                700,
+                280
+              ],
+              [
+                500,
+                280
+              ],
+              [
+                500,
+                80
+              ],
+              [
+                300,
+                80
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                480
+              ],
+              [
+                500,
+                280
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                280
+              ],
+              [
+                500,
+                280
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 400.0,
+            "y": 380.0,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "dot",
+            "x": 600.0,
+            "y": 380.0,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "dot",
+            "x": 400.0,
+            "y": 180.0,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 400.0,
+            "y": 425.0,
+            "t": "1 kg",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 600.0,
+            "y": 425.0,
+            "t": "1 kg",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 400.0,
+            "y": 225.0,
+            "t": "1 kg",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 285,
+            "y": 510,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 512,
+            "y": 268,
+            "t": "D",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                480
+              ],
+              [
+                620.0,
+                160.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 466.7,
+            "y": 313.3,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 200,
+            "t": "X = 5/6 m",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 250,
+            "t": "Y = 5/6 m",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 320,
+            "t": "on the line OD",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Three 1 kg squares",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Centre of mass at (5/6 m, 5/6 m)",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "तीन kilogram की uniform L-shaped plate के लिए एक बढ़िया trick। इसे तीन squares में बाँटो, हर एक की side एक metre और mass एक kilogram, और हर square का mass उसके centre पर रख दो।",
+          "show": "Split into *three squares*"
+        },
+        {
+          "say": "उन तीन points का centre of mass x और y दोनों में पाँच बटा छह metre पर है। ये corner O और अंदर वाले corner D से गुज़रने वाली line पर है, जैसा L की symmetry बताती है।",
+          "show": "(5/6 m, 5/6 m)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "How the centre of mass moves",
+      "data": {
+        "formula": "M A = F ext",
+        "size": 120,
+        "terms": [
+          [
+            "M",
+            "total mass of the system"
+          ],
+          [
+            "A",
+            "acceleration of the centre of mass"
+          ],
+          [
+            "F ext",
+            "sum of external forces only"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Definition को दो बार differentiate करो और हर particle के लिए Newton का second law लगाओ। Total mass गुणा centre of mass का acceleration, particles पर लगे सभी forces के sum के बराबर आता है।",
+          "show": "M A = F₁ + F₂ + …"
+        },
+        {
+          "say": "Particles के बीच के internal forces, Newton के third law से, बराबर और उल्टे जोड़ों में आते हैं, इसलिए cancel हो जाते हैं। सिर्फ़ external forces बचते हैं।",
+          "show": "Internal forces *cancel*",
+          "tone": "key"
+        },
+        {
+          "say": "तो centre of mass ऐसे चलता है जैसे सारा mass वहीं इकट्ठा हो और हर external force उसी point पर लग रहा हो। Internal forces के बारे में कुछ जानने की ज़रूरत ही नहीं।",
+          "show": "M A = F ext",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The exploding shell",
+      "data": {
+        "view": [
+          1100,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                30,
+                462
+              ],
+              [
+                1070,
+                462
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                60,
+                460.0
+              ],
+              [
+                95,
+                407.7
+              ],
+              [
+                130,
+                359.2
+              ],
+              [
+                165,
+                314.6
+              ],
+              [
+                200,
+                273.9
+              ],
+              [
+                235,
+                237.0
+              ],
+              [
+                270,
+                204.1
+              ],
+              [
+                305,
+                175.0
+              ],
+              [
+                340,
+                149.8
+              ],
+              [
+                375,
+                128.5
+              ],
+              [
+                410,
+                111.0
+              ],
+              [
+                445,
+                97.4
+              ],
+              [
+                480,
+                87.8
+              ],
+              [
+                515,
+                81.9
+              ],
+              [
+                550,
+                80.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 550,
+            "y": 80.0,
+            "color": "#ff9f43",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "x": 550,
+            "y": 50,
+            "t": "explosion",
+            "color": "#ff9f43",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                550,
+                80
+              ],
+              [
+                420,
+                180
+              ],
+              [
+                360,
+                300
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                550,
+                80
+              ],
+              [
+                700,
+                40
+              ],
+              [
+                840,
+                90
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                550,
+                80
+              ],
+              [
+                650,
+                220
+              ],
+              [
+                700,
+                380
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550,
+                80.0
+              ],
+              [
+                585,
+                81.9
+              ],
+              [
+                620,
+                87.8
+              ],
+              [
+                655,
+                97.4
+              ],
+              [
+                690,
+                111.0
+              ],
+              [
+                725,
+                128.5
+              ],
+              [
+                760,
+                149.8
+              ],
+              [
+                795,
+                175.0
+              ],
+              [
+                830,
+                204.1
+              ],
+              [
+                865,
+                237.0
+              ],
+              [
+                900,
+                273.9
+              ],
+              [
+                935,
+                314.6
+              ],
+              [
+                970,
+                359.2
+              ],
+              [
+                1005,
+                407.7
+              ],
+              [
+                1040,
+                460.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 2,
+            "w": 3,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 800,
+            "y": 178.9,
+            "color": "#ffcc33",
+            "line": 2,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 148.9,
+            "t": "centre of mass",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Internal forces: no effect on the centre of mass",
+            "line": 0,
+            "color": "#ff9f43"
+          },
+          {
+            "t": "Centre of mass keeps the parabola",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "वापस अपने shell पर। वो normal parabola पर चलता है और फिर हवा में फट जाता है। Explosion के forces internal हैं, इसलिए centre of mass पर उनका कोई असर नहीं।",
+          "show": "Explosion = *internal* forces"
+        },
+        {
+          "say": "Gravity ही अकेला external force है, पहले भी और बाद में भी। इसलिए टुकड़ों का centre of mass उसी parabola पर चलता रहता है, जिस पर बिना explosion के चलता।",
+          "show": "Same parabola for *C*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Momentum of a system",
+      "data": {
+        "formula": "P = M V",
+        "size": 130,
+        "terms": [
+          [
+            "dP/dt",
+            "F ext"
+          ],
+          [
+            "No external force",
+            "P and V stay constant"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "किसी system का total momentum उसके particles के momenta का vector sum है। ये निकलता है total mass गुणा centre of mass की velocity: P बराबर M V।",
+          "show": "P = M V",
+          "tone": "key"
+        },
+        {
+          "say": "इसके बदलने की rate total external force के बराबर है। यही Newton का second law है, पूरे system of particles के लिए।",
+          "show": "dP/dt = F ext"
+        },
+        {
+          "say": "अगर external force zero है, तो total momentum constant रहता है, और centre of mass सीधी line में एक steady velocity से चलता है, free particle की तरह, चाहे parts कैसे भी हिलें।",
+          "show": "F ext = 0 → *P constant*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A nucleus splits in two",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                546.0,
+                220.0
+              ],
+              [
+                545.3,
+                228.0
+              ],
+              [
+                543.2,
+                235.7
+              ],
+              [
+                539.8,
+                243.0
+              ],
+              [
+                535.2,
+                249.6
+              ],
+              [
+                529.6,
+                255.2
+              ],
+              [
+                523.0,
+                259.8
+              ],
+              [
+                515.7,
+                263.2
+              ],
+              [
+                508.0,
+                265.3
+              ],
+              [
+                500.0,
+                266.0
+              ],
+              [
+                492.0,
+                265.3
+              ],
+              [
+                484.3,
+                263.2
+              ],
+              [
+                477.0,
+                259.8
+              ],
+              [
+                470.4,
+                255.2
+              ],
+              [
+                464.8,
+                249.6
+              ],
+              [
+                460.2,
+                243.0
+              ],
+              [
+                456.8,
+                235.7
+              ],
+              [
+                454.7,
+                228.0
+              ],
+              [
+                454.0,
+                220.0
+              ],
+              [
+                454.7,
+                212.0
+              ],
+              [
+                456.8,
+                204.3
+              ],
+              [
+                460.2,
+                197.0
+              ],
+              [
+                464.8,
+                190.4
+              ],
+              [
+                470.4,
+                184.8
+              ],
+              [
+                477.0,
+                180.2
+              ],
+              [
+                484.3,
+                176.8
+              ],
+              [
+                492.0,
+                174.7
+              ],
+              [
+                500.0,
+                174.0
+              ],
+              [
+                508.0,
+                174.7
+              ],
+              [
+                515.7,
+                176.8
+              ],
+              [
+                523.0,
+                180.2
+              ],
+              [
+                529.6,
+                184.8
+              ],
+              [
+                535.2,
+                190.4
+              ],
+              [
+                539.8,
+                197.0
+              ],
+              [
+                543.2,
+                204.3
+              ],
+              [
+                545.3,
+                212.0
+              ]
+            ],
+            "fill": "#b48cff55",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 140,
+            "t": "radium nucleus at rest",
+            "color": "#b48cff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                370.0,
+                380.0
+              ],
+              [
+                369.4,
+                386.9
+              ],
+              [
+                367.6,
+                393.7
+              ],
+              [
+                364.6,
+                400.0
+              ],
+              [
+                360.6,
+                405.7
+              ],
+              [
+                355.7,
+                410.6
+              ],
+              [
+                350.0,
+                414.6
+              ],
+              [
+                343.7,
+                417.6
+              ],
+              [
+                336.9,
+                419.4
+              ],
+              [
+                330.0,
+                420.0
+              ],
+              [
+                323.1,
+                419.4
+              ],
+              [
+                316.3,
+                417.6
+              ],
+              [
+                310.0,
+                414.6
+              ],
+              [
+                304.3,
+                410.6
+              ],
+              [
+                299.4,
+                405.7
+              ],
+              [
+                295.4,
+                400.0
+              ],
+              [
+                292.4,
+                393.7
+              ],
+              [
+                290.6,
+                386.9
+              ],
+              [
+                290.0,
+                380.0
+              ],
+              [
+                290.6,
+                373.1
+              ],
+              [
+                292.4,
+                366.3
+              ],
+              [
+                295.4,
+                360.0
+              ],
+              [
+                299.4,
+                354.3
+              ],
+              [
+                304.3,
+                349.4
+              ],
+              [
+                310.0,
+                345.4
+              ],
+              [
+                316.3,
+                342.4
+              ],
+              [
+                323.1,
+                340.6
+              ],
+              [
+                330.0,
+                340.0
+              ],
+              [
+                336.9,
+                340.6
+              ],
+              [
+                343.7,
+                342.4
+              ],
+              [
+                350.0,
+                345.4
+              ],
+              [
+                355.7,
+                349.4
+              ],
+              [
+                360.6,
+                354.3
+              ],
+              [
+                364.6,
+                360.0
+              ],
+              [
+                367.6,
+                366.3
+              ],
+              [
+                369.4,
+                373.1
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                470,
+                380
+              ],
+              [
+                380,
+                380
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 460,
+            "t": "radon",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                818.0,
+                380.0
+              ],
+              [
+                817.7,
+                383.1
+              ],
+              [
+                816.9,
+                386.2
+              ],
+              [
+                815.6,
+                389.0
+              ],
+              [
+                813.8,
+                391.6
+              ],
+              [
+                811.6,
+                393.8
+              ],
+              [
+                809.0,
+                395.6
+              ],
+              [
+                806.2,
+                396.9
+              ],
+              [
+                803.1,
+                397.7
+              ],
+              [
+                800.0,
+                398.0
+              ],
+              [
+                796.9,
+                397.7
+              ],
+              [
+                793.8,
+                396.9
+              ],
+              [
+                791.0,
+                395.6
+              ],
+              [
+                788.4,
+                393.8
+              ],
+              [
+                786.2,
+                391.6
+              ],
+              [
+                784.4,
+                389.0
+              ],
+              [
+                783.1,
+                386.2
+              ],
+              [
+                782.3,
+                383.1
+              ],
+              [
+                782.0,
+                380.0
+              ],
+              [
+                782.3,
+                376.9
+              ],
+              [
+                783.1,
+                373.8
+              ],
+              [
+                784.4,
+                371.0
+              ],
+              [
+                786.2,
+                368.4
+              ],
+              [
+                788.4,
+                366.2
+              ],
+              [
+                791.0,
+                364.4
+              ],
+              [
+                793.8,
+                363.1
+              ],
+              [
+                796.9,
+                362.3
+              ],
+              [
+                800.0,
+                362.0
+              ],
+              [
+                803.1,
+                362.3
+              ],
+              [
+                806.2,
+                363.1
+              ],
+              [
+                809.0,
+                364.4
+              ],
+              [
+                811.6,
+                366.2
+              ],
+              [
+                813.8,
+                368.4
+              ],
+              [
+                815.6,
+                371.0
+              ],
+              [
+                816.9,
+                373.8
+              ],
+              [
+                817.7,
+                376.9
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                530,
+                380
+              ],
+              [
+                770,
+                380
+              ]
+            ],
+            "color": "#ff9f43",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 440,
+            "t": "alpha particle",
+            "color": "#ff9f43",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 380,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 430,
+            "t": "C stays put",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Only internal forces act",
+            "line": 0,
+            "color": "#b48cff"
+          },
+          {
+            "t": "Products fly apart back to back",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Radium nucleus टूटकर radon nucleus और एक alpha particle बनाता है। इसमें लगे forces internal हैं, और बाहरी forces negligible हैं, इसलिए total momentum नहीं बदलता।",
+          "show": "Momentum *unchanged*"
+        },
+        {
+          "say": "उस frame से देखो जहाँ centre of mass rest पर है, तो दोनों products बस पीठ से पीठ लगाकर उल्टी दिशाओं में उड़ जाते हैं, और centre of mass अपनी जगह रहता है। Double stars भी ऐसे ही behave करते हैं: उनका centre of mass free particle की तरह आगे बढ़ता रहता है।",
+          "show": "Back to back, *C at rest*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "X = Σ mᵢxᵢ / M  (mass-weighted average)",
+          "Uniform symmetric body: geometric centre",
+          "M A = F ext: internal forces cancel",
+          "P = M V;  F ext = 0 → P constant"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Centre of mass, mass-weighted average position है। Uniform symmetric shapes के लिए ये geometric centre पर होता है। ये ऐसे चलता है जैसे सारा mass और सारे external forces वहीं हों। और external force न हो, तो total momentum constant रहता है।",
+          "show": "Centre of mass, *summed up*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे आ रहा है: cross product, angular velocity और force का घुमाने वाला असर।",
+          "show": "Next: *torque*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-06-01-EN"
+}

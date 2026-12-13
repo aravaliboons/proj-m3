@@ -1,0 +1,1158 @@
+{
+  "id": "P11-09-02-HI",
+  "format": "long",
+  "title": "तीन सौ तीस Tonne का Jet हवा में कैसे टिका? Bernoulli का कमाल",
+  "sources": [
+    "NCERT Physics Part II, Mechanical Properties of Fluids (keph202, Reprint 2026-27): Streamline flow: a tap turned on slowly flows smoothly, loses smoothness at higher speed; steady flow: velocity of each passing particle at a given point constant in time; streamline = path in steady flow, tangent gives the fluid velocity; no two streamlines cross; equation of continuity A_P v_P = A_R v_R = A_Q v_Q, Av = constant (volume flux), conservation of mass for incompressible fluids; narrower portions, streamlines closer, velocity larger; beyond a critical speed flow becomes turbulent (white water rapids); Bernoulli's principle (Daniel Bernoulli, 1738): work-energy theorem, P1 + 1/2 rho v1^2 + rho g h1 = P2 + 1/2 rho v2^2 + rho g h2, P + 1/2 rho v^2 + rho g h = constant along a streamline; assumes no energy lost to friction (non-viscous), incompressible, not for non-steady or turbulent flow; at rest it reduces to P1 - P2 = rho g (h2 - h1); Torricelli's law: speed of efflux from a hole at depth h below the surface of an open tank v = sqrt(2 g h), same as a freely falling body; if the container pressure P >> Pa the efflux speed is set by the container pressure (rocket propulsion); Dynamic lift: force on an aeroplane wing, hydrofoil or spinning ball moving through a fluid; non-spinning ball: symmetric streamlines, no net force; spinning ball drags air, air speed relative to the ball larger above, smaller below, streamlines crowded above, pressure difference, net upward force = Magnus effect; aerofoil: streamlines crowd above the wing, flow faster on top, upward dynamic lift balances the plane's weight; Example: Boeing mass 3.3e5 kg, wing area 500 m^2, 960 km/h, pressure difference 6.5e3 N/m^2, speed above the wing only about 8% higher than below"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "How do jets stay up?",
+      "data": {
+        "emoji": "✈️"
+      },
+      "lines": [
+        {
+          "say": "तीन सौ तीस tonne का पूरा भरा jet हवा में टिका रहता है। और उसके wings के ऊपर की हवा को नीचे वाली हवा से सिर्फ़ करीब आठ percent तेज़ होना पड़ता है। ये कैसे काम करता है?",
+          "show": "Just *8%* faster air?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज का plan: चलते हुए fluids। Streamlines, equation of continuity, Bernoulli's principle, और ये lift को समझाने में कैसे मदद करता है।",
+          "show": "Fluids *in motion*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Streamlines",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                110
+              ],
+              [
+                380,
+                110
+              ],
+              [
+                620,
+                190
+              ],
+              [
+                920,
+                190
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                390
+              ],
+              [
+                380,
+                390
+              ],
+              [
+                620,
+                310
+              ],
+              [
+                920,
+                310
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                156.66666666666666
+              ],
+              [
+                380,
+                156.66666666666666
+              ],
+              [
+                620,
+                210.0
+              ],
+              [
+                910,
+                210.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                203.33333333333331
+              ],
+              [
+                380,
+                203.33333333333331
+              ],
+              [
+                620,
+                230.0
+              ],
+              [
+                910,
+                230.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                250.0
+              ],
+              [
+                380,
+                250.0
+              ],
+              [
+                620,
+                250.0
+              ],
+              [
+                910,
+                250.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                296.66666666666663
+              ],
+              [
+                380,
+                296.66666666666663
+              ],
+              [
+                620,
+                270.0
+              ],
+              [
+                910,
+                270.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                90,
+                343.33333333333337
+              ],
+              [
+                380,
+                343.33333333333337
+              ],
+              [
+                620,
+                290.0
+              ],
+              [
+                910,
+                290.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 230,
+            "y": 450,
+            "t": "wide: A₁, slow v₁",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 770,
+            "y": 370,
+            "t": "narrow: A₂, fast v₂",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 470,
+            "t": "A₁ v₁ = A₂ v₂",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Narrower pipe: streamlines closer, flow faster",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "नल धीरे से खोलो, तो पानी smooth बहता है। Flow steady है जब किसी point से गुज़रने वाले हर particle की वहाँ same velocity हो। हर particle जिस रास्ते पर चलता है वो streamline है, और उसकी tangent velocity दिखाती है।",
+          "show": "Steady flow: *streamlines*"
+        },
+        {
+          "say": "Steady flow में कोई दो streamlines एक-दूसरे को cross नहीं कर सकतीं। अगर करें, तो crossing पर particle किसी भी तरफ़ जा सकता, और flow steady नहीं रहता।",
+          "show": "Streamlines *never cross*",
+          "tone": "emph"
+        },
+        {
+          "say": "अब fluid गिनो। जितना चौड़े सिरे से अंदर जाता है, उतना ही पतले सिरे से बाहर आना चाहिए। Incompressible fluid के लिए A गुणा v same रहता है। यही equation of continuity है।",
+          "show": "Continuity: *A v = constant*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Smooth or turbulent?",
+      "data": {
+        "bullets": [
+          "A v = constant (volume flow rate)",
+          "Narrower section: higher speed",
+          "Above the critical speed: turbulent flow"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो जहाँ pipe पतली होती है और streamlines पास-पास आती हैं, वहाँ fluid तेज़ हो जाता है। ये mass का conservation है।",
+          "show": "Narrow → *faster*"
+        },
+        {
+          "say": "Steady flow सिर्फ़ कम speeds पर होता है। एक limiting value, जिसे critical speed कहते हैं, के आगे flow steady नहीं रहता और turbulent हो जाता है, जैसे तेज़ धारा के पत्थरों से टकराने पर झागदार सफ़ेद rapids।",
+          "show": "Past critical speed: *turbulent*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Bernoulli's principle",
+      "data": {
+        "formula": "P + ½ ρ v² + ρ g h = constant",
+        "size": 84,
+        "terms": [
+          [
+            "P",
+            "pressure"
+          ],
+          [
+            "½ ρ v²",
+            "kinetic energy per unit volume"
+          ],
+          [
+            "ρ g h",
+            "potential energy per unit volume"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर fluid तेज़ होता है, तो कुछ उसे धकेल रहा है: यानी pipe के along pressure बदलना चाहिए। Daniel Bernoulli ने सत्रह सौ अड़तीस में work-energy theorem से ये relation निकाला।",
+          "show": "Energy *conservation* for fluids"
+        },
+        {
+          "say": "Streamline के along, pressure, plus unit volume की kinetic energy, one half rho v squared, plus unit volume की potential energy, rho g h, constant रहता है।",
+          "show": "P + ½ρv² + ρgh = *constant*",
+          "tone": "key"
+        },
+        {
+          "say": "तो same height पर जहाँ fluid तेज़ बहता है, वहाँ pressure कम होता है। और रुके fluid के लिए ये equation वापस गहराई के साथ pressure difference वाला जाना-पहचाना rho g h बन जाती है।",
+          "show": "Faster flow → *lower pressure*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "When Bernoulli works",
+      "data": {
+        "headers": [
+          "Condition",
+          "Why"
+        ],
+        "rows": [
+          [
+            "Non-viscous",
+            "no energy lost to internal friction"
+          ],
+          [
+            "Incompressible",
+            "elastic energy is ignored"
+          ],
+          [
+            "Steady flow",
+            "turbulence: P and v fluctuate"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Bernoulli की equation मानती है कि internal friction में कोई energy नहीं खोती। असली fluids viscosity की वजह से कुछ खोते हैं, इसलिए ये कम viscosity वाले fluids पर सबसे अच्छी चलती है।",
+          "show": "Needs *no viscosity*"
+        },
+        {
+          "say": "Fluid incompressible भी होना चाहिए, क्योंकि fluid की elastic energy छोड़ दी गई है। और turbulent flow पर ये लागू नहीं होती, जहाँ velocity और pressure लगातार ऊपर-नीचे होते रहते हैं।",
+          "show": "Incompressible, *steady* flow"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Torricelli's law",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                60
+              ],
+              [
+                300,
+                440
+              ],
+              [
+                650,
+                440
+              ],
+              [
+                650,
+                60
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                120
+              ],
+              [
+                650,
+                120
+              ],
+              [
+                650,
+                440
+              ],
+              [
+                300,
+                440
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                650,
+                370
+              ],
+              [
+                650,
+                390
+              ]
+            ],
+            "color": "#0b1026",
+            "w": 8,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                650,
+                380.0
+              ],
+              [
+                668,
+                380.4212
+              ],
+              [
+                686,
+                381.6848
+              ],
+              [
+                704,
+                383.7908
+              ],
+              [
+                722,
+                386.7392
+              ],
+              [
+                740,
+                390.53
+              ],
+              [
+                758,
+                395.1632
+              ],
+              [
+                776,
+                400.6388
+              ],
+              [
+                794,
+                406.9568
+              ],
+              [
+                812,
+                414.1172
+              ],
+              [
+                830,
+                422.12
+              ],
+              [
+                848,
+                430.9652
+              ],
+              [
+                866,
+                440.6528
+              ],
+              [
+                884,
+                451.1828
+              ],
+              [
+                902,
+                462.5552
+              ],
+              [
+                920,
+                474.77
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 6
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                120
+              ],
+              [
+                260,
+                380
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                245,
+                120
+              ],
+              [
+                275,
+                120
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                245,
+                380
+              ],
+              [
+                275,
+                380
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 260,
+            "t": "h",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 330,
+            "t": "v = √(2gh)",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Efflux speed = free-fall speed from height h",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक बढ़िया use देखो। एक खुले tank में पानी की surface से h गहराई पर छोटा सा छेद है। पानी कितनी तेज़ी से निकलता है?",
+          "show": "Speed of *efflux*?",
+          "tone": "question"
+        },
+        {
+          "say": "Surface और छेद के बीच Bernoulli लगाओ, तो v बराबर two g h का square root। ये ठीक उतनी speed है जितनी h height से free fall करती body की! यही Torricelli's law है।",
+          "show": "v = *√(2gh)*",
+          "tone": "key"
+        },
+        {
+          "say": "अगर liquid के ऊपर की gas का pressure atmosphere से बहुत ज़्यादा हो, तो बाहर निकलने की speed ज़्यादातर उसी pressure से तय होती है। Rocket propulsion में यही होता है।",
+          "show": "High pressure: *rocket propulsion*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The spinning ball",
+      "data": {
+        "items": [
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 255,
+            "r": 90,
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 255,
+            "r": 55,
+            "a0": 200,
+            "a1": 340,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 265,
+            "t": "spin",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                105
+              ],
+              [
+                720,
+                105
+              ],
+              [
+                500,
+                95
+              ],
+              [
+                280,
+                105
+              ],
+              [
+                80,
+                105
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                125
+              ],
+              [
+                720,
+                125
+              ],
+              [
+                500,
+                118
+              ],
+              [
+                280,
+                125
+              ],
+              [
+                80,
+                125
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                145
+              ],
+              [
+                720,
+                145
+              ],
+              [
+                500,
+                140
+              ],
+              [
+                280,
+                145
+              ],
+              [
+                80,
+                145
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                380
+              ],
+              [
+                720,
+                380
+              ],
+              [
+                500,
+                395
+              ],
+              [
+                280,
+                380
+              ],
+              [
+                80,
+                380
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                920,
+                430
+              ],
+              [
+                720,
+                430
+              ],
+              [
+                500,
+                440
+              ],
+              [
+                280,
+                430
+              ],
+              [
+                80,
+                430
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 80,
+            "y": 85,
+            "t": "fast air: lower pressure",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 80,
+            "y": 480,
+            "t": "slow air: higher pressure",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620,
+                255
+              ],
+              [
+                620.0,
+                168.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                150
+              ],
+              [
+                630.8,
+                168.0
+              ],
+              [
+                609.2,
+                168.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 210,
+            "t": "lift",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Pressure below > pressure above: upward force",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Dynamic lift वो force है जो fluid में चलती body पर लगता है, जैसे wing, hydrofoil या घूमती ball। बिना spin के चलती ball की streamlines symmetric होती हैं, तो हवा न ऊपर force देती है न नीचे।",
+          "show": "No spin: *no lift*"
+        },
+        {
+          "say": "घूमती ball हवा को अपने साथ घसीटती है। Ball के relative, ऊपर की हवा तेज़ और नीचे की धीमी चलती है। Streamlines ऊपर पास-पास और नीचे फैली हुई होती हैं।",
+          "show": "Spin: *faster air above*"
+        },
+        {
+          "say": "Speed का ये फ़र्क pressure का फ़र्क बनाता है, और ball पर net upward force। यही Magnus effect है, और कुछ हद तक इसी वजह से घूमती cricket या tennis ball अपने expected रास्ते से मुड़ जाती है।",
+          "show": "The *Magnus effect*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Lift on a wing",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                290
+              ],
+              [
+                300,
+                255
+              ],
+              [
+                380,
+                232
+              ],
+              [
+                480,
+                225
+              ],
+              [
+                600,
+                232
+              ],
+              [
+                720,
+                252
+              ],
+              [
+                800,
+                275
+              ],
+              [
+                720,
+                290
+              ],
+              [
+                600,
+                298
+              ],
+              [
+                480,
+                302
+              ],
+              [
+                380,
+                302
+              ],
+              [
+                300,
+                300
+              ]
+            ],
+            "fill": "#b9c3ff44",
+            "stroke": "#e8ecff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                200
+              ],
+              [
+                260,
+                190
+              ],
+              [
+                480,
+                160
+              ],
+              [
+                720,
+                178
+              ],
+              [
+                920,
+                200
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                225
+              ],
+              [
+                260,
+                215
+              ],
+              [
+                480,
+                185
+              ],
+              [
+                720,
+                203
+              ],
+              [
+                920,
+                225
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                245
+              ],
+              [
+                260,
+                235
+              ],
+              [
+                480,
+                205
+              ],
+              [
+                720,
+                223
+              ],
+              [
+                920,
+                245
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                340
+              ],
+              [
+                480,
+                360
+              ],
+              [
+                920,
+                350
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                80,
+                400
+              ],
+              [
+                480,
+                420
+              ],
+              [
+                920,
+                410
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520,
+                290
+              ],
+              [
+                520.0,
+                138.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                520,
+                120
+              ],
+              [
+                530.8,
+                138.0
+              ],
+              [
+                509.2,
+                138.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 110,
+            "t": "dynamic lift",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Lift balances the weight of the plane",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Aeroplane का wing aerofoil की shape में होता है। हवा में चलते हुए उसकी shape और झुकाव streamlines को नीचे से ज़्यादा ऊपर पास-पास कर देते हैं। ऊपर हवा तेज़ बहती है, तो ऊपर pressure कम है, और wing ऊपर धकेला जाता है।",
+          "show": "Faster on top: *lift*",
+          "tone": "key"
+        },
+        {
+          "say": "वापस अपने jet पर: तीन दशमलव तीन गुणा दस की power पाँच kilogram, wing area पाँच सौ square metre, नौ सौ साठ kilometre per hour पर उड़ता हुआ। ज़रूरी pressure difference करीब छह दशमलव पाँच गुणा दस की power तीन pascal है, और ऊपर की हवा को नीचे से सिर्फ़ करीब आठ percent तेज़ होना चाहिए।",
+          "show": "ΔP ≈ 6.5 × 10³ Pa,  *8% faster*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Steady flow: streamlines never cross",
+          "A v = constant",
+          "P + ½ρv² + ρgh = constant",
+          "Efflux: v = √(2gh);  Magnus effect;  wing lift"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Streamlines steady flow का नक्शा हैं और कभी cross नहीं करतीं। A गुणा v constant है, तो पतला यानी तेज़। Bernoulli कहते हैं P plus half rho v squared plus rho g h, streamline के along constant है। इससे मिलता है Torricelli का root two g h, घूमती ball पर Magnus effect, और wing पर lift।",
+          "show": "Moving fluids *recap*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे हम fluids के अंदर के friction से मिलेंगे: viscosity, Stokes' law और terminal velocity।",
+          "show": "Next: *viscosity*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-09-02-EN"
+}

@@ -1,0 +1,1072 @@
+{
+  "id": "P11-06-05-HI",
+  "format": "long",
+  "title": "सोलह Second में Wheel के कितने चक्कर? Rotation Equations",
+  "sources": [
+    "NCERT Physics Class XI Part I, System of Particles and Rotational Motion (keph106, Reprint 2026-27): 6.10 rotation about a fixed axis has one degree of freedom; angular displacement theta of any particle P measured from a fixed direction (x' axis), theta0 at t = 0; omega = d theta/dt, alpha = d omega/dt; analogous to x, v, a; equations with uniform alpha: omega = omega0 + alpha t; theta = theta0 + omega0 t + (1/2) alpha t^2; omega^2 = omega0^2 + 2 alpha (theta - theta0); Example 6.11: motor wheel 1200 rpm -> 3120 rpm in 16 s: omega0 = 40 pi rad/s, omega = 104 pi rad/s, alpha = 4 pi rad/s^2, theta = 1152 pi rad = 576 revolutions; 6.11 only torque components along the axis count; only forces in planes perpendicular to the axis and position components perpendicular to the axis matter; work dW = tau d theta; power P = tau omega (compare dW = F ds, P = F v); for a rigid body the work goes into kinetic energy; equating tau omega to d/dt(I omega^2/2) gives tau = I alpha, Newton's second law for rotation about a fixed axis; alpha proportional to torque and inversely to I; Example 6.12: cord on a flywheel of 20 kg, radius 20 cm, steady pull 25 N, frictionless bearings: torque 5.0 N m, I = M R^2/2 = 0.4 kg m^2, alpha = 12.5 s^-2; 2 m of cord unwound -> work 50 J; theta = 10 rad, omega^2 = 250 (rad/s)^2, kinetic energy 50 J = work done, no friction loss; Table 6.2 comparison: x/theta, v/omega, a/alpha, M/I, F = Ma / tau = I alpha, dW = F ds / dW = tau d theta, K = Mv^2/2 / I omega^2/2, P = Fv / P = tau omega, p = Mv / L = I omega"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Count the turns",
+      "data": {
+        "emoji": "🔄"
+      },
+      "lines": [
+        {
+          "say": "एक motor wheel की speed सोलह second में बारह सौ से बढ़कर इकतीस सौ बीस revolutions per minute हो जाती है। इस दौरान वो कितने चक्कर लगाता है? इसका जवाब देने वाली equations आप पहले से जानते हैं।",
+          "show": "How many *turns*?",
+          "tone": "question",
+          "audio": "videos/P11-06-05-HI/audio/s00_l00.mp3",
+          "seconds": 17.52
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज देखेंगे कि fixed axis के चारों ओर rotation, straight line की motion वाले pattern को ही follow करता है, equation दर equation।",
+          "show": "Rotation *mirrors* translation",
+          "audio": "videos/P11-06-05-HI/audio/s00_l01.mp3",
+          "seconds": 14.616
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "One number describes the turn",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 430,
+            "cy": 280,
+            "r": 190,
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "dot",
+            "x": 430,
+            "y": 280,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 415,
+            "y": 320,
+            "t": "axis",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                430,
+                280
+              ],
+              [
+                720,
+                280
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 735,
+            "y": 290,
+            "t": "fixed direction",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430,
+                280
+              ],
+              [
+                602.2,
+                199.7
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "dot",
+            "x": 602.2,
+            "y": 199.7,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 617.2,
+            "y": 194.7,
+            "t": "at t = 0",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 430,
+            "cy": 280,
+            "r": 60,
+            "a0": 0,
+            "a1": -25,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 515,
+            "y": 265,
+            "t": "θ₀",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430,
+                280
+              ],
+              [
+                479.2,
+                96.5
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "dot",
+            "x": 479.2,
+            "y": 96.5,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 494.2,
+            "y": 86.5,
+            "t": "P at time t",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 430,
+            "cy": 280,
+            "r": 110,
+            "a0": 0,
+            "a1": -75,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 160,
+            "t": "θ",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Angle from a fixed direction: θ₀ at t = 0",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "ω = dθ/dt,  α = dω/dt",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Fixed axis के चारों ओर rotation में, एक ही variable बता देता है कि body कहाँ है। कोई भी particle P चुनो और एक fixed direction से उसका angle नापो। Time zero पर angle theta nought है।",
+          "show": "One variable: *θ*",
+          "audio": "videos/P11-06-05-HI/audio/s01_l00.mp3",
+          "seconds": 16.416
+        },
+        {
+          "say": "बाद के किसी time पर वो theta है। Angular velocity है d theta by d t, और angular acceleration है d omega by d t। Theta, omega और alpha, x, v और a का role निभाते हैं।",
+          "show": "θ, ω, α  ↔  x, v, a",
+          "tone": "key",
+          "audio": "videos/P11-06-05-HI/audio/s01_l01.mp3",
+          "seconds": 18.792
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Same equations, new symbols",
+      "data": {
+        "headers": [
+          "Straight line",
+          "Rotation (fixed axis)"
+        ],
+        "rows": [
+          [
+            "v = v₀ + at",
+            "ω = ω₀ + αt"
+          ],
+          [
+            "x = x₀ + v₀t + ½at²",
+            "θ = θ₀ + ω₀t + ½αt²"
+          ],
+          [
+            "v² = v₀² + 2ax",
+            "ω² = ω₀² + 2α(θ − θ₀)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ],
+        "footer": "Valid for uniform (constant) acceleration"
+      },
+      "lines": [
+        {
+          "say": "Straight line में uniform acceleration के लिए v बराबर v nought plus a t होता है। Uniform angular acceleration वाले rotation के लिए: omega बराबर omega nought plus alpha t।",
+          "show": "ω = ω₀ + αt",
+          "tone": "key",
+          "audio": "videos/P11-06-05-HI/audio/s02_l00.mp3",
+          "seconds": 15.624
+        },
+        {
+          "say": "Displacement वाली equation बन जाती है theta बराबर theta nought, plus omega nought t, plus one half alpha t squared।",
+          "show": "θ = θ₀ + ω₀t + ½αt²",
+          "tone": "key",
+          "audio": "videos/P11-06-05-HI/audio/s02_l01.mp3",
+          "seconds": 10.032
+        },
+        {
+          "say": "और तीसरी: omega squared बराबर omega nought squared, plus two alpha गुणा theta minus theta nought।",
+          "show": "ω² = ω₀² + 2α(θ − θ₀)",
+          "tone": "key",
+          "audio": "videos/P11-06-05-HI/audio/s02_l02.mp3",
+          "seconds": 8.28
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Try it: the motor wheel",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Initial speed ω₀",
+            "40π rad/s  (1200 rpm)"
+          ],
+          [
+            "Final speed ω",
+            "104π rad/s  (3120 rpm)"
+          ],
+          [
+            "Angular acceleration α",
+            "4π rad/s²"
+          ],
+          [
+            "Angle turned θ",
+            "1152π rad"
+          ],
+          [
+            "Revolutions",
+            "576"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "footer": "Time: 16 s, uniform acceleration"
+      },
+      "lines": [
+        {
+          "say": "वापस motor wheel पर। पहले revolutions per minute को radian per second में बदलो: बारह सौ गुणा two pi, by साठ, यानी forty pi radian per second। इसी तरह final speed है one hundred four pi।",
+          "show": "ω₀ = 40π,  ω = 104π rad/s",
+          "audio": "videos/P11-06-05-HI/audio/s03_l00.mp3",
+          "seconds": 15.36
+        },
+        {
+          "say": "Omega बराबर omega nought plus alpha t से, angular acceleration है sixty-four pi divided by सोलह, यानी four pi radian per second squared।",
+          "show": "α = 4π rad/s²",
+          "tone": "key",
+          "audio": "videos/P11-06-05-HI/audio/s03_l01.mp3",
+          "seconds": 12.024
+        },
+        {
+          "say": "अब angle: forty pi गुणा सोलह, plus one half गुणा four pi गुणा सोलह का square, यानी ग्यारह सौ बावन pi radian। Two pi से divide करो, तो wheel पाँच सौ छिहत्तर चक्कर लगाता है।",
+          "show": "576 revolutions!",
+          "tone": "emph",
+          "audio": "videos/P11-06-05-HI/audio/s03_l02.mp3",
+          "seconds": 15.48
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Work and power of a torque",
+      "data": {
+        "formula": "P = τ ω",
+        "size": 130,
+        "terms": [
+          [
+            "dW",
+            "τ dθ   (like F ds)"
+          ],
+          [
+            "P",
+            "τ ω   (like F v)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Fixed axis के चारों ओर rotation में, torque का सिर्फ़ axis के along वाला हिस्सा ही body को घुमा सकता है। इसलिए हमें सिर्फ़ axis के perpendicular planes वाले forces चाहिए।",
+          "show": "Only the *axial* torque counts",
+          "audio": "videos/P11-06-05-HI/audio/s04_l00.mp3",
+          "seconds": 13.68
+        },
+        {
+          "say": "जब torque tau body को छोटे angle d theta से घुमाता है, तो वो work करता है d W बराबर tau d theta, बिल्कुल straight line के F d s की तरह।",
+          "show": "dW = τ dθ",
+          "tone": "key",
+          "audio": "videos/P11-06-05-HI/audio/s04_l01.mp3",
+          "seconds": 12.984
+        },
+        {
+          "say": "Time से divide करो, तो power है tau गुणा omega, F गुणा v का साथी।",
+          "show": "P = τ ω",
+          "tone": "key",
+          "audio": "videos/P11-06-05-HI/audio/s04_l02.mp3",
+          "seconds": 6.72
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Newton's second law for rotation",
+      "data": {
+        "formula": "τ = I α",
+        "size": 140,
+        "terms": [
+          [
+            "Mass becomes",
+            "moment of inertia I"
+          ],
+          [
+            "More torque",
+            "more α"
+          ],
+          [
+            "More I",
+            "less α"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Rigid body में कोई internal motion नहीं होती, तो ये सारा work kinetic energy में जाता है। Power, tau omega, को one half I omega squared के बढ़ने की rate के बराबर रखो, जो I omega alpha है।",
+          "show": "τ ω = I ω α",
+          "audio": "videos/P11-06-05-HI/audio/s05_l00.mp3",
+          "seconds": 16.464
+        },
+        {
+          "say": "Omega cancel करो, और मिलता है tau बराबर I alpha: F बराबर m a का rotational रूप।",
+          "show": "τ = I α",
+          "tone": "key",
+          "audio": "videos/P11-06-05-HI/audio/s05_l01.mp3",
+          "seconds": 7.992
+        },
+        {
+          "say": "जैसे force linear acceleration पैदा करता है, वैसे torque angular acceleration पैदा करता है। ये torque के directly proportional और moment of inertia के inversely proportional होता है।",
+          "show": "α ∝ τ,  α ∝ 1/I",
+          "audio": "videos/P11-06-05-HI/audio/s05_l02.mp3",
+          "seconds": 15.024
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Try it: unwinding a cord",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540.0,
+                220.0
+              ],
+              [
+                537.6,
+                247.8
+              ],
+              [
+                530.4,
+                274.7
+              ],
+              [
+                518.6,
+                300.0
+              ],
+              [
+                502.6,
+                322.8
+              ],
+              [
+                482.8,
+                342.6
+              ],
+              [
+                460.0,
+                358.6
+              ],
+              [
+                434.7,
+                370.4
+              ],
+              [
+                407.8,
+                377.6
+              ],
+              [
+                380.0,
+                380.0
+              ],
+              [
+                352.2,
+                377.6
+              ],
+              [
+                325.3,
+                370.4
+              ],
+              [
+                300.0,
+                358.6
+              ],
+              [
+                277.2,
+                342.6
+              ],
+              [
+                257.4,
+                322.8
+              ],
+              [
+                241.4,
+                300.0
+              ],
+              [
+                229.6,
+                274.7
+              ],
+              [
+                222.4,
+                247.8
+              ],
+              [
+                220.0,
+                220.0
+              ],
+              [
+                222.4,
+                192.2
+              ],
+              [
+                229.6,
+                165.3
+              ],
+              [
+                241.4,
+                140.0
+              ],
+              [
+                257.4,
+                117.2
+              ],
+              [
+                277.2,
+                97.4
+              ],
+              [
+                300.0,
+                81.4
+              ],
+              [
+                325.3,
+                69.6
+              ],
+              [
+                352.2,
+                62.4
+              ],
+              [
+                380.0,
+                60.0
+              ],
+              [
+                407.8,
+                62.4
+              ],
+              [
+                434.7,
+                69.6
+              ],
+              [
+                460.0,
+                81.4
+              ],
+              [
+                482.8,
+                97.4
+              ],
+              [
+                502.6,
+                117.2
+              ],
+              [
+                518.6,
+                140.0
+              ],
+              [
+                530.4,
+                165.3
+              ],
+              [
+                537.6,
+                192.2
+              ]
+            ],
+            "fill": "#ff9f4355",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                405.0,
+                220.0
+              ],
+              [
+                404.6,
+                224.3
+              ],
+              [
+                403.5,
+                228.6
+              ],
+              [
+                401.7,
+                232.5
+              ],
+              [
+                399.2,
+                236.1
+              ],
+              [
+                396.1,
+                239.2
+              ],
+              [
+                392.5,
+                241.7
+              ],
+              [
+                388.6,
+                243.5
+              ],
+              [
+                384.3,
+                244.6
+              ],
+              [
+                380.0,
+                245.0
+              ],
+              [
+                375.7,
+                244.6
+              ],
+              [
+                371.4,
+                243.5
+              ],
+              [
+                367.5,
+                241.7
+              ],
+              [
+                363.9,
+                239.2
+              ],
+              [
+                360.8,
+                236.1
+              ],
+              [
+                358.3,
+                232.5
+              ],
+              [
+                356.5,
+                228.6
+              ],
+              [
+                355.4,
+                224.3
+              ],
+              [
+                355.0,
+                220.0
+              ],
+              [
+                355.4,
+                215.7
+              ],
+              [
+                356.5,
+                211.4
+              ],
+              [
+                358.3,
+                207.5
+              ],
+              [
+                360.8,
+                203.9
+              ],
+              [
+                363.9,
+                200.8
+              ],
+              [
+                367.5,
+                198.3
+              ],
+              [
+                371.4,
+                196.5
+              ],
+              [
+                375.7,
+                195.4
+              ],
+              [
+                380.0,
+                195.0
+              ],
+              [
+                384.3,
+                195.4
+              ],
+              [
+                388.6,
+                196.5
+              ],
+              [
+                392.5,
+                198.3
+              ],
+              [
+                396.1,
+                200.8
+              ],
+              [
+                399.2,
+                203.9
+              ],
+              [
+                401.7,
+                207.5
+              ],
+              [
+                403.5,
+                211.4
+              ],
+              [
+                404.6,
+                215.7
+              ]
+            ],
+            "fill": "#b9c3ff55",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 380,
+            "y": 220,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 6
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                540,
+                220
+              ],
+              [
+                540,
+                380
+              ]
+            ],
+            "color": "#e8ecff",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                540,
+                380
+              ],
+              [
+                540,
+                480
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 7
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 470,
+            "t": "steady pull 25 N",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 435,
+            "t": "20 kg, radius 20 cm",
+            "color": "#ff9f43",
+            "size": 28,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                201.5,
+                155.0
+              ],
+              [
+                215.5,
+                125.0
+              ],
+              [
+                234.5,
+                97.9
+              ],
+              [
+                257.9,
+                74.5
+              ],
+              [
+                285.0,
+                55.5
+              ],
+              [
+                315.0,
+                41.5
+              ],
+              [
+                347.0,
+                32.9
+              ],
+              [
+                380.0,
+                30.0
+              ],
+              [
+                413.0,
+                32.9
+              ],
+              [
+                445.0,
+                41.5
+              ],
+              [
+                475.0,
+                55.5
+              ],
+              [
+                502.1,
+                74.5
+              ],
+              [
+                525.5,
+                97.9
+              ],
+              [
+                544.5,
+                125.0
+              ],
+              [
+                558.5,
+                155.0
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 150,
+            "t": "τ = 5.0 N m",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 200,
+            "t": "I = 0.4 kg m²",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 250,
+            "t": "α = 12.5 s⁻²",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 320,
+            "t": "work = 50 J",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 370,
+            "t": "KE gained = 50 J",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Pull 25 N on a 20 kg, 20 cm flywheel",
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "τ = F R,  α = τ / I",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "2 m unwound: 50 J of work = 50 J of KE",
+            "line": 2,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "बीस kilogram और बीस centimetre radius वाले flywheel पर एक डोरी लिपटी है, axle frictionless है। डोरी पर पच्चीस newton का steady खिंचाव लगता है।",
+          "show": "Flywheel, *25 N pull*",
+          "audio": "videos/P11-06-05-HI/audio/s06_l00.mp3",
+          "seconds": 12.96
+        },
+        {
+          "say": "Torque है पच्चीस गुणा zero point two, यानी पाँच newton metre। Disc के लिए I है M R squared by two, यानी zero point four kilogram metre squared। तो alpha है twelve point five per second squared।",
+          "show": "α = 5.0 / 0.4 = 12.5 s⁻²",
+          "tone": "key",
+          "audio": "videos/P11-06-05-HI/audio/s06_l01.mp3",
+          "seconds": 17.688
+        },
+        {
+          "say": "दो metre डोरी खींचो: work done है पचास joule। Wheel दस radian घूमता है, तो omega squared दो सौ पचास है, और kinetic energy है one half गुणा zero point four गुणा दो सौ पचास: ये भी पचास joule। Friction न हो, तो सारा work kinetic energy बन जाता है।",
+          "show": "Work = KE = *50 J*",
+          "tone": "emph",
+          "audio": "videos/P11-06-05-HI/audio/s06_l02.mp3",
+          "seconds": 22.224
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The full match-up",
+      "data": {
+        "headers": [
+          "Straight line",
+          "Rotation (fixed axis)"
+        ],
+        "rows": [
+          [
+            "Mass M",
+            "Moment of inertia I"
+          ],
+          [
+            "F = M a",
+            "τ = I α"
+          ],
+          [
+            "dW = F ds",
+            "dW = τ dθ"
+          ],
+          [
+            "K = ½ M v²",
+            "K = ½ I ω²"
+          ],
+          [
+            "P = F v",
+            "P = τ ω"
+          ],
+          [
+            "p = M v",
+            "L = I ω"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "पूरी analogy साथ-साथ रखते हैं। Mass बनता है moment of inertia, और force बनता है torque: F बराबर M a बदल जाता है tau बराबर I alpha में।",
+          "show": "M → I,  F → τ",
+          "audio": "videos/P11-06-05-HI/audio/s07_l00.mp3",
+          "seconds": 13.056
+        },
+        {
+          "say": "Work, kinetic energy और power भी यही pattern follow करते हैं, और linear momentum M v का भी साथी है: angular momentum, L बराबर I omega। उसके लिए एक अलग lesson है।",
+          "show": "p = Mv  ↔  L = Iω",
+          "audio": "videos/P11-06-05-HI/audio/s07_l01.mp3",
+          "seconds": 14.544
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "ω = ω₀ + αt",
+          "θ = θ₀ + ω₀t + ½αt²",
+          "ω² = ω₀² + 2α(θ − θ₀)",
+          "dW = τ dθ;  P = τω;  τ = Iα"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. x, v और a की जगह theta, omega और alpha रखो, तो तीनों motion equations वैसी ही रहती हैं। Torque, tau d theta work करता है और tau omega power देता है। और tau बराबर I alpha, rotation के लिए Newton का second law है।",
+          "show": "Rotation equations, *recapped*",
+          "tone": "quick",
+          "audio": "videos/P11-06-05-HI/audio/s08_l00.mp3",
+          "seconds": 20.424
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: angular momentum, और घूमती skater हाथ अंदर खींचकर तेज़ क्यों हो जाती है।",
+          "show": "Next: *angular momentum*",
+          "audio": "videos/P11-06-05-HI/audio/s09_l00.mp3",
+          "seconds": 7.128
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-06-05-HI/audio/s09_l01.mp3",
+          "seconds": 9.528
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-06-05-EN"
+}

@@ -1,0 +1,219 @@
+{
+  "id": "P11-06-S01-HI",
+  "format": "short",
+  "title": "दरवाज़े का Handle हमेशा दूर वाले किनारे पर क्यों?",
+  "sources": [
+    "NCERT Physics Class XI Part I, System of Particles and Rotational Motion (keph106, Reprint 2026-27): 6.7.1 a door rotates about a fixed vertical axis through the hinges; a force applied at the hinge line cannot produce any rotation, a force of given magnitude applied at right angles to the door at its outer edge is most effective; how and where the force is applied matters; torque tau = r x F, tau = r F sin(theta) = r_perp F; zero if r = 0 or the line of action passes through the origin"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Handle on the far edge",
+      "data": {
+        "emoji": "🖐️"
+      },
+      "lines": [
+        {
+          "say": "हर दरवाज़े का handle hinges से सबसे दूर वाले किनारे पर होता है, कभी बीच में नहीं। ये सिर्फ़ style है, या physics?",
+          "show": "Why the *far edge*?",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Torque decides",
+      "data": {
+        "view": [
+          800,
+          700
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 80,
+            "y": 330,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 14
+          },
+          {
+            "k": "text",
+            "x": 80,
+            "y": 405,
+            "t": "hinge",
+            "color": "#ffcc33",
+            "size": 36,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                80,
+                318
+              ],
+              [
+                740,
+                318
+              ],
+              [
+                740,
+                342
+              ],
+              [
+                80,
+                342
+              ]
+            ],
+            "fill": "#ff9f4333",
+            "stroke": "#ff9f43",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 290,
+            "t": "door, from above",
+            "color": "#ff9f43",
+            "size": 34,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                110,
+                150
+              ],
+              [
+                110,
+                305
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 7
+          },
+          {
+            "k": "text",
+            "x": 130,
+            "y": 130,
+            "t": "at the hinge: r = 0",
+            "color": "#ff6b6b",
+            "size": 38,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                720,
+                470
+              ],
+              [
+                720,
+                355
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 2,
+            "w": 7
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 530,
+            "t": "at the edge: largest r",
+            "color": "#7ee787",
+            "size": 38,
+            "line": 2,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                600
+              ],
+              [
+                720,
+                600
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 2,
+            "w": 4
+          },
+          {
+            "k": "text",
+            "x": 400,
+            "y": 665,
+            "t": "r",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "τ = r F sin θ",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Hinge: no turning",
+            "line": 1,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Far edge, right angles: most turning",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दरवाज़े को सिर्फ़ force नहीं घुमाता, बल्कि torque घुमाता है: force गुणा hinge line से उसकी perpendicular दूरी, tau बराबर r F sine theta।",
+          "show": "τ = r F sin θ",
+          "tone": "key"
+        },
+        {
+          "say": "ठीक hinge पर धक्का दो, तो r zero है, इसलिए कोई torque नहीं, चाहे जितना ज़ोर लगाओ। दरवाज़ा घूमेगा ही नहीं।",
+          "show": "At the hinge: *τ = 0*",
+          "tone": "emph"
+        },
+        {
+          "say": "दूर वाले किनारे पर, right angle पर धक्का दो, तो r सबसे बड़ा है और sine theta एक है। अब वही force सबसे ज़्यादा घुमाने वाला असर देता है। Handle वहीं लगता है!",
+          "show": "Far edge: *biggest τ*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Torque in action",
+      "lines": [
+        {
+          "say": "Torque, angular momentum और cross product पूरा चाहिए? पूरा lesson हमारे channel पर है।",
+          "show": "Full lesson on *our channel*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-06-S01-EN"
+}
