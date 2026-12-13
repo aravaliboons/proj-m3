@@ -1,0 +1,853 @@
+{
+  "id": "P11-02-01-HI",
+  "format": "long",
+  "title": "5 km चली, फिर भी Velocity Zero? Speed vs Velocity",
+  "sources": [
+    "NCERT Physics Part I, Motion in a Straight Line (keph102, Reprint 2026-27): 2.1 motion = change in position of an object with time; rectilinear motion; objects treated as point objects when their size is much smaller than the distance moved; kinematics describes motion without its causes; summary 1: position specified from a conveniently chosen origin, right of origin positive, left negative; average speed >= magnitude of average velocity; points to ponder 1: origin and positive direction are a matter of choice; 2.2 average velocity over an interval = slope of the chord P1P2 on the x-t graph, Example 2.1 average velocity = [x(4.0) - x(2.0)] / (4.0 - 2.0); for uniform motion velocity equals the average velocity at all instants; speed = magnitude of velocity: +24.0 m/s and -24.0 m/s both have speed 24.0 m/s; summary 4: uniform motion: x-t graph a straight line inclined to the time axis; exercise text: magnitude of displacement vs total path length, average speed = total path length / time interval, the second is greater than or equal to the first; a woman walks 2.5 km to her office at 5 km/h from 9.00 am, stays till 5.00 pm, returns by auto at 25 km/h (x-t graph)",
+    "NCERT Physics Part I, Motion in a Plane (keph103): 3.2.1 displacement is the straight line from initial to final position, independent of the path; magnitude of displacement <= path length",
+    "CBSE Physics (042) syllabus 2026-27, Class XI Unit II: frame of reference, motion in a straight line, uniform and non-uniform motion, average speed and average velocity, position-time graphs"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Two kinds of 'how fast'",
+      "data": {
+        "emoji": "🚗"
+      },
+      "lines": [
+        {
+          "say": "Trip के बाद तुम दो अलग तरीकों से बता सकते हो कि कितनी तेज़ गए, और दोनों जवाब बहुत अलग हो सकते हैं, एक तो zero भी। इनमें speed कौन सी है, और velocity कौन सी?",
+          "show": "Speed vs velocity: *two answers*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। चलो सीधी line में motion की पढ़ाई शुरू करते हैं।",
+          "show": "Motion in a *straight line*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "What counts as motion?",
+      "data": {
+        "bullets": [
+          "Motion: position changes with time",
+          "Straight line = rectilinear motion",
+          "Small object, long trip → point object",
+          "Kinematics: describe motion, not its causes"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "कोई object motion में होता है जब उसकी position time के साथ बदलती है। यहाँ हम सिर्फ़ सीधी line में motion लेंगे, जिसे rectilinear motion भी कहते हैं।",
+          "show": "Motion = position *changing* with time",
+          "tone": "key"
+        },
+        {
+          "say": "चलती चीज़ों को हम points मानते हैं। ये तब ठीक है जब object का size उस distance से बहुत छोटा हो जो वो ठीक-ठाक time में तय करता है।",
+          "show": "Treat it as a *point*"
+        },
+        {
+          "say": "और हम सिर्फ़ motion को describe करते हैं, ये पूछे बिना कि उसकी वजह क्या है। इस description को kinematics कहते हैं।",
+          "show": "Describe, don't explain: *kinematics*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Position on a line",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                30,
+                260
+              ],
+              [
+                970,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 260,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 312,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                190
+              ],
+              [
+                498.0,
+                190.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                520,
+                190
+              ],
+              [
+                498.0,
+                201.0
+              ],
+              [
+                498.0,
+                179.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 410.0,
+            "y": 168.0,
+            "t": "+ x",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                370
+              ],
+              [
+                142.0,
+                370.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                370
+              ],
+              [
+                142.0,
+                359.0
+              ],
+              [
+                142.0,
+                381.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 210.0,
+            "y": 418.0,
+            "t": "− x",
+            "color": "#ff6b6b",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 600,
+            "y": 260,
+            "color": "#ffcc33",
+            "line": 2,
+            "r": 12
+          },
+          {
+            "k": "dot",
+            "x": 100,
+            "y": 260,
+            "color": "#4fd1ff",
+            "line": 2,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 226,
+            "t": "x = +3 m",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 100,
+            "y": 226,
+            "t": "x = −2 m",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                248
+              ],
+              [
+                100,
+                272
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                200,
+                248
+              ],
+              [
+                200,
+                272
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                248
+              ],
+              [
+                300,
+                272
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                400,
+                248
+              ],
+              [
+                400,
+                272
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                248
+              ],
+              [
+                500,
+                272
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                600,
+                248
+              ],
+              [
+                600,
+                272
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                248
+              ],
+              [
+                700,
+                272
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                800,
+                248
+              ],
+              [
+                800,
+                272
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                900,
+                248
+              ],
+              [
+                900,
+                272
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "Frame of reference: origin + chosen positive direction",
+            "line": 0
+          },
+          {
+            "t": "The positive direction is a matter of choice",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "कोई चीज़ कहाँ है, ये बताने के लिए frame of reference चाहिए: एक origin O चुनो, और उसमें से एक axis बिछाओ।",
+          "show": "Choose an *origin*"
+        },
+        {
+          "say": "Origin के right वाली positions positive हैं, और left वाली negative। कौन सी दिशा positive होगी, ये हमारी मर्ज़ी है, लेकिन कोई भी sign देने से पहले उसे बताना ज़रूरी है।",
+          "show": "Right *+*, left *−*",
+          "tone": "key"
+        },
+        {
+          "say": "तो origin से तीन metre right वाला object plus तीन metre पर है, और दो metre left वाला minus दो metre पर।",
+          "show": "x = +3 m  or  *x = −2 m*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Path length and displacement",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                60,
+                260
+              ],
+              [
+                940,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 260,
+            "y": 260,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8,
+            "label": "home"
+          },
+          {
+            "k": "dot",
+            "x": 800,
+            "y": 260,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8,
+            "label": "office"
+          },
+          {
+            "k": "text",
+            "x": 530.0,
+            "y": 320,
+            "t": "2.5 km",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                190
+              ],
+              [
+                776.0,
+                190.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                800,
+                190
+              ],
+              [
+                776.0,
+                202.0
+              ],
+              [
+                776.0,
+                178.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 530.0,
+            "y": 166.0,
+            "t": "walk out: 2.5 km",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                800,
+                110
+              ],
+              [
+                284.0,
+                110.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                260,
+                110
+              ],
+              [
+                284.0,
+                98.0
+              ],
+              [
+                284.0,
+                122.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 530.0,
+            "y": 86.0,
+            "t": "auto back: 2.5 km",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 410,
+            "t": "path length = 5 km",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 470,
+            "t": "displacement = 0",
+            "color": "#ff6b6b",
+            "size": 40,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Displacement = final position − initial position",
+            "line": 0
+          },
+          {
+            "t": "|Displacement| ≤ path length",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक महिला घर से office तक सीधी सड़क पर दो point पाँच kilometre पैदल जाती है। जाते समय उसकी path length और displacement, दोनों दो point पाँच kilometre हैं।",
+          "show": "One way: *both 2.5 km*"
+        },
+        {
+          "say": "शाम को वो सवारी से घर लौटती है। अब उसकी कुल path length पाँच kilometre है, लेकिन displacement, यानी शुरू से आखिर तक position में change, zero है। वो वहीं पहुँची जहाँ से चली थी।",
+          "show": "Round trip: *displacement 0*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Average velocity and average speed",
+      "data": {
+        "formula": "v̄ = Δx / Δt",
+        "size": 110,
+        "terms": [
+          [
+            "Average speed",
+            "total path length ÷ time"
+          ],
+          [
+            "Sign of v̄",
+            "direction of motion"
+          ],
+          [
+            "Rule",
+            "average speed ≥ |v̄|"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Average velocity है displacement भागा लगा हुआ time: delta x बटा delta t। इसका sign दिशा बताता है।",
+          "show": "v̄ = Δx / Δt",
+          "tone": "key"
+        },
+        {
+          "say": "Average speed है कुल path length भागा लगा हुआ time। इसका कोई sign नहीं, और ये हमेशा average velocity के size के बराबर या उससे ज़्यादा होती है। दोनों बराबर तभी होती हैं जब object कभी वापस नहीं मुड़ता।",
+          "show": "Avg speed ≥ *|avg velocity|*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Her day on a position-time graph",
+      "data": {
+        "xLabel": "t (hours from 9 am)",
+        "yLabel": "x (km)",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.03,
+                0.06
+              ],
+              [
+                0.0841,
+                0.86
+              ]
+            ],
+            "label": "walk, 5 km/h",
+            "line": 0,
+            "labelAt": 0.5
+          },
+          {
+            "points": [
+              [
+                0.0841,
+                0.86
+              ],
+              [
+                0.8951,
+                0.86
+              ]
+            ],
+            "label": "at the office",
+            "line": 1,
+            "labelAt": 0.45
+          },
+          {
+            "points": [
+              [
+                0.8951,
+                0.86
+              ],
+              [
+                0.9059,
+                0.06
+              ]
+            ],
+            "label": "auto, 25 km/h",
+            "line": 2,
+            "labelAt": 0.5
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "उसकी position को time के against plot करो। सुबह नौ बजे से वो पाँच kilometre per hour से चलती है, तो line आधे घंटे तक लगातार ऊपर चढ़ती है।",
+          "show": "Walking: *steady slope*"
+        },
+        {
+          "say": "साढ़े नौ से शाम पाँच बजे तक वो office में है। Position नहीं बदलती, तो graph सपाट है।",
+          "show": "At rest: *flat line*"
+        },
+        {
+          "say": "पाँच बजे वो पच्चीस kilometre per hour से घर लौटती है, पाँच गुना तेज़, तो line बहुत ज़्यादा ढलान से नीचे गिरती है। Position-time graph पर ज़्यादा steep मतलब ज़्यादा तेज़।",
+          "show": "Steeper = *faster*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Signs on the way home",
+      "data": {
+        "headers": [
+          "Part of the day",
+          "Displacement",
+          "Time",
+          "Avg velocity"
+        ],
+        "rows": [
+          [
+            "Walk to office",
+            "+2.5 km",
+            "0.5 h",
+            "+5 km/h"
+          ],
+          [
+            "Auto home",
+            "−2.5 km",
+            "0.1 h",
+            "−25 km/h"
+          ],
+          [
+            "Whole day",
+            "0",
+            "about 8 h",
+            "0"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो उसकी trip पर numbers लगाते हैं, घर से office वाली दिशा को positive मानकर। जाते हुए वो आधे घंटे में plus दो point पाँच kilometre तय करती है: average velocity plus पाँच kilometre per hour।",
+          "show": "Going out: *+5 km/h*"
+        },
+        {
+          "say": "लौटते हुए उसका displacement है minus दो point पाँच kilometre, एक घंटे के दसवें हिस्से में, यानी छह minute में: average velocity minus पच्चीस kilometre per hour। Minus sign का बस इतना मतलब है कि वो origin की तरफ़ जा रही है।",
+          "show": "Coming back: *−25 km/h*",
+          "tone": "key"
+        },
+        {
+          "say": "और पूरे दिन के लिए, घर छोड़ने से वापस आने तक, उसका displacement zero है, तो average velocity zero है, जबकि उसने पाँच kilometre का सफ़र किया।",
+          "show": "Whole day: *v̄ = 0*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Slope means velocity",
+      "data": {
+        "formula": "slope of x-t line = Δx / Δt",
+        "size": 84,
+        "terms": [
+          [
+            "Straight, inclined line",
+            "uniform motion"
+          ],
+          [
+            "Flat line",
+            "at rest"
+          ],
+          [
+            "Steeper line",
+            "faster"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Position-time graph पर दो पलों के बीच की average velocity, उन दो points को जोड़ने वाली सीधी line का slope है।",
+          "show": "Average velocity = *slope of chord*",
+          "tone": "key"
+        },
+        {
+          "say": "Uniform motion में velocity कभी नहीं बदलती, तो graph time axis से झुकी हुई एक सीधी line होता है, और हर पल की velocity average velocity के बराबर होती है।",
+          "show": "Uniform motion: *straight line*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Speed has no direction",
+      "data": {
+        "headers": [
+          "Velocity",
+          "Direction",
+          "Speed"
+        ],
+        "rows": [
+          [
+            "+24.0 m/s",
+            "along +x",
+            "24.0 m/s"
+          ],
+          [
+            "−24.0 m/s",
+            "along −x",
+            "24.0 m/s"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Speed, velocity का size है। Plus चौबीस metre per second और minus चौबीस metre per second की velocities उल्टी दिशाओं में हैं, लेकिन दोनों की speed चौबीस metre per second है।",
+          "show": "+24 and −24: *same speed*",
+          "tone": "key"
+        },
+        {
+          "say": "किसी एक पल पर speed ठीक velocity के magnitude के बराबर होती है। सिर्फ़ किसी interval में, जब object मुड़ सकता है, average speed average velocity के size से आगे निकल सकती है।",
+          "show": "At an instant: *speed = |v|*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Origin + positive direction = frame of reference",
+          "Displacement ≤ path length",
+          "v̄ = Δx/Δt;  avg speed = path/time",
+          "x-t slope = velocity;  flat = at rest"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. पहले origin और positive दिशा चुनो। Displacement है position में change; path length है तय की गई कुल दूरी। Average velocity है displacement बटा time, average speed है path length बटा time, और position-time graph पर slope velocity देता है।",
+          "show": "Line motion: *the basics*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: एक पल की velocity, और graphs से सीधे पढ़ा गया acceleration।",
+          "show": "Next: *instantaneous velocity*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-02-01-EN"
+}

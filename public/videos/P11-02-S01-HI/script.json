@@ -1,0 +1,251 @@
+{
+  "id": "P11-02-S01-HI",
+  "format": "short",
+  "title": "बाज़ार गए और लौटे: Average Velocity Zero क्यों?",
+  "sources": [
+    "NCERT Physics Part I, Motion in a Straight Line (keph102, Reprint 2026-27): exercise text: a man walks on a straight road from home to a market 2.5 km away at 5 km/h, finds it closed, instantly turns and walks back home at 7.5 km/h; average speed = total path length / time interval, better than magnitude of average velocity: 'you would not like to tell the tired man on his return home that his average speed was zero'; average speed >= magnitude of average velocity. Computed here: 30 min out, 20 min back, 5 km in 50 min = 6 km/h; displacement 0 -> average velocity 0"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A wasted walk",
+      "data": {
+        "emoji": "🚶"
+      },
+      "lines": [
+        {
+          "say": "एक आदमी तेज़ी से बाज़ार जाता है और सीधा घर लौट आता है। क्या उसकी average velocity सच में zero हो सकती है, जबकि वो एक पल भी नहीं रुका?",
+          "show": "Moving all along, *average zero?*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "To the market and back",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                60,
+                300
+              ],
+              [
+                640,
+                300
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 110,
+            "y": 300,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8,
+            "label": "home"
+          },
+          {
+            "k": "dot",
+            "x": 590,
+            "y": 300,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8,
+            "label": "market"
+          },
+          {
+            "k": "text",
+            "x": 350,
+            "y": 350,
+            "t": "2.5 km",
+            "color": "#b9c3ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                200
+              ],
+              [
+                564.0,
+                200.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                590,
+                200
+              ],
+              [
+                564.0,
+                213.0
+              ],
+              [
+                564.0,
+                187.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 350.0,
+            "y": 170.0,
+            "t": "5 km/h, 30 min",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                590,
+                450
+              ],
+              [
+                136.0,
+                450.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                450
+              ],
+              [
+                136.0,
+                437.0
+              ],
+              [
+                136.0,
+                463.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 350.0,
+            "y": 510.0,
+            "t": "7.5 km/h, 20 min",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 1
+          }
+        ],
+        "view": [
+          700,
+          560
+        ],
+        "tags": [
+          {
+            "t": "Out and back on a straight road",
+            "line": 0
+          },
+          {
+            "t": "Average velocity = 0 / 50 min = 0",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "वो दो point पाँच kilometre बाज़ार तक पाँच kilometre per hour से चलता है: तीस minute। बाज़ार बंद है, तो वो तुरंत मुड़कर साढ़े सात kilometre per hour से वापस आता है: बीस minute।",
+          "show": "30 min there, *20 min back*"
+        },
+        {
+          "say": "वो वहीं पहुँचता है जहाँ से चला था, तो उसका displacement zero है, और average velocity, यानी displacement बटा time, भी zero है।",
+          "show": "Displacement 0 → *v̄ = 0*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "But his speed wasn't zero",
+      "data": {
+        "headers": [
+          "Over 50 min",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Displacement",
+            "0"
+          ],
+          [
+            "Path length",
+            "5 km"
+          ],
+          [
+            "Average velocity",
+            "0"
+          ],
+          [
+            "Average speed",
+            "6 km/h"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Average speed में path length लेते हैं: पचास minute में पाँच kilometre, यानी छह kilometre per hour। थके हुए आदमी से तुम ये तो नहीं कहोगे कि उसकी average speed zero थी!",
+          "show": "Average speed: *6 km/h*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Speed vs velocity",
+      "lines": [
+        {
+          "say": "Speed, velocity और position-time graphs, सब channel पर हमारे full lesson में हैं।",
+          "show": "Full lesson on *our channel*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-02-S01-EN"
+}

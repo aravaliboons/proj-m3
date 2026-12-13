@@ -1,0 +1,1650 @@
+{
+  "id": "P11-03-02-HI",
+  "format": "long",
+  "title": "तिरछे तीर को दो सीधे तीरों में तोड़ो: Vector Components",
+  "sources": [
+    "NCERT Physics Part I, Motion in a Plane (keph103, Reprint 2026-27): 3.5 any vector A in a plane can be written A = lambda a + mu b along two non-collinear vectors a and b (lines through O parallel to a and through P parallel to b meet at Q; OQ = lambda a, QP = mu b); unit vector: magnitude 1, no dimension or unit, only specifies direction; i, j, k along x, y, z, mutually perpendicular; A = |A| n; A = Ax i + Ay j, Ax and Ay are components (Ax is not a vector, Ax i is); Ax = A cos theta, Ay = A sin theta; components can be positive, negative or zero; A = sqrt(Ax^2 + Ay^2), tan theta = Ay/Ax; three dimensions Ax = A cos alpha, etc.; 3.6 graphical method is tedious with limited accuracy; R = A + B: Rx = Ax + Bx, Ry = Ay + By (also z); T = a + b - c component-wise; Example 3.2: R^2 = A^2 + B^2 + 2AB cos theta (law of cosines), R/sin theta = A/sin beta = B/sin alpha (law of sines); Example 3.3: motorboat north at 25 km/h, current 10 km/h at 60 degrees east of south, angle between them 120 degrees, R = sqrt(25^2 + 10^2 + 2 x 25 x 10 x (-1/2)) about 22 km/h (21.8), sin phi = 10 sin 120 / 21.8 = 0.397, phi about 23.4 degrees; 3.7 Example 3.4: v = 3.0 i + 4.0 j m/s has magnitude 5.0 m/s at about 53 degrees with the x-axis"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One arrow, two numbers",
+      "data": {
+        "emoji": "📐"
+      },
+      "lines": [
+        {
+          "say": "तिरछे तीर को जोड़ना, compare करना या उससे calculation करना मुश्किल है। क्या हो अगर उसकी जगह axes के साथ दो simple तीर रख दो, और बस numbers जोड़ो?",
+          "show": "Slanted arrow → *two numbers*",
+          "tone": "question",
+          "audio": "videos/P11-03-02-HI/audio/s00_l00.mp3",
+          "seconds": 12.72
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer पर फिर से स्वागत है। आज हम vectors को components में तोड़ेंगे, और बिना drawing के जोड़ेंगे।",
+          "show": "Resolving *vectors*",
+          "audio": "videos/P11-03-02-HI/audio/s00_l01.mp3",
+          "seconds": 10.272
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Splitting along two directions",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                70,
+                430
+              ],
+              [
+                180.0,
+                430.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                200,
+                430
+              ],
+              [
+                180.0,
+                440.0
+              ],
+              [
+                180.0,
+                420.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 135.0,
+            "y": 470.0,
+            "t": "a",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                330
+              ],
+              [
+                161.1,
+                227.9
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                210
+              ],
+              [
+                170.0,
+                232.4
+              ],
+              [
+                152.1,
+                223.4
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 110.0,
+            "y": 270.0,
+            "t": "b",
+            "color": "#7ee787",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 420,
+            "y": 440,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8,
+            "label": "O"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                440
+              ],
+              [
+                799.7,
+                136.2
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                820,
+                120
+              ],
+              [
+                807.8,
+                146.4
+              ],
+              [
+                791.6,
+                126.1
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 580.0,
+            "y": 270.0,
+            "t": "A",
+            "color": "#ffcc33",
+            "size": 42,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 850,
+            "y": 120,
+            "t": "P",
+            "color": "#e8ecff",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                440
+              ],
+              [
+                900,
+                440
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620,
+                520
+              ],
+              [
+                860,
+                40
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                440
+              ],
+              [
+                636.0,
+                440.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                660,
+                440
+              ],
+              [
+                636.0,
+                452.0
+              ],
+              [
+                636.0,
+                428.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 540.0,
+            "y": 416.0,
+            "t": "λa",
+            "color": "#4fd1ff",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                660,
+                440
+              ],
+              [
+                809.3,
+                141.5
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                820,
+                120
+              ],
+              [
+                820.0,
+                146.8
+              ],
+              [
+                798.5,
+                136.1
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 790.0,
+            "y": 300.0,
+            "t": "μb",
+            "color": "#7ee787",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 484,
+            "t": "Q",
+            "color": "#e8ecff",
+            "size": 32,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Any vector can be split along two given directions",
+            "line": 0
+          },
+          {
+            "t": "A = OQ + QP = λa + μb",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक plane में कोई भी दो vectors a और b लो, अलग-अलग दिशाओं में, और एक और vector A, O से P तक।",
+          "show": "Given *a, b* and *A*",
+          "audio": "videos/P11-03-02-HI/audio/s01_l00.mp3",
+          "seconds": 8.232
+        },
+        {
+          "say": "O से a के parallel एक line खींचो, और P से b के parallel एक line। ये Q पर मिलती हैं। तो A बराबर O Q plus Q P, जो है lambda गुणा a plus mu गुणा b, जहाँ lambda और mu real numbers हैं। हमने A को दो component vectors में resolve कर दिया।",
+          "show": "A = λa + μb",
+          "tone": "key",
+          "audio": "videos/P11-03-02-HI/audio/s01_l01.mp3",
+          "seconds": 24.048
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Unit vectors",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                290,
+                400
+              ],
+              [
+                842.0,
+                400.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                860,
+                400
+              ],
+              [
+                842.0,
+                409.0
+              ],
+              [
+                842.0,
+                391.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                410
+              ],
+              [
+                300.0,
+                88.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                70
+              ],
+              [
+                309.0,
+                88.0
+              ],
+              [
+                291.0,
+                88.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 860,
+            "y": 442,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 284,
+            "y": 80,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                400
+              ],
+              [
+                386.0,
+                400.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                410,
+                400
+              ],
+              [
+                386.0,
+                412.0
+              ],
+              [
+                386.0,
+                388.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 446,
+            "t": "î",
+            "color": "#ffcc33",
+            "size": 44,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                400
+              ],
+              [
+                300.0,
+                314.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                290
+              ],
+              [
+                312.0,
+                314.0
+              ],
+              [
+                288.0,
+                314.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 260,
+            "y": 345,
+            "t": "ĵ",
+            "color": "#7ee787",
+            "size": 44,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                400
+              ],
+              [
+                637.5,
+                203.1
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                660,
+                190
+              ],
+              [
+                644.1,
+                214.3
+              ],
+              [
+                631.0,
+                191.9
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 600.0,
+            "y": 335.0,
+            "t": "A = |A| n̂",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                400
+              ],
+              [
+                376.0,
+                356.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                395,
+                345
+              ],
+              [
+                381.5,
+                365.5
+              ],
+              [
+                370.4,
+                346.5
+              ]
+            ],
+            "fill": "#b48cff",
+            "stroke": "#b48cff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 412,
+            "y": 370,
+            "t": "n̂",
+            "color": "#b48cff",
+            "size": 40,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Unit vectors: magnitude 1, direction only",
+            "line": 0
+          },
+          {
+            "t": "A = |A| n̂",
+            "line": 1,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "सबसे आसान दिशाएँ coordinate axes हैं। Unit vector का magnitude एक होता है और वो एक दिशा में point करता है। उसकी कोई dimension या unit नहीं होती; वो बस एक दिशा का नाम है। x, y और z के साथ हम i hat, j hat और k hat use करते हैं, तीनों एक-दूसरे के perpendicular।",
+          "show": "î, ĵ, k̂: *length 1*",
+          "tone": "key",
+          "audio": "videos/P11-03-02-HI/audio/s02_l00.mp3",
+          "seconds": 27.6
+        },
+        {
+          "say": "कोई भी vector ऐसे लिखा जा सकता है: उसका magnitude गुणा उसकी दिशा में unit vector: A बराबर mod A गुणा n hat।",
+          "show": "A = |A| n̂",
+          "audio": "videos/P11-03-02-HI/audio/s02_l01.mp3",
+          "seconds": 8.784
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Rectangular components",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                430
+              ],
+              [
+                842.0,
+                430.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                860,
+                430
+              ],
+              [
+                842.0,
+                439.0
+              ],
+              [
+                842.0,
+                421.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                440
+              ],
+              [
+                180.0,
+                68.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180,
+                50
+              ],
+              [
+                189.0,
+                68.0
+              ],
+              [
+                171.0,
+                68.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 860,
+            "y": 472,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 164,
+            "y": 60,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                430
+              ],
+              [
+                675.3,
+                163.3
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                700,
+                150
+              ],
+              [
+                682.0,
+                175.6
+              ],
+              [
+                668.7,
+                150.9
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410.0,
+            "y": 270.0,
+            "t": "A",
+            "color": "#ffcc33",
+            "size": 44,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 180,
+            "cy": 430,
+            "r": 110,
+            "a0": -28.30075576600638,
+            "a1": 0,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 408,
+            "t": "θ",
+            "color": "#ff6b6b",
+            "size": 38,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                150
+              ],
+              [
+                700,
+                430
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                150
+              ],
+              [
+                180,
+                150
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                430
+              ],
+              [
+                674.0,
+                430.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 8,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                700,
+                430
+              ],
+              [
+                674.0,
+                443.0
+              ],
+              [
+                674.0,
+                417.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 440,
+            "y": 480,
+            "t": "Aₓ = A cos θ",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                430
+              ],
+              [
+                180.0,
+                176.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 8,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180,
+                150
+              ],
+              [
+                193.0,
+                176.0
+              ],
+              [
+                167.0,
+                176.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 128,
+            "t": "Aᵧ = A sin θ",
+            "color": "#7ee787",
+            "size": 36,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "A = Aₓ î + Aᵧ ĵ",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो A, x-axis से angle theta बनाता है। उसके head से दोनों axes पर perpendiculars गिराओ।",
+          "show": "Drop *perpendiculars*",
+          "audio": "videos/P11-03-02-HI/audio/s03_l00.mp3",
+          "seconds": 9.216
+        },
+        {
+          "say": "हमें दो टुकड़े मिलते हैं, A x i hat और A y j hat, जो जुड़कर A बनते हैं। Simple trigonometry से A x बराबर A cos theta, और A y बराबर A sin theta। A x और A y components हैं; theta के हिसाब से ये positive, negative या zero हो सकते हैं।",
+          "show": "Aₓ = A cos θ,  Aᵧ = A sin θ",
+          "tone": "key",
+          "audio": "videos/P11-03-02-HI/audio/s03_l01.mp3",
+          "seconds": 24.504
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Back from components",
+      "data": {
+        "formula": "A = √(Aₓ² + Aᵧ²),   tan θ = Aᵧ / Aₓ",
+        "size": 80,
+        "terms": [
+          [
+            "Example",
+            "v = 3.0 î + 4.0 ĵ m/s"
+          ],
+          [
+            "Magnitude",
+            "5.0 m/s"
+          ],
+          [
+            "Direction",
+            "tan⁻¹(4/3) ≈ 53°"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "उल्टी तरफ़ से: अगर components पता हैं, तो magnitude है A x square plus A y square का square root, और tan theta बराबर A y बटा A x। तो vector या तो size और angle से तय होता है, या अपने दो components से।",
+          "show": "A = √(Aₓ² + Aᵧ²)",
+          "tone": "key",
+          "audio": "videos/P11-03-02-HI/audio/s04_l00.mp3",
+          "seconds": 18.816
+        },
+        {
+          "say": "जैसे, तीन i hat plus चार j hat metre per second की velocity का magnitude है पाँच metre per second, x-axis से लगभग तिरपन degree पर।",
+          "show": "3î + 4ĵ → *5 m/s at 53°*",
+          "audio": "videos/P11-03-02-HI/audio/s04_l01.mp3",
+          "seconds": 10.512
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Into three dimensions",
+      "data": {
+        "formula": "A = √(Aₓ² + Aᵧ² + Az²)",
+        "size": 84,
+        "terms": [
+          [
+            "Components",
+            "A cos α,  A cos β,  A cos γ"
+          ],
+          [
+            "r",
+            "x î + y ĵ + z k̂"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Space में भी यही idea चलता है। अगर A, x, y और z axes से alpha, beta और gamma angles बनाता है, तो उसके components हैं A cos alpha, A cos beta और A cos gamma।",
+          "show": "Aₓ = A cos α, *and so on*",
+          "audio": "videos/P11-03-02-HI/audio/s05_l00.mp3",
+          "seconds": 15.72
+        },
+        {
+          "say": "तब A बराबर A x i hat plus A y j hat plus A z k hat, और उसका magnitude तीनों squares के sum का square root है। Position vector बस x i hat plus y j hat plus z k hat है: उसके components ही coordinates हैं।",
+          "show": "r = x î + y ĵ + z k̂",
+          "tone": "key",
+          "audio": "videos/P11-03-02-HI/audio/s05_l01.mp3",
+          "seconds": 20.904
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Adding with components",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 150,
+            "y": 430,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8,
+            "label": "O"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                430
+              ],
+              [
+                427.2,
+                337.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                450,
+                330
+              ],
+              [
+                431.0,
+                349.0
+              ],
+              [
+                423.4,
+                326.2
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300.0,
+            "y": 416.0,
+            "t": "A",
+            "color": "#4fd1ff",
+            "size": 38,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                450,
+                330
+              ],
+              [
+                730.0,
+                143.3
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                750,
+                130
+              ],
+              [
+                736.7,
+                153.3
+              ],
+              [
+                723.4,
+                133.3
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 630.0,
+            "y": 250.0,
+            "t": "B",
+            "color": "#7ee787",
+            "size": 38,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                430
+              ],
+              [
+                726.7,
+                141.6
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                750,
+                130
+              ],
+              [
+                732.6,
+                153.3
+              ],
+              [
+                720.9,
+                130.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 420.0,
+            "y": 260.0,
+            "t": "R",
+            "color": "#ffcc33",
+            "size": 42,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                455
+              ],
+              [
+                450,
+                455
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                450,
+                455
+              ],
+              [
+                750,
+                455
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 494,
+            "t": "Aₓ",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 494,
+            "t": "Bₓ",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                880,
+                430
+              ],
+              [
+                880,
+                330
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                880,
+                330
+              ],
+              [
+                880,
+                130
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 905,
+            "y": 392,
+            "t": "Aᵧ",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 905,
+            "y": 240,
+            "t": "Bᵧ",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 450,
+            "y": 60,
+            "t": "Rₓ = Aₓ + Bₓ,   Rᵧ = Aᵧ + Bᵧ",
+            "color": "#ffcc33",
+            "size": 38,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Add the x parts, add the y parts",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Vectors को draw करना देखने के लिए बढ़िया है, लेकिन धीमा है और बहुत accurate नहीं। Components से जोड़ना बस arithmetic है।",
+          "show": "Graphs: *slow*;  components: *fast*",
+          "audio": "videos/P11-03-02-HI/audio/s06_l00.mp3",
+          "seconds": 10.872
+        },
+        {
+          "say": "अगर R बराबर A plus B, तो R x बराबर A x plus B x, और R y बराबर A y plus B y। Sum का हर component, components का sum है। तीन dimensions में भी यही चलता है, और घटाने में भी: बस components घटा दो।",
+          "show": "Rₓ = Aₓ + Bₓ",
+          "tone": "key",
+          "audio": "videos/P11-03-02-HI/audio/s06_l01.mp3",
+          "seconds": 21.0
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The law of cosines",
+      "data": {
+        "formula": "R² = A² + B² + 2AB cos θ",
+        "size": 92,
+        "terms": [
+          [
+            "Law of sines",
+            "R/sin θ = A/sin β = B/sin α"
+          ],
+          [
+            "θ",
+            "angle between A and B"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो vectors A और B जिनके बीच angle theta है, parallelogram की geometry से resultant का size मिलता है: R square बराबर A square plus B square plus दो A B cos theta। ये law of cosines है।",
+          "show": "R² = A² + B² + 2AB cos θ",
+          "tone": "key",
+          "audio": "videos/P11-03-02-HI/audio/s07_l00.mp3",
+          "seconds": 17.568
+        },
+        {
+          "say": "इसकी दिशा law of sines से आती है: R बटा sine theta बराबर A बटा sine beta बराबर B बटा sine alpha, जहाँ alpha और beta वो angles हैं जो R, A और B के साथ बनाता है।",
+          "show": "Direction: *law of sines*",
+          "audio": "videos/P11-03-02-HI/audio/s07_l01.mp3",
+          "seconds": 14.52
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A boat in a current",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 420,
+            "y": 40,
+            "t": "N",
+            "color": "#b9c3ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 412,
+            "t": "E",
+            "color": "#b9c3ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                400
+              ],
+              [
+                420.0,
+                126.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                420,
+                100
+              ],
+              [
+                433.0,
+                126.0
+              ],
+              [
+                407.0,
+                126.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 290.0,
+            "y": 250.0,
+            "t": "boat 25 km/h",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                400
+              ],
+              [
+                504.9,
+                449.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                523.9,
+                460.0
+              ],
+              [
+                499.4,
+                458.5
+              ],
+              [
+                510.4,
+                439.5
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 622.0,
+            "y": 440.0,
+            "t": "current 10 km/h",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                100
+              ],
+              [
+                523.9,
+                160.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                523.9,
+                460.0
+              ],
+              [
+                523.9,
+                160.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                400
+              ],
+              [
+                512.8,
+                185.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                523.9,
+                160.0
+              ],
+              [
+                525.6,
+                191.3
+              ],
+              [
+                499.9,
+                180.1
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 647.0,
+            "y": 320.0,
+            "t": "R ≈ 21.8 km/h",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "arc",
+            "cx": 420,
+            "cy": 400,
+            "r": 200,
+            "a0": -90,
+            "a1": -66.6,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 538,
+            "y": 222,
+            "t": "23.4°",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Angle between velocities: 120°",
+            "line": 0
+          },
+          {
+            "t": "R² = 25² + 10² + 2·25·10·cos 120°",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक motorboat पच्चीस kilometre per hour से north की तरफ़ जा रही है, जबकि पानी की धारा दस kilometre per hour से, south से साठ degree east की तरफ़ बह रही है। दोनों velocities के बीच का angle एक सौ बीस degree है।",
+          "show": "25 km/h and 10 km/h at *120°*",
+          "audio": "videos/P11-03-02-HI/audio/s08_l00.mp3",
+          "seconds": 17.472
+        },
+        {
+          "say": "Law of cosines से R है पच्चीस square plus दस square plus दो गुणा पच्चीस गुणा दस गुणा minus आधा, इसका square root: लगभग बाईस kilometre per hour। Law of sines दिशा देता है: north से लगभग तेईस point चार degree, east की तरफ़।",
+          "show": "R ≈ 22 km/h, *23.4°*",
+          "tone": "key",
+          "audio": "videos/P11-03-02-HI/audio/s08_l01.mp3",
+          "seconds": 19.896
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "A = Aₓ î + Aᵧ ĵ",
+          "Aₓ = A cos θ,  Aᵧ = A sin θ",
+          "A = √(Aₓ² + Aᵧ²),  tan θ = Aᵧ/Aₓ",
+          "Rₓ = Aₓ + Bₓ;  R² = A² + B² + 2AB cos θ"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Unit vectors i hat और j hat axes को mark करते हैं। कोई भी vector है A x i hat plus A y j hat, जहाँ A x बराबर A cos theta और A y बराबर A sin theta। Size वापस पाने के लिए squares के sum का square root लो। Vectors को component by component जोड़ो, या law of cosines use करो।",
+          "show": "Components in *one go*",
+          "tone": "quick",
+          "audio": "videos/P11-03-02-HI/audio/s09_l00.mp3",
+          "seconds": 25.008
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: projectile motion, जहाँ components एक मुड़े हुए रास्ते को आसान बना देते हैं।",
+          "show": "Next: *projectiles*",
+          "audio": "videos/P11-03-02-HI/audio/s10_l00.mp3",
+          "seconds": 7.152
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-03-02-HI/audio/s10_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-03-02-EN"
+}

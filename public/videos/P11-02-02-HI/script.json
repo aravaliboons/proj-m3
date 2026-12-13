@@ -1,0 +1,1502 @@
+{
+  "id": "P11-02-02-HI",
+  "format": "long",
+  "title": "ठीक चार Second पर Car कितनी तेज़? Tangent से Velocity",
+  "sources": [
+    "NCERT Physics Part I, Motion in a Straight Line (keph102, Reprint 2026-27): 2.2 average velocity does not tell how fast an object moves at each instant; velocity at an instant v = lim (dt->0) dx/dt = dx/dt; graphically: slope of P1P2 (3 s to 5 s), Q1Q2 (3.5 s to 4.5 s), in the limit the tangent at t = 4 s; car x = 0.08 t^3, Table 2.1: dx/dt for dt = 2.0, 1.0, 0.5, 0.1, 0.01 s approaches 3.84 m/s (values computed here from x = 0.08 t^3); Example 2.1: x = a + b t^2, a = 8.5 m, b = 2.5 m s^-2, v = 2bt = 5.0 t, v(0) = 0, v(2.0 s) = 10 m/s, average velocity 2.0 s to 4.0 s = 15 m/s; 2.3 Galileo: rate of change of velocity with time is constant in free fall, change with distance is not; average acceleration = (v2 - v1)/(t2 - t1), unit m s^-2, slope of the chord on a v-t plot; instantaneous a = dv/dt = slope of tangent to the v-t curve; acceleration from change in speed, direction or both; can be positive, negative or zero; x-t graph curves upward for positive, downward for negative acceleration, straight line for zero; constant acceleration: v = v0 + a t; v-t graphs for (a) positive direction, positive a, (b) positive direction, negative a, (c) negative direction, negative a, (d) positive direction till t1, then turns back with the same negative acceleration; area under the v-t curve = displacement (constant velocity u: rectangle u x T); realistic graphs are smooth, velocity and acceleration change continuously; points to ponder: speeding up -> a along v, slowing -> a opposite v; sign of a depends on the chosen axis; zero velocity does not imply zero acceleration (ball at its highest point); summary: uniform acceleration: x-t parabola, v-t straight line inclined to the time axis"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "How fast, right now?",
+      "data": {
+        "emoji": "📈"
+      },
+      "lines": [
+        {
+          "say": "Average तो पूरे सफ़र के एक हिस्से के बारे में बताता है। लेकिन car किसी एक exact पल पर, मान लो चार second पर, कितनी तेज़ चल रही है? भाग देने के लिए कोई time interval ही नहीं बचा!",
+          "show": "Velocity at *one instant*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer पर फिर से स्वागत है। आज हम instantaneous velocity और acceleration निकालेंगे, और उन्हें सीधे graphs से पढ़ेंगे।",
+          "show": "Reading motion from *graphs*"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Shrink the interval",
+      "data": {
+        "xLabel": "t",
+        "yLabel": "x",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.04,
+                0.0574
+              ],
+              [
+                0.0513,
+                0.0592
+              ],
+              [
+                0.0625,
+                0.0611
+              ],
+              [
+                0.0737,
+                0.0631
+              ],
+              [
+                0.085,
+                0.0653
+              ],
+              [
+                0.0963,
+                0.0676
+              ],
+              [
+                0.1075,
+                0.07
+              ],
+              [
+                0.1188,
+                0.0726
+              ],
+              [
+                0.13,
+                0.0753
+              ],
+              [
+                0.1412,
+                0.0781
+              ],
+              [
+                0.1525,
+                0.0811
+              ],
+              [
+                0.1637,
+                0.0843
+              ],
+              [
+                0.175,
+                0.0876
+              ],
+              [
+                0.1862,
+                0.0911
+              ],
+              [
+                0.1975,
+                0.0948
+              ],
+              [
+                0.2088,
+                0.0986
+              ],
+              [
+                0.22,
+                0.1026
+              ],
+              [
+                0.2313,
+                0.1067
+              ],
+              [
+                0.2425,
+                0.1111
+              ],
+              [
+                0.2538,
+                0.1156
+              ],
+              [
+                0.265,
+                0.1204
+              ],
+              [
+                0.2762,
+                0.1253
+              ],
+              [
+                0.2875,
+                0.1304
+              ],
+              [
+                0.2987,
+                0.1357
+              ],
+              [
+                0.31,
+                0.1412
+              ],
+              [
+                0.3212,
+                0.147
+              ],
+              [
+                0.3325,
+                0.1529
+              ],
+              [
+                0.3438,
+                0.1591
+              ],
+              [
+                0.355,
+                0.1654
+              ],
+              [
+                0.3663,
+                0.172
+              ],
+              [
+                0.3775,
+                0.1789
+              ],
+              [
+                0.3887,
+                0.1859
+              ],
+              [
+                0.4,
+                0.1932
+              ],
+              [
+                0.4112,
+                0.2007
+              ],
+              [
+                0.4225,
+                0.2085
+              ],
+              [
+                0.4337,
+                0.2165
+              ],
+              [
+                0.445,
+                0.2248
+              ],
+              [
+                0.4562,
+                0.2333
+              ],
+              [
+                0.4675,
+                0.2421
+              ],
+              [
+                0.4788,
+                0.2512
+              ],
+              [
+                0.49,
+                0.2605
+              ],
+              [
+                0.5012,
+                0.2701
+              ],
+              [
+                0.5125,
+                0.2799
+              ],
+              [
+                0.5238,
+                0.2901
+              ],
+              [
+                0.535,
+                0.3005
+              ],
+              [
+                0.5463,
+                0.3112
+              ],
+              [
+                0.5575,
+                0.3222
+              ],
+              [
+                0.5688,
+                0.3335
+              ],
+              [
+                0.58,
+                0.3451
+              ],
+              [
+                0.5913,
+                0.357
+              ],
+              [
+                0.6025,
+                0.3691
+              ],
+              [
+                0.6138,
+                0.3816
+              ],
+              [
+                0.625,
+                0.3945
+              ],
+              [
+                0.6363,
+                0.4076
+              ],
+              [
+                0.6475,
+                0.421
+              ],
+              [
+                0.6588,
+                0.4348
+              ],
+              [
+                0.67,
+                0.4489
+              ],
+              [
+                0.6813,
+                0.4633
+              ],
+              [
+                0.6925,
+                0.4781
+              ],
+              [
+                0.7038,
+                0.4932
+              ],
+              [
+                0.715,
+                0.5086
+              ],
+              [
+                0.7263,
+                0.5244
+              ],
+              [
+                0.7375,
+                0.5406
+              ],
+              [
+                0.7488,
+                0.5571
+              ],
+              [
+                0.76,
+                0.5739
+              ],
+              [
+                0.7713,
+                0.5912
+              ],
+              [
+                0.7825,
+                0.6088
+              ],
+              [
+                0.7937,
+                0.6267
+              ],
+              [
+                0.805,
+                0.6451
+              ],
+              [
+                0.8163,
+                0.6638
+              ],
+              [
+                0.8275,
+                0.6829
+              ],
+              [
+                0.8387,
+                0.7023
+              ],
+              [
+                0.85,
+                0.7222
+              ],
+              [
+                0.8613,
+                0.7425
+              ],
+              [
+                0.8725,
+                0.7631
+              ],
+              [
+                0.8838,
+                0.7842
+              ],
+              [
+                0.895,
+                0.8057
+              ],
+              [
+                0.9062,
+                0.8275
+              ],
+              [
+                0.9175,
+                0.8498
+              ],
+              [
+                0.9288,
+                0.8725
+              ],
+              [
+                0.94,
+                0.8956
+              ]
+            ],
+            "label": "x = 0.08 t³",
+            "line": 0,
+            "labelAt": 1.0
+          },
+          {
+            "points": [
+              [
+                0.3775,
+                0.1789
+              ],
+              [
+                0.4225,
+                0.2293
+              ],
+              [
+                0.4675,
+                0.2797
+              ],
+              [
+                0.5125,
+                0.3301
+              ],
+              [
+                0.5575,
+                0.3805
+              ],
+              [
+                0.6025,
+                0.4309
+              ],
+              [
+                0.6475,
+                0.4813
+              ],
+              [
+                0.6925,
+                0.5317
+              ],
+              [
+                0.7375,
+                0.5821
+              ],
+              [
+                0.7825,
+                0.6325
+              ],
+              [
+                0.8275,
+                0.6829
+              ]
+            ],
+            "color": "#ff6b6b"
+          },
+          {
+            "points": [
+              [
+                0.49,
+                0.2605
+              ],
+              [
+                0.5125,
+                0.2853
+              ],
+              [
+                0.535,
+                0.3101
+              ],
+              [
+                0.5575,
+                0.3349
+              ],
+              [
+                0.58,
+                0.3597
+              ],
+              [
+                0.6025,
+                0.3846
+              ],
+              [
+                0.625,
+                0.4094
+              ],
+              [
+                0.6475,
+                0.4342
+              ],
+              [
+                0.67,
+                0.459
+              ],
+              [
+                0.6925,
+                0.4838
+              ],
+              [
+                0.715,
+                0.5086
+              ]
+            ],
+            "label": "",
+            "line": 1,
+            "color": "#ffd166"
+          },
+          {
+            "points": [
+              [
+                0.355,
+                0.0976
+              ],
+              [
+                0.4068,
+                0.1544
+              ],
+              [
+                0.4585,
+                0.2112
+              ],
+              [
+                0.5102,
+                0.2679
+              ],
+              [
+                0.562,
+                0.3247
+              ],
+              [
+                0.6138,
+                0.3815
+              ],
+              [
+                0.6655,
+                0.4383
+              ],
+              [
+                0.7173,
+                0.4951
+              ],
+              [
+                0.769,
+                0.5518
+              ],
+              [
+                0.8208,
+                0.6086
+              ],
+              [
+                0.8725,
+                0.6654
+              ]
+            ],
+            "line": 2,
+            "color": "#7ee787",
+            "dash": true
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये एक car है जिसकी position zero point zero आठ t cube की तरह बढ़ती है। तीन से पाँच second के बीच की average velocity इस chord का slope है।",
+          "show": "Δt = 2 s: *chord slope*"
+        },
+        {
+          "say": "अब interval को छोटा करो, तीन point पाँच से चार point पाँच second। Chord छोटी हो जाती है और curve के और करीब झुक जाती है।",
+          "show": "Δt = 1 s: *closer*"
+        },
+        {
+          "say": "इसे छोटा करते जाओ, और limit में chord चार second पर curve की tangent बन जाती है। उस पल की velocity tangent का slope है।",
+          "show": "Limit: *the tangent*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Closing in on one number",
+      "data": {
+        "headers": [
+          "Δt (s)",
+          "Δx/Δt (m/s)"
+        ],
+        "rows": [
+          [
+            "2.0",
+            "3.92"
+          ],
+          [
+            "1.0",
+            "3.86"
+          ],
+          [
+            "0.5",
+            "3.845"
+          ],
+          [
+            "0.1",
+            "3.8402"
+          ],
+          [
+            "0.01",
+            "3.840"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "footer": "Velocity at t = 4 s: 3.84 m/s"
+      },
+      "lines": [
+        {
+          "say": "Numbers के साथ करते हैं। दो second का interval देता है तीन point नौ दो metre per second। एक second देता है तीन point आठ छह।",
+          "show": "3.92 → *3.86*"
+        },
+        {
+          "say": "आधा second: तीन point आठ चार पाँच। Second का दसवाँ हिस्सा: तीन point आठ चार zero दो। Values तीन point आठ चार metre per second की तरफ़ सिमटती जाती हैं: ठीक चार second पर velocity।",
+          "show": "Limit: *3.84 m/s*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The calculus shortcut",
+      "data": {
+        "formula": "v = lim Δx/Δt = dx/dt",
+        "size": 96,
+        "terms": [
+          [
+            "x",
+            "a + b t²  (a = 8.5 m, b = 2.5 m s⁻²)"
+          ],
+          [
+            "v",
+            "2bt = 5.0 t m/s"
+          ],
+          [
+            "Average, 2 s to 4 s",
+            "15 m/s"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Calculus की भाषा में, velocity है delta x बटा delta t की limit जब delta t zero की तरफ़ जाता है, यानी d x by d t, उस पल पर position के बदलने की rate।",
+          "show": "v = dx/dt",
+          "tone": "key"
+        },
+        {
+          "say": "Example: x बराबर a plus b t square, जहाँ a है आठ point पाँच metre और b है दो point पाँच metre per second square। तो v बराबर दो b t, यानी पाँच t। t बराबर zero पर v zero है; दो second पर v है दस metre per second।",
+          "show": "v = 5.0 t → *10 m/s at 2 s*"
+        },
+        {
+          "say": "अब दो और चार second के बीच की average velocity से compare करो: पंद्रह metre per second। बिल्कुल अलग चीज़।",
+          "show": "Average (2–4 s): *15 m/s*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Acceleration",
+      "data": {
+        "formula": "ā = (v₂ − v₁) / (t₂ − t₁)",
+        "size": 88,
+        "terms": [
+          [
+            "a at an instant",
+            "dv/dt"
+          ],
+          [
+            "On a v-t graph",
+            "slope of the tangent"
+          ],
+          [
+            "Unit",
+            "m s⁻²"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Velocity में change को कैसे नापें: per metre, या per second? Galileo ने गिरती चीज़ों को study करके पाया कि free fall में per unit time velocity का change constant रहता है, जबकि per unit distance नहीं। इसलिए acceleration है time के साथ velocity के बदलने की rate।",
+          "show": "Per second, *not per metre*"
+        },
+        {
+          "say": "Average acceleration है velocity में change भागा time interval, जिसे metre per second square में नापते हैं। Instantaneous acceleration है d v by d t: velocity-time curve की tangent का slope।",
+          "show": "a = dv/dt",
+          "tone": "key"
+        },
+        {
+          "say": "Velocity का size भी होता है और दिशा भी, तो acceleration speed बदलने से, दिशा बदलने से, या दोनों से आ सकता है। और ये positive, negative या zero हो सकता है।",
+          "show": "Speed, direction, *or both*"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Acceleration on a position-time graph",
+      "data": {
+        "xLabel": "t",
+        "yLabel": "x",
+        "originX": 0.0,
+        "originY": 0.0,
+        "curves": [
+          {
+            "points": [
+              [
+                0.05,
+                0.08
+              ],
+              [
+                0.08,
+                0.0809
+              ],
+              [
+                0.11,
+                0.0836
+              ],
+              [
+                0.14,
+                0.088
+              ],
+              [
+                0.17,
+                0.0942
+              ],
+              [
+                0.2,
+                0.1022
+              ],
+              [
+                0.23,
+                0.112
+              ],
+              [
+                0.26,
+                0.1236
+              ],
+              [
+                0.29,
+                0.1369
+              ],
+              [
+                0.32,
+                0.152
+              ],
+              [
+                0.35,
+                0.1689
+              ],
+              [
+                0.38,
+                0.1876
+              ],
+              [
+                0.41,
+                0.208
+              ],
+              [
+                0.44,
+                0.2302
+              ],
+              [
+                0.47,
+                0.2542
+              ],
+              [
+                0.5,
+                0.28
+              ],
+              [
+                0.53,
+                0.3076
+              ],
+              [
+                0.56,
+                0.3369
+              ],
+              [
+                0.59,
+                0.368
+              ],
+              [
+                0.62,
+                0.4009
+              ],
+              [
+                0.65,
+                0.4356
+              ],
+              [
+                0.68,
+                0.472
+              ],
+              [
+                0.71,
+                0.5102
+              ],
+              [
+                0.74,
+                0.5502
+              ],
+              [
+                0.77,
+                0.592
+              ],
+              [
+                0.8,
+                0.6356
+              ],
+              [
+                0.83,
+                0.6809
+              ],
+              [
+                0.86,
+                0.728
+              ],
+              [
+                0.89,
+                0.7769
+              ],
+              [
+                0.92,
+                0.8276
+              ],
+              [
+                0.95,
+                0.88
+              ]
+            ],
+            "label": "a > 0",
+            "line": 0,
+            "labelAt": 1.0
+          },
+          {
+            "points": [
+              [
+                0.05,
+                0.08
+              ],
+              [
+                0.08,
+                0.1206
+              ],
+              [
+                0.11,
+                0.1599
+              ],
+              [
+                0.14,
+                0.1978
+              ],
+              [
+                0.17,
+                0.2343
+              ],
+              [
+                0.2,
+                0.2694
+              ],
+              [
+                0.23,
+                0.3032
+              ],
+              [
+                0.26,
+                0.3356
+              ],
+              [
+                0.29,
+                0.3666
+              ],
+              [
+                0.32,
+                0.3962
+              ],
+              [
+                0.35,
+                0.4244
+              ],
+              [
+                0.38,
+                0.4513
+              ],
+              [
+                0.41,
+                0.4768
+              ],
+              [
+                0.44,
+                0.5009
+              ],
+              [
+                0.47,
+                0.5236
+              ],
+              [
+                0.5,
+                0.545
+              ],
+              [
+                0.53,
+                0.565
+              ],
+              [
+                0.56,
+                0.5836
+              ],
+              [
+                0.59,
+                0.6008
+              ],
+              [
+                0.62,
+                0.6166
+              ],
+              [
+                0.65,
+                0.6311
+              ],
+              [
+                0.68,
+                0.6442
+              ],
+              [
+                0.71,
+                0.6559
+              ],
+              [
+                0.74,
+                0.6662
+              ],
+              [
+                0.77,
+                0.6752
+              ],
+              [
+                0.8,
+                0.6828
+              ],
+              [
+                0.83,
+                0.689
+              ],
+              [
+                0.86,
+                0.6938
+              ],
+              [
+                0.89,
+                0.6972
+              ],
+              [
+                0.92,
+                0.6993
+              ],
+              [
+                0.95,
+                0.7
+              ]
+            ],
+            "label": "a < 0",
+            "line": 1,
+            "labelAt": 1.0,
+            "color": "#ffd166"
+          },
+          {
+            "points": [
+              [
+                0.05,
+                0.08
+              ],
+              [
+                0.14,
+                0.127
+              ],
+              [
+                0.23,
+                0.174
+              ],
+              [
+                0.32,
+                0.221
+              ],
+              [
+                0.41,
+                0.268
+              ],
+              [
+                0.5,
+                0.315
+              ],
+              [
+                0.59,
+                0.362
+              ],
+              [
+                0.68,
+                0.409
+              ],
+              [
+                0.77,
+                0.456
+              ],
+              [
+                0.86,
+                0.503
+              ],
+              [
+                0.95,
+                0.55
+              ]
+            ],
+            "label": "a = 0",
+            "line": 1,
+            "labelAt": 1.0,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Position-time graph अपने shape से acceleration दिखाता है। Positive acceleration के लिए ये ऊपर की तरफ़ मुड़ता है।",
+          "show": "Curves up: *a > 0*"
+        },
+        {
+          "say": "Negative acceleration के लिए नीचे की तरफ़ मुड़ता है, और acceleration zero हो तो ये सीधी line होता है।",
+          "show": "Curves down: *a < 0*;  straight: *a = 0*"
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Velocity-time graphs",
+      "data": {
+        "xLabel": "t",
+        "yLabel": "v",
+        "originX": 0.0,
+        "originY": 0.45,
+        "curves": [
+          {
+            "points": [
+              [
+                0.04,
+                0.55
+              ],
+              [
+                0.096,
+                0.59
+              ],
+              [
+                0.152,
+                0.63
+              ],
+              [
+                0.208,
+                0.67
+              ],
+              [
+                0.264,
+                0.71
+              ],
+              [
+                0.32,
+                0.75
+              ],
+              [
+                0.376,
+                0.79
+              ],
+              [
+                0.432,
+                0.83
+              ],
+              [
+                0.488,
+                0.87
+              ],
+              [
+                0.544,
+                0.91
+              ],
+              [
+                0.6,
+                0.95
+              ]
+            ],
+            "label": "speeding up",
+            "line": 0,
+            "labelAt": 1.0
+          },
+          {
+            "points": [
+              [
+                0.04,
+                0.88
+              ],
+              [
+                0.096,
+                0.856
+              ],
+              [
+                0.152,
+                0.832
+              ],
+              [
+                0.208,
+                0.808
+              ],
+              [
+                0.264,
+                0.784
+              ],
+              [
+                0.32,
+                0.76
+              ],
+              [
+                0.376,
+                0.736
+              ],
+              [
+                0.432,
+                0.712
+              ],
+              [
+                0.488,
+                0.688
+              ],
+              [
+                0.544,
+                0.664
+              ],
+              [
+                0.6,
+                0.64
+              ]
+            ],
+            "label": "slowing down",
+            "line": 0,
+            "labelAt": 1.0,
+            "color": "#ffd166"
+          },
+          {
+            "points": [
+              [
+                0.04,
+                0.38
+              ],
+              [
+                0.096,
+                0.348
+              ],
+              [
+                0.152,
+                0.316
+              ],
+              [
+                0.208,
+                0.284
+              ],
+              [
+                0.264,
+                0.252
+              ],
+              [
+                0.32,
+                0.22
+              ],
+              [
+                0.376,
+                0.188
+              ],
+              [
+                0.432,
+                0.156
+              ],
+              [
+                0.488,
+                0.124
+              ],
+              [
+                0.544,
+                0.092
+              ],
+              [
+                0.6,
+                0.06
+              ]
+            ],
+            "label": "moving −x, speeding up",
+            "line": 1,
+            "labelAt": 1.0,
+            "color": "#ff6b6b"
+          },
+          {
+            "points": [
+              [
+                0.04,
+                0.76
+              ],
+              [
+                0.096,
+                0.706
+              ],
+              [
+                0.152,
+                0.652
+              ],
+              [
+                0.208,
+                0.598
+              ],
+              [
+                0.264,
+                0.544
+              ],
+              [
+                0.32,
+                0.49
+              ],
+              [
+                0.376,
+                0.436
+              ],
+              [
+                0.432,
+                0.382
+              ],
+              [
+                0.488,
+                0.328
+              ],
+              [
+                0.544,
+                0.274
+              ],
+              [
+                0.6,
+                0.22
+              ]
+            ],
+            "label": "turns back",
+            "line": 1,
+            "labelAt": 1.0,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Constant acceleration में velocity बदलती है v बराबर v nought plus a t की तरह, तो velocity-time graph सीधी line है। यहाँ positive दिशा में चलता एक object तेज़ होता है, और उसी दिशा में चलता दूसरा धीमा होता है।",
+          "show": "Straight lines: *v = v₀ + at*",
+          "tone": "key"
+        },
+        {
+          "say": "ये वाला negative दिशा में negative acceleration के साथ चलता है। और आखिरी वाला आगे जाता है, रुकता है, फिर उसी negative acceleration से वापस मुड़ता है, positive से negative velocity में पहुँचते हुए।",
+          "show": "Crossing zero: *it turns back*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Area under the velocity graph",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                190,
+                430
+              ],
+              [
+                822.0,
+                430.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                840,
+                430
+              ],
+              [
+                822.0,
+                439.0
+              ],
+              [
+                822.0,
+                421.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                200,
+                440
+              ],
+              [
+                200.0,
+                88.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                200,
+                70
+              ],
+              [
+                209.0,
+                88.0
+              ],
+              [
+                191.0,
+                88.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 472,
+            "t": "t",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 184,
+            "y": 80,
+            "t": "v",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                200,
+                430
+              ],
+              [
+                200,
+                200
+              ],
+              [
+                680,
+                200
+              ],
+              [
+                680,
+                430
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                200,
+                200
+              ],
+              [
+                800,
+                200
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 180,
+            "y": 212,
+            "t": "u",
+            "color": "#ffcc33",
+            "size": 38,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 474,
+            "t": "T",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 440,
+            "y": 330,
+            "t": "area = u × T",
+            "color": "#e8ecff",
+            "size": 42,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 440,
+            "y": 385,
+            "t": "= displacement",
+            "color": "#7ee787",
+            "size": 38,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Constant velocity: v-t graph parallel to the time axis",
+            "line": 0
+          },
+          {
+            "t": "Area under v-t graph = displacement",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक काम की बात: velocity-time graph के नीचे का area उस time में displacement के बराबर होता है। Constant velocity u के लिए check करो: graph एक सपाट line है।",
+          "show": "Flat v-t line at *u*"
+        },
+        {
+          "say": "Time T तक उसके नीचे का area एक rectangle है, height u और base T। उसका area, u गुणा T, बिल्कुल displacement है। Velocity गुणा time एक length देता है, इसीलिए area एक distance हो सकता है।",
+          "show": "Area = *displacement*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Traps to avoid",
+      "data": {
+        "bullets": [
+          "Speeding up: a along v",
+          "Slowing down: a opposite to v",
+          "Sign of a depends on the chosen axis",
+          "Top of a throw: v = 0, a = g"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "तेज़ होने का मतलब है acceleration velocity की दिशा में है; धीमा होने का मतलब उल्टी दिशा में। लेकिन सिर्फ़ acceleration का sign ये नहीं बताता, क्योंकि sign इस पर depend करता है कि तुमने कौन सी दिशा positive चुनी।",
+          "show": "Sign of a: *depends on axes*",
+          "tone": "emph"
+        },
+        {
+          "say": "और zero velocity का मतलब zero acceleration नहीं है। ऊपर फेंकी गई गेंद अपने सबसे ऊँचे point पर एक पल के लिए रुकती है, फिर भी उसका acceleration gravity वाला ही रहता है।",
+          "show": "v = 0, but *a ≠ 0*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "v = dx/dt = slope of x-t tangent",
+          "a = dv/dt = slope of v-t tangent",
+          "x-t curves up: a > 0;  down: a < 0",
+          "Area under v-t = displacement"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Instantaneous velocity है d x by d t, position-time graph पर tangent का slope। Acceleration है d v by d t, velocity-time graph पर slope। ऊपर मुड़ता position graph मतलब positive acceleration, और velocity graph के नीचे का area displacement है।",
+          "show": "Graphs, *in a nutshell*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: uniformly accelerated motion की तीन equations, और उन्हें use कैसे करें।",
+          "show": "Next: *equations of motion*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-02-02-EN"
+}

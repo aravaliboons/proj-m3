@@ -1,0 +1,608 @@
+{
+  "id": "P11-01-03-HI",
+  "format": "long",
+  "title": "M, L, T से पकड़ो गलत Formula: Dimensional Analysis",
+  "sources": [
+    "NCERT Physics Part I, Units and Measurement (keph101, Reprint 2026-27): 1.4 dimensions describe the nature of a quantity; seven base quantities = seven dimensions [L], [M], [T], [A], [K], [cd], [mol]; dimensions = powers to which base quantities are raised; mechanics needs only [L], [M], [T]; volume [L^3], zero dimension in mass and time; force = mass x length / time^2 = [M L T^-2]; magnitudes not considered: change in velocity, initial, average, final velocity and speed all [L T^-1]; 1.5 dimensional formula: volume [M0 L3 T0], speed [M0 L T-1], acceleration [M0 L T-2], mass density [M L-3 T0]; dimensional equation [V] = ..., [F] = [M L T-2]; 1.6 only quantities with the same dimensions can be added or subtracted; units and dimensions treated like algebraic symbols; 1.6.1 principle of homogeneity: if the dimensions of all terms are not the same, the equation is wrong; check x = x0 + v0 t + (1/2) a t^2: every term [L]; consistency does not guarantee correctness (uncertain to the extent of dimensionless factors); arguments of trigonometric, logarithmic, exponential functions must be dimensionless; pure numbers, ratios like angle, refractive index have no dimensions; Example 1.3: (1/2) m v^2 = m g h, both sides [M L2 T-2]; Example 1.4: K = m^2 v^3 [M2 L3 T-3], (1/2) m v^2 and (3/16) m v^2 [M L2 T-2], m a [M L T-2], (1/2) m v^2 + m a no proper dimensions; (a), (c), (e) ruled out; dimensions can't choose between (b) and (d); 1.6.2 deducing relations (up to three quantities, product form): Example 1.5 pendulum T = k l^x g^y m^z, x + y = 0, -2y = 1, z = 0, so x = 1/2, y = -1/2, z = 0, T = k sqrt(l/g), actually k = 2 pi; dimensionless constants can't be found; the method can't distinguish quantities with the same dimensions"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Test a formula with no numbers",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "कोई तुम्हें एक formula देता है और तुम्हें याद नहीं कि वो सही है या नहीं। क्या एक भी number डाले बिना गलत formula पकड़ने का कोई तरीका है? है, और उसके लिए बस तीन letters चाहिए: M, L और T।",
+          "show": "Catch a wrong formula *fast*",
+          "tone": "question",
+          "audio": "videos/P11-01-03-HI/audio/s00_l00.mp3",
+          "seconds": 16.848
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज का subject है dimensions, और इनसे equations को check करना, और बनाना भी।",
+          "show": "The power of *dimensions*",
+          "audio": "videos/P11-01-03-HI/audio/s00_l01.mp3",
+          "seconds": 11.304
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Seven dimensions",
+      "data": {
+        "headers": [
+          "Base quantity",
+          "Dimension"
+        ],
+        "rows": [
+          [
+            "Length",
+            "[L]"
+          ],
+          [
+            "Mass",
+            "[M]"
+          ],
+          [
+            "Time",
+            "[T]"
+          ],
+          [
+            "Electric current",
+            "[A]"
+          ],
+          [
+            "Thermodynamic temperature",
+            "[K]"
+          ],
+          [
+            "Luminous intensity",
+            "[cd]"
+          ],
+          [
+            "Amount of substance",
+            "[mol]"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर derived quantity सात base quantities का combination है। इन्हें physical world की सात dimensions कहते हैं, और हर एक को square brackets में लिखते हैं: length L, mass M, time T, electric current A, temperature K, luminous intensity c d, और amount of substance mol।",
+          "show": "Seven base *dimensions*",
+          "tone": "key",
+          "audio": "videos/P11-01-03-HI/audio/s01_l00.mp3",
+          "seconds": 22.944
+        },
+        {
+          "say": "किसी quantity की dimensions वो powers हैं जिन पर ये base quantities raise की जाती हैं। और mechanics में हमें इनमें से सिर्फ़ तीन चाहिए: L, M और T।",
+          "show": "Mechanics: just *M, L, T*",
+          "audio": "videos/P11-01-03-HI/audio/s01_l01.mp3",
+          "seconds": 12.504
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Building a dimensional formula",
+      "data": {
+        "formula": "[F] = [M L T⁻²]",
+        "size": 110,
+        "terms": [
+          [
+            "Volume",
+            "[M⁰ L³ T⁰]"
+          ],
+          [
+            "Speed",
+            "[M⁰ L T⁻¹]"
+          ],
+          [
+            "Acceleration",
+            "[M⁰ L T⁻²]"
+          ],
+          [
+            "Mass density",
+            "[M L⁻³ T⁰]"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Volume है length गुणा breadth गुणा height: तीन lengths। तो इसकी dimensions हैं L cube, mass की power zero और time की power zero।",
+          "show": "Volume: *[M⁰ L³ T⁰]*",
+          "audio": "videos/P11-01-03-HI/audio/s02_l00.mp3",
+          "seconds": 10.632
+        },
+        {
+          "say": "Force है mass गुणा acceleration, यानी mass गुणा length भागा time square। तो force की dimensions हैं M L T की power minus दो: mass में एक, length में एक, time में minus दो।",
+          "show": "[F] = [M L T⁻²]",
+          "tone": "key",
+          "audio": "videos/P11-01-03-HI/audio/s02_l01.mp3",
+          "seconds": 15.96
+        },
+        {
+          "say": "ध्यान दो, यहाँ size से फ़र्क नहीं पड़ता, सिर्फ़ quantity की किस्म से। Initial velocity, final velocity, average velocity, velocity में change और speed, सब length भागा time हैं: L T की power minus एक।",
+          "show": "All velocities: *[L T⁻¹]*",
+          "audio": "videos/P11-01-03-HI/audio/s02_l02.mp3",
+          "seconds": 16.344
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "One rule: like with like",
+      "data": {
+        "headers": [
+          "Term",
+          "Dimensions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "x",
+            "[L]",
+            "[L]"
+          ],
+          [
+            "x₀",
+            "[L]",
+            "[L]"
+          ],
+          [
+            "v₀ t",
+            "[L T⁻¹] [T]",
+            "[L]"
+          ],
+          [
+            "½ a t²",
+            "[L T⁻²] [T²]",
+            "[L]"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "x = x₀ + v₀t + ½at²  ✓"
+      },
+      "lines": [
+        {
+          "say": "अब सबसे ज़रूरी rule। दो quantities को तभी जोड़ या घटा सकते हो जब उनकी dimensions same हों। Velocity में force नहीं जोड़ सकते। इसे principle of homogeneity of dimensions कहते हैं।",
+          "show": "Add only *like quantities*",
+          "tone": "key",
+          "audio": "videos/P11-01-03-HI/audio/s03_l00.mp3",
+          "seconds": 18.36
+        },
+        {
+          "say": "चलो test करते हैं x बराबर x nought plus v nought t plus आधा a t square। x और x nought lengths हैं। v nought t है L T की power minus एक गुणा T: एक length। आधा a t square है L T की power minus दो गुणा T square: फिर से length।",
+          "show": "Every term: *[L]*",
+          "audio": "videos/P11-01-03-HI/audio/s03_l01.mp3",
+          "seconds": 20.928
+        },
+        {
+          "say": "हर term की dimension length है, left side जैसी ही। तो equation dimensionally सही है।",
+          "show": "Dimensionally *consistent*",
+          "audio": "videos/P11-01-03-HI/audio/s03_l02.mp3",
+          "seconds": 8.184
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Is ½ m v² = m g h possible?",
+      "data": {
+        "headers": [
+          "Side",
+          "Dimensions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "½ m v²",
+            "[M] [L T⁻¹]²",
+            "[M L² T⁻²]"
+          ],
+          [
+            "m g h",
+            "[M] [L T⁻²] [L]",
+            "[M L² T⁻²]"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब शुरू वाली पहेली। Left side, आधा m v square, है M गुणा L T की power minus एक का square: M L square T की power minus दो।",
+          "show": "Left: *[M L² T⁻²]*",
+          "audio": "videos/P11-01-03-HI/audio/s04_l00.mp3",
+          "seconds": 11.664
+        },
+        {
+          "say": "Right side, m g h, है M गुणा L T की power minus दो गुणा L: ये भी M L square T की power minus दो। दोनों sides match करती हैं, तो equation test पास कर लेती है।",
+          "show": "Right: *[M L² T⁻²]*  ✓",
+          "audio": "videos/P11-01-03-HI/audio/s04_l01.mp3",
+          "seconds": 15.216
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Five guesses for kinetic energy",
+      "data": {
+        "headers": [
+          "Formula",
+          "Dimensions",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "m² v³",
+            "[M² L³ T⁻³]",
+            "✗"
+          ],
+          [
+            "m a",
+            "[M L T⁻²]",
+            "✗"
+          ],
+          [
+            "½ m v² + m a",
+            "mixed",
+            "✗"
+          ],
+          [
+            "½ m v²",
+            "[M L² T⁻²]",
+            "passes ✓"
+          ],
+          [
+            "(3/16) m v²",
+            "[M L² T⁻²]",
+            "passes ✓"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "footer": "Kinetic energy: [M L² T⁻²]"
+      },
+      "lines": [
+        {
+          "say": "Kinetic energy की dimensions हैं M L square T की power minus दो। पाँच formulas सुझाए गए हैं। m square v cube देता है M square L cube T की power minus तीन: गलत। m a देता है M L T की power minus दो: गलत।",
+          "show": "Wrong dimensions: *ruled out*",
+          "audio": "videos/P11-01-03-HI/audio/s05_l00.mp3",
+          "seconds": 19.944
+        },
+        {
+          "say": "आधा m v square plus m a, दो अलग किस्म की quantities जोड़ रहा है, तो इसकी कोई proper dimension है ही नहीं: बाहर।",
+          "show": "Mixed terms: *ruled out*",
+          "audio": "videos/P11-01-03-HI/audio/s05_l01.mp3",
+          "seconds": 9.24
+        },
+        {
+          "say": "लेकिन आधा m v square और तीन बटा सोलह m v square, दोनों पास हो जाते हैं! Dimensions नहीं बता सकतीं कि कौन सा सही है। सिर्फ़ kinetic energy की definition बता सकती है: वो है आधा m v square। तो गलत dimension वाली equation पक्का गलत है, लेकिन test पास करने से equation सही साबित नहीं होती।",
+          "show": "Passing ≠ *proved right*",
+          "tone": "emph",
+          "audio": "videos/P11-01-03-HI/audio/s05_l02.mp3",
+          "seconds": 27.072
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Building the pendulum formula",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                70
+              ],
+              [
+                480,
+                70
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                70
+              ],
+              [
+                330,
+                400
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                70
+              ],
+              [
+                442.4,
+                348.2
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 442.4,
+            "cy": 348.2,
+            "r": 30,
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 370,
+            "y": 220,
+            "t": "l",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 492.4,
+            "y": 360.2,
+            "t": "m",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                442.4,
+                388.2
+              ],
+              [
+                442.4,
+                468.2
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                442.4,
+                488.2
+              ],
+              [
+                432.4,
+                468.2
+              ],
+              [
+                452.4,
+                468.2
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 468.4,
+            "y": 458.2,
+            "t": "g",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 130,
+            "t": "T = k lˣ gʸ mᶻ",
+            "color": "#ffcc33",
+            "size": 50,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 230,
+            "t": "x + y = 0",
+            "color": "#e8ecff",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 285,
+            "t": "−2y = 1",
+            "color": "#e8ecff",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 340,
+            "t": "z = 0",
+            "color": "#e8ecff",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 440,
+            "t": "T = k √(l / g)",
+            "color": "#7ee787",
+            "size": 52,
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Assume T depends on l, g and m",
+            "line": 0
+          },
+          {
+            "t": "Equate the powers of L, T and M",
+            "line": 1
+          },
+          {
+            "t": "The mass drops out;  in fact k = 2π",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Dimensions से formula बनाया भी जा सकता है। मान लो pendulum का period T, धागे की length l, bob के mass m, और gravity के acceleration g पर depend करता है। T को लिखो k गुणा l की power x, g की power y, m की power z, जहाँ k की कोई dimension नहीं।",
+          "show": "Guess a *product form*",
+          "audio": "videos/P11-01-03-HI/audio/s06_l00.mp3",
+          "seconds": 22.536
+        },
+        {
+          "say": "दोनों तरफ़ powers match करो। Length: x plus y बराबर zero। Time: minus दो y बराबर एक। Mass: z बराबर zero। तो x है आधा, y है minus आधा, और z है zero।",
+          "show": "Match the *powers*",
+          "tone": "key",
+          "audio": "videos/P11-01-03-HI/audio/s06_l01.mp3",
+          "seconds": 18.984
+        },
+        {
+          "say": "इससे मिलता है T बराबर k गुणा l बटा g का square root। Mass पूरी तरह गायब हो गया! k की असली value दो pi है, लेकिन dimensions ये नहीं बता सकतीं।",
+          "show": "T = k √(l/g)",
+          "tone": "key",
+          "audio": "videos/P11-01-03-HI/audio/s06_l02.mp3",
+          "seconds": 14.904
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "What dimensions can't do",
+      "data": {
+        "bullets": [
+          "Can't find dimensionless constants (like 2π)",
+          "Can't tell apart quantities with the same dimensions",
+          "Arguments of sin, log, exp: dimensionless",
+          "Angle, refractive index: no dimensions"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो dimensional analysis की सीमाएँ हैं। ये दो pi जैसे शुद्ध number वाले constants नहीं निकाल सकता। और ऐसी दो quantities में फ़र्क नहीं कर सकता जिनकी dimensions इत्तेफ़ाक से same हों।",
+          "show": "Can't find *k*",
+          "audio": "videos/P11-01-03-HI/audio/s07_l00.mp3",
+          "seconds": 15.408
+        },
+        {
+          "say": "और sine, log या exponential के अंदर जो कुछ भी जाए, वो dimensionless होना चाहिए। शुद्ध numbers और एक जैसी quantities के ratios, जैसे angle या refractive index, की कोई dimension नहीं होती।",
+          "show": "Inside sin, log, exp: *no dimensions*",
+          "tone": "emph",
+          "audio": "videos/P11-01-03-HI/audio/s07_l01.mp3",
+          "seconds": 16.584
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Force: [M L T⁻²],  speed: [L T⁻¹]",
+          "Homogeneity: all terms, same dimensions",
+          "Fails → wrong;  passes → not proved",
+          "Pendulum: T = k √(l/g)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Dimensions किसी quantity में base quantities की powers हैं, जैसे force के लिए M L T की power minus दो। सिर्फ़ एक जैसी quantities जुड़ सकती हैं, तो सही equation की हर term की dimensions same होती हैं। Test fail हुआ तो equation गलत; test pass होने से इससे ज़्यादा कुछ साबित नहीं होता। और product वाले अंदाज़े से dimensions एक relation भी दे सकती हैं, जैसे pendulum का period, एक constant तक।",
+          "show": "Dimensions, *wrapped up*",
+          "tone": "quick",
+          "audio": "videos/P11-01-03-HI/audio/s08_l00.mp3",
+          "seconds": 30.408
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "That's it for today!",
+      "lines": [
+        {
+          "say": "आगे हम चलना शुरू करेंगे: speed, velocity और सीधी line में motion।",
+          "show": "Next: *motion in a line*",
+          "audio": "videos/P11-01-03-HI/audio/s09_l00.mp3",
+          "seconds": 5.832
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-01-03-HI/audio/s09_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-01-03-EN"
+}

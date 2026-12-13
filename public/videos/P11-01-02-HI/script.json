@@ -1,0 +1,608 @@
+{
+  "id": "P11-01-02-HI",
+  "format": "long",
+  "title": "Measurement के कौन से Digits सच्चे हैं? Significant Figures",
+  "sources": [
+    "NCERT Physics Part I, Units and Measurement (keph101, Reprint 2026-27): 1.3 every measurement involves errors; significant figures = reliable digits plus the first uncertain digit; pendulum period 1.62 s (1 and 6 certain, 2 uncertain, three significant figures); 287.5 cm has four; extra digits are superfluous and misleading; precision depends on least count; change of units does not change the number: 2.308 cm = 0.02308 m = 23.08 mm (four); rules: non-zero digits significant; zeros between non-zero digits significant; leading zeros in a number less than 1 not significant (0.002308); trailing zeros without decimal point not significant (123 m = 12300 cm = 123000 mm, three); trailing zeros with decimal point significant (3.500, 0.06900: four); 4.700 m = 470.0 cm = 4700 mm = 0.004700 km, still four; scientific notation a x 10^b removes the ambiguity, all zeros in a significant; order of magnitude: earth diameter 1.28e7 m (order 10^7), hydrogen atom diameter 1.06e-10 m (order 10^-10), 17 orders apart; exact numbers (2 in 2 pi r) have infinite significant figures; 1.3.1 multiplication/division: keep as many significant figures as the least; density 4.237 g / 2.51 cm^3 = 1.68804780876 -> 1.69 g cm^-3; light year 9.47e15 m from 3.00e8 m/s and 3.1557e7 s; addition/subtraction: least decimal places: 436.32 + 227.2 + 0.301 = 663.821 -> 663.8 g; 0.307 m - 0.304 m = 0.003 m; 1.3.2 rounding: 2.746 -> 2.75, 1.743 -> 1.74, 2.745 -> 2.74 (preceding digit even, drop), 2.735 -> 2.74 (odd, raise); keep one extra digit in intermediate steps: 1/9.58 = 0.104, 1/0.104 = 9.62, but 1/9.58 = 0.1044 retrieves 9.58; Example 1.2: 5.74 g / 1.2 cm^3 = 4.8 g cm^-3; 1.3.3 l = 16.2 +- 0.1 cm (0.6 %), b = 10.1 +- 0.1 cm (1 %), area 164 +- 3 cm^2; relative error of 1.02 g +- 0.01 g is 1 %, of 9.89 g +- 0.01 g is 0.1 %"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Which digits are real?",
+      "data": {
+        "emoji": "⏱️"
+      },
+      "lines": [
+        {
+          "say": "Stopwatch कहती है कि pendulum एक swing में एक point छह दो second लेता है। तीन digits। लेकिन क्या तीनों पर बराबर भरोसा कर सकते हैं? इनमें से एक थोड़ा अंदाज़ा है।",
+          "show": "1.62 s: *which digit* is a guess?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। इस बार: significant figures, यानी नापे गए number को ईमानदारी से लिखने का तरीका।",
+          "show": "Honest numbers: *significant figures*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Reliable digits plus one",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 265,
+            "y": 200,
+            "t": "1",
+            "color": "#7ee787",
+            "size": 120,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 332,
+            "y": 200,
+            "t": ".",
+            "color": "#e8ecff",
+            "size": 120,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 400,
+            "y": 200,
+            "t": "6",
+            "color": "#7ee787",
+            "size": 120,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 200,
+            "t": "2",
+            "color": "#ffcc33",
+            "size": 120,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 200,
+            "t": "s",
+            "color": "#b9c3ff",
+            "size": 80,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 320,
+            "y": 270,
+            "t": "certain",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 270,
+            "t": "uncertain",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                200,
+                220
+              ],
+              [
+                440,
+                220
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                220
+              ],
+              [
+                540,
+                220
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 420,
+            "t": "2",
+            "color": "#7ee787",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 310,
+            "y": 420,
+            "t": "8",
+            "color": "#7ee787",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 420,
+            "t": "7",
+            "color": "#7ee787",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 420,
+            "t": ".",
+            "color": "#e8ecff",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 480,
+            "y": 420,
+            "t": "5",
+            "color": "#ffcc33",
+            "size": 80,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 580,
+            "y": 420,
+            "t": "cm",
+            "color": "#b9c3ff",
+            "size": 56,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 200,
+            "t": "3 significant",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 830,
+            "y": 410,
+            "t": "4 significant",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Significant figures show the precision of a measurement",
+            "line": 0
+          },
+          {
+            "t": "More digits than measured: misleading",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर measurement में कुछ error होती है। इसलिए हम वो सारे digits लिखते हैं जो पक्के पता हैं, और साथ में पहला uncertain digit। ये सब मिलकर significant figures हैं। एक point छह दो second में एक और छह पक्के हैं, और दो uncertain है: तीन significant figures।",
+          "show": "Reliable + *first uncertain*",
+          "tone": "key"
+        },
+        {
+          "say": "दो सौ सत्तासी point पाँच centimetre की length में चार हैं: दो, आठ और सात पक्के, और पाँच uncertain। इससे ज़्यादा digits लिखना ज़्यादा accurate नहीं है। ये गुमराह करता है, क्योंकि ये ऐसी precision का दावा करता है जो तुम्हारे पास थी ही नहीं।",
+          "show": "Extra digits *mislead*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Counting the digits",
+      "data": {
+        "headers": [
+          "Number",
+          "Rule",
+          "Sig. figures"
+        ],
+        "rows": [
+          [
+            "2.308",
+            "non-zero digits and zeros between them",
+            "4"
+          ],
+          [
+            "0.002308",
+            "leading zeros don't count",
+            "4"
+          ],
+          [
+            "12300",
+            "trailing zeros, no decimal point",
+            "3"
+          ],
+          [
+            "3.500",
+            "trailing zeros after a decimal point",
+            "4"
+          ],
+          [
+            "0.06900",
+            "both rules together",
+            "4"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब गिनने के rules। सारे non-zero digits गिने जाते हैं, और दो non-zero digits के बीच फँसे zeros भी। तो दो point तीन zero आठ में चार significant figures हैं।",
+          "show": "Non-zero and *sandwiched zeros*",
+          "tone": "key"
+        },
+        {
+          "say": "एक से छोटे number में, decimal point के बाद लेकिन पहले non-zero digit से पहले वाले zeros नहीं गिने जाते। Zero point zero zero दो तीन zero आठ में भी चार ही हैं।",
+          "show": "Leading zeros: *don't count*"
+        },
+        {
+          "say": "बिना decimal point वाले number के आखिरी zeros नहीं गिने जाते: बारह हज़ार तीन सौ centimetre में तीन हैं। लेकिन decimal point के बाद वाले आखिरी zeros गिने जाते हैं: तीन point पाँच zero zero में चार हैं।",
+          "show": "Trailing zeros: *it depends*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Changing units changes nothing",
+      "data": {
+        "headers": [
+          "Written as",
+          "Looks like",
+          "Really"
+        ],
+        "rows": [
+          [
+            "4.700 m",
+            "4",
+            "4"
+          ],
+          [
+            "470.0 cm",
+            "4",
+            "4"
+          ],
+          [
+            "4700 mm",
+            "2 ?!",
+            "4"
+          ],
+          [
+            "4.700 × 10³ mm",
+            "4",
+            "4"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Unit बदलने से significant figures की गिनती कभी नहीं बदल सकती। चार point सात zero zero metre है चार सौ सत्तर point zero centimetre: फिर भी चार figures।",
+          "show": "Units can't change *the count*",
+          "tone": "key"
+        },
+        {
+          "say": "लेकिन चार हज़ार सात सौ millimetre लिखो, तो आखिरी zeros की वजह से सिर्फ़ दो लगते हैं। यही trap है। इलाज है scientific notation: चार point सात zero zero गुणा दस की power तीन millimetre। इस form में base number का हर digit significant है, और दस की power से कोई फ़र्क नहीं पड़ता।",
+          "show": "Cure: *scientific notation*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Order of magnitude",
+      "data": {
+        "formula": "a × 10ᵇ   (1 ≤ a < 10)",
+        "size": 96,
+        "terms": [
+          [
+            "Earth's diameter",
+            "1.28 × 10⁷ m"
+          ],
+          [
+            "Hydrogen atom",
+            "1.06 × 10⁻¹⁰ m"
+          ],
+          [
+            "Difference",
+            "17 orders of magnitude"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Scientific notation में number होता है a गुणा दस की power b, जहाँ a एक और दस के बीच है। मोटे अंदाज़े के लिए a को एक या दस पर round करो; फिर power b ही order of magnitude है।",
+          "show": "a × 10ᵇ → *order 10ᵇ*"
+        },
+        {
+          "say": "धरती का diameter, एक point दो आठ गुणा दस की power सात metre, order दस की power सात का है। Hydrogen atom, लगभग एक point zero छह गुणा दस की power minus दस metre, order दस की power minus दस का है। धरती सत्रह orders of magnitude बड़ी है!",
+          "show": "Earth vs atom: *17 orders*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Multiply or divide",
+      "data": {
+        "headers": [
+          "Calculation",
+          "Calculator",
+          "Report"
+        ],
+        "rows": [
+          [
+            "4.237 g ÷ 2.51 cm³",
+            "1.68804780876…",
+            "1.69 g cm⁻³"
+          ],
+          [
+            "5.74 g ÷ 1.2 cm³",
+            "4.7833…",
+            "4.8 g cm⁻³"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "The answer can't be more precise than the weakest input"
+      },
+      "lines": [
+        {
+          "say": "Multiply या divide करते समय, उतने significant figures रखो जितने सबसे कम figures वाले input में हैं। चार point दो तीन सात gram mass को दो point पाँच एक cubic centimetre volume से भाग दो, तो calculator देता है एक point छह आठ आठ zero चार सात आठ वगैरह। Report करो एक point छह नौ gram per cubic centimetre: तीन figures।",
+          "show": "Fewest *significant figures*",
+          "tone": "key"
+        },
+        {
+          "say": "पाँच point सात चार gram, एक point दो cubic centimetre में? Volume में सिर्फ़ दो figures हैं, तो density है चार point आठ gram per cubic centimetre।",
+          "show": "5.74 ÷ 1.2 → *4.8*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Add or subtract",
+      "data": {
+        "headers": [
+          "Calculation",
+          "On paper",
+          "Report"
+        ],
+        "rows": [
+          [
+            "436.32 + 227.2 + 0.301 g",
+            "663.821",
+            "663.8 g"
+          ],
+          [
+            "0.307 m − 0.304 m",
+            "0.003",
+            "3 × 10⁻³ m"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "जोड़ने और घटाने का rule अलग है: significant figures नहीं, decimal places गिनो। चार सौ छत्तीस point तीन दो, plus दो सौ सत्ताईस point दो, plus zero point तीन zero एक gram, काग़ज़ पर आता है छह सौ तिरसठ point आठ दो एक।",
+          "show": "Count *decimal places*",
+          "tone": "key"
+        },
+        {
+          "say": "लेकिन दो सौ सत्ताईस point दो सिर्फ़ एक decimal place तक पता है, तो sum है छह सौ तिरसठ point आठ gram। और zero point तीन zero सात minus zero point तीन zero चार metre है zero point zero zero तीन metre। घटाने में significant figures कम हो सकते हैं।",
+          "show": "Sum: *663.8 g*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rounding off",
+      "data": {
+        "headers": [
+          "Number",
+          "To 3 figures",
+          "Why"
+        ],
+        "rows": [
+          [
+            "2.746",
+            "2.75",
+            "dropped 6 > 5"
+          ],
+          [
+            "1.743",
+            "1.74",
+            "dropped 3 < 5"
+          ],
+          [
+            "2.745",
+            "2.74",
+            "5 after even 4: drop"
+          ],
+          [
+            "2.735",
+            "2.74",
+            "5 after odd 3: raise"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "footer": "1/9.58 → 0.104 → 9.62, but 0.1044 → 9.58"
+      },
+      "lines": [
+        {
+          "say": "Round off करने के लिए, जो digit हटा रहे हो उसे देखो। पाँच से ज़्यादा: उससे पहले वाला digit एक बढ़ाओ, तो दो point सात चार छह बनता है दो point सात पाँच। पाँच से कम: वैसा ही छोड़ दो, तो एक point सात चार तीन बनता है एक point सात चार।",
+          "show": "Above 5 up, *below 5 stays*"
+        },
+        {
+          "say": "ठीक पाँच? अगर पहले वाला digit even है, तो बस पाँच हटा दो: दो point सात चार पाँच बनता है दो point सात चार। अगर odd है, तो उसे बढ़ाओ: दो point सात तीन पाँच भी बनता है दो point सात चार।",
+          "show": "Exactly 5: *even stays, odd up*",
+          "tone": "emph"
+        },
+        {
+          "say": "लंबी calculation में बीच के steps में एक extra digit रखो। एक भागा नौ point पाँच आठ, round करके zero point एक zero चार, वापस बनता है नौ point छह दो। Zero point एक zero चार चार रखो, तो वापस नौ point पाँच आठ मिलता है।",
+          "show": "Keep *one extra digit*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Uncertainty in a result",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Value",
+          "Error"
+        ],
+        "rows": [
+          [
+            "Length l",
+            "16.2 ± 0.1 cm",
+            "0.6 %"
+          ],
+          [
+            "Breadth b",
+            "10.1 ± 0.1 cm",
+            "1 %"
+          ],
+          [
+            "Area l × b",
+            "164 ± 3 cm²",
+            "1.6 %"
+          ],
+          [
+            "1.02 g ± 0.01 g",
+            "relative error",
+            "1 %"
+          ],
+          [
+            "9.89 g ± 0.01 g",
+            "relative error",
+            "0.1 %"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Metre scale से नापी गई एक sheet सोलह point दो plus minus zero point एक centimetre लंबी है, लगभग zero point छह percent, और दस point एक plus minus zero point एक चौड़ी, लगभग एक percent।",
+          "show": "Each reading has *± error*"
+        },
+        {
+          "say": "इन्हें multiply करो तो percentage errors जुड़ जाती हैं, लगभग एक point छह percent। इसलिए area लिखा जाता है एक सौ चौंसठ plus minus तीन square centimetre।",
+          "show": "Area: *164 ± 3 cm²*",
+          "tone": "key"
+        },
+        {
+          "say": "और वही plus minus zero point zero एक gram, एक point zero दो gram पर एक percent error है, लेकिन नौ point आठ नौ gram पर सिर्फ़ zero point एक percent।",
+          "show": "Same ±, *different* % error"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Reliable digits + first uncertain digit",
+          "Leading zeros: no;  trailing after a point: yes",
+          "× ÷ : fewest significant figures",
+          "+ − : fewest decimal places",
+          "Exactly 5: even stays, odd goes up"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Significant figures हैं भरोसेमंद digits plus एक uncertain digit। शुरू के zeros कभी नहीं गिने जाते; आखिरी zeros सिर्फ़ decimal point के बाद गिने जाते हैं; scientific notation शक दूर करता है। Multiply या divide: सबसे कम significant figures। Add या subtract: सबसे कम decimal places। पाँच को even पड़ोसी की तरफ़ round करो, और बीच में एक extra digit रखो।",
+          "show": "Trustworthy digits: *the rules*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: dimensions, ये जाँचने का तेज़ तरीका कि कोई formula सही हो भी सकता है या नहीं।",
+          "show": "Next: *dimensions*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-01-02-EN"
+}

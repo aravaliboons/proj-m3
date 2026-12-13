@@ -1,0 +1,268 @@
+{
+  "id": "P11-02-S02-HI",
+  "format": "short",
+  "title": "Speed दोगुनी, रुकने की दूरी चार गुना! Stopping Distance",
+  "sources": [
+    "NCERT Physics Part I, Motion in a Straight Line (keph102, Reprint 2026-27): Example 2.6 stopping distance = distance travelled after the brakes are applied, depends on initial velocity v0 and deceleration; from v^2 = v0^2 + 2 a x with v = 0: ds = -v0^2 / 2a; proportional to the square of the initial velocity; doubling the initial velocity increases the stopping distance by a factor of 4 (same deceleration); car data: 10 m, 20 m, 34 m, 50 m at 11, 15, 20, 25 m/s, nearly consistent; important for speed limits, e.g. school zones"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Twice as fast, how far to stop?",
+      "data": {
+        "emoji": "🛑"
+      },
+      "lines": [
+        {
+          "say": "दोगुनी तेज़ी से गाड़ी चलाओ, तो शायद लगे कि रुकने के लिए दोगुनी दूरी चाहिए। Physics कहती है हालत इससे कहीं ज़्यादा खराब है।",
+          "show": "2× speed = 2× distance? *No!*",
+          "tone": "question",
+          "audio": "videos/P11-02-S02-HI/audio/s00_l00.mp3",
+          "seconds": 10.752
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The square law",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 40,
+            "y": 90,
+            "t": "speed v",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40,
+                120
+              ],
+              [
+                190,
+                120
+              ],
+              [
+                190,
+                180
+              ],
+              [
+                40,
+                180
+              ]
+            ],
+            "fill": "#4fd1ff66",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 210,
+            "y": 162,
+            "t": "d",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 40,
+            "y": 290,
+            "t": "speed 2v",
+            "color": "#ff6b6b",
+            "size": 36,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40,
+                320
+              ],
+              [
+                640,
+                320
+              ],
+              [
+                640,
+                380
+              ],
+              [
+                40,
+                380
+              ]
+            ],
+            "fill": "#ff6b6b66",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 290,
+            "t": "4d",
+            "color": "#ff6b6b",
+            "size": 44,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                190,
+                316
+              ],
+              [
+                190,
+                384
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                340,
+                316
+              ],
+              [
+                340,
+                384
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                490,
+                316
+              ],
+              [
+                490,
+                384
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          }
+        ],
+        "view": [
+          700,
+          420
+        ],
+        "tags": [
+          {
+            "t": "Same brakes, same deceleration",
+            "line": 0
+          },
+          {
+            "t": "2v → 4d",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Brake लगाते समय car की velocity zero होने तक deceleration होता है। v square बराबर v nought square plus दो a x में v को zero रखो, तो stopping distance है v nought square भागा दोगुना deceleration।",
+          "show": "d = v₀² / 2|a|",
+          "tone": "key",
+          "audio": "videos/P11-02-S02-HI/audio/s01_l00.mp3",
+          "seconds": 17.376
+        },
+        {
+          "say": "दूरी speed के square पर depend करती है। तो same brakes के साथ speed दोगुनी करने पर stopping distance चार गुना हो जाती है।",
+          "show": "Double speed → *4× distance*",
+          "tone": "emph",
+          "audio": "videos/P11-02-S02-HI/audio/s01_l01.mp3",
+          "seconds": 11.472
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Real braking tests",
+      "data": {
+        "headers": [
+          "Speed",
+          "Braking distance"
+        ],
+        "rows": [
+          [
+            "11 m/s",
+            "10 m"
+          ],
+          [
+            "15 m/s",
+            "20 m"
+          ],
+          [
+            "20 m/s",
+            "34 m"
+          ],
+          [
+            "25 m/s",
+            "50 m"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक car के braking tests इस rule से काफ़ी मेल खाते हैं: ग्यारह metre per second पर दस metre, लेकिन पच्चीस पर पचास metre। इसीलिए schools के पास speed limits सख़्त होती हैं।",
+          "show": "11 m/s: 10 m;  *25 m/s: 50 m*",
+          "audio": "videos/P11-02-S02-HI/audio/s02_l00.mp3",
+          "seconds": 14.016
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Stopping distance",
+      "lines": [
+        {
+          "say": "इसके पीछे की तीन equations of motion channel पर हमारे full lesson में हैं।",
+          "show": "Full lesson on *our channel*",
+          "audio": "videos/P11-02-S02-HI/audio/s03_l00.mp3",
+          "seconds": 6.336
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-02-S02-HI/audio/s03_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-02-S02-EN"
+}

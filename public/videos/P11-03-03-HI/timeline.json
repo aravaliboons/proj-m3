@@ -1,0 +1,1818 @@
+{
+  "id": "P11-03-03-HI",
+  "format": "long",
+  "title": "फेंकी हर गेंद Parabola ही क्यों बनाती है? Projectile Motion",
+  "sources": [
+    "NCERT Physics Part I, Motion in a Plane (keph103, Reprint 2026-27): 3.8 constant acceleration in a plane: v = v0 + a t, r = r0 + v0 t + (1/2) a t^2, in components x = x0 + v0x t + (1/2) ax t^2, y = y0 + v0y t + (1/2) ay t^2: motion in a plane = two separate simultaneous one-dimensional motions along perpendicular directions; 3.9 projectile = object in flight after being thrown or projected (football, cricket ball, baseball); horizontal component without acceleration, vertical with constant acceleration due to gravity; Galileo stated this independence (1632); air resistance neglected; a = -g j: ax = 0, ay = -g; v0x = v0 cos theta0, v0y = v0 sin theta0; x = (v0 cos theta0) t, y = (v0 sin theta0) t - (1/2) g t^2; vx = v0 cos theta0 (constant), vy = v0 sin theta0 - g t, vy = 0 at maximum height; path y = (tan theta0) x - g x^2 / [2 (v0 cos theta0)^2], of form y = a x + b x^2: a parabola; tm = v0 sin theta0 / g; time of flight Tf = 2 v0 sin theta0 / g = 2 tm (symmetry); hm = (v0 sin theta0)^2 / 2g; range R = v0^2 sin 2theta0 / g, maximum at 45 degrees, Rm = v0^2 / g; Example 3.6: angles 45 + alpha and 45 - alpha give equal ranges; Example 3.7: stone thrown horizontally at 15 m/s from a 490 m cliff: t = 10 s, vy = -98 m/s, speed 99 m/s; Example 3.8: cricket ball 28 m/s at 30 degrees: hm = 10.0 m, Tf = 2.9 s, R = 69 m"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Why always that curve?",
+      "data": {
+        "emoji": "🏏"
+      },
+      "lines": [
+        {
+          "say": "Cricket ball फेंको, football को kick करो, पत्थर उछालो: रास्ता हमेशा एक जैसे सुंदर मेहराब में मुड़ता है। ये shape ही क्यों, और ये कितना ऊँचा और कितना दूर जाएगा?",
+          "show": "Same *arch*, every throw?",
+          "tone": "question",
+          "audio": "videos/P11-03-03-HI/audio/s00_l00.mp3",
+          "seconds": 13.176
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: projectile motion, उसका रास्ता, उसकी ऊँचाई और उसकी range।",
+          "show": "Projectile *motion*",
+          "audio": "videos/P11-03-03-HI/audio/s00_l01.mp3",
+          "seconds": 10.512
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Two motions at once",
+      "data": {
+        "formula": "r = r₀ + v₀t + ½at²",
+        "size": 96,
+        "terms": [
+          [
+            "x",
+            "x₀ + v₀ₓt + ½aₓt²"
+          ],
+          [
+            "y",
+            "y₀ + v₀ᵧt + ½aᵧt²"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "जब plane में acceleration constant हो, तो vector equations बिल्कुल सीधी line वाली जैसी दिखती हैं: v बराबर v nought plus a t, और r बराबर r nought plus v nought t plus आधा a t square।",
+          "show": "r = r₀ + v₀t + ½at²",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s01_l00.mp3",
+          "seconds": 16.008
+        },
+        {
+          "say": "Components में लिखो तो x वाला motion और y वाला motion एक-दूसरे पर असर नहीं डालते। तो plane में motion बस दो अलग सीधी line वाले motions हैं, जो एक ही समय पर, perpendicular दिशाओं में हो रहे हैं।",
+          "show": "x and y: *independent*",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s01_l01.mp3",
+          "seconds": 17.88
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Launching a projectile",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                430
+              ],
+              [
+                882.0,
+                430.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                900,
+                430
+              ],
+              [
+                882.0,
+                439.0
+              ],
+              [
+                882.0,
+                421.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                440
+              ],
+              [
+                180.0,
+                68.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180,
+                50
+              ],
+              [
+                189.0,
+                68.0
+              ],
+              [
+                171.0,
+                68.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 472,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 164,
+            "y": 60,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                430
+              ],
+              [
+                354.8,
+                221.6
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                372.8,
+                200.2
+              ],
+              [
+                365.6,
+                230.6
+              ],
+              [
+                344.1,
+                212.6
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 246.4,
+            "y": 295.1,
+            "t": "v₀",
+            "color": "#ffcc33",
+            "size": 42,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 180,
+            "cy": 430,
+            "r": 90,
+            "a0": -50,
+            "a1": 0,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 410,
+            "t": "θ₀",
+            "color": "#ff6b6b",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                372.8,
+                200.2
+              ],
+              [
+                372.8,
+                430
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                372.8,
+                200.2
+              ],
+              [
+                180,
+                200.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                430
+              ],
+              [
+                348.8,
+                430.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 8,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                372.8,
+                430
+              ],
+              [
+                348.8,
+                442.0
+              ],
+              [
+                348.8,
+                418.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 392.8,
+            "y": 476,
+            "t": "v₀ cos θ₀",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                430
+              ],
+              [
+                180.0,
+                224.2
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 8,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180,
+                200.2
+              ],
+              [
+                192.0,
+                224.2
+              ],
+              [
+                168.0,
+                224.2
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 160,
+            "y": 190.2,
+            "t": "v₀ sin θ₀",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                720,
+                120
+              ],
+              [
+                720.0,
+                236.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                260
+              ],
+              [
+                708.0,
+                236.0
+              ],
+              [
+                732.0,
+                236.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 750.0,
+            "y": 190.0,
+            "t": "g",
+            "color": "#ff6b6b",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 320,
+            "t": "aₓ = 0,  aᵧ = −g",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Air resistance neglected",
+            "line": 0
+          },
+          {
+            "t": "Horizontal: no acceleration;  vertical: −g",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Projectile कोई भी object है जो फेंके जाने के बाद हवा में उड़ रहा है। हवा का resistance ignore करके, उसे speed v nought से angle theta nought पर launch करो।",
+          "show": "Launch: *v₀ at θ₀*",
+          "audio": "videos/P11-03-03-HI/audio/s02_l00.mp3",
+          "seconds": 12.48
+        },
+        {
+          "say": "Launch velocity को बाँटो: horizontally v nought cos theta nought, और vertically v nought sin theta nought।",
+          "show": "Split into *components*",
+          "audio": "videos/P11-03-03-HI/audio/s02_l01.mp3",
+          "seconds": 7.824
+        },
+        {
+          "say": "उड़ान शुरू होने के बाद सिर्फ़ gravity का acceleration है, सीधा नीचे: horizontally zero, vertically minus g। Galileo ने सबसे पहले बताया कि ये दोनों motions independent हैं।",
+          "show": "aₓ = 0,  *aᵧ = −g*",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s02_l02.mp3",
+          "seconds": 16.296
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Velocity along the flight",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                440
+              ],
+              [
+                920,
+                440
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                440.0
+              ],
+              [
+                120,
+                414.6
+              ],
+              [
+                140,
+                390.6
+              ],
+              [
+                160,
+                367.8
+              ],
+              [
+                180,
+                346.4
+              ],
+              [
+                200,
+                326.2
+              ],
+              [
+                220,
+                307.4
+              ],
+              [
+                240,
+                289.9
+              ],
+              [
+                260,
+                273.6
+              ],
+              [
+                280,
+                258.6
+              ],
+              [
+                300,
+                245.0
+              ],
+              [
+                320,
+                232.7
+              ],
+              [
+                340,
+                221.6
+              ],
+              [
+                360,
+                211.8
+              ],
+              [
+                380,
+                203.4
+              ],
+              [
+                400,
+                196.2
+              ],
+              [
+                420,
+                190.4
+              ],
+              [
+                440,
+                185.8
+              ],
+              [
+                460,
+                182.6
+              ],
+              [
+                480,
+                180.6
+              ],
+              [
+                500,
+                180.0
+              ],
+              [
+                520,
+                180.6
+              ],
+              [
+                540,
+                182.6
+              ],
+              [
+                560,
+                185.8
+              ],
+              [
+                580,
+                190.4
+              ],
+              [
+                600,
+                196.2
+              ],
+              [
+                620,
+                203.4
+              ],
+              [
+                640,
+                211.8
+              ],
+              [
+                660,
+                221.6
+              ],
+              [
+                680,
+                232.7
+              ],
+              [
+                700,
+                245.0
+              ],
+              [
+                720,
+                258.6
+              ],
+              [
+                740,
+                273.6
+              ],
+              [
+                760,
+                289.9
+              ],
+              [
+                780,
+                307.4
+              ],
+              [
+                800,
+                326.2
+              ],
+              [
+                820,
+                346.4
+              ],
+              [
+                840,
+                367.8
+              ],
+              [
+                860,
+                390.6
+              ],
+              [
+                880,
+                414.6
+              ],
+              [
+                900,
+                440.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                160,
+                367.8
+              ],
+              [
+                236.6,
+                283.2
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                268.4
+              ],
+              [
+                244.0,
+                289.9
+              ],
+              [
+                229.2,
+                276.5
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                160,
+                367.8
+              ],
+              [
+                234.0,
+                367.8
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                367.8
+              ],
+              [
+                234.0,
+                375.8
+              ],
+              [
+                234.0,
+                359.8
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                160,
+                367.8
+              ],
+              [
+                160.0,
+                284.4
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160,
+                268.4
+              ],
+              [
+                168.0,
+                284.4
+              ],
+              [
+                152.0,
+                284.4
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                227.0
+              ],
+              [
+                402.5,
+                186.9
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                420,
+                177.2
+              ],
+              [
+                407.3,
+                195.7
+              ],
+              [
+                397.7,
+                178.2
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                227.0
+              ],
+              [
+                404.0,
+                227.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                420,
+                227.0
+              ],
+              [
+                404.0,
+                235.0
+              ],
+              [
+                404.0,
+                219.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                227.0
+              ],
+              [
+                330.0,
+                193.2
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                177.2
+              ],
+              [
+                338.0,
+                193.2
+              ],
+              [
+                322.0,
+                193.2
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                180.0
+              ],
+              [
+                570.0,
+                180.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                590,
+                180.0
+              ],
+              [
+                570.0,
+                190.0
+              ],
+              [
+                570.0,
+                170.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                180.0
+              ],
+              [
+                574.0,
+                180.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                590,
+                180.0
+              ],
+              [
+                574.0,
+                188.0
+              ],
+              [
+                574.0,
+                172.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670,
+                227.0
+              ],
+              [
+                742.5,
+                267.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                760,
+                276.7
+              ],
+              [
+                737.7,
+                275.8
+              ],
+              [
+                747.3,
+                258.3
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670,
+                227.0
+              ],
+              [
+                744.0,
+                227.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                760,
+                227.0
+              ],
+              [
+                744.0,
+                235.0
+              ],
+              [
+                744.0,
+                219.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670,
+                227.0
+              ],
+              [
+                670.0,
+                260.7
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                670,
+                276.7
+              ],
+              [
+                662.0,
+                260.7
+              ],
+              [
+                678.0,
+                260.7
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                840,
+                367.8
+              ],
+              [
+                916.6,
+                452.5
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                930,
+                467.3
+              ],
+              [
+                909.2,
+                459.2
+              ],
+              [
+                924.0,
+                445.8
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                840,
+                367.8
+              ],
+              [
+                914.0,
+                367.8
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                930,
+                367.8
+              ],
+              [
+                914.0,
+                375.8
+              ],
+              [
+                914.0,
+                359.8
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                840,
+                367.8
+              ],
+              [
+                840.0,
+                451.3
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                840,
+                467.3
+              ],
+              [
+                832.0,
+                451.3
+              ],
+              [
+                848.0,
+                451.3
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 120,
+            "t": "vᵧ = 0 at the top",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 492,
+            "t": "vₓ (blue) never changes",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Velocity is always along the path",
+            "line": 0
+          },
+          {
+            "t": "Top: vᵧ = 0;  vₓ unchanged",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो x बराबर v nought cos theta nought गुणा t, और y बराबर v nought sin theta nought गुणा t, minus आधा g t square। Horizontal velocity पूरे रास्ते constant रहती है।",
+          "show": "vₓ = v₀ cos θ₀ *constant*",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s03_l00.mp3",
+          "seconds": 15.456
+        },
+        {
+          "say": "Vertical velocity, v nought sin theta nought minus g t, ऊपर जाते हुए घटती है, बिल्कुल top पर zero हो जाती है, और लौटते हुए नीचे की तरफ़ बढ़ती है।",
+          "show": "vᵧ = v₀ sin θ₀ − gt",
+          "audio": "videos/P11-03-03-HI/audio/s03_l01.mp3",
+          "seconds": 12.096
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The path is a parabola",
+      "data": {
+        "formula": "y = (tan θ₀) x − g x² / [2 (v₀ cos θ₀)²]",
+        "size": 72,
+        "terms": [
+          [
+            "Form",
+            "y = a x + b x²"
+          ],
+          [
+            "Shape",
+            "parabola"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "x और y equations के बीच से time हटाओ, तो रास्ता मिलता है: y बराबर tan theta nought गुणा x, minus g x square बटा दो गुणा v nought cos theta nought का square।",
+          "show": "Eliminate *t*",
+          "audio": "videos/P11-03-03-HI/audio/s04_l00.mp3",
+          "seconds": 12.96
+        },
+        {
+          "say": "क्योंकि g, theta nought और v nought constants हैं, इसका form है y बराबर a x plus b x square। ये parabola है। हवा के resistance के बिना हर projectile parabola पर चलता है।",
+          "show": "y = ax + bx²: *parabola*",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s04_l01.mp3",
+          "seconds": 17.712
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Time up, time of flight",
+      "data": {
+        "formula": "T = 2 v₀ sin θ₀ / g = 2 tₘ",
+        "size": 88,
+        "terms": [
+          [
+            "Time to the top, tₘ",
+            "v₀ sin θ₀ / g"
+          ],
+          [
+            "Why twice?",
+            "the path is symmetric"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "सबसे ऊँचे point पर vertical velocity zero होती है। v nought sin theta nought minus g t को zero रखने से top तक पहुँचने का time मिलता है: t m बराबर v nought sin theta nought बटा g।",
+          "show": "tₘ = v₀ sin θ₀ / g",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s05_l00.mp3",
+          "seconds": 16.416
+        },
+        {
+          "say": "ये जानने के लिए कि कब गिरेगा, y को फिर zero रखो। Time of flight, T f, है दो v nought sin theta nought बटा g: top तक के time का ठीक दोगुना, जैसा parabola की symmetry से उम्मीद थी।",
+          "show": "Flight time = *2 tₘ*",
+          "audio": "videos/P11-03-03-HI/audio/s05_l01.mp3",
+          "seconds": 15.144
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Height and range",
+      "data": {
+        "formula": "R = v₀² sin 2θ₀ / g",
+        "size": 100,
+        "terms": [
+          [
+            "Maximum height, hₘ",
+            "(v₀ sin θ₀)² / 2g"
+          ],
+          [
+            "Maximum range, Rₘ",
+            "v₀²/g  (at θ₀ = 45°)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "t m को y equation में रखने से maximum height मिलती है: h m बराबर v nought sin theta nought का square, बटा दो g।",
+          "show": "hₘ = (v₀ sin θ₀)² / 2g",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s06_l00.mp3",
+          "seconds": 10.296
+        },
+        {
+          "say": "Horizontal range है horizontal speed गुणा time of flight। इससे मिलता है R बराबर v nought square sin दो theta nought बटा g।",
+          "show": "R = v₀² sin 2θ₀ / g",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s06_l01.mp3",
+          "seconds": 11.424
+        },
+        {
+          "say": "Sine दो theta nought सबसे बड़ा, यानी एक, तब होता है जब theta nought पैंतालीस degree हो। तो किसी दी गई launch speed के लिए पैंतालीस degree maximum range देता है, v nought square बटा g।",
+          "show": "Max range at *45°*",
+          "tone": "emph",
+          "audio": "videos/P11-03-03-HI/audio/s06_l02.mp3",
+          "seconds": 16.104
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A cricket ball at thirty degrees",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Formula",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Maximum height",
+            "(v₀ sin θ₀)² / 2g",
+            "10.0 m"
+          ],
+          [
+            "Time of flight",
+            "2 v₀ sin θ₀ / g",
+            "2.9 s"
+          ],
+          [
+            "Range",
+            "v₀² sin 2θ₀ / g",
+            "69 m"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ],
+        "footer": "v₀ = 28 m/s,  θ₀ = 30°,  g = 9.8 m/s²"
+      },
+      "lines": [
+        {
+          "say": "चलो आज़माते हैं। एक cricket ball अट्ठाईस metre per second से, horizontal से तीस degree ऊपर फेंकी जाती है। g को नौ point आठ लो।",
+          "show": "28 m/s at *30°*",
+          "audio": "videos/P11-03-03-HI/audio/s07_l00.mp3",
+          "seconds": 12.912
+        },
+        {
+          "say": "Maximum height है चौदह square बटा दो गुणा नौ point आठ: दस metre। उसी level पर वापस आने का time है अट्ठाईस बटा नौ point आठ, लगभग दो point नौ second। और range है अट्ठाईस square गुणा sine साठ बटा नौ point आठ: लगभग उनहत्तर metre।",
+          "show": "10 m high, *69 m* away",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s07_l01.mp3",
+          "seconds": 21.528
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Off the edge of a cliff",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                100,
+                50
+              ],
+              [
+                300,
+                50
+              ],
+              [
+                300,
+                442.0
+              ],
+              [
+                100,
+                442.0
+              ]
+            ],
+            "fill": "#b9c3ff22",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                442.0
+              ],
+              [
+                920,
+                442.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 250.0,
+            "t": "490 m",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                50
+              ],
+              [
+                398.0,
+                50.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                420,
+                50
+              ],
+              [
+                398.0,
+                61.0
+              ],
+              [
+                398.0,
+                39.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 360.0,
+            "y": 28.0,
+            "t": "15 m/s",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                50.0
+              ],
+              [
+                302.4,
+                50.2
+              ],
+              [
+                304.8,
+                50.6
+              ],
+              [
+                307.2,
+                51.4
+              ],
+              [
+                309.6,
+                52.5
+              ],
+              [
+                312.0,
+                53.9
+              ],
+              [
+                314.4,
+                55.6
+              ],
+              [
+                316.8,
+                57.7
+              ],
+              [
+                319.2,
+                60.0
+              ],
+              [
+                321.6,
+                62.7
+              ],
+              [
+                324.0,
+                65.7
+              ],
+              [
+                326.4,
+                69.0
+              ],
+              [
+                328.8,
+                72.6
+              ],
+              [
+                331.2,
+                76.5
+              ],
+              [
+                333.6,
+                80.7
+              ],
+              [
+                336.0,
+                85.3
+              ],
+              [
+                338.4,
+                90.1
+              ],
+              [
+                340.8,
+                95.3
+              ],
+              [
+                343.2,
+                100.8
+              ],
+              [
+                345.6,
+                106.6
+              ],
+              [
+                348.0,
+                112.7
+              ],
+              [
+                350.4,
+                119.1
+              ],
+              [
+                352.8,
+                125.9
+              ],
+              [
+                355.2,
+                132.9
+              ],
+              [
+                357.6,
+                140.3
+              ],
+              [
+                360.0,
+                148.0
+              ],
+              [
+                362.4,
+                156.0
+              ],
+              [
+                364.8,
+                164.3
+              ],
+              [
+                367.2,
+                172.9
+              ],
+              [
+                369.6,
+                181.9
+              ],
+              [
+                372.0,
+                191.1
+              ],
+              [
+                374.4,
+                200.7
+              ],
+              [
+                376.8,
+                210.6
+              ],
+              [
+                379.2,
+                220.8
+              ],
+              [
+                381.6,
+                231.3
+              ],
+              [
+                384.0,
+                242.1
+              ],
+              [
+                386.4,
+                253.2
+              ],
+              [
+                388.8,
+                264.7
+              ],
+              [
+                391.2,
+                276.4
+              ],
+              [
+                393.6,
+                288.5
+              ],
+              [
+                396.0,
+                300.9
+              ],
+              [
+                398.4,
+                313.6
+              ],
+              [
+                400.8,
+                326.6
+              ],
+              [
+                403.2,
+                339.9
+              ],
+              [
+                405.6,
+                353.6
+              ],
+              [
+                408.0,
+                367.5
+              ],
+              [
+                410.4,
+                381.8
+              ],
+              [
+                412.8,
+                396.4
+              ],
+              [
+                415.2,
+                411.3
+              ],
+              [
+                417.6,
+                426.5
+              ],
+              [
+                420.0,
+                442.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 420.0,
+            "y": 442.0,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 420.0,
+            "y": 486.0,
+            "t": "t = 10 s",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420.0,
+                302.0
+              ],
+              [
+                437.7,
+                417.5
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                441.0,
+                439.2
+              ],
+              [
+                426.8,
+                419.1
+              ],
+              [
+                448.5,
+                415.8
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 480.0,
+            "y": 332.0,
+            "t": "vᵧ = −98 m/s",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 480.0,
+            "y": 382.0,
+            "t": "speed ≈ 99 m/s",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "vₓ stays 15 m/s;  vertically: free fall",
+            "line": 0
+          },
+          {
+            "t": "490 = ½ (9.8) t²  →  t = 10 s",
+            "line": 1
+          },
+          {
+            "t": "speed = √(15² + 98²) ≈ 99 m/s",
+            "line": 2,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "चार सौ नब्बे metre ऊँची चट्टान पर खड़ा एक hiker पंद्रह metre per second से एक पत्थर horizontally फेंकता है। दोनों motions को अलग-अलग लो। Vertically वो बस rest से गिरता है।",
+          "show": "Thrown *horizontally*",
+          "audio": "videos/P11-03-03-HI/audio/s08_l00.mp3",
+          "seconds": 15.36
+        },
+        {
+          "say": "Minus चार सौ नब्बे बराबर minus आधा गुणा नौ point आठ गुणा t square, तो t है दस second। Horizontal speed पंद्रह ही रहती है।",
+          "show": "Lands after *10 s*",
+          "tone": "key",
+          "audio": "videos/P11-03-03-HI/audio/s08_l01.mp3",
+          "seconds": 12.384
+        },
+        {
+          "say": "गिरते समय vertical velocity है नौ point आठ गुणा दस: अट्ठानवे metre per second नीचे की तरफ़। इसे पंद्रह के साथ जोड़ो, तो पत्थर लगभग निन्यानवे metre per second से ज़मीन से टकराता है।",
+          "show": "Hits at about *99 m/s*",
+          "audio": "videos/P11-03-03-HI/audio/s08_l02.mp3",
+          "seconds": 14.784
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "vₓ constant;  aᵧ = −g",
+          "Path: a parabola",
+          "tₘ = v₀ sin θ₀/g;  T = 2tₘ",
+          "hₘ = (v₀ sin θ₀)²/2g",
+          "R = v₀² sin 2θ₀/g;  max at 45°"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Projectile की horizontal velocity constant रहती है जबकि gravity उसकी vertical velocity बदलती है, इसलिए रास्ता parabola है। Top तक का time है v nought sin theta बटा g, और उड़ान इसकी दोगुनी चलती है। Maximum height है v nought sin theta का square बटा दो g, और range, v nought square sin दो theta बटा g, पैंतालीस degree पर सबसे ज़्यादा है।",
+          "show": "Projectiles, *summed up*",
+          "tone": "quick",
+          "audio": "videos/P11-03-03-HI/audio/s09_l00.mp3",
+          "seconds": 27.624
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: uniform circular motion, और वो acceleration जो centre की तरफ़ point करता है।",
+          "show": "Next: *circular motion*",
+          "audio": "videos/P11-03-03-HI/audio/s10_l00.mp3",
+          "seconds": 7.32
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-03-03-HI/audio/s10_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-03-03-EN"
+}

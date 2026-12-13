@@ -1,0 +1,123 @@
+{
+  "id": "P11-01-S01-HI",
+  "format": "short",
+  "title": "दोनों Sides की Dimensions अलग? तो Formula पक्का गलत!",
+  "sources": [
+    "NCERT Physics Part I, Units and Measurement (keph101, Reprint 2026-27): 1.6.1 only quantities with the same dimensions can be added or subtracted (velocity cannot be added to force); principle of homogeneity of dimensions: if the dimensions of all the terms are not the same, the equation is wrong; a dimensionally correct equation need not be exact, but a dimensionally wrong one must be wrong; Example 1.4: kinetic energy [M L2 T-2]; K = m a gives [M L T-2], K = m^2 v^3 gives [M2 L3 T-3]: ruled out; (1/2) m v^2 + m a has no proper dimensions; (1/2) m v^2 and (3/16) m v^2 both pass, only the definition picks (1/2) m v^2"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Mismatched sides",
+      "data": {
+        "emoji": "⚖️"
+      },
+      "lines": [
+        {
+          "say": "अगर किसी formula की दोनों sides की units ही एक किस्म की नहीं हैं, तो क्या वो formula कभी सही हो सकता है?",
+          "show": "Units don't match: *ever right?*",
+          "tone": "question",
+          "audio": "videos/P11-01-S01-HI/audio/s00_l00.mp3",
+          "seconds": 8.52
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Never",
+      "data": {
+        "headers": [
+          "Formula",
+          "Dimensions",
+          ""
+        ],
+        "rows": [
+          [
+            "K = m a",
+            "[M L T⁻²]",
+            "✗"
+          ],
+          [
+            "K = m² v³",
+            "[M² L³ T⁻³]",
+            "✗"
+          ],
+          [
+            "K = ½ m v²",
+            "[M L² T⁻²]",
+            "✓"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ],
+        "footer": "Kinetic energy: [M L² T⁻²]"
+      },
+      "lines": [
+        {
+          "say": "नहीं। सिर्फ़ एक ही किस्म की quantities जोड़ी या बराबर की जा सकती हैं: velocity में force नहीं जोड़ सकते। तो अगर equation के terms की dimensions अलग हैं, तो equation गलत है। बस।",
+          "show": "Different dimensions → *wrong*",
+          "tone": "key",
+          "audio": "videos/P11-01-S01-HI/audio/s01_l00.mp3",
+          "seconds": 17.928
+        },
+        {
+          "say": "Kinetic energy पर आज़माओ, जिसकी dimensions हैं M L square T की power minus दो। K बराबर m a देता है M L T की power minus दो: गलत। K बराबर m square v cube: फिर गलत।",
+          "show": "K = m a?  *Ruled out*",
+          "audio": "videos/P11-01-S01-HI/audio/s01_l01.mp3",
+          "seconds": 15.576
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "But careful",
+      "data": {
+        "bullets": [
+          "Dimensions differ → formula must be wrong",
+          "Dimensions match → still not proved",
+          "(3/16) m v² passes, but is wrong"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "उल्टा सच नहीं है। तीन बटा सोलह m v square की dimensions भी बिल्कुल सही हैं, फिर भी ये गलत है। Dimensions match होना formula को सिर्फ़ खारिज कर सकता है, कभी सही साबित नहीं कर सकता।",
+          "show": "Match ≠ *proof*",
+          "tone": "emph",
+          "audio": "videos/P11-01-S01-HI/audio/s02_l00.mp3",
+          "seconds": 17.448
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Dimensions check formulas",
+      "lines": [
+        {
+          "say": "पूरा तरीका, step by step, हमारे channel पर full lesson में है।",
+          "show": "Full lesson on *our channel*",
+          "audio": "videos/P11-01-S01-HI/audio/s03_l00.mp3",
+          "seconds": 5.616
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-01-S01-HI/audio/s03_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-01-S01-EN"
+}

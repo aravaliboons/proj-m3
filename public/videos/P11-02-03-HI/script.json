@@ -1,0 +1,1042 @@
+{
+  "id": "P11-02-03-HI",
+  "format": "long",
+  "title": "ऊपर फेंकी गेंद कब गिरेगी? Motion की तीन Equations",
+  "sources": [
+    "NCERT Physics Part I, Motion in a Straight Line (keph102, Reprint 2026-27): 2.4 for uniform acceleration, v = v0 + a t; area under the v-t line = triangle ABC + rectangle OACD = (1/2)(v - v0) t + v0 t = displacement; x = v0 t + (1/2) a t^2; x = (v + v0) t / 2, average velocity = (v + v0)/2 for constant acceleration only; v^2 = v0^2 + 2 a x; five quantities v0, v, a, t, x; with start x0, replace x by x - x0; Example 2.2 calculus: dv = a dt -> v = v0 + a t; dx = v dt -> x = x0 + v0 t + (1/2) a t^2; v dv = a dx -> v^2 = v0^2 + 2a(x - x0); this method also works for non-uniform acceleration; Example 2.3: ball thrown up at 20 m/s from 25.0 m, g = 10 m s^-2: rises 20 m (to 45 m), t1 = 2 s up, t2 = 3 s down, total 5 s; second method 0 = 25 + 20 t - 5 t^2, t = 5 s, better since no need to split the path; Example 2.4 free fall (air resistance neglected, height small vs earth's radius, g = 9.8 m s^-2): a = -g, v = -9.8 t, y = -4.9 t^2, v^2 = -19.6 y; Example 2.5 Galileo's law of odd numbers: distances in successive equal intervals 1 : 3 : 5 : 7 ...; Example 2.6 stopping distance ds = -v0^2 / 2a, proportional to v0^2, doubling the speed makes it 4 times; car data 10, 20, 34, 50 m at 11, 15, 20, 25 m/s; used in setting speed limits, e.g. school zones; Example 2.7 reaction time = time to observe, think and act; ruler drop d = 21.0 cm, d = (1/2) g tr^2 -> tr = sqrt(2d/g) = about 0.21 s (computed here); points to ponder: equations hold only for constant acceleration, quantities are algebraic (use signs)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Up from a rooftop",
+      "data": {
+        "emoji": "🏀"
+      },
+      "lines": [
+        {
+          "say": "पच्चीस metre ऊँची building की छत से एक गेंद सीधे ऊपर बीस metre per second से फेंकी जाती है। ये कितना ऊपर जाएगी, और ज़मीन पर गिरने में कितना time लगेगा? तीन छोटी equations इसे हल कर देती हैं।",
+          "show": "How high? *How long?*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! हमारा topic: constant acceleration के लिए equations of motion।",
+          "show": "Equations for *constant acceleration*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Reading the velocity graph",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                160,
+                440
+              ],
+              [
+                852.0,
+                440.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                870,
+                440
+              ],
+              [
+                852.0,
+                449.0
+              ],
+              [
+                852.0,
+                431.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                450
+              ],
+              [
+                170.0,
+                78.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                60
+              ],
+              [
+                179.0,
+                78.0
+              ],
+              [
+                161.0,
+                78.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 870,
+            "y": 482,
+            "t": "t",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 154,
+            "y": 70,
+            "t": "v",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                440
+              ],
+              [
+                170,
+                330
+              ],
+              [
+                720,
+                330
+              ],
+              [
+                720,
+                440
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                330
+              ],
+              [
+                720,
+                120
+              ],
+              [
+                720,
+                330
+              ]
+            ],
+            "fill": "#ffcc3333",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                330
+              ],
+              [
+                720,
+                120
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 152,
+            "y": 342,
+            "t": "v₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 152,
+            "y": 132,
+            "t": "v",
+            "color": "#7ee787",
+            "size": 36,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                120
+              ],
+              [
+                720,
+                120
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 720,
+            "y": 484,
+            "t": "t",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 445,
+            "y": 400,
+            "t": "v₀ t",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 285,
+            "t": "½ (v − v₀) t",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Uniform acceleration: v-t graph is a straight line",
+            "line": 0
+          },
+          {
+            "t": "Area = v₀t + ½(v − v₀)t = v₀t + ½at²",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Constant acceleration में velocity लगातार बढ़ती है: v बराबर v nought plus a t। Velocity-time graph पर ये सीधी line है, जो v nought से शुरू होती है।",
+          "show": "v = v₀ + at",
+          "tone": "key"
+        },
+        {
+          "say": "Displacement इस line के नीचे का area है: एक rectangle, v nought गुणा t, plus एक triangle, आधा गुणा v minus v nought, गुणा t। क्योंकि v minus v nought है a t, triangle बनता है आधा a t square। तो x बराबर v nought t plus आधा a t square।",
+          "show": "x = v₀t + ½at²",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The third equation",
+      "data": {
+        "formula": "v² = v₀² + 2ax",
+        "size": 110,
+        "terms": [
+          [
+            "Average velocity",
+            "(v + v₀)/2, constant a only"
+          ],
+          [
+            "t",
+            "(v − v₀)/a, from the first equation"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "यही area ऐसे भी लिख सकते हैं: शुरू और आखिरी velocities का average, गुणा t। ये shortcut सिर्फ़ तब चलता है जब acceleration constant हो।",
+          "show": "x = ½ (v + v₀) t"
+        },
+        {
+          "say": "अब पहली equation से t निकालो, v minus v nought बटा a, और रख दो। Time गायब हो जाता है, और मिलता है v square बराबर v nought square plus दो a x।",
+          "show": "v² = v₀² + 2ax",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The three equations",
+      "data": {
+        "headers": [
+          "Equation",
+          "Leaves out"
+        ],
+        "rows": [
+          [
+            "v = v₀ + a t",
+            "displacement x"
+          ],
+          [
+            "x = v₀ t + ½ a t²",
+            "final velocity v"
+          ],
+          [
+            "v² = v₀² + 2 a x",
+            "time t"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ],
+        "footer": "Starting at x₀: replace x by (x − x₀)"
+      },
+      "lines": [
+        {
+          "say": "तो तीन equations हैं जो पाँच quantities को जोड़ती हैं: initial velocity, final velocity, acceleration, time और displacement। हर एक में एक quantity नहीं होती, तो वो equation चुनो जिसमें वो quantity न हो जो तुम्हें पता नहीं।",
+          "show": "3 equations, *5 quantities*",
+          "tone": "key"
+        },
+        {
+          "say": "अगर object zero की जगह x nought से शुरू होता है, तो बस x की जगह x minus x nought लिखो। और याद रखो: ये तभी चलती हैं जब acceleration size और दिशा दोनों में constant हो, और हर quantity अपने sign के साथ हो।",
+          "show": "Constant a only; *mind the signs*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The calculus route",
+      "data": {
+        "formula": "a = dv/dt,   v = dx/dt",
+        "size": 96,
+        "terms": [
+          [
+            "Step 1",
+            "dv = a dt  →  v = v₀ + at"
+          ],
+          [
+            "Step 2",
+            "dx = v dt  →  x = x₀ + v₀t + ½at²"
+          ],
+          [
+            "Step 3",
+            "v dv = a dx  →  v² = v₀² + 2a(x − x₀)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Calculus से भी यही तीन मिलती हैं। Acceleration है d v by d t, तो d v बराबर a d t; integrate करो, और v बराबर v nought plus a t। Velocity है d x by d t; v d t को integrate करो, और मिलता है x बराबर x nought plus v nought t plus आधा a t square।",
+          "show": "Integrate *twice*"
+        },
+        {
+          "say": "और a को v d v by d x लिखो तो मिलता है v d v बराबर a d x, जिसे integrate करने पर आता है v square बराबर v nought square plus दो a, x minus x nought। Bonus: ये तरीका तब भी चलता है जब acceleration uniform न हो।",
+          "show": "Also for *non-uniform* a"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Solving the rooftop throw",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                470
+              ],
+              [
+                920,
+                470
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                200,
+                470
+              ],
+              [
+                200,
+                295
+              ],
+              [
+                330,
+                295
+              ],
+              [
+                330,
+                470
+              ]
+            ],
+            "fill": "#b9c3ff22",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 265,
+            "y": 386,
+            "t": "25 m",
+            "color": "#e8ecff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 330,
+            "y": 295,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                295
+              ],
+              [
+                360.0,
+                184.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                360,
+                162
+              ],
+              [
+                371.0,
+                184.0
+              ],
+              [
+                349.0,
+                184.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 430.0,
+            "y": 268.5,
+            "t": "20 m/s",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 360,
+            "y": 155,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 137,
+            "t": "top: v = 0",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                155
+              ],
+              [
+                920,
+                155
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 139,
+            "t": "45 m",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 570,
+            "y": 232,
+            "t": "up 20 m in 2 s",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520,
+                185
+              ],
+              [
+                520.0,
+                436.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                520,
+                458
+              ],
+              [
+                509.0,
+                436.0
+              ],
+              [
+                531.0,
+                436.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 570,
+            "y": 372,
+            "t": "falls 45 m in 3 s",
+            "color": "#ff6b6b",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 570,
+            "y": 432,
+            "t": "total: 5 s",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Take up as positive: v₀ = +20 m/s,  a = −10 m/s²",
+            "line": 0
+          },
+          {
+            "t": "0 = 25 + 20t − 5t²  →  t = 5 s",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "वापस गेंद पर। ऊपर को positive लो और g को दस metre per second square, तो a है minus दस। सबसे ऊपर v zero है, तो zero बराबर बीस का square minus बीस गुणा ऊँचाई: गेंद बीस metre ऊपर जाती है, ज़मीन से पैंतालीस metre तक।",
+          "show": "Rises *20 m*"
+        },
+        {
+          "say": "ऊपर जाने में दो second लगते हैं, क्योंकि zero बराबर बीस minus दस t। पैंतालीस metre से वो rest से गिरती है, और पैंतालीस बराबर पाँच t square से तीन second मिलते हैं। कुल: पाँच second।",
+          "show": "2 s up + 3 s down = *5 s*",
+          "tone": "key"
+        },
+        {
+          "say": "इससे भी smart तरीका: पूरी उड़ान के लिए एक ही equation लो: zero बराबर पच्चीस plus बीस t minus पाँच t square, जिससे सीधे t बराबर पाँच second मिलता है। Constant acceleration में रास्ते को टुकड़ों में बाँटने की ज़रूरत नहीं।",
+          "show": "One equation: *t = 5 s*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Free fall",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Free fall from rest"
+        ],
+        "rows": [
+          [
+            "Acceleration",
+            "a = −g = −9.8 m s⁻²"
+          ],
+          [
+            "Velocity",
+            "v = −9.8 t"
+          ],
+          [
+            "Position",
+            "y = −4.9 t²"
+          ],
+          [
+            "Velocity vs height",
+            "v² = −19.6 y"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "जब कोई object छोड़ा जाता है और हवा का resistance ignore करते हैं, तो वो free fall में होता है। धरती की सतह के पास g constant है, लगभग नौ point आठ metre per second square, तो free fall बस uniform acceleration है।",
+          "show": "Free fall: *uniform a*"
+        },
+        {
+          "say": "ऊपर को positive लेकर, a है minus g। Rest से छोड़ा जाए तो v बराबर minus नौ point आठ t, y बराबर minus चार point नौ t square, और v square बराबर minus उन्नीस point छह y।",
+          "show": "a = −g = *−9.8 m/s²*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Galileo's odd numbers",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                40
+              ],
+              [
+                300,
+                470
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 50,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 14
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 76,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 14
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 86,
+            "t": "1τ",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                50
+              ],
+              [
+                360,
+                76
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 390,
+            "y": 75.0,
+            "t": "1",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 154,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 14
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 164,
+            "t": "2τ",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                76
+              ],
+              [
+                360,
+                154
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 390,
+            "y": 127.0,
+            "t": "3",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 284,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 14
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 294,
+            "t": "3τ",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                154
+              ],
+              [
+                360,
+                284
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 390,
+            "y": 231.0,
+            "t": "5",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 466,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 14
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 476,
+            "t": "4τ",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                284
+              ],
+              [
+                360,
+                466
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 390,
+            "y": 387.0,
+            "t": "7",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 200,
+            "t": "1 : 3 : 5 : 7 …",
+            "color": "#ffcc33",
+            "size": 56,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 270,
+            "t": "distance in each equal interval",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Falling from rest: y ∝ t²",
+            "line": 0
+          },
+          {
+            "t": "Galileo's law of odd numbers",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Galileo को free fall में एक सुंदर pattern मिला। गिरने को बराबर time intervals में बाँटो। गिरी हुई दूरी t square की तरह बढ़ती है, तो positions होती हैं एक, चार, नौ, सोलह units।",
+          "show": "Positions: *1, 4, 9, 16*"
+        },
+        {
+          "say": "तो हर अगले interval में तय की गई दूरियाँ हैं एक, तीन, पाँच, सात: एक से शुरू होने वाले odd numbers।",
+          "show": "Each interval: *1 : 3 : 5 : 7*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Stopping distance",
+      "data": {
+        "headers": [
+          "Speed (m/s)",
+          "Braking distance (m)"
+        ],
+        "rows": [
+          [
+            "11",
+            "10"
+          ],
+          [
+            "15",
+            "20"
+          ],
+          [
+            "20",
+            "34"
+          ],
+          [
+            "25",
+            "50"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "Stopping distance ∝ (initial speed)²"
+      },
+      "lines": [
+        {
+          "say": "Brake लगाने पर car रुकने से पहले कुछ दूरी तय करती है। v square बराबर v nought square plus दो a x में v को zero रखो, तो stopping distance है v nought square बटा दो गुणा deceleration।",
+          "show": "d = v₀² / 2|a|",
+          "tone": "key"
+        },
+        {
+          "say": "तो stopping distance speed के square की तरह बढ़ती है: speed दोगुनी, तो दूरी चार गुना। एक car के braking tests में ग्यारह, पंद्रह, बीस और पच्चीस metre per second पर दस, बीस, चौंतीस और पचास metre मिले, इस rule के करीब। इसीलिए speed limits ज़रूरी हैं, जैसे schools के पास।",
+          "show": "Double speed → *4× distance*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Catch a ruler: reaction time",
+      "data": {
+        "formula": "tᵣ = √(2d / g)",
+        "size": 110,
+        "terms": [
+          [
+            "Ruler fell",
+            "d = 21.0 cm"
+          ],
+          [
+            "Reaction time",
+            "tᵣ ≈ 0.21 s"
+          ],
+          [
+            "Ruler starts",
+            "from rest, falls with g"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Reaction time वो time है जो तुम देखने, सोचने और करने में लेते हो। इसे नापने के लिए दोस्त तुम्हारे अंगूठे और उंगली के बीच से एक ruler गिराता है, और तुम उसे पकड़ते हो।",
+          "show": "Observe, think, *act*"
+        },
+        {
+          "say": "Ruler rest से freely गिरता है, तो d बराबर आधा g t square, और reaction time है दो d बटा g का square root। अगर वो इक्कीस centimetre गिरा, तो ये लगभग zero point दो एक second है।",
+          "show": "21.0 cm → *about 0.21 s*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "v = v₀ + at",
+          "x = v₀t + ½at²",
+          "v² = v₀² + 2ax",
+          "Free fall: a = −g;  stopping distance ∝ v₀²"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Constant acceleration के लिए: v बराबर v nought plus a t; x बराबर v nought t plus आधा a t square; और v square बराबर v nought square plus दो a x। Signs ध्यान से लगाओ। Free fall में बस a बराबर minus g, stopping distance speed के square की तरह बढ़ती है, और गिरता ruler तुम्हारा reaction time नापता है।",
+          "show": "Three equations, *many uses*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे हम सीधी line छोड़ेंगे: vectors, और plane में motion।",
+          "show": "Next: *vectors*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "P11-02-03-EN"
+}
