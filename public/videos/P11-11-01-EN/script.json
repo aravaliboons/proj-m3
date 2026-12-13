@@ -1,0 +1,1557 @@
+{
+ "id": "P11-11-01-EN",
+ "format": "long",
+ "title": "Zeroth and First Law of Thermodynamics",
+ "sources": [
+  "NCERT Physics Class XI Part II, Thermodynamics (keph204, Reprint 2026-27): 11.1 rubbing palms: work produces heat; steam engine: heat does work; Count Rumford 1798: boring a brass cannon gave enough heat to boil water, heat depended on work done (by horses) not on sharpness of the drill -> heat is energy; thermodynamics is macroscopic, deals with internal state not motion of body as a whole (bullet example); 11.2 equilibrium state: macroscopic variables do not change in time; adiabatic wall (insulating, no heat flow) vs diathermic wall (conducting): variables change until thermal equilibrium; 11.3 zeroth law: two systems in thermal equilibrium with a third separately are in thermal equilibrium with each other (R.H. Fowler 1931, after first and second laws were numbered); quantity equal for both = temperature; 11.4 heat flows from higher to lower temperature until temperatures equalise; internal energy U = sum of molecular kinetic and potential energies in the centre-of-mass frame, excludes KE of the box as a whole; U is a state variable; heat and work are two modes of energy transfer (heat: due to temperature difference; work: e.g. moving the piston), heat is energy in transit, 'a gas has a certain amount of heat' is meaningless; 11.5 first law dQ = dU + dW (dQ heat supplied to system, dW work done by system); dU path independent, dQ and dW depend on path; isothermal expansion of ideal gas dU = 0 so dQ = dW; work against constant pressure dW = P dV; 1 g water boiling: latent heat 2256 J, volume 1 cm3 -> 1671 cm3, dW = 1.013e5 x 1671e-6 = 169.2 J, dU = 2086.8 J; sign conventions Q > 0 heat added, W > 0 work done by the system"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Heat from a cannon",
+   "data": {
+    "emoji": "🔥"
+   },
+   "lines": [
+    {
+     "say": "In seventeen ninety-eight, Count Rumford watched horses turn a drill to bore a brass cannon. The metal got hot enough to boil water. Strangely, the heat depended on the work done by the horses, not on how sharp the drill was. Where did that heat come from?",
+     "show": "Drill a cannon, *boil water*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello and welcome to CollegeLancer, friends! In this lesson: thermal equilibrium, the zeroth law, internal energy, and the first law of thermodynamics.",
+     "show": "Zeroth and *first law*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Work into heat, heat into work",
+   "data": {
+    "bullets": [
+     "Rubbing palms: work → heat",
+     "Steam engine: heat → work",
+     "Uses P, V, T, mass, composition",
+     "Ignores motion of the body as a whole"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Rumford's answer: heat is not a fluid hiding in the metal. It is a form of energy, and here work was being converted into heat. You see the same thing when you rub your palms together on a winter day.",
+     "show": "Heat is a form of *energy*",
+     "tone": "key"
+    },
+    {
+     "say": "It works the other way too. In a steam engine, the heat of the steam does useful work by moving the pistons. Thermodynamics studies exactly these conversions between heat and other forms of energy.",
+     "show": "Thermodynamics: *heat ↔ work*"
+    },
+    {
+     "say": "Thermodynamics looks at bulk matter through a few measurable quantities: pressure, volume, temperature, mass and composition. It does not care about the motion of the body as a whole. A fast bullet is not hotter just because it is fast.",
+     "show": "Big-picture variables: *P, V, T*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Thermal equilibrium",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        150,
+        70
+       ],
+       [
+        450,
+        70
+       ],
+       [
+        450,
+        330
+       ],
+       [
+        150,
+        330
+       ]
+      ],
+      "stroke": "#4fd1ff",
+      "fill": "#ffffff0d",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        550,
+        70
+       ],
+       [
+        850,
+        70
+       ],
+       [
+        850,
+        330
+       ],
+       [
+        550,
+        330
+       ]
+      ],
+      "stroke": "#ff9f43",
+      "fill": "#ffffff0d",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 380,
+      "t": "Gas A",
+      "size": 30,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 380,
+      "t": "Gas B",
+      "size": 30,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#ff9f43"
+     },
+     {
+      "k": "dot",
+      "x": 287.0,
+      "y": 213.9,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 415.4,
+      "y": 192.0,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 302.1,
+      "y": 220.3,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 214.2,
+      "y": 202.8,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 335.3,
+      "y": 268.0,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 189.6,
+      "y": 154.4,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 188.7,
+      "y": 271.8,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 352.6,
+      "y": 93.7,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 431.2,
+      "y": 307.8,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 341.9,
+      "y": 226.8,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 206.8,
+      "y": 87.5,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 307.7,
+      "y": 97.8,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 693.1,
+      "y": 236.5,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 745.3,
+      "y": 117.1,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 567.0,
+      "y": 170.9,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 638.5,
+      "y": 272.0,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 751.8,
+      "y": 223.5,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 715.8,
+      "y": 237.4,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 603.5,
+      "y": 186.1,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 608.1,
+      "y": 294.2,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 580.0,
+      "y": 274.0,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 584.3,
+      "y": 243.4,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 655.7,
+      "y": 177.9,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 793.1,
+      "y": 88.3,
+      "r": 7,
+      "color": "#ff9f43",
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        470,
+        70
+       ],
+       [
+        530,
+        70
+       ],
+       [
+        530,
+        330
+       ],
+       [
+        470,
+        330
+       ]
+      ],
+      "stroke": "#9aa4c7",
+      "fill": "#9aa4c766",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        470,
+        70
+       ],
+       [
+        530,
+        70
+       ],
+       [
+        530,
+        330
+       ],
+       [
+        470,
+        330
+       ]
+      ],
+      "stroke": "#ffcc33",
+      "fill": "#ffcc33aa",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 420,
+      "t": "conducting wall: heat flows",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        380,
+        200
+       ],
+       [
+        620,
+        200
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 6,
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "Insulating (adiabatic) wall: any states can coexist",
+      "line": 0
+     },
+     {
+      "t": "Conducting (diathermic) wall: states change, then settle",
+      "line": 1,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A system is in an equilibrium state when its pressure, volume, temperature and other large-scale variables do not change with time. Put two gases side by side, separated by an insulating wall, which lets no heat through. Each gas can keep any pressure and volume it likes.",
+     "show": "Insulating wall: *no heat flow*"
+    },
+    {
+     "say": "Now swap it for a conducting wall. The pressures and volumes of both gases start changing on their own, until they settle and change no more. Now gas A is in thermal equilibrium with gas B, and no more energy flows between them.",
+     "show": "Conducting wall: *thermal equilibrium*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The zeroth law",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        120,
+        60
+       ],
+       [
+        380,
+        60
+       ],
+       [
+        380,
+        230
+       ],
+       [
+        120,
+        230
+       ]
+      ],
+      "stroke": "#4fd1ff",
+      "fill": "#ffffff0d",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 250,
+      "y": 155,
+      "t": "A",
+      "size": 50,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        620,
+        60
+       ],
+       [
+        880,
+        60
+       ],
+       [
+        880,
+        230
+       ],
+       [
+        620,
+        230
+       ]
+      ],
+      "stroke": "#ff9f43",
+      "fill": "#ffffff0d",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 750,
+      "y": 155,
+      "t": "B",
+      "size": 50,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#ff9f43"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        300,
+        300
+       ],
+       [
+        700,
+        300
+       ],
+       [
+        700,
+        440
+       ],
+       [
+        300,
+        440
+       ]
+      ],
+      "stroke": "#7ee787",
+      "fill": "#ffffff0d",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 385,
+      "t": "C",
+      "size": 50,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#7ee787"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        380,
+        70
+       ],
+       [
+        620,
+        70
+       ]
+      ],
+      "color": "#9aa4c7",
+      "w": 8,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 52,
+      "t": "insulating wall",
+      "size": 24,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#9aa4c7"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        280,
+        240
+       ],
+       [
+        360,
+        300
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        720,
+        240
+       ],
+       [
+        640,
+        300
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        385,
+        90
+       ],
+       [
+        615,
+        90
+       ],
+       [
+        615,
+        220
+       ],
+       [
+        385,
+        220
+       ]
+      ],
+      "stroke": "#ffcc33",
+      "fill": "#ffcc3322",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 145,
+      "t": "A touches B:",
+      "size": 26,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 185,
+      "t": "no change!",
+      "size": 30,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 485,
+      "t": "T(A) = T(C) and T(B) = T(C)  →  T(A) = T(B)",
+      "size": 30,
+      "anchor": "middle",
+      "line": 2,
+      "color": "#e8ecff"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Thermal equilibrium with C → same temperature",
+      "line": 0
+     },
+     {
+      "t": "Zeroth law: the basis of temperature",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take two systems A and B, insulated from each other, but each touching a third system C through a conducting wall. Wait until both come to equilibrium with C.",
+     "show": "A and B each *touch C*"
+    },
+    {
+     "say": "Now let A and B touch each other, and cut them off from C. Nothing changes! A and B are already in thermal equilibrium with each other.",
+     "show": "A and B: *already in equilibrium*"
+    },
+    {
+     "say": "That is the zeroth law of thermodynamics: two systems in thermal equilibrium with a third system separately are in thermal equilibrium with each other. The quantity that is equal for both is what we call temperature.",
+     "show": "Equal for both: *temperature*",
+     "tone": "key"
+    },
+    {
+     "say": "Funny detail: this law was stated by R. H. Fowler in nineteen thirty-one, long after the first and second laws had been numbered. Since it is more basic, it got the number zero.",
+     "show": "Stated last, *numbered zero*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Internal energy",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        120,
+        90
+       ],
+       [
+        420,
+        90
+       ],
+       [
+        420,
+        330
+       ],
+       [
+        120,
+        330
+       ]
+      ],
+      "stroke": "#4fd1ff",
+      "fill": "#ffffff0d",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 270,
+      "y": 380,
+      "t": "box at rest",
+      "size": 28,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "k": "dot",
+      "x": 178.9,
+      "y": 250.2,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 306.7,
+      "y": 205.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 192.8,
+      "y": 272.0,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 353.7,
+      "y": 212.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 271.4,
+      "y": 154.0,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 134.9,
+      "y": 182.7,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 293.2,
+      "y": 118.7,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 349.9,
+      "y": 153.2,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 197.3,
+      "y": 113.0,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 405.3,
+      "y": 260.6,
+      "r": 9,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        170,
+        140
+       ],
+       [
+        210,
+        120
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        330,
+        280
+       ],
+       [
+        290,
+        295
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        250,
+        200
+       ],
+       [
+        280,
+        235
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        380,
+        150
+       ],
+       [
+        350,
+        180
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 270,
+      "y": 430,
+      "t": "random molecular motion",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 270,
+      "y": 468,
+      "t": "counts in U",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        580,
+        90
+       ],
+       [
+        880,
+        90
+       ],
+       [
+        880,
+        330
+       ],
+       [
+        580,
+        330
+       ]
+      ],
+      "stroke": "#ff9f43",
+      "fill": "#ffffff0d",
+      "op": 1,
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 854.6,
+      "y": 133.8,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 600.4,
+      "y": 315.7,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 644.1,
+      "y": 129.6,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 771.2,
+      "y": 177.3,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 836.0,
+      "y": 153.1,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 855.0,
+      "y": 171.7,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 757.5,
+      "y": 301.6,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 780.4,
+      "y": 299.9,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 786.6,
+      "y": 114.3,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 833.7,
+      "y": 229.0,
+      "r": 9,
+      "color": "#ff9f43",
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        600,
+        50
+       ],
+       [
+        860,
+        50
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 7,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 730,
+      "y": 380,
+      "t": "whole box moving",
+      "size": 28,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ff9f43"
+     },
+     {
+      "k": "text",
+      "x": 730,
+      "y": 430,
+      "t": "KE of the box as a whole",
+      "size": 26,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ff6b6b"
+     },
+     {
+      "k": "text",
+      "x": 730,
+      "y": 468,
+      "t": "NOT in U",
+      "size": 26,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ff6b6b"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Internal energy: random motion of molecules",
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "U is a state variable: depends only on the state",
+      "line": 2,
+      "color": "#4fd1ff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Every gas is made of a huge number of molecules. Their kinetic energies and potential energies, added together, give the internal energy U. In a gas, the molecules can move from place to place, rotate and vibrate, and all of that counts.",
+     "show": "U = molecular *KE + PE*",
+     "tone": "key"
+    },
+    {
+     "say": "But if the whole box moves, the kinetic energy of the box as a whole is not part of U. Internal energy only includes the random, disordered motion of the molecules, measured in the frame where the box is at rest.",
+     "show": "Moving box: *not* in U"
+    },
+    {
+     "say": "Internal energy is a state variable: its value depends only on the state of the gas, given by its pressure, volume and temperature, and not on the path that brought the gas to that state.",
+     "show": "U depends on *state*, not path"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Heat and work",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        640,
+        120
+       ],
+       [
+        140,
+        120
+       ],
+       [
+        140,
+        320
+       ],
+       [
+        640,
+        320
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        470,
+        124
+       ],
+       [
+        500,
+        124
+       ],
+       [
+        500,
+        316
+       ],
+       [
+        470,
+        316
+       ]
+      ],
+      "stroke": "#e8ecff",
+      "fill": "#e8ecff55",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        220.0
+       ],
+       [
+        640,
+        220.0
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 8,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 342.1,
+      "y": 261.6,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 394.1,
+      "y": 296.1,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 377.4,
+      "y": 292.6,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 162.8,
+      "y": 214.1,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 438.9,
+      "y": 245.6,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 426.1,
+      "y": 153.5,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 295.7,
+      "y": 176.4,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 318.2,
+      "y": 232.7,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 158.0,
+      "y": 171.3,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 238.4,
+      "y": 291.6,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 385.2,
+      "y": 161.5,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 394.7,
+      "y": 157.9,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 340.5,
+      "y": 155.8,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 154.5,
+      "y": 283.9,
+      "r": 7,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        140,
+        340
+       ],
+       [
+        640,
+        340
+       ],
+       [
+        640,
+        400
+       ],
+       [
+        140,
+        400
+       ]
+      ],
+      "stroke": "#ff6b6b",
+      "fill": "#ff6b6b44",
+      "op": 1,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 390,
+      "y": 380,
+      "t": "hotter body",
+      "size": 28,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#ff6b6b"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        300,
+        338
+       ],
+       [
+        300,
+        300
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        480,
+        338
+       ],
+       [
+        480,
+        300
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 390,
+      "y": 450,
+      "t": "heat: due to a temperature difference",
+      "size": 26,
+      "anchor": "middle",
+      "line": 0,
+      "color": "#ff6b6b"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        800,
+        175
+       ],
+       [
+        680,
+        175
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 7,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 820,
+      "y": 160,
+      "t": "push",
+      "size": 30,
+      "anchor": "start",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "k": "text",
+      "x": 780,
+      "y": 90,
+      "t": "work: moving the piston",
+      "size": 26,
+      "anchor": "middle",
+      "line": 1,
+      "color": "#ffcc33"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Heat and work: two ways to transfer energy",
+      "line": 0
+     },
+     {
+      "t": "A gas has internal energy, not 'heat'",
+      "line": 2,
+      "color": "#ff6b6b"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "There are two ways to change the internal energy of a gas in a cylinder. One: touch it with a hotter body. The temperature difference makes energy flow into the gas. That energy transfer is heat.",
+     "show": "Heat: a *temperature difference*",
+     "tone": "key"
+    },
+    {
+     "say": "Two: push the piston down. You do work on the gas, and again its internal energy goes up. Both can also run in reverse: the gas can lose heat to cooler surroundings, or push the piston out and do work.",
+     "show": "Work: *moving the piston*",
+     "tone": "key"
+    },
+    {
+     "say": "Careful here. Heat is energy in transit. Saying a gas has a certain amount of heat is as meaningless as saying it has a certain amount of work. A gas has internal energy. Heat and work are just ways of transferring it.",
+     "show": "Heat = energy *in transit*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The first law",
+   "data": {
+    "formula": "ΔQ = ΔU + ΔW",
+    "size": 110,
+    "terms": [
+     [
+      "ΔQ",
+      "heat supplied to the system"
+     ],
+     [
+      "ΔU",
+      "change in internal energy"
+     ],
+     [
+      "ΔW",
+      "work done by the system"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let delta Q be the heat supplied to the system, delta W the work done by the system, and delta U the change in its internal energy. Conservation of energy says: delta Q equals delta U plus delta W.",
+     "show": "ΔQ = ΔU + ΔW",
+     "tone": "key"
+    },
+    {
+     "say": "In words: the heat you supply partly raises the internal energy, and the rest goes out as work on the surroundings. This is the first law of thermodynamics, simply energy conservation with heat included.",
+     "show": "Heat in = *ΔU + work out*"
+    },
+    {
+     "say": "Delta U depends only on the start and end states. Delta Q and delta W, on their own, depend on the path taken. But their difference, delta Q minus delta W, does not.",
+     "show": "ΔQ − ΔW: *path-independent*"
+    },
+    {
+     "say": "Signs matter: delta Q is positive when heat is added to the system, and delta W is positive when the system does the work. If the internal energy does not change, as in the isothermal expansion of an ideal gas, all the heat supplied becomes work.",
+     "show": "ΔU = 0 → *ΔQ = ΔW*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Work at constant pressure",
+   "data": {
+    "formula": "ΔQ = ΔU + P ΔV",
+    "size": 100,
+    "terms": [
+     [
+      "Work by the gas",
+      "ΔW = P ΔV"
+     ],
+     [
+      "ΔV",
+      "change in volume"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "When a gas pushes a piston against a constant pressure P, the force is pressure times area, and area times distance is the change in volume. So the work done by the gas is P delta V.",
+     "show": "ΔW = P ΔV",
+     "tone": "key"
+    },
+    {
+     "say": "Putting that into the first law: delta Q equals delta U plus P delta V. Let's use it on boiling water.",
+     "show": "ΔQ = ΔU + P ΔV"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Boiling one gram of water",
+   "data": {
+    "headers": [
+     "Quantity",
+     "Value for 1 g of water"
+    ],
+    "rows": [
+     [
+      "Heat supplied ΔQ",
+      "2256 J"
+     ],
+     [
+      "Volume change",
+      "1 cm³ → 1671 cm³"
+     ],
+     [
+      "Work ΔW = P ΔV",
+      "169.2 J"
+     ],
+     [
+      "ΔU = ΔQ − ΔW",
+      "2086.8 J"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "footer": "At atmospheric pressure, P = 1.013 × 10⁵ Pa"
+   },
+   "lines": [
+    {
+     "say": "Turning one gram of water into steam takes two thousand two hundred and fifty-six joules of heat. At atmospheric pressure, its volume grows from one cubic centimetre to one thousand six hundred and seventy-one cubic centimetres.",
+     "show": "ΔQ = *2256 J*"
+    },
+    {
+     "say": "The work done pushing back the atmosphere is about one hundred and sixty-nine joules. So the rest, about two thousand and eighty-seven joules, goes into internal energy. Most of the heat is used to pull the molecules apart, not to push the air away!",
+     "show": "ΔU ≈ *2087 J*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Zeroth law → temperature",
+     "U: molecular KE + PE (a state variable)",
+     "Heat and work: energy transfers",
+     "ΔQ = ΔU + ΔW;  ΔW = P ΔV"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's recap. Systems in thermal equilibrium with a third are in equilibrium with each other, and that defines temperature. Internal energy is the random molecular energy, a state variable. Heat and work transfer energy. And the first law: delta Q equals delta U plus delta W.",
+     "show": "Two laws, *one recap*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Coming up: isothermal and adiabatic processes, and the curves they draw.",
+     "show": "Next: *thermodynamic processes*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

@@ -1,0 +1,1776 @@
+{
+  "id": "P11-11-02-EN",
+  "format": "long",
+  "title": "Isothermal vs Adiabatic: Thermodynamic Processes",
+  "sources": [
+    "NCERT Physics Class XI Part II, Thermodynamics (keph204, Reprint 2026-27): 11.6 heat capacity S = dQ/dT; specific heat capacity s = (1/m) dQ/dT, unit J kg-1 K-1, depends on substance and temperature; molar specific heat C = (1/mu) dQ/dT, J mol-1 K-1; calorie = heat to raise 1 g water from 14.5 C to 15.5 C; specific heat of water 4186 J kg-1 K-1 (4.186 J g-1 K-1); 1 cal = 4.186 J; specific heat depends on the process: Cp and Cv; ideal gas Cp - Cv = R (from dQ = dU + P dV, U depends only on T, PV = RT); 11.7 state variables describe equilibrium states; free expansion and an exploding petrol-air mixture are not equilibrium states; equation of state PV = mu R T; P-V curve at fixed T = isotherm; extensive (U, V, M; halve when the system is halved) vs intensive (P, T, density); 11.8.1 quasi-static process: infinitely slow, system always in equilibrium with surroundings, pressure and temperature differences infinitesimal; isothermal: T fixed (gas in metal cylinder in a large reservoir); isobaric P fixed; isochoric V fixed; adiabatic: insulated, no heat flow; 11.8.2 isothermal ideal gas PV = constant (Boyle's law), W = mu R T ln(V2/V1), dU = 0 so Q = W; expansion absorbs heat, compression releases heat; 11.8.3 adiabatic PV^gamma = constant, gamma = Cp/Cv, W = mu R (T1 - T2)/(gamma - 1); work by gas -> T falls, work on gas -> T rises; Fig. 11.8 isothermal and adiabatic P-V curves; 11.8.4 isochoric: no work, heat changes internal energy, set by Cv; 11.8.5 isobaric W = P(V2 - V1) = mu R (T2 - T1), heat partly raises U and partly does work, set by Cp; 11.8.6 cyclic: dU = 0, total heat absorbed = work done"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Same gas, different curves",
+      "data": {
+        "emoji": "🧊"
+      },
+      "lines": [
+        {
+          "say": "Let a gas expand in a metal cylinder placed in a large reservoir at a fixed temperature, and its temperature stays fixed. Let the same gas expand inside an insulated cylinder, and it cools down. Same gas, same expansion. Why such different results?",
+          "show": "Expand it: *cool or not*?",
+          "tone": "question",
+          "audio": "videos/P11-11-02-EN/audio/s00_l00.mp3",
+          "seconds": 15.384
+        },
+        {
+          "say": "Hey everyone, CollegeLancer here. This time we explore specific heat, state variables, and the four special thermodynamic processes.",
+          "show": "Isothermal, adiabatic and *more*",
+          "audio": "videos/P11-11-02-EN/audio/s00_l01.mp3",
+          "seconds": 8.568
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Specific heat capacity",
+      "data": {
+        "formula": "s = (1/m) ΔQ/ΔT",
+        "size": 100,
+        "terms": [
+          [
+            "Molar",
+            "C = (1/μ) ΔQ/ΔT"
+          ],
+          [
+            "Water",
+            "4186 J kg⁻¹ K⁻¹"
+          ],
+          [
+            "1 calorie",
+            "4.186 J"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Supply heat delta Q to a substance and its temperature rises by delta T. Divide by the mass too, and you get the specific heat capacity: s equals one over m, times delta Q over delta T. Its unit is joule per kilogram per kelvin.",
+          "show": "s = (1/m) ΔQ/ΔT",
+          "tone": "key",
+          "audio": "videos/P11-11-02-EN/audio/s01_l00.mp3",
+          "seconds": 16.416
+        },
+        {
+          "say": "If you count the substance in moles instead, you get the molar specific heat capacity, C, in joule per mole per kelvin. Both depend on the nature of the substance and on its temperature.",
+          "show": "Per mole: *molar* C",
+          "audio": "videos/P11-11-02-EN/audio/s01_l01.mp3",
+          "seconds": 10.608
+        },
+        {
+          "say": "For water, the specific heat is four thousand one hundred and eighty-six joules per kilogram per kelvin. The old unit, the calorie, is the heat that warms one gram of water from fourteen point five to fifteen point five degrees Celsius, and it equals four point one eight six joules.",
+          "show": "1 cal = *4.186 J*",
+          "audio": "videos/P11-11-02-EN/audio/s01_l02.mp3",
+          "seconds": 16.584
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Two specific heats of a gas",
+      "data": {
+        "formula": "Cp − Cv = R",
+        "size": 120,
+        "terms": [
+          [
+            "Cv",
+            "molar specific heat, constant volume"
+          ],
+          [
+            "Cp",
+            "molar specific heat, constant pressure"
+          ],
+          [
+            "R",
+            "universal gas constant"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "For a gas, the heat needed depends on how you heat it. At constant volume, no work is done, so all the heat raises the internal energy. That gives C v, the molar specific heat at constant volume.",
+          "show": "Constant volume: *Cv*",
+          "audio": "videos/P11-11-02-EN/audio/s02_l00.mp3",
+          "seconds": 12.336
+        },
+        {
+          "say": "At constant pressure, the gas expands and does work too, so it needs more heat for the same temperature rise. For an ideal gas, the difference is exactly the gas constant: C p minus C v equals R.",
+          "show": "Cp − Cv = R",
+          "tone": "key",
+          "audio": "videos/P11-11-02-EN/audio/s02_l01.mp3",
+          "seconds": 14.112
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "State variables",
+      "data": {
+        "headers": [
+          "Extensive (halve)",
+          "Intensive (stay same)"
+        ],
+        "rows": [
+          [
+            "Internal energy U",
+            "Pressure P"
+          ],
+          [
+            "Volume V",
+            "Temperature T"
+          ],
+          [
+            "Mass M",
+            "Density ρ"
+          ]
+        ],
+        "rowLines": [
+          2,
+          2,
+          2
+        ],
+        "footer": "Ideal gas equation of state: P V = μ R T"
+      },
+      "lines": [
+        {
+          "say": "An equilibrium state of a gas is fully described by a few state variables: pressure, volume, temperature and mass. A gas rushing into a vacuum, or a petrol and air mixture exploding, is not in equilibrium, and cannot be described this way.",
+          "show": "Only *equilibrium* states",
+          "audio": "videos/P11-11-02-EN/audio/s03_l00.mp3",
+          "seconds": 15.912
+        },
+        {
+          "say": "The state variables are linked by the equation of state. For an ideal gas it is P V equals mu R T, where mu is the number of moles. So for a fixed amount of gas, only two variables are independent.",
+          "show": "P V = μ R T",
+          "tone": "key",
+          "audio": "videos/P11-11-02-EN/audio/s03_l01.mp3",
+          "seconds": 13.872
+        },
+        {
+          "say": "There are two kinds. Cut a system in half: variables that halve, like internal energy, volume and mass, are extensive. Those that stay the same, like pressure, temperature and density, are intensive.",
+          "show": "Halve it: *which ones halve*?",
+          "audio": "videos/P11-11-02-EN/audio/s03_l02.mp3",
+          "seconds": 12.888
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Quasi-static process",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                640,
+                110
+              ],
+              [
+                160,
+                110
+              ],
+              [
+                160,
+                310
+              ],
+              [
+                640,
+                310
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                470,
+                114
+              ],
+              [
+                500,
+                114
+              ],
+              [
+                500,
+                306
+              ],
+              [
+                470,
+                306
+              ]
+            ],
+            "stroke": "#e8ecff",
+            "fill": "#e8ecff55",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 265.3,
+            "y": 149.9,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 357.6,
+            "y": 136.5,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 325.1,
+            "y": 186.9,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 190.4,
+            "y": 211.3,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 184.6,
+            "y": 198.6,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 193.7,
+            "y": 139.6,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 293.7,
+            "y": 266.2,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 208.9,
+            "y": 162.4,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 350.9,
+            "y": 287.0,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 336.7,
+            "y": 192.2,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 449.3,
+            "y": 132.0,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 416.1,
+            "y": 173.8,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 214.7,
+            "y": 144.3,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 261.0,
+            "y": 264.4,
+            "r": 7,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                60
+              ],
+              [
+                680,
+                60
+              ],
+              [
+                680,
+                360
+              ],
+              [
+                120,
+                360
+              ]
+            ],
+            "stroke": "#ff9f43",
+            "fill": "#ff9f4311",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 400,
+            "y": 400,
+            "t": "large reservoir at temperature T",
+            "size": 26,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#ff9f43"
+          },
+          {
+            "k": "dot",
+            "x": 490,
+            "y": 105,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 505,
+            "y": 92,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 520,
+            "y": 105,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 512,
+            "y": 79,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 497,
+            "y": 79,
+            "r": 7,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                540,
+                70
+              ],
+              [
+                620,
+                30
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 632,
+            "y": 40,
+            "t": "tiny steps only",
+            "size": 26,
+            "anchor": "start",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 200,
+            "t": "always in",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 240,
+            "t": "equilibrium",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Quasi-static: equilibrium at every stage",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "If you suddenly lift the weight off a piston, the gas rushes through states with no well-defined pressure or temperature. That is hard to handle. So we imagine an ideal, infinitely slow process instead.",
+          "show": "Sudden change: *no equilibrium*",
+          "audio": "videos/P11-11-02-EN/audio/s04_l00.mp3",
+          "seconds": 11.64
+        },
+        {
+          "say": "Instead, change the outside pressure by a very small amount, let the gas catch up, and repeat, so the gas pressure differs from the outside only by a tiny amount at every stage. The gas stays in equilibrium all the way. This is a quasi-static process, meaning nearly static.",
+          "show": "Infinitely slow: *quasi-static*",
+          "tone": "key",
+          "audio": "videos/P11-11-02-EN/audio/s04_l01.mp3",
+          "seconds": 18.528
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Four special processes",
+      "data": {
+        "headers": [
+          "Process",
+          "Fixed",
+          "Key result"
+        ],
+        "rows": [
+          [
+            "Isothermal",
+            "T",
+            "ΔU = 0,  Q = W"
+          ],
+          [
+            "Isobaric",
+            "P",
+            "W = P (V₂ − V₁)"
+          ],
+          [
+            "Isochoric",
+            "V",
+            "W = 0,  Q = ΔU"
+          ],
+          [
+            "Adiabatic",
+            "no heat (Q = 0)",
+            "W = −ΔU"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "footer": "First law: ΔQ = ΔU + ΔW"
+      },
+      "lines": [
+        {
+          "say": "Now the special processes. Isothermal: the temperature stays fixed, like a gas in a metal cylinder inside a large reservoir. Isobaric: the pressure stays fixed. Isochoric: the volume stays fixed.",
+          "show": "Fix T, P or *V*",
+          "audio": "videos/P11-11-02-EN/audio/s05_l00.mp3",
+          "seconds": 13.416
+        },
+        {
+          "say": "And adiabatic: the system is insulated, so no heat flows in or out at all.",
+          "show": "Adiabatic: *no heat*",
+          "tone": "key",
+          "audio": "videos/P11-11-02-EN/audio/s05_l01.mp3",
+          "seconds": 6.072
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Isotherm versus adiabat",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                450
+              ],
+              [
+                956,
+                450
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                970,
+                450
+              ],
+              [
+                952,
+                441
+              ],
+              [
+                952,
+                459
+              ]
+            ],
+            "stroke": "#b9c3ff",
+            "fill": "#b9c3ff",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                460
+              ],
+              [
+                110,
+                24
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                10
+              ],
+              [
+                101,
+                28
+              ],
+              [
+                119,
+                28
+              ]
+            ],
+            "stroke": "#b9c3ff",
+            "fill": "#b9c3ff",
+            "op": 1,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 970,
+            "y": 490,
+            "t": "V",
+            "size": 28,
+            "anchor": "end",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "text",
+            "x": 128,
+            "y": 40,
+            "t": "P",
+            "size": 28,
+            "anchor": "start",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                317.5,
+                122.0
+              ],
+              [
+                322.3,
+                129.5
+              ],
+              [
+                327.2,
+                136.6
+              ],
+              [
+                332.0,
+                143.4
+              ],
+              [
+                336.8,
+                150.0
+              ],
+              [
+                341.7,
+                156.3
+              ],
+              [
+                346.5,
+                162.3
+              ],
+              [
+                351.4,
+                168.0
+              ],
+              [
+                356.3,
+                173.6
+              ],
+              [
+                361.1,
+                178.9
+              ],
+              [
+                365.9,
+                184.1
+              ],
+              [
+                370.8,
+                189.0
+              ],
+              [
+                375.6,
+                193.8
+              ],
+              [
+                380.4,
+                198.3
+              ],
+              [
+                385.3,
+                202.8
+              ],
+              [
+                390.1,
+                207.0
+              ],
+              [
+                394.9,
+                211.2
+              ],
+              [
+                399.8,
+                215.2
+              ],
+              [
+                404.6,
+                219.0
+              ],
+              [
+                409.5,
+                222.7
+              ],
+              [
+                414.4,
+                226.3
+              ],
+              [
+                419.2,
+                229.9
+              ],
+              [
+                424.0,
+                233.3
+              ],
+              [
+                428.9,
+                236.6
+              ],
+              [
+                433.7,
+                239.8
+              ],
+              [
+                438.5,
+                242.8
+              ],
+              [
+                443.4,
+                245.9
+              ],
+              [
+                448.2,
+                248.8
+              ],
+              [
+                453.0,
+                251.6
+              ],
+              [
+                457.9,
+                254.4
+              ],
+              [
+                462.8,
+                257.1
+              ],
+              [
+                467.6,
+                259.7
+              ],
+              [
+                472.5,
+                262.2
+              ],
+              [
+                477.3,
+                264.7
+              ],
+              [
+                482.1,
+                267.1
+              ],
+              [
+                487.0,
+                269.4
+              ],
+              [
+                491.8,
+                271.7
+              ],
+              [
+                496.6,
+                274.0
+              ],
+              [
+                501.5,
+                276.2
+              ],
+              [
+                506.3,
+                278.3
+              ],
+              [
+                511.1,
+                280.3
+              ],
+              [
+                516.0,
+                282.4
+              ],
+              [
+                520.9,
+                284.4
+              ],
+              [
+                525.7,
+                286.3
+              ],
+              [
+                530.6,
+                288.2
+              ],
+              [
+                535.4,
+                290.0
+              ],
+              [
+                540.2,
+                291.8
+              ],
+              [
+                545.1,
+                293.5
+              ],
+              [
+                549.9,
+                295.3
+              ],
+              [
+                554.7,
+                296.9
+              ],
+              [
+                559.6,
+                298.6
+              ],
+              [
+                564.4,
+                300.2
+              ],
+              [
+                569.2,
+                301.8
+              ],
+              [
+                574.1,
+                303.3
+              ],
+              [
+                578.9,
+                304.9
+              ],
+              [
+                583.8,
+                306.3
+              ],
+              [
+                588.7,
+                307.8
+              ],
+              [
+                593.5,
+                309.2
+              ],
+              [
+                598.3,
+                310.6
+              ],
+              [
+                603.2,
+                312.0
+              ],
+              [
+                608.0,
+                313.3
+              ],
+              [
+                612.8,
+                314.7
+              ],
+              [
+                617.7,
+                315.9
+              ],
+              [
+                622.5,
+                317.2
+              ],
+              [
+                627.3,
+                318.4
+              ],
+              [
+                632.2,
+                319.7
+              ],
+              [
+                637.0,
+                320.9
+              ],
+              [
+                641.9,
+                322.0
+              ],
+              [
+                646.8,
+                323.2
+              ],
+              [
+                651.6,
+                324.3
+              ],
+              [
+                656.4,
+                325.4
+              ],
+              [
+                661.3,
+                326.5
+              ],
+              [
+                666.1,
+                327.6
+              ],
+              [
+                670.9,
+                328.7
+              ],
+              [
+                675.8,
+                329.7
+              ],
+              [
+                680.6,
+                330.7
+              ],
+              [
+                685.4,
+                331.7
+              ],
+              [
+                690.3,
+                332.7
+              ],
+              [
+                695.1,
+                333.7
+              ],
+              [
+                700.0,
+                334.6
+              ],
+              [
+                704.9,
+                335.6
+              ],
+              [
+                709.7,
+                336.5
+              ],
+              [
+                714.5,
+                337.4
+              ],
+              [
+                719.4,
+                338.3
+              ],
+              [
+                724.2,
+                339.2
+              ],
+              [
+                729.0,
+                340.0
+              ],
+              [
+                733.9,
+                340.9
+              ],
+              [
+                738.7,
+                341.8
+              ],
+              [
+                743.5,
+                342.6
+              ],
+              [
+                748.4,
+                343.4
+              ],
+              [
+                753.2,
+                344.2
+              ],
+              [
+                758.1,
+                345.0
+              ],
+              [
+                763.0,
+                345.8
+              ],
+              [
+                767.8,
+                346.5
+              ],
+              [
+                772.6,
+                347.3
+              ],
+              [
+                777.5,
+                348.0
+              ],
+              [
+                782.3,
+                348.8
+              ],
+              [
+                787.1,
+                349.5
+              ],
+              [
+                792.0,
+                350.2
+              ],
+              [
+                796.8,
+                350.9
+              ],
+              [
+                801.6,
+                351.6
+              ],
+              [
+                806.5,
+                352.3
+              ],
+              [
+                811.4,
+                353.0
+              ],
+              [
+                816.2,
+                353.6
+              ],
+              [
+                821.1,
+                354.3
+              ],
+              [
+                825.9,
+                354.9
+              ],
+              [
+                830.7,
+                355.6
+              ],
+              [
+                835.6,
+                356.2
+              ],
+              [
+                840.4,
+                356.8
+              ],
+              [
+                845.2,
+                357.4
+              ],
+              [
+                850.1,
+                358.0
+              ],
+              [
+                854.9,
+                358.7
+              ],
+              [
+                859.7,
+                359.2
+              ],
+              [
+                864.6,
+                359.8
+              ],
+              [
+                869.5,
+                360.4
+              ],
+              [
+                874.3,
+                360.9
+              ],
+              [
+                879.2,
+                361.5
+              ],
+              [
+                884.0,
+                362.1
+              ],
+              [
+                888.8,
+                362.6
+              ],
+              [
+                893.7,
+                363.2
+              ],
+              [
+                898.5,
+                363.7
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 790.5999999999999,
+            "y": 314.7,
+            "t": "isothermal",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                317.5,
+                122.0
+              ],
+              [
+                322.3,
+                132.4
+              ],
+              [
+                327.2,
+                142.3
+              ],
+              [
+                332.0,
+                151.6
+              ],
+              [
+                336.8,
+                160.5
+              ],
+              [
+                341.7,
+                168.9
+              ],
+              [
+                346.5,
+                177.0
+              ],
+              [
+                351.4,
+                184.6
+              ],
+              [
+                356.3,
+                191.9
+              ],
+              [
+                361.1,
+                198.8
+              ],
+              [
+                365.9,
+                205.4
+              ],
+              [
+                370.8,
+                211.8
+              ],
+              [
+                375.6,
+                217.9
+              ],
+              [
+                380.4,
+                223.6
+              ],
+              [
+                385.3,
+                229.2
+              ],
+              [
+                390.1,
+                234.5
+              ],
+              [
+                394.9,
+                239.6
+              ],
+              [
+                399.8,
+                244.5
+              ],
+              [
+                404.6,
+                249.2
+              ],
+              [
+                409.5,
+                253.8
+              ],
+              [
+                414.4,
+                258.1
+              ],
+              [
+                419.2,
+                262.3
+              ],
+              [
+                424.0,
+                266.4
+              ],
+              [
+                428.9,
+                270.3
+              ],
+              [
+                433.7,
+                274.0
+              ],
+              [
+                438.5,
+                277.6
+              ],
+              [
+                443.4,
+                281.1
+              ],
+              [
+                448.2,
+                284.5
+              ],
+              [
+                453.0,
+                287.8
+              ],
+              [
+                457.9,
+                290.9
+              ],
+              [
+                462.8,
+                294.0
+              ],
+              [
+                467.6,
+                296.9
+              ],
+              [
+                472.5,
+                299.8
+              ],
+              [
+                477.3,
+                302.5
+              ],
+              [
+                482.1,
+                305.2
+              ],
+              [
+                487.0,
+                307.8
+              ],
+              [
+                491.8,
+                310.3
+              ],
+              [
+                496.6,
+                312.8
+              ],
+              [
+                501.5,
+                315.2
+              ],
+              [
+                506.3,
+                317.4
+              ],
+              [
+                511.1,
+                319.7
+              ],
+              [
+                516.0,
+                321.8
+              ],
+              [
+                520.9,
+                324.0
+              ],
+              [
+                525.7,
+                326.0
+              ],
+              [
+                530.6,
+                328.0
+              ],
+              [
+                535.4,
+                330.0
+              ],
+              [
+                540.2,
+                331.8
+              ],
+              [
+                545.1,
+                333.6
+              ],
+              [
+                549.9,
+                335.4
+              ],
+              [
+                554.7,
+                337.2
+              ],
+              [
+                559.6,
+                338.9
+              ],
+              [
+                564.4,
+                340.5
+              ],
+              [
+                569.2,
+                342.2
+              ],
+              [
+                574.1,
+                343.7
+              ],
+              [
+                578.9,
+                345.2
+              ],
+              [
+                583.8,
+                346.8
+              ],
+              [
+                588.7,
+                348.2
+              ],
+              [
+                593.5,
+                349.6
+              ],
+              [
+                598.3,
+                351.0
+              ],
+              [
+                603.2,
+                352.4
+              ],
+              [
+                608.0,
+                353.7
+              ],
+              [
+                612.8,
+                355.0
+              ],
+              [
+                617.7,
+                356.3
+              ],
+              [
+                622.5,
+                357.5
+              ],
+              [
+                627.3,
+                358.7
+              ],
+              [
+                632.2,
+                359.9
+              ],
+              [
+                637.0,
+                361.1
+              ],
+              [
+                641.9,
+                362.2
+              ],
+              [
+                646.8,
+                363.3
+              ],
+              [
+                651.6,
+                364.4
+              ],
+              [
+                656.4,
+                365.5
+              ],
+              [
+                661.3,
+                366.5
+              ],
+              [
+                666.1,
+                367.5
+              ],
+              [
+                670.9,
+                368.5
+              ],
+              [
+                675.8,
+                369.5
+              ],
+              [
+                680.6,
+                370.4
+              ],
+              [
+                685.4,
+                371.4
+              ],
+              [
+                690.3,
+                372.3
+              ],
+              [
+                695.1,
+                373.2
+              ],
+              [
+                700.0,
+                374.1
+              ],
+              [
+                704.9,
+                374.9
+              ],
+              [
+                709.7,
+                375.7
+              ],
+              [
+                714.5,
+                376.6
+              ],
+              [
+                719.4,
+                377.4
+              ],
+              [
+                724.2,
+                378.2
+              ],
+              [
+                729.0,
+                379.0
+              ],
+              [
+                733.9,
+                379.8
+              ],
+              [
+                738.7,
+                380.5
+              ],
+              [
+                743.5,
+                381.2
+              ],
+              [
+                748.4,
+                382.0
+              ],
+              [
+                753.2,
+                382.7
+              ],
+              [
+                758.1,
+                383.4
+              ],
+              [
+                763.0,
+                384.1
+              ],
+              [
+                767.8,
+                384.8
+              ],
+              [
+                772.6,
+                385.4
+              ],
+              [
+                777.5,
+                386.1
+              ],
+              [
+                782.3,
+                386.7
+              ],
+              [
+                787.1,
+                387.4
+              ],
+              [
+                792.0,
+                388.0
+              ],
+              [
+                796.8,
+                388.6
+              ],
+              [
+                801.6,
+                389.2
+              ],
+              [
+                806.5,
+                389.8
+              ],
+              [
+                811.4,
+                390.4
+              ],
+              [
+                816.2,
+                391.0
+              ],
+              [
+                821.1,
+                391.5
+              ],
+              [
+                825.9,
+                392.1
+              ],
+              [
+                830.7,
+                392.6
+              ],
+              [
+                835.6,
+                393.1
+              ],
+              [
+                840.4,
+                393.7
+              ],
+              [
+                845.2,
+                394.2
+              ],
+              [
+                850.1,
+                394.7
+              ],
+              [
+                854.9,
+                395.2
+              ],
+              [
+                859.7,
+                395.7
+              ],
+              [
+                864.6,
+                396.2
+              ],
+              [
+                869.5,
+                396.7
+              ],
+              [
+                874.3,
+                397.2
+              ],
+              [
+                879.2,
+                397.6
+              ],
+              [
+                884.0,
+                398.1
+              ],
+              [
+                888.8,
+                398.5
+              ],
+              [
+                893.7,
+                399.0
+              ],
+              [
+                898.5,
+                399.4
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 790.5999999999999,
+            "y": 435.65,
+            "t": "adiabatic: steeper",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "For an ideal gas at fixed temperature, P V is constant. That is Boyle's law, and the curve is called an isotherm. The internal energy does not change, so all the heat absorbed becomes work.",
+          "show": "Isothermal: *P V = constant*",
+          "tone": "key",
+          "audio": "videos/P11-11-02-EN/audio/s06_l00.mp3",
+          "seconds": 13.272
+        },
+        {
+          "say": "In an adiabatic process, P V to the power gamma stays constant, where gamma is C p over C v. Since gamma is more than one, the adiabatic curve falls more steeply than the isotherm.",
+          "show": "Adiabatic: *P V^γ = constant*",
+          "tone": "key",
+          "audio": "videos/P11-11-02-EN/audio/s06_l01.mp3",
+          "seconds": 12.96
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Work in these processes",
+      "data": {
+        "formula": "W = μ R (T₁ − T₂) / (γ − 1)",
+        "size": 78,
+        "terms": [
+          [
+            "Isothermal",
+            "W = μ R T ln(V₂/V₁)"
+          ],
+          [
+            "Isobaric",
+            "W = P(V₂ − V₁) = μ R (T₂ − T₁)"
+          ],
+          [
+            "γ",
+            "Cp / Cv"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "For an isothermal change from volume V one to V two, the work done by the gas is mu R T times the natural log of V two over V one. Expanding, the gas absorbs heat and does work. Compressed, it gives out heat.",
+          "show": "W = μRT ln(V₂/V₁)",
+          "tone": "key",
+          "audio": "videos/P11-11-02-EN/audio/s07_l00.mp3",
+          "seconds": 15.264
+        },
+        {
+          "say": "For an adiabatic change, the work done is mu R times T one minus T two, over gamma minus one. No heat comes in, so if the gas does work, its temperature falls. That is why the insulated gas cooled! Push on it, and it heats up.",
+          "show": "Adiabatic: work by gas → *cools*",
+          "tone": "emph",
+          "audio": "videos/P11-11-02-EN/audio/s07_l01.mp3",
+          "seconds": 15.36
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Constant volume, constant pressure, full cycle",
+      "data": {
+        "bullets": [
+          "Isochoric: W = 0, heat raises U (Cv)",
+          "Isobaric: heat → ΔU and work (Cp)",
+          "Cyclic: ΔU = 0, so heat absorbed = work done"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "In an isochoric process, the volume is fixed, so no work is done. All the heat changes the internal energy and the temperature, and the temperature rise is set by C v.",
+          "show": "Isochoric: *all heat → ΔU*",
+          "audio": "videos/P11-11-02-EN/audio/s08_l00.mp3",
+          "seconds": 10.392
+        },
+        {
+          "say": "In an isobaric process, part of the heat raises the internal energy and part does work, and the temperature rise is set by C p.",
+          "show": "Isobaric: heat → *ΔU + work*",
+          "audio": "videos/P11-11-02-EN/audio/s08_l01.mp3",
+          "seconds": 8.208
+        },
+        {
+          "say": "Finally, in a cyclic process, the system returns to its starting state. Internal energy is a state variable, so delta U is zero, and the total heat absorbed equals the work done by the system.",
+          "show": "Cycle: *Q = W*",
+          "tone": "key",
+          "audio": "videos/P11-11-02-EN/audio/s08_l02.mp3",
+          "seconds": 13.176
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Cp − Cv = R",
+          "Isothermal: PV = const, Q = W",
+          "Adiabatic: PV^γ = const, Q = 0",
+          "Isochoric: W = 0;  cycle: ΔU = 0"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Specific heat is heat per unit mass per degree, and for an ideal gas C p minus C v equals R. Quasi-static means infinitely slow. Isothermal keeps T fixed, with P V constant. Adiabatic allows no heat, with P V to the gamma constant. Isochoric does no work, and a full cycle turns all the heat absorbed into work.",
+          "show": "Processes at *a glance*",
+          "tone": "quick",
+          "audio": "videos/P11-11-02-EN/audio/s09_l00.mp3",
+          "seconds": 20.256
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Up next: why no engine can turn all its heat into work, and the Carnot engine.",
+          "show": "Next: *the second law*",
+          "audio": "videos/P11-11-02-EN/audio/s10_l00.mp3",
+          "seconds": 4.656
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/P11-11-02-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
