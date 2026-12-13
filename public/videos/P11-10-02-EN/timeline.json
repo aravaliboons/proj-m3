@@ -286,7 +286,7 @@
             "y": 200,
             "t": "copper vessel",
             "color": "#ff9f43",
-            "size": 26,
+            "size": 24,
             "line": 0,
             "anchor": "middle"
           },
@@ -294,11 +294,11 @@
             "k": "line",
             "pts": [
               [
-                600,
+                620,
                 40
               ],
               [
-                600,
+                620,
                 380
               ]
             ],
@@ -308,7 +308,7 @@
           },
           {
             "k": "text",
-            "x": 620,
+            "x": 640,
             "y": 50,
             "t": "thermometer",
             "color": "#e8ecff",
@@ -320,15 +320,15 @@
             "k": "line",
             "pts": [
               [
-                420,
+                380,
                 40
               ],
               [
-                420,
+                380,
                 370
               ],
               [
-                470,
+                430,
                 370
               ]
             ],
@@ -338,23 +338,19 @@
           },
           {
             "k": "text",
-            "x": 400,
+            "x": 360,
             "y": 50,
             "t": "stirrer",
             "color": "#b9c3ff",
             "size": 26,
             "line": 0,
             "anchor": "end"
-          },
+          }
+        ],
+        "tags": [
           {
-            "k": "text",
-            "x": 500,
-            "y": 20,
-            "t": "heat lost by hot body = heat gained by cold body",
-            "color": "#ffcc33",
-            "size": 28,
-            "line": 1,
-            "anchor": "middle"
+            "t": "Heat lost by hot body = heat gained by cold body",
+            "line": 1
           }
         ]
       },
@@ -396,7 +392,7 @@
                 0.08
               ],
               [
-                0.18,
+                0.12,
                 0.28
               ]
             ],
@@ -406,11 +402,11 @@
           {
             "points": [
               [
-                0.18,
+                0.12,
                 0.28
               ],
               [
-                0.38,
+                0.45,
                 0.28
               ]
             ],
@@ -422,7 +418,7 @@
           {
             "points": [
               [
-                0.38,
+                0.45,
                 0.28
               ],
               [
@@ -440,7 +436,7 @@
                 0.75
               ],
               [
-                0.86,
+                0.93,
                 0.75
               ]
             ],
@@ -452,12 +448,12 @@
           {
             "points": [
               [
-                0.86,
+                0.93,
                 0.75
               ],
               [
-                0.95,
-                0.88
+                0.98,
+                0.86
               ]
             ],
             "line": 1,
@@ -522,29 +518,36 @@
       ]
     },
     {
-      "type": "pathway",
-      "title": "From ice to steam",
+      "type": "bars",
+      "title": "3 kg ice at −12 °C → steam (× 10⁶ J)",
       "data": {
-        "steps": [
+        "bars": [
           {
-            "text": "Warm ice: 7.56 × 10⁴ J",
-            "line": 0
+            "label": "Warm the ice",
+            "value": 0.0756,
+            "line": 0,
+            "color": "#b9c3ff"
           },
           {
-            "text": "Melt: 1.005 × 10⁶ J",
-            "line": 0
+            "label": "Melt it",
+            "value": 1.005,
+            "line": 0,
+            "color": "#4fd1ff"
           },
           {
-            "text": "Heat water: 1.256 × 10⁶ J",
-            "line": 1
+            "label": "Heat the water",
+            "value": 1.256,
+            "line": 1,
+            "color": "#7ee787"
           },
           {
-            "text": "Boil: 6.768 × 10⁶ J",
-            "line": 1
+            "label": "Boil it away",
+            "value": 6.768,
+            "line": 1,
+            "color": "#ff9f43"
           }
         ],
-        "note": "3 kg ice at −12 °C → steam: total ≈ 9.1 × 10⁶ J",
-        "noteLine": 1
+        "decimals": 3
       },
       "lines": [
         {
