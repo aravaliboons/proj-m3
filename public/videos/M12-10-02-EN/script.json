@@ -1,0 +1,1408 @@
+{
+ "id": "M12-10-02-EN",
+ "format": "long",
+ "title": "Adding Vectors Head to Tail",
+ "sources": [
+  "NCERT Mathematics Class XII Part II, Vector Algebra (lemh204, Reprint 2026-27): 10.4 addition: a girl moves from A to B and then B to C; net displacement AC = AB + BC: triangle law; to add a and b, place the initial point of one at the terminal point of the other; AC = a + b; sides of a triangle taken in order give zero resultant: AB + BC + CA = 0; negative -b, a - b = a + (-b); boat crossing a river under two velocities; parallelogram law: a and b along adjacent sides, sum = diagonal through the common point; the two laws are equivalent; properties: a + b = b + a (commutative), (a + b) + c = a + (b + c) (associative), a + 0 = 0 + a = a (zero vector = additive identity)",
+  "10.5 multiplication by a scalar: lambda a is collinear to a, same or opposite direction as lambda > 0 or < 0, |lambda a| = |lambda||a|; figure shows a, (1/2)a, 2a, -2a; lambda = -1 gives the negative (additive inverse), a + (-a) = 0; lambda = 1/|a| gives the unit vector a-hat = a/|a|; components: i, j, k unit vectors along OX, OY, OZ; position vector OP = x i + y j + z k (component form; x, y, z scalar components; xi, yj, zk vector components); |r| = sqrt(x^2 + y^2 + z^2); sum, difference componentwise; equal iff a1 = b1, a2 = b2, a3 = b3; lambda a = (lambda a1) i + (lambda a2) j + (lambda a3) k",
+  "10.5.2 vector joining P1(x1, y1, z1) and P2(x2, y2, z2): P1P2 = OP2 - OP1 = (x2 - x1) i + (y2 - y1) j + (z2 - z1) k, magnitude sqrt((x2-x1)^2 + (y2-y1)^2 + (z2-z1)^2); Example 10: P(2, 3, 0) to Q(-1, -2, -4): PQ = -3i - 5j - 4k; 10.5.3 section formula: R divides PQ internally in m : n: r = (m b + n a)/(m + n); externally: (m b - n a)/(m - n); midpoint (a + b)/2 (a, b position vectors of P, Q); Example 12: A(2i - j + k), B(i - 3j - 5k), C(3i - 4j - 4k): AB = -i - 2j - 6k, BC = 2i - j + k, CA = -i + 3j + 5k; right angled triangle (|AB|^2 = 41 = |BC|^2 + |CA|^2 = 6 + 35: arithmetic from these components)"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Walk, then walk again",
+   "data": {
+    "emoji": "🧭"
+   },
+   "lines": [
+    {
+     "say": "Walk from A to B, then from B to C. Where did you really end up? Not at the total distance walked, but at the single arrow from A straight to C. That's how vectors add.",
+     "show": "A → B → C  =  *A → C*",
+     "tone": "question"
+    },
+    {
+     "say": "Welcome to CollegeLancer, friends! In this lesson: adding vectors head to tail, subtracting them, multiplying by a number, writing them in components, and the section formula.",
+     "show": "Adding vectors *head to tail*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The triangle law",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        170,
+        410
+       ],
+       [
+        540.1,
+        381.5
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        560,
+        380
+       ],
+       [
+        540.8,
+        391.5
+       ],
+       [
+        539.3,
+        371.6
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 365.0,
+      "y": 435.0,
+      "t": "a",
+      "color": "#ffcc33",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        560,
+        380
+       ],
+       [
+        709.8,
+        127.2
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        720,
+        110
+       ],
+       [
+        718.4,
+        132.3
+       ],
+       [
+        701.2,
+        122.1
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 670.0,
+      "y": 245.0,
+      "t": "b",
+      "color": "#4fd1ff",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 170,
+      "y": 410,
+      "color": "#e8ecff",
+      "line": 0,
+      "r": 7
+     },
+     {
+      "k": "text",
+      "x": 156,
+      "y": 418,
+      "t": "A",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "dot",
+      "x": 560,
+      "y": 380,
+      "color": "#e8ecff",
+      "line": 0,
+      "r": 7
+     },
+     {
+      "k": "text",
+      "x": 574,
+      "y": 410,
+      "t": "B",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "dot",
+      "x": 720,
+      "y": 110,
+      "color": "#e8ecff",
+      "line": 0,
+      "r": 7
+     },
+     {
+      "k": "text",
+      "x": 734,
+      "y": 104,
+      "t": "C",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        170,
+        410
+       ],
+       [
+        702.4,
+        119.6
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        720,
+        110
+       ],
+       [
+        707.2,
+        128.4
+       ],
+       [
+        697.7,
+        110.8
+       ]
+      ],
+      "fill": "#7ee787",
+      "stroke": "#7ee787",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 395.0,
+      "y": 246.0,
+      "t": "a + b",
+      "color": "#7ee787",
+      "size": 34,
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "Head to tail: the third side is the sum",
+      "line": 1
+     },
+     {
+      "t": "Sides in order: zero resultant",
+      "line": 2,
+      "color": "#ff6b6b"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A vector is a displacement. Suppose you move from A to B, and then from B to C. Call the first vector a and the second b.",
+     "show": "First a, then *b*"
+    },
+    {
+     "say": "Your net displacement is the vector A C. So A B plus B C equals A C. To add two vectors, place the initial point of the second at the terminal point of the first: the third side of the triangle is the sum. This is the triangle law.",
+     "show": "AB + BC = AC",
+     "tone": "key"
+    },
+    {
+     "say": "Now go back from C to A as well. Taking the three sides in order brings you back to the start, so A B plus B C plus C A is the zero vector.",
+     "show": "AB + BC + CA = 0"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Subtracting a vector",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        150,
+        250
+       ],
+       [
+        460.0,
+        250.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        480,
+        250
+       ],
+       [
+        460.0,
+        260.0
+       ],
+       [
+        460.0,
+        240.0
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 315.0,
+      "y": 234.0,
+      "t": "a",
+      "color": "#ffcc33",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        480,
+        250
+       ],
+       [
+        597.9,
+        95.9
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        610,
+        80
+       ],
+       [
+        605.8,
+        102.0
+       ],
+       [
+        589.9,
+        89.8
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 575.0,
+      "y": 165.0,
+      "t": "b",
+      "color": "#4fd1ff",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        480,
+        250
+       ],
+       [
+        362.1,
+        404.1
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        350,
+        420
+       ],
+       [
+        354.2,
+        398.0
+       ],
+       [
+        370.1,
+        410.2
+       ]
+      ],
+      "fill": "#ff6b6b",
+      "stroke": "#ff6b6b",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 455.0,
+      "y": 335.0,
+      "t": "−b",
+      "color": "#ff6b6b",
+      "size": 34,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        150,
+        250
+       ],
+       [
+        334.8,
+        407.0
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        350,
+        420
+       ],
+       [
+        328.3,
+        414.7
+       ],
+       [
+        341.2,
+        399.4
+       ]
+      ],
+      "fill": "#7ee787",
+      "stroke": "#7ee787",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 200.0,
+      "y": 355.0,
+      "t": "a − b",
+      "color": "#7ee787",
+      "size": 34,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 136,
+      "y": 258,
+      "t": "A",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 486,
+      "y": 232,
+      "t": "B",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 624,
+      "y": 80,
+      "t": "C",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 364,
+      "y": 440,
+      "t": "C′",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 1,
+      "anchor": "start"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "To subtract, first make the negative of b: same length as b, opposite direction. Here it runs from B to C dash.",
+     "show": "−b: same length, *opposite way*"
+    },
+    {
+     "say": "Then add it by the triangle law. a plus minus b gives the vector A C dash. That is the difference, a minus b.",
+     "show": "a − b = a + (−b)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The parallelogram law",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        230,
+        420
+       ],
+       [
+        620.0,
+        420.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        640,
+        420
+       ],
+       [
+        620.0,
+        430.0
+       ],
+       [
+        620.0,
+        410.0
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 435.0,
+      "y": 460.0,
+      "t": "a",
+      "color": "#ffcc33",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        230,
+        420
+       ],
+       [
+        389.3,
+        166.9
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        400,
+        150
+       ],
+       [
+        397.8,
+        172.3
+       ],
+       [
+        380.9,
+        161.6
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 285.0,
+      "y": 285.0,
+      "t": "b",
+      "color": "#4fd1ff",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        640,
+        420
+       ],
+       [
+        810,
+        150
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        400,
+        150
+       ],
+       [
+        810,
+        150
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0,
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 216,
+      "y": 430,
+      "t": "O",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        230,
+        420
+       ],
+       [
+        791.9,
+        158.4
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 7,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        810,
+        150
+       ],
+       [
+        796.1,
+        167.5
+       ],
+       [
+        787.6,
+        149.4
+       ]
+      ],
+      "fill": "#7ee787",
+      "stroke": "#7ee787",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 550.0,
+      "y": 255.0,
+      "t": "a + b",
+      "color": "#7ee787",
+      "size": 34,
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "a + b = diagonal from the common point O",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Think of a boat crossing a river: its engine pushes it one way and the river's flow carries it another. Two velocities act on it together. For such cases there is the parallelogram law.",
+     "show": "Two vectors from *one point*"
+    },
+    {
+     "say": "Draw a and b as two adjacent sides of a parallelogram from a common point. Their sum is the diagonal through that common point. Using the triangle law on half the parallelogram gives the same thing, so the two laws are equivalent.",
+     "show": "Sum = *diagonal*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Rules of vector addition",
+   "data": {
+    "headers": [
+     "Property",
+     "Rule"
+    ],
+    "rows": [
+     [
+      "Commutative",
+      "a + b = b + a"
+     ],
+     [
+      "Associative",
+      "(a + b) + c = a + (b + c)"
+     ],
+     [
+      "Additive identity",
+      "a + 0 = 0 + a = a"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Vector addition follows familiar rules. It is commutative: a plus b equals b plus a. It is associative: a plus b, plus c, equals a plus, b plus c. So we can add three vectors without brackets.",
+     "show": "Commutative, *associative*"
+    },
+    {
+     "say": "And the zero vector changes nothing: a plus zero is a. So zero is the additive identity.",
+     "show": "a + 0 = a"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Multiplying by a number",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        60,
+        250
+       ],
+       [
+        186.1,
+        218.4
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        205.5,
+        213.6
+       ],
+       [
+        188.5,
+        228.1
+       ],
+       [
+        183.7,
+        208.7
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 132.8,
+      "y": 205.8,
+      "t": "a",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        290,
+        250
+       ],
+       [
+        343.3,
+        236.6
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        362.8,
+        231.8
+       ],
+       [
+        345.8,
+        246.3
+       ],
+       [
+        340.9,
+        226.9
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 326.4,
+      "y": 214.9,
+      "t": "½ a",
+      "color": "#4fd1ff",
+      "size": 32,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        440,
+        270
+       ],
+       [
+        711.6,
+        202.0
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        731.0,
+        197.1
+       ],
+       [
+        714.0,
+        211.7
+       ],
+       [
+        709.2,
+        192.3
+       ]
+      ],
+      "fill": "#7ee787",
+      "stroke": "#7ee787",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 585.5,
+      "y": 207.6,
+      "t": "2a",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        860,
+        420
+       ],
+       [
+        588.4,
+        488.0
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        569.0,
+        492.9
+       ],
+       [
+        586.0,
+        478.3
+       ],
+       [
+        590.8,
+        497.7
+       ]
+      ],
+      "fill": "#ff6b6b",
+      "stroke": "#ff6b6b",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 714.5,
+      "y": 430.4,
+      "t": "−2a",
+      "color": "#ff6b6b",
+      "size": 32,
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "λ > 0: same direction;  λ < 0: opposite",
+      "line": 0
+     },
+     {
+      "t": "Unit vector: â = a/|a|",
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Multiply a vector a by a scalar lambda, and you get lambda a. It is always collinear with a: in the same direction if lambda is positive, the opposite direction if lambda is negative.",
+     "show": "λa: *collinear* with a"
+    },
+    {
+     "say": "Its length is mod lambda times the length of a. So half a is half as long, two a is twice as long, and minus two a is twice as long but reversed.",
+     "show": "|λa| = |λ| |a|",
+     "tone": "key"
+    },
+    {
+     "say": "Two special cases: lambda equal to minus one gives minus a, the negative of a. And lambda equal to one over mod a gives a vector of length one: the unit vector a hat, equal to a over mod a.",
+     "show": "â = a / |a|",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Components",
+   "data": {
+    "headers": [
+     "Operation",
+     "Result"
+    ],
+    "rows": [
+     [
+      "a + b",
+      "(a₁ + b₁) i + (a₂ + b₂) j + (a₃ + b₃) k"
+     ],
+     [
+      "a − b",
+      "(a₁ − b₁) i + (a₂ − b₂) j + (a₃ − b₃) k"
+     ],
+     [
+      "a = b",
+      "a₁ = b₁,  a₂ = b₂,  a₃ = b₃"
+     ],
+     [
+      "λa",
+      "(λa₁) i + (λa₂) j + (λa₃) k"
+     ]
+    ],
+    "rowLines": [
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let i, j and k be the unit vectors along the x, y and z axes. Then the position vector of the point x, y, z is x i plus y j plus z k. This is its component form.",
+     "show": "r = x i + y j + z k",
+     "tone": "key"
+    },
+    {
+     "say": "Its length, by Pythagoras twice, is root of x squared plus y squared plus z squared.",
+     "show": "|r| = √(x² + y² + z²)"
+    },
+    {
+     "say": "In component form, everything works term by term. Add or subtract the matching components; two vectors are equal only if all three components match; and lambda multiplies every component.",
+     "show": "Work *component by component*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "From one point to another",
+   "data": {
+    "bullets": [
+     "P₁P₂ = (x₂ − x₁) i + (y₂ − y₁) j + (z₂ − z₁) k",
+     "P(2, 3, 0),  Q(−1, −2, −4)",
+     "PQ = (−1 − 2) i + (−2 − 3) j + (−4 − 0) k",
+     "PQ = −3i − 5j − 4k"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "The vector joining two points P one and P two is the position vector of P two minus that of P one: x two minus x one, i, plus y two minus y one, j, plus z two minus z one, k.",
+     "show": "P₁P₂ = OP₂ − OP₁"
+    },
+    {
+     "say": "For example, from P, two, three, zero, to Q, minus one, minus two, minus four: minus one minus two is minus three, minus two minus three is minus five, and minus four minus zero is minus four. So P Q is minus three i minus five j minus four k.",
+     "show": "PQ = −3i − 5j − 4k",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "The section formula",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        280,
+        130
+       ],
+       [
+        860,
+        230
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        140,
+        440
+       ],
+       [
+        271.8,
+        148.2
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        280,
+        130
+       ],
+       [
+        280.9,
+        152.3
+       ],
+       [
+        262.7,
+        144.1
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 180.0,
+      "y": 285.0,
+      "t": "a",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        140,
+        440
+       ],
+       [
+        840.8,
+        235.6
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        860,
+        230
+       ],
+       [
+        843.6,
+        245.2
+       ],
+       [
+        838.0,
+        226.0
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 530.0,
+      "y": 365.0,
+      "t": "b",
+      "color": "#4fd1ff",
+      "size": 32,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 280,
+      "y": 130,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 268,
+      "y": 118,
+      "t": "P",
+      "color": "#ffcc33",
+      "size": 30,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "dot",
+      "x": 860,
+      "y": 230,
+      "color": "#4fd1ff",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 874,
+      "y": 222,
+      "t": "Q",
+      "color": "#4fd1ff",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 128,
+      "y": 450,
+      "t": "O",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        140,
+        440
+       ],
+       [
+        621.7,
+        200.9
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 5,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        639.6,
+        192.0
+       ],
+       [
+        626.1,
+        209.8
+       ],
+       [
+        617.2,
+        191.9
+       ]
+      ],
+      "fill": "#7ee787",
+      "stroke": "#7ee787",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 415.8,
+      "y": 342.0,
+      "t": "r",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 639.6,
+      "y": 192.0,
+      "color": "#7ee787",
+      "line": 1,
+      "r": 9
+     },
+     {
+      "k": "text",
+      "x": 643.6,
+      "y": 170.0,
+      "t": "R",
+      "color": "#7ee787",
+      "size": 30,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 459.8,
+      "y": 143.0,
+      "t": "m",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 749.8,
+      "y": 193.0,
+      "t": "n",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "Internal: r = (mb + na)/(m + n)",
+      "line": 1
+     },
+     {
+      "t": "External: (mb − na)/(m − n);   midpoint: (a + b)/2",
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let P and Q have position vectors a and b. A point R divides P Q internally in the ratio m to n when P R to R Q is m to n.",
+     "show": "PR : RQ = m : n"
+    },
+    {
+     "say": "Then the position vector of R is m b plus n a, all over m plus n. If R divides P Q externally in the same ratio, it is m b minus n a, over m minus n.",
+     "show": "r = (mb + na)/(m + n)",
+     "tone": "key"
+    },
+    {
+     "say": "And for the midpoint, m equals n, so r is simply a plus b, over two.",
+     "show": "Midpoint: (a + b)/2"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Example: a right triangle",
+   "data": {
+    "bullets": [
+     "AB = −i − 2j − 6k:  |AB|² = 41",
+     "BC = 2i − j + k:  |BC|² = 6",
+     "CA = −i + 3j + 5k:  |CA|² = 35",
+     "|BC|² + |CA|² = |AB|²"
+    ],
+    "bulletLines": [
+     1,
+     1,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Show that the points A, two i minus j plus k, B, i minus three j minus five k, and C, three i minus four j minus four k, form a right angled triangle.",
+     "show": "Right angled?",
+     "tone": "question"
+    },
+    {
+     "say": "Subtract position vectors: A B is minus i minus two j minus six k, B C is two i minus j plus k, and C A is minus i plus three j plus five k.",
+     "show": "AB, BC, CA"
+    },
+    {
+     "say": "Their squared lengths are forty one, six and thirty five. And six plus thirty five is forty one. So by Pythagoras, the triangle is right angled.",
+     "show": "6 + 35 = *41*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Triangle law: AB + BC = AC",
+     "Parallelogram law: sum = diagonal",
+     "|λa| = |λ||a|;   â = a/|a|",
+     "r = x i + y j + z k",
+     "Section: (mb + na)/(m + n)"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Add vectors head to tail, or along the diagonal of a parallelogram; subtract by adding the negative. Lambda a stretches a by mod lambda, and a over mod a is the unit vector. In components, everything works term by term, and the section formula locates a point dividing a segment.",
+     "show": "Head to tail, *component by component*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next, the dot product, and how it tells us when two vectors are perpendicular.",
+     "show": "Next: *the dot product*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

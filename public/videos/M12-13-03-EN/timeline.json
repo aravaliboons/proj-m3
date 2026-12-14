@@ -1,0 +1,1071 @@
+{
+  "id": "M12-13-03-EN",
+  "format": "long",
+  "title": "Total Probability and Bayes' Theorem",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Probability (lemh207, Reprint 2026-27): 13.5 introduction: Bag I with 2 white and 3 red balls, Bag II with 4 white and 5 red; probability of choosing a bag and a ball of given colour is easy; the reverse - the probability that the ball came from a particular bag given its colour - is the reverse probability, found by Bayes' theorem (John Bayes, 1763); 13.5.1 partition: E1, ..., En pairwise disjoint, exhaustive (union S) and P(Ei) > 0; e.g. any nonempty E and its complement E'; 13.5.2 theorem of total probability: P(A) = sum P(Ej) P(A|Ej); Example 15: P(strike) = 0.65, P(complete on time | strike) = 0.32, P(on time | no strike) = 0.80: P(A) = 0.65 x 0.32 + 0.35 x 0.8 = 0.208 + 0.28 = 0.488",
+    "13.5.3 Bayes' theorem: P(Ei|A) = P(Ei) P(A|Ei) / sum P(Ej) P(A|Ej); remark: Ei are hypotheses, P(Ei) a priori probability, P(Ei|A) a posteriori probability; also called the formula for the probability of 'causes'; Example 16: Bag I 3 red 4 black, Bag II 5 red 6 black, one bag at random, ball red: P(Bag II | red) = (1/2 x 5/11)/(1/2 x 3/7 + 1/2 x 5/11) = 35/68; Example 19: bolts made by machines A, B, C: 25%, 35%, 40% of output, defective 5, 4, 2 percent; a bolt drawn at random is defective: P(B | defective) = (0.35 x 0.04)/(0.25 x 0.05 + 0.35 x 0.04 + 0.40 x 0.02) = 0.0140/0.0345 = 28/69"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Working backwards",
+      "data": {
+        "emoji": "🔍"
+      },
+      "lines": [
+        {
+          "say": "A ball drawn from one of two bags turns out red. Which bag did it most likely come from? That's probability running backwards, from the effect to the cause.",
+          "show": "From the result, *back to the cause*",
+          "tone": "question",
+          "audio": "videos/M12-13-03-EN/audio/s00_l00.mp3",
+          "seconds": 8.856
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. Today: partitions, the theorem of total probability, and Bayes' theorem, with three worked examples.",
+          "show": "Total probability and *Bayes*",
+          "audio": "videos/M12-13-03-EN/audio/s00_l01.mp3",
+          "seconds": 9.144
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The reverse question",
+      "data": {
+        "headers": [
+          "Bag",
+          "White",
+          "Red"
+        ],
+        "rows": [
+          [
+            "Bag I",
+            "2",
+            "3"
+          ],
+          [
+            "Bag II",
+            "4",
+            "5"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Take Bag one with two white and three red balls, and Bag two with four white and five red. Picking a bag and then finding the chance of, say, a red ball is easy.",
+          "show": "Bag, then ball: *easy*",
+          "audio": "videos/M12-13-03-EN/audio/s01_l00.mp3",
+          "seconds": 10.248
+        },
+        {
+          "say": "The reverse is harder: given that the ball is red, what is the probability it came from Bag two? This reverse probability was worked out by the mathematician John Bayes, in a result published in seventeen sixty three.",
+          "show": "Ball, then bag: *reverse probability*",
+          "tone": "key",
+          "audio": "videos/M12-13-03-EN/audio/s01_l01.mp3",
+          "seconds": 14.136
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Partition of a sample space",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                100,
+                60
+              ],
+              [
+                900,
+                60
+              ],
+              [
+                900,
+                440
+              ],
+              [
+                100,
+                440
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 120,
+            "y": 100,
+            "t": "S",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                60
+              ],
+              [
+                300,
+                440
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 200.0,
+            "y": 150,
+            "t": "E₁",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520,
+                60
+              ],
+              [
+                520,
+                440
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410.0,
+            "y": 150,
+            "t": "E₂",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                60
+              ],
+              [
+                700,
+                440
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 610.0,
+            "y": 150,
+            "t": "E₃",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 800.0,
+            "y": 150,
+            "t": "E₄",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160,
+                260
+              ],
+              [
+                860,
+                240
+              ],
+              [
+                840,
+                380
+              ],
+              [
+                180,
+                400
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 330,
+            "t": "A",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 480,
+            "t": "A = (A ∩ E₁) ∪ (A ∩ E₂) ∪ (A ∩ E₃) ∪ (A ∩ E₄)",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "First, a partition. Events E one, E two, up to E n partition the sample space S if they don't overlap, together they cover all of S, and each has a nonzero probability. The simplest one is an event E and its complement.",
+          "show": "Disjoint, cover S, *P > 0*",
+          "tone": "key",
+          "audio": "videos/M12-13-03-EN/audio/s02_l00.mp3",
+          "seconds": 16.152
+        },
+        {
+          "say": "Now take any event A. The partition cuts A into pieces: A with E one, A with E two, and so on.",
+          "show": "A cut into pieces",
+          "audio": "videos/M12-13-03-EN/audio/s02_l01.mp3",
+          "seconds": 7.056
+        },
+        {
+          "say": "These pieces don't overlap, so P of A is the sum of their probabilities.",
+          "show": "Add up the pieces",
+          "audio": "videos/M12-13-03-EN/audio/s02_l02.mp3",
+          "seconds": 4.656
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Theorem of total probability",
+      "data": {
+        "formula": "P(A) = Σ P(Eⱼ) · P(A|Eⱼ)",
+        "size": 88,
+        "terms": [
+          [
+            "E₁, …, Eₙ",
+            "a partition of S"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Each piece, A intersection E j, has probability P of E j times P of A given E j, by the multiplication theorem.",
+          "show": "P(A ∩ Eⱼ) = P(Eⱼ) P(A|Eⱼ)",
+          "audio": "videos/M12-13-03-EN/audio/s03_l00.mp3",
+          "seconds": 7.92
+        },
+        {
+          "say": "Adding them gives the theorem of total probability: P of A equals the sum, over j, of P of E j times P of A given E j.",
+          "show": "P(A) = Σ P(Eⱼ) P(A|Eⱼ)",
+          "tone": "key",
+          "audio": "videos/M12-13-03-EN/audio/s03_l01.mp3",
+          "seconds": 9.048
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: will the job finish on time?",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 170,
+            "y": 250.0,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 156,
+            "y": 259.0,
+            "t": "Start",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                178,
+                250.0
+              ],
+              [
+                360,
+                130.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 270.0,
+            "y": 178.0,
+            "t": "0.65",
+            "color": "#ff6b6b",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 370,
+            "y": 139.0,
+            "t": "Strike",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                476.5,
+                130.0
+              ],
+              [
+                666.5,
+                70.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 576.5,
+            "y": 88.0,
+            "t": "0.32",
+            "color": "#7ee787",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 676.5,
+            "y": 79.0,
+            "t": "on time",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 800.0,
+            "y": 79.0,
+            "t": "→ 0.208",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                476.5,
+                130.0
+              ],
+              [
+                666.5,
+                190.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 576.5,
+            "y": 148.0,
+            "t": "0.68",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 676.5,
+            "y": 199.0,
+            "t": "late",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                178,
+                250.0
+              ],
+              [
+                360,
+                370.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 270.0,
+            "y": 298.0,
+            "t": "0.35",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 370,
+            "y": 379.0,
+            "t": "No strike",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                521.7,
+                370.0
+              ],
+              [
+                711.7,
+                310.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 621.7,
+            "y": 328.0,
+            "t": "0.80",
+            "color": "#7ee787",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 721.7,
+            "y": 319.0,
+            "t": "on time",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 845.3,
+            "y": 319.0,
+            "t": "→ 0.28",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                521.7,
+                370.0
+              ],
+              [
+                711.7,
+                430.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 621.7,
+            "y": 388.0,
+            "t": "0.20",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 721.7,
+            "y": 439.0,
+            "t": "late",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 485,
+            "t": "P(on time) = 0.208 + 0.28 = 0.488",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A person has a construction job. The probability of a strike is zero point six five. The job finishes on time with probability zero point three two if there's a strike, and zero point eight if there isn't.",
+          "show": "Strike: 0.65",
+          "audio": "videos/M12-13-03-EN/audio/s04_l00.mp3",
+          "seconds": 11.976
+        },
+        {
+          "say": "Strike and no strike form a partition, with probabilities zero point six five and zero point three five. Follow each branch to on time.",
+          "show": "Two branches to *on time*",
+          "audio": "videos/M12-13-03-EN/audio/s04_l01.mp3",
+          "seconds": 8.544
+        },
+        {
+          "say": "So P of on time is zero point six five times zero point three two, plus zero point three five times zero point eight: zero point two zero eight plus zero point two eight, which is zero point four eight eight.",
+          "show": "P(on time) = *0.488*",
+          "tone": "key",
+          "audio": "videos/M12-13-03-EN/audio/s04_l02.mp3",
+          "seconds": 15.0
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Bayes' theorem",
+      "data": {
+        "formula": "P(Eᵢ|A) = P(Eᵢ) P(A|Eᵢ) / Σ P(Eⱼ) P(A|Eⱼ)",
+        "size": 58,
+        "terms": [
+          [
+            "Top",
+            "one branch"
+          ],
+          [
+            "Bottom",
+            "all branches to A"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now turn it around. Given that A happened, what is the probability that the cause was E i? By the definition, it's P of E i intersection A over P of A.",
+          "show": "P(Eᵢ|A) = P(Eᵢ ∩ A) / P(A)",
+          "audio": "videos/M12-13-03-EN/audio/s05_l00.mp3",
+          "seconds": 9.144
+        },
+        {
+          "say": "Write the top with the multiplication theorem and the bottom with total probability. That's Bayes' theorem: P of E i given A equals P of E i times P of A given E i, over the sum of P of E j times P of A given E j.",
+          "show": "Bayes' theorem",
+          "tone": "key",
+          "audio": "videos/M12-13-03-EN/audio/s05_l01.mp3",
+          "seconds": 14.784
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Priors and posteriors",
+      "data": {
+        "headers": [
+          "Term",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Hypotheses",
+            "the events E₁, …, Eₙ"
+          ],
+          [
+            "A priori",
+            "P(Eᵢ), before A is seen"
+          ],
+          [
+            "A posteriori",
+            "P(Eᵢ|A), after A is seen"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "The events E i are called hypotheses. P of E i, known before we see A, is the a priori probability. P of E i given A, after seeing A, is the a posteriori probability.",
+          "show": "Prior → *posterior*",
+          "tone": "key",
+          "audio": "videos/M12-13-03-EN/audio/s06_l00.mp3",
+          "seconds": 13.008
+        },
+        {
+          "say": "Because it finds the chance of each cause from an observed result, Bayes' theorem is also called the formula for the probability of causes.",
+          "show": "Probability of *causes*",
+          "audio": "videos/M12-13-03-EN/audio/s06_l01.mp3",
+          "seconds": 7.656
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: which bag?",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 130,
+            "y": 250.0,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 116,
+            "y": 259.0,
+            "t": "Pick",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                138,
+                250.0
+              ],
+              [
+                310,
+                130.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 225.0,
+            "y": 178.0,
+            "t": "1/2",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 320,
+            "y": 139.0,
+            "t": "Bag I",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                411.4,
+                130.0
+              ],
+              [
+                591.4,
+                70.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 506.4,
+            "y": 88.0,
+            "t": "3/7",
+            "color": "#ff6b6b",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 601.4,
+            "y": 79.0,
+            "t": "red",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 664.6,
+            "y": 79.0,
+            "t": "1/2 × 3/7",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                411.4,
+                130.0
+              ],
+              [
+                591.4,
+                190.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 506.4,
+            "y": 148.0,
+            "t": "4/7",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 601.4,
+            "y": 199.0,
+            "t": "black",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                138,
+                250.0
+              ],
+              [
+                310,
+                370.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 225.0,
+            "y": 298.0,
+            "t": "1/2",
+            "color": "#b48cff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 320,
+            "y": 379.0,
+            "t": "Bag II",
+            "color": "#b48cff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                426.5,
+                370.0
+              ],
+              [
+                606.5,
+                310.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 521.5,
+            "y": 328.0,
+            "t": "5/11",
+            "color": "#ff6b6b",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 616.5,
+            "y": 319.0,
+            "t": "red",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 679.7,
+            "y": 319.0,
+            "t": "1/2 × 5/11",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                426.5,
+                370.0
+              ],
+              [
+                606.5,
+                430.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 521.5,
+            "y": 388.0,
+            "t": "6/11",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 616.5,
+            "y": 439.0,
+            "t": "black",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 480,
+            "t": "P(Bag II | red) = (5/22) / (3/14 + 5/22) = 35/68",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Bag one has three red and four black balls; Bag two has five red and six black. One bag is chosen at random and a ball drawn from it is red. What's the probability it came from Bag two?",
+          "show": "Ball is red: *which bag?*",
+          "tone": "question",
+          "audio": "videos/M12-13-03-EN/audio/s07_l00.mp3",
+          "seconds": 11.76
+        },
+        {
+          "say": "Each bag has probability one half. The red ends are reached in two ways: one half times three sevenths through Bag one, and one half times five elevenths through Bag two.",
+          "show": "Two ways to red",
+          "audio": "videos/M12-13-03-EN/audio/s07_l01.mp3",
+          "seconds": 9.936
+        },
+        {
+          "say": "Bayes divides the Bag two branch by both: one half times five elevenths, over one half times three sevenths plus one half times five elevenths. That's thirty five over sixty eight.",
+          "show": "P(Bag II | red) = *35/68*",
+          "tone": "key",
+          "audio": "videos/M12-13-03-EN/audio/s07_l02.mp3",
+          "seconds": 12.288
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Example: the defective bolt",
+      "data": {
+        "headers": [
+          "Machine",
+          "Share",
+          "Defective",
+          "Product"
+        ],
+        "rows": [
+          [
+            "A",
+            "0.25",
+            "0.05",
+            "0.0125"
+          ],
+          [
+            "B",
+            "0.35",
+            "0.04",
+            "*0.0140*"
+          ],
+          [
+            "C",
+            "0.40",
+            "0.02",
+            "0.0080"
+          ],
+          [
+            "Total",
+            "",
+            "",
+            "0.0345"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "A factory has three machines, A, B and C, making twenty five, thirty five and forty percent of its bolts. Of their output, five, four and two percent are defective.",
+          "show": "Output 25%, 35%, 40%",
+          "audio": "videos/M12-13-03-EN/audio/s08_l00.mp3",
+          "seconds": 11.496
+        },
+        {
+          "say": "A bolt picked at random is defective. Total probability of defective: zero point two five times zero point zero five, plus zero point three five times zero point zero four, plus zero point four times zero point zero two, which is zero point zero three four five.",
+          "show": "P(defective) = 0.0345",
+          "audio": "videos/M12-13-03-EN/audio/s08_l01.mp3",
+          "seconds": 17.928
+        },
+        {
+          "say": "So the probability it was made by machine B is zero point zero one four over zero point zero three four five: twenty eight over sixty nine.",
+          "show": "P(B | defective) = *28/69*",
+          "tone": "key",
+          "audio": "videos/M12-13-03-EN/audio/s08_l02.mp3",
+          "seconds": 9.888
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Partition: disjoint, covers S, each P > 0",
+          "Total: P(A) = Σ P(Eⱼ) P(A|Eⱼ)",
+          "Bayes: P(Eᵢ|A) = P(Eᵢ) P(A|Eᵢ) / Σ P(Eⱼ) P(A|Eⱼ)",
+          "Prior P(Eᵢ) → posterior P(Eᵢ|A)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. For a partition E one to E n, total probability says P of A is the sum of P of E j times P of A given E j. Bayes' theorem reverses it: the chance of one cause, given A, is that cause's branch divided by the sum of all branches leading to A.",
+          "show": "Branches, *then divide*",
+          "tone": "quick",
+          "audio": "videos/M12-13-03-EN/audio/s09_l00.mp3",
+          "seconds": 15.384
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Which topic should we cover next? Tell us in the comments.",
+          "show": "Next topic: *you choose*",
+          "audio": "videos/M12-13-03-EN/audio/s10_l00.mp3",
+          "seconds": 3.528
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-13-03-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

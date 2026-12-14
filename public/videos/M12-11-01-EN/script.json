@@ -1,0 +1,1010 @@
+{
+ "id": "M12-11-01-EN",
+ "format": "long",
+ "title": "Direction Cosines and Ratios of a Line",
+ "sources": [
+  "NCERT Mathematics Class XII Part II, Three Dimensional Geometry (lemh205, Reprint 2026-27): 11.2: a directed line L through the origin makes angles alpha, beta, gamma (direction angles) with the x, y, z axes; cos alpha, cos beta, cos gamma are its direction cosines; reversing L replaces the angles by their supplements, so the signs of the direction cosines reverse; a line can be extended in two directions, so it has two sets of direction cosines; for a unique set take a directed line: l, m, n; a line not through the origin: draw a parallel line through the origin (parallel lines have the same direction cosines); direction ratios: any three numbers proportional to the direction cosines: a = lambda l, b = lambda m, c = lambda n; l/a = m/b = n/c = k, l^2 + m^2 + n^2 = 1, k = +-1/sqrt(a^2 + b^2 + c^2), l = +-a/sqrt(a^2 + b^2 + c^2) etc.; ka, kb, kc also direction ratios; infinitely many sets, any two proportional",
+  "11.2.1: line through P(x1, y1, z1) and Q(x2, y2, z2): perpendiculars from P, Q to the XY-plane meet it at R, S; perpendicular from P to QS meets it at N; in right triangle PNQ, angle PQN = gamma, cos gamma = NQ/PQ = (z2 - z1)/PQ; similarly cos alpha = (x2 - x1)/PQ, cos beta = (y2 - y1)/PQ; PQ = sqrt((x2-x1)^2 + (y2-y1)^2 + (z2-z1)^2); direction ratios x2 - x1, y2 - y1, z2 - z1 (or x1 - x2, ...); Example 1: angles 90, 60, 30 degrees: l = 0, m = 1/2, n = sqrt3/2; Example 2: direction ratios 2, -1, -2: direction cosines 2/3, -1/3, -2/3; Example 3: (-2, 4, -5) and (1, 2, 3): PQ = sqrt77, direction cosines 3/sqrt77, -2/sqrt77, 8/sqrt77; Example 4: x-axis 1, 0, 0; y-axis 0, 1, 0; z-axis 0, 0, 1; Example 5: A(2, 3, -4), B(1, -2, 3), C(3, 8, -11): AB ratios -1, -5, 7; BC ratios 2, 10, -14, proportional, B common, collinear"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Which way does a line point?",
+   "data": {
+    "emoji": "🧵"
+   },
+   "lines": [
+    {
+     "say": "A line in space can tilt in any direction. How do we describe that tilt with just three numbers? With the cosines of the angles it makes with the three axes.",
+     "show": "Three numbers for a *direction*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, welcome to CollegeLancer. Today: direction cosines and direction ratios of a line, the line through two points, and five quick examples.",
+     "show": "Direction cosines and *ratios*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Direction angles of a line",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        330.0,
+        320.0
+       ],
+       [
+        245.2,
+        391.2
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        232.9,
+        401.5
+       ],
+       [
+        240.0,
+        385.0
+       ],
+       [
+        250.3,
+        397.3
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 212.9,
+      "y": 427.5,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        330.0,
+        320.0
+       ],
+       [
+        670.4,
+        320.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        686.4,
+        320.0
+       ],
+       [
+        670.4,
+        328.0
+       ],
+       [
+        670.4,
+        312.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 708.4,
+      "y": 330.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        330.0,
+        320.0
+       ],
+       [
+        330.0,
+        58.8
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        330.0,
+        42.8
+       ],
+       [
+        338.0,
+        58.8
+       ],
+       [
+        322.0,
+        58.8
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 348.0,
+      "y": 42.8,
+      "t": "z",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        244.5,
+        380.3
+       ],
+       [
+        524.4,
+        183.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        477.8,
+        215.9
+       ],
+       [
+        508.1,
+        194.6
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        524.4,
+        183.0
+       ],
+       [
+        513.8,
+        202.7
+       ],
+       [
+        502.3,
+        186.4
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 538.4,
+      "y": 183.0,
+      "t": "L",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 367.8,
+      "y": 379.6,
+      "t": "α",
+      "color": "#4fd1ff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 434.9,
+      "y": 297.3,
+      "t": "β",
+      "color": "#7ee787",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 360.4,
+      "y": 271.9,
+      "t": "γ",
+      "color": "#b48cff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 690,
+      "y": 140,
+      "t": "l = cos α",
+      "color": "#4fd1ff",
+      "size": 32,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 690,
+      "y": 190,
+      "t": "m = cos β",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 690,
+      "y": 240,
+      "t": "n = cos γ",
+      "color": "#b48cff",
+      "size": 32,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 720,
+      "y": 410,
+      "t": "Reverse L:",
+      "color": "#ff6b6b",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 720,
+      "y": 450,
+      "t": "−l, −m, −n",
+      "color": "#ff6b6b",
+      "size": 30,
+      "line": 1,
+      "anchor": "start"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take a directed line L through the origin. It makes angles alpha, beta and gamma with the positive x, y and z axes. Their cosines are its direction cosines, written l, m and n.",
+     "show": "l = cos α,  m = cos β,  n = cos γ",
+     "tone": "key"
+    },
+    {
+     "say": "If we reverse the direction of L, each angle is replaced by its supplement, so all three cosines change sign. That's why a line has two sets of direction cosines, and we fix one by choosing a direction.",
+     "show": "Reverse: *signs flip*"
+    },
+    {
+     "say": "And if a line doesn't pass through the origin, draw a parallel line through the origin. Parallel lines have the same direction cosines.",
+     "show": "Parallel lines: *same* l, m, n"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Direction ratios",
+   "data": {
+    "headers": [
+     "",
+     "Direction cosines",
+     "Direction ratios"
+    ],
+    "rows": [
+     [
+      "Symbols",
+      "l, m, n",
+      "a, b, c"
+     ],
+     [
+      "How many sets?",
+      "one (for a directed line)",
+      "infinitely many"
+     ],
+     [
+      "Sum of squares",
+      "1",
+      "not 1 in general"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Any three numbers proportional to the direction cosines are called direction ratios of the line. If l, m, n are the direction cosines, then a equals lambda l, b equals lambda m, c equals lambda n, for any nonzero lambda.",
+     "show": "Ratios ∝ cosines",
+     "tone": "key"
+    },
+    {
+     "say": "So a line has infinitely many sets of direction ratios: if a, b, c is one set, so is k a, k b, k c. Any two sets are proportional.",
+     "show": "ka, kb, kc: *also* ratios"
+    },
+    {
+     "say": "But the direction cosines are special: l squared plus m squared plus n squared is always one.",
+     "show": "l² + m² + n² = 1",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "From ratios to cosines",
+   "data": {
+    "formula": "l = ±a/√(a² + b² + c²)",
+    "size": 84,
+    "terms": [
+     [
+      "m",
+      "±b/√(a² + b² + c²)"
+     ],
+     [
+      "n",
+      "±c/√(a² + b² + c²)"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "So how do we turn ratios into cosines? Since l over a equals m over b equals n over c, say k, we have l equals a k, and so on. Put these in l squared plus m squared plus n squared equals one.",
+     "show": "k²(a² + b² + c²) = 1"
+    },
+    {
+     "say": "That gives k equals plus or minus one over root of a squared plus b squared plus c squared. So l is a over that root, m is b over it, n is c over it, with the sign chosen for the direction you want.",
+     "show": "l = ±a / √(a² + b² + c²)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "A line through two points",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        300.0,
+        380.0
+       ],
+       [
+        209.1,
+        456.3
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        196.9,
+        466.5
+       ],
+       [
+        204.0,
+        450.1
+       ],
+       [
+        214.3,
+        462.4
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 176.9,
+      "y": 492.5,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        300.0,
+        380.0
+       ],
+       [
+        680.0,
+        380.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        696.0,
+        380.0
+       ],
+       [
+        680.0,
+        388.0
+       ],
+       [
+        680.0,
+        372.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 718.0,
+      "y": 390.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        300.0,
+        380.0
+       ],
+       [
+        300.0,
+        92.4
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        300.0,
+        76.4
+       ],
+       [
+        308.0,
+        92.4
+       ],
+       [
+        292.0,
+        92.4
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 318.0,
+      "y": 76.4,
+      "t": "z",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        375.3,
+        313.1
+       ],
+       [
+        375.3,
+        405.5
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 2,
+      "line": 0,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        578.3,
+        146.0
+       ],
+       [
+        578.3,
+        390.2
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 2,
+      "line": 0,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        375.3,
+        405.5
+       ],
+       [
+        578.3,
+        390.2
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 2,
+      "line": 0,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        375.3,
+        313.1
+       ],
+       [
+        578.3,
+        146.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 375.3,
+      "y": 313.1,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 9
+     },
+     {
+      "k": "dot",
+      "x": 578.3,
+      "y": 146.0,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 9
+     },
+     {
+      "k": "text",
+      "x": 389.3,
+      "y": 343.1,
+      "t": "P(x₁, y₁, z₁)",
+      "color": "#ffcc33",
+      "size": 26,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 590.3,
+      "y": 140.0,
+      "t": "Q(x₂, y₂, z₂)",
+      "color": "#ffcc33",
+      "size": 26,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "dot",
+      "x": 375.3,
+      "y": 405.5,
+      "color": "#b9c3ff",
+      "line": 0,
+      "r": 6
+     },
+     {
+      "k": "text",
+      "x": 365.3,
+      "y": 425.5,
+      "t": "R",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "dot",
+      "x": 578.3,
+      "y": 390.2,
+      "color": "#b9c3ff",
+      "line": 0,
+      "r": 6
+     },
+     {
+      "k": "text",
+      "x": 588.3,
+      "y": 412.2,
+      "t": "S",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        375.3,
+        313.1
+       ],
+       [
+        578.3,
+        297.8
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 1,
+      "dash": true
+     },
+     {
+      "k": "dot",
+      "x": 578.3,
+      "y": 297.8,
+      "color": "#4fd1ff",
+      "line": 1,
+      "r": 7
+     },
+     {
+      "k": "text",
+      "x": 590.3,
+      "y": 315.8,
+      "t": "N",
+      "color": "#4fd1ff",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        578.3,
+        297.8
+       ],
+       [
+        578.3,
+        146.0
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 6,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 592.3,
+      "y": 221.9,
+      "t": "z₂ − z₁",
+      "color": "#7ee787",
+      "size": 26,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 554.4,
+      "y": 206.4,
+      "t": "γ",
+      "color": "#ff6b6b",
+      "size": 28,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 745,
+      "y": 440,
+      "t": "cos γ = NQ / PQ",
+      "color": "#e8ecff",
+      "size": 28,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 745,
+      "y": 482,
+      "t": "= (z₂ − z₁)/PQ",
+      "color": "#e8ecff",
+      "size": 28,
+      "line": 2,
+      "anchor": "start"
+     }
+    ],
+    "tags": [
+     {
+      "t": "PQ = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)",
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Exactly one line passes through two points P and Q. Drop perpendiculars from P and Q to the X Y plane, meeting it at R and S.",
+     "show": "Feet R and S on the *XY-plane*"
+    },
+    {
+     "say": "From P, draw a perpendicular to Q S, meeting it at N. In the right triangle P N Q, the angle at Q is gamma, and N Q is z two minus z one.",
+     "show": "NQ = z₂ − z₁"
+    },
+    {
+     "say": "So cos gamma is z two minus z one over P Q. In the same way, cos alpha is x two minus x one over P Q, and cos beta is y two minus y one over P Q. The differences themselves, x two minus x one, y two minus y one, z two minus z one, are direction ratios of the line.",
+     "show": "Ratios: x₂ − x₁,  y₂ − y₁,  z₂ − z₁",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Example: from the angles",
+   "data": {
+    "bullets": [
+     "l = cos 90° = 0",
+     "m = cos 60° = 1/2",
+     "n = cos 30° = √3/2"
+    ],
+    "bulletLines": [
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "A line makes angles ninety, sixty and thirty degrees with the positive x, y and z axes. Find its direction cosines.",
+     "show": "90°,  60°,  30°"
+    },
+    {
+     "say": "Just take cosines: cos ninety is zero, cos sixty is one half, cos thirty is root three by two.",
+     "show": "l, m, n = 0, ½, √3/2",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Example: from the ratios",
+   "data": {
+    "bullets": [
+     "Ratios: 2, −1, −2",
+     "√(2² + (−1)² + (−2)²) = 3",
+     "Cosines: 2/3,  −1/3,  −2/3"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "A line has direction ratios two, minus one, minus two. The root of four plus one plus four is three.",
+     "show": "√(4 + 1 + 4) = 3"
+    },
+    {
+     "say": "Divide each ratio by three: the direction cosines are two thirds, minus one third, minus two thirds.",
+     "show": "2/3,  −1/3,  −2/3",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Example: through two points",
+   "data": {
+    "bullets": [
+     "P(−2, 4, −5),  Q(1, 2, 3)",
+     "PQ = √(9 + 4 + 64) = √77",
+     "l, m, n = 3/√77,  −2/√77,  8/√77"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Find the direction cosines of the line through minus two, four, minus five, and one, two, three. The differences are three, minus two and eight.",
+     "show": "Differences: 3, −2, 8"
+    },
+    {
+     "say": "P Q is the root of nine plus four plus sixty four, root seventy seven. So the direction cosines are three over root seventy seven, minus two over root seventy seven, and eight over root seventy seven.",
+     "show": "3/√77,  −2/√77,  8/√77",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Example: the axes themselves",
+   "data": {
+    "headers": [
+     "Axis",
+     "Angles",
+     "Direction cosines"
+    ],
+    "rows": [
+     [
+      "x-axis",
+      "0°, 90°, 90°",
+      "1, 0, 0"
+     ],
+     [
+      "y-axis",
+      "90°, 0°, 90°",
+      "0, 1, 0"
+     ],
+     [
+      "z-axis",
+      "90°, 90°, 0°",
+      "0, 0, 1"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "What are the direction cosines of the axes? The x-axis makes angles zero, ninety and ninety degrees with the three axes, so its direction cosines are one, zero, zero. Similarly the y-axis has zero, one, zero, and the z-axis has zero, zero, one.",
+     "show": "x-axis: *1, 0, 0*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Example: three points on one line",
+   "data": {
+    "bullets": [
+     "AB: 1 − 2, −2 − 3, 3 + 4  =  −1, −5, 7",
+     "BC: 3 − 1, 8 + 2, −11 − 3  =  2, 10, −14",
+     "Proportional → AB ∥ BC",
+     "B is common → collinear"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Show that A, two, three, minus four; B, one, minus two, three; and C, three, eight, minus eleven are collinear. Direction ratios of A B are minus one, minus five, seven.",
+     "show": "AB: −1, −5, 7"
+    },
+    {
+     "say": "Direction ratios of B C are two, ten, minus fourteen. That's minus two times the first set, so they are proportional, and A B is parallel to B C.",
+     "show": "BC: 2, 10, −14  ∝  AB"
+    },
+    {
+     "say": "Parallel, and sharing the point B: so A, B and C lie on one straight line.",
+     "show": "Common point B → *collinear*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "l, m, n = cos α, cos β, cos γ",
+     "l² + m² + n² = 1",
+     "a, b, c ∝ l, m, n",
+     "l = a/√(a² + b² + c²)",
+     "Two points: x₂ − x₁, y₂ − y₁, z₂ − z₁"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Direction cosines are the cosines of a line's angles with the axes, and their squares add to one. Direction ratios are any numbers proportional to them; divide by the root of the sum of squares to get the cosines back. For a line through two points, the coordinate differences are direction ratios.",
+     "show": "Cosines and *ratios*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next, we write the equation of a line in space, in vector and Cartesian form.",
+     "show": "Next: *equation of a line*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

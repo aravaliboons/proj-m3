@@ -1,0 +1,1171 @@
+{
+  "id": "M12-10-01-EN",
+  "format": "long",
+  "title": "Magnitude and Direction: What Makes a Vector",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Vector Algebra (lemh204, Reprint 2026-27): introduction: 'What is your height?' answered by one value (e.g. 1.6 metres): scalar; how a football player should hit the ball to pass: magnitude (muscular strength) and direction: vector; scalars: length, mass, time, distance, speed, area, volume, temperature, work, money, voltage, density, resistance; vectors: displacement, velocity, acceleration, force, weight, momentum, electric field intensity; 10.2: a line l with one of its two directions is a directed line; segment AB with a direction is a directed line segment, with magnitude and direction; Definition 1: a quantity with magnitude and direction is a vector; initial point A, terminal point B, magnitude (length) |AB| = distance between them, never negative; position vector OP of P(x, y, z): |OP| = sqrt(x^2 + y^2 + z^2); direction angles alpha, beta, gamma with the positive x, y, z axes; direction cosines l = cos alpha, m = cos beta, n = cos gamma; triangle OAP right angled: cos alpha = x/r, cos beta = y/r, cos gamma = z/r; P = (lr, mr, nr); lr, mr, nr = direction ratios a, b, c; l^2 + m^2 + n^2 = 1 but a^2 + b^2 + c^2 != 1 in general",
+    "10.3 types: zero (null) vector: initial and terminal points coincide, no definite direction; unit vector: magnitude 1, a-hat; coinitial: same initial point; collinear: parallel to the same line irrespective of magnitudes and directions; equal: same magnitude and direction regardless of initial points; negative: same magnitude, opposite direction (BA = -AB); free vectors; Example 1: displacement of 40 km, 30 degrees west of south; Example 2: 5 seconds time-scalar, 1000 cm^3 volume-scalar, 10 Newton force-vector, 30 km/hr speed-scalar, 10 g/cm^3 density-scalar, 20 m/s towards north velocity-vector; Example 9: vector i + j - 2k has direction ratios 1, 1, -2 and direction cosines 1/sqrt6, 1/sqrt6, -2/sqrt6 (components x, y, z of a vector are its direction ratios; i, j, k unit vectors along the axes)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One number is not enough",
+      "data": {
+        "emoji": "⚽"
+      },
+      "lines": [
+        {
+          "say": "What is your height? One number answers that: say, one point six metres. But how should a football player hit the ball to pass it to a teammate? Now you need how hard, and in which direction.",
+          "show": "Height: *one number*.  A pass: *more*",
+          "tone": "question",
+          "audio": "videos/M12-10-01-EN/audio/s00_l00.mp3",
+          "seconds": 11.064
+        },
+        {
+          "say": "Hey friends, welcome to CollegeLancer. Today we meet vectors: magnitude, direction, position vectors, direction cosines and ratios, and the main types of vectors.",
+          "show": "What makes a *vector*?",
+          "audio": "videos/M12-10-01-EN/audio/s00_l01.mp3",
+          "seconds": 10.92
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Scalars and vectors",
+      "data": {
+        "headers": [
+          "Scalars",
+          "Vectors"
+        ],
+        "rows": [
+          [
+            "length, mass, time",
+            "displacement"
+          ],
+          [
+            "distance, speed",
+            "velocity, acceleration"
+          ],
+          [
+            "area, volume, temperature",
+            "force, weight"
+          ],
+          [
+            "work, money, density",
+            "momentum"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "A quantity with only a magnitude, a single real number, is a scalar. Length, mass, time, distance, speed, area, volume, temperature, work, money, density: all scalars.",
+          "show": "Magnitude only: *scalar*",
+          "tone": "key",
+          "audio": "videos/M12-10-01-EN/audio/s01_l00.mp3",
+          "seconds": 16.008
+        },
+        {
+          "say": "A quantity with both magnitude and direction is a vector. Displacement, velocity, acceleration, force, weight and momentum are vectors.",
+          "show": "Magnitude + direction: *vector*",
+          "tone": "key",
+          "audio": "videos/M12-10-01-EN/audio/s01_l01.mp3",
+          "seconds": 10.416
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A directed line segment",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                420
+              ],
+              [
+                890,
+                110
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 100,
+            "t": "l",
+            "color": "#b9c3ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                344.5
+              ],
+              [
+                655.8,
+                203.1
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                680,
+                193.5
+              ],
+              [
+                660.6,
+                215.2
+              ],
+              [
+                651.0,
+                191.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 300,
+            "y": 344.5,
+            "color": "#4fd1ff",
+            "line": 1,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 290,
+            "y": 388.5,
+            "t": "A  (initial point)",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "dot",
+            "x": 680,
+            "y": 193.5,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 167.5,
+            "t": "B  (terminal point)",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 470,
+            "y": 330,
+            "t": "|AB| = length",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Directed line segment = vector",
+            "line": 1
+          },
+          {
+            "t": "Magnitude |AB| = distance from A to B",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Take any straight line l. It can be given either of two directions. A line with one direction chosen is a directed line.",
+          "show": "Pick a direction: *directed line*",
+          "audio": "videos/M12-10-01-EN/audio/s02_l00.mp3",
+          "seconds": 7.2
+        },
+        {
+          "say": "Now cut out a piece, from A to B, keeping that direction. This directed line segment has both a magnitude and a direction, so it is a vector: vector A B. A is its initial point and B its terminal point.",
+          "show": "Initial point A,  terminal point B",
+          "tone": "key",
+          "audio": "videos/M12-10-01-EN/audio/s02_l01.mp3",
+          "seconds": 14.016
+        },
+        {
+          "say": "The distance from A to B is the magnitude, or length, written mod A B. A length is never negative, so mod of a vector less than zero has no meaning.",
+          "show": "|AB| ≥ 0: *never negative*",
+          "audio": "videos/M12-10-01-EN/audio/s02_l02.mp3",
+          "seconds": 9.024
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Drawing a displacement",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                520,
+                40
+              ],
+              [
+                520,
+                450
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                110
+              ],
+              [
+                780,
+                110
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 32,
+            "t": "N",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 482,
+            "t": "S",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 120,
+            "t": "W",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 120,
+            "t": "E",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 520,
+            "y": 110,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 534,
+            "y": 98,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520,
+                110
+              ],
+              [
+                383.0,
+                347.3
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                370.0,
+                369.8
+              ],
+              [
+                371.7,
+                340.8
+              ],
+              [
+                394.3,
+                353.8
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "arc",
+            "cx": 520,
+            "cy": 110,
+            "r": 90,
+            "a0": -240,
+            "a1": -270,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 494,
+            "y": 238,
+            "t": "30°",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 350.0,
+            "y": 379.8,
+            "t": "P",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 510.0,
+            "y": 309.8,
+            "t": "40 km",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Length: 40 km (to scale).  Direction: 30° west of south",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's draw one: a displacement of forty kilometres, thirty degrees west of south. Start at a point O, and mark north, south, east and west.",
+          "show": "40 km, *30° west of south*",
+          "audio": "videos/M12-10-01-EN/audio/s03_l00.mp3",
+          "seconds": 9.528
+        },
+        {
+          "say": "Face south, turn thirty degrees towards the west, and draw an arrow forty kilometres long, to scale. That arrow, O P, is the displacement vector.",
+          "show": "The arrow OP *is* the vector",
+          "tone": "key",
+          "audio": "videos/M12-10-01-EN/audio/s03_l01.mp3",
+          "seconds": 10.368
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Scalar or vector?",
+      "data": {
+        "headers": [
+          "Measure",
+          "Quantity",
+          "Type"
+        ],
+        "rows": [
+          [
+            "5 seconds",
+            "time",
+            "scalar"
+          ],
+          [
+            "1000 cm³",
+            "volume",
+            "scalar"
+          ],
+          [
+            "10 newton",
+            "force",
+            "vector"
+          ],
+          [
+            "30 km/hr",
+            "speed",
+            "scalar"
+          ],
+          [
+            "10 g/cm³",
+            "density",
+            "scalar"
+          ],
+          [
+            "20 m/s towards north",
+            "velocity",
+            "vector"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick test. Five seconds is a time: scalar. One thousand cubic centimetres is a volume: scalar. Ten newtons is a force: vector.",
+          "show": "Time, volume: *scalar*;  force: *vector*",
+          "audio": "videos/M12-10-01-EN/audio/s04_l00.mp3",
+          "seconds": 9.528
+        },
+        {
+          "say": "Thirty kilometres per hour is a speed, with no direction: scalar. Ten grams per cubic centimetre is a density: scalar. But twenty metres per second towards north is a velocity: vector.",
+          "show": "Direction given → *vector*",
+          "audio": "videos/M12-10-01-EN/audio/s04_l01.mp3",
+          "seconds": 12.312
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Position vector and direction cosines",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                372.0
+              ],
+              [
+                215.4,
+                443.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                203.1,
+                453.3
+              ],
+              [
+                210.2,
+                436.9
+              ],
+              [
+                220.5,
+                449.1
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 183.1,
+            "y": 479.3,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                372.0
+              ],
+              [
+                643.6,
+                372.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                659.6,
+                372.0
+              ],
+              [
+                643.6,
+                380.0
+              ],
+              [
+                643.6,
+                364.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 681.6,
+            "y": 382.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                372.0
+              ],
+              [
+                300.0,
+                90.4
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300.0,
+                74.4
+              ],
+              [
+                308.0,
+                90.4
+              ],
+              [
+                292.0,
+                90.4
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 318.0,
+            "y": 74.4,
+            "t": "z",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 290.0,
+            "y": 394.0,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                485.3,
+                424.6
+              ],
+              [
+                485.3,
+                226.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                237.3,
+                424.6
+              ],
+              [
+                485.3,
+                424.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                548.0,
+                372.0
+              ],
+              [
+                485.3,
+                424.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                173.6
+              ],
+              [
+                485.3,
+                226.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                237.3,
+                424.6
+              ],
+              [
+                485.3,
+                226.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                548.0,
+                372.0
+              ],
+              [
+                485.3,
+                226.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                372.0
+              ],
+              [
+                469.6,
+                238.6
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                485.3,
+                226.2
+              ],
+              [
+                475.8,
+                246.4
+              ],
+              [
+                463.4,
+                230.7
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 485.3,
+            "y": 226.2,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 499.3,
+            "y": 218.2,
+            "t": "P(x, y, z)",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 237.3,
+            "y": 424.6,
+            "color": "#4fd1ff",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 227.3,
+            "y": 444.6,
+            "t": "A",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 548.0,
+            "y": 372.0,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 554.0,
+            "y": 402.0,
+            "t": "B",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 300.0,
+            "y": 173.6,
+            "color": "#b48cff",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 290.0,
+            "y": 173.6,
+            "t": "C",
+            "color": "#b48cff",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 150,
+            "t": "|OP| = r",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 200,
+            "t": "= √(x² + y² + z²)",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 290,
+            "t": "cos α = x/r",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 335,
+            "t": "cos β = y/r",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 380,
+            "t": "cos γ = z/r",
+            "color": "#b48cff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 339.1,
+            "y": 430.1,
+            "t": "α",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 390.7,
+            "y": 350.6,
+            "t": "β",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 330.6,
+            "y": 319.0,
+            "t": "γ",
+            "color": "#b48cff",
+            "size": 28,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Position vector of P(x, y, z)",
+            "line": 0
+          },
+          {
+            "t": "Direction angles α, β, γ with the x, y, z axes",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Take a point P with coordinates x, y, z. The vector from the origin O to P is the position vector of P. By the distance formula, its magnitude r is the square root of x squared plus y squared plus z squared.",
+          "show": "|OP| = √(x² + y² + z²)",
+          "tone": "key",
+          "audio": "videos/M12-10-01-EN/audio/s05_l00.mp3",
+          "seconds": 14.544
+        },
+        {
+          "say": "The angles alpha, beta and gamma that O P makes with the positive x, y and z axes are its direction angles. Triangle O A P is right angled, so cos alpha is x over r. Similarly cos beta is y over r and cos gamma is z over r.",
+          "show": "cos α = x/r,  cos β = y/r,  cos γ = z/r",
+          "audio": "videos/M12-10-01-EN/audio/s05_l01.mp3",
+          "seconds": 15.912
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Cosines and ratios",
+      "data": {
+        "headers": [
+          "Name",
+          "Values",
+          "Sum of squares"
+        ],
+        "rows": [
+          [
+            "Direction cosines",
+            "l = cos α,  m = cos β,  n = cos γ",
+            "l² + m² + n² = 1"
+          ],
+          [
+            "Direction ratios",
+            "a = lr,  b = mr,  c = nr",
+            "not 1 in general"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "These cosines, cos alpha, cos beta, cos gamma, are the direction cosines of the vector, written l, m and n.",
+          "show": "Direction cosines: *l, m, n*",
+          "tone": "key",
+          "audio": "videos/M12-10-01-EN/audio/s06_l00.mp3",
+          "seconds": 9.144
+        },
+        {
+          "say": "Then P is the point l r, m r, n r. These three numbers, proportional to the direction cosines, are called direction ratios, written a, b and c.",
+          "show": "Direction ratios: *a = lr, b = mr, c = nr*",
+          "audio": "videos/M12-10-01-EN/audio/s06_l01.mp3",
+          "seconds": 10.68
+        },
+        {
+          "say": "One useful fact: l squared plus m squared plus n squared is always one. But a squared plus b squared plus c squared is not one, in general.",
+          "show": "l² + m² + n² = 1",
+          "tone": "emph",
+          "audio": "videos/M12-10-01-EN/audio/s06_l02.mp3",
+          "seconds": 10.104
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: from ratios to cosines",
+      "data": {
+        "bullets": [
+          "Vector: i + j − 2k",
+          "Direction ratios: 1, 1, −2",
+          "Magnitude: √(1 + 1 + 4) = √6",
+          "Direction cosines: 1/√6,  1/√6,  −2/√6"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Take the vector i plus j minus two k, where i, j and k are the unit vectors along the x, y and z axes. Its direction ratios are just its components: one, one and minus two.",
+          "show": "Ratios: *1, 1, −2*",
+          "audio": "videos/M12-10-01-EN/audio/s07_l00.mp3",
+          "seconds": 12.816
+        },
+        {
+          "say": "Its magnitude is the square root of one plus one plus four, root six. Divide each ratio by root six: the direction cosines are one over root six, one over root six, and minus two over root six.",
+          "show": "Cosines: 1/√6, 1/√6, −2/√6",
+          "tone": "key",
+          "audio": "videos/M12-10-01-EN/audio/s07_l01.mp3",
+          "seconds": 14.472
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Types of vectors",
+      "data": {
+        "headers": [
+          "Type",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Zero",
+            "initial = terminal point; no definite direction"
+          ],
+          [
+            "Unit",
+            "magnitude 1  (â)"
+          ],
+          [
+            "Coinitial",
+            "same initial point"
+          ],
+          [
+            "Collinear",
+            "parallel to the same line"
+          ],
+          [
+            "Equal",
+            "same magnitude and direction"
+          ],
+          [
+            "Negative",
+            "same magnitude, opposite direction"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the types. A zero vector has the same initial and terminal point. Its magnitude is zero, so it has no definite direction. A unit vector has magnitude one; the unit vector along a is written a hat.",
+          "show": "Zero vector,  *unit vector*",
+          "audio": "videos/M12-10-01-EN/audio/s08_l00.mp3",
+          "seconds": 12.888
+        },
+        {
+          "say": "Coinitial vectors start at the same point. Collinear vectors are parallel to the same line, whatever their sizes and directions.",
+          "show": "Coinitial,  *collinear*",
+          "audio": "videos/M12-10-01-EN/audio/s08_l01.mp3",
+          "seconds": 7.704
+        },
+        {
+          "say": "Equal vectors have the same magnitude and the same direction, wherever they start. And the negative of a vector has the same magnitude but the opposite direction: B A is minus A B. All the vectors here are free vectors: we can slide them parallel to themselves.",
+          "show": "Equal,  *negative*",
+          "tone": "key",
+          "audio": "videos/M12-10-01-EN/audio/s08_l02.mp3",
+          "seconds": 16.584
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Scalar: magnitude;  vector: magnitude + direction",
+          "|OP| = √(x² + y² + z²)",
+          "l, m, n = x/r, y/r, z/r;  l² + m² + n² = 1",
+          "Direction ratios ∝ direction cosines",
+          "Zero, unit, coinitial, collinear, equal, negative"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. A scalar has magnitude only; a vector has magnitude and direction. The position vector of x, y, z has magnitude root of x squared plus y squared plus z squared. Its direction cosines are x, y, z over r, and their squares add up to one. And remember the six types: zero, unit, coinitial, collinear, equal and negative.",
+          "show": "Vectors: *size and direction*",
+          "tone": "quick",
+          "audio": "videos/M12-10-01-EN/audio/s09_l00.mp3",
+          "seconds": 21.792
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "See you next time!",
+      "lines": [
+        {
+          "say": "Next, we add vectors head to tail and split them into components.",
+          "show": "Next: *adding vectors*",
+          "audio": "videos/M12-10-01-EN/audio/s10_l00.mp3",
+          "seconds": 3.912
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-10-01-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

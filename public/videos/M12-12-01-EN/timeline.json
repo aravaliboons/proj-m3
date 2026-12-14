@@ -1,0 +1,951 @@
+{
+  "id": "M12-12-01-EN",
+  "format": "long",
+  "title": "Best Profit Under Limits: Setting Up a Linear Program",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Linear Programming (lemh206, Reprint 2026-27): furniture dealer deals in tables and chairs, Rs 50,000 to invest, storage for at most 60 pieces; table costs Rs 2500, chair Rs 500; profit Rs 250 per table, Rs 75 per chair; can sell all he buys; optimisation problems: maximum profit, minimum cost, minimum use of resources; linear programming problems: a special class; tables only: 50000/2500 = 20 tables, profit Rs 5000; chairs only: 100 chairs affordable but only 60 can be stored, profit Rs 4500; 10 tables and 50 chairs: profit Rs 6250; formulation: x tables, y chairs, x >= 0, y >= 0 (non-negative constraints); 2500x + 500y <= 50000 i.e. 5x + y <= 100 (investment constraint); x + y <= 60 (storage constraint); maximise Z = 250x + 75y (objective function)",
+    "Definitions: a linear programming problem finds the optimal value (maximum or minimum) of a linear function (objective function) of several variables subject to the variables being non-negative and satisfying linear inequalities (linear constraints); 'linear': all relations linear; 'programming': determining a programme or plan of action; objective function Z = ax + by; x, y decision variables; constraints: the linear inequalities, equations or restrictions; x >= 0, y >= 0 non-negative restrictions; optimisation problem; 12.2.2 graphical method: feasible region = common region determined by all constraints including x, y >= 0 (OABC for the dealer); region other than it = infeasible region; points within and on the boundary = feasible solutions, e.g. (10, 50), (0, 60), (20, 0); outside = infeasible solution, e.g. (25, 40); optimal (feasible) solution: a point of the feasible region giving the optimal value; corners O(0, 0), A(20, 0), B(10, 50), C(0, 60)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Most profit, limited money",
+      "data": {
+        "emoji": "🪑"
+      },
+      "lines": [
+        {
+          "say": "You have limited money and limited space. How much of each item should you buy to make the most profit? Problems like this have a name: linear programming.",
+          "show": "Best profit under *limits*",
+          "tone": "question",
+          "audio": "videos/M12-12-01-EN/audio/s00_l00.mp3",
+          "seconds": 8.376
+        },
+        {
+          "say": "Hey there, friends! Welcome to CollegeLancer. Today we turn a real buying problem into mathematics: the objective, the constraints, and the feasible region.",
+          "show": "Setting up a *linear program*",
+          "audio": "videos/M12-12-01-EN/audio/s00_l01.mp3",
+          "seconds": 9.696
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A furniture dealer's choice",
+      "data": {
+        "headers": [
+          "Item",
+          "Cost (₹)",
+          "Profit (₹)"
+        ],
+        "rows": [
+          [
+            "Table",
+            "2500",
+            "250"
+          ],
+          [
+            "Chair",
+            "500",
+            "75"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1
+        ],
+        "footer": "Budget ₹50,000  ·  storage 60 pieces",
+        "footerLine": 0
+      },
+      "lines": [
+        {
+          "say": "A furniture dealer sells only tables and chairs. He has fifty thousand rupees to invest and space to store at most sixty pieces.",
+          "show": "₹50,000,  at most *60 pieces*",
+          "audio": "videos/M12-12-01-EN/audio/s01_l00.mp3",
+          "seconds": 8.352
+        },
+        {
+          "say": "A table costs two thousand five hundred rupees and earns a profit of two hundred fifty; a chair costs five hundred and earns seventy five. He can sell everything he buys. How many of each should he buy for the greatest profit?",
+          "show": "How many of each?",
+          "tone": "question",
+          "audio": "videos/M12-12-01-EN/audio/s01_l01.mp3",
+          "seconds": 13.272
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Try a few plans",
+      "data": {
+        "headers": [
+          "Plan",
+          "Tables",
+          "Chairs",
+          "Profit (₹)"
+        ],
+        "rows": [
+          [
+            "Tables only",
+            "20",
+            "0",
+            "5000"
+          ],
+          [
+            "Chairs only",
+            "0",
+            "60",
+            "4500"
+          ],
+          [
+            "A mix",
+            "10",
+            "50",
+            "6250"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Tables only: fifty thousand divided by two thousand five hundred is twenty tables, for a profit of five thousand rupees.",
+          "show": "20 tables: ₹5000",
+          "audio": "videos/M12-12-01-EN/audio/s02_l00.mp3",
+          "seconds": 7.776
+        },
+        {
+          "say": "Chairs only: he could afford a hundred chairs, but he can store only sixty. Sixty chairs give four thousand five hundred.",
+          "show": "60 chairs: ₹4500",
+          "audio": "videos/M12-12-01-EN/audio/s02_l01.mp3",
+          "seconds": 7.344
+        },
+        {
+          "say": "A mix, say ten tables and fifty chairs, fills the store and gives six thousand two hundred fifty. Different plans, different profits. So which plan is best?",
+          "show": "10 tables + 50 chairs: *₹6250*",
+          "audio": "videos/M12-12-01-EN/audio/s02_l02.mp3",
+          "seconds": 10.272
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Writing it in mathematics",
+      "data": {
+        "bullets": [
+          "Maximise  Z = 250x + 75y",
+          "5x + y ≤ 100   (investment)",
+          "x + y ≤ 60   (storage)",
+          "x ≥ 0,  y ≥ 0"
+        ],
+        "bulletLines": [
+          2,
+          1,
+          1,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let x be the number of tables and y the number of chairs. They can't be negative, so x is at least zero and y is at least zero.",
+          "show": "x ≥ 0,  y ≥ 0",
+          "audio": "videos/M12-12-01-EN/audio/s03_l00.mp3",
+          "seconds": 8.208
+        },
+        {
+          "say": "The money spent, two thousand five hundred x plus five hundred y, can be at most fifty thousand. Dividing by five hundred: five x plus y is at most a hundred. And storage gives x plus y at most sixty.",
+          "show": "5x + y ≤ 100,   x + y ≤ 60",
+          "audio": "videos/M12-12-01-EN/audio/s03_l01.mp3",
+          "seconds": 13.104
+        },
+        {
+          "say": "The profit is Z equals two hundred fifty x plus seventy five y, and we want it as large as possible. So: maximise Z, subject to these constraints.",
+          "show": "Maximise Z = 250x + 75y",
+          "tone": "key",
+          "audio": "videos/M12-12-01-EN/audio/s03_l02.mp3",
+          "seconds": 11.04
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The vocabulary",
+      "data": {
+        "headers": [
+          "Term",
+          "In the dealer's problem"
+        ],
+        "rows": [
+          [
+            "Objective function",
+            "Z = 250x + 75y"
+          ],
+          [
+            "Decision variables",
+            "x (tables), y (chairs)"
+          ],
+          [
+            "Constraints",
+            "5x + y ≤ 100,  x + y ≤ 60"
+          ],
+          [
+            "Non-negative restrictions",
+            "x ≥ 0,  y ≥ 0"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Z equals a x plus b y, the linear function to be maximised or minimised, is the objective function. Here x and y are the decision variables.",
+          "show": "Objective function, *decision variables*",
+          "tone": "key",
+          "audio": "videos/M12-12-01-EN/audio/s04_l00.mp3",
+          "seconds": 10.152
+        },
+        {
+          "say": "The linear inequalities on the variables are the constraints, and x and y at least zero are the non-negative restrictions. A problem that maximises or minimises a function under such constraints is an optimisation problem.",
+          "show": "Constraints,  *non-negative restrictions*",
+          "audio": "videos/M12-12-01-EN/audio/s04_l01.mp3",
+          "seconds": 12.84
+        },
+        {
+          "say": "A linear programming problem is an optimisation problem where the objective and constraints are all linear, and the variables are non-negative. Linear means every relation is linear; programming means finding a plan of action.",
+          "show": "Linear + a plan = *linear programming*",
+          "audio": "videos/M12-12-01-EN/audio/s04_l02.mp3",
+          "seconds": 13.008
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The feasible region",
+      "data": {
+        "view": [
+          1180,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                430.3
+              ],
+              [
+                714.0,
+                430.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                730.0,
+                430.3
+              ],
+              [
+                714.0,
+                438.3
+              ],
+              [
+                714.0,
+                422.3
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                181.1,
+                460.0
+              ],
+              [
+                181.1,
+                26.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                181.1,
+                10.0
+              ],
+              [
+                189.1,
+                26.0
+              ],
+              [
+                173.1,
+                26.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 730.0,
+            "y": 470.3,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 167.1,
+            "y": 26.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                258.9,
+                423.3
+              ],
+              [
+                258.9,
+                437.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 258.9,
+            "y": 460.3,
+            "t": "10",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                336.7,
+                423.3
+              ],
+              [
+                336.7,
+                437.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 336.7,
+            "y": 460.3,
+            "t": "20",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                492.2,
+                423.3
+              ],
+              [
+                492.2,
+                437.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 492.2,
+            "y": 460.3,
+            "t": "40",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                647.8,
+                423.3
+              ],
+              [
+                647.8,
+                437.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 647.8,
+            "y": 460.3,
+            "t": "60",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                356.2
+              ],
+              [
+                188.1,
+                356.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 364.2,
+            "t": "20",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                282.1
+              ],
+              [
+                188.1,
+                282.1
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 290.1,
+            "t": "40",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                207.9
+              ],
+              [
+                188.1,
+                207.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 215.9,
+            "t": "60",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                133.8
+              ],
+              [
+                188.1,
+                133.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 141.8,
+            "t": "80",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                59.7
+              ],
+              [
+                188.1,
+                59.7
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 67.7,
+            "t": "100",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                349.1,
+                460.0
+              ],
+              [
+                168.7,
+                30.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 237.8,
+            "y": 156.0,
+            "t": "5x + y = 100",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                193.1
+              ],
+              [
+                710.0,
+                460.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 517.8,
+            "y": 363.6,
+            "t": "x + y = 60",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                181.1,
+                430.3
+              ],
+              [
+                336.7,
+                430.3
+              ],
+              [
+                258.9,
+                245.0
+              ],
+              [
+                181.1,
+                207.9
+              ]
+            ],
+            "fill": "#ffcc3355",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 181.1,
+            "y": 430.3,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 460.3,
+            "t": "O",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 336.7,
+            "y": 430.3,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 342.7,
+            "y": 460.3,
+            "t": "A",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 258.9,
+            "y": 245.0,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 274.9,
+            "y": 239.0,
+            "t": "B",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 181.1,
+            "y": 207.9,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 203.9,
+            "t": "C",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 258.9,
+            "y": 245.0,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 10
+          },
+          {
+            "k": "dot",
+            "x": 375.6,
+            "y": 282.1,
+            "color": "#ff6b6b",
+            "line": 2,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 389.6,
+            "y": 282.1,
+            "t": "(25, 40)",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 140,
+            "t": "Feasible:",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 180,
+            "t": "(10, 50), (0, 60), (20, 0)",
+            "color": "#e8ecff",
+            "size": 24,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 250,
+            "t": "Infeasible:",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 290,
+            "t": "(25, 40)",
+            "color": "#e8ecff",
+            "size": 24,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Corners: O(0, 0),  A(20, 0),  B(10, 50),  C(0, 60)",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now graph the constraints. Draw the lines five x plus y equals a hundred and x plus y equals sixty.",
+          "show": "Draw the *boundary lines*",
+          "audio": "videos/M12-12-01-EN/audio/s05_l00.mp3",
+          "seconds": 6.552
+        },
+        {
+          "say": "The region common to all the constraints, including x and y at least zero, is the shaded region O A B C. It is called the feasible region; everything outside is the infeasible region.",
+          "show": "Feasible region *OABC*",
+          "tone": "key",
+          "audio": "videos/M12-12-01-EN/audio/s05_l01.mp3",
+          "seconds": 12.792
+        },
+        {
+          "say": "Every point in it or on its boundary is a feasible solution, like ten, fifty, or zero, sixty, or twenty, zero. A point outside, like twenty five, forty, is an infeasible solution: it breaks a constraint.",
+          "show": "(25, 40): *infeasible*",
+          "audio": "videos/M12-12-01-EN/audio/s05_l02.mp3",
+          "seconds": 15.144
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Testing two plans",
+      "data": {
+        "headers": [
+          "Plan (x, y)",
+          "5x + y ≤ 100",
+          "x + y ≤ 60",
+          "Result"
+        ],
+        "rows": [
+          [
+            "(10, 50)",
+            "100 ✓",
+            "60 ✓",
+            "feasible"
+          ],
+          [
+            "(25, 40)",
+            "165 ✗",
+            "65 ✗",
+            "infeasible"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's check the plans by hand. Ten tables and fifty chairs: five times ten plus fifty is exactly a hundred, and ten plus fifty is exactly sixty. Both constraints hold, so it's feasible.",
+          "show": "(10, 50): *both hold*",
+          "audio": "videos/M12-12-01-EN/audio/s06_l00.mp3",
+          "seconds": 12.72
+        },
+        {
+          "say": "Twenty five tables and forty chairs: five times twenty five plus forty is one hundred sixty five, more than a hundred, and sixty five pieces won't fit in a store for sixty. It breaks both constraints, so it is infeasible.",
+          "show": "(25, 40): 165 > 100  ✗",
+          "tone": "emph",
+          "audio": "videos/M12-12-01-EN/audio/s06_l01.mp3",
+          "seconds": 15.072
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Which point is best?",
+      "data": {
+        "headers": [
+          "Term",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Feasible region",
+            "common region of all constraints"
+          ],
+          [
+            "Feasible solution",
+            "any point in it or on its boundary"
+          ],
+          [
+            "Infeasible solution",
+            "a point outside it"
+          ],
+          [
+            "Optimal solution",
+            "a feasible point giving max or min Z"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "A point of the feasible region that gives the optimal value of the objective function, the maximum or the minimum, is called an optimal solution.",
+          "show": "Optimal solution",
+          "tone": "key",
+          "audio": "videos/M12-12-01-EN/audio/s07_l00.mp3",
+          "seconds": 8.928
+        },
+        {
+          "say": "But the feasible region has infinitely many points. We can't test them all. The next lesson shows the shortcut: the corners of the region are all we need.",
+          "show": "Infinitely many points… *check the corners*",
+          "audio": "videos/M12-12-01-EN/audio/s07_l01.mp3",
+          "seconds": 9.24
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Decision variables: x, y ≥ 0",
+          "Objective: Z = ax + by",
+          "Constraints: linear inequalities",
+          "Feasible region: common to all constraints",
+          "Optimal solution: gives max or min Z"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Name the decision variables, write the linear objective function to maximise or minimise, and list the linear constraints with the non-negative restrictions. Graph them: the common region is the feasible region, and the best point in it is the optimal solution.",
+          "show": "Variables, objective, *constraints*",
+          "tone": "quick",
+          "audio": "videos/M12-12-01-EN/audio/s08_l00.mp3",
+          "seconds": 14.4
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next, the corner point method, which solves the dealer's problem and more.",
+          "show": "Next: *corner point method*",
+          "audio": "videos/M12-12-01-EN/audio/s09_l00.mp3",
+          "seconds": 4.392
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-12-01-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

@@ -1,0 +1,645 @@
+{
+  "id": "M12-11-02-EN",
+  "format": "long",
+  "title": "Equation of a Line in Space: Vector and Cartesian",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Three Dimensional Geometry (lemh205, Reprint 2026-27): 11.3: a line is uniquely determined if (i) it passes through a given point and has a given direction, or (ii) it passes through two given points; 11.3.1: a = position vector of the given point A, line l through A parallel to b, r = position vector of an arbitrary point P on l; AP parallel to b: AP = lambda b, lambda real; AP = OP - OA: r - a = lambda b; conversely each lambda gives a point of the line; vector equation r = a + lambda b; if b = ai + bj + ck, a, b, c are direction ratios of the line (b not to be confused with |b|); with A(x1, y1, z1), P(x, y, z): r = xi + yj + zk, a = x1 i + y1 j + z1 k; equating coefficients: x = x1 + lambda a, y = y1 + lambda b, z = z1 + lambda c (parametric equations); eliminating lambda: (x - x1)/a = (y - y1)/b = (z - z1)/c (Cartesian equation); with direction cosines l, m, n: (x - x1)/l = (y - y1)/m = (z - z1)/n",
+    "Example 6: through (5, 2, -4) parallel to 3i + 2j - 8k: r = 5i + 2j - 4k + lambda(3i + 2j - 8k); xi + yj + zk = (5 + 3 lambda) i + (2 + 2 lambda) j + (-4 - 8 lambda) k; (x - 5)/3 = (y - 2)/2 = (z + 4)/(-8); 11.2.1 note: direction ratios of the segment joining P(x1, y1, z1) and Q(x2, y2, z2) may be taken as x2 - x1, y2 - y1, z2 - z1 (used with the point-direction form for the two-point case: combination of the text's two results)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A point and a direction",
+      "data": {
+        "emoji": "📏"
+      },
+      "lines": [
+        {
+          "say": "Pick a point, pick a direction, and keep walking forwards or backwards. Every place you can reach lies on one straight line. How do we turn that into an equation?",
+          "show": "Point + direction = *a line*",
+          "tone": "question",
+          "audio": "videos/M12-11-02-EN/audio/s00_l00.mp3",
+          "seconds": 9.504
+        },
+        {
+          "say": "Hey friends, welcome to CollegeLancer. Today: the equation of a line in space, in vector form and in Cartesian form, with a full example.",
+          "show": "Equation of a *line in space*",
+          "audio": "videos/M12-11-02-EN/audio/s00_l01.mp3",
+          "seconds": 9.168
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What fixes a line",
+      "data": {
+        "headers": [
+          "Given",
+          "Line"
+        ],
+        "rows": [
+          [
+            "a point and a direction",
+            "exactly one line"
+          ],
+          [
+            "two points",
+            "exactly one line"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "A line in space is fixed completely in either of two ways: it passes through a given point and has a given direction, or it passes through two given points.",
+          "show": "One point + direction,  or *two points*",
+          "tone": "key",
+          "audio": "videos/M12-11-02-EN/audio/s01_l00.mp3",
+          "seconds": 10.344
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A point plus multiples of a direction",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                90.0,
+                399.2
+              ],
+              [
+                885.0,
+                70.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 892.5,
+            "y": 49.5,
+            "t": "l",
+            "color": "#b9c3ff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 110,
+            "y": 440,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 98,
+            "y": 448,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                440
+              ],
+              [
+                313.1,
+                310.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                300
+              ],
+              [
+                318.5,
+                319.2
+              ],
+              [
+                307.8,
+                302.3
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 190.0,
+            "y": 370.0,
+            "t": "a",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 330,
+            "y": 300,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 324,
+            "y": 278,
+            "t": "A",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                350,
+                360
+              ],
+              [
+                481.5,
+                305.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                298
+              ],
+              [
+                485.3,
+                314.9
+              ],
+              [
+                477.7,
+                296.4
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 435.0,
+            "y": 365.0,
+            "t": "b",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                440
+              ],
+              [
+                612.2,
+                185.1
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                630,
+                176
+              ],
+              [
+                616.7,
+                194.0
+              ],
+              [
+                607.6,
+                176.1
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 400.0,
+            "y": 338.0,
+            "t": "r",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 630,
+            "y": 176,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 636,
+            "y": 154,
+            "t": "P",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                300
+              ],
+              [
+                630,
+                176
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 474.0,
+            "y": 214.0,
+            "t": "AP = λb",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 180,
+            "y": 362,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 182,
+            "y": 398,
+            "t": "λ = −1",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 480,
+            "y": 238,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 482,
+            "y": 274,
+            "t": "λ = 1",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 630,
+            "y": 176,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 632,
+            "y": 212,
+            "t": "λ = 2",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 780,
+            "y": 114,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 782,
+            "y": 150,
+            "t": "λ = 3",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "AP = OP − OA = r − a",
+            "line": 1
+          },
+          {
+            "t": "Vector equation:  r = a + λb",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let A be the given point, with position vector a, and let the line be parallel to a vector b. Take any point P on the line, with position vector r.",
+          "show": "Point A (a),  direction b",
+          "audio": "videos/M12-11-02-EN/audio/s02_l00.mp3",
+          "seconds": 8.856
+        },
+        {
+          "say": "Then A P is parallel to b, so A P equals lambda b for some real number lambda. But A P is O P minus O A, which is r minus a. So r minus a equals lambda b.",
+          "show": "r − a = λb",
+          "audio": "videos/M12-11-02-EN/audio/s02_l01.mp3",
+          "seconds": 11.136
+        },
+        {
+          "say": "Each value of lambda gives one point of the line, and every point of the line comes from some lambda. So the vector equation of the line is r equals a plus lambda b.",
+          "show": "r = a + λb",
+          "tone": "key",
+          "audio": "videos/M12-11-02-EN/audio/s02_l02.mp3",
+          "seconds": 10.584
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "From vector to Cartesian",
+      "data": {
+        "bullets": [
+          "r = a + λb,   b = a i + b j + c k",
+          "x = x₁ + λa",
+          "y = y₁ + λb",
+          "z = z₁ + λc",
+          "Eliminate λ"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "If b is a i plus b j plus c k, then a, b and c are direction ratios of the line. Careful: here b is the vector, not its length.",
+          "show": "b = a i + b j + c k",
+          "audio": "videos/M12-11-02-EN/audio/s03_l00.mp3",
+          "seconds": 9.576
+        },
+        {
+          "say": "Let A be x one, y one, z one, and P be x, y, z. Put r equals x i plus y j plus z k into the vector equation and compare the i, j and k parts: x equals x one plus lambda a, y equals y one plus lambda b, z equals z one plus lambda c. These are the parametric equations.",
+          "show": "x = x₁ + λa,  y = y₁ + λb,  z = z₁ + λc",
+          "audio": "videos/M12-11-02-EN/audio/s03_l01.mp3",
+          "seconds": 21.336
+        },
+        {
+          "say": "Each of them gives lambda. Setting them equal eliminates lambda: x minus x one over a equals y minus y one over b equals z minus z one over c. That is the Cartesian equation.",
+          "show": "(x − x₁)/a = (y − y₁)/b = (z − z₁)/c",
+          "tone": "key",
+          "audio": "videos/M12-11-02-EN/audio/s03_l02.mp3",
+          "seconds": 12.096
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The Cartesian form",
+      "data": {
+        "formula": "(x − x₁)/a = (y − y₁)/b = (z − z₁)/c",
+        "size": 72,
+        "terms": [
+          [
+            "With direction cosines",
+            "(x − x₁)/l = (y − y₁)/m = (z − z₁)/n"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "So a line through x one, y one, z one with direction ratios a, b, c is: x minus x one over a, equals y minus y one over b, equals z minus z one over c.",
+          "show": "Cartesian form",
+          "tone": "key",
+          "audio": "videos/M12-11-02-EN/audio/s04_l00.mp3",
+          "seconds": 13.176
+        },
+        {
+          "say": "If you know the direction cosines l, m, n instead, the same form works with l, m and n in the denominators.",
+          "show": "With l, m, n: *same form*",
+          "audio": "videos/M12-11-02-EN/audio/s04_l01.mp3",
+          "seconds": 7.416
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: both forms",
+      "data": {
+        "bullets": [
+          "Point (5, 2, −4),  direction 3i + 2j − 8k",
+          "r = 5i + 2j − 4k + λ(3i + 2j − 8k)",
+          "x = 5 + 3λ,  y = 2 + 2λ,  z = −4 − 8λ",
+          "(x − 5)/3 = (y − 2)/2 = (z + 4)/(−8)"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Find the vector and Cartesian equations of the line through five, two, minus four, parallel to three i plus two j minus eight k. Here a is five i plus two j minus four k, and b is three i plus two j minus eight k.",
+          "show": "a = 5i + 2j − 4k,   b = 3i + 2j − 8k",
+          "audio": "videos/M12-11-02-EN/audio/s05_l00.mp3",
+          "seconds": 14.112
+        },
+        {
+          "say": "Vector form: r equals five i plus two j minus four k, plus lambda times three i plus two j minus eight k.",
+          "show": "r = 5i + 2j − 4k + λ(3i + 2j − 8k)",
+          "tone": "key",
+          "audio": "videos/M12-11-02-EN/audio/s05_l01.mp3",
+          "seconds": 8.4
+        },
+        {
+          "say": "Writing r as x i plus y j plus z k: x is five plus three lambda, y is two plus two lambda, z is minus four minus eight lambda. Eliminate lambda: x minus five over three equals y minus two over two equals z plus four over minus eight.",
+          "show": "(x − 5)/3 = (y − 2)/2 = (z + 4)/(−8)",
+          "tone": "key",
+          "audio": "videos/M12-11-02-EN/audio/s05_l02.mp3",
+          "seconds": 18.192
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Through two points",
+      "data": {
+        "bullets": [
+          "Point: (x₁, y₁, z₁)",
+          "Direction ratios: x₂ − x₁,  y₂ − y₁,  z₂ − z₁",
+          "(x − x₁)/(x₂ − x₁) = (y − y₁)/(y₂ − y₁) = (z − z₁)/(z₂ − z₁)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "What if you're given two points, x one, y one, z one and x two, y two, z two? We already know direction ratios of the line joining them: x two minus x one, y two minus y one, z two minus z one.",
+          "show": "Ratios: x₂ − x₁,  y₂ − y₁,  z₂ − z₁",
+          "audio": "videos/M12-11-02-EN/audio/s06_l00.mp3",
+          "seconds": 14.4
+        },
+        {
+          "say": "So take either point as the given point, and use those differences as a, b and c in the same Cartesian form. The second way of fixing a line comes back to the first.",
+          "show": "Two points → *point + direction*",
+          "tone": "key",
+          "audio": "videos/M12-11-02-EN/audio/s06_l01.mp3",
+          "seconds": 11.016
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Vector and Cartesian, side by side",
+      "data": {
+        "headers": [
+          "Form",
+          "Equation"
+        ],
+        "rows": [
+          [
+            "Vector",
+            "r = a + λb"
+          ],
+          [
+            "Parametric",
+            "x = x₁ + λa,  y = y₁ + λb,  z = z₁ + λc"
+          ],
+          [
+            "Cartesian",
+            "(x − x₁)/a = (y − y₁)/b = (z − z₁)/c"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's compare. The vector form packs everything into r equals a plus lambda b. The Cartesian form writes out the coordinates, with the direction ratios in the denominators.",
+          "show": "Two forms, *one line*",
+          "audio": "videos/M12-11-02-EN/audio/s07_l00.mp3",
+          "seconds": 10.152
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Vector form: r = a + λb",
+          "a, b, c: direction ratios (from b)",
+          "Cartesian: (x − x₁)/a = (y − y₁)/b = (z − z₁)/c",
+          "Two points: ratios x₂ − x₁, y₂ − y₁, z₂ − z₁"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. A line through the point with position vector a, parallel to b, is r equals a plus lambda b. With coordinates, it becomes x minus x one over a equals y minus y one over b equals z minus z one over c. For two points, the coordinate differences give the direction ratios.",
+          "show": "r = a + λb, *in coordinates too*",
+          "tone": "quick",
+          "audio": "videos/M12-11-02-EN/audio/s08_l00.mp3",
+          "seconds": 16.512
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next, the angle between two lines, and the shortest distance between lines that never meet.",
+          "show": "Next: *angles and distances*",
+          "audio": "videos/M12-11-02-EN/audio/s09_l00.mp3",
+          "seconds": 5.616
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-11-02-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

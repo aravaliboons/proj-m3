@@ -1,0 +1,1325 @@
+{
+  "id": "M12-09-04-EN",
+  "format": "long",
+  "title": "Linear Differential Equations and the Integrating Factor",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Differential Equations (lemh203, Reprint 2026-27): 9.4.3 linear differential equations: dy/dx + Py = Q, P and Q constants or functions of x only; examples dy/dx + y = sin x, dy/dx + (1/x) y = e^x, dy/dx + y/(x log x) = 1/x; other form dx/dy + P1 x = Q1 (P1, Q1 constants or functions of y only), e.g. dx/dy + x = cos y, dx/dy + (-2/y) x = y^2 e^(-y); multiply by g(x): g dy/dx + P g y = Q g; choose g so that the LHS is d/dx[y g(x)]: P g(x) = g'(x), integral P dx = log g(x), g(x) = e^(integral P dx) = integrating factor (I.F.); y e^(integral P dx) = integral (Q e^(integral P dx)) dx + C; steps: (i) write dy/dx + Py = Q, (ii) I.F. = e^(integral P dx), (iii) y (I.F.) = integral (Q x I.F.) dx + C; for dx/dy + P1 x = Q1: I.F. = e^(integral P1 dy), x (I.F.) = integral (Q1 x I.F.) dy + C",
+    "Example 14: dy/dx - y = cos x, P = -1, I.F. = e^(-x); y e^(-x) = integral e^(-x) cos x dx + C; I = integral e^(-x) cos x dx = (sin x - cos x) e^(-x)/2 (by parts twice: I = -e^(-x) cos x + sin x e^(-x) - I); y = (sin x - cos x)/2 + C e^x; Example 15: x dy/dx + 2y = x^2 (x != 0); dy/dx + (2/x) y = x, P = 2/x, Q = x, I.F. = e^(2 log x) = x^2; y x^2 = integral x^3 dx + C, y = x^2/4 + C x^-2; Example 16: y dx - (x + 2y^2) dy = 0: dx/dy - x/y = 2y, P1 = -1/y, Q1 = 2y, I.F. = e^(-log y) = 1/y, x/y = integral 2 dy + C = 2y + C, x = 2y^2 + Cy; Example 18: curve through (0, 1), slope = x + xy: dy/dx - xy = x, P = -x, I.F. = e^(-x^2/2); y e^(-x^2/2) = integral x e^(-x^2/2) dx + C = -e^(-x^2/2) + C (put -x^2/2 = t); y = -1 + C e^(x^2/2); (0, 1): C = 2, y = -1 + 2 e^(x^2/2)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One clever multiplier",
+      "data": {
+        "emoji": "✖️"
+      },
+      "lines": [
+        {
+          "say": "What if multiplying an equation by one well-chosen function could squeeze its whole left side into a single derivative? Then one integration finishes the job. That function has a name: the integrating factor.",
+          "show": "One multiplier, *one derivative*",
+          "tone": "question",
+          "audio": "videos/M12-09-04-EN/audio/s00_l00.mp3",
+          "seconds": 11.88
+        },
+        {
+          "say": "Hello friends, welcome back to CollegeLancer. Today: linear differential equations, where the integrating factor comes from, and four examples solved step by step.",
+          "show": "Linear equations, *integrating factor*",
+          "audio": "videos/M12-09-04-EN/audio/s00_l01.mp3",
+          "seconds": 9.912
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What makes it linear",
+      "data": {
+        "headers": [
+          "Equation",
+          "P",
+          "Q"
+        ],
+        "rows": [
+          [
+            "dy/dx + y = sin x",
+            "1",
+            "sin x"
+          ],
+          [
+            "dy/dx + (1/x) y = eˣ",
+            "1/x",
+            "eˣ"
+          ],
+          [
+            "dy/dx + y/(x log x) = 1/x",
+            "1/(x log x)",
+            "1/x"
+          ],
+          [
+            "dx/dy + x = cos y",
+            "P₁ = 1",
+            "Q₁ = cos y"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "A first order linear differential equation has the form d y by d x plus P y equals Q, where P and Q are constants or functions of x only.",
+          "show": "dy/dx + Py = Q",
+          "tone": "key",
+          "audio": "videos/M12-09-04-EN/audio/s01_l00.mp3",
+          "seconds": 10.848
+        },
+        {
+          "say": "For example: d y by d x plus y equals sine x. Or d y by d x plus one over x times y equals e to the x. Or d y by d x plus y over x log x equals one over x.",
+          "show": "Three *examples*",
+          "audio": "videos/M12-09-04-EN/audio/s01_l01.mp3",
+          "seconds": 12.888
+        },
+        {
+          "say": "There's a second form with the roles swapped: d x by d y plus P one x equals Q one, where P one and Q one depend only on y. Like d x by d y plus x equals cos y.",
+          "show": "Or: dx/dy + P₁x = Q₁",
+          "audio": "videos/M12-09-04-EN/audio/s01_l02.mp3",
+          "seconds": 12.096
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Where the factor comes from",
+      "data": {
+        "bullets": [
+          "g dy/dx + P g y = Q g",
+          "Want LHS = d/dx [ y · g(x) ]",
+          "So P g = g′  →  ∫P dx = log g",
+          "g(x) = e^(∫P dx) = I.F."
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Multiply both sides of d y by d x plus P y equals Q by some function of x, call it g of x.",
+          "show": "Multiply by *g(x)*",
+          "audio": "videos/M12-09-04-EN/audio/s02_l00.mp3",
+          "seconds": 7.224
+        },
+        {
+          "say": "We want the left side to become the derivative of y times g of x. By the product rule, that derivative is g d y by d x plus y times g dash. Matching the two, P times g must equal g dash.",
+          "show": "Need: P g = g′",
+          "audio": "videos/M12-09-04-EN/audio/s02_l01.mp3",
+          "seconds": 12.888
+        },
+        {
+          "say": "So P equals g dash over g. Integrate: the integral of P d x is log of g. That gives g of x equals e to the integral of P d x. This is the integrating factor, written I F.",
+          "show": "I.F. = e^(∫P dx)",
+          "tone": "key",
+          "audio": "videos/M12-09-04-EN/audio/s02_l02.mp3",
+          "seconds": 13.968
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Three steps",
+      "data": {
+        "steps": [
+          {
+            "text": "dy/dx + Py = Q",
+            "line": 0
+          },
+          {
+            "text": "I.F. = e^(∫P dx)",
+            "line": 1
+          },
+          {
+            "text": "y · I.F. = ∫ Q · I.F. dx + C",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "So the method has three steps. First, write the equation in the form d y by d x plus P y equals Q.",
+          "show": "Step 1: *the standard form*",
+          "audio": "videos/M12-09-04-EN/audio/s03_l00.mp3",
+          "seconds": 7.296
+        },
+        {
+          "say": "Second, find the integrating factor, e to the integral of P d x.",
+          "show": "Step 2: *I.F.*",
+          "audio": "videos/M12-09-04-EN/audio/s03_l01.mp3",
+          "seconds": 4.632
+        },
+        {
+          "say": "Third, write the solution: y times I F equals the integral of Q times I F, d x, plus C. For the d x by d y form, swap x and y: the factor is e to the integral of P one d y.",
+          "show": "Step 3: y · I.F. = ∫ Q · I.F. dx + C",
+          "tone": "key",
+          "audio": "videos/M12-09-04-EN/audio/s03_l02.mp3",
+          "seconds": 15.432
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: divide first",
+      "data": {
+        "bullets": [
+          "x dy/dx + 2y = x²  →  dy/dx + (2/x) y = x",
+          "I.F. = e^(∫2/x dx) = e^(2 log x) = x²",
+          "y · x² = ∫ x³ dx + C = x⁴/4 + C",
+          "y = x²/4 + C x⁻²"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Find the general solution of x d y by d x plus two y equals x squared, with x not zero. First divide by x: d y by d x plus two over x times y equals x. So P is two over x and Q is x.",
+          "show": "P = 2/x,  Q = x",
+          "audio": "videos/M12-09-04-EN/audio/s04_l00.mp3",
+          "seconds": 14.616
+        },
+        {
+          "say": "The integrating factor is e to the integral of two over x, which is e to the two log x, which is x squared.",
+          "show": "I.F. = e^(2 log x) = x²",
+          "tone": "key",
+          "audio": "videos/M12-09-04-EN/audio/s04_l01.mp3",
+          "seconds": 7.176
+        },
+        {
+          "say": "Then y times x squared equals the integral of x times x squared, which is the integral of x cubed: x to the four by four, plus C. Divide by x squared: y equals x squared by four, plus C times x to the minus two.",
+          "show": "y = x²/4 + C x⁻²",
+          "tone": "key",
+          "audio": "videos/M12-09-04-EN/audio/s04_l02.mp3",
+          "seconds": 15.576
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: a cosine on the right",
+      "data": {
+        "bullets": [
+          "dy/dx − y = cos x,   I.F. = e^(−x)",
+          "y e^(−x) = ∫ e^(−x) cos x dx + C",
+          "I = (sin x − cos x) e^(−x) / 2",
+          "y = (sin x − cos x)/2 + C eˣ"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Next, d y by d x minus y equals cos x. Here P is minus one, so the integrating factor is e to the minus x.",
+          "show": "P = −1:  I.F. = e^(−x)",
+          "audio": "videos/M12-09-04-EN/audio/s05_l00.mp3",
+          "seconds": 8.184
+        },
+        {
+          "say": "So y e to the minus x equals the integral of e to the minus x cos x, plus C. Integrating by parts twice, that integral comes back to itself, and solving gives sine x minus cos x, times e to the minus x, over two.",
+          "show": "∫ e^(−x) cos x dx = (sin x − cos x) e^(−x)/2",
+          "audio": "videos/M12-09-04-EN/audio/s05_l01.mp3",
+          "seconds": 13.608
+        },
+        {
+          "say": "Divide by e to the minus x: y equals sine x minus cos x, over two, plus C e to the x.",
+          "show": "y = (sin x − cos x)/2 + C eˣ",
+          "tone": "key",
+          "audio": "videos/M12-09-04-EN/audio/s05_l02.mp3",
+          "seconds": 7.224
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A curve through a point",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                260.0,
+                383.1
+              ],
+              [
+                744.0,
+                383.1
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                760.0,
+                383.1
+              ],
+              [
+                744.0,
+                391.1
+              ],
+              [
+                744.0,
+                375.1
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                450.0
+              ],
+              [
+                500.0,
+                36.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500.0,
+                20.0
+              ],
+              [
+                508.0,
+                36.0
+              ],
+              [
+                492.0,
+                36.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 760.0,
+            "y": 423.1,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 486.0,
+            "y": 36.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                373.7,
+                376.1
+              ],
+              [
+                373.7,
+                390.1
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 373.7,
+            "y": 413.1,
+            "t": "−1",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                626.3,
+                376.1
+              ],
+              [
+                626.3,
+                390.1
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 626.3,
+            "y": 413.1,
+            "t": "1",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                493.0,
+                424.9
+              ],
+              [
+                507.0,
+                424.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 488.0,
+            "y": 432.9,
+            "t": "−1",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                493.0,
+                341.2
+              ],
+              [
+                507.0,
+                341.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 488.0,
+            "y": 349.2,
+            "t": "1",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                493.0,
+                257.6
+              ],
+              [
+                507.0,
+                257.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 488.0,
+            "y": 265.6,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                493.0,
+                173.9
+              ],
+              [
+                507.0,
+                173.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 488.0,
+            "y": 181.9,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                493.0,
+                90.2
+              ],
+              [
+                507.0,
+                90.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 488.0,
+            "y": 98.2,
+            "t": "7",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260.0,
+                424.9
+              ],
+              [
+                740.0,
+                424.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                281.2,
+                49.6
+              ],
+              [
+                284.0,
+                63.9
+              ],
+              [
+                286.8,
+                77.4
+              ],
+              [
+                289.7,
+                90.3
+              ],
+              [
+                292.5,
+                102.5
+              ],
+              [
+                295.4,
+                114.1
+              ],
+              [
+                298.2,
+                125.2
+              ],
+              [
+                301.1,
+                135.7
+              ],
+              [
+                303.9,
+                145.7
+              ],
+              [
+                306.7,
+                155.2
+              ],
+              [
+                309.6,
+                164.2
+              ],
+              [
+                312.4,
+                172.9
+              ],
+              [
+                315.3,
+                181.1
+              ],
+              [
+                318.1,
+                188.9
+              ],
+              [
+                320.9,
+                196.4
+              ],
+              [
+                323.8,
+                203.5
+              ],
+              [
+                326.6,
+                210.3
+              ],
+              [
+                329.5,
+                216.8
+              ],
+              [
+                332.3,
+                222.9
+              ],
+              [
+                335.2,
+                228.8
+              ],
+              [
+                338.0,
+                234.5
+              ],
+              [
+                340.8,
+                239.8
+              ],
+              [
+                343.7,
+                245.0
+              ],
+              [
+                346.5,
+                249.9
+              ],
+              [
+                349.4,
+                254.5
+              ],
+              [
+                352.2,
+                259.0
+              ],
+              [
+                355.1,
+                263.3
+              ],
+              [
+                357.9,
+                267.3
+              ],
+              [
+                360.7,
+                271.2
+              ],
+              [
+                363.6,
+                275.0
+              ],
+              [
+                366.4,
+                278.5
+              ],
+              [
+                369.3,
+                281.9
+              ],
+              [
+                372.1,
+                285.2
+              ],
+              [
+                374.9,
+                288.3
+              ],
+              [
+                377.8,
+                291.3
+              ],
+              [
+                380.6,
+                294.1
+              ],
+              [
+                383.5,
+                296.8
+              ],
+              [
+                386.3,
+                299.4
+              ],
+              [
+                389.2,
+                301.9
+              ],
+              [
+                392.0,
+                304.3
+              ],
+              [
+                394.8,
+                306.6
+              ],
+              [
+                397.7,
+                308.7
+              ],
+              [
+                400.5,
+                310.8
+              ],
+              [
+                403.4,
+                312.8
+              ],
+              [
+                406.2,
+                314.7
+              ],
+              [
+                409.1,
+                316.5
+              ],
+              [
+                411.9,
+                318.2
+              ],
+              [
+                414.7,
+                319.8
+              ],
+              [
+                417.6,
+                321.4
+              ],
+              [
+                420.4,
+                322.9
+              ],
+              [
+                423.3,
+                324.3
+              ],
+              [
+                426.1,
+                325.6
+              ],
+              [
+                428.9,
+                326.9
+              ],
+              [
+                431.8,
+                328.1
+              ],
+              [
+                434.6,
+                329.2
+              ],
+              [
+                437.5,
+                330.3
+              ],
+              [
+                440.3,
+                331.3
+              ],
+              [
+                443.2,
+                332.3
+              ],
+              [
+                446.0,
+                333.2
+              ],
+              [
+                448.8,
+                334.1
+              ],
+              [
+                451.7,
+                334.9
+              ],
+              [
+                454.5,
+                335.6
+              ],
+              [
+                457.4,
+                336.3
+              ],
+              [
+                460.2,
+                337.0
+              ],
+              [
+                463.1,
+                337.6
+              ],
+              [
+                465.9,
+                338.1
+              ],
+              [
+                468.7,
+                338.6
+              ],
+              [
+                471.6,
+                339.1
+              ],
+              [
+                474.4,
+                339.5
+              ],
+              [
+                477.3,
+                339.9
+              ],
+              [
+                480.1,
+                340.2
+              ],
+              [
+                482.9,
+                340.5
+              ],
+              [
+                485.8,
+                340.7
+              ],
+              [
+                488.6,
+                340.9
+              ],
+              [
+                491.5,
+                341.0
+              ],
+              [
+                494.3,
+                341.1
+              ],
+              [
+                497.2,
+                341.2
+              ],
+              [
+                500.0,
+                341.2
+              ],
+              [
+                502.8,
+                341.2
+              ],
+              [
+                505.7,
+                341.1
+              ],
+              [
+                508.5,
+                341.0
+              ],
+              [
+                511.4,
+                340.9
+              ],
+              [
+                514.2,
+                340.7
+              ],
+              [
+                517.1,
+                340.5
+              ],
+              [
+                519.9,
+                340.2
+              ],
+              [
+                522.7,
+                339.9
+              ],
+              [
+                525.6,
+                339.5
+              ],
+              [
+                528.4,
+                339.1
+              ],
+              [
+                531.3,
+                338.6
+              ],
+              [
+                534.1,
+                338.1
+              ],
+              [
+                536.9,
+                337.6
+              ],
+              [
+                539.8,
+                337.0
+              ],
+              [
+                542.6,
+                336.3
+              ],
+              [
+                545.5,
+                335.6
+              ],
+              [
+                548.3,
+                334.9
+              ],
+              [
+                551.2,
+                334.1
+              ],
+              [
+                554.0,
+                333.2
+              ],
+              [
+                556.8,
+                332.3
+              ],
+              [
+                559.7,
+                331.3
+              ],
+              [
+                562.5,
+                330.3
+              ],
+              [
+                565.4,
+                329.2
+              ],
+              [
+                568.2,
+                328.1
+              ],
+              [
+                571.1,
+                326.9
+              ],
+              [
+                573.9,
+                325.6
+              ],
+              [
+                576.7,
+                324.3
+              ],
+              [
+                579.6,
+                322.9
+              ],
+              [
+                582.4,
+                321.4
+              ],
+              [
+                585.3,
+                319.8
+              ],
+              [
+                588.1,
+                318.2
+              ],
+              [
+                590.9,
+                316.5
+              ],
+              [
+                593.8,
+                314.7
+              ],
+              [
+                596.6,
+                312.8
+              ],
+              [
+                599.5,
+                310.8
+              ],
+              [
+                602.3,
+                308.7
+              ],
+              [
+                605.2,
+                306.6
+              ],
+              [
+                608.0,
+                304.3
+              ],
+              [
+                610.8,
+                301.9
+              ],
+              [
+                613.7,
+                299.4
+              ],
+              [
+                616.5,
+                296.8
+              ],
+              [
+                619.4,
+                294.1
+              ],
+              [
+                622.2,
+                291.3
+              ],
+              [
+                625.1,
+                288.3
+              ],
+              [
+                627.9,
+                285.2
+              ],
+              [
+                630.7,
+                281.9
+              ],
+              [
+                633.6,
+                278.5
+              ],
+              [
+                636.4,
+                275.0
+              ],
+              [
+                639.3,
+                271.2
+              ],
+              [
+                642.1,
+                267.3
+              ],
+              [
+                644.9,
+                263.3
+              ],
+              [
+                647.8,
+                259.0
+              ],
+              [
+                650.6,
+                254.5
+              ],
+              [
+                653.5,
+                249.9
+              ],
+              [
+                656.3,
+                245.0
+              ],
+              [
+                659.2,
+                239.8
+              ],
+              [
+                662.0,
+                234.5
+              ],
+              [
+                664.8,
+                228.8
+              ],
+              [
+                667.7,
+                222.9
+              ],
+              [
+                670.5,
+                216.8
+              ],
+              [
+                673.4,
+                210.3
+              ],
+              [
+                676.2,
+                203.5
+              ],
+              [
+                679.1,
+                196.4
+              ],
+              [
+                681.9,
+                188.9
+              ],
+              [
+                684.7,
+                181.1
+              ],
+              [
+                687.6,
+                172.9
+              ],
+              [
+                690.4,
+                164.2
+              ],
+              [
+                693.3,
+                155.2
+              ],
+              [
+                696.1,
+                145.7
+              ],
+              [
+                698.9,
+                135.7
+              ],
+              [
+                701.8,
+                125.2
+              ],
+              [
+                704.6,
+                114.1
+              ],
+              [
+                707.5,
+                102.5
+              ],
+              [
+                710.3,
+                90.3
+              ],
+              [
+                713.2,
+                77.4
+              ],
+              [
+                716.0,
+                63.9
+              ],
+              [
+                718.8,
+                49.6
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 2,
+            "w": 5
+          },
+          {
+            "k": "dot",
+            "x": 500.0,
+            "y": 341.2,
+            "color": "#ff6b6b",
+            "line": 2,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 516.0,
+            "y": 369.2,
+            "t": "(0, 1)",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 664.9,
+            "y": 271.7,
+            "t": "y = −1 + 2e^(x²/2)",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "P = −x,   I.F. = e^(−x²/2)",
+            "line": 1
+          },
+          {
+            "t": "C = 2",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Find the curve through zero, one, whose tangent slope at any point equals the x coordinate plus the product of x and y. So d y by d x equals x plus x y, that is, d y by d x minus x y equals x.",
+          "show": "dy/dx − xy = x",
+          "audio": "videos/M12-09-04-EN/audio/s06_l00.mp3",
+          "seconds": 14.208
+        },
+        {
+          "say": "P is minus x, so the integrating factor is e to the minus x squared by two. Then y times that factor equals the integral of x e to the minus x squared by two. Putting minus x squared by two equal to t, that integral is minus e to the minus x squared by two. So y equals minus one plus C e to the x squared by two.",
+          "show": "y = −1 + C e^(x²/2)",
+          "audio": "videos/M12-09-04-EN/audio/s06_l01.mp3",
+          "seconds": 20.112
+        },
+        {
+          "say": "At zero, one: one equals minus one plus C, so C is two. The curve is y equals minus one plus two e to the x squared by two.",
+          "show": "y = −1 + 2e^(x²/2)",
+          "tone": "key",
+          "audio": "videos/M12-09-04-EN/audio/s06_l02.mp3",
+          "seconds": 10.248
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: the other form",
+      "data": {
+        "bullets": [
+          "dx/dy − x/y = 2y",
+          "I.F. = e^(−∫dy/y) = 1/y",
+          "x/y = ∫ 2 dy + C = 2y + C",
+          "x = 2y² + Cy"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Last, y d x minus x plus two y squared, d y, equals zero. Written as d x by d y minus x over y equals two y, it is linear in x. So P one is minus one over y, Q one is two y, and the factor is e to the minus log y, which is one over y.",
+          "show": "I.F. = 1/y",
+          "audio": "videos/M12-09-04-EN/audio/s07_l00.mp3",
+          "seconds": 18.096
+        },
+        {
+          "say": "Then x over y equals the integral of two y times one over y, which is the integral of two, d y: two y plus C. Multiply by y: x equals two y squared plus C y.",
+          "show": "x = 2y² + Cy",
+          "tone": "key",
+          "audio": "videos/M12-09-04-EN/audio/s07_l01.mp3",
+          "seconds": 12.912
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "dy/dx + Py = Q  (P, Q: functions of x)",
+          "I.F. = e^(∫P dx)",
+          "y · I.F. = ∫ Q · I.F. dx + C",
+          "dx/dy + P₁x = Q₁:  I.F. = e^(∫P₁ dy)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Write the equation as d y by d x plus P y equals Q. Multiply by the integrating factor, e to the integral of P d x, so the left side becomes the derivative of y times I F. Then y times I F equals the integral of Q times I F, plus C. For d x by d y forms, swap the roles of x and y.",
+          "show": "Standard form, I.F., *integrate*",
+          "tone": "quick",
+          "audio": "videos/M12-09-04-EN/audio/s08_l00.mp3",
+          "seconds": 20.016
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next we move to vectors: quantities with both a size and a direction.",
+          "show": "Next: *vectors*",
+          "audio": "videos/M12-09-04-EN/audio/s09_l00.mp3",
+          "seconds": 4.152
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-09-04-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

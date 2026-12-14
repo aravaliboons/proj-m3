@@ -1,0 +1,951 @@
+{
+ "id": "M12-13-02-EN",
+ "format": "long",
+ "title": "Multiplication Theorem and Independent Events",
+ "sources": [
+  "NCERT Mathematics Class XII Part II, Probability (lemh207, Reprint 2026-27): 13.3 multiplication theorem: P(E n F) = P(E) P(F|E), P(E) != 0, and P(E n F) = P(F) P(E|F), P(F) != 0; Example 8: urn with 10 black and 5 white balls, two drawn one after the other without replacement: P(both black) = 10/15 x 9/14 = 3/7; three events: P(E n F n G) = P(E) P(F|E) P(G|(E n F)); Example 9: three cards drawn one by one without replacement, first two kings and third an ace: P(KKA) = 4/52 x 3/51 x 4/50 = 2/5525",
+  "13.4 independent events: card from a well shuffled pack of 52, E = card is a spade, F = card is an ace: P(E) = 13/52 = 1/4, P(F) = 4/52 = 1/13, E n F = ace of spades, P(E n F) = 1/52; P(E|F) = 1/4 = P(E), P(F|E) = 1/13 = P(F); definition: E and F independent if P(F|E) = P(F) (P(E) != 0) and P(E|F) = P(E) (P(F) != 0); equivalently P(E n F) = P(E) P(F); dependent otherwise; remarks: independent is defined in terms of probability, mutually exclusive in terms of events; mutually exclusive events never have an outcome common, independent events may; two independent events having nonzero probabilities cannot be mutually exclusive and conversely; two experiments independent if P(E n F) = P(E) P(F) for every pair; three events mutually independent: all pairwise products and P(A n B n C) = P(A) P(B) P(C)",
+  "Example 10: die thrown, E = multiple of 3 = {3, 6}, F = even = {2, 4, 6}: P(E) = 1/3, P(F) = 1/2, E n F = {6}, P(E n F) = 1/6 = P(E) P(F): independent; Example 11: unbiased die thrown twice, A = odd on first throw, B = odd on second: P(A) = P(B) = 18/36 = 1/2, P(A n B) = 9/36 = 1/4 = P(A) P(B): independent; Example 12: three coins, E = three heads or three tails, F = at least two heads, G = at most two heads: E = {HHH, TTT}, F = {HHH, HHT, HTH, THH}, G = {HHT, HTH, THH, HTT, THT, TTH, TTT}; E n F = {HHH}, E n G = {TTT}, F n G = {HHT, HTH, THH}; P(E) = 1/4, P(F) = 1/2, P(G) = 7/8; P(E n F) = 1/8 = P(E) P(F): independent; P(E n G) = 1/8 != 7/32: dependent; P(F n G) = 3/8 != 7/16: dependent; Example 14: P(at least one of A, B) = 1 - P(A') P(B') for independent A, B"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "When one event doesn't care",
+   "data": {
+    "emoji": "🃏"
+   },
+   "lines": [
+    {
+     "say": "Draw a card. Knowing it's an ace, is it any more or less likely to be a spade? Not at all. Events like these have a special name: independent.",
+     "show": "Does knowing one *change* the other?",
+     "tone": "question"
+    },
+    {
+     "say": "Hi friends, welcome to CollegeLancer. Today we multiply probabilities: the multiplication theorem, independent events, and how independent differs from mutually exclusive.",
+     "show": "Multiplication and *independence*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The multiplication theorem",
+   "data": {
+    "formula": "P(E ∩ F) = P(E) · P(F|E)",
+    "size": 88,
+    "terms": [
+     [
+      "Also",
+      "P(E ∩ F) = P(F) · P(E|F)"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Start from the definition of conditional probability: P of F given E is P of E intersection F over P of E. Multiply both sides by P of E.",
+     "show": "From P(F|E) = P(E ∩ F)/P(E)"
+    },
+    {
+     "say": "You get the multiplication theorem: P of E intersection F equals P of E times P of F given E, when P of E isn't zero. Equally, it's P of F times P of E given F.",
+     "show": "P(E ∩ F) = P(E) P(F|E)",
+     "tone": "key"
+    },
+    {
+     "say": "In words: the chance that both happen is the chance of the first, times the chance of the second once the first has happened.",
+     "show": "First, then *second given first*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Example: two balls, no replacement",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "dot",
+      "x": 150,
+      "y": 250.0,
+      "color": "#e8ecff",
+      "line": 0,
+      "r": 7
+     },
+     {
+      "k": "text",
+      "x": 136,
+      "y": 259.0,
+      "t": "Draw 1",
+      "color": "#e8ecff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        158,
+        250.0
+       ],
+       [
+        370,
+        160.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 3,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 265.0,
+      "y": 193.0,
+      "t": "10/15",
+      "color": "#ffcc33",
+      "size": 26,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 380,
+      "y": 169.0,
+      "t": "Black",
+      "color": "#ffcc33",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        477.2,
+        160.0
+       ],
+       [
+        697.2,
+        70.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 3,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 592.2,
+      "y": 103.0,
+      "t": "9/14",
+      "color": "#ffcc33",
+      "size": 26,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 707.2,
+      "y": 79.0,
+      "t": "Black",
+      "color": "#ffcc33",
+      "size": 28,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 806.4,
+      "y": 79.0,
+      "t": "both black",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        477.2,
+        160.0
+       ],
+       [
+        697.2,
+        250.0
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 3,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 592.2,
+      "y": 193.0,
+      "t": "5/14",
+      "color": "#e8ecff",
+      "size": 26,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 707.2,
+      "y": 259.0,
+      "t": "White",
+      "color": "#e8ecff",
+      "size": 28,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        158,
+        250.0
+       ],
+       [
+        370,
+        430.0
+       ]
+      ],
+      "color": "#e8ecff",
+      "w": 3,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 265.0,
+      "y": 328.0,
+      "t": "5/15",
+      "color": "#e8ecff",
+      "size": 26,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 380,
+      "y": 439.0,
+      "t": "White",
+      "color": "#e8ecff",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 780,
+      "y": 380,
+      "t": "10/15 × 9/14 = 3/7",
+      "color": "#7ee787",
+      "size": 34,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "An urn has ten black and five white balls. Two are drawn one after the other, without putting the first back. What's the probability both are black?",
+     "show": "10 black, 5 white, *no replacement*"
+    },
+    {
+     "say": "The first is black with probability ten out of fifteen.",
+     "show": "First black: 10/15"
+    },
+    {
+     "say": "Now fourteen balls remain, nine of them black, so the second is black with probability nine fourteenths. Multiply: ten fifteenths times nine fourteenths is three sevenths.",
+     "show": "Both black: *3/7*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Three events in a row",
+   "data": {
+    "bullets": [
+     "P(E ∩ F ∩ G) = P(E) P(F|E) P(G|E ∩ F)",
+     "King first: 4/52",
+     "King again: 3/51",
+     "Then an ace: 4/50",
+     "4/52 × 3/51 × 4/50 = 2/5525"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "The theorem extends to three events: P of E, F and G together is P of E, times P of F given E, times P of G given E and F.",
+     "show": "P(E ∩ F ∩ G) = P(E) P(F|E) P(G|E ∩ F)",
+     "tone": "key"
+    },
+    {
+     "say": "Example: three cards drawn one by one without replacement. The chance the first two are kings and the third an ace is four fifty seconds, times three fifty firsts, times four fiftieths, which is two over five thousand five hundred twenty five.",
+     "show": "P(K, K, A) = *2/5525*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The spade and the ace",
+   "data": {
+    "headers": [
+     "Probability",
+     "Value"
+    ],
+    "rows": [
+     [
+      "P(E): spade",
+      "13/52 = 1/4"
+     ],
+     [
+      "P(F): ace",
+      "4/52 = 1/13"
+     ],
+     [
+      "P(E ∩ F): ace of spades",
+      "1/52"
+     ],
+     [
+      "P(E|F)",
+      "1/4 = P(E)"
+     ],
+     [
+      "P(F|E)",
+      "1/13 = P(F)"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now draw one card from a pack of fifty two. Let E be the card is a spade, and F the card is an ace. P of E is a quarter, P of F is one thirteenth, and E intersection F is the ace of spades, one in fifty two.",
+     "show": "Spade: 1/4,  ace: 1/13"
+    },
+    {
+     "say": "So P of E given F is one fifty second over one thirteenth: a quarter, the same as P of E. And P of F given E is one thirteenth, the same as P of F. Knowing one tells us nothing about the other.",
+     "show": "P(E|F) = P(E),  P(F|E) = P(F)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Independent events",
+   "data": {
+    "formula": "P(E ∩ F) = P(E) · P(F)",
+    "size": 92,
+    "terms": [
+     [
+      "Otherwise",
+      "dependent"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Such events are called independent: P of F given E equals P of F, and P of E given F equals P of E.",
+     "show": "*Independent* events",
+     "tone": "key"
+    },
+    {
+     "say": "Put this into the multiplication theorem and you get the test we use most: E and F are independent exactly when P of E intersection F equals P of E times P of F. If not, they're dependent.",
+     "show": "P(E ∩ F) = P(E) P(F)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Example: one die",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        170,
+        70
+       ],
+       [
+        272,
+        70
+       ],
+       [
+        272,
+        172
+       ],
+       [
+        170,
+        172
+       ]
+      ],
+      "fill": "#ffffff08",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 221.0,
+      "y": 135.0,
+      "t": "1",
+      "color": "#e8ecff",
+      "size": 40,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        280,
+        70
+       ],
+       [
+        382,
+        70
+       ],
+       [
+        382,
+        172
+       ],
+       [
+        280,
+        172
+       ]
+      ],
+      "fill": "#ffffff08",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 331.0,
+      "y": 135.0,
+      "t": "2",
+      "color": "#e8ecff",
+      "size": 40,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        390,
+        70
+       ],
+       [
+        492,
+        70
+       ],
+       [
+        492,
+        172
+       ],
+       [
+        390,
+        172
+       ]
+      ],
+      "fill": "#ffffff08",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 441.0,
+      "y": 135.0,
+      "t": "3",
+      "color": "#e8ecff",
+      "size": 40,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500,
+        70
+       ],
+       [
+        602,
+        70
+       ],
+       [
+        602,
+        172
+       ],
+       [
+        500,
+        172
+       ]
+      ],
+      "fill": "#ffffff08",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 551.0,
+      "y": 135.0,
+      "t": "4",
+      "color": "#e8ecff",
+      "size": 40,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        610,
+        70
+       ],
+       [
+        712,
+        70
+       ],
+       [
+        712,
+        172
+       ],
+       [
+        610,
+        172
+       ]
+      ],
+      "fill": "#ffffff08",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 661.0,
+      "y": 135.0,
+      "t": "5",
+      "color": "#e8ecff",
+      "size": 40,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        720,
+        70
+       ],
+       [
+        822,
+        70
+       ],
+       [
+        822,
+        172
+       ],
+       [
+        720,
+        172
+       ]
+      ],
+      "fill": "#ffffff08",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 771.0,
+      "y": 135.0,
+      "t": "6",
+      "color": "#e8ecff",
+      "size": 40,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        390,
+        70
+       ],
+       [
+        492,
+        70
+       ],
+       [
+        492,
+        172
+       ],
+       [
+        390,
+        172
+       ]
+      ],
+      "fill": "#ffcc3344",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        720,
+        70
+       ],
+       [
+        822,
+        70
+       ],
+       [
+        822,
+        172
+       ],
+       [
+        720,
+        172
+       ]
+      ],
+      "fill": "#ffcc3344",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 230,
+      "t": "E: multiple of 3 = {3, 6}   P = 1/3",
+      "color": "#ffcc33",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        280,
+        70
+       ],
+       [
+        382,
+        70
+       ],
+       [
+        382,
+        172
+       ],
+       [
+        280,
+        172
+       ]
+      ],
+      "fill": "#4fd1ff44",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500,
+        70
+       ],
+       [
+        602,
+        70
+       ],
+       [
+        602,
+        172
+       ],
+       [
+        500,
+        172
+       ]
+      ],
+      "fill": "#4fd1ff44",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        720,
+        70
+       ],
+       [
+        822,
+        70
+       ],
+       [
+        822,
+        172
+       ],
+       [
+        720,
+        172
+       ]
+      ],
+      "fill": "#4fd1ff44",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 280,
+      "t": "F: even = {2, 4, 6}   P = 1/2",
+      "color": "#4fd1ff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        720,
+        70
+       ],
+       [
+        822,
+        70
+       ],
+       [
+        822,
+        172
+       ],
+       [
+        720,
+        172
+       ]
+      ],
+      "fill": "#4fe08a66",
+      "stroke": "#7ee787",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 350,
+      "t": "E ∩ F = {6}:  P = 1/6",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 410,
+      "t": "1/3 × 1/2 = 1/6  ✓ independent",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Throw a die. E is a multiple of three: three or six, probability one third. F is an even number: two, four or six, probability one half.",
+     "show": "E = {3, 6},   F = {2, 4, 6}"
+    },
+    {
+     "say": "E intersection F is just six, probability one sixth. And one third times one half is one sixth. So E and F are independent.",
+     "show": "1/3 × 1/2 = 1/6: *independent*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Example: three coins",
+   "data": {
+    "headers": [
+     "Pair",
+     "P(both)",
+     "Product",
+     "Verdict"
+    ],
+    "rows": [
+     [
+      "E, F",
+      "1/8",
+      "1/4 × 1/2 = 1/8",
+      "independent"
+     ],
+     [
+      "E, G",
+      "1/8",
+      "1/4 × 7/8 = 7/32",
+      "dependent"
+     ],
+     [
+      "F, G",
+      "3/8",
+      "1/2 × 7/8 = 7/16",
+      "dependent"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Toss three coins. E is three heads or three tails, F is at least two heads, and G is at most two heads. P of E is a quarter, P of F a half, and P of G seven eighths.",
+     "show": "P(E) = 1/4,  P(F) = 1/2,  P(G) = 7/8"
+    },
+    {
+     "say": "E and F share only H H H: one eighth, which equals a quarter times a half. Independent. E and G share only T T T: one eighth, but a quarter times seven eighths is seven thirty seconds. Dependent.",
+     "show": "E, F independent;  E, G *dependent*"
+    },
+    {
+     "say": "F and G share three outcomes, three eighths, but a half times seven eighths is seven sixteenths. Dependent too.",
+     "show": "F, G dependent"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Not the same as mutually exclusive",
+   "data": {
+    "headers": [
+     "",
+     "Independent",
+     "Mutually exclusive"
+    ],
+    "rows": [
+     [
+      "Defined by",
+      "probability",
+      "the events"
+     ],
+     [
+      "Common outcome?",
+      "may have one",
+      "never"
+     ],
+     [
+      "Test",
+      "P(E ∩ F) = P(E) P(F)",
+      "E ∩ F = ∅"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Careful: independent is not the same as mutually exclusive. Independence is defined through probabilities; mutually exclusive is about the events themselves, having no outcome in common.",
+     "show": "Independent ≠ *mutually exclusive*",
+     "tone": "emph"
+    },
+    {
+     "say": "In fact, two independent events with nonzero probabilities can never be mutually exclusive, and two mutually exclusive events with nonzero probabilities can never be independent. In the die example, E and F shared the outcome six, and were still independent.",
+     "show": "Nonzero P: *can't be both*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "At least one of two",
+   "data": {
+    "bullets": [
+     "A, B independent:",
+     "P(at least one) = 1 − P(A′) P(B′)",
+     "Die twice: odd, then odd",
+     "P = 9/36 = 1/4 = 1/2 × 1/2"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "One handy result. If A and B are independent, the chance that at least one of them happens is one minus the chance that neither does: one minus P of not A times P of not B.",
+     "show": "P(at least one) = 1 − P(A′) P(B′)",
+     "tone": "key"
+    },
+    {
+     "say": "The same product rule works for two separate experiments, like throwing a die twice. Odd on the first throw and odd on the second each have probability a half, and both together have a quarter, which is a half times a half. Independent.",
+     "show": "Two throws: 1/2 × 1/2 = 1/4"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "P(E ∩ F) = P(E) P(F|E)",
+     "Independent: P(E ∩ F) = P(E) P(F)",
+     "Three events: P(E) P(F|E) P(G|E ∩ F)",
+     "Independent ≠ mutually exclusive"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. The chance of both is P of E times P of F given E. Events are independent when knowing one doesn't change the other, that is, P of E intersection F equals P of E times P of F. And independent is not the same as mutually exclusive.",
+     "show": "Multiply, *then test*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next, total probability and Bayes' theorem: working backwards from what you see to what caused it.",
+     "show": "Next: *Bayes' theorem*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

@@ -1,0 +1,707 @@
+{
+ "id": "M12-10-03-EN",
+ "format": "long",
+ "title": "Dot Product: When Are Two Vectors Perpendicular?",
+ "sources": [
+  "NCERT Mathematics Class XII Part II, Vector Algebra (lemh204, Reprint 2026-27): 10.6: two products of vectors: scalar (dot) product with a scalar result, vector (cross) product with a vector result; Definition 2: a . b = |a||b| cos theta, theta the angle between a and b, 0 <= theta <= pi; if a = 0 or b = 0, theta is not defined and a . b = 0; observations: a . b is a real number; for nonzero a, b: a . b = 0 iff a and b are perpendicular; theta = 0: a . b = |a||b|, a . a = |a|^2; theta = pi: a . b = -|a||b|; i.i = j.j = k.k = 1, i.j = j.k = k.i = 0; cos theta = a.b/(|a||b|); commutative; distributive over addition; (lambda a).b = lambda(a.b); component form a.b = a1b1 + a2b2 + a3b3",
+  "10.6.2 projection of a vector on a line: a makes angle theta with directed line l: projection vector p with magnitude |a||cos theta|, direction same as or opposite to l as cos theta is positive or negative; |p| is the projection of a on l; on unit vector p-hat along l: a . p-hat; on b: a . b-hat = a.b/|b|; theta = pi/2 or 3pi/2: projection vector is zero; Example 13: |a| = 1, |b| = 2, a.b = 1: cos theta = 1/2, theta = pi/3; Example 14: (i + j - k).(i - j + k) = 1 - 1 - 1 = -1, cos theta = -1/3; Example 15: a = 5i - j - 3k, b = i + 3j - 5k: a + b = 6i + 2j - 8k, a - b = 4i - 4j + 2k, (a + b).(a - b) = 24 - 8 - 16 = 0, perpendicular; Example 16: projection of 2i + 3j + 2k on i + 2j + k = (2 + 6 + 2)/sqrt6 = 10/sqrt6 = (5/3) sqrt6"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Are they at right angles?",
+   "data": {
+    "emoji": "📐"
+   },
+   "lines": [
+    {
+     "say": "Two arrows in space. Are they perpendicular? You could try measuring the angle, but there's a faster way: one multiplication, and if the answer is zero, they are at right angles.",
+     "show": "Zero means *perpendicular*",
+     "tone": "question"
+    },
+    {
+     "say": "Hi friends, welcome to CollegeLancer! Today: the scalar product, also called the dot product. Its meaning, its rules, projections, and four worked examples.",
+     "show": "The *dot product*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Defining the dot product",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        200,
+        380
+       ],
+       [
+        740.0,
+        380.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        760,
+        380
+       ],
+       [
+        740.0,
+        390.0
+       ],
+       [
+        740.0,
+        370.0
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 480.0,
+      "y": 420.0,
+      "t": "a",
+      "color": "#ffcc33",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        200,
+        380
+       ],
+       [
+        457.1,
+        73.6
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        470.0,
+        58.3
+       ],
+       [
+        464.8,
+        80.0
+       ],
+       [
+        449.5,
+        67.2
+       ]
+      ],
+      "fill": "#4fd1ff",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 305.0,
+      "y": 209.1,
+      "t": "b",
+      "color": "#4fd1ff",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "arc",
+      "cx": 200,
+      "cy": 380,
+      "r": 80,
+      "a0": 0,
+      "a1": -50,
+      "color": "#ff6b6b",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 350,
+      "t": "θ",
+      "color": "#ff6b6b",
+      "size": 32,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 570,
+      "y": 150,
+      "t": "a · b = |a| |b| cos θ",
+      "color": "#e8ecff",
+      "size": 34,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 570,
+      "y": 205,
+      "t": "0 ≤ θ ≤ π",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 570,
+      "y": 260,
+      "t": "a or b = 0:  a · b = 0",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 2,
+      "anchor": "start"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "There are two ways to multiply vectors. The first gives a number, a scalar, so it is called the scalar or dot product. Let theta be the angle between two nonzero vectors a and b.",
+     "show": "Angle θ between a and b"
+    },
+    {
+     "say": "Then a dot b equals mod a times mod b times cos theta, where theta lies between zero and pi.",
+     "show": "a · b = |a| |b| cos θ",
+     "tone": "key"
+    },
+    {
+     "say": "If either vector is the zero vector, the angle isn't defined, and we simply define a dot b to be zero.",
+     "show": "Zero vector: a · b = 0"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What the dot product tells us",
+   "data": {
+    "headers": [
+     "Case",
+     "a · b"
+    ],
+    "rows": [
+     [
+      "a ⊥ b  (θ = π/2)",
+      "0"
+     ],
+     [
+      "θ = 0",
+      "|a| |b|;   a · a = |a|²"
+     ],
+     [
+      "θ = π",
+      "−|a| |b|"
+     ],
+     [
+      "any θ",
+      "cos θ = a · b / (|a||b|)"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "The answer is always a real number. And for nonzero vectors, a dot b is zero exactly when a and b are perpendicular, because cos of ninety degrees is zero.",
+     "show": "a · b = 0  ⇔  *a ⊥ b*",
+     "tone": "key"
+    },
+    {
+     "say": "If theta is zero, a dot b is mod a mod b; in particular a dot a is mod a squared. If theta is pi, it is minus mod a mod b.",
+     "show": "a · a = |a|²"
+    },
+    {
+     "say": "Turn the definition around, and you get the angle: cos theta equals a dot b over mod a mod b. Also, a dot b equals b dot a: the product is commutative.",
+     "show": "cos θ = a · b / (|a| |b|)"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Dot products of i, j, k",
+   "data": {
+    "headers": [
+     "·",
+     "i",
+     "j",
+     "k"
+    ],
+    "rows": [
+     [
+      "i",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "j",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "k",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "For the unit vectors i, j and k, which are mutually perpendicular: i dot i, j dot j and k dot k are all one, while i dot j, j dot k and k dot i are all zero.",
+     "show": "i · i = 1,   i · j = 0",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "In components",
+   "data": {
+    "formula": "a · b = a₁b₁ + a₂b₂ + a₃b₃",
+    "size": 96,
+    "terms": [
+     [
+      "a",
+      "a₁ i + a₂ j + a₃ k"
+     ],
+     [
+      "b",
+      "b₁ i + b₂ j + b₃ k"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "The dot product is distributive over addition. So for a equals a one i plus a two j plus a three k, and b equals b one i plus b two j plus b three k, multiply out all nine terms.",
+     "show": "Multiply out, use *i · j = 0*"
+    },
+    {
+     "say": "Only the matching terms survive: a dot b equals a one b one plus a two b two plus a three b three.",
+     "show": "a · b = a₁b₁ + a₂b₂ + a₃b₃",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Projection: a shadow on a line",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        90,
+        390
+       ],
+       [
+        912.0,
+        390.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        930,
+        390
+       ],
+       [
+        912.0,
+        399.0
+       ],
+       [
+        912.0,
+        381.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 930,
+      "y": 430,
+      "t": "l",
+      "color": "#b9c3ff",
+      "size": 32,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        230,
+        390
+       ],
+       [
+        583.4,
+        151.2
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        600,
+        140
+       ],
+       [
+        589.0,
+        159.5
+       ],
+       [
+        577.8,
+        142.9
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 385.0,
+      "y": 255.0,
+      "t": "a",
+      "color": "#ffcc33",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "arc",
+      "cx": 230,
+      "cy": 390,
+      "r": 70,
+      "a0": 0,
+      "a1": -34.04593735660167,
+      "color": "#ff6b6b",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 320,
+      "y": 368,
+      "t": "θ",
+      "color": "#ff6b6b",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        600,
+        140
+       ],
+       [
+        600,
+        390
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 1,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        230,
+        390
+       ],
+       [
+        580.0,
+        390.0
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 8,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        600,
+        390
+       ],
+       [
+        580.0,
+        400.0
+       ],
+       [
+        580.0,
+        380.0
+       ]
+      ],
+      "fill": "#7ee787",
+      "stroke": "#7ee787",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 415.0,
+      "y": 434,
+      "t": "projection vector",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 650,
+      "y": 200,
+      "t": "|a| |cos θ|",
+      "color": "#7ee787",
+      "size": 32,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 650,
+      "y": 255,
+      "t": "on b:  a · b / |b|",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 2,
+      "anchor": "start"
+     }
+    ],
+    "tags": [
+     {
+      "t": "θ = π/2: projection vector is zero",
+      "line": 2,
+      "color": "#b9c3ff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Suppose a makes an angle theta with a directed line l. Drop a perpendicular from the tip of a onto l.",
+     "show": "Drop a *perpendicular*"
+    },
+    {
+     "say": "The piece of l from the tail of a to that foot is the projection vector of a on l. Its magnitude, mod a times mod cos theta, is called the projection of a on l. Its direction is along l if cos theta is positive, and opposite if negative.",
+     "show": "Projection = |a| |cos θ|",
+     "tone": "key"
+    },
+    {
+     "say": "If p hat is the unit vector along l, the projection is a dot p hat. So the projection of a on another vector b is a dot b over mod b.",
+     "show": "On b:  a · b / |b|",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Example: find the angle",
+   "data": {
+    "bullets": [
+     "cos θ = a · b / (|a| |b|)",
+     "= 1 / (1 × 2) = 1/2",
+     "θ = π/3"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Two vectors have magnitudes one and two, and their dot product is one. Find the angle between them.",
+     "show": "|a| = 1,  |b| = 2,  a · b = 1"
+    },
+    {
+     "say": "cos theta equals a dot b over mod a mod b, which is one over two. So theta is pi by three.",
+     "show": "θ = *π/3*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Example: angle from components",
+   "data": {
+    "bullets": [
+     "(i + j − k) · (i − j + k) = −1",
+     "|a| = |b| = √3",
+     "cos θ = −1/(√3 · √3) = −1/3",
+     "θ = cos⁻¹(−1/3)"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Find the angle between i plus j minus k, and i minus j plus k. The dot product is one times one, plus one times minus one, plus minus one times one: one minus one minus one, which is minus one.",
+     "show": "a · b = 1 − 1 − 1 = −1"
+    },
+    {
+     "say": "Each vector has length root three. So cos theta is minus one over three, and theta is cos inverse of minus one third.",
+     "show": "cos θ = −1/3",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Example: a perpendicular pair",
+   "data": {
+    "bullets": [
+     "a + b = 6i + 2j − 8k",
+     "a − b = 4i − 4j + 2k",
+     "(a + b) · (a − b) = 24 − 8 − 16 = 0",
+     "So a + b ⊥ a − b"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let a be five i minus j minus three k, and b be i plus three j minus five k. Show that a plus b and a minus b are perpendicular. a plus b is six i plus two j minus eight k; a minus b is four i minus four j plus two k.",
+     "show": "a + b,  a − b"
+    },
+    {
+     "say": "Their dot product is twenty four minus eight minus sixteen, which is zero. A zero dot product means they are perpendicular.",
+     "show": "24 − 8 − 16 = *0*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Example: a projection",
+   "data": {
+    "bullets": [
+     "a = 2i + 3j + 2k,  b = i + 2j + k",
+     "a · b = 2 + 6 + 2 = 10",
+     "|b| = √(1 + 4 + 1) = √6",
+     "a · b / |b| = 10/√6 = (5/3)√6"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Find the projection of two i plus three j plus two k on the vector i plus two j plus k. The dot product is two plus six plus two, which is ten. The length of the second vector is root six.",
+     "show": "a · b = 10,  |b| = √6"
+    },
+    {
+     "say": "So the projection is ten over root six, which is five thirds of root six.",
+     "show": "Projection = 10/√6 = *(5/3)√6*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "a · b = |a| |b| cos θ",
+     "a · b = 0  ⇔  perpendicular",
+     "a · b = a₁b₁ + a₂b₂ + a₃b₃",
+     "Projection of a on b = a · b / |b|"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. a dot b is mod a mod b cos theta, a number. It is zero exactly when nonzero vectors are perpendicular. In components, multiply matching parts and add. The angle comes from cos theta equals a dot b over the product of lengths, and the projection of a on b is a dot b over mod b.",
+     "show": "Dot product: *a number*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next, the cross product: a vector at right angles to both.",
+     "show": "Next: *the cross product*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}
