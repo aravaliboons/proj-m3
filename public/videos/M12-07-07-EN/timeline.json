@@ -3,7 +3,7 @@
   "format": "long",
   "title": "Properties That Make Definite Integrals Easy",
   "sources": [
-    "NCERT Mathematics Class XII Part II, Integrals (lemh201, Reprint 2026-27): 7.10 properties: P0 int_a^b f(x) dx = int_a^b f(t) dt; P1 int_a^b f = -int_b^a f, in particular int_a^a f = 0; P2 int_a^b f = int_a^c f + int_c^b f; P3 int_a^b f(x) dx = int_a^b f(a + b - x) dx; P4 int_0^a f(x) dx = int_0^a f(a - x) dx (particular case of P3); P5 int_0^2a f = int_0^a f(x) dx + int_0^a f(2a - x) dx; P6 int_0^2a f = 2 int_0^a f if f(2a - x) = f(x), 0 if f(2a - x) = -f(x); P7 int_-a^a f = 2 int_0^a f if f is even (f(-x) = f(x)), 0 if f is odd (f(-x) = -f(x)); proofs via F(b) - F(a) and substitutions t = a + b - x, t = -x; Example 28: int_-1^2 |x^3 - x| dx: x^3 - x >= 0 on [-1, 0], <= 0 on [0, 1], >= 0 on [1, 2], by P2 = 1/4 + 1/4 + (4 - 2) - (1/4 - 1/2) = 11/4; Example 29: int_-pi/4^pi/4 sin^2 x dx, sin^2 x even, = 2 int_0^pi/4 sin^2 x dx = int_0^pi/4 (1 - cos 2x) dx = pi/4 - 1/2; Example 31: int_-1^1 sin^5 x cos^4 x dx = 0 (odd function, P7); Example 32: int_0^pi/2 sin^4 x/(sin^4 x + cos^4 x) dx: by P4 I = int cos^4/(cos^4 + sin^4), 2I = pi/2, I = pi/4; Example 33: int_pi/6^pi/3 dx/(1 + sqrt(tan x)) = int sqrt(cos x)/(sqrt(cos x) + sqrt(sin x)): by P3 I = int sqrt(sin x)/(sqrt(sin x) + sqrt(cos x)), 2I = pi/3 - pi/6 = pi/6, I = pi/12"
+    "NCERT Mathematics Class XII Part II, Integrals (lemh201, Reprint 2026-27): 7.10 properties: P0 int_a^b f(x) dx = int_a^b f(t) dt; P1 int_a^b f = -int_b^a f, in particular int_a^a f = 0; P2 int_a^b f = int_a^c f + int_c^b f; P3 int_a^b f(x) dx = int_a^b f(a + b - x) dx; P4 int_0^a f(x) dx = int_0^a f(a - x) dx (particular case of P3); P5 int_0^2a f = int_0^a f(x) dx + int_0^a f(2a - x) dx; P6 int_0^2a f = 2 int_0^a f if f(2a - x) = f(x), 0 if f(2a - x) = -f(x); P7 int_-a^a f = 2 int_0^a f if f is even (f(-x) = f(x)), 0 if f is odd (f(-x) = -f(x)); proofs via F(b) - F(a) and substitutions t = a + b - x, t = -x; Example 28: int_-1^2 |x^3 - x| dx: x^3 - x >= 0 on [-1, 0], <= 0 on [0, 1], >= 0 on [1, 2], by P2 = 1/4 + 1/4 + (4 - 2) - (1/4 - 1/2) = 11/4; Example 29: int_-pi/4^pi/4 sin^2 x dx, sin^2 x even, = 2 int_0^pi/4 sin^2 x dx = int_0^pi/4 (1 - cos 2x) dx = pi/4 - 1/2; Example 31: int_-1^1 sin^5 x cos^4 x dx = 0 (odd function, P7); Example 32: int_0^pi/2 sin^4 x/(sin^4 x + cos^4 x) dx: by P4 I = int cos^4/(cos^4 + sin^4), 2I = pi/2, I = pi/4; Example 33: int_pi/6^pi/3 dx/(1 + sqrt(tan x)) = int sqrt(cos x)/(sqrt(cos x) + sqrt(sin x)): by Rule 4 I = int sqrt(sin x)/(sqrt(sin x) + sqrt(cos x)), 2I = pi/3 - pi/6 = pi/6, I = pi/12"
   ],
   "voice": "en-US-AndrewNeural",
   "rate": "+0%",
@@ -40,15 +40,15 @@
         ],
         "rows": [
           [
-            "P0",
+            "Rule 1",
             "∫ₐᵇ f(x) dx = ∫ₐᵇ f(t) dt"
           ],
           [
-            "P1",
+            "Rule 2",
             "∫ₐᵇ f dx = −(∫ from b to a);   ∫ₐᵃ f dx = 0"
           ],
           [
-            "P2",
+            "Rule 3",
             "∫ₐᵇ f dx = ∫ₐᶜ f dx + (∫ from c to b)"
           ]
         ],
@@ -60,23 +60,23 @@
       },
       "lines": [
         {
-          "say": "First, P nought: the letter used for the variable doesn't matter. The integral from a to b of f of x d x equals the integral from a to b of f of t d t.",
-          "show": "P0: any *dummy variable*",
+          "say": "First, Rule one: the letter used for the variable doesn't matter. The integral from a to b of f of x d x equals the integral from a to b of f of t d t.",
+          "show": "Rule 1: any *dummy variable*",
           "audio": "videos/M12-07-07-EN/audio/s01_l00.mp3",
-          "seconds": 9.888
+          "seconds": 10.104
         },
         {
-          "say": "P one: swapping the limits flips the sign. In particular, the integral from a to a is zero.",
-          "show": "P1: swap limits → *minus*",
+          "say": "Rule two: swapping the limits flips the sign. In particular, the integral from a to a is zero.",
+          "show": "Rule 2: swap limits → *minus*",
           "audio": "videos/M12-07-07-EN/audio/s01_l01.mp3",
-          "seconds": 5.928
+          "seconds": 6.096
         },
         {
-          "say": "P two: you can split the interval at any point c. The integral from a to b equals the integral from a to c plus the integral from c to b.",
-          "show": "P2: *split* at c",
+          "say": "Rule three: you can split the interval at any point c. The integral from a to b equals the integral from a to c plus the integral from c to b.",
+          "show": "Rule 3: *split* at c",
           "tone": "key",
           "audio": "videos/M12-07-07-EN/audio/s01_l02.mp3",
-          "seconds": 9.552
+          "seconds": 9.792
         }
       ]
     },
@@ -90,23 +90,23 @@
         ],
         "rows": [
           [
-            "P3",
+            "Rule 4",
             "∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx"
           ],
           [
-            "P4",
+            "Rule 5",
             "∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx"
           ],
           [
-            "P5",
+            "Rule 6",
             "∫₀²ᵃ f dx = ∫₀ᵃ f(x) dx + ∫₀ᵃ f(2a − x) dx"
           ],
           [
-            "P6",
+            "Rule 7",
             "∫₀²ᵃ f dx = 2∫₀ᵃ f dx  or  0"
           ],
           [
-            "P7",
+            "Rule 8",
             "∫ from −a to a:  even → 2∫₀ᵃ f,   odd → 0"
           ]
         ],
@@ -120,24 +120,24 @@
       },
       "lines": [
         {
-          "say": "P three: the integral from a to b of f of x equals the integral from a to b of f of a plus b minus x. Replacing x by a plus b minus x just runs the interval backwards. P four is the special case from zero to a, with f of a minus x.",
-          "show": "P3, P4: x → *a + b − x*",
+          "say": "Rule four: the integral from a to b of f of x equals the integral from a to b of f of a plus b minus x. Replacing x by a plus b minus x just runs the interval backwards. Rule five is the special case from zero to a, with f of a minus x.",
+          "show": "Rule 4, Rule 5: x → *a + b − x*",
           "tone": "key",
           "audio": "videos/M12-07-07-EN/audio/s02_l00.mp3",
-          "seconds": 17.904
+          "seconds": 18.216
         },
         {
-          "say": "P five splits zero to two a into zero to a of f of x, plus zero to a of f of two a minus x. So P six follows: if f of two a minus x equals f of x, the integral is twice the integral from zero to a; if it equals minus f of x, the integral is zero.",
-          "show": "P5, P6: halves *double* or *cancel*",
+          "say": "Rule six splits zero to two a into zero to a of f of x, plus zero to a of f of two a minus x. So Rule seven follows: if f of two a minus x equals f of x, the integral is twice the integral from zero to a; if it equals minus f of x, the integral is zero.",
+          "show": "Rule 6, Rule 7: halves *double* or *cancel*",
           "audio": "videos/M12-07-07-EN/audio/s02_l01.mp3",
-          "seconds": 16.896
+          "seconds": 16.92
         },
         {
-          "say": "And P seven, for symmetric limits from minus a to a: if f is even, meaning f of minus x equals f of x, the integral is twice the integral from zero to a. If f is odd, meaning f of minus x equals minus f of x, the integral is zero.",
-          "show": "P7: even → *2×*,  odd → *0*",
+          "say": "And Rule eight, for symmetric limits from minus a to a: if f is even, meaning f of minus x equals f of x, the integral is twice the integral from zero to a. If f is odd, meaning f of minus x equals minus f of x, the integral is zero.",
+          "show": "Rule 8: even → *double*,  odd → *0*",
           "tone": "key",
           "audio": "videos/M12-07-07-EN/audio/s02_l02.mp3",
-          "seconds": 16.8
+          "seconds": 16.968
         }
       ]
     },
@@ -1224,21 +1224,21 @@
           },
           {
             "k": "text",
-            "x": 260.0,
+            "x": 236.0,
             "y": 55.7,
             "t": "even: sin²x",
             "color": "#4fd1ff",
             "size": 26,
             "line": 0,
-            "anchor": "middle"
+            "anchor": "end"
           },
           {
             "k": "text",
             "x": 260.0,
-            "y": 99.7,
+            "y": 387.0,
             "t": "halves equal → 2 × one half",
             "color": "#e8ecff",
-            "size": 22,
+            "size": 24,
             "line": 0,
             "anchor": "middle"
           },
@@ -2404,13 +2404,13 @@
           },
           {
             "k": "text",
-            "x": 780.0,
-            "y": 45.0,
+            "x": 761.7,
+            "y": 60.0,
             "t": "odd: sin⁵x cos⁴x",
             "color": "#ffcc33",
             "size": 26,
             "line": 1,
-            "anchor": "middle"
+            "anchor": "end"
           },
           {
             "k": "text",
@@ -2469,10 +2469,10 @@
       },
       "lines": [
         {
-          "say": "P two handles a modulus. For the integral from minus one to two of mod x cubed minus x: x cubed minus x is positive or zero on minus one to zero, negative or zero on zero to one, and positive or zero on one to two.",
+          "say": "Rule three handles a modulus. For the integral from minus one to two of mod x cubed minus x: x cubed minus x is positive or zero on minus one to zero, negative or zero on zero to one, and positive or zero on one to two.",
           "show": "Split at *0* and *1*",
           "audio": "videos/M12-07-07-EN/audio/s04_l00.mp3",
-          "seconds": 14.496
+          "seconds": 14.64
         },
         {
           "say": "So split the integral at zero and one, flipping the sign on the middle piece. The three parts give one quarter, one quarter, and two minus minus one quarter. Adding up: eleven by four.",
@@ -2518,7 +2518,7 @@
       "data": {
         "bullets": [
           "I = ∫ from 0 to π/2 of sin⁴x/(sin⁴x + cos⁴x) dx",
-          "P4:  I = ∫ cos⁴x/(cos⁴x + sin⁴x) dx",
+          "Rule 5:  I = ∫ cos⁴x/(cos⁴x + sin⁴x) dx",
           "2I = ∫ 1 dx = π/2",
           "I = π/4"
         ],
@@ -2531,10 +2531,10 @@
       },
       "lines": [
         {
-          "say": "P four gives a lovely trick. Let I be the integral from zero to pi by two of sine to the four x, over sine to the four x plus cos to the four x.",
+          "say": "Rule five gives a lovely trick. Let I be the integral from zero to pi by two of sine to the four x, over sine to the four x plus cos to the four x.",
           "show": "I = ∫ sin⁴x / (sin⁴x + cos⁴x)",
           "audio": "videos/M12-07-07-EN/audio/s06_l00.mp3",
-          "seconds": 9.12
+          "seconds": 9.336
         },
         {
           "say": "Replace x by pi by two minus x: sine becomes cos and cos becomes sine. So I also equals the integral of cos to the four x over cos to the four x plus sine to the four x.",
@@ -2553,11 +2553,11 @@
     },
     {
       "type": "bullets",
-      "title": "Same trick with P three",
+      "title": "Same trick with Rule four",
       "data": {
         "bullets": [
           "I = ∫ from π/6 to π/3 of dx/(1 + √tan x)",
-          "P3: x → π/6 + π/3 − x swaps sin and cos",
+          "Rule 4: x → π/6 + π/3 − x swaps sin and cos",
           "2I = π/3 − π/6 = π/6,   I = π/12"
         ],
         "bulletLines": [
@@ -2568,10 +2568,10 @@
       },
       "lines": [
         {
-          "say": "With general limits, use P three. The integral from pi by six to pi by three of one over one plus root tan x equals the integral of root cos x over root cos x plus root sine x.",
+          "say": "With general limits, use Rule four. The integral from pi by six to pi by three of one over one plus root tan x equals the integral of root cos x over root cos x plus root sine x.",
           "show": "√cos x / (√cos x + √sin x)",
           "audio": "videos/M12-07-07-EN/audio/s07_l00.mp3",
-          "seconds": 11.664
+          "seconds": 11.688
         },
         {
           "say": "Replacing x by pi by six plus pi by three minus x swaps sine and cos. Adding the two forms, two I equals pi by three minus pi by six, which is pi by six. So I is pi by twelve.",
@@ -2587,10 +2587,10 @@
       "title": "Quick recap",
       "data": {
         "bullets": [
-          "P1: swap limits → change sign",
-          "P2: split at any c (handles |…|)",
-          "P3, P4: x → a + b − x, then add",
-          "P7: even → 2∫₀ᵃ,  odd → 0"
+          "Rule 2: swap limits → change sign",
+          "Rule 3: split at any c (handles |…|)",
+          "Rule 4, Rule 5: x → a + b − x, then add",
+          "Rule 8: even → 2∫₀ᵃ,  odd → 0"
         ],
         "bulletLines": [
           0,
