@@ -1,0 +1,993 @@
+{
+  "id": "M11-03-01-EN",
+  "format": "long",
+  "title": "Why Is a Full Turn Two Pi Radians? Degrees vs Radians",
+  "sources": [
+    "NCERT Mathematics Class XI, Trigonometric Functions (kemh103, Reprint 2026-27): 3.2 angle = measure of rotation of a ray about its initial point; initial side, terminal side, vertex; anticlockwise rotation positive, clockwise negative; 3.2.1 one degree = 1/360 of a revolution, 1 degree = 60 minutes, 1 minute = 60 seconds; 3.2.2 one radian = angle subtended at the centre of a unit circle by an arc of length 1; circumference of the unit circle 2 pi, so one complete revolution = 2 pi radian; in a circle of radius r an arc of length r subtends 1 radian, arc l subtends theta = l/r, l = r theta; 3.2.4 2 pi radian = 360 degrees, pi radian = 180 degrees; 1 radian = 180/pi degrees = 57 degrees 16 minutes approximately; 1 degree = pi/180 radian = 0.01746 radian approximately; table 30, 45, 60, 90, 180, 270, 360 degrees = pi/6, pi/4, pi/3, pi/2, pi, 3pi/2, 2pi; radian measure = (pi/180) x degree measure, degree measure = (180/pi) x radian measure",
+    "Example 1: 40 degrees 20 minutes = 40 1/3 degrees = (pi/180)(121/3) = 121 pi/540 radian; Example 2: 6 radians = (180/pi) x 6 degrees = 1080 x 7/22 = 343 7/11 degrees = 343 degrees 38 minutes 11 seconds approximately (pi = 22/7); Example 3: central angle 60 degrees intercepts arc 37.4 cm: theta = pi/3, r = l/theta = 37.4 x 3 x 7/22 = 35.7 cm; Example 4: minute hand 1.5 cm long, in 40 minutes turns 2/3 revolution = 240 degrees = 4 pi/3 radian, l = r theta = 1.5 x 4 pi/3 = 2 pi cm = 6.28 cm (pi = 3.14)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "360, or two pi?",
+      "data": {
+        "emoji": "🔄"
+      },
+      "lines": [
+        {
+          "say": "A protractor says a full turn is three hundred and sixty degrees. A mathematician says it is two pi radians. They are both right. So where does two pi come from?",
+          "show": "Full turn = 360° = *2π*?",
+          "tone": "question",
+          "audio": "videos/M11-03-01-EN/audio/s00_l00.mp3",
+          "seconds": 10.152
+        },
+        {
+          "say": "Hi friends, welcome to CollegeLancer. Today: positive and negative angles, degrees and radians, and how to switch between them.",
+          "show": "Degrees vs *radians*",
+          "audio": "videos/M11-03-01-EN/audio/s00_l01.mp3",
+          "seconds": 8.352
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "An angle is a rotation",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                320
+              ],
+              [
+                560,
+                320
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                320
+              ],
+              [
+                402.1,
+                74.3
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 320,
+            "color": "#ffffff",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "arc",
+            "cx": 230,
+            "cy": 320,
+            "r": 90,
+            "a0": 0,
+            "a1": -55,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                281.6,
+                246.3
+              ],
+              [
+                301.7,
+                252.2
+              ],
+              [
+                290.9,
+                265.1
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "vertex",
+            "x": 230,
+            "y": 370,
+            "size": 28,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "initial side",
+            "x": 450,
+            "y": 360,
+            "size": 28,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "terminal side",
+            "x": 412.1,
+            "y": 56.3,
+            "size": 28,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "anticlockwise: +",
+            "x": 330,
+            "y": 440,
+            "size": 32,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                640,
+                180
+              ],
+              [
+                940,
+                180
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                640,
+                180
+              ],
+              [
+                839.2,
+                347.1
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 180,
+            "color": "#ffffff",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "arc",
+            "cx": 640,
+            "cy": 180,
+            "r": 90,
+            "a0": 0,
+            "a1": 40,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                708.9,
+                237.9
+              ],
+              [
+                713.1,
+                217.3
+              ],
+              [
+                726.8,
+                226.9
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "clockwise: −",
+            "x": 790,
+            "y": 440,
+            "size": 32,
+            "color": "#ff6b6b",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Angle = amount of rotation from the initial side to the terminal side",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "An angle measures how far a ray rotates about its starting point. The starting position is the initial side, the final position is the terminal side, and the turning point is the vertex. Turning anticlockwise gives a positive angle.",
+          "show": "Anticlockwise: *positive*",
+          "tone": "key",
+          "audio": "videos/M11-03-01-EN/audio/s01_l00.mp3",
+          "seconds": 15.216
+        },
+        {
+          "say": "Turning clockwise gives a negative angle.",
+          "show": "Clockwise: *negative*",
+          "audio": "videos/M11-03-01-EN/audio/s01_l01.mp3",
+          "seconds": 2.664
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Degree measure",
+      "data": {
+        "bullets": [
+          "One revolution = 360°",
+          "1° = 60′ (minutes)",
+          "1′ = 60″ (seconds)"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "For degrees, split one complete revolution into three hundred and sixty equal parts. Each part is one degree.",
+          "show": "1° = 1/360 of a turn",
+          "tone": "key",
+          "audio": "videos/M11-03-01-EN/audio/s02_l00.mp3",
+          "seconds": 7.68
+        },
+        {
+          "say": "A degree splits into sixty minutes, and a minute into sixty seconds. So forty degrees twenty minutes means forty and one third degrees.",
+          "show": "1° = 60′,  1′ = 60″",
+          "audio": "videos/M11-03-01-EN/audio/s02_l01.mp3",
+          "seconds": 8.376
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "What is one radian?",
+      "data": {
+        "view": [
+          1000,
+          520
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 330,
+            "cy": 270,
+            "r": 200,
+            "color": "#b9c3ff88",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 330,
+            "y": 270,
+            "color": "#ffffff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                270
+              ],
+              [
+                530.0,
+                270.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                270
+              ],
+              [
+                438.1,
+                101.7
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "r",
+            "x": 430.0,
+            "y": 310,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "r",
+            "x": 336.0,
+            "y": 185.9,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 330,
+            "cy": 270,
+            "r": 200,
+            "a0": 0,
+            "a1": -57.29577951308232,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 330,
+            "cy": 270,
+            "r": 203,
+            "a0": 0,
+            "a1": -57.29577951308232,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "arc = r",
+            "x": 498.1,
+            "y": 155.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 330,
+            "cy": 270,
+            "r": 60,
+            "a0": 0,
+            "a1": -57.29577951308232,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1 rad",
+            "x": 405,
+            "y": 240,
+            "size": 28,
+            "color": "#7ee787",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "θ = l / r",
+            "x": 780,
+            "y": 200,
+            "size": 60,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "l = r θ",
+            "x": 780,
+            "y": 310,
+            "size": 60,
+            "color": "#4fd1ff",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "θ (in radians) = arc length / radius",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now radians. In a circle of radius r, take an arc whose length is exactly r. The angle it makes at the centre is one radian. For a unit circle, that's an arc of length one.",
+          "show": "Arc = radius → *1 radian*",
+          "tone": "key",
+          "audio": "videos/M11-03-01-EN/audio/s03_l00.mp3",
+          "seconds": 12.144
+        },
+        {
+          "say": "Equal arcs make equal angles, so an arc of length l makes an angle of l over r radians. That gives the key relation: l equals r theta.",
+          "show": "l = r θ",
+          "tone": "key",
+          "audio": "videos/M11-03-01-EN/audio/s03_l01.mp3",
+          "seconds": 9.192
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "So a full turn is two pi",
+      "data": {
+        "formula": "π radian = 180°",
+        "size": 120,
+        "terms": [
+          [
+            "1 radian",
+            "180°/π ≈ 57° 16′"
+          ],
+          [
+            "1°",
+            "π/180 rad ≈ 0.01746 rad"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "A unit circle has circumference two pi. So one complete revolution wraps an arc of length two pi, which is two pi radians.",
+          "show": "Full turn = *2π radians*",
+          "tone": "key",
+          "audio": "videos/M11-03-01-EN/audio/s04_l00.mp3",
+          "seconds": 8.568
+        },
+        {
+          "say": "And a full turn is also three hundred and sixty degrees. So two pi radians equals three hundred and sixty degrees, or pi radians equals one hundred and eighty degrees.",
+          "show": "π rad = 180°",
+          "tone": "key",
+          "audio": "videos/M11-03-01-EN/audio/s04_l01.mp3",
+          "seconds": 11.784
+        },
+        {
+          "say": "That means one radian is one eighty over pi degrees, about fifty-seven degrees sixteen minutes. And one degree is pi over one eighty radians, about zero point zero one seven four six radians.",
+          "show": "1 rad ≈ 57° 16′",
+          "tone": "quick",
+          "audio": "videos/M11-03-01-EN/audio/s04_l02.mp3",
+          "seconds": 11.352
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Common angles in radians",
+      "data": {
+        "headers": [
+          "Degrees",
+          "30°",
+          "45°",
+          "60°",
+          "90°",
+          "180°",
+          "270°",
+          "360°"
+        ],
+        "rows": [
+          [
+            "Radians",
+            "π/6",
+            "π/4",
+            "π/3",
+            "π/2",
+            "π",
+            "3π/2",
+            "2π"
+          ]
+        ],
+        "rowLines": [
+          0
+        ],
+        "footer": "Radian = (π/180) × degree;   degree = (180/π) × radian",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "Here are the common angles. Thirty degrees is pi by six, forty-five is pi by four, sixty is pi by three, and ninety is pi by two.",
+          "show": "90° = π/2",
+          "audio": "videos/M11-03-01-EN/audio/s05_l00.mp3",
+          "seconds": 9.504
+        },
+        {
+          "say": "One eighty is pi, two seventy is three pi by two, and three sixty is two pi. To convert, multiply degrees by pi over one eighty, or radians by one eighty over pi.",
+          "show": "× π/180  or  × 180/π",
+          "tone": "key",
+          "audio": "videos/M11-03-01-EN/audio/s05_l01.mp3",
+          "seconds": 13.128
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Converting, step by step",
+      "data": {
+        "headers": [
+          "Step",
+          "40° 20′ → radians",
+          "6 rad → degrees"
+        ],
+        "rows": [
+          [
+            "1",
+            "40⅓° = 121/3 degree",
+            "(180/π) × 6 degree"
+          ],
+          [
+            "2",
+            "(π/180) × 121/3",
+            "1080 × 7/22 degree"
+          ],
+          [
+            "Answer",
+            "121π/540 rad",
+            "343° 38′ 11″ (approx.)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Convert forty degrees twenty minutes to radians. Twenty minutes is one third of a degree, so we have forty and one third, which is one hundred twenty-one over three degrees. Multiply by pi over one eighty: one hundred twenty-one pi over five hundred forty radians.",
+          "show": "40° 20′ = 121π/540 rad",
+          "audio": "videos/M11-03-01-EN/audio/s06_l00.mp3",
+          "seconds": 15.744
+        },
+        {
+          "say": "Now six radians to degrees. Multiply by one eighty over pi, with pi as twenty-two over seven: one thousand eighty times seven over twenty-two, which is three hundred forty-three and seven elevenths degrees.",
+          "show": "6 rad = 343 7/11°",
+          "audio": "videos/M11-03-01-EN/audio/s06_l01.mp3",
+          "seconds": 13.008
+        },
+        {
+          "say": "Turn the fraction into minutes and seconds, and six radians comes out to about three hundred forty-three degrees, thirty-eight minutes, eleven seconds.",
+          "show": "≈ 343° 38′ 11″",
+          "tone": "key",
+          "audio": "videos/M11-03-01-EN/audio/s06_l02.mp3",
+          "seconds": 9.6
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Arc length in action",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 330,
+            "cy": 260,
+            "r": 190,
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 330,
+            "y": 260,
+            "color": "#ffffff",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                70.0
+              ],
+              [
+                330.0,
+                90.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                425.0,
+                95.5
+              ],
+              [
+                415.0,
+                112.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                494.5,
+                165.0
+              ],
+              [
+                477.2,
+                175.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520.0,
+                260.0
+              ],
+              [
+                500.0,
+                260.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                494.5,
+                355.0
+              ],
+              [
+                477.2,
+                345.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                425.0,
+                424.5
+              ],
+              [
+                415.0,
+                407.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                450.0
+              ],
+              [
+                330.0,
+                430.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                235.0,
+                424.5
+              ],
+              [
+                245.0,
+                407.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                165.5,
+                355.0
+              ],
+              [
+                182.8,
+                345.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140.0,
+                260.0
+              ],
+              [
+                160.0,
+                260.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                165.5,
+                165.0
+              ],
+              [
+                182.8,
+                175.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                235.0,
+                95.5
+              ],
+              [
+                245.0,
+                112.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                260
+              ],
+              [
+                330.0,
+                100.0
+              ]
+            ],
+            "color": "#ffffff88",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                260
+              ],
+              [
+                191.4,
+                340.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 330,
+            "cy": 260,
+            "r": 208,
+            "a0": -90,
+            "a1": 150,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1.5 cm",
+            "x": 350,
+            "y": 180,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "40 min = ⅔ turn",
+            "x": 760,
+            "y": 110,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "θ = ⅔ × 360° = 240°",
+            "x": 760,
+            "y": 190,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "= 4π/3 rad",
+            "x": 760,
+            "y": 245,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "l = r θ = 1.5 × 4π/3",
+            "x": 760,
+            "y": 330,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "= 2π cm ≈ 6.28 cm",
+            "x": 760,
+            "y": 390,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Always use θ in radians in l = r θ",
+            "line": 1
+          },
+          {
+            "t": "60° = π/3:  r = 37.4 × 3 / π = 35.7 cm  (π = 22/7)",
+            "line": 2,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A watch's minute hand is one and a half centimetres long. How far does its tip move in forty minutes? In sixty minutes it makes one full turn, so in forty it turns two thirds of a turn: two hundred forty degrees, or four pi by three radians.",
+          "show": "θ = 240° = 4π/3",
+          "audio": "videos/M11-03-01-EN/audio/s07_l00.mp3",
+          "seconds": 15.0
+        },
+        {
+          "say": "Then l equals r theta: one point five times four pi by three, which is two pi centimetres. With pi as three point one four, that's six point two eight centimetres.",
+          "show": "l = 2π cm ≈ *6.28 cm*",
+          "tone": "key",
+          "audio": "videos/M11-03-01-EN/audio/s07_l01.mp3",
+          "seconds": 11.544
+        },
+        {
+          "say": "It works backwards too. If a central angle of sixty degrees cuts an arc of thirty-seven point four centimetres, then r equals l over theta, which comes to thirty-five point seven centimetres.",
+          "show": "r = l/θ = 35.7 cm",
+          "audio": "videos/M11-03-01-EN/audio/s07_l02.mp3",
+          "seconds": 11.664
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Anticlockwise +,  clockwise −",
+          "1° = 1/360 turn;  1° = 60′,  1′ = 60″",
+          "1 radian: arc = radius;  l = r θ",
+          "2π rad = 360°,  π rad = 180°"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Anticlockwise angles are positive, clockwise ones negative. One degree is one three-sixtieth of a turn. One radian is the angle made by an arc equal to the radius, so l equals r theta. A full turn is two pi radians, and pi radians is one eighty degrees.",
+          "show": "Angles, *wrapped up*",
+          "tone": "quick",
+          "audio": "videos/M11-03-01-EN/audio/s08_l00.mp3",
+          "seconds": 16.44
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next, we put these angles on a unit circle and meet sine and cosine as functions.",
+          "show": "Next: *sine and cosine*",
+          "audio": "videos/M11-03-01-EN/audio/s09_l00.mp3",
+          "seconds": 5.352
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-03-01-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

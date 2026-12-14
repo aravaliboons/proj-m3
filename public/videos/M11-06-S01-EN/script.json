@@ -1,0 +1,117 @@
+{
+ "id": "M11-06-S01-EN",
+ "format": "short",
+ "title": "Why Is Zero Factorial Equal to One?",
+ "sources": [
+  "NCERT Mathematics Class XI, Permutations and Combinations (kemh106, Reprint 2026-27): factorial notation n! = 1 x 2 x ... x n; 1 = 1!, 1 x 2 = 2!, ...; 'We define 0! = 1'; 5! = 5 x 4! = 5 x 4 x 3! = 5 x 4 x 3 x 2! = 5 x 4 x 3 x 2 x 1!; n! = n (n - 1)!; derivation of nPr = n!/(n - r)!: in particular when r = n, nPn = n!/0! = n!; arranging no object at all is the same as leaving behind all the objects and there is only one way of doing so, nP0 = 1 = n!/n! = n!/(n - 0)!. (The ladder step 1! = 1 x 0! is the pattern n! = n (n - 1)! carried one step further, which the definition 0! = 1 keeps true.)"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Nothing times nothing?",
+   "data": {
+    "emoji": "0️⃣"
+   },
+   "lines": [
+    {
+     "say": "Zero factorial means multiplying no numbers at all. So why is it equal to one, and not zero?",
+     "show": "0! = 1  *Why?*",
+     "tone": "question"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Walk down the ladder",
+   "data": {
+    "headers": [
+     "Factorial",
+     "Step down"
+    ],
+    "rows": [
+     [
+      "5! = 120",
+      "5 × 4!"
+     ],
+     [
+      "4! = 24",
+      "4 × 3!"
+     ],
+     [
+      "3! = 6",
+      "3 × 2!"
+     ],
+     [
+      "2! = 2",
+      "2 × 1!"
+     ],
+     [
+      "1! = 1",
+      "1 × *0!*"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Every factorial is a number times the factorial just below it. Five factorial is five times four factorial, four factorial is four times three factorial, and so on down to one factorial.",
+     "show": "n! = n × (n − 1)!",
+     "tone": "key"
+    },
+    {
+     "say": "Take one more step: one factorial should be one times zero factorial. One factorial is one, so for the pattern to hold, zero factorial must be one.",
+     "show": "1! = 1 × 0!  →  *0! = 1*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "It fits the formula too",
+   "data": {
+    "formula": "ⁿPₙ = n! / 0! = n!",
+    "size": 84,
+    "terms": [
+     [
+      "Arrange all n objects",
+      "n! ways"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "And the permutation formula agrees.",
+     "show": "Check with ⁿPᵣ"
+    },
+    {
+     "say": "Arranging all n objects can be done in n factorial ways, and the formula gives n factorial over zero factorial. These agree only if zero factorial is one, which is exactly how it's defined.",
+     "show": "0! = 1 by *definition*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Zero factorial",
+   "lines": [
+    {
+     "say": "Factorials and permutations, explained in full on our channel.",
+     "show": "Full lesson on *our channel*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

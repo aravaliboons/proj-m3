@@ -1,0 +1,560 @@
+{
+ "id": "M11-14-02-EN",
+ "format": "long",
+ "title": "Probability From Axioms: Not, And, Or Rules",
+ "sources": [
+  "NCERT Mathematics Class XI, Probability (kemh114, Reprint 2026-27): 14.2 axiomatic approach: P is a real valued function on the power set of S with range [0, 1]: (i) P(E) >= 0, (ii) P(S) = 1, (iii) E, F mutually exclusive: P(E u F) = P(E) + P(F); it follows that P(empty) = 0; 0 <= P(wi) <= 1, sum P(wi) = 1, P(A) = sum of P(wi) for wi in A; coin: P(H) = P(T) = 1/2 valid, also P(H) = 1/4, P(T) = 3/4 valid; any p and 1 - p with 0 <= p <= 1; Example 4: S = {w1..w6}: (a) all 1/6 valid, (b) 1, 0, 0, 0, 0, 0 valid, (c) negative values not valid, (d) p(w6) = 3/2 > 1 not valid, (e) 0.1 ... 0.6 sum 2.1 not valid; 14.2.1 pens: S = {BBB, BBG, BGB, GBB, BGG, GBG, GGB, GGG}, each 1/8, exactly one defective {BGG, GBG, GGB}: 3/8, at least two defective: 4/8 = 1/2; 14.2.2 equally likely outcomes: p = 1/n, P(E) = m/n = number of outcomes favourable to E / total possible outcomes; 14.2.3 three tosses: A = {HHT, HTH, THH}, B = {HTH, THH, HHH}, A u B = {HHT, HTH, THH, HHH}, P(A u B) = 4/8 = 1/2, P(A) + P(B) = 6/8, HTH and THH counted twice, P(A u B) = P(A) + P(B) - P(A n B); mutually exclusive: P(A u B) = P(A) + P(B); 14.2.4 cards numbered 1 to 10, A = {2, 4, 6, 8}, P(A) = 4/10 = 2/5, not A = {1, 3, 5, 7, 9, 10}, P(A') = 6/10 = 3/5 = 1 - P(A); P(not A) = 1 - P(A); Example 5: 52 cards: diamond 13/52 = 1/4, not an ace 1 - 4/52 = 12/13, black card 26/52 = 1/2, not a diamond 3/4, not black 1/2; Example 7: Anil 0.05, Ashima 0.10, both 0.02: P(E u F) = 0.13, both will not qualify 1 - 0.13 = 0.87, at least one will not qualify 1 - 0.02 = 0.98, only one will qualify 0.05 - 0.02 + 0.10 - 0.02 = 0.11"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Is it always one half?",
+   "data": {
+    "emoji": "🃏"
+   },
+   "lines": [
+    {
+     "say": "Must a coin land heads with probability one half? Surprisingly, the rules of probability would also accept one quarter for heads and three quarters for tails. So what rules must every probability obey?",
+     "show": "Heads: ½?  Or *¼*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hey friends, welcome to CollegeLancer. Today: probability from its axioms, and the rules for not, and, and or, with plenty of worked examples.",
+     "show": "The *axioms* of probability"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Three axioms",
+   "data": {
+    "headers": [
+     "Axiom",
+     "Statement"
+    ],
+    "rows": [
+     [
+      "(i)",
+      "P(E) ≥ 0 for every event E"
+     ],
+     [
+      "(ii)",
+      "P(S) = 1"
+     ],
+     [
+      "(iii)",
+      "E, F mutually exclusive:  P(E ∪ F) = P(E) + P(F)"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     2
+    ],
+    "footer": "Consequence:  P(∅) = 0",
+    "footerLine": 3
+   },
+   "lines": [
+    {
+     "say": "In the axiomatic approach, probability P is a function that gives every event of the sample space S a number between zero and one, following three rules.",
+     "show": "P: events → *[0, 1]*"
+    },
+    {
+     "say": "First: for any event E, P of E is at least zero. Second: the whole sample space has probability one.",
+     "show": "P(E) ≥ 0,   *P(S) = 1*",
+     "tone": "key"
+    },
+    {
+     "say": "Third: if E and F are mutually exclusive, the probability of E or F is P of E plus P of F.",
+     "show": "Exclusive: P(E ∪ F) = P(E) + P(F)",
+     "tone": "key"
+    },
+    {
+     "say": "From these, the impossible event gets zero: E and the empty set are disjoint, so P of E equals P of E plus P of the empty set.",
+     "show": "So *P(∅) = 0*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Valid or not?",
+   "data": {
+    "headers": [
+     "Die outcomes 1 to 6",
+     "Valid?"
+    ],
+    "rows": [
+     [
+      "1/6 each",
+      "yes"
+     ],
+     [
+      "1, 0, 0, 0, 0, 0",
+      "yes"
+     ],
+     [
+      "some negative values",
+      "no"
+     ],
+     [
+      "one value is 3/2",
+      "no"
+     ],
+     [
+      "0.1, 0.2, …, 0.6 (sum 2.1)",
+      "no"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     2,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "So for single outcomes, each probability lies between zero and one, and together they add up to one. For a coin, one half and one half works. But so does one quarter and three quarters: any p and one minus p will do.",
+     "show": "Each in [0, 1],  *total 1*",
+     "tone": "key"
+    },
+    {
+     "say": "For a die, one sixth each is valid. So is one, zero, zero, zero, zero, zero.",
+     "show": "Valid assignments"
+    },
+    {
+     "say": "But an assignment with negative numbers is not valid, nor one with a probability of three halves, which is more than one, nor one whose six numbers add up to two point one.",
+     "show": "Negative, > 1, or sum ≠ 1: *invalid*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Probability of an event",
+   "data": {
+    "bullets": [
+     "P(A) = sum of P(ω) for ω in A",
+     "8 outcomes, 1/8 each",
+     "Exactly one bad pen: 3/8",
+     "At least two bad pens: 4/8 = 1/2"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "The probability of an event is the sum of the probabilities of the outcomes in it. A machine makes three pens in a row, each good or bad, giving eight outcomes, each assigned one eighth.",
+     "show": "Add up its *outcomes*"
+    },
+    {
+     "say": "Exactly one bad pen covers three outcomes, so its probability is three eighths. At least two bad pens covers four outcomes: four eighths, which is one half.",
+     "show": "3/8  and  *1/2*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Equally likely outcomes",
+   "data": {
+    "formula": "P(E) = m / n",
+    "size": 120,
+    "terms": [
+     [
+      "m",
+      "outcomes favourable to E"
+     ],
+     [
+      "n",
+      "total possible outcomes"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "When all n outcomes are equally likely, each one gets one over n, since n equal parts must add to one.",
+     "show": "Each outcome: *1/n*"
+    },
+    {
+     "say": "Then an event with m outcomes has probability m over n: the number of outcomes favourable to E, over the total number of possible outcomes.",
+     "show": "P(E) = m / n",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Why not just add?",
+   "data": {
+    "view": [
+     1000,
+     420
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        120,
+        20
+       ],
+       [
+        880,
+        20
+       ],
+       [
+        880,
+        400
+       ],
+       [
+        120,
+        400
+       ]
+      ],
+      "fill": "#ffffff08",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 150,
+      "y": 60,
+      "t": "S",
+      "color": "#b9c3ff",
+      "size": 30,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "circle",
+      "cx": 410,
+      "cy": 200,
+      "r": 150,
+      "color": "#ff6b6b",
+      "line": 0,
+      "w": 4
+     },
+     {
+      "k": "circle",
+      "cx": 590,
+      "cy": 200,
+      "r": 150,
+      "color": "#7ee787",
+      "line": 0,
+      "w": 4
+     },
+     {
+      "k": "text",
+      "x": 250,
+      "y": 105,
+      "t": "A",
+      "color": "#ff6b6b",
+      "size": 34,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 750,
+      "y": 105,
+      "t": "B",
+      "color": "#7ee787",
+      "size": 34,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 340,
+      "y": 210,
+      "t": "HHT",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 175,
+      "t": "HTH",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 245,
+      "t": "THH",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 660,
+      "y": 210,
+      "t": "HHH",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 200,
+      "y": 330,
+      "t": "HTT",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 200,
+      "y": 375,
+      "t": "THT",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 800,
+      "y": 330,
+      "t": "TTH",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 800,
+      "y": 375,
+      "t": "TTT",
+      "color": "#e8ecff",
+      "size": 30,
+      "line": 0
+     },
+     {
+      "k": "circle",
+      "cx": 500,
+      "cy": 210,
+      "r": 62,
+      "color": "#ffcc33",
+      "line": 2,
+      "w": 5
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Toss three coins. Let A be head head tail, head tail head and tail head head, and let B be head tail head, tail head head, head head head. Each has three of the eight outcomes: three eighths.",
+     "show": "P(A) = P(B) = 3/8"
+    },
+    {
+     "say": "A or B contains four outcomes, so its probability is four eighths, one half. But P of A plus P of B is six eighths. They don't match!",
+     "show": "4/8 ≠ 6/8 ?!",
+     "tone": "emph"
+    },
+    {
+     "say": "The reason: head tail head and tail head head are in both A and B, so adding counts them twice. We must subtract the overlap once.",
+     "show": "The overlap is *counted twice*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The addition rule",
+   "data": {
+    "formula": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+    "size": 80,
+    "terms": [
+     [
+      "Mutually exclusive",
+      "P(A ∪ B) = P(A) + P(B)"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "That gives the rule for A or B, for any two events.",
+     "show": "P(A or B)"
+    },
+    {
+     "say": "P of A union B equals P of A plus P of B minus P of A intersection B. And if A and B are mutually exclusive, the intersection is empty, so it's just P of A plus P of B: the third axiom again.",
+     "show": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The rule for not A",
+   "data": {
+    "formula": "P(not A) = 1 − P(A)",
+    "size": 110,
+    "terms": [
+     [
+      "Cards 1 to 10",
+      "A = {2, 4, 6, 8}:  P(A) = 2/5"
+     ],
+     [
+      "not A",
+      "6/10 = 3/5 = 1 − 2/5"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "A and not A are mutually exclusive and together make up S. So P of A plus P of not A is one, which means P of not A is one minus P of A.",
+     "show": "P(not A) = 1 − P(A)",
+     "tone": "key"
+    },
+    {
+     "say": "Check it: draw one of ten cards numbered one to ten. A, an even number up to eight, is two, four, six, eight: probability four tenths, two fifths. Not A has six cards: six tenths, three fifths, which is exactly one minus two fifths.",
+     "show": "3/5 = 1 − *2/5*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "One card from a deck",
+   "data": {
+    "headers": [
+     "Event",
+     "Probability"
+    ],
+    "rows": [
+     [
+      "a diamond",
+      "13/52 = 1/4"
+     ],
+     [
+      "not a diamond",
+      "1 − 1/4 = 3/4"
+     ],
+     [
+      "not an ace",
+      "1 − 4/52 = 12/13"
+     ],
+     [
+      "a black card",
+      "26/52 = 1/2"
+     ],
+     [
+      "not a black card",
+      "1 − 1/2 = 1/2"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Draw one card from a well shuffled deck of fifty two. A diamond: thirteen out of fifty two, one quarter. So not a diamond is three quarters.",
+     "show": "Diamond: *1/4*"
+    },
+    {
+     "say": "There are four aces, so an ace has probability four over fifty two, and not an ace is one minus one thirteenth: twelve thirteenths.",
+     "show": "Not an ace: *12/13*"
+    },
+    {
+     "say": "Twenty six cards are black, so a black card has probability one half, and not a black card, one half too.",
+     "show": "Black: *1/2*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Two students, one exam",
+   "data": {
+    "bullets": [
+     "P(E ∪ F) = 0.05 + 0.10 − 0.02 = 0.13",
+     "Neither:  1 − 0.13 = 0.87",
+     "At least one fails:  1 − 0.02 = 0.98",
+     "Only one:  0.03 + 0.08 = 0.11"
+    ],
+    "bulletLines": [
+     1,
+     1,
+     2,
+     3
+    ]
+   },
+   "lines": [
+    {
+     "say": "Anil qualifies an exam with probability zero point zero five, Ashima with zero point one zero, and both qualify with probability zero point zero two.",
+     "show": "0.05,  0.10,  both 0.02"
+    },
+    {
+     "say": "Probability that at least one qualifies: zero point zero five plus zero point one zero minus zero point zero two, which is zero point one three. So the probability that neither qualifies is one minus that: zero point eight seven.",
+     "show": "Neither: 1 − 0.13 = *0.87*",
+     "tone": "key"
+    },
+    {
+     "say": "At least one of them will not qualify: that's not both qualifying, so one minus zero point zero two: zero point nine eight.",
+     "show": "At least one fails: *0.98*"
+    },
+    {
+     "say": "And exactly one qualifies: Anil only, zero point zero three, plus Ashima only, zero point zero eight, which is zero point one one.",
+     "show": "Only one: *0.11*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "P(E) ≥ 0,  P(S) = 1,  exclusive events add",
+     "Equally likely:  P(E) = m/n",
+     "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+     "P(not A) = 1 − P(A)"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Probabilities are never negative, the sample space has probability one, and for mutually exclusive events they add. An event's probability is the sum over its outcomes, or m over n when outcomes are equally likely. For any two events, P of A or B is P of A plus P of B minus P of A and B, and P of not A is one minus P of A.",
+     "show": "Probability rules, *recapped*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "That wraps up the basics of probability: axioms, events and the three rules.",
+     "show": "Probability: *done*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

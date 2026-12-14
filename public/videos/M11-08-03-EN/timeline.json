@@ -1,0 +1,345 @@
+{
+  "id": "M11-08-03-EN",
+  "format": "long",
+  "title": "Arithmetic Mean vs Geometric Mean: Which Is Bigger?",
+  "sources": [
+    "NCERT Mathematics Class XI, Sequences and Series (kemh108, Reprint 2026-27): 8.4.3 geometric mean of two positive numbers a and b is sqrt(ab); G.M. of 2 and 8 is 4, and 2, 4, 8 are consecutive terms of a G.P.; inserting n numbers G1..Gn between a and b to make a G.P.: b = a r^(n+1), r = (b/a)^(1/(n+1)); Example 12 three numbers between 1 and 256: r^4 = 256, r = 4 or -4 (real roots): 4, 16, 64 or -4, 16, -64; 8.5 relation: A = (a + b)/2, G = sqrt(ab); A - G = (a + b - 2 sqrt(ab))/2 = (sqrt a - sqrt b)^2 / 2 >= 0, so A >= G; Example 13 A.M. 10 and G.M. 8: a + b = 20, ab = 64, (a - b)^2 = (a + b)^2 - 4ab = 400 - 256 = 144, a - b = +-12, numbers 4 and 16; syllabus lists arithmetic mean (A.M.). (A.M. of 2 and 8 = 5 computed from A = (a + b)/2; equality A = G only when sqrt a = sqrt b follows from the square being zero.)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Five or four?",
+      "data": {
+        "emoji": "⚖️"
+      },
+      "lines": [
+        {
+          "say": "Take two and eight. Their arithmetic mean is five, but their geometric mean is four. Is the arithmetic mean always the bigger one, for every pair of positive numbers?",
+          "show": "A.M. 5,  G.M. 4:  *always bigger?*",
+          "tone": "question",
+          "audio": "videos/M11-08-03-EN/audio/s00_l00.mp3",
+          "seconds": 10.104
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. Today it's arithmetic mean versus geometric mean, and a neat proof of which one wins.",
+          "show": "*A.M. versus G.M.*",
+          "audio": "videos/M11-08-03-EN/audio/s00_l01.mp3",
+          "seconds": 7.752
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Two kinds of average",
+      "data": {
+        "headers": [
+          "",
+          "Arithmetic mean A",
+          "Geometric mean G"
+        ],
+        "rows": [
+          [
+            "Formula",
+            "(a + b)/2",
+            "√(ab)"
+          ],
+          [
+            "For 2 and 8",
+            "5",
+            "4"
+          ],
+          [
+            "Pattern",
+            "2, 5, 8: equal steps",
+            "2, 4, 8: equal ratios"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "For two positive numbers a and b, the arithmetic mean A is a plus b, over two: the number halfway between them.",
+          "show": "A = (a + b)/2",
+          "tone": "key",
+          "audio": "videos/M11-08-03-EN/audio/s01_l00.mp3",
+          "seconds": 9.216
+        },
+        {
+          "say": "The geometric mean G is the square root of a times b. For two and eight, it's the square root of sixteen, which is four. And notice: two, four, eight are consecutive terms of a G P, with ratio two.",
+          "show": "G = √(ab)",
+          "tone": "key",
+          "audio": "videos/M11-08-03-EN/audio/s01_l01.mp3",
+          "seconds": 15.192
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Inserting geometric means",
+      "data": {
+        "steps": [
+          {
+            "text": "1, G₁, G₂, G₃, 256",
+            "line": 0
+          },
+          {
+            "text": "r⁴ = 256",
+            "line": 1
+          },
+          {
+            "text": "r = 4 or −4",
+            "line": 1
+          },
+          {
+            "text": "4, 16, 64  or  −4, 16, −64",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "We can slip as many numbers as we like between two positive numbers so that the whole list becomes a G P. Let's put three numbers between one and two hundred fifty six.",
+          "show": "1, G₁, G₂, G₃, 256",
+          "audio": "videos/M11-08-03-EN/audio/s02_l00.mp3",
+          "seconds": 10.512
+        },
+        {
+          "say": "Then two hundred fifty six is the fifth term, so it equals r to the power four. That means r is four, or minus four, if we take only real roots.",
+          "show": "r⁴ = 256 → r = ±4",
+          "audio": "videos/M11-08-03-EN/audio/s02_l01.mp3",
+          "seconds": 8.976
+        },
+        {
+          "say": "With r equal to four, the numbers are four, sixteen and sixty four. With minus four, they are minus four, sixteen and minus sixty four.",
+          "show": "*4, 16, 64*",
+          "audio": "videos/M11-08-03-EN/audio/s02_l02.mp3",
+          "seconds": 9.144
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "A general recipe",
+      "data": {
+        "formula": "r = (b/a)^(1/(n + 1))",
+        "size": 110,
+        "terms": [
+          [
+            "Gₖ",
+            "a rᵏ"
+          ],
+          [
+            "Example",
+            "1 and 256, n = 3: r = ±4"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "In general, to insert n numbers between a and b, the number b becomes the term at position n plus two.",
+          "show": "b is term n + 2",
+          "audio": "videos/M11-08-03-EN/audio/s03_l00.mp3",
+          "seconds": 6.912
+        },
+        {
+          "say": "So b equals a times r to the n plus one, and the ratio is b over a, raised to the power one over n plus one. Each inserted number is then a, times r, times r again, and so on.",
+          "show": "r = (b/a)^(1/(n + 1))",
+          "tone": "key",
+          "audio": "videos/M11-08-03-EN/audio/s03_l01.mp3",
+          "seconds": 13.416
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Which mean is bigger?",
+      "data": {
+        "steps": [
+          {
+            "text": "A − G = (a + b)/2 − √(ab)",
+            "line": 0
+          },
+          {
+            "text": "= (a + b − 2√(ab))/2",
+            "line": 1
+          },
+          {
+            "text": "= (√a − √b)² / 2",
+            "line": 1
+          },
+          {
+            "text": "≥ 0,  so A ≥ G",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the big question. Subtract: A minus G equals a plus b over two, minus the square root of a b.",
+          "show": "A − G = (a + b)/2 − √(ab)",
+          "audio": "videos/M11-08-03-EN/audio/s04_l00.mp3",
+          "seconds": 7.32
+        },
+        {
+          "say": "Put it over one denominator: a plus b minus two root a b, all over two. The top is a perfect square: root a minus root b, the whole squared.",
+          "show": "= (√a − √b)²/2",
+          "audio": "videos/M11-08-03-EN/audio/s04_l01.mp3",
+          "seconds": 9.384
+        },
+        {
+          "say": "A square can never be negative. So A minus G is always zero or more, and the arithmetic mean is always greater than or equal to the geometric mean.",
+          "show": "*A ≥ G*",
+          "tone": "key",
+          "audio": "videos/M11-08-03-EN/audio/s04_l02.mp3",
+          "seconds": 10.296
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "See the gap",
+      "data": {
+        "bars": [
+          {
+            "label": "A of 2, 8",
+            "value": 5,
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "G of 2, 8",
+            "value": 4,
+            "line": 0
+          },
+          {
+            "label": "A of 4, 16",
+            "value": 10,
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "G of 4, 16",
+            "value": 8,
+            "line": 1
+          }
+        ],
+        "max": 10
+      },
+      "lines": [
+        {
+          "say": "Here are two pairs. Two and eight: A is five, G is four.",
+          "show": "2 and 8:  5 vs 4",
+          "audio": "videos/M11-08-03-EN/audio/s05_l00.mp3",
+          "seconds": 4.752
+        },
+        {
+          "say": "Four and sixteen: A is ten, G is eight. In both, the arithmetic mean stays ahead, exactly as the proof says. The gap closes only when root a equals root b, that is, when the two numbers are equal.",
+          "show": "4 and 16:  10 vs 8",
+          "audio": "videos/M11-08-03-EN/audio/s05_l01.mp3",
+          "seconds": 13.752
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Find the numbers",
+      "data": {
+        "steps": [
+          {
+            "text": "a + b = 20",
+            "line": 1
+          },
+          {
+            "text": "ab = 64",
+            "line": 1
+          },
+          {
+            "text": "(a − b)² = 400 − 256 = 144",
+            "line": 2
+          },
+          {
+            "text": "a, b = 4, 16",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's run it backwards. The arithmetic mean of two positive numbers is ten, and the geometric mean is eight. What are the numbers?",
+          "show": "A = 10,  G = 8",
+          "audio": "videos/M11-08-03-EN/audio/s06_l00.mp3",
+          "seconds": 8.136
+        },
+        {
+          "say": "A equals ten gives a plus b equals twenty. G equals eight gives a b equals sixty four.",
+          "show": "a + b = 20,  ab = 64",
+          "audio": "videos/M11-08-03-EN/audio/s06_l01.mp3",
+          "seconds": 6.288
+        },
+        {
+          "say": "Use the identity: a minus b, squared, equals a plus b squared minus four a b. That's four hundred minus two hundred fifty six, one hundred forty four. So a minus b is plus or minus twelve, and the numbers are four and sixteen.",
+          "show": "(a − b)² = 144 → *4 and 16*",
+          "tone": "key",
+          "audio": "videos/M11-08-03-EN/audio/s06_l02.mp3",
+          "seconds": 16.8
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "A = (a + b)/2",
+          "G = √(ab)",
+          "A − G = (√a − √b)²/2",
+          "So *A ≥ G*"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. The arithmetic mean of a and b is a plus b over two; the geometric mean is the square root of a b. Between any two positive numbers you can insert geometric means to form a G P. And because a square is never negative, A is always at least G.",
+          "show": "Means, recapped",
+          "tone": "quick",
+          "audio": "videos/M11-08-03-EN/audio/s07_l00.mp3",
+          "seconds": 15.552
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next we move to coordinate geometry: the slope of a straight line.",
+          "show": "Next: *straight lines*",
+          "audio": "videos/M11-08-03-EN/audio/s08_l00.mp3",
+          "seconds": 4.032
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-08-03-EN/audio/s08_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

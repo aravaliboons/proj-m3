@@ -1,0 +1,880 @@
+{
+  "id": "M11-03-03-EN",
+  "format": "long",
+  "title": "Find cos 15° Without a Table: Sum and Difference Formulas",
+  "sources": [
+    "NCERT Mathematics Class XI, Trigonometric Functions (kemh103, Reprint 2026-27): 3.4 sin(-x) = -sin x, cos(-x) = cos x; proof of cos(x + y) = cos x cos y - sin x sin y on the unit circle: P1(cos x, sin x), P2(cos(x + y), sin(x + y)), P3(cos(-y), sin(-y)), P4(1, 0); triangles P1OP3 and P2OP4 congruent, P1P3 = P2P4, distance formula: P1P3^2 = 2 - 2(cos x cos y - sin x sin y), P2P4^2 = 2 - 2 cos(x + y); cos(x - y) = cos x cos y + sin x sin y (replace y by -y); cos(pi/2 - x) = sin x; sin(pi/2 - x) = cos x; sin(x + y) = sin x cos y + cos x sin y; sin(x - y) = sin x cos y - cos x sin y; cos(pi/2 + x) = -sin x, sin(pi/2 + x) = cos x, cos(pi - x) = -cos x, sin(pi - x) = sin x, cos(pi + x) = -cos x, sin(pi + x) = -sin x, cos(2pi - x) = cos x, sin(2pi - x) = -sin x; tan(x + y) = (tan x + tan y)/(1 - tan x tan y), tan(x - y) = (tan x - tan y)/(1 + tan x tan y); cot(x + y) = (cot x cot y - 1)/(cot y + cot x); cot(x - y) = (cot x cot y + 1)/(cot y - cot x)",
+    "Example 11: sin 15 = sin(45 - 30) = sin 45 cos 30 - cos 45 sin 30 = (sqrt3 - 1)/(2 sqrt2); Example 12: tan 13pi/12 = tan(pi + pi/12) = tan pi/12 = tan(pi/4 - pi/6) = (1 - 1/sqrt3)/(1 + 1/sqrt3) = (sqrt3 - 1)/(sqrt3 + 1) = 2 - sqrt3; Example 18: sin x = 3/5, cos y = -12/13, x and y in quadrant II: cos x = -4/5, sin y = 5/13, sin(x + y) = (3/5)(-12/13) + (-4/5)(5/13) = -36/65 - 20/65 = -56/65; values sin 30 = 1/2, cos 30 = sqrt3/2, sin 45 = cos 45 = 1/sqrt2 from the value table. cos 15 = cos(45 - 30) is worked with the cos(x - y) identity above and these table values (a direct application, the same method as Example 11)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Not in the table?",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "Cos fifteen degrees isn't in the table of standard values. But fifteen is forty-five minus thirty, and those two are. Can we build the answer from them?",
+          "show": "cos 15° = *?*",
+          "tone": "question",
+          "audio": "videos/M11-03-03-EN/audio/s00_l00.mp3",
+          "seconds": 9.0
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. Today we derive the sum and difference formulas of trigonometry, and put them to work.",
+          "show": "Sum and difference *formulas*",
+          "audio": "videos/M11-03-03-EN/audio/s00_l01.mp3",
+          "seconds": 7.632
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Where cos (x + y) comes from",
+      "data": {
+        "view": [
+          1000,
+          520
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                260
+              ],
+              [
+                620,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                260
+              ],
+              [
+                594.4,
+                271.2
+              ],
+              [
+                594.4,
+                248.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                500
+              ],
+              [
+                360,
+                25
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                360,
+                25
+              ],
+              [
+                371.2,
+                50.6
+              ],
+              [
+                348.8,
+                50.6
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 360,
+            "cy": 260,
+            "r": 210,
+            "color": "#4fd1ff99",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                260
+              ],
+              [
+                532.0,
+                139.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                260
+              ],
+              [
+                396.5,
+                53.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                260
+              ],
+              [
+                508.5,
+                408.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 532.0,
+            "y": 139.5,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 396.5,
+            "y": 53.2,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 508.5,
+            "y": 408.5,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 570.0,
+            "y": 260.0,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "t": "P₁",
+            "x": 546.0,
+            "y": 133.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "P₂",
+            "x": 404.5,
+            "y": 39.2,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "P₃",
+            "x": 520.5,
+            "y": 438.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "P₄",
+            "x": 582.0,
+            "y": 294.0,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 360,
+            "cy": 260,
+            "r": 60,
+            "a0": 0,
+            "a1": -35,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 432,
+            "y": 242,
+            "size": 26,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 360,
+            "cy": 260,
+            "r": 85,
+            "a0": -35,
+            "a1": -80,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "y",
+            "x": 420,
+            "y": 175,
+            "size": 26,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 360,
+            "cy": 260,
+            "r": 60,
+            "a0": 0,
+            "a1": 45,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−y",
+            "x": 422,
+            "y": 312,
+            "size": 26,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                532.0,
+                139.5
+              ],
+              [
+                508.5,
+                408.5
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                396.5,
+                53.2
+              ],
+              [
+                570.0,
+                260.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "P₁P₃ = P₂P₄",
+            "x": 790,
+            "y": 150,
+            "size": 42,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "cos(x + y) =",
+            "x": 790,
+            "y": 300,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "cos x cos y − sin x sin y",
+            "x": 785,
+            "y": 360,
+            "size": 28,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "P₁(cos x, sin x),  P₂(cos(x+y), sin(x+y)),  P₃(cos y, −sin y),  P₄(1, 0)",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "On the unit circle, mark P four at one, zero; P one at angle x; P two at angle x plus y; and P three at angle minus y.",
+          "show": "Four points on the *unit circle*",
+          "audio": "videos/M11-03-03-EN/audio/s01_l00.mp3",
+          "seconds": 8.976
+        },
+        {
+          "say": "Triangles P one O P three and P two O P four are congruent, so the chords P one P three and P two P four are equal. Squaring both lengths with the distance formula gives two minus two times, cos x cos y minus sin x sin y, on one side, and two minus two cos of x plus y on the other.",
+          "show": "Equal chords",
+          "tone": "key",
+          "audio": "videos/M11-03-03-EN/audio/s01_l01.mp3",
+          "seconds": 22.968
+        },
+        {
+          "say": "So cos of x plus y equals cos x cos y minus sin x sin y.",
+          "show": "cos(x + y) = cos x cos y − sin x sin y",
+          "tone": "key",
+          "audio": "videos/M11-03-03-EN/audio/s01_l02.mp3",
+          "seconds": 5.904
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The family of formulas",
+      "data": {
+        "headers": [
+          "Formula",
+          "Expansion"
+        ],
+        "rows": [
+          [
+            "cos(x + y)",
+            "cos x cos y − sin x sin y"
+          ],
+          [
+            "cos(x − y)",
+            "cos x cos y + sin x sin y"
+          ],
+          [
+            "sin(x + y)",
+            "sin x cos y + cos x sin y"
+          ],
+          [
+            "sin(x − y)",
+            "sin x cos y − cos x sin y"
+          ],
+          [
+            "cos(π/2 − x)",
+            "sin x"
+          ],
+          [
+            "sin(π/2 − x)",
+            "cos x"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Replace y by minus y, and the sign flips: cos of x minus y equals cos x cos y plus sin x sin y.",
+          "show": "cos(x − y): sign *flips*",
+          "audio": "videos/M11-03-03-EN/audio/s02_l00.mp3",
+          "seconds": 8.496
+        },
+        {
+          "say": "Put pi by two in place of x, and x in place of y, and cos of pi by two minus x turns out to be sin x. From there, sin of x plus y is sin x cos y plus cos x sin y, and sin of x minus y is sin x cos y minus cos x sin y.",
+          "show": "sin(x ± y) = sin x cos y ± cos x sin y",
+          "tone": "key",
+          "audio": "videos/M11-03-03-EN/audio/s02_l01.mp3",
+          "seconds": 19.272
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Allied angles for free",
+      "data": {
+        "headers": [
+          "Angle",
+          "cos",
+          "sin"
+        ],
+        "rows": [
+          [
+            "π/2 + x",
+            "−sin x",
+            "cos x"
+          ],
+          [
+            "π − x",
+            "−cos x",
+            "sin x"
+          ],
+          [
+            "π + x",
+            "−cos x",
+            "−sin x"
+          ],
+          [
+            "2π − x",
+            "cos x",
+            "−sin x"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Plug in special values and many results fall out. Cos of pi by two plus x is minus sin x, cos of pi minus x is minus cos x, and sin of pi minus x is sin x.",
+          "show": "π − x: sin *keeps* its sign",
+          "audio": "videos/M11-03-03-EN/audio/s03_l00.mp3",
+          "seconds": 12.264
+        },
+        {
+          "say": "Also, cos of pi plus x is minus cos x, sin of pi plus x is minus sin x, cos of two pi minus x is cos x, and sin of two pi minus x is minus sin x.",
+          "show": "π + x: *both flip*",
+          "audio": "videos/M11-03-03-EN/audio/s03_l01.mp3",
+          "seconds": 13.2
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Tan and cot of a sum",
+      "data": {
+        "formula": "tan(x + y) = (tan x + tan y) / (1 − tan x tan y)",
+        "size": 62,
+        "terms": [
+          [
+            "tan(x − y)",
+            "(tan x − tan y) / (1 + tan x tan y)"
+          ],
+          [
+            "cot(x + y)",
+            "(cot x cot y − 1) / (cot y + cot x)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Divide sin of x plus y by cos of x plus y, then divide top and bottom by cos x cos y. You get tan x plus tan y, over one minus tan x tan y.",
+          "show": "Divide by *cos x cos y*",
+          "audio": "videos/M11-03-03-EN/audio/s04_l00.mp3",
+          "seconds": 11.16
+        },
+        {
+          "say": "This holds when none of x, y and x plus y is an odd multiple of pi by two. Replacing y by minus y gives tan of x minus y: tan x minus tan y, over one plus tan x tan y. In the same way, cot of x plus y is cot x cot y minus one, over cot y plus cot x.",
+          "show": "tan(x + y) = (tan x + tan y)/(1 − tan x tan y)",
+          "tone": "key",
+          "audio": "videos/M11-03-03-EN/audio/s04_l01.mp3",
+          "seconds": 20.16
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Now: fifteen degrees",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                420
+              ],
+              [
+                650,
+                420
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                420
+              ],
+              [
+                600.3,
+                160.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                420
+              ],
+              [
+                517.7,
+                52.3
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 150,
+            "cy": 420,
+            "r": 170,
+            "a0": 0,
+            "a1": -30,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "30°",
+            "x": 340,
+            "y": 380,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 150,
+            "cy": 420,
+            "r": 300,
+            "a0": -30,
+            "a1": -45,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 150,
+            "cy": 420,
+            "r": 306,
+            "a0": -30,
+            "a1": -45,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "15°",
+            "x": 350,
+            "y": 292,
+            "size": 32,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "45°",
+            "x": 510,
+            "y": 50,
+            "size": 30,
+            "color": "#7ee787",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "15° = 45° − 30°",
+            "x": 820,
+            "y": 120,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "sin 45° = cos 45° = 1/√2,   sin 30° = 1/2,   cos 30° = √3/2",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Back to the hook. Fifteen degrees is the gap between forty-five degrees and thirty degrees. And for both of those we know sine and cosine.",
+          "show": "15° = 45° − 30°",
+          "tone": "key",
+          "audio": "videos/M11-03-03-EN/audio/s05_l00.mp3",
+          "seconds": 9.36
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "cos 15° and sin 15°",
+      "data": {
+        "headers": [
+          "",
+          "cos 15° = cos(45° − 30°)",
+          "sin 15° = sin(45° − 30°)"
+        ],
+        "rows": [
+          [
+            "Formula",
+            "cos 45° cos 30° + sin 45° sin 30°",
+            "sin 45° cos 30° − cos 45° sin 30°"
+          ],
+          [
+            "Values",
+            "(1/√2)(√3/2) + (1/√2)(1/2)",
+            "(1/√2)(√3/2) − (1/√2)(1/2)"
+          ],
+          [
+            "Answer",
+            "(√3 + 1)/(2√2)",
+            "(√3 − 1)/(2√2)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Use cos of x minus y. Cos fifteen equals cos forty-five cos thirty plus sin forty-five sin thirty: one over root two times root three by two, plus one over root two times one half.",
+          "show": "cos 45° cos 30° + sin 45° sin 30°",
+          "audio": "videos/M11-03-03-EN/audio/s06_l00.mp3",
+          "seconds": 13.272
+        },
+        {
+          "say": "That adds up to root three plus one, over two root two. No table needed!",
+          "show": "cos 15° = (√3 + 1)/(2√2)",
+          "tone": "key",
+          "audio": "videos/M11-03-03-EN/audio/s06_l01.mp3",
+          "seconds": 5.208
+        },
+        {
+          "say": "Sin fifteen works the same way with the sin of x minus y formula: sin forty-five cos thirty minus cos forty-five sin thirty, which is root three minus one, over two root two.",
+          "show": "sin 15° = (√3 − 1)/(2√2)",
+          "tone": "key",
+          "audio": "videos/M11-03-03-EN/audio/s06_l02.mp3",
+          "seconds": 13.512
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A tan value in radians",
+      "data": {
+        "headers": [
+          "Step",
+          "Value"
+        ],
+        "rows": [
+          [
+            "tan 13π/12",
+            "tan(π + π/12) = tan π/12"
+          ],
+          [
+            "tan(π/4 − π/6)",
+            "(1 − 1/√3) / (1 + 1/√3)"
+          ],
+          [
+            "Simplify",
+            "(√3 − 1)/(√3 + 1) = 2 − √3"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Try tan of thirteen pi by twelve. That is pi plus pi by twelve, and tan repeats every pi, so it equals tan pi by twelve, which is tan of pi by four minus pi by six.",
+          "show": "tan 13π/12 = tan(π/4 − π/6)",
+          "audio": "videos/M11-03-03-EN/audio/s07_l00.mp3",
+          "seconds": 11.712
+        },
+        {
+          "say": "Using the formula: one minus one over root three, over one plus one over root three. That simplifies to root three minus one over root three plus one, which is two minus root three.",
+          "show": "= 2 − √3",
+          "tone": "key",
+          "audio": "videos/M11-03-03-EN/audio/s07_l01.mp3",
+          "seconds": 12.792
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Using quadrant signs",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Value"
+        ],
+        "rows": [
+          [
+            "cos x",
+            "−√(1 − 9/25) = −4/5"
+          ],
+          [
+            "sin y",
+            "+√(1 − 144/169) = 5/13"
+          ],
+          [
+            "sin x cos y",
+            "(3/5)(−12/13) = −36/65"
+          ],
+          [
+            "cos x sin y",
+            "(−4/5)(5/13) = −20/65"
+          ],
+          [
+            "sin(x + y)",
+            "−56/65"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "One more. Sin x is three fifths and cos y is minus twelve thirteenths, with x and y both in the second quadrant. In the second quadrant cosine is negative and sine is positive, so cos x is minus four fifths and sin y is five thirteenths.",
+          "show": "cos x = −4/5,  sin y = 5/13",
+          "audio": "videos/M11-03-03-EN/audio/s08_l00.mp3",
+          "seconds": 16.728
+        },
+        {
+          "say": "Then sin of x plus y equals sin x cos y plus cos x sin y: minus thirty-six sixty-fifths minus twenty sixty-fifths, which is minus fifty-six sixty-fifths.",
+          "show": "sin(x + y) = −56/65",
+          "tone": "key",
+          "audio": "videos/M11-03-03-EN/audio/s08_l01.mp3",
+          "seconds": 12.72
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "cos(x ± y) = cos x cos y ∓ sin x sin y",
+          "sin(x ± y) = sin x cos y ± cos x sin y",
+          "tan(x ± y) = (tan x ± tan y)/(1 ∓ tan x tan y)",
+          "cos 15° = (√3 + 1)/(2√2)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Cos of x plus or minus y is cos x cos y, minus or plus sin x sin y, with the sign flipped. Sin of x plus or minus y is sin x cos y, plus or minus cos x sin y. Tan of a sum is the sum of tans over one minus their product. And split an awkward angle, like fifteen degrees, into two friendly ones.",
+          "show": "Split, expand, *simplify*",
+          "tone": "quick",
+          "audio": "videos/M11-03-03-EN/audio/s09_l00.mp3",
+          "seconds": 21.336
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next, double angles, triple angles, and the sum-to-product toolkit.",
+          "show": "Next: *double and triple* angles",
+          "audio": "videos/M11-03-03-EN/audio/s10_l00.mp3",
+          "seconds": 4.704
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-03-03-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

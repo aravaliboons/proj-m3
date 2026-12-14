@@ -1,0 +1,854 @@
+{
+ "id": "M11-05-01-EN",
+ "format": "long",
+ "title": "Why Do You Flip the Sign? Solving Linear Inequalities",
+ "sources": [
+  "NCERT Mathematics Class XI, Linear Inequalities (kemh105, Reprint 2026-27): introduction and inequalities: Ravi has Rs 200, rice packet Rs 30, 30x < 200; Reshma Rs 120, register Rs 40, pen Rs 20, 40x + 20y <= 120; definition: two real numbers or algebraic expressions related by <, >, <= or >= form an inequality; numerical (3 < 5, 7 > 5), literal (x < 5, y > 2), double (3 < 5 < 7); strict (<, >) and slack (<=, >=); linear in one variable ax + b < 0 etc. (a != 0); algebraic solutions: trial for 30x < 200, x = 0..6 true, x = 7 gives 210 < 200 false; solution = value that makes the inequality true, solution set {0,...,6}; Rule 1 equal numbers may be added to or subtracted from both sides without affecting the sign; Rule 2 both sides may be multiplied or divided by the same positive number, but the sign is reversed for a negative number; evidence 3 > 2 while -3 < -2, -8 < -7 while (-8)(-2) > (-7)(-2), i.e. 16 > 14; Example 1 30x < 200 -> x < 20/3, natural numbers {1,...,6}, integers {...,-3,...,6}; Example 2 5x - 3 < 3x + 1 -> 2x < 4 -> x < 2, integers ..., -1, 0, 1, reals (-inf, 2); henceforth solve in real numbers; Example 3 4x + 3 < 6x + 7 -> -2x < 4 -> x > -2, (-2, inf); Example 4 (5 - 2x)/3 <= x/6 - 5 -> 2(5 - 2x) <= x - 30 -> 10 - 4x <= x - 30 -> -5x <= -40 -> x >= 8, [8, inf)"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Flip the sign?",
+   "data": {
+    "emoji": "⚖️"
+   },
+   "lines": [
+    {
+     "say": "Add five to both sides of an inequality and nothing changes. Multiply both sides by minus one, and suddenly the sign has to turn around. Why?",
+     "show": "Why does the sign *turn around?*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today we solve linear inequalities, and find out exactly when the sign flips.",
+     "show": "Solving *linear inequalities*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Not every problem is an equation",
+   "data": {
+    "headers": [
+     "Situation",
+     "Inequality"
+    ],
+    "rows": [
+     [
+      "Ravi: rice at ₹30 a packet, has ₹200",
+      "30x < 200"
+     ],
+     [
+      "Reshma: registers ₹40, pens ₹20, has ₹120",
+      "40x + 20y ≤ 120"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ],
+    "footer": "Symbols: <   >   ≤   ≥"
+   },
+   "lines": [
+    {
+     "say": "Ravi goes to the market with two hundred rupees. Rice comes in one kilogram packets at thirty rupees each. If he buys x packets, he spends thirty x rupees, and since he can only buy whole packets, thirty x is less than two hundred.",
+     "show": "30x < 200"
+    },
+    {
+     "say": "Reshma has one hundred twenty rupees for registers at forty rupees and pens at twenty. Her spending, forty x plus twenty y, is less than or equal to one hundred twenty.",
+     "show": "40x + 20y ≤ 120"
+    },
+    {
+     "say": "Two real numbers or two expressions joined by less than, greater than, less than or equal to, or greater than or equal to, form an inequality.",
+     "show": "Joined by <, >, ≤, ≥: an *inequality*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Kinds of inequalities",
+   "data": {
+    "headers": [
+     "Kind",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Numerical",
+      "3 < 5,  7 > 5"
+     ],
+     [
+      "Literal",
+      "x < 5,  y > 2"
+     ],
+     [
+      "Double",
+      "3 < 5 < 7"
+     ],
+     [
+      "Strict",
+      "ax + b < 0"
+     ],
+     [
+      "Slack",
+      "ax + b ≤ 0"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Three less than five is a numerical inequality. x less than five is a literal one, with a variable. And three less than five less than seven is a double inequality.",
+     "show": "Numerical, literal, *double*"
+    },
+    {
+     "say": "With less than or greater than, it's a strict inequality. With the or-equal-to signs, it's called slack. In this lesson we stick to linear inequalities in one variable, like a x plus b less than zero.",
+     "show": "Strict or *slack*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Trial and error",
+   "data": {
+    "headers": [
+     "x",
+     "30x",
+     "30x < 200?"
+    ],
+    "rows": [
+     [
+      "0",
+      "0",
+      "true"
+     ],
+     [
+      "3",
+      "90",
+      "true"
+     ],
+     [
+      "6",
+      "180",
+      "true"
+     ],
+     [
+      "7",
+      "210",
+      "false"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "footer": "Solution set: {0, 1, 2, 3, 4, 5, 6}"
+   },
+   "lines": [
+    {
+     "say": "Back to Ravi. Try x equals zero: zero is less than two hundred, true. Keep going: one, two, up to six packets cost one hundred eighty rupees, still true.",
+     "show": "x = 0 to 6: *true*"
+    },
+    {
+     "say": "But seven packets cost two hundred ten rupees, and that's not less than two hundred. False.",
+     "show": "x = 7: *false*",
+     "tone": "emph"
+    },
+    {
+     "say": "Any value that makes an inequality true is a solution, and all of them together form the solution set: zero, one, two, three, four, five and six.",
+     "show": "Solution set {0, 1, …, 6}",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Why the sign flips",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        110,
+        250
+       ],
+       [
+        81.0,
+        250.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        65,
+        250
+       ],
+       [
+        81.0,
+        242.0
+       ],
+       [
+        81.0,
+        258.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        890,
+        250
+       ],
+       [
+        919.0,
+        250.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        935,
+        250
+       ],
+       [
+        919.0,
+        258.0
+       ],
+       [
+        919.0,
+        242.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        90,
+        250
+       ],
+       [
+        910,
+        250
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        90.0,
+        240
+       ],
+       [
+        90.0,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 90.0,
+      "y": 292,
+      "t": "−4",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        192.5,
+        240
+       ],
+       [
+        192.5,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 192.5,
+      "y": 292,
+      "t": "−3",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        295.0,
+        240
+       ],
+       [
+        295.0,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 295.0,
+      "y": 292,
+      "t": "−2",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        397.5,
+        240
+       ],
+       [
+        397.5,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 397.5,
+      "y": 292,
+      "t": "−1",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        240
+       ],
+       [
+        500.0,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 500.0,
+      "y": 292,
+      "t": "0",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        602.5,
+        240
+       ],
+       [
+        602.5,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 602.5,
+      "y": 292,
+      "t": "1",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        705.0,
+        240
+       ],
+       [
+        705.0,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 705.0,
+      "y": 292,
+      "t": "2",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        807.5,
+        240
+       ],
+       [
+        807.5,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 807.5,
+      "y": 292,
+      "t": "3",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        910.0,
+        240
+       ],
+       [
+        910.0,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 910.0,
+      "y": 292,
+      "t": "4",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 705.0,
+      "y": 250,
+      "color": "#7ee787",
+      "line": 0,
+      "r": 12
+     },
+     {
+      "k": "dot",
+      "x": 807.5,
+      "y": 250,
+      "color": "#7ee787",
+      "line": 0,
+      "r": 12
+     },
+     {
+      "k": "text",
+      "x": 756.2,
+      "y": 175,
+      "t": "3 > 2",
+      "color": "#7ee787",
+      "size": 38,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 295.0,
+      "y": 250,
+      "color": "#ff6b6b",
+      "line": 1,
+      "r": 12
+     },
+     {
+      "k": "dot",
+      "x": 192.5,
+      "y": 250,
+      "color": "#ff6b6b",
+      "line": 1,
+      "r": 12
+     },
+     {
+      "k": "text",
+      "x": 243.8,
+      "y": 175,
+      "t": "−3 < −2",
+      "color": "#ff6b6b",
+      "size": 38,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        807.5,
+        120
+       ],
+       [
+        210.5,
+        120.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        192.5,
+        120
+       ],
+       [
+        210.5,
+        111.0
+       ],
+       [
+        210.5,
+        129.0
+       ]
+      ],
+      "fill": "#ffcc33",
+      "stroke": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 500.0,
+      "y": 100,
+      "t": "× (−1)",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 1
+     }
+    ],
+    "view": [
+     1000,
+     330
+    ],
+    "tags": [
+     {
+      "t": "3 > 2",
+      "line": 0,
+      "color": "#7ee787"
+     },
+     {
+      "t": "Multiply by −1:  −3 < −2",
+      "line": 1,
+      "color": "#ff6b6b"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Trial and error is slow, so we need rules. First, look at this: three is greater than two.",
+     "show": "3 > 2"
+    },
+    {
+     "say": "Multiply both by minus one, and minus three is less than minus two. Both numbers jump to the other side of zero, so their order reverses. In the same way, minus eight is less than minus seven, but multiply both by minus two and sixteen is greater than fourteen.",
+     "show": "−3 < −2:  order *reversed*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The two rules",
+   "data": {
+    "headers": [
+     "Do this to both sides",
+     "The sign"
+    ],
+    "rows": [
+     [
+      "Add or subtract a number",
+      "stays"
+     ],
+     [
+      "× or ÷ a positive number",
+      "stays"
+     ],
+     [
+      "× or ÷ a negative number",
+      "*reverses*"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Rule one: you may add the same number to both sides, or subtract it, and the sign stays as it is.",
+     "show": "Add or subtract: *sign stays*",
+     "tone": "key"
+    },
+    {
+     "say": "Rule two: you may multiply or divide both sides by the same positive number, and the sign stays. But multiply or divide by a negative number, and the sign must be reversed.",
+     "show": "Negative multiplier: *reverse it*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Solve 30x < 200",
+   "data": {
+    "steps": [
+     {
+      "text": "30x < 200",
+      "line": 0
+     },
+     {
+      "text": "x < 20/3",
+      "via": "÷ 30",
+      "line": 0
+     },
+     {
+      "text": "Natural: 1, 2, …, 6",
+      "line": 1
+     },
+     {
+      "text": "Integers: …, −1, 0, 1, …, 6",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's use the rules. Divide both sides of thirty x less than two hundred by thirty, a positive number: x is less than twenty by three.",
+     "show": "x < 20/3"
+    },
+    {
+     "say": "If x must be a natural number, the solutions are one to six. If x can be any integer, they're all integers up to six, including zero and the negatives.",
+     "show": "Natural: 1 to 6;  integers: up to 6"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Solve 5x − 3 < 3x + 1",
+   "data": {
+    "steps": [
+     {
+      "text": "5x − 3 < 3x + 1",
+      "line": 0
+     },
+     {
+      "text": "5x < 3x + 4",
+      "via": "+ 3",
+      "line": 0
+     },
+     {
+      "text": "2x < 4",
+      "via": "− 3x",
+      "line": 0
+     },
+     {
+      "text": "x < 2",
+      "via": "÷ 2",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Next, five x minus three is less than three x plus one. Add three to both sides: five x is less than three x plus four. Subtract three x: two x is less than four.",
+     "show": "2x < 4"
+    },
+    {
+     "say": "Divide by two: x is less than two. For integers that's one, zero, minus one, and so on. For real numbers, it's every number below two: the interval from minus infinity to two. From now on, we solve in real numbers.",
+     "show": "x < 2:  (−∞, 2)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Here the sign flips",
+   "data": {
+    "steps": [
+     {
+      "text": "4x + 3 < 6x + 7",
+      "line": 0
+     },
+     {
+      "text": "−2x < 4",
+      "via": "− 6x − 3",
+      "line": 0
+     },
+     {
+      "text": "x > −2",
+      "via": "÷ (−2): flip!",
+      "line": 1,
+      "tone": "bad"
+     },
+     {
+      "text": "(−2, ∞)",
+      "line": 1,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Solve four x plus three less than six x plus seven. Taking six x and three across, we get minus two x less than four.",
+     "show": "−2x < 4"
+    },
+    {
+     "say": "Now divide by minus two. It's negative, so the sign turns around: x is greater than minus two. Every real number above minus two is a solution.",
+     "show": "x > −2:  sign *reversed*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "With fractions",
+   "data": {
+    "steps": [
+     {
+      "text": "(5 − 2x)/3 ≤ x/6 − 5",
+      "line": 0
+     },
+     {
+      "text": "10 − 4x ≤ x − 30",
+      "via": "× 6",
+      "line": 1
+     },
+     {
+      "text": "−5x ≤ −40",
+      "line": 1
+     },
+     {
+      "text": "x ≥ 8",
+      "via": "÷ (−5): flip",
+      "line": 2,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "One more: five minus two x, over three, is less than or equal to x over six, minus five. Multiply both sides by six, a positive number: two times five minus two x is less than or equal to x minus thirty.",
+     "show": "× 6:  2(5 − 2x) ≤ x − 30"
+    },
+    {
+     "say": "That's ten minus four x, less than or equal to x minus thirty. Gather the terms: minus five x is less than or equal to minus forty.",
+     "show": "−5x ≤ −40"
+    },
+    {
+     "say": "Divide by minus five and reverse the sign: x is greater than or equal to eight. The solution set is eight to infinity, with eight included.",
+     "show": "x ≥ 8:  [8, ∞)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Solution: a value that makes it true",
+     "± a number: sign stays",
+     "× or ÷ positive: sign stays",
+     "× or ÷ negative: sign *reverses*"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. An inequality joins two expressions with less than, greater than, or their or-equal versions. Adding or subtracting never touches the sign. Multiplying or dividing by a positive number keeps it, and by a negative number reverses it.",
+     "show": "Inequalities in a nutshell",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Up next: drawing these solutions on the number line.",
+     "show": "Next: *the number line*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

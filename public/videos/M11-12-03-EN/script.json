@@ -1,0 +1,1113 @@
+{
+ "id": "M11-12-03-EN",
+ "format": "long",
+ "title": "Speed at One Instant: What a Derivative Really Is",
+ "sources": [
+  "NCERT Mathematics Class XI, Limits and Derivatives (kemh112, Reprint 2026-27): 12.2 intuitive idea of derivatives: a body dropped from a tall cliff covers s = 4.9 t^2 metres in t seconds; s(2) = 19.6 m; average velocity in the first two seconds (19.6 - 0)/(2 - 0) = 9.8 m/s; between t = 1 and 2: 14.7 m/s; Table 12.2 (t1 to 2): t1 = 0, 1, 1.5, 1.8, 1.9, 1.95, 1.99 -> v = 9.8, 14.7, 17.15, 18.62, 19.11, 19.355, 19.551; Table 12.3 (2 to t2): t2 = 4, 3, 2.5, 2.2, 2.1, 2.05, 2.01 -> v = 29.4, 24.5, 22.05, 20.58, 20.09, 19.845, 19.649; the velocity at t = 2 is between 19.551 m/s and 19.649 m/s (instantaneous velocity); velocity is the rate of change of displacement; the derivative of s = 4.9t^2 at t = 2 is between 19.551 and 19.649; instantaneous velocity = slope of the tangent to the curve s = 4.9t^2 at t = 2; 12.5 Definition 1: derivative of f at a = lim h->0 (f(a + h) - f(a))/h provided the limit exists, denoted f'(a); Example 5: f(x) = 3x, f'(2) = 3; Example 8: derivative of a constant function is zero; geometric interpretation: P(a, f(a)), Q(a + h, f(a + h)), the ratio is the slope of the chord PQ, as h -> 0, Q tends to P and the chord PQ tends to the tangent at P, f'(a) = tan(theta); Definition 2: f'(x) = lim h->0 (f(x + h) - f(x))/h, first principle of derivative; notations d/dx f(x), dy/dx, D(f(x)); Example 10: derivative of x^2 = lim (h + 2x) = 2x; Example 12: f(x) = 1/x, f'(x) = lim -1/(x(x + h)) = -1/x^2"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Speed at one instant",
+   "data": {
+    "emoji": "⏱️"
+   },
+   "lines": [
+    {
+     "say": "A body dropped from a tall cliff falls four point nine t squared metres in t seconds. How fast is it going at exactly two seconds? An instant has no length of time, so what can speed at an instant even mean?",
+     "show": "Speed at *exactly* t = 2?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. This lesson builds the derivative: from average speeds, to the slope of a tangent, to a definition you can calculate.",
+     "show": "What a *derivative* is"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Averages that end at two",
+   "data": {
+    "headers": [
+     "From t₁ to 2 s",
+     "Average velocity (m/s)"
+    ],
+    "rows": [
+     [
+      "t₁ = 0",
+      "9.8"
+     ],
+     [
+      "t₁ = 1",
+      "14.7"
+     ],
+     [
+      "t₁ = 1.5",
+      "17.15"
+     ],
+     [
+      "t₁ = 1.9",
+      "19.11"
+     ],
+     [
+      "t₁ = 1.95",
+      "19.355"
+     ],
+     [
+      "t₁ = 1.99",
+      "19.551"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "At two seconds the body has fallen nineteen point six metres. So its average velocity over the first two seconds is nineteen point six over two: nine point eight metres per second.",
+     "show": "0 to 2 s:  *9.8 m/s*"
+    },
+    {
+     "say": "Between one and two seconds, it falls from four point nine to nineteen point six metres, an average of fourteen point seven metres per second.",
+     "show": "1 to 2 s:  *14.7 m/s*"
+    },
+    {
+     "say": "Keep shrinking the interval so that it ends at two seconds. The averages climb: nineteen point one one, nineteen point three five five, and from one point nine nine seconds, nineteen point five five one.",
+     "show": "Creeping up to *19.551*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Averages that start at two",
+   "data": {
+    "headers": [
+     "From 2 s to t₂",
+     "Average velocity (m/s)"
+    ],
+    "rows": [
+     [
+      "t₂ = 4",
+      "29.4"
+     ],
+     [
+      "t₂ = 3",
+      "24.5"
+     ],
+     [
+      "t₂ = 2.1",
+      "20.09"
+     ],
+     [
+      "t₂ = 2.05",
+      "19.845"
+     ],
+     [
+      "t₂ = 2.01",
+      "19.649"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "footer": "At t = 2:  between 19.551 and 19.649 m/s",
+    "footerLine": 1
+   },
+   "lines": [
+    {
+     "say": "Now start at two seconds and end a little later. From two to four seconds, the average is twenty nine point four. Shrinking the interval, the averages fall: twenty point zero nine, nineteen point eight four five, and from two to two point zero one, nineteen point six four nine.",
+     "show": "Falling to *19.649*"
+    },
+    {
+     "say": "So the velocity at exactly two seconds is squeezed between nineteen point five five one and nineteen point six four nine metres per second. This is the instantaneous velocity, the rate of change of distance at that instant: the derivative of four point nine t squared at t equals two.",
+     "show": "Instantaneous velocity = *derivative*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "From chord to tangent",
+   "data": {
+    "view": [
+     1180,
+     520
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        120.0,
+        470.0
+       ],
+       [
+        604.0,
+        470.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        620.0,
+        470.0
+       ],
+       [
+        604.0,
+        478.0
+       ],
+       [
+        604.0,
+        462.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        160.0,
+        500.0
+       ],
+       [
+        160.0,
+        16.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        160.0,
+        0.0
+       ],
+       [
+        168.0,
+        16.0
+       ],
+       [
+        152.0,
+        16.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 620.0,
+      "y": 510.0,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 146.0,
+      "y": 16.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        160.0,
+        432.5
+       ],
+       [
+        163.3,
+        432.5
+       ],
+       [
+        166.7,
+        432.4
+       ],
+       [
+        170.0,
+        432.3
+       ],
+       [
+        173.3,
+        432.1
+       ],
+       [
+        176.7,
+        431.9
+       ],
+       [
+        180.0,
+        431.6
+       ],
+       [
+        183.3,
+        431.3
+       ],
+       [
+        186.7,
+        430.9
+       ],
+       [
+        190.0,
+        430.5
+       ],
+       [
+        193.3,
+        430.0
+       ],
+       [
+        196.7,
+        429.5
+       ],
+       [
+        200.0,
+        428.9
+       ],
+       [
+        203.3,
+        428.3
+       ],
+       [
+        206.7,
+        427.6
+       ],
+       [
+        210.0,
+        426.9
+       ],
+       [
+        213.3,
+        426.1
+       ],
+       [
+        216.7,
+        425.3
+       ],
+       [
+        220.0,
+        424.4
+       ],
+       [
+        223.3,
+        423.5
+       ],
+       [
+        226.7,
+        422.5
+       ],
+       [
+        230.0,
+        421.5
+       ],
+       [
+        233.3,
+        420.4
+       ],
+       [
+        236.7,
+        419.3
+       ],
+       [
+        240.0,
+        418.1
+       ],
+       [
+        243.3,
+        416.9
+       ],
+       [
+        246.7,
+        415.6
+       ],
+       [
+        250.0,
+        414.3
+       ],
+       [
+        253.3,
+        412.9
+       ],
+       [
+        256.7,
+        411.5
+       ],
+       [
+        260.0,
+        410.0
+       ],
+       [
+        263.3,
+        408.5
+       ],
+       [
+        266.7,
+        406.9
+       ],
+       [
+        270.0,
+        405.3
+       ],
+       [
+        273.3,
+        403.6
+       ],
+       [
+        276.7,
+        401.9
+       ],
+       [
+        280.0,
+        400.1
+       ],
+       [
+        283.3,
+        398.3
+       ],
+       [
+        286.7,
+        396.4
+       ],
+       [
+        290.0,
+        394.5
+       ],
+       [
+        293.3,
+        392.5
+       ],
+       [
+        296.7,
+        390.5
+       ],
+       [
+        300.0,
+        388.4
+       ],
+       [
+        303.3,
+        386.3
+       ],
+       [
+        306.7,
+        384.1
+       ],
+       [
+        310.0,
+        381.9
+       ],
+       [
+        313.3,
+        379.6
+       ],
+       [
+        316.7,
+        377.3
+       ],
+       [
+        320.0,
+        374.9
+       ],
+       [
+        323.3,
+        372.5
+       ],
+       [
+        326.7,
+        370.0
+       ],
+       [
+        330.0,
+        367.5
+       ],
+       [
+        333.3,
+        364.9
+       ],
+       [
+        336.7,
+        362.3
+       ],
+       [
+        340.0,
+        359.6
+       ],
+       [
+        343.3,
+        356.9
+       ],
+       [
+        346.7,
+        354.1
+       ],
+       [
+        350.0,
+        351.3
+       ],
+       [
+        353.3,
+        348.4
+       ],
+       [
+        356.7,
+        345.5
+       ],
+       [
+        360.0,
+        342.5
+       ],
+       [
+        363.3,
+        339.5
+       ],
+       [
+        366.7,
+        336.4
+       ],
+       [
+        370.0,
+        333.3
+       ],
+       [
+        373.3,
+        330.1
+       ],
+       [
+        376.7,
+        326.9
+       ],
+       [
+        380.0,
+        323.6
+       ],
+       [
+        383.3,
+        320.3
+       ],
+       [
+        386.7,
+        316.9
+       ],
+       [
+        390.0,
+        313.5
+       ],
+       [
+        393.3,
+        310.0
+       ],
+       [
+        396.7,
+        306.5
+       ],
+       [
+        400.0,
+        302.9
+       ],
+       [
+        403.3,
+        299.3
+       ],
+       [
+        406.7,
+        295.6
+       ],
+       [
+        410.0,
+        291.9
+       ],
+       [
+        413.3,
+        288.1
+       ],
+       [
+        416.7,
+        284.3
+       ],
+       [
+        420.0,
+        280.4
+       ],
+       [
+        423.3,
+        276.5
+       ],
+       [
+        426.7,
+        272.5
+       ],
+       [
+        430.0,
+        268.5
+       ],
+       [
+        433.3,
+        264.4
+       ],
+       [
+        436.7,
+        260.3
+       ],
+       [
+        440.0,
+        256.1
+       ],
+       [
+        443.3,
+        251.9
+       ],
+       [
+        446.7,
+        247.6
+       ],
+       [
+        450.0,
+        243.3
+       ],
+       [
+        453.3,
+        238.9
+       ],
+       [
+        456.7,
+        234.5
+       ],
+       [
+        460.0,
+        230.0
+       ],
+       [
+        463.3,
+        225.5
+       ],
+       [
+        466.7,
+        220.9
+       ],
+       [
+        470.0,
+        216.3
+       ],
+       [
+        473.3,
+        211.6
+       ],
+       [
+        476.7,
+        206.9
+       ],
+       [
+        480.0,
+        202.1
+       ],
+       [
+        483.3,
+        197.3
+       ],
+       [
+        486.7,
+        192.4
+       ],
+       [
+        490.0,
+        187.5
+       ],
+       [
+        493.3,
+        182.5
+       ],
+       [
+        496.7,
+        177.5
+       ],
+       [
+        500.0,
+        172.4
+       ],
+       [
+        503.3,
+        167.3
+       ],
+       [
+        506.7,
+        162.1
+       ],
+       [
+        510.0,
+        156.9
+       ],
+       [
+        513.3,
+        151.6
+       ],
+       [
+        516.7,
+        146.3
+       ],
+       [
+        520.0,
+        140.9
+       ],
+       [
+        523.3,
+        135.5
+       ],
+       [
+        526.7,
+        130.0
+       ],
+       [
+        530.0,
+        124.5
+       ],
+       [
+        533.3,
+        118.9
+       ],
+       [
+        536.7,
+        113.3
+       ],
+       [
+        540.0,
+        107.6
+       ],
+       [
+        543.3,
+        101.9
+       ],
+       [
+        546.7,
+        96.1
+       ],
+       [
+        550.0,
+        90.3
+       ],
+       [
+        553.3,
+        84.4
+       ],
+       [
+        556.7,
+        78.5
+       ],
+       [
+        560.0,
+        72.5
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 5
+     },
+     {
+      "k": "dot",
+      "x": 280.0,
+      "y": 400.1,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 9
+     },
+     {
+      "k": "text",
+      "x": 268.0,
+      "y": 390.1,
+      "t": "P",
+      "color": "#ffcc33",
+      "size": 30,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        210.0,
+        475.7
+       ],
+       [
+        570.0,
+        86.9
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 520.0,
+      "y": 140.9,
+      "color": "#ff6b6b",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 532.0,
+      "y": 146.9,
+      "t": "Q",
+      "color": "#ff6b6b",
+      "size": 28,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        210.0,
+        458.4
+       ],
+       [
+        460.0,
+        250.2
+       ]
+      ],
+      "color": "#b48cff",
+      "w": 3,
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 410.0,
+      "y": 291.9,
+      "color": "#b48cff",
+      "line": 1,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 422.0,
+      "y": 297.9,
+      "t": "Q",
+      "color": "#b48cff",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        210.0,
+        446.6
+       ],
+       [
+        385.0,
+        330.4
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 3,
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 335.0,
+      "y": 363.6,
+      "color": "#7ee787",
+      "line": 2,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 347.0,
+      "y": 369.6,
+      "t": "Q",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        140.0,
+        475.7
+       ],
+       [
+        560.0,
+        248.9
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 6,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 680,
+      "y": 120,
+      "t": "slope of PQ = (f(a + h) − f(a)) / h",
+      "color": "#e8ecff",
+      "size": 24,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 200,
+      "t": "h → 0:  Q slides to P",
+      "color": "#e8ecff",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 280,
+      "t": "chord → tangent at P",
+      "color": "#ffcc33",
+      "size": 30,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 340,
+      "t": "f′(a) = tan θ",
+      "color": "#ffcc33",
+      "size": 34,
+      "line": 2,
+      "anchor": "start"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here's the picture. On the graph of y equals f of x, take P at a, f of a, and Q at a plus h, f of a plus h. The ratio f of a plus h minus f of a, over h, is the slope of the chord P Q.",
+     "show": "Ratio = slope of *chord PQ*"
+    },
+    {
+     "say": "Now let h shrink towards zero. Q slides along the curve towards P, and the chord swings round.",
+     "show": "h → 0:  Q *slides to P*"
+    },
+    {
+     "say": "In the limit, the chord becomes the tangent at P. So the limit of the ratio is the slope of the tangent, tan theta. For the falling body, the speed at two seconds is the slope of the tangent to its distance-time curve there.",
+     "show": "Limit = slope of the *tangent*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Derivative at a point",
+   "data": {
+    "formula": "f′(a) = lim (h→0) [f(a + h) − f(a)] / h",
+    "size": 78,
+    "terms": [
+     [
+      "Measures",
+      "the change in f(x) at a, with respect to x"
+     ],
+     [
+      "Geometry",
+      "slope of the tangent at a"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's make it official. Suppose f is a real function and a is a point in its domain.",
+     "show": "f real,  a in its domain"
+    },
+    {
+     "say": "The derivative of f at a is the limit, as h tends to zero, of f of a plus h minus f of a, all over h, provided this limit exists. We write it as f dash a.",
+     "show": "f′(a) = lim (f(a+h) − f(a)) / h",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Try the definition",
+   "data": {
+    "bullets": [
+     "[3(2 + h) − 3(2)] / h",
+     "= 3h / h = 3",
+     "f(x) = 3:  (3 − 3)/h = 0"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Find the derivative of f of x equals three x at x equals two. The ratio is three times two plus h, minus three times two, over h.",
+     "show": "f(x) = 3x at x = 2"
+    },
+    {
+     "say": "That's six plus three h minus six, over h: three h over h, which is three. So the derivative of three x at two is three.",
+     "show": "f′(2) = *3*",
+     "tone": "key"
+    },
+    {
+     "say": "And for a constant function, like f of x equals three, the top is always three minus three, zero. So its derivative is zero at every point: a constant does not change.",
+     "show": "Constant → derivative *0*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The first principle",
+   "data": {
+    "formula": "f′(x) = lim (h→0) [f(x + h) − f(x)] / h",
+    "size": 78,
+    "terms": [
+     [
+      "Other notations",
+      "d/dx f(x),  dy/dx,  D(f(x))"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Find the derivative at every point x, and you get a new function, the derivative of f.",
+     "show": "A whole new *function*"
+    },
+    {
+     "say": "f dash x equals the limit as h tends to zero of f of x plus h minus f of x, over h. This is called the first principle of the derivative.",
+     "show": "f′(x) = lim (f(x+h) − f(x)) / h",
+     "tone": "key"
+    },
+    {
+     "say": "It has several names: f dash x, d by d x of f of x, or if y equals f of x, d y by d x. You may also see capital D of f of x.",
+     "show": "Also written *dy/dx*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Derivative of x squared",
+   "data": {
+    "bullets": [
+     "[(x + h)² − x²] / h",
+     "= (2xh + h²) / h = 2x + h",
+     "→ 2x   as h → 0"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take f of x equals x squared. The ratio is x plus h, squared, minus x squared, over h. Expanding, the x squared cancels and we get two x h plus h squared, over h, which is two x plus h.",
+     "show": "= 2x + h"
+    },
+    {
+     "say": "Let h tend to zero, and the derivative of x squared is two x.",
+     "show": "d/dx (x²) = *2x*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Derivative of one over x",
+   "data": {
+    "bullets": [
+     "[1/(x + h) − 1/x] / h",
+     "= −h / [h · x(x + h)]",
+     "= −1 / [x(x + h)]  →  −1/x²"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "One more: f of x equals one over x. The ratio is one over x plus h, minus one over x, all over h. Combining the fractions, the top becomes minus h, over x times x plus h.",
+     "show": "Combine the *fractions*"
+    },
+    {
+     "say": "The h cancels, leaving minus one over x times x plus h. As h tends to zero, that becomes minus one over x squared.",
+     "show": "d/dx (1/x) = *−1/x²*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Average → instantaneous rate of change",
+     "Chord → tangent:  f′(a) = tan θ",
+     "f′(x) = lim [f(x + h) − f(x)] / h",
+     "(x²)′ = 2x;   (1/x)′ = −1/x²"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Shrinking time intervals turn average velocities into the velocity at an instant. Geometrically, the chord P Q turns into the tangent. The derivative of f at a is the limit of f of a plus h minus f of a over h, and doing it at every x gives the first principle. Derivatives so far: a constant gives zero, x squared gives two x, and one over x gives minus one over x squared.",
+     "show": "Derivatives, *from scratch*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: the sum, product and quotient rules, so you don't need the first principle every time.",
+     "show": "Next: *derivative rules*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

@@ -1,0 +1,4534 @@
+{
+  "id": "M11-14-01-EN",
+  "format": "long",
+  "title": "Coins and Dice: Events and Their Types",
+  "sources": [
+    "NCERT Mathematics Class XI, Probability (kemh114, Reprint 2026-27): 14.1 event: tossing a coin two times, sample space S = {HH, HT, TH, TT}; the sample space serves as a universal set; exactly one head: E = {HT, TH}, a subset of S; table: exactly 2 tails {TT}, at least one tail {HT, TH, TT}, at most one head {HT, TH, TT}, second toss not head {HT, TT}, at most two tails S, more than two tails empty set; definition: any subset E of a sample space S is called an event; occurrence: die, E = a number less than 4 appears; if 1 (or 2 or 3) appears, E has occurred: outcome w in E; types: empty set = impossible event (multiple of 7 on a die), S = sure event (odd or even); simple event: one sample point; n distinct elements -> n simple events (two coins: {HH}, {HT}, {TH}, {TT}); compound event: more than one sample point (three coins: exactly one head {HTT, THT, TTH}); algebra of events: complementary event 'not A' = A' = S - A; 'A or B' = A union B; 'A and B' = A intersection B; 'A but not B' = A - B = A intersection B'; Example 1: die, A prime {2, 3, 5}, B odd {1, 3, 5}: A or B = {1, 2, 3, 5}, A and B = {3, 5}, A but not B = {2}, not A = {1, 4, 6}; mutually exclusive: occurrence of one excludes the other, A and B disjoint; die: odd {1, 3, 5} and even {2, 4, 6} mutually exclusive; odd and less than 4 {1, 2, 3} share 3, not mutually exclusive; simple events are always mutually exclusive; exhaustive: A = {1, 2, 3}, B = {3, 4}, C = {5, 6}, A u B u C = S; at least one of them necessarily occurs; pairwise disjoint and union S -> mutually exclusive and exhaustive; Example 2: two dice, 36 outcomes, A sum even, B sum multiple of 3, C sum less than 4 = {(1,1), (2,1), (1,2)}, D sum greater than 11 = {(6,6)}; A n B = {(1,5), (2,4), (3,3), (4,2), (5,1), (6,6)} not empty; C n D empty: mutually exclusive; Example 3: three coins: A no head {TTT}, B exactly one head {HTT, THT, TTH}, C at least two heads {HHT, HTH, THH, HHH}: exhaustive and pairwise disjoint, so mutually exclusive and exhaustive"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "What is an event?",
+      "data": {
+        "emoji": "🎲"
+      },
+      "lines": [
+        {
+          "say": "Toss coins, roll dice, or draw one card from a deck of fifty two: every experiment has its own set of outcomes. But exactly one head in two tosses can happen in two different ways. So what exactly is an event, and how do events combine?",
+          "show": "One event, *two outcomes*?",
+          "tone": "question",
+          "audio": "videos/M11-14-01-EN/audio/s00_l00.mp3",
+          "seconds": 14.4
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: events, their types, how to combine them, and what mutually exclusive and exhaustive really mean.",
+          "show": "Events and their *types*",
+          "audio": "videos/M11-14-01-EN/audio/s00_l01.mp3",
+          "seconds": 9.648
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Events are subsets",
+      "data": {
+        "view": [
+          1000,
+          380
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 500,
+            "y": 40,
+            "t": "S  (two tosses)",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                140,
+                80
+              ],
+              [
+                290,
+                80
+              ],
+              [
+                290,
+                190
+              ],
+              [
+                140,
+                190
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 215.0,
+            "y": 150.4,
+            "t": "HH",
+            "color": "#e8ecff",
+            "size": 44,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                80
+              ],
+              [
+                480,
+                80
+              ],
+              [
+                480,
+                190
+              ],
+              [
+                330,
+                190
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 405.0,
+            "y": 150.4,
+            "t": "HT",
+            "color": "#e8ecff",
+            "size": 44,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                520,
+                80
+              ],
+              [
+                670,
+                80
+              ],
+              [
+                670,
+                190
+              ],
+              [
+                520,
+                190
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 595.0,
+            "y": 150.4,
+            "t": "TH",
+            "color": "#e8ecff",
+            "size": 44,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                710,
+                80
+              ],
+              [
+                860,
+                80
+              ],
+              [
+                860,
+                190
+              ],
+              [
+                710,
+                190
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 785.0,
+            "y": 150.4,
+            "t": "TT",
+            "color": "#e8ecff",
+            "size": 44,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                80
+              ],
+              [
+                480,
+                80
+              ],
+              [
+                480,
+                190
+              ],
+              [
+                330,
+                190
+              ]
+            ],
+            "fill": "#ffcc3355",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 405.0,
+            "y": 150.4,
+            "t": "HT",
+            "color": "#ffcc33",
+            "size": 44,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                520,
+                80
+              ],
+              [
+                670,
+                80
+              ],
+              [
+                670,
+                190
+              ],
+              [
+                520,
+                190
+              ]
+            ],
+            "fill": "#ffcc3355",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 595.0,
+            "y": 150.4,
+            "t": "TH",
+            "color": "#ffcc33",
+            "size": 44,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 260,
+            "t": "Exactly one head:  E = {HT, TH}",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 330,
+            "t": "Any subset of S is an event",
+            "color": "#e8ecff",
+            "size": 32,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Toss a coin twice. The sample space S lists every outcome: head head, head tail, tail head, tail tail. It works like the universal set for every question about this experiment.",
+          "show": "Sample space S",
+          "tone": "key",
+          "audio": "videos/M11-14-01-EN/audio/s01_l00.mp3",
+          "seconds": 12.816
+        },
+        {
+          "say": "Now ask for exactly one head. The outcomes that give it are head tail and tail head. They form a set E, a subset of S.",
+          "show": "E = {HT, TH}",
+          "audio": "videos/M11-14-01-EN/audio/s01_l01.mp3",
+          "seconds": 7.8
+        },
+        {
+          "say": "That's the definition: any subset E of a sample space S is called an event.",
+          "show": "Event = *any subset* of S",
+          "tone": "key",
+          "audio": "videos/M11-14-01-EN/audio/s01_l02.mp3",
+          "seconds": 5.64
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Events in words and sets",
+      "data": {
+        "headers": [
+          "Event (two tosses)",
+          "Subset of S"
+        ],
+        "rows": [
+          [
+            "Exactly 2 tails",
+            "{TT}"
+          ],
+          [
+            "At least one tail",
+            "{HT, TH, TT}"
+          ],
+          [
+            "Second toss not head",
+            "{HT, TT}"
+          ],
+          [
+            "At most two tails",
+            "S"
+          ],
+          [
+            "More than two tails",
+            "∅"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Every description turns into a subset. Exactly two tails is just tail tail. At least one tail is head tail, tail head and tail tail. And second toss not a head is head tail and tail tail.",
+          "show": "Words → *subsets*",
+          "audio": "videos/M11-14-01-EN/audio/s02_l00.mp3",
+          "seconds": 11.664
+        },
+        {
+          "say": "At most two tails includes everything: the whole of S. And more than two tails is impossible with two tosses, so it is the empty set.",
+          "show": "Everything: S;  nothing: *∅*",
+          "audio": "videos/M11-14-01-EN/audio/s02_l01.mp3",
+          "seconds": 8.088
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Types of events",
+      "data": {
+        "headers": [
+          "Type",
+          "Meaning",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Impossible",
+            "∅",
+            "multiple of 7 on a die"
+          ],
+          [
+            "Sure",
+            "S",
+            "odd or even on a die"
+          ],
+          [
+            "Simple",
+            "one sample point",
+            "{HT}"
+          ],
+          [
+            "Compound",
+            "more than one point",
+            "{HTT, THT, TTH}"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "When does an event happen? Roll a die, and let E be a number less than four. If the die shows one, two or three, the outcome is in E, and we say E has occurred.",
+          "show": "Outcome in E → E *occurred*",
+          "audio": "videos/M11-14-01-EN/audio/s03_l00.mp3",
+          "seconds": 9.888
+        },
+        {
+          "say": "The empty set is the impossible event: like a multiple of seven on a die. The whole sample space is the sure event: like getting an odd or even number.",
+          "show": "Impossible ∅,  sure *S*",
+          "tone": "key",
+          "audio": "videos/M11-14-01-EN/audio/s03_l01.mp3",
+          "seconds": 9.792
+        },
+        {
+          "say": "An event with just one sample point is a simple event. Tossing two coins has four outcomes, so there are exactly four simple events.",
+          "show": "One point: *simple*",
+          "audio": "videos/M11-14-01-EN/audio/s03_l02.mp3",
+          "seconds": 8.088
+        },
+        {
+          "say": "An event with more than one sample point is a compound event, like exactly one head in three tosses: head tail tail, tail head tail, tail tail head.",
+          "show": "More points: *compound*",
+          "audio": "videos/M11-14-01-EN/audio/s03_l03.mp3",
+          "seconds": 8.928
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Combining events",
+      "data": {
+        "view": [
+          1000,
+          430
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                30
+              ],
+              [
+                880,
+                30
+              ],
+              [
+                880,
+                400
+              ],
+              [
+                120,
+                400
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 70,
+            "t": "S",
+            "color": "#b9c3ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "circle",
+            "cx": 420,
+            "cy": 215,
+            "r": 150,
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "circle",
+            "cx": 580,
+            "cy": 215,
+            "r": 150,
+            "color": "#7ee787",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "text",
+            "x": 262,
+            "y": 120,
+            "t": "A: prime",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 738,
+            "y": 120,
+            "t": "B: odd",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 340,
+            "y": 230,
+            "t": "2",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 190,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 260,
+            "t": "5",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 230,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 340,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 340,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                30
+              ],
+              [
+                880,
+                30
+              ],
+              [
+                880,
+                400
+              ],
+              [
+                120,
+                400
+              ]
+            ],
+            "fill": "#b48cff2a",
+            "stroke": "#b48cff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                570.0,
+                215.0
+              ],
+              [
+                569.4,
+                228.1
+              ],
+              [
+                567.7,
+                241.0
+              ],
+              [
+                564.9,
+                253.8
+              ],
+              [
+                561.0,
+                266.3
+              ],
+              [
+                555.9,
+                278.4
+              ],
+              [
+                549.9,
+                290.0
+              ],
+              [
+                542.9,
+                301.0
+              ],
+              [
+                534.9,
+                311.4
+              ],
+              [
+                526.1,
+                321.1
+              ],
+              [
+                516.4,
+                329.9
+              ],
+              [
+                506.0,
+                337.9
+              ],
+              [
+                495.0,
+                344.9
+              ],
+              [
+                483.4,
+                350.9
+              ],
+              [
+                471.3,
+                356.0
+              ],
+              [
+                458.8,
+                359.9
+              ],
+              [
+                446.0,
+                362.7
+              ],
+              [
+                433.1,
+                364.4
+              ],
+              [
+                420.0,
+                365.0
+              ],
+              [
+                406.9,
+                364.4
+              ],
+              [
+                394.0,
+                362.7
+              ],
+              [
+                381.2,
+                359.9
+              ],
+              [
+                368.7,
+                356.0
+              ],
+              [
+                356.6,
+                350.9
+              ],
+              [
+                345.0,
+                344.9
+              ],
+              [
+                334.0,
+                337.9
+              ],
+              [
+                323.6,
+                329.9
+              ],
+              [
+                313.9,
+                321.1
+              ],
+              [
+                305.1,
+                311.4
+              ],
+              [
+                297.1,
+                301.0
+              ],
+              [
+                290.1,
+                290.0
+              ],
+              [
+                284.1,
+                278.4
+              ],
+              [
+                279.0,
+                266.3
+              ],
+              [
+                275.1,
+                253.8
+              ],
+              [
+                272.3,
+                241.0
+              ],
+              [
+                270.6,
+                228.1
+              ],
+              [
+                270.0,
+                215.0
+              ],
+              [
+                270.6,
+                201.9
+              ],
+              [
+                272.3,
+                189.0
+              ],
+              [
+                275.1,
+                176.2
+              ],
+              [
+                279.0,
+                163.7
+              ],
+              [
+                284.1,
+                151.6
+              ],
+              [
+                290.1,
+                140.0
+              ],
+              [
+                297.1,
+                129.0
+              ],
+              [
+                305.1,
+                118.6
+              ],
+              [
+                313.9,
+                108.9
+              ],
+              [
+                323.6,
+                100.1
+              ],
+              [
+                334.0,
+                92.1
+              ],
+              [
+                345.0,
+                85.1
+              ],
+              [
+                356.6,
+                79.1
+              ],
+              [
+                368.7,
+                74.0
+              ],
+              [
+                381.2,
+                70.1
+              ],
+              [
+                394.0,
+                67.3
+              ],
+              [
+                406.9,
+                65.6
+              ],
+              [
+                420.0,
+                65.0
+              ],
+              [
+                433.1,
+                65.6
+              ],
+              [
+                446.0,
+                67.3
+              ],
+              [
+                458.8,
+                70.1
+              ],
+              [
+                471.3,
+                74.0
+              ],
+              [
+                483.4,
+                79.1
+              ],
+              [
+                495.0,
+                85.1
+              ],
+              [
+                506.0,
+                92.1
+              ],
+              [
+                516.4,
+                100.1
+              ],
+              [
+                526.1,
+                108.9
+              ],
+              [
+                534.9,
+                118.6
+              ],
+              [
+                542.9,
+                129.0
+              ],
+              [
+                549.9,
+                140.0
+              ],
+              [
+                555.9,
+                151.6
+              ],
+              [
+                561.0,
+                163.7
+              ],
+              [
+                564.9,
+                176.2
+              ],
+              [
+                567.7,
+                189.0
+              ],
+              [
+                569.4,
+                201.9
+              ]
+            ],
+            "fill": "#131a3c",
+            "stroke": "#ff6b6b",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                570.0,
+                215.0
+              ],
+              [
+                569.4,
+                228.1
+              ],
+              [
+                567.7,
+                241.0
+              ],
+              [
+                564.9,
+                253.8
+              ],
+              [
+                561.0,
+                266.3
+              ],
+              [
+                555.9,
+                278.4
+              ],
+              [
+                549.9,
+                290.0
+              ],
+              [
+                542.9,
+                301.0
+              ],
+              [
+                534.9,
+                311.4
+              ],
+              [
+                526.1,
+                321.1
+              ],
+              [
+                516.4,
+                329.9
+              ],
+              [
+                506.0,
+                337.9
+              ],
+              [
+                495.0,
+                344.9
+              ],
+              [
+                483.4,
+                350.9
+              ],
+              [
+                471.3,
+                356.0
+              ],
+              [
+                458.8,
+                359.9
+              ],
+              [
+                446.0,
+                362.7
+              ],
+              [
+                433.1,
+                364.4
+              ],
+              [
+                420.0,
+                365.0
+              ],
+              [
+                406.9,
+                364.4
+              ],
+              [
+                394.0,
+                362.7
+              ],
+              [
+                381.2,
+                359.9
+              ],
+              [
+                368.7,
+                356.0
+              ],
+              [
+                356.6,
+                350.9
+              ],
+              [
+                345.0,
+                344.9
+              ],
+              [
+                334.0,
+                337.9
+              ],
+              [
+                323.6,
+                329.9
+              ],
+              [
+                313.9,
+                321.1
+              ],
+              [
+                305.1,
+                311.4
+              ],
+              [
+                297.1,
+                301.0
+              ],
+              [
+                290.1,
+                290.0
+              ],
+              [
+                284.1,
+                278.4
+              ],
+              [
+                279.0,
+                266.3
+              ],
+              [
+                275.1,
+                253.8
+              ],
+              [
+                272.3,
+                241.0
+              ],
+              [
+                270.6,
+                228.1
+              ],
+              [
+                270.0,
+                215.0
+              ],
+              [
+                270.6,
+                201.9
+              ],
+              [
+                272.3,
+                189.0
+              ],
+              [
+                275.1,
+                176.2
+              ],
+              [
+                279.0,
+                163.7
+              ],
+              [
+                284.1,
+                151.6
+              ],
+              [
+                290.1,
+                140.0
+              ],
+              [
+                297.1,
+                129.0
+              ],
+              [
+                305.1,
+                118.6
+              ],
+              [
+                313.9,
+                108.9
+              ],
+              [
+                323.6,
+                100.1
+              ],
+              [
+                334.0,
+                92.1
+              ],
+              [
+                345.0,
+                85.1
+              ],
+              [
+                356.6,
+                79.1
+              ],
+              [
+                368.7,
+                74.0
+              ],
+              [
+                381.2,
+                70.1
+              ],
+              [
+                394.0,
+                67.3
+              ],
+              [
+                406.9,
+                65.6
+              ],
+              [
+                420.0,
+                65.0
+              ],
+              [
+                433.1,
+                65.6
+              ],
+              [
+                446.0,
+                67.3
+              ],
+              [
+                458.8,
+                70.1
+              ],
+              [
+                471.3,
+                74.0
+              ],
+              [
+                483.4,
+                79.1
+              ],
+              [
+                495.0,
+                85.1
+              ],
+              [
+                506.0,
+                92.1
+              ],
+              [
+                516.4,
+                100.1
+              ],
+              [
+                526.1,
+                108.9
+              ],
+              [
+                534.9,
+                118.6
+              ],
+              [
+                542.9,
+                129.0
+              ],
+              [
+                549.9,
+                140.0
+              ],
+              [
+                555.9,
+                151.6
+              ],
+              [
+                561.0,
+                163.7
+              ],
+              [
+                564.9,
+                176.2
+              ],
+              [
+                567.7,
+                189.0
+              ],
+              [
+                569.4,
+                201.9
+              ]
+            ],
+            "fill": "#ffcc3330",
+            "stroke": "#ffcc33",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                730.0,
+                215.0
+              ],
+              [
+                729.4,
+                228.1
+              ],
+              [
+                727.7,
+                241.0
+              ],
+              [
+                724.9,
+                253.8
+              ],
+              [
+                721.0,
+                266.3
+              ],
+              [
+                715.9,
+                278.4
+              ],
+              [
+                709.9,
+                290.0
+              ],
+              [
+                702.9,
+                301.0
+              ],
+              [
+                694.9,
+                311.4
+              ],
+              [
+                686.1,
+                321.1
+              ],
+              [
+                676.4,
+                329.9
+              ],
+              [
+                666.0,
+                337.9
+              ],
+              [
+                655.0,
+                344.9
+              ],
+              [
+                643.4,
+                350.9
+              ],
+              [
+                631.3,
+                356.0
+              ],
+              [
+                618.8,
+                359.9
+              ],
+              [
+                606.0,
+                362.7
+              ],
+              [
+                593.1,
+                364.4
+              ],
+              [
+                580.0,
+                365.0
+              ],
+              [
+                566.9,
+                364.4
+              ],
+              [
+                554.0,
+                362.7
+              ],
+              [
+                541.2,
+                359.9
+              ],
+              [
+                528.7,
+                356.0
+              ],
+              [
+                516.6,
+                350.9
+              ],
+              [
+                505.0,
+                344.9
+              ],
+              [
+                494.0,
+                337.9
+              ],
+              [
+                483.6,
+                329.9
+              ],
+              [
+                473.9,
+                321.1
+              ],
+              [
+                465.1,
+                311.4
+              ],
+              [
+                457.1,
+                301.0
+              ],
+              [
+                450.1,
+                290.0
+              ],
+              [
+                444.1,
+                278.4
+              ],
+              [
+                439.0,
+                266.3
+              ],
+              [
+                435.1,
+                253.8
+              ],
+              [
+                432.3,
+                241.0
+              ],
+              [
+                430.6,
+                228.1
+              ],
+              [
+                430.0,
+                215.0
+              ],
+              [
+                430.6,
+                201.9
+              ],
+              [
+                432.3,
+                189.0
+              ],
+              [
+                435.1,
+                176.2
+              ],
+              [
+                439.0,
+                163.7
+              ],
+              [
+                444.1,
+                151.6
+              ],
+              [
+                450.1,
+                140.0
+              ],
+              [
+                457.1,
+                129.0
+              ],
+              [
+                465.1,
+                118.6
+              ],
+              [
+                473.9,
+                108.9
+              ],
+              [
+                483.6,
+                100.1
+              ],
+              [
+                494.0,
+                92.1
+              ],
+              [
+                505.0,
+                85.1
+              ],
+              [
+                516.6,
+                79.1
+              ],
+              [
+                528.7,
+                74.0
+              ],
+              [
+                541.2,
+                70.1
+              ],
+              [
+                554.0,
+                67.3
+              ],
+              [
+                566.9,
+                65.6
+              ],
+              [
+                580.0,
+                65.0
+              ],
+              [
+                593.1,
+                65.6
+              ],
+              [
+                606.0,
+                67.3
+              ],
+              [
+                618.8,
+                70.1
+              ],
+              [
+                631.3,
+                74.0
+              ],
+              [
+                643.4,
+                79.1
+              ],
+              [
+                655.0,
+                85.1
+              ],
+              [
+                666.0,
+                92.1
+              ],
+              [
+                676.4,
+                100.1
+              ],
+              [
+                686.1,
+                108.9
+              ],
+              [
+                694.9,
+                118.6
+              ],
+              [
+                702.9,
+                129.0
+              ],
+              [
+                709.9,
+                140.0
+              ],
+              [
+                715.9,
+                151.6
+              ],
+              [
+                721.0,
+                163.7
+              ],
+              [
+                724.9,
+                176.2
+              ],
+              [
+                727.7,
+                189.0
+              ],
+              [
+                729.4,
+                201.9
+              ]
+            ],
+            "fill": "#ffcc3330",
+            "stroke": "#ffcc33",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                430.1,
+                209.8
+              ],
+              [
+                430.4,
+                204.5
+              ],
+              [
+                430.8,
+                199.3
+              ],
+              [
+                431.5,
+                194.1
+              ],
+              [
+                432.3,
+                189.0
+              ],
+              [
+                433.3,
+                183.8
+              ],
+              [
+                434.5,
+                178.7
+              ],
+              [
+                435.8,
+                173.7
+              ],
+              [
+                437.3,
+                168.6
+              ],
+              [
+                439.0,
+                163.7
+              ],
+              [
+                440.9,
+                158.8
+              ],
+              [
+                443.0,
+                154.0
+              ],
+              [
+                445.2,
+                149.2
+              ],
+              [
+                447.6,
+                144.6
+              ],
+              [
+                450.1,
+                140.0
+              ],
+              [
+                452.8,
+                135.5
+              ],
+              [
+                455.6,
+                131.1
+              ],
+              [
+                458.6,
+                126.8
+              ],
+              [
+                461.8,
+                122.7
+              ],
+              [
+                465.1,
+                118.6
+              ],
+              [
+                468.5,
+                114.6
+              ],
+              [
+                472.1,
+                110.8
+              ],
+              [
+                475.8,
+                107.1
+              ],
+              [
+                479.6,
+                103.5
+              ],
+              [
+                483.6,
+                100.1
+              ],
+              [
+                487.7,
+                96.8
+              ],
+              [
+                491.8,
+                93.6
+              ],
+              [
+                496.1,
+                90.6
+              ],
+              [
+                503.9,
+                90.6
+              ],
+              [
+                508.2,
+                93.6
+              ],
+              [
+                512.3,
+                96.8
+              ],
+              [
+                516.4,
+                100.1
+              ],
+              [
+                520.4,
+                103.5
+              ],
+              [
+                524.2,
+                107.1
+              ],
+              [
+                527.9,
+                110.8
+              ],
+              [
+                531.5,
+                114.6
+              ],
+              [
+                534.9,
+                118.6
+              ],
+              [
+                538.2,
+                122.7
+              ],
+              [
+                541.4,
+                126.8
+              ],
+              [
+                544.4,
+                131.1
+              ],
+              [
+                547.2,
+                135.5
+              ],
+              [
+                549.9,
+                140.0
+              ],
+              [
+                552.4,
+                144.6
+              ],
+              [
+                554.8,
+                149.2
+              ],
+              [
+                557.0,
+                154.0
+              ],
+              [
+                559.1,
+                158.8
+              ],
+              [
+                561.0,
+                163.7
+              ],
+              [
+                562.7,
+                168.6
+              ],
+              [
+                564.2,
+                173.7
+              ],
+              [
+                565.5,
+                178.7
+              ],
+              [
+                566.7,
+                183.8
+              ],
+              [
+                567.7,
+                189.0
+              ],
+              [
+                568.5,
+                194.1
+              ],
+              [
+                569.2,
+                199.3
+              ],
+              [
+                569.6,
+                204.5
+              ],
+              [
+                569.9,
+                209.8
+              ],
+              [
+                570.0,
+                215.0
+              ],
+              [
+                569.9,
+                220.2
+              ],
+              [
+                569.6,
+                225.5
+              ],
+              [
+                569.2,
+                230.7
+              ],
+              [
+                568.5,
+                235.9
+              ],
+              [
+                567.7,
+                241.0
+              ],
+              [
+                566.7,
+                246.2
+              ],
+              [
+                565.5,
+                251.3
+              ],
+              [
+                564.2,
+                256.3
+              ],
+              [
+                562.7,
+                261.4
+              ],
+              [
+                561.0,
+                266.3
+              ],
+              [
+                559.1,
+                271.2
+              ],
+              [
+                557.0,
+                276.0
+              ],
+              [
+                554.8,
+                280.8
+              ],
+              [
+                552.4,
+                285.4
+              ],
+              [
+                549.9,
+                290.0
+              ],
+              [
+                547.2,
+                294.5
+              ],
+              [
+                544.4,
+                298.9
+              ],
+              [
+                541.4,
+                303.2
+              ],
+              [
+                538.2,
+                307.3
+              ],
+              [
+                534.9,
+                311.4
+              ],
+              [
+                531.5,
+                315.4
+              ],
+              [
+                527.9,
+                319.2
+              ],
+              [
+                524.2,
+                322.9
+              ],
+              [
+                520.4,
+                326.5
+              ],
+              [
+                516.4,
+                329.9
+              ],
+              [
+                512.3,
+                333.2
+              ],
+              [
+                508.2,
+                336.4
+              ],
+              [
+                503.9,
+                339.4
+              ],
+              [
+                496.1,
+                339.4
+              ],
+              [
+                491.8,
+                336.4
+              ],
+              [
+                487.7,
+                333.2
+              ],
+              [
+                483.6,
+                329.9
+              ],
+              [
+                479.6,
+                326.5
+              ],
+              [
+                475.8,
+                322.9
+              ],
+              [
+                472.1,
+                319.2
+              ],
+              [
+                468.5,
+                315.4
+              ],
+              [
+                465.1,
+                311.4
+              ],
+              [
+                461.8,
+                307.3
+              ],
+              [
+                458.6,
+                303.2
+              ],
+              [
+                455.6,
+                298.9
+              ],
+              [
+                452.8,
+                294.5
+              ],
+              [
+                450.1,
+                290.0
+              ],
+              [
+                447.6,
+                285.4
+              ],
+              [
+                445.2,
+                280.8
+              ],
+              [
+                443.0,
+                276.0
+              ],
+              [
+                440.9,
+                271.2
+              ],
+              [
+                439.0,
+                266.3
+              ],
+              [
+                437.3,
+                261.4
+              ],
+              [
+                435.8,
+                256.3
+              ],
+              [
+                434.5,
+                251.3
+              ],
+              [
+                433.3,
+                246.2
+              ],
+              [
+                432.3,
+                241.0
+              ],
+              [
+                431.5,
+                235.9
+              ],
+              [
+                430.8,
+                230.7
+              ],
+              [
+                430.4,
+                225.5
+              ],
+              [
+                430.1,
+                220.2
+              ],
+              [
+                430.0,
+                215.0
+              ]
+            ],
+            "fill": "#4fd1ff66",
+            "stroke": "#4fd1ff",
+            "line": 3,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 340,
+            "y": 230,
+            "t": "2",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 190,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 260,
+            "t": "5",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 230,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "A: prime,  B: odd",
+            "line": 0
+          },
+          {
+            "t": "not A = {1, 4, 6}",
+            "line": 1,
+            "color": "#b48cff"
+          },
+          {
+            "t": "A or B = {1, 2, 3, 5}",
+            "line": 2
+          },
+          {
+            "t": "A and B = {3, 5};   A but not B = {2}",
+            "line": 3,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Events combine like sets. Roll a die. Let A be getting a prime number: two, three, five. Let B be getting an odd number: one, three, five.",
+          "show": "A = {2, 3, 5},  B = {1, 3, 5}",
+          "audio": "videos/M11-14-01-EN/audio/s04_l00.mp3",
+          "seconds": 10.8
+        },
+        {
+          "say": "The event not A is everything outside A: one, four and six. It's the complement of A, written A dash.",
+          "show": "not A = A′ = *{1, 4, 6}*",
+          "audio": "videos/M11-14-01-EN/audio/s04_l01.mp3",
+          "seconds": 7.512
+        },
+        {
+          "say": "A or B means A, or B, or both: the union, one, two, three, five.",
+          "show": "A or B = A ∪ B = *{1, 2, 3, 5}*",
+          "tone": "key",
+          "audio": "videos/M11-14-01-EN/audio/s04_l02.mp3",
+          "seconds": 8.304
+        },
+        {
+          "say": "A and B means both together: the intersection, three and five. And A but not B leaves just two.",
+          "show": "A and B = A ∩ B = *{3, 5}*",
+          "tone": "key",
+          "audio": "videos/M11-14-01-EN/audio/s04_l03.mp3",
+          "seconds": 8.088
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Mutually exclusive events",
+      "data": {
+        "headers": [
+          "Events on a die",
+          "Common outcomes",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "odd {1, 3, 5},  even {2, 4, 6}",
+            "none",
+            "mutually exclusive"
+          ],
+          [
+            "odd {1, 3, 5},  less than 4 {1, 2, 3}",
+            "3",
+            "not exclusive"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Two events are mutually exclusive if one happening rules out the other: they cannot occur together. As sets, they are disjoint. On a die, an odd number and an even number are mutually exclusive.",
+          "show": "Disjoint → *mutually exclusive*",
+          "tone": "key",
+          "audio": "videos/M11-14-01-EN/audio/s05_l00.mp3",
+          "seconds": 12.816
+        },
+        {
+          "say": "But an odd number, and a number less than four, both contain three. If three turns up, both happen, so they are not mutually exclusive. And simple events are always mutually exclusive.",
+          "show": "Share an outcome → *not* exclusive",
+          "tone": "emph",
+          "audio": "videos/M11-14-01-EN/audio/s05_l01.mp3",
+          "seconds": 12.216
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Two dice, thirty six outcomes",
+      "data": {
+        "view": [
+          1060,
+          400
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 496,
+            "y": 30,
+            "t": "second die",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 216,
+            "t": "first die",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 366.0,
+            "y": 54,
+            "t": "1",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 326,
+            "y": 94.0,
+            "t": "1",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 418.0,
+            "y": 54,
+            "t": "2",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 326,
+            "y": 146.0,
+            "t": "2",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 470.0,
+            "y": 54,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 326,
+            "y": 198.0,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 522.0,
+            "y": 54,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 326,
+            "y": 250.0,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 574.0,
+            "y": 54,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 326,
+            "y": 302.0,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 626.0,
+            "y": 54,
+            "t": "6",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 326,
+            "y": 354.0,
+            "t": "6",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340,
+                60
+              ],
+              [
+                388,
+                60
+              ],
+              [
+                388,
+                108
+              ],
+              [
+                340,
+                108
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 364.0,
+            "y": 91.7,
+            "t": "2",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340,
+                60
+              ],
+              [
+                388,
+                60
+              ],
+              [
+                388,
+                108
+              ],
+              [
+                340,
+                108
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 364.0,
+            "y": 91.7,
+            "t": "2",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                392,
+                60
+              ],
+              [
+                440,
+                60
+              ],
+              [
+                440,
+                108
+              ],
+              [
+                392,
+                108
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 416.0,
+            "y": 91.7,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                392,
+                60
+              ],
+              [
+                440,
+                60
+              ],
+              [
+                440,
+                108
+              ],
+              [
+                392,
+                108
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 416.0,
+            "y": 91.7,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                444,
+                60
+              ],
+              [
+                492,
+                60
+              ],
+              [
+                492,
+                108
+              ],
+              [
+                444,
+                108
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 468.0,
+            "y": 91.7,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                496,
+                60
+              ],
+              [
+                544,
+                60
+              ],
+              [
+                544,
+                108
+              ],
+              [
+                496,
+                108
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 91.7,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                548,
+                60
+              ],
+              [
+                596,
+                60
+              ],
+              [
+                596,
+                108
+              ],
+              [
+                548,
+                108
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 572.0,
+            "y": 91.7,
+            "t": "6",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                548,
+                60
+              ],
+              [
+                596,
+                60
+              ],
+              [
+                596,
+                108
+              ],
+              [
+                548,
+                108
+              ]
+            ],
+            "fill": "#b48cff66",
+            "stroke": "#b48cff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 572.0,
+            "y": 91.7,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                60
+              ],
+              [
+                648,
+                60
+              ],
+              [
+                648,
+                108
+              ],
+              [
+                600,
+                108
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 624.0,
+            "y": 91.7,
+            "t": "7",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340,
+                112
+              ],
+              [
+                388,
+                112
+              ],
+              [
+                388,
+                160
+              ],
+              [
+                340,
+                160
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 364.0,
+            "y": 143.7,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340,
+                112
+              ],
+              [
+                388,
+                112
+              ],
+              [
+                388,
+                160
+              ],
+              [
+                340,
+                160
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 364.0,
+            "y": 143.7,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                392,
+                112
+              ],
+              [
+                440,
+                112
+              ],
+              [
+                440,
+                160
+              ],
+              [
+                392,
+                160
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 416.0,
+            "y": 143.7,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                444,
+                112
+              ],
+              [
+                492,
+                112
+              ],
+              [
+                492,
+                160
+              ],
+              [
+                444,
+                160
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 468.0,
+            "y": 143.7,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                496,
+                112
+              ],
+              [
+                544,
+                112
+              ],
+              [
+                544,
+                160
+              ],
+              [
+                496,
+                160
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 143.7,
+            "t": "6",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                496,
+                112
+              ],
+              [
+                544,
+                112
+              ],
+              [
+                544,
+                160
+              ],
+              [
+                496,
+                160
+              ]
+            ],
+            "fill": "#b48cff66",
+            "stroke": "#b48cff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 143.7,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                548,
+                112
+              ],
+              [
+                596,
+                112
+              ],
+              [
+                596,
+                160
+              ],
+              [
+                548,
+                160
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 572.0,
+            "y": 143.7,
+            "t": "7",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                112
+              ],
+              [
+                648,
+                112
+              ],
+              [
+                648,
+                160
+              ],
+              [
+                600,
+                160
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 624.0,
+            "y": 143.7,
+            "t": "8",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340,
+                164
+              ],
+              [
+                388,
+                164
+              ],
+              [
+                388,
+                212
+              ],
+              [
+                340,
+                212
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 364.0,
+            "y": 195.7,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                392,
+                164
+              ],
+              [
+                440,
+                164
+              ],
+              [
+                440,
+                212
+              ],
+              [
+                392,
+                212
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 416.0,
+            "y": 195.7,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                444,
+                164
+              ],
+              [
+                492,
+                164
+              ],
+              [
+                492,
+                212
+              ],
+              [
+                444,
+                212
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 468.0,
+            "y": 195.7,
+            "t": "6",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                444,
+                164
+              ],
+              [
+                492,
+                164
+              ],
+              [
+                492,
+                212
+              ],
+              [
+                444,
+                212
+              ]
+            ],
+            "fill": "#b48cff66",
+            "stroke": "#b48cff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 468.0,
+            "y": 195.7,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                496,
+                164
+              ],
+              [
+                544,
+                164
+              ],
+              [
+                544,
+                212
+              ],
+              [
+                496,
+                212
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 195.7,
+            "t": "7",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                548,
+                164
+              ],
+              [
+                596,
+                164
+              ],
+              [
+                596,
+                212
+              ],
+              [
+                548,
+                212
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 572.0,
+            "y": 195.7,
+            "t": "8",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                164
+              ],
+              [
+                648,
+                164
+              ],
+              [
+                648,
+                212
+              ],
+              [
+                600,
+                212
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 624.0,
+            "y": 195.7,
+            "t": "9",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340,
+                216
+              ],
+              [
+                388,
+                216
+              ],
+              [
+                388,
+                264
+              ],
+              [
+                340,
+                264
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 364.0,
+            "y": 247.7,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                392,
+                216
+              ],
+              [
+                440,
+                216
+              ],
+              [
+                440,
+                264
+              ],
+              [
+                392,
+                264
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 416.0,
+            "y": 247.7,
+            "t": "6",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                392,
+                216
+              ],
+              [
+                440,
+                216
+              ],
+              [
+                440,
+                264
+              ],
+              [
+                392,
+                264
+              ]
+            ],
+            "fill": "#b48cff66",
+            "stroke": "#b48cff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 416.0,
+            "y": 247.7,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                444,
+                216
+              ],
+              [
+                492,
+                216
+              ],
+              [
+                492,
+                264
+              ],
+              [
+                444,
+                264
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 468.0,
+            "y": 247.7,
+            "t": "7",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                496,
+                216
+              ],
+              [
+                544,
+                216
+              ],
+              [
+                544,
+                264
+              ],
+              [
+                496,
+                264
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 247.7,
+            "t": "8",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                548,
+                216
+              ],
+              [
+                596,
+                216
+              ],
+              [
+                596,
+                264
+              ],
+              [
+                548,
+                264
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 572.0,
+            "y": 247.7,
+            "t": "9",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                216
+              ],
+              [
+                648,
+                216
+              ],
+              [
+                648,
+                264
+              ],
+              [
+                600,
+                264
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 624.0,
+            "y": 247.7,
+            "t": "10",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340,
+                268
+              ],
+              [
+                388,
+                268
+              ],
+              [
+                388,
+                316
+              ],
+              [
+                340,
+                316
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 364.0,
+            "y": 299.7,
+            "t": "6",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340,
+                268
+              ],
+              [
+                388,
+                268
+              ],
+              [
+                388,
+                316
+              ],
+              [
+                340,
+                316
+              ]
+            ],
+            "fill": "#b48cff66",
+            "stroke": "#b48cff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 364.0,
+            "y": 299.7,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                392,
+                268
+              ],
+              [
+                440,
+                268
+              ],
+              [
+                440,
+                316
+              ],
+              [
+                392,
+                316
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 416.0,
+            "y": 299.7,
+            "t": "7",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                444,
+                268
+              ],
+              [
+                492,
+                268
+              ],
+              [
+                492,
+                316
+              ],
+              [
+                444,
+                316
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 468.0,
+            "y": 299.7,
+            "t": "8",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                496,
+                268
+              ],
+              [
+                544,
+                268
+              ],
+              [
+                544,
+                316
+              ],
+              [
+                496,
+                316
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 299.7,
+            "t": "9",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                548,
+                268
+              ],
+              [
+                596,
+                268
+              ],
+              [
+                596,
+                316
+              ],
+              [
+                548,
+                316
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 572.0,
+            "y": 299.7,
+            "t": "10",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                268
+              ],
+              [
+                648,
+                268
+              ],
+              [
+                648,
+                316
+              ],
+              [
+                600,
+                316
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 624.0,
+            "y": 299.7,
+            "t": "11",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                340,
+                320
+              ],
+              [
+                388,
+                320
+              ],
+              [
+                388,
+                368
+              ],
+              [
+                340,
+                368
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 364.0,
+            "y": 351.7,
+            "t": "7",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                392,
+                320
+              ],
+              [
+                440,
+                320
+              ],
+              [
+                440,
+                368
+              ],
+              [
+                392,
+                368
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 416.0,
+            "y": 351.7,
+            "t": "8",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                444,
+                320
+              ],
+              [
+                492,
+                320
+              ],
+              [
+                492,
+                368
+              ],
+              [
+                444,
+                368
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 468.0,
+            "y": 351.7,
+            "t": "9",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                496,
+                320
+              ],
+              [
+                544,
+                320
+              ],
+              [
+                544,
+                368
+              ],
+              [
+                496,
+                368
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 351.7,
+            "t": "10",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                548,
+                320
+              ],
+              [
+                596,
+                320
+              ],
+              [
+                596,
+                368
+              ],
+              [
+                548,
+                368
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 572.0,
+            "y": 351.7,
+            "t": "11",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                320
+              ],
+              [
+                648,
+                320
+              ],
+              [
+                648,
+                368
+              ],
+              [
+                600,
+                368
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#3a447a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 624.0,
+            "y": 351.7,
+            "t": "12",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                320
+              ],
+              [
+                648,
+                320
+              ],
+              [
+                648,
+                368
+              ],
+              [
+                600,
+                368
+              ]
+            ],
+            "fill": "#ff6b6b66",
+            "stroke": "#ff6b6b",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 624.0,
+            "y": 351.7,
+            "t": "12",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                320
+              ],
+              [
+                648,
+                320
+              ],
+              [
+                648,
+                368
+              ],
+              [
+                600,
+                368
+              ]
+            ],
+            "fill": "#b48cff66",
+            "stroke": "#b48cff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 624.0,
+            "y": 351.7,
+            "t": "12",
+            "color": "#e8ecff",
+            "size": 22,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 120,
+            "t": "C: sum < 4",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 165,
+            "t": "D: sum > 11",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 210,
+            "t": "C ∩ D = ∅",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 290,
+            "t": "A ∩ B: sum even and",
+            "color": "#b48cff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 325,
+            "t": "a multiple of 3",
+            "color": "#b48cff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 370,
+            "t": "A ∩ B ≠ ∅",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Throw two dice and note the sum. There are thirty six outcomes; each cell here shows the sum.",
+          "show": "36 outcomes",
+          "audio": "videos/M11-14-01-EN/audio/s06_l00.mp3",
+          "seconds": 5.808
+        },
+        {
+          "say": "C is a sum less than four: three cells. D is a sum greater than eleven: just six and six. They share nothing, so C and D are mutually exclusive.",
+          "show": "C ∩ D = ∅",
+          "tone": "key",
+          "audio": "videos/M11-14-01-EN/audio/s06_l01.mp3",
+          "seconds": 11.16
+        },
+        {
+          "say": "But an even sum and a sum that's a multiple of three overlap: one and five, two and four, three and three, four and two, five and one, and six and six. Those two are not mutually exclusive.",
+          "show": "Overlap → *not exclusive*",
+          "audio": "videos/M11-14-01-EN/audio/s06_l02.mp3",
+          "seconds": 14.256
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Exhaustive events",
+      "data": {
+        "view": [
+          1000,
+          380
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 500,
+            "y": 40,
+            "t": "S  (three coins)",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                45,
+                80
+              ],
+              [
+                145,
+                80
+              ],
+              [
+                145,
+                170
+              ],
+              [
+                45,
+                170
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 95.0,
+            "y": 135.5,
+            "t": "TTT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                45,
+                80
+              ],
+              [
+                145,
+                80
+              ],
+              [
+                145,
+                170
+              ],
+              [
+                45,
+                170
+              ]
+            ],
+            "fill": "#ff6b6b55",
+            "stroke": "#ff6b6b",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 95.0,
+            "y": 135.5,
+            "t": "TTT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                185,
+                80
+              ],
+              [
+                285,
+                80
+              ],
+              [
+                285,
+                170
+              ],
+              [
+                185,
+                170
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 235.0,
+            "y": 135.5,
+            "t": "HTT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                185,
+                80
+              ],
+              [
+                285,
+                80
+              ],
+              [
+                285,
+                170
+              ],
+              [
+                185,
+                170
+              ]
+            ],
+            "fill": "#7ee78755",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 235.0,
+            "y": 135.5,
+            "t": "HTT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                80
+              ],
+              [
+                400,
+                80
+              ],
+              [
+                400,
+                170
+              ],
+              [
+                300,
+                170
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 350.0,
+            "y": 135.5,
+            "t": "THT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                80
+              ],
+              [
+                400,
+                80
+              ],
+              [
+                400,
+                170
+              ],
+              [
+                300,
+                170
+              ]
+            ],
+            "fill": "#7ee78755",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 350.0,
+            "y": 135.5,
+            "t": "THT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                415,
+                80
+              ],
+              [
+                515,
+                80
+              ],
+              [
+                515,
+                170
+              ],
+              [
+                415,
+                170
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 465.0,
+            "y": 135.5,
+            "t": "TTH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                415,
+                80
+              ],
+              [
+                515,
+                80
+              ],
+              [
+                515,
+                170
+              ],
+              [
+                415,
+                170
+              ]
+            ],
+            "fill": "#7ee78755",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 465.0,
+            "y": 135.5,
+            "t": "TTH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                555,
+                80
+              ],
+              [
+                655,
+                80
+              ],
+              [
+                655,
+                170
+              ],
+              [
+                555,
+                170
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 605.0,
+            "y": 135.5,
+            "t": "HHT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                555,
+                80
+              ],
+              [
+                655,
+                80
+              ],
+              [
+                655,
+                170
+              ],
+              [
+                555,
+                170
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 605.0,
+            "y": 135.5,
+            "t": "HHT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                670,
+                80
+              ],
+              [
+                770,
+                80
+              ],
+              [
+                770,
+                170
+              ],
+              [
+                670,
+                170
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 720.0,
+            "y": 135.5,
+            "t": "HTH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                670,
+                80
+              ],
+              [
+                770,
+                80
+              ],
+              [
+                770,
+                170
+              ],
+              [
+                670,
+                170
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 720.0,
+            "y": 135.5,
+            "t": "HTH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                785,
+                80
+              ],
+              [
+                885,
+                80
+              ],
+              [
+                885,
+                170
+              ],
+              [
+                785,
+                170
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 835.0,
+            "y": 135.5,
+            "t": "THH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                785,
+                80
+              ],
+              [
+                885,
+                80
+              ],
+              [
+                885,
+                170
+              ],
+              [
+                785,
+                170
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 835.0,
+            "y": 135.5,
+            "t": "THH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                900,
+                80
+              ],
+              [
+                1000,
+                80
+              ],
+              [
+                1000,
+                170
+              ],
+              [
+                900,
+                170
+              ]
+            ],
+            "fill": "#ffffff0a",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 950.0,
+            "y": 135.5,
+            "t": "HHH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                900,
+                80
+              ],
+              [
+                1000,
+                80
+              ],
+              [
+                1000,
+                170
+              ],
+              [
+                900,
+                170
+              ]
+            ],
+            "fill": "#4fd1ff55",
+            "stroke": "#4fd1ff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 950.0,
+            "y": 135.5,
+            "t": "HHH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 95,
+            "y": 220,
+            "t": "A: no head",
+            "color": "#ff6b6b",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 350,
+            "y": 220,
+            "t": "B: exactly one head",
+            "color": "#7ee787",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 777,
+            "y": 220,
+            "t": "C: at least two heads",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 300,
+            "t": "A ∪ B ∪ C = S:  exhaustive",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 350,
+            "t": "No overlaps:  mutually exclusive",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Events are exhaustive if, together, they cover the whole sample space, so at least one of them must happen every time. On a die, one two three, three four, and five six are exhaustive.",
+          "show": "Union = S → *exhaustive*",
+          "tone": "key",
+          "audio": "videos/M11-14-01-EN/audio/s07_l00.mp3",
+          "seconds": 12.864
+        },
+        {
+          "say": "Toss three coins. A is no head, B is exactly one head, and C is at least two heads.",
+          "show": "A, B, C for three coins",
+          "audio": "videos/M11-14-01-EN/audio/s07_l01.mp3",
+          "seconds": 6.216
+        },
+        {
+          "say": "Together they cover all eight outcomes, so they are exhaustive. And no two share an outcome, so they are also mutually exclusive: a set of mutually exclusive and exhaustive events.",
+          "show": "Mutually exclusive *and* exhaustive",
+          "tone": "key",
+          "audio": "videos/M11-14-01-EN/audio/s07_l02.mp3",
+          "seconds": 12.048
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Event = subset of S",
+          "∅ impossible,  S sure;  simple vs compound",
+          "not A = A′,  A or B = A ∪ B,  A and B = A ∩ B",
+          "Exclusive: disjoint;  exhaustive: union = S"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. An event is any subset of the sample space. The empty set is impossible, S is sure, one point is simple and more points are compound. Not A, A or B, and A and B are the complement, union and intersection. Mutually exclusive events can't happen together, and exhaustive events cover the whole sample space.",
+          "show": "Events, *summed up*",
+          "tone": "quick",
+          "audio": "videos/M11-14-01-EN/audio/s08_l00.mp3",
+          "seconds": 19.68
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next, we give events numbers: probability from axioms, and the not, and, or rules.",
+          "show": "Next: *probability rules*",
+          "audio": "videos/M11-14-01-EN/audio/s09_l00.mp3",
+          "seconds": 6.432
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-14-01-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

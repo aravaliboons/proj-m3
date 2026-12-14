@@ -1,0 +1,334 @@
+{
+ "id": "M11-07-02-EN",
+ "format": "long",
+ "title": "1.01 to a Million vs 10000: Binomial Theorem Decides",
+ "sources": [
+  "NCERT Mathematics Class XI, Binomial Theorem (kemh107, Reprint 2026-27): binomial theorem (a + b)^n = sum nCr a^(n-r) b^r; (x - y)^n with alternating signs; (1 + x)^n = nC0 + nC1 x + ... + nCn x^n; Example 1 (x^2 + 3/x)^4 = x^8 + 12x^5 + 54x^2 + 108/x + 81/x^4; Example 2 (98)^5: 98 = 100 - 2, 5C0 (100)^5 - 5C1 (100)^4 2 + 5C2 (100)^3 2^2 - 5C3 (100)^2 2^3 + 5C4 (100) 2^4 - 5C5 2^5 = 10000000000 - 5 x 100000000 x 2 + 10 x 1000000 x 4 - 10 x 10000 x 8 + 5 x 100 x 16 - 32 = 10040008000 - 1000800032 = 9039207968; Example 3 which is larger (1.01)^1000000 or 10,000: (1 + 0.01)^1000000 = 1 + 1000000 x 0.01 + other positive terms = 1 + 10000 + other positive terms > 10000; Example 4 6^n - 5n always leaves remainder 1 when divided by 25: (1 + 5)^n = 1 + 5n + 5^2 nC2 + ... + 5^n, so 6^n - 5n = 1 + 25(nC2 + 5 nC3 + ... + 5^(n-2)) = 25k + 1; introduction: higher powers like (98)^5 are difficult by repeated multiplication"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "A tiny number, a huge power",
+   "data": {
+    "emoji": "🧮"
+   },
+   "lines": [
+    {
+     "say": "One point zero one is barely more than one. Raise it to the power one million. Is the answer bigger than ten thousand? You don't need a calculator, just two terms of the binomial theorem.",
+     "show": "1.01¹⁰⁰⁰⁰⁰⁰  vs  *10000?*",
+     "tone": "question"
+    },
+    {
+     "say": "Hey friends, welcome back to CollegeLancer. Today we put the binomial theorem to work on some big number puzzles.",
+     "show": "Binomial theorem *at work*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Our tool",
+   "data": {
+    "formula": "(a + b)ⁿ = ⁿC₀aⁿ + ⁿC₁aⁿ⁻¹b + … + ⁿCₙbⁿ",
+    "size": 64,
+    "terms": [
+     [
+      "(a − b)ⁿ",
+      "signs alternate +, −, +, −"
+     ],
+     [
+      "Trick",
+      "split a number into an easy sum or difference"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "A quick reminder of the tool.",
+     "show": "The binomial theorem"
+    },
+    {
+     "say": "a plus b to the power n is the sum of n choose r, times a to the n minus r, times b to the r. If the second number is negative, the signs simply alternate: plus, minus, plus, minus.",
+     "show": "(a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "An old trick, a bigger power",
+   "data": {
+    "headers": [
+     "Number",
+     "Rewrite as"
+    ],
+    "rows": [
+     [
+      "98²",
+      "(100 − 2)²"
+     ],
+     [
+      "999³",
+      "(1000 − 1)³"
+     ],
+     [
+      "98⁵",
+      "(100 − 2)⁵"
+     ],
+     [
+      "101⁶",
+      "(100 + 1)⁶"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "You've already used this idea. Ninety eight squared is one hundred minus two, squared, and nine hundred ninety nine cubed is one thousand minus one, cubed.",
+     "show": "Squares and cubes: *done before*"
+    },
+    {
+     "say": "For powers like ninety eight to the five, or one hundred one to the six, repeated multiplication gets really tiring. That's exactly where the binomial theorem steps in.",
+     "show": "Higher powers: *binomial theorem*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "98 to the power five",
+   "data": {
+    "headers": [
+     "Term",
+     "Value"
+    ],
+    "rows": [
+     [
+      "⁵C₀ · 100⁵",
+      "+10000000000"
+     ],
+     [
+      "⁵C₁ · 100⁴ · 2",
+      "−1000000000"
+     ],
+     [
+      "⁵C₂ · 100³ · 2²",
+      "+40000000"
+     ],
+     [
+      "⁵C₃ · 100² · 2³",
+      "−800000"
+     ],
+     [
+      "⁵C₄ · 100 · 2⁴",
+      "+8000"
+     ],
+     [
+      "⁵C₅ · 2⁵",
+      "−32"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "footer": "10040008000 − 1000800032 = 9039207968"
+   },
+   "lines": [
+    {
+     "say": "First puzzle: ninety eight to the power five. Multiplying ninety eight by itself five times is painful. Instead, write ninety eight as one hundred minus two, because powers of one hundred and two are easy.",
+     "show": "98 = 100 − 2"
+    },
+    {
+     "say": "Now expand one hundred minus two, to the power five. The six terms are ten billion, minus one billion, plus forty million, minus eight hundred thousand, plus eight thousand, minus thirty two.",
+     "show": "Six easy terms"
+    },
+    {
+     "say": "Add the positive terms: ten billion forty million eight thousand. Take away the negative ones: one billion eight hundred thousand thirty two. The answer: nine billion, thirty nine million, two hundred seven thousand, nine hundred sixty eight.",
+     "show": "98⁵ = *9039207968*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "1.01 to the power a million",
+   "data": {
+    "steps": [
+     {
+      "text": "(1 + 0.01)¹⁰⁰⁰⁰⁰⁰",
+      "line": 0
+     },
+     {
+      "text": "1 + 1000000 × 0.01 + …",
+      "line": 1
+     },
+     {
+      "text": "1 + 10000 + positive terms",
+      "line": 2
+     },
+     {
+      "text": "> 10000",
+      "line": 2,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now the hook. Write one point zero one as one plus zero point zero one, and expand to the power one million.",
+     "show": "(1 + 0.01)¹⁰⁰⁰⁰⁰⁰"
+    },
+    {
+     "say": "The first term is one. The second is one million choose one, which is one million, times zero point zero one. That's ten thousand.",
+     "show": "1 + 1000000 × 0.01"
+    },
+    {
+     "say": "Every other term is positive too. So the total is one, plus ten thousand, plus more positive terms: definitely bigger than ten thousand. Two terms were enough to decide!",
+     "show": "*Bigger* than 10000",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Expand (x² + 3/x)⁴",
+   "data": {
+    "headers": [
+     "Term",
+     "Simplified"
+    ],
+    "rows": [
+     [
+      "⁴C₀ (x²)⁴",
+      "x⁸"
+     ],
+     [
+      "⁴C₁ (x²)³ (3/x)",
+      "12x⁵"
+     ],
+     [
+      "⁴C₂ (x²)² (3/x)²",
+      "54x²"
+     ],
+     [
+      "⁴C₃ (x²) (3/x)³",
+      "108/x"
+     ],
+     [
+      "⁴C₄ (3/x)⁴",
+      "81/x⁴"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "The theorem also handles awkward terms. Expand x squared plus three over x, to the power four. The coefficients are one, four, six, four, one, the powers of x squared fall, and the powers of three over x rise.",
+     "show": "Coefficients 1, 4, 6, 4, 1"
+    },
+    {
+     "say": "Simplify each term: x to the eight, plus twelve x to the five, plus fifty four x squared, plus one hundred eight over x, plus eighty one over x to the four.",
+     "show": "Five terms, simplified",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "A remainder that never changes",
+   "data": {
+    "steps": [
+     {
+      "text": "(1 + 5)ⁿ = 1 + 5n + 5²·ⁿC₂ + … + 5ⁿ",
+      "line": 0
+     },
+     {
+      "text": "6ⁿ − 5n = 1 + 25(ⁿC₂ + 5·ⁿC₃ + …)",
+      "line": 1
+     },
+     {
+      "text": "= 25k + 1",
+      "line": 2,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Last puzzle: show that six to the power n, minus five n, always leaves remainder one when divided by twenty five. Write six as one plus five, and expand.",
+     "show": "6ⁿ = (1 + 5)ⁿ"
+    },
+    {
+     "say": "One plus five, to the n, is one, plus five n, plus five squared times n choose two, plus higher powers of five. Subtract five n from both sides.",
+     "show": "6ⁿ − 5n = 1 + 5²(…)"
+    },
+    {
+     "say": "Everything left after the one has a factor of five squared, that is twenty five. So six to the n minus five n equals twenty five k plus one, for a natural number k. The remainder is always one.",
+     "show": "6ⁿ − 5n = 25k + *1*",
+     "tone": "key"
+    },
+    {
+     "say": "Quick check with n equal to two: thirty six minus ten is twenty six, which is twenty five plus one.",
+     "show": "n = 2:  36 − 10 = 26 = 25 + 1"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "98 = 100 − 2:  98⁵ = 9039207968",
+     "1.01¹⁰⁰⁰⁰⁰⁰ > 10000",
+     "Awkward terms: expand, then simplify",
+     "6ⁿ − 5n = 25k + 1"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Split an awkward number into an easy sum or difference, like one hundred minus two. Expand with the binomial theorem and add the terms. Sometimes the first two terms alone settle a comparison, and the theorem can even prove divisibility facts.",
+     "show": "Big numbers, made easy",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next up: sequences, and the patterns hiding in lists of numbers.",
+     "show": "Next: *sequences*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

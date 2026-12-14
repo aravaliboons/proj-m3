@@ -1,0 +1,836 @@
+{
+  "id": "M11-07-01-EN",
+  "format": "long",
+  "title": "Expand (a + b) to Any Power: Pascal's Triangle",
+  "sources": [
+    "NCERT Mathematics Class XI, Binomial Theorem (kemh107, Reprint 2026-27): introduction: (98)^2 = (100 - 2)^2, (999)^3; higher powers like (98)^5, (101)^6 are difficult by repeated multiplication; expansions (a + b)^0 = 1, (a + b)^1, (a + b)^2 = a^2 + 2ab + b^2, (a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3, (a + b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4; observations: number of terms is one more than the index; powers of a decrease by 1 and of b increase by 1; sum of indices equals the index; coefficient pattern: adding 1's of row 1 gives 2 of row 2 etc., 1 at the beginning and end of each row; Pascal's triangle, also known as Meru Prastara by Pingla; (2x + 3y)^5 with row 1 5 10 10 5 1 = 32x^5 + 240x^4y + 720x^3y^2 + 1080x^2y^3 + 810xy^4 + 243y^5; rows rewritten as nC0 ... nCn; row for index 7 is 7C0 ... 7C7; binomial theorem (a + b)^n = nC0 a^n + nC1 a^(n-1) b + ... + nCn b^n, proof by mathematical induction; (x + 2)^6 = x^6 + 12x^5 + 60x^4 + 160x^3 + 240x^2 + 192x + 64; binomial coefficients; n + 1 terms; special cases (x - y)^n with alternating signs, (x - 2y)^5 = x^5 - 10x^4y + 40x^3y^2 - 80x^2y^3 + 80xy^4 - 32y^5; (1 + x)^n; x = 1 gives 2^n = nC0 + nC1 + ... + nCn"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Power seven, by hand?",
+      "data": {
+        "emoji": "🔺"
+      },
+      "lines": [
+        {
+          "say": "a plus b, squared? Easy. Cubed? You probably remember. But a plus b to the power seven? Multiplying it out would take ages. A simple triangle of numbers does most of the work for you.",
+          "show": "(a + b)⁷ *without multiplying?*",
+          "tone": "question",
+          "audio": "videos/M11-07-01-EN/audio/s00_l00.mp3",
+          "seconds": 12.984
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer. Let's build Pascal's triangle and reach the binomial theorem.",
+          "show": "Pascal's triangle → *binomial theorem*",
+          "audio": "videos/M11-07-01-EN/audio/s00_l01.mp3",
+          "seconds": 6.432
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Expansions you know",
+      "data": {
+        "headers": [
+          "Power",
+          "Expansion"
+        ],
+        "rows": [
+          [
+            "(a + b)⁰",
+            "1"
+          ],
+          [
+            "(a + b)¹",
+            "a + b"
+          ],
+          [
+            "(a + b)²",
+            "a² + 2ab + b²"
+          ],
+          [
+            "(a + b)³",
+            "a³ + 3a²b + 3ab² + b³"
+          ],
+          [
+            "(a + b)⁴",
+            "a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here are the first few powers of a plus b. To the power zero, it's one. To the power one, a plus b. Squared, a squared plus two a b plus b squared.",
+          "show": "(a + b)² = a² + 2ab + b²",
+          "audio": "videos/M11-07-01-EN/audio/s01_l00.mp3",
+          "seconds": 10.992
+        },
+        {
+          "say": "Cubed: a cubed plus three a squared b plus three a b squared plus b cubed. And to the power four, multiply once more by a plus b: a to the four, plus four a cubed b, plus six a squared b squared, plus four a b cubed, plus b to the four.",
+          "show": "Up to power *four*",
+          "audio": "videos/M11-07-01-EN/audio/s01_l01.mp3",
+          "seconds": 17.28
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Three patterns",
+      "data": {
+        "bullets": [
+          "Number of terms = index + 1",
+          "Power of a falls by 1, power of b rises by 1",
+          "In each term, the powers add up to the index"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Look closely and three patterns appear. First, the number of terms is always one more than the power.",
+          "show": "Terms = power + 1",
+          "audio": "videos/M11-07-01-EN/audio/s02_l00.mp3",
+          "seconds": 6.36
+        },
+        {
+          "say": "Second, the power of a goes down by one in each term, while the power of b goes up by one.",
+          "show": "a's power ↓,  b's power ↑",
+          "audio": "videos/M11-07-01-EN/audio/s02_l01.mp3",
+          "seconds": 5.592
+        },
+        {
+          "say": "Third, in every term, the powers of a and b add up to the power of a plus b. In a squared b squared, for example, two plus two is four.",
+          "show": "Powers always add to *n*",
+          "tone": "key",
+          "audio": "videos/M11-07-01-EN/audio/s02_l02.mp3",
+          "seconds": 10.944
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Pascal's triangle",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 560.0,
+            "y": 70,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 148,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 148,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 455.0,
+            "y": 226,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 560.0,
+            "y": 226,
+            "t": "2",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 560.0,
+            "y": 226,
+            "t": "2",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 665.0,
+            "y": 226,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 402.5,
+            "y": 304,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 304,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 304,
+            "t": "3",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 304,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 304,
+            "t": "3",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 717.5,
+            "y": 304,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 350.0,
+            "y": 382,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 455.0,
+            "y": 382,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 560.0,
+            "y": 382,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 665.0,
+            "y": 382,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 770.0,
+            "y": 382,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 297.5,
+            "y": 460,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 402.5,
+            "y": 460,
+            "t": "5",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 460,
+            "t": "10",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 460,
+            "t": "10",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 460,
+            "t": "10",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 460,
+            "t": "10",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 717.5,
+            "y": 460,
+            "t": "5",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 822.5,
+            "y": 460,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 70,
+            "t": "n = 0",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 148,
+            "t": "n = 1",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 226,
+            "t": "n = 2",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 304,
+            "t": "n = 3",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 382,
+            "t": "n = 4",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 460,
+            "t": "n = 5",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 3,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 520,
+            "t": "1   5   10   10   5   1  →  (a + b)⁵",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 3
+          }
+        ],
+        "view": [
+          1000,
+          550
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now write down just the coefficients, one row for each power. Each row starts and ends with one.",
+          "show": "1 at both ends",
+          "audio": "videos/M11-07-01-EN/audio/s03_l00.mp3",
+          "seconds": 5.712
+        },
+        {
+          "say": "And here's the trick: adding the one and one of the row above gives the two below it. Adding one and two gives three, two and one gives three again.",
+          "show": "Add the two numbers above",
+          "audio": "videos/M11-07-01-EN/audio/s03_l01.mp3",
+          "seconds": 8.664
+        },
+        {
+          "say": "Keep going: one, four, six, four, one. This array is called Pascal's triangle, after the French mathematician Blaise Pascal. It was also known as Meru Prastara, given by Pingla.",
+          "show": "Meru Prastara: *Pascal's triangle*",
+          "tone": "key",
+          "audio": "videos/M11-07-01-EN/audio/s03_l02.mp3",
+          "seconds": 14.304
+        },
+        {
+          "say": "The row for power five is one, five, ten, ten, five, one. Notice each ten is the sum of the four and six above it.",
+          "show": "Row 5: 1 5 10 10 5 1",
+          "audio": "videos/M11-07-01-EN/audio/s03_l03.mp3",
+          "seconds": 8.928
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Using a row",
+      "data": {
+        "formula": "(2x + 3y)⁵ = 32x⁵ + 240x⁴y + 720x³y² + 1080x²y³ + 810xy⁴ + 243y⁵",
+        "size": 46,
+        "terms": [
+          [
+            "Row used",
+            "1  5  10  10  5  1"
+          ],
+          [
+            "Problem",
+            "power 12 needs every row up to 12"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's use that row to expand two x plus three y, to the power five. Follow the three patterns: the power of two x falls from five to zero, the power of three y rises from zero to five, and the coefficients come from the row.",
+          "show": "Coefficients 1, 5, 10, 10, 5, 1",
+          "audio": "videos/M11-07-01-EN/audio/s04_l00.mp3",
+          "seconds": 14.016
+        },
+        {
+          "say": "Working out each term gives thirty two x to the five, plus two hundred forty x to the four y, plus seven hundred twenty x cubed y squared, plus one thousand eighty x squared y cubed, plus eight hundred ten x y to the four, plus two hundred forty three y to the five.",
+          "show": "(2x + 3y)⁵ expanded",
+          "tone": "key",
+          "audio": "videos/M11-07-01-EN/audio/s04_l01.mp3",
+          "seconds": 18.504
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The triangle in disguise",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 80,
+            "t": "⁰C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 445.0,
+            "y": 175,
+            "t": "¹C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 595.0,
+            "y": 175,
+            "t": "¹C₁",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 370.0,
+            "y": 270,
+            "t": "²C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 270,
+            "t": "²C₁",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 670.0,
+            "y": 270,
+            "t": "²C₂",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 295.0,
+            "y": 365,
+            "t": "³C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 445.0,
+            "y": 365,
+            "t": "³C₁",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 595.0,
+            "y": 365,
+            "t": "³C₂",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 745.0,
+            "y": 365,
+            "t": "³C₃",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 220.0,
+            "y": 460,
+            "t": "⁴C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 370.0,
+            "y": 460,
+            "t": "⁴C₁",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 460,
+            "t": "⁴C₂",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 670.0,
+            "y": 460,
+            "t": "⁴C₃",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 820.0,
+            "y": 460,
+            "t": "⁴C₄",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 520,
+            "t": "⁷C₀  ⁷C₁  ⁷C₂  ⁷C₃  ⁷C₄  ⁷C₅  ⁷C₆  ⁷C₇",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1
+          }
+        ],
+        "view": [
+          1000,
+          550
+        ]
+      },
+      "lines": [
+        {
+          "say": "For power twelve, you'd have to write out every row up to twelve. There's a shortcut: the numbers in the triangle are exactly the combinations n choose r. Row n reads n choose zero, n choose one, and so on up to n choose n.",
+          "show": "Entries = *ⁿCᵣ*",
+          "tone": "key",
+          "audio": "videos/M11-07-01-EN/audio/s05_l00.mp3",
+          "seconds": 14.928
+        },
+        {
+          "say": "So you can write any row directly. The row for power seven is seven choose zero, seven choose one, all the way to seven choose seven.",
+          "show": "Row 7: ⁷C₀ … ⁷C₇",
+          "audio": "videos/M11-07-01-EN/audio/s05_l01.mp3",
+          "seconds": 7.968
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The binomial theorem",
+      "data": {
+        "formula": "(a + b)ⁿ = ⁿC₀aⁿ + ⁿC₁aⁿ⁻¹b + ⁿC₂aⁿ⁻²b² + … + ⁿCₙbⁿ",
+        "size": 50,
+        "terms": [
+          [
+            "ⁿCᵣ",
+            "binomial coefficients"
+          ],
+          [
+            "Number of terms",
+            "n + 1"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Putting it all together gives the binomial theorem, for any positive integer n.",
+          "show": "For any positive integer n",
+          "audio": "videos/M11-07-01-EN/audio/s06_l00.mp3",
+          "seconds": 4.704
+        },
+        {
+          "say": "a plus b to the power n equals n choose zero a to the n, plus n choose one a to the n minus one b, plus n choose two a to the n minus two b squared, and so on, up to n choose n b to the n. It's proved using mathematical induction.",
+          "show": "(a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ",
+          "tone": "key",
+          "audio": "videos/M11-07-01-EN/audio/s06_l01.mp3",
+          "seconds": 16.632
+        },
+        {
+          "say": "The numbers n choose r here are called binomial coefficients, and there are n plus one terms.",
+          "show": "*Binomial coefficients*",
+          "audio": "videos/M11-07-01-EN/audio/s06_l02.mp3",
+          "seconds": 5.592
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Expand (x + 2)⁶",
+      "data": {
+        "steps": [
+          {
+            "text": "(x + 2)⁶",
+            "line": 0
+          },
+          {
+            "text": "⁶C₀x⁶ + ⁶C₁x⁵·2 + ⁶C₂x⁴·2² + … + ⁶C₆·2⁶",
+            "line": 0
+          },
+          {
+            "text": "x⁶ + 12x⁵ + 60x⁴ + 160x³ + 240x² + 192x + 64",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Try x plus two, to the power six. The coefficients are six choose zero up to six choose six, and the powers of two rise from zero to six.",
+          "show": "⁶C₀x⁶ + ⁶C₁x⁵·2 + …",
+          "audio": "videos/M11-07-01-EN/audio/s07_l00.mp3",
+          "seconds": 9.144
+        },
+        {
+          "say": "The result: x to the six, plus twelve x to the five, plus sixty x to the four, plus one hundred sixty x cubed, plus two hundred forty x squared, plus one hundred ninety two x, plus sixty four.",
+          "show": "(x + 2)⁶ expanded",
+          "tone": "key",
+          "audio": "videos/M11-07-01-EN/audio/s07_l01.mp3",
+          "seconds": 14.112
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Special cases",
+      "data": {
+        "headers": [
+          "Case",
+          "Result"
+        ],
+        "rows": [
+          [
+            "(x − 2y)⁵",
+            "x⁵ − 10x⁴y + 40x³y² − 80x²y³ + 80xy⁴ − 32y⁵"
+          ],
+          [
+            "(1 + x)ⁿ",
+            "ⁿC₀ + ⁿC₁x + ⁿC₂x² + … + ⁿCₙxⁿ"
+          ],
+          [
+            "x = 1",
+            "2ⁿ = ⁿC₀ + ⁿC₁ + … + ⁿCₙ"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Put minus y in place of b, and the signs alternate: plus, minus, plus, minus. For example, x minus two y, to the power five, is x to the five, minus ten x to the four y, plus forty x cubed y squared, minus eighty x squared y cubed, plus eighty x y to the four, minus thirty two y to the five.",
+          "show": "(x − y)ⁿ: signs *alternate*",
+          "audio": "videos/M11-07-01-EN/audio/s08_l00.mp3",
+          "seconds": 21.456
+        },
+        {
+          "say": "With a equal to one and b equal to x, one plus x to the n is the sum of n choose r times x to the r. Put x equal to one, and the whole row adds up to two to the power n.",
+          "show": "Row sum = 2ⁿ",
+          "tone": "key",
+          "audio": "videos/M11-07-01-EN/audio/s08_l01.mp3",
+          "seconds": 11.664
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Inside entry = sum of the two above",
+          "Row n: ⁿC₀, ⁿC₁, …, ⁿCₙ",
+          "(a + b)ⁿ has n + 1 terms",
+          "Powers add up to n in every term"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Each row of Pascal's triangle starts and ends with one, and every inside number is the sum of the two above it. Those numbers are n choose r. The binomial theorem uses them to expand a plus b to any positive power n, in n plus one terms.",
+          "show": "Pascal and the binomial theorem",
+          "tone": "quick",
+          "audio": "videos/M11-07-01-EN/audio/s09_l00.mp3",
+          "seconds": 15.024
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next, the theorem cracks some big number puzzles.",
+          "show": "Next: *big numbers*",
+          "audio": "videos/M11-07-01-EN/audio/s10_l00.mp3",
+          "seconds": 3.408
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-07-01-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

@@ -1,0 +1,1315 @@
+{
+ "id": "M11-12-04-EN",
+ "format": "long",
+ "title": "Sum, Product, Quotient: Rules for Derivatives",
+ "sources": [
+  "NCERT Mathematics Class XI, Limits and Derivatives (kemh112, Reprint 2026-27): 12.5.1 Theorem 5 (algebra of derivatives): derivative of sum = sum of derivatives, of difference = difference; product rule d/dx[f.g] = f'.g + f.g'; quotient rule d/dx[f/g] = (f'g - fg')/g^2 (denominator non-zero); (uv)' = u'v + uv' (Leibnitz rule / product rule), (u/v)' = (u'v - uv')/v^2; derivative of x is 1 (lim (x + h - x)/h = 1); 10x = x + ... + x (ten terms) gives 10; by product rule (10x)' = 0.x + 10.1 = 10; (x.x)' = 1.x + x.1 = 2x; Theorem 6: derivative of x^n is n x^(n-1) for positive integer n: (x + h)^n - x^n = h(n x^(n-1) + ... + h^(n-1)) by the binomial theorem; remark: true for all real powers (not proved here); Theorem 7: polynomial derivative term by term; Example 13: 6x^100 - x^55 + x -> 600x^99 - 55x^54 + 1; Example 14: 1 + x + x^2 + ... + x^50 at x = 1: 1 + 2 + ... + 50 = (50)(51)/2 = 1275; Example 15: (x + 1)/x, u = x + 1, v = x: (1.x - (x + 1).1)/x^2 = -1/x^2; Example 16: derivative of sin x = cos x (using sin A - sin B, lim cos(x + h/2) . lim sin(h/2)/(h/2)); summary: d/dx cos x = -sin x; Example 17: derivative of tan x = sec^2 x; Example 18: sin^2 x by Leibnitz rule: cos x sin x + sin x cos x = 2 sin x cos x = sin 2x"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Rules, not limits",
+   "data": {
+    "emoji": "🧮"
+   },
+   "lines": [
+    {
+     "say": "Working out every derivative from the limit definition is slow and messy. What if a handful of rules could do the work for you, for sums, products and quotients alike?",
+     "show": "Skip the limit, *use the rules*",
+     "tone": "question"
+    },
+    {
+     "say": "Welcome to CollegeLancer, friends. In this lesson: the algebra of derivatives, the power rule, polynomials, and the derivatives of sine, cos and tan.",
+     "show": "The *derivative rules*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Algebra of derivatives",
+   "data": {
+    "headers": [
+     "Rule",
+     "Derivative"
+    ],
+    "rows": [
+     [
+      "Sum, difference",
+      "(u ± v)′ = u′ ± v′"
+     ],
+     [
+      "Product (Leibnitz)",
+      "(uv)′ = u′v + uv′"
+     ],
+     [
+      "Quotient (v ≠ 0)",
+      "(u/v)′ = (u′v − uv′) / v²"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let u and v be two functions with derivatives. The derivative of a sum is the sum of the derivatives, and the derivative of a difference is the difference.",
+     "show": "(u ± v)′ = u′ ± v′",
+     "tone": "key"
+    },
+    {
+     "say": "Products are trickier. The derivative of u v is u dash v plus u v dash. This is the product rule, also called the Leibnitz rule.",
+     "show": "(uv)′ = u′v + uv′",
+     "tone": "key"
+    },
+    {
+     "say": "And for a quotient, u over v, the derivative is u dash v minus u v dash, all over v squared, wherever v is not zero.",
+     "show": "(u/v)′ = (u′v − uv′)/v²",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Warm-ups",
+   "data": {
+    "bullets": [
+     "(x)′ = 1",
+     "(10x)′ = 1 + 1 + … + 1 = 10",
+     "(x · x)′ = 1·x + x·1 = 2x"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "First, the derivative of x itself: x plus h minus x, over h, is just one. So the derivative of x is one.",
+     "show": "d/dx (x) = *1*"
+    },
+    {
+     "say": "Ten x is x plus x plus and so on, ten terms, so by the sum rule its derivative is one plus one, ten times: ten. The product rule agrees: the constant ten has derivative zero, so we get zero times x plus ten times one, which is ten.",
+     "show": "d/dx (10x) = *10*"
+    },
+    {
+     "say": "And x squared is x times x. The product rule gives one times x plus x times one: two x, the same answer as the first principle.",
+     "show": "d/dx (x · x) = *2x*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The power rule",
+   "data": {
+    "formula": "d/dx (xⁿ) = n xⁿ⁻¹",
+    "size": 120,
+    "terms": [
+     [
+      "Proof",
+      "(x + h)ⁿ − xⁿ = h(n xⁿ⁻¹ + … + hⁿ⁻¹)"
+     ],
+     [
+      "Holds for",
+      "every real power n"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "These all fit one pattern, the power rule.",
+     "show": "One *pattern*"
+    },
+    {
+     "say": "For any positive integer n, the derivative of x to the power n is n times x to the power n minus one. The binomial theorem shows why: x plus h to the n, minus x to the n, is h times n x to the n minus one, plus terms that still contain h. Divide by h, let h go to zero, and only n x to the n minus one survives.",
+     "show": "d/dx (xⁿ) = n xⁿ⁻¹",
+     "tone": "key"
+    },
+    {
+     "say": "In fact the rule holds for every real power n, though we won't prove that here.",
+     "show": "True for *all real n*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Polynomials, term by term",
+   "data": {
+    "bullets": [
+     "(6x¹⁰⁰ − x⁵⁵ + x)′ = 600x⁹⁹ − 55x⁵⁴ + 1",
+     "(1 + x + x² + … + x⁵⁰)′ = 1 + 2x + … + 50x⁴⁹",
+     "At x = 1:  1 + 2 + … + 50 = 1275"
+    ],
+    "bulletLines": [
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Combine the power rule with the sum rule, and any polynomial can be differentiated term by term.",
+     "show": "Term by *term*",
+     "tone": "key"
+    },
+    {
+     "say": "For example, six x to the hundred, minus x to the fifty five, plus x, has derivative six hundred x to the ninety nine, minus fifty five x to the fifty four, plus one.",
+     "show": "600x⁹⁹ − 55x⁵⁴ + 1"
+    },
+    {
+     "say": "Another: the derivative of one plus x plus x squared, all the way to x to the fifty, is one plus two x plus three x squared and so on, up to fifty x to the forty nine. At x equals one, that's one plus two plus three, up to fifty: fifty times fifty one over two, which is twelve seventy five.",
+     "show": "At x = 1:  *1275*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "The quotient rule in action",
+   "data": {
+    "bullets": [
+     "u′ = 1,  v′ = 1",
+     "(u′v − uv′)/v² = [x − (x + 1)] / x²",
+     "= −1/x²"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Find the derivative of x plus one, over x, for x not zero. Let u be x plus one and v be x, so u dash and v dash are both one.",
+     "show": "u = x + 1,  v = x"
+    },
+    {
+     "say": "The quotient rule gives one times x, minus x plus one times one, over x squared. The top simplifies to minus one, so the derivative is minus one over x squared.",
+     "show": "= *−1/x²*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Sine, cos and tan",
+   "data": {
+    "headers": [
+     "f(x)",
+     "f′(x)"
+    ],
+    "rows": [
+     [
+      "sin x",
+      "cos x"
+     ],
+     [
+      "cos x",
+      "−sin x"
+     ],
+     [
+      "tan x",
+      "sec² x"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "From the first principle, the derivative of sine x comes out as cos x. The proof turns sine of x plus h minus sine x into a product, and uses the limit of sine theta over theta, which is one.",
+     "show": "(sin x)′ = *cos x*",
+     "tone": "key"
+    },
+    {
+     "say": "In the same way, the derivative of cos x is minus sine x. Mind the minus sign!",
+     "show": "(cos x)′ = *−sin x*",
+     "tone": "emph"
+    },
+    {
+     "say": "And the derivative of tan x works out to one over cos squared x: sec squared x.",
+     "show": "(tan x)′ = *sec² x*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "The slope of sine",
+   "data": {
+    "xLabel": "x",
+    "yLabel": "y",
+    "originX": 0.0,
+    "originY": 0.5,
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        0.5
+       ],
+       [
+        0.0083,
+        0.5209
+       ],
+       [
+        0.0167,
+        0.5418
+       ],
+       [
+        0.025,
+        0.5626
+       ],
+       [
+        0.0333,
+        0.5832
+       ],
+       [
+        0.0417,
+        0.6035
+       ],
+       [
+        0.05,
+        0.6236
+       ],
+       [
+        0.0583,
+        0.6433
+       ],
+       [
+        0.0667,
+        0.6627
+       ],
+       [
+        0.075,
+        0.6816
+       ],
+       [
+        0.0833,
+        0.7
+       ],
+       [
+        0.0917,
+        0.7179
+       ],
+       [
+        0.1,
+        0.7351
+       ],
+       [
+        0.1083,
+        0.7517
+       ],
+       [
+        0.1167,
+        0.7677
+       ],
+       [
+        0.125,
+        0.7828
+       ],
+       [
+        0.1333,
+        0.7973
+       ],
+       [
+        0.1417,
+        0.8109
+       ],
+       [
+        0.15,
+        0.8236
+       ],
+       [
+        0.1583,
+        0.8355
+       ],
+       [
+        0.1667,
+        0.8464
+       ],
+       [
+        0.175,
+        0.8564
+       ],
+       [
+        0.1833,
+        0.8654
+       ],
+       [
+        0.1917,
+        0.8734
+       ],
+       [
+        0.2,
+        0.8804
+       ],
+       [
+        0.2083,
+        0.8864
+       ],
+       [
+        0.2167,
+        0.8913
+       ],
+       [
+        0.225,
+        0.8951
+       ],
+       [
+        0.2333,
+        0.8978
+       ],
+       [
+        0.2417,
+        0.8995
+       ],
+       [
+        0.25,
+        0.9
+       ],
+       [
+        0.2583,
+        0.8995
+       ],
+       [
+        0.2667,
+        0.8978
+       ],
+       [
+        0.275,
+        0.8951
+       ],
+       [
+        0.2833,
+        0.8913
+       ],
+       [
+        0.2917,
+        0.8864
+       ],
+       [
+        0.3,
+        0.8804
+       ],
+       [
+        0.3083,
+        0.8734
+       ],
+       [
+        0.3167,
+        0.8654
+       ],
+       [
+        0.325,
+        0.8564
+       ],
+       [
+        0.3333,
+        0.8464
+       ],
+       [
+        0.3417,
+        0.8355
+       ],
+       [
+        0.35,
+        0.8236
+       ],
+       [
+        0.3583,
+        0.8109
+       ],
+       [
+        0.3667,
+        0.7973
+       ],
+       [
+        0.375,
+        0.7828
+       ],
+       [
+        0.3833,
+        0.7677
+       ],
+       [
+        0.3917,
+        0.7517
+       ],
+       [
+        0.4,
+        0.7351
+       ],
+       [
+        0.4083,
+        0.7179
+       ],
+       [
+        0.4167,
+        0.7
+       ],
+       [
+        0.425,
+        0.6816
+       ],
+       [
+        0.4333,
+        0.6627
+       ],
+       [
+        0.4417,
+        0.6433
+       ],
+       [
+        0.45,
+        0.6236
+       ],
+       [
+        0.4583,
+        0.6035
+       ],
+       [
+        0.4667,
+        0.5832
+       ],
+       [
+        0.475,
+        0.5626
+       ],
+       [
+        0.4833,
+        0.5418
+       ],
+       [
+        0.4917,
+        0.5209
+       ],
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.5083,
+        0.4791
+       ],
+       [
+        0.5167,
+        0.4582
+       ],
+       [
+        0.525,
+        0.4374
+       ],
+       [
+        0.5333,
+        0.4168
+       ],
+       [
+        0.5417,
+        0.3965
+       ],
+       [
+        0.55,
+        0.3764
+       ],
+       [
+        0.5583,
+        0.3567
+       ],
+       [
+        0.5667,
+        0.3373
+       ],
+       [
+        0.575,
+        0.3184
+       ],
+       [
+        0.5833,
+        0.3
+       ],
+       [
+        0.5917,
+        0.2821
+       ],
+       [
+        0.6,
+        0.2649
+       ],
+       [
+        0.6083,
+        0.2483
+       ],
+       [
+        0.6167,
+        0.2323
+       ],
+       [
+        0.625,
+        0.2172
+       ],
+       [
+        0.6333,
+        0.2027
+       ],
+       [
+        0.6417,
+        0.1891
+       ],
+       [
+        0.65,
+        0.1764
+       ],
+       [
+        0.6583,
+        0.1645
+       ],
+       [
+        0.6667,
+        0.1536
+       ],
+       [
+        0.675,
+        0.1436
+       ],
+       [
+        0.6833,
+        0.1346
+       ],
+       [
+        0.6917,
+        0.1266
+       ],
+       [
+        0.7,
+        0.1196
+       ],
+       [
+        0.7083,
+        0.1136
+       ],
+       [
+        0.7167,
+        0.1087
+       ],
+       [
+        0.725,
+        0.1049
+       ],
+       [
+        0.7333,
+        0.1022
+       ],
+       [
+        0.7417,
+        0.1005
+       ],
+       [
+        0.75,
+        0.1
+       ],
+       [
+        0.7583,
+        0.1005
+       ],
+       [
+        0.7667,
+        0.1022
+       ],
+       [
+        0.775,
+        0.1049
+       ],
+       [
+        0.7833,
+        0.1087
+       ],
+       [
+        0.7917,
+        0.1136
+       ],
+       [
+        0.8,
+        0.1196
+       ],
+       [
+        0.8083,
+        0.1266
+       ],
+       [
+        0.8167,
+        0.1346
+       ],
+       [
+        0.825,
+        0.1436
+       ],
+       [
+        0.8333,
+        0.1536
+       ],
+       [
+        0.8417,
+        0.1645
+       ],
+       [
+        0.85,
+        0.1764
+       ],
+       [
+        0.8583,
+        0.1891
+       ],
+       [
+        0.8667,
+        0.2027
+       ],
+       [
+        0.875,
+        0.2172
+       ],
+       [
+        0.8833,
+        0.2323
+       ],
+       [
+        0.8917,
+        0.2483
+       ],
+       [
+        0.9,
+        0.2649
+       ],
+       [
+        0.9083,
+        0.2821
+       ],
+       [
+        0.9167,
+        0.3
+       ],
+       [
+        0.925,
+        0.3184
+       ],
+       [
+        0.9333,
+        0.3373
+       ],
+       [
+        0.9417,
+        0.3567
+       ],
+       [
+        0.95,
+        0.3764
+       ],
+       [
+        0.9583,
+        0.3965
+       ],
+       [
+        0.9667,
+        0.4168
+       ],
+       [
+        0.975,
+        0.4374
+       ],
+       [
+        0.9833,
+        0.4582
+       ],
+       [
+        0.9917,
+        0.4791
+       ],
+       [
+        1.0,
+        0.5
+       ]
+      ],
+      "label": "sin x",
+      "line": 0,
+      "labelAt": 0.25
+     },
+     {
+      "points": [
+       [
+        0.0,
+        0.9
+       ],
+       [
+        0.0083,
+        0.8995
+       ],
+       [
+        0.0167,
+        0.8978
+       ],
+       [
+        0.025,
+        0.8951
+       ],
+       [
+        0.0333,
+        0.8913
+       ],
+       [
+        0.0417,
+        0.8864
+       ],
+       [
+        0.05,
+        0.8804
+       ],
+       [
+        0.0583,
+        0.8734
+       ],
+       [
+        0.0667,
+        0.8654
+       ],
+       [
+        0.075,
+        0.8564
+       ],
+       [
+        0.0833,
+        0.8464
+       ],
+       [
+        0.0917,
+        0.8355
+       ],
+       [
+        0.1,
+        0.8236
+       ],
+       [
+        0.1083,
+        0.8109
+       ],
+       [
+        0.1167,
+        0.7973
+       ],
+       [
+        0.125,
+        0.7828
+       ],
+       [
+        0.1333,
+        0.7677
+       ],
+       [
+        0.1417,
+        0.7517
+       ],
+       [
+        0.15,
+        0.7351
+       ],
+       [
+        0.1583,
+        0.7179
+       ],
+       [
+        0.1667,
+        0.7
+       ],
+       [
+        0.175,
+        0.6816
+       ],
+       [
+        0.1833,
+        0.6627
+       ],
+       [
+        0.1917,
+        0.6433
+       ],
+       [
+        0.2,
+        0.6236
+       ],
+       [
+        0.2083,
+        0.6035
+       ],
+       [
+        0.2167,
+        0.5832
+       ],
+       [
+        0.225,
+        0.5626
+       ],
+       [
+        0.2333,
+        0.5418
+       ],
+       [
+        0.2417,
+        0.5209
+       ],
+       [
+        0.25,
+        0.5
+       ],
+       [
+        0.2583,
+        0.4791
+       ],
+       [
+        0.2667,
+        0.4582
+       ],
+       [
+        0.275,
+        0.4374
+       ],
+       [
+        0.2833,
+        0.4168
+       ],
+       [
+        0.2917,
+        0.3965
+       ],
+       [
+        0.3,
+        0.3764
+       ],
+       [
+        0.3083,
+        0.3567
+       ],
+       [
+        0.3167,
+        0.3373
+       ],
+       [
+        0.325,
+        0.3184
+       ],
+       [
+        0.3333,
+        0.3
+       ],
+       [
+        0.3417,
+        0.2821
+       ],
+       [
+        0.35,
+        0.2649
+       ],
+       [
+        0.3583,
+        0.2483
+       ],
+       [
+        0.3667,
+        0.2323
+       ],
+       [
+        0.375,
+        0.2172
+       ],
+       [
+        0.3833,
+        0.2027
+       ],
+       [
+        0.3917,
+        0.1891
+       ],
+       [
+        0.4,
+        0.1764
+       ],
+       [
+        0.4083,
+        0.1645
+       ],
+       [
+        0.4167,
+        0.1536
+       ],
+       [
+        0.425,
+        0.1436
+       ],
+       [
+        0.4333,
+        0.1346
+       ],
+       [
+        0.4417,
+        0.1266
+       ],
+       [
+        0.45,
+        0.1196
+       ],
+       [
+        0.4583,
+        0.1136
+       ],
+       [
+        0.4667,
+        0.1087
+       ],
+       [
+        0.475,
+        0.1049
+       ],
+       [
+        0.4833,
+        0.1022
+       ],
+       [
+        0.4917,
+        0.1005
+       ],
+       [
+        0.5,
+        0.1
+       ],
+       [
+        0.5083,
+        0.1005
+       ],
+       [
+        0.5167,
+        0.1022
+       ],
+       [
+        0.525,
+        0.1049
+       ],
+       [
+        0.5333,
+        0.1087
+       ],
+       [
+        0.5417,
+        0.1136
+       ],
+       [
+        0.55,
+        0.1196
+       ],
+       [
+        0.5583,
+        0.1266
+       ],
+       [
+        0.5667,
+        0.1346
+       ],
+       [
+        0.575,
+        0.1436
+       ],
+       [
+        0.5833,
+        0.1536
+       ],
+       [
+        0.5917,
+        0.1645
+       ],
+       [
+        0.6,
+        0.1764
+       ],
+       [
+        0.6083,
+        0.1891
+       ],
+       [
+        0.6167,
+        0.2027
+       ],
+       [
+        0.625,
+        0.2172
+       ],
+       [
+        0.6333,
+        0.2323
+       ],
+       [
+        0.6417,
+        0.2483
+       ],
+       [
+        0.65,
+        0.2649
+       ],
+       [
+        0.6583,
+        0.2821
+       ],
+       [
+        0.6667,
+        0.3
+       ],
+       [
+        0.675,
+        0.3184
+       ],
+       [
+        0.6833,
+        0.3373
+       ],
+       [
+        0.6917,
+        0.3567
+       ],
+       [
+        0.7,
+        0.3764
+       ],
+       [
+        0.7083,
+        0.3965
+       ],
+       [
+        0.7167,
+        0.4168
+       ],
+       [
+        0.725,
+        0.4374
+       ],
+       [
+        0.7333,
+        0.4582
+       ],
+       [
+        0.7417,
+        0.4791
+       ],
+       [
+        0.75,
+        0.5
+       ],
+       [
+        0.7583,
+        0.5209
+       ],
+       [
+        0.7667,
+        0.5418
+       ],
+       [
+        0.775,
+        0.5626
+       ],
+       [
+        0.7833,
+        0.5832
+       ],
+       [
+        0.7917,
+        0.6035
+       ],
+       [
+        0.8,
+        0.6236
+       ],
+       [
+        0.8083,
+        0.6433
+       ],
+       [
+        0.8167,
+        0.6627
+       ],
+       [
+        0.825,
+        0.6816
+       ],
+       [
+        0.8333,
+        0.7
+       ],
+       [
+        0.8417,
+        0.7179
+       ],
+       [
+        0.85,
+        0.7351
+       ],
+       [
+        0.8583,
+        0.7517
+       ],
+       [
+        0.8667,
+        0.7677
+       ],
+       [
+        0.875,
+        0.7828
+       ],
+       [
+        0.8833,
+        0.7973
+       ],
+       [
+        0.8917,
+        0.8109
+       ],
+       [
+        0.9,
+        0.8236
+       ],
+       [
+        0.9083,
+        0.8355
+       ],
+       [
+        0.9167,
+        0.8464
+       ],
+       [
+        0.925,
+        0.8564
+       ],
+       [
+        0.9333,
+        0.8654
+       ],
+       [
+        0.9417,
+        0.8734
+       ],
+       [
+        0.95,
+        0.8804
+       ],
+       [
+        0.9583,
+        0.8864
+       ],
+       [
+        0.9667,
+        0.8913
+       ],
+       [
+        0.975,
+        0.8951
+       ],
+       [
+        0.9833,
+        0.8978
+       ],
+       [
+        0.9917,
+        0.8995
+       ],
+       [
+        1.0,
+        0.9
+       ]
+      ],
+      "label": "cos x",
+      "line": 0,
+      "labelAt": 0.5,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Since a derivative is the slope of the tangent, the cos curve tells you the slope of the sine curve at every x.",
+     "show": "cos x = *slope* of sin x"
+    },
+    {
+     "say": "Where sine x rises most steeply, at zero, cos x is one. At the top of the sine wave, where the tangent is flat, cos x is zero. Where sine x falls, cos x is negative.",
+     "show": "Flat tangent → *cos x = 0*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Product rule on sin² x",
+   "data": {
+    "bullets": [
+     "(sin x · sin x)′ = cos x · sin x + sin x · cos x",
+     "= 2 sin x cos x = sin 2x"
+    ],
+    "bulletLines": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's finish with sine squared x. Write it as sine x times sine x and use the Leibnitz rule: cos x times sine x, plus sine x times cos x.",
+     "show": "sin x · sin x"
+    },
+    {
+     "say": "That's two sine x cos x, which is sine two x. So the derivative of sine squared x is sine two x.",
+     "show": "(sin² x)′ = *sin 2x*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "(u ± v)′ = u′ ± v′",
+     "(uv)′ = u′v + uv′;   (u/v)′ = (u′v − uv′)/v²",
+     "(xⁿ)′ = n xⁿ⁻¹",
+     "sin → cos,   cos → −sin,   tan → sec²"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Derivatives split over sums and differences. Products use u dash v plus u v dash, and quotients use u dash v minus u v dash over v squared. The power rule says x to the n gives n x to the n minus one, so polynomials go term by term. And sine x gives cos x, cos x gives minus sine x, and tan x gives sec squared x.",
+     "show": "Derivative rules, *recapped*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "That completes limits and derivatives. Next up: statistics, and how to measure the spread of data.",
+     "show": "Next: *measures of spread*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

@@ -1,0 +1,1920 @@
+{
+ "id": "M11-03-02-EN",
+ "format": "long",
+ "title": "Sine and Cosine From One Circle: Signs, Domains, Graphs",
+ "sources": [
+  "NCERT Mathematics Class XI, Trigonometric Functions (kemh103, Reprint 2026-27): 3.3 unit circle centred at the origin, P(a, b) on it with angle AOP = x radian (arc AP = x); cos x = a, sin x = b; OMP right triangle: OM^2 + MP^2 = OP^2, a^2 + b^2 = 1, cos^2 x + sin^2 x = 1; A, B, C, D = (1, 0), (0, 1), (-1, 0), (0, -1) at 0, pi/2, pi, 3pi/2: cos 0 = 1, sin 0 = 0, cos pi/2 = 0, sin pi/2 = 1, cos pi = -1, sin pi = 0, cos 3pi/2 = 0, sin 3pi/2 = -1, cos 2pi = 1, sin 2pi = 0; sin(2n pi + x) = sin x, cos(2n pi + x) = cos x; sin x = 0 iff x = n pi; cos x = 0 iff x = (2n + 1) pi/2; cosec x = 1/sin x (x != n pi), sec x = 1/cos x (x != (2n+1) pi/2), tan x = sin x/cos x, cot x = cos x/sin x; 1 + tan^2 x = sec^2 x, 1 + cot^2 x = cosec^2 x; values at 0, pi/6, pi/4, pi/3, pi/2: sin 0, 1/2, 1/sqrt2, sqrt3/2, 1; cos 1, sqrt3/2, 1/sqrt2, 1/2, 0; tan 0, 1/sqrt3, 1, sqrt3, not defined",
+  "3.3.1 Q at angle -x has coordinates (a, -b): cos(-x) = cos x, sin(-x) = -sin x; -1 <= cos x, sin x <= 1; signs: sin + in I, II, - in III, IV; cos + in I, IV; tan + in I, III; cosec like sin, sec like cos, cot like tan; 3.3.2 domain of sin, cos = R, range [-1, 1]; cosec: x != n pi, range y <= -1 or y >= 1; sec: x != (2n+1) pi/2, same range; tan: x != (2n+1) pi/2, range R; cot: x != n pi, range R; sin increases 0 to 1 in quadrant I, decreases 1 to 0 in II, 0 to -1 in III, increases -1 to 0 in IV; cos decreases 1 to 0 in I, 0 to -1 in II, increases -1 to 0 in III, 0 to 1 in IV; sin, cos, cosec, sec repeat after 2 pi, tan and cot after pi; Example 6: cos x = -3/5 in quadrant III: sec x = -5/3, sin^2 x = 16/25, sin x = -4/5, cosec x = -5/4, tan x = 4/3, cot x = 3/4; Example 8: sin 31pi/3 = sin(10 pi + pi/3) = sin pi/3 = sqrt3/2; Example 9: cos(-1710 deg) = cos(-1710 + 5 x 360) = cos 90 deg = 0"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Two functions, one circle",
+   "data": {
+    "emoji": "🎡"
+   },
+   "lines": [
+    {
+     "say": "Let one point run around a circle. Its height traces out sine, and its sideways position traces out cosine. How does one circle give us both?",
+     "show": "One circle → *sin and cos*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer! In this lesson: trigonometric functions from the unit circle, their signs, domains, ranges and graphs.",
+     "show": "The *unit circle* way"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Sine and cosine on the unit circle",
+   "data": {
+    "view": [
+     1000,
+     520
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        90,
+        260
+       ],
+       [
+        580,
+        260
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        580,
+        260
+       ],
+       [
+        554.4,
+        271.2
+       ],
+       [
+        554.4,
+        248.8
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        330,
+        490
+       ],
+       [
+        330,
+        30
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        330,
+        30
+       ],
+       [
+        341.2,
+        55.6
+       ],
+       [
+        318.8,
+        55.6
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "circle",
+      "cx": 330,
+      "cy": 260,
+      "r": 200,
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "O",
+      "x": 308,
+      "y": 294,
+      "size": 28,
+      "color": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "A (1, 0)",
+      "x": 540,
+      "y": 296,
+      "size": 26,
+      "color": "#b9c3ff",
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        330,
+        260
+       ],
+       [
+        458.6,
+        106.8
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 458.6,
+      "y": 106.8,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 10
+     },
+     {
+      "k": "text",
+      "t": "P (a, b)",
+      "x": 472.6,
+      "y": 90.8,
+      "size": 30,
+      "color": "#ffcc33",
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "arc",
+      "cx": 330,
+      "cy": 260,
+      "r": 55,
+      "a0": 0,
+      "a1": -50,
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "x",
+      "x": 400,
+      "y": 235,
+      "size": 30,
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        458.6,
+        106.8
+       ],
+       [
+        458.6,
+        260
+       ]
+      ],
+      "color": "#ffffff",
+      "w": 3,
+      "line": 1,
+      "dash": true
+     },
+     {
+      "k": "dot",
+      "x": 458.6,
+      "y": 260,
+      "color": "#ffffff",
+      "line": 1,
+      "r": 7
+     },
+     {
+      "k": "text",
+      "t": "M",
+      "x": 466.6,
+      "y": 296,
+      "size": 28,
+      "color": "#b9c3ff",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        330,
+        268
+       ],
+       [
+        458.6,
+        268
+       ]
+      ],
+      "color": "#7ee787",
+      "w": 7,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        466.6,
+        260
+       ],
+       [
+        466.6,
+        106.8
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 7,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "cos x = a",
+      "x": 720,
+      "y": 170,
+      "size": 50,
+      "color": "#7ee787",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "sin x = b",
+      "x": 720,
+      "y": 260,
+      "size": 50,
+      "color": "#ff6b6b",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "a² + b² = 1",
+      "x": 720,
+      "y": 370,
+      "size": 46,
+      "color": "#ffcc33",
+      "line": 2
+     }
+    ],
+    "tags": [
+     {
+      "t": "P(cos x, sin x) for every real x",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Draw a circle of radius one, centred at the origin. Start at A, one comma zero, and move along the circle by an arc of length x to the point P, a comma b. The angle A O P is x radians.",
+     "show": "Arc AP = *x*"
+    },
+    {
+     "say": "Now we define: cos x is a, the x-coordinate of P, and sin x is b, the y-coordinate of P. This works for every real number x, not just acute angles.",
+     "show": "cos x = a,  sin x = b",
+     "tone": "key"
+    },
+    {
+     "say": "Triangle O M P is right-angled, so O M squared plus M P squared equals O P squared: a squared plus b squared equals one.",
+     "show": "a² + b² = 1"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The identity behind it all",
+   "data": {
+    "formula": "sin²x + cos²x = 1",
+    "size": 110,
+    "terms": [
+     [
+      "÷ cos²x",
+      "1 + tan²x = sec²x"
+     ],
+     [
+      "÷ sin²x",
+      "1 + cot²x = cosec²x"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Since a is cos x and b is sin x, we get the most famous identity in trigonometry.",
+     "show": "For *every* real x"
+    },
+    {
+     "say": "Cos squared x plus sin squared x equals one, for every real number x. Dividing through by cos squared or sin squared gives two more: one plus tan squared x equals sec squared x, and one plus cot squared x equals cosec squared x.",
+     "show": "sin²x + cos²x = 1",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Quadrantal angles",
+   "data": {
+    "headers": [
+     "x",
+     "Point",
+     "cos x",
+     "sin x"
+    ],
+    "rows": [
+     [
+      "0",
+      "(1, 0)",
+      "1",
+      "0"
+     ],
+     [
+      "π/2",
+      "(0, 1)",
+      "0",
+      "1"
+     ],
+     [
+      "π",
+      "(−1, 0)",
+      "−1",
+      "0"
+     ],
+     [
+      "3π/2",
+      "(0, −1)",
+      "0",
+      "−1"
+     ],
+     [
+      "2π",
+      "(1, 0)",
+      "1",
+      "0"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "footer": "sin x = 0 ⇔ x = nπ;   cos x = 0 ⇔ x = (2n + 1)π/2",
+    "footerLine": 1
+   },
+   "lines": [
+    {
+     "say": "At zero, pi by two, pi and three pi by two, the point P lands on an axis: at one, zero, then zero, one, then minus one, zero, then zero, minus one. Read off cos and sin directly.",
+     "show": "Points on the *axes*"
+    },
+    {
+     "say": "A full turn brings P back to the same place, so adding two n pi changes nothing. Sin x is zero exactly when x is a multiple of pi, and cos x is zero exactly when x is an odd multiple of pi by two.",
+     "show": "sin x = 0 ⇔ x = nπ",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The other four, and key values",
+   "data": {
+    "headers": [
+     "x",
+     "0",
+     "π/6",
+     "π/4",
+     "π/3",
+     "π/2"
+    ],
+    "rows": [
+     [
+      "sin x",
+      "0",
+      "1/2",
+      "1/√2",
+      "√3/2",
+      "1"
+     ],
+     [
+      "cos x",
+      "1",
+      "√3/2",
+      "1/√2",
+      "1/2",
+      "0"
+     ],
+     [
+      "tan x",
+      "0",
+      "1/√3",
+      "1",
+      "√3",
+      "not defined"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     1
+    ],
+    "footer": "cosec = 1/sin,  sec = 1/cos,  cot = cos/sin",
+    "footerLine": 0
+   },
+   "lines": [
+    {
+     "say": "The other four functions come from sine and cosine. Cosec is one over sin, sec is one over cos, tan is sin over cos, and cot is cos over sin, wherever the bottom isn't zero.",
+     "show": "tan x = sin x / cos x",
+     "tone": "key"
+    },
+    {
+     "say": "At thirty, forty-five and sixty degrees, the values are the ones you already know: sin pi by six is a half, cos pi by six is root three by two, and tan pi by four is one. At pi by two, tan is not defined.",
+     "show": "Familiar *values*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Signs in the four quadrants",
+   "data": {
+    "view": [
+     1000,
+     500
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        220,
+        250
+       ],
+       [
+        790,
+        250
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        790,
+        250
+       ],
+       [
+        764.4,
+        261.2
+       ],
+       [
+        764.4,
+        238.8
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        480
+       ],
+       [
+        500,
+        20
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500,
+        20
+       ],
+       [
+        511.2,
+        45.6
+       ],
+       [
+        488.8,
+        45.6
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "circle",
+      "cx": 500,
+      "cy": 250,
+      "r": 190,
+      "color": "#4fd1ff88",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "I",
+      "x": 860,
+      "y": 90,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "all +",
+      "x": 860,
+      "y": 135,
+      "size": 32,
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "II",
+      "x": 140,
+      "y": 90,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "sin, cosec +",
+      "x": 140,
+      "y": 135,
+      "size": 30,
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "III",
+      "x": 140,
+      "y": 380,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "tan, cot +",
+      "x": 140,
+      "y": 425,
+      "size": 30,
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "IV",
+      "x": 860,
+      "y": 380,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "cos, sec +",
+      "x": 860,
+      "y": 425,
+      "size": 30,
+      "color": "#7ee787",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        250
+       ],
+       [
+        655.6,
+        141.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 655.6,
+      "y": 141.0,
+      "color": "#ffcc33",
+      "line": 1,
+      "r": 9
+     },
+     {
+      "k": "text",
+      "t": "P (a, b)",
+      "x": 645.6,
+      "y": 119.0,
+      "size": 28,
+      "color": "#ffcc33",
+      "line": 1,
+      "anchor": "end"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        250
+       ],
+       [
+        655.6,
+        359.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 655.6,
+      "y": 359.0,
+      "color": "#4fd1ff",
+      "line": 1,
+      "r": 9
+     },
+     {
+      "k": "text",
+      "t": "Q (a, −b)",
+      "x": 645.6,
+      "y": 399.0,
+      "size": 28,
+      "color": "#4fd1ff",
+      "line": 1,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "t": "x",
+      "x": 570,
+      "y": 232,
+      "size": 28,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "−x",
+      "x": 570,
+      "y": 292,
+      "size": 28,
+      "color": "#4fd1ff",
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "−1 ≤ sin x ≤ 1  and  −1 ≤ cos x ≤ 1",
+      "line": 0
+     },
+     {
+      "t": "cos(−x) = cos x,   sin(−x) = −sin x",
+      "line": 1,
+      "color": "#4fd1ff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "In the first quadrant, a and b are both positive, so every function is positive. In the second, only sin and cosec are positive. In the third, tan and cot. In the fourth, cos and sec.",
+     "show": "Signs by *quadrant*",
+     "tone": "key"
+    },
+    {
+     "say": "Reflect P in the x-axis to get Q, at angle minus x, with coordinates a, minus b. So cos of minus x equals cos x, but sin of minus x equals minus sin x.",
+     "show": "cos(−x) = cos x,  sin(−x) = −sin x"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Domain and range",
+   "data": {
+    "headers": [
+     "Function",
+     "Domain",
+     "Range"
+    ],
+    "rows": [
+     [
+      "sin x, cos x",
+      "R",
+      "[−1, 1]"
+     ],
+     [
+      "tan x",
+      "x ≠ (2n + 1)π/2",
+      "R"
+     ],
+     [
+      "cot x",
+      "x ≠ nπ",
+      "R"
+     ],
+     [
+      "sec x",
+      "x ≠ (2n + 1)π/2",
+      "y ≤ −1 or y ≥ 1"
+     ],
+     [
+      "cosec x",
+      "x ≠ nπ",
+      "y ≤ −1 or y ≥ 1"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Sin and cos are defined for every real number, and their values stay between minus one and one. So the domain is R and the range is the closed interval minus one to one.",
+     "show": "sin, cos: range *[−1, 1]*",
+     "tone": "key"
+    },
+    {
+     "say": "Tan and sec leave out the odd multiples of pi by two, where cos is zero. Cot and cosec leave out the multiples of pi. Tan and cot can take any real value, while sec and cosec are never between minus one and one.",
+     "show": "Watch the *excluded* points"
+    }
+   ]
+  },
+  {
+   "type": "graph",
+   "title": "The graphs of sine and cosine",
+   "data": {
+    "xLabel": "x: 0 to 2π",
+    "yLabel": "y",
+    "originX": 0.0,
+    "originY": 0.5,
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        0.5
+       ],
+       [
+        0.0083,
+        0.5209
+       ],
+       [
+        0.0167,
+        0.5418
+       ],
+       [
+        0.025,
+        0.5626
+       ],
+       [
+        0.0333,
+        0.5832
+       ],
+       [
+        0.0417,
+        0.6035
+       ],
+       [
+        0.05,
+        0.6236
+       ],
+       [
+        0.0583,
+        0.6433
+       ],
+       [
+        0.0667,
+        0.6627
+       ],
+       [
+        0.075,
+        0.6816
+       ],
+       [
+        0.0833,
+        0.7
+       ],
+       [
+        0.0917,
+        0.7179
+       ],
+       [
+        0.1,
+        0.7351
+       ],
+       [
+        0.1083,
+        0.7517
+       ],
+       [
+        0.1167,
+        0.7677
+       ],
+       [
+        0.125,
+        0.7828
+       ],
+       [
+        0.1333,
+        0.7973
+       ],
+       [
+        0.1417,
+        0.8109
+       ],
+       [
+        0.15,
+        0.8236
+       ],
+       [
+        0.1583,
+        0.8355
+       ],
+       [
+        0.1667,
+        0.8464
+       ],
+       [
+        0.175,
+        0.8564
+       ],
+       [
+        0.1833,
+        0.8654
+       ],
+       [
+        0.1917,
+        0.8734
+       ],
+       [
+        0.2,
+        0.8804
+       ],
+       [
+        0.2083,
+        0.8864
+       ],
+       [
+        0.2167,
+        0.8913
+       ],
+       [
+        0.225,
+        0.8951
+       ],
+       [
+        0.2333,
+        0.8978
+       ],
+       [
+        0.2417,
+        0.8995
+       ],
+       [
+        0.25,
+        0.9
+       ],
+       [
+        0.2583,
+        0.8995
+       ],
+       [
+        0.2667,
+        0.8978
+       ],
+       [
+        0.275,
+        0.8951
+       ],
+       [
+        0.2833,
+        0.8913
+       ],
+       [
+        0.2917,
+        0.8864
+       ],
+       [
+        0.3,
+        0.8804
+       ],
+       [
+        0.3083,
+        0.8734
+       ],
+       [
+        0.3167,
+        0.8654
+       ],
+       [
+        0.325,
+        0.8564
+       ],
+       [
+        0.3333,
+        0.8464
+       ],
+       [
+        0.3417,
+        0.8355
+       ],
+       [
+        0.35,
+        0.8236
+       ],
+       [
+        0.3583,
+        0.8109
+       ],
+       [
+        0.3667,
+        0.7973
+       ],
+       [
+        0.375,
+        0.7828
+       ],
+       [
+        0.3833,
+        0.7677
+       ],
+       [
+        0.3917,
+        0.7517
+       ],
+       [
+        0.4,
+        0.7351
+       ],
+       [
+        0.4083,
+        0.7179
+       ],
+       [
+        0.4167,
+        0.7
+       ],
+       [
+        0.425,
+        0.6816
+       ],
+       [
+        0.4333,
+        0.6627
+       ],
+       [
+        0.4417,
+        0.6433
+       ],
+       [
+        0.45,
+        0.6236
+       ],
+       [
+        0.4583,
+        0.6035
+       ],
+       [
+        0.4667,
+        0.5832
+       ],
+       [
+        0.475,
+        0.5626
+       ],
+       [
+        0.4833,
+        0.5418
+       ],
+       [
+        0.4917,
+        0.5209
+       ],
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.5083,
+        0.4791
+       ],
+       [
+        0.5167,
+        0.4582
+       ],
+       [
+        0.525,
+        0.4374
+       ],
+       [
+        0.5333,
+        0.4168
+       ],
+       [
+        0.5417,
+        0.3965
+       ],
+       [
+        0.55,
+        0.3764
+       ],
+       [
+        0.5583,
+        0.3567
+       ],
+       [
+        0.5667,
+        0.3373
+       ],
+       [
+        0.575,
+        0.3184
+       ],
+       [
+        0.5833,
+        0.3
+       ],
+       [
+        0.5917,
+        0.2821
+       ],
+       [
+        0.6,
+        0.2649
+       ],
+       [
+        0.6083,
+        0.2483
+       ],
+       [
+        0.6167,
+        0.2323
+       ],
+       [
+        0.625,
+        0.2172
+       ],
+       [
+        0.6333,
+        0.2027
+       ],
+       [
+        0.6417,
+        0.1891
+       ],
+       [
+        0.65,
+        0.1764
+       ],
+       [
+        0.6583,
+        0.1645
+       ],
+       [
+        0.6667,
+        0.1536
+       ],
+       [
+        0.675,
+        0.1436
+       ],
+       [
+        0.6833,
+        0.1346
+       ],
+       [
+        0.6917,
+        0.1266
+       ],
+       [
+        0.7,
+        0.1196
+       ],
+       [
+        0.7083,
+        0.1136
+       ],
+       [
+        0.7167,
+        0.1087
+       ],
+       [
+        0.725,
+        0.1049
+       ],
+       [
+        0.7333,
+        0.1022
+       ],
+       [
+        0.7417,
+        0.1005
+       ],
+       [
+        0.75,
+        0.1
+       ],
+       [
+        0.7583,
+        0.1005
+       ],
+       [
+        0.7667,
+        0.1022
+       ],
+       [
+        0.775,
+        0.1049
+       ],
+       [
+        0.7833,
+        0.1087
+       ],
+       [
+        0.7917,
+        0.1136
+       ],
+       [
+        0.8,
+        0.1196
+       ],
+       [
+        0.8083,
+        0.1266
+       ],
+       [
+        0.8167,
+        0.1346
+       ],
+       [
+        0.825,
+        0.1436
+       ],
+       [
+        0.8333,
+        0.1536
+       ],
+       [
+        0.8417,
+        0.1645
+       ],
+       [
+        0.85,
+        0.1764
+       ],
+       [
+        0.8583,
+        0.1891
+       ],
+       [
+        0.8667,
+        0.2027
+       ],
+       [
+        0.875,
+        0.2172
+       ],
+       [
+        0.8833,
+        0.2323
+       ],
+       [
+        0.8917,
+        0.2483
+       ],
+       [
+        0.9,
+        0.2649
+       ],
+       [
+        0.9083,
+        0.2821
+       ],
+       [
+        0.9167,
+        0.3
+       ],
+       [
+        0.925,
+        0.3184
+       ],
+       [
+        0.9333,
+        0.3373
+       ],
+       [
+        0.9417,
+        0.3567
+       ],
+       [
+        0.95,
+        0.3764
+       ],
+       [
+        0.9583,
+        0.3965
+       ],
+       [
+        0.9667,
+        0.4168
+       ],
+       [
+        0.975,
+        0.4374
+       ],
+       [
+        0.9833,
+        0.4582
+       ],
+       [
+        0.9917,
+        0.4791
+       ],
+       [
+        1.0,
+        0.5
+       ]
+      ],
+      "label": "sin x",
+      "line": 0,
+      "labelAt": 0.25
+     },
+     {
+      "points": [
+       [
+        0.0,
+        0.9
+       ],
+       [
+        0.0083,
+        0.8995
+       ],
+       [
+        0.0167,
+        0.8978
+       ],
+       [
+        0.025,
+        0.8951
+       ],
+       [
+        0.0333,
+        0.8913
+       ],
+       [
+        0.0417,
+        0.8864
+       ],
+       [
+        0.05,
+        0.8804
+       ],
+       [
+        0.0583,
+        0.8734
+       ],
+       [
+        0.0667,
+        0.8654
+       ],
+       [
+        0.075,
+        0.8564
+       ],
+       [
+        0.0833,
+        0.8464
+       ],
+       [
+        0.0917,
+        0.8355
+       ],
+       [
+        0.1,
+        0.8236
+       ],
+       [
+        0.1083,
+        0.8109
+       ],
+       [
+        0.1167,
+        0.7973
+       ],
+       [
+        0.125,
+        0.7828
+       ],
+       [
+        0.1333,
+        0.7677
+       ],
+       [
+        0.1417,
+        0.7517
+       ],
+       [
+        0.15,
+        0.7351
+       ],
+       [
+        0.1583,
+        0.7179
+       ],
+       [
+        0.1667,
+        0.7
+       ],
+       [
+        0.175,
+        0.6816
+       ],
+       [
+        0.1833,
+        0.6627
+       ],
+       [
+        0.1917,
+        0.6433
+       ],
+       [
+        0.2,
+        0.6236
+       ],
+       [
+        0.2083,
+        0.6035
+       ],
+       [
+        0.2167,
+        0.5832
+       ],
+       [
+        0.225,
+        0.5626
+       ],
+       [
+        0.2333,
+        0.5418
+       ],
+       [
+        0.2417,
+        0.5209
+       ],
+       [
+        0.25,
+        0.5
+       ],
+       [
+        0.2583,
+        0.4791
+       ],
+       [
+        0.2667,
+        0.4582
+       ],
+       [
+        0.275,
+        0.4374
+       ],
+       [
+        0.2833,
+        0.4168
+       ],
+       [
+        0.2917,
+        0.3965
+       ],
+       [
+        0.3,
+        0.3764
+       ],
+       [
+        0.3083,
+        0.3567
+       ],
+       [
+        0.3167,
+        0.3373
+       ],
+       [
+        0.325,
+        0.3184
+       ],
+       [
+        0.3333,
+        0.3
+       ],
+       [
+        0.3417,
+        0.2821
+       ],
+       [
+        0.35,
+        0.2649
+       ],
+       [
+        0.3583,
+        0.2483
+       ],
+       [
+        0.3667,
+        0.2323
+       ],
+       [
+        0.375,
+        0.2172
+       ],
+       [
+        0.3833,
+        0.2027
+       ],
+       [
+        0.3917,
+        0.1891
+       ],
+       [
+        0.4,
+        0.1764
+       ],
+       [
+        0.4083,
+        0.1645
+       ],
+       [
+        0.4167,
+        0.1536
+       ],
+       [
+        0.425,
+        0.1436
+       ],
+       [
+        0.4333,
+        0.1346
+       ],
+       [
+        0.4417,
+        0.1266
+       ],
+       [
+        0.45,
+        0.1196
+       ],
+       [
+        0.4583,
+        0.1136
+       ],
+       [
+        0.4667,
+        0.1087
+       ],
+       [
+        0.475,
+        0.1049
+       ],
+       [
+        0.4833,
+        0.1022
+       ],
+       [
+        0.4917,
+        0.1005
+       ],
+       [
+        0.5,
+        0.1
+       ],
+       [
+        0.5083,
+        0.1005
+       ],
+       [
+        0.5167,
+        0.1022
+       ],
+       [
+        0.525,
+        0.1049
+       ],
+       [
+        0.5333,
+        0.1087
+       ],
+       [
+        0.5417,
+        0.1136
+       ],
+       [
+        0.55,
+        0.1196
+       ],
+       [
+        0.5583,
+        0.1266
+       ],
+       [
+        0.5667,
+        0.1346
+       ],
+       [
+        0.575,
+        0.1436
+       ],
+       [
+        0.5833,
+        0.1536
+       ],
+       [
+        0.5917,
+        0.1645
+       ],
+       [
+        0.6,
+        0.1764
+       ],
+       [
+        0.6083,
+        0.1891
+       ],
+       [
+        0.6167,
+        0.2027
+       ],
+       [
+        0.625,
+        0.2172
+       ],
+       [
+        0.6333,
+        0.2323
+       ],
+       [
+        0.6417,
+        0.2483
+       ],
+       [
+        0.65,
+        0.2649
+       ],
+       [
+        0.6583,
+        0.2821
+       ],
+       [
+        0.6667,
+        0.3
+       ],
+       [
+        0.675,
+        0.3184
+       ],
+       [
+        0.6833,
+        0.3373
+       ],
+       [
+        0.6917,
+        0.3567
+       ],
+       [
+        0.7,
+        0.3764
+       ],
+       [
+        0.7083,
+        0.3965
+       ],
+       [
+        0.7167,
+        0.4168
+       ],
+       [
+        0.725,
+        0.4374
+       ],
+       [
+        0.7333,
+        0.4582
+       ],
+       [
+        0.7417,
+        0.4791
+       ],
+       [
+        0.75,
+        0.5
+       ],
+       [
+        0.7583,
+        0.5209
+       ],
+       [
+        0.7667,
+        0.5418
+       ],
+       [
+        0.775,
+        0.5626
+       ],
+       [
+        0.7833,
+        0.5832
+       ],
+       [
+        0.7917,
+        0.6035
+       ],
+       [
+        0.8,
+        0.6236
+       ],
+       [
+        0.8083,
+        0.6433
+       ],
+       [
+        0.8167,
+        0.6627
+       ],
+       [
+        0.825,
+        0.6816
+       ],
+       [
+        0.8333,
+        0.7
+       ],
+       [
+        0.8417,
+        0.7179
+       ],
+       [
+        0.85,
+        0.7351
+       ],
+       [
+        0.8583,
+        0.7517
+       ],
+       [
+        0.8667,
+        0.7677
+       ],
+       [
+        0.875,
+        0.7828
+       ],
+       [
+        0.8833,
+        0.7973
+       ],
+       [
+        0.8917,
+        0.8109
+       ],
+       [
+        0.9,
+        0.8236
+       ],
+       [
+        0.9083,
+        0.8355
+       ],
+       [
+        0.9167,
+        0.8464
+       ],
+       [
+        0.925,
+        0.8564
+       ],
+       [
+        0.9333,
+        0.8654
+       ],
+       [
+        0.9417,
+        0.8734
+       ],
+       [
+        0.95,
+        0.8804
+       ],
+       [
+        0.9583,
+        0.8864
+       ],
+       [
+        0.9667,
+        0.8913
+       ],
+       [
+        0.975,
+        0.8951
+       ],
+       [
+        0.9833,
+        0.8978
+       ],
+       [
+        0.9917,
+        0.8995
+       ],
+       [
+        1.0,
+        0.9
+       ]
+      ],
+      "label": "cos x",
+      "line": 1,
+      "labelAt": 0.02,
+      "color": "#4fd1ff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "As x goes from zero to pi by two, sin x climbs from zero to one. Then it falls back to zero at pi, down to minus one at three pi by two, and back up to zero at two pi.",
+     "show": "sin: 0 → 1 → 0 → −1 → 0"
+    },
+    {
+     "say": "Cos x starts at one, falls to zero, to minus one at pi, and climbs back to one. Both repeat every two pi. Tan and cot repeat every pi.",
+     "show": "cos: 1 → 0 → −1 → 0 → 1",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Five values from one",
+   "data": {
+    "headers": [
+     "Function",
+     "Value",
+     "Reason"
+    ],
+    "rows": [
+     [
+      "sec x",
+      "−5/3",
+      "1/cos x"
+     ],
+     [
+      "sin x",
+      "−4/5",
+      "√(16/25), negative in III"
+     ],
+     [
+      "cosec x",
+      "−5/4",
+      "1/sin x"
+     ],
+     [
+      "tan x",
+      "4/3",
+      "sin x / cos x"
+     ],
+     [
+      "cot x",
+      "3/4",
+      "1/tan x"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's use it. Cos x is minus three fifths, with x in the third quadrant. Then sec x is minus five thirds, and sin squared x is one minus nine twenty-fifths, sixteen twenty-fifths.",
+     "show": "sin²x = 16/25"
+    },
+    {
+     "say": "In the third quadrant sin is negative, so sin x is minus four fifths and cosec x is minus five fourths. Then tan x is sin over cos, four thirds, and cot x is three fourths.",
+     "show": "sin x = −4/5,  tan x = 4/3",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Using the repeat",
+   "data": {
+    "bullets": [
+     "sin 31π/3 = sin(10π + π/3) = sin π/3 = √3/2",
+     "cos(−1710°) = cos(−1710° + 5 × 360°) = cos 90° = 0"
+    ],
+    "bulletLines": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Because sine repeats every two pi, sin of thirty-one pi by three equals sin of ten pi plus pi by three, which is sin pi by three: root three by two.",
+     "show": "sin 31π/3 = √3/2"
+    },
+    {
+     "say": "And cos of minus one thousand seven hundred ten degrees: add five full turns, eighteen hundred degrees, to get cos ninety degrees, which is zero.",
+     "show": "cos(−1710°) = cos 90° = *0*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "P(cos x, sin x) on the unit circle",
+     "sin²x + cos²x = 1",
+     "I: all +,  II: sin,  III: tan,  IV: cos",
+     "sin, cos: domain R, range [−1, 1]",
+     "Repeat: sin, cos every 2π;  tan, cot every π"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. On the unit circle, cos x and sin x are the coordinates of P, so sin squared plus cos squared is one. Signs follow the quadrants. Sin and cos take every real x and stay between minus one and one, and they repeat every two pi.",
+     "show": "The circle in *one minute*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "See you next time!",
+   "lines": [
+    {
+     "say": "Next: how to find cos fifteen degrees without a table, using the sum and difference formulas.",
+     "show": "Next: *sum and difference* formulas"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

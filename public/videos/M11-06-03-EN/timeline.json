@@ -1,0 +1,565 @@
+{
+  "id": "M11-06-03-EN",
+  "format": "long",
+  "title": "Order Doesn't Matter Here: Combinations and nCr",
+  "sources": [
+    "NCERT Mathematics Class XI, Permutations and Combinations (kemh106, Reprint 2026-27): 6.4 combinations: lawn tennis players X, Y, Z, team of 2: XY, YZ, ZX, only 3 ways, order not important; handshakes among 12 persons = combinations of 12 things taken 2 at a time; chords joining 7 points on a circle; A, B, C, D taken 2: AB, AC, AD, BC, BD, CD, 4C2 = 6, each gives 2! permutations, 4P2 = 4C2 x 2!; 5 objects taken 3: 5P3 = 5C3 x 3!; Theorem 5 nPr = nCr x r!; nCr = n!/(r!(n - r)!), nCn = 1, nC0 = 1 defined (selecting nothing = leaving all behind, one way); nC(n - r) = nCr (selecting r = rejecting n - r); nCa = nCb => a = b or a = n - b; Theorem 6 nCr + nC(r - 1) = (n + 1)Cr; Example 17 nC9 = nC8 -> n = 17, nC17 = 1; Example 18 committee of 3 from 2 men and 3 women: 5C3 = 10, 1 man and 2 women: 2C1 x 3C2 = 6; Example 19 4 cards from 52: 52C4 = 270725, same suit 4 x 13C4 = 2860, four different suits 13^4, face cards 12C4 = 495, two red two black (26C2)^2 = 105625, same colour 2 x 26C4 = 29900; Example 20 INVOLUTE, 3 vowels of 4 (4C3 = 4) and 2 consonants of 4 (4C2 = 6): 24 combinations, each arranged 5! ways: 2880"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Is XY the same team as YX?",
+      "data": {
+        "emoji": "🎾"
+      },
+      "lines": [
+        {
+          "say": "From three tennis players, X, Y and Z, you need a team of two. Is the team X and Y different from the team Y and X? Of course not. So there are just three teams, not six.",
+          "show": "XY = YX:  *order doesn't matter*",
+          "tone": "question",
+          "audio": "videos/M11-06-03-EN/audio/s00_l00.mp3",
+          "seconds": 11.136
+        },
+        {
+          "say": "Hey everyone, and welcome to CollegeLancer! Today we count selections where order doesn't matter: combinations.",
+          "show": "Combinations: *nCr*",
+          "audio": "videos/M11-06-03-EN/audio/s00_l01.mp3",
+          "seconds": 6.696
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Selections, not arrangements",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 250,
+            "y": 390,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 16
+          },
+          {
+            "k": "dot",
+            "x": 750,
+            "y": 390,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 16
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 90,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 16
+          },
+          {
+            "k": "text",
+            "x": 210,
+            "y": 402,
+            "t": "X",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 790,
+            "y": 402,
+            "t": "Y",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 60,
+            "t": "Z",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                390
+              ],
+              [
+                750,
+                390
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                750,
+                390
+              ],
+              [
+                500,
+                90
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                90
+              ],
+              [
+                250,
+                390
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 440,
+            "t": "XY",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 670,
+            "y": 230,
+            "t": "YZ",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 230,
+            "t": "ZX",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 300,
+            "t": "3 teams",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 2
+          }
+        ],
+        "view": [
+          1000,
+          470
+        ],
+        "tags": [
+          {
+            "t": "Teams: XY, YZ, ZX",
+            "line": 1
+          },
+          {
+            "t": "12 people shaking hands:  combinations of 12 taken 2",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Each team is one way of choosing two players out of three.",
+          "show": "Choose 2 of 3",
+          "audio": "videos/M11-06-03-EN/audio/s01_l00.mp3",
+          "seconds": 3.288
+        },
+        {
+          "say": "The three teams are X Y, Y Z and Z X. Each such selection is called a combination, and in a combination the order is not important.",
+          "show": "A *combination*: order not important",
+          "tone": "key",
+          "audio": "videos/M11-06-03-EN/audio/s01_l01.mp3",
+          "seconds": 9.936
+        },
+        {
+          "say": "The same idea counts handshakes: if twelve people each shake hands with all the others, X shaking hands with Y is the same handshake as Y with X. And joining seven points on a circle in pairs to make chords is a combination count too.",
+          "show": "Handshakes, chords: *combinations*",
+          "audio": "videos/M11-06-03-EN/audio/s01_l02.mp3",
+          "seconds": 13.584
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Choosing versus arranging",
+      "data": {
+        "headers": [
+          "Selection",
+          "Its arrangements"
+        ],
+        "rows": [
+          [
+            "AB",
+            "AB, BA"
+          ],
+          [
+            "AC",
+            "AC, CA"
+          ],
+          [
+            "AD",
+            "AD, DA"
+          ],
+          [
+            "BC",
+            "BC, CB"
+          ],
+          [
+            "BD",
+            "BD, DB"
+          ],
+          [
+            "CD",
+            "CD, DC"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "footer": "6 selections × 2! = 12 arrangements"
+      },
+      "lines": [
+        {
+          "say": "Take four objects, A, B, C and D, two at a time. As selections there are six: A B, A C, A D, B C, B D and C D. So four C two is six.",
+          "show": "⁴C₂ = 6 selections",
+          "audio": "videos/M11-06-03-EN/audio/s02_l00.mp3",
+          "seconds": 13.44
+        },
+        {
+          "say": "Each selection of two can be arranged in two factorial ways, A B and B A. So the arrangements number six times two, twelve, which is exactly four P two.",
+          "show": "⁴P₂ = ⁴C₂ × 2! = 12",
+          "tone": "key",
+          "audio": "videos/M11-06-03-EN/audio/s02_l01.mp3",
+          "seconds": 11.232
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The combination formula",
+      "data": {
+        "formula": "ⁿCᵣ = n! / (r! (n − r)!)",
+        "size": 96,
+        "terms": [
+          [
+            "Link",
+            "ⁿPᵣ = ⁿCᵣ × r!"
+          ],
+          [
+            "Choose all",
+            "ⁿCₙ = 1"
+          ],
+          [
+            "Choose none",
+            "ⁿC₀ = 1"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "This works every time. Each combination of r objects can be rearranged in r factorial ways, so n P r equals n C r times r factorial.",
+          "show": "ⁿPᵣ = ⁿCᵣ × r!",
+          "tone": "key",
+          "audio": "videos/M11-06-03-EN/audio/s03_l00.mp3",
+          "seconds": 10.632
+        },
+        {
+          "say": "Divide by r factorial: n choose r equals n factorial, over r factorial times n minus r factorial. Choosing all n gives one way, and choosing nothing at all, leaving everything behind, is also one way, so n choose zero is one.",
+          "show": "ⁿCᵣ = n! / (r! (n − r)!)",
+          "tone": "key",
+          "audio": "videos/M11-06-03-EN/audio/s03_l01.mp3",
+          "seconds": 17.016
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Handy properties",
+      "data": {
+        "headers": [
+          "Property",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "ⁿCₙ₋ᵣ = ⁿCᵣ",
+            "choosing r = rejecting n − r"
+          ],
+          [
+            "ⁿC₉ = ⁿC₈",
+            "9 + 8 = n, so n = 17"
+          ],
+          [
+            "ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ",
+            "neighbours add up"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Selecting r objects out of n is the same as rejecting the other n minus r. So n choose n minus r equals n choose r.",
+          "show": "ⁿCₙ₋ᵣ = ⁿCᵣ",
+          "tone": "key",
+          "audio": "videos/M11-06-03-EN/audio/s04_l00.mp3",
+          "seconds": 8.232
+        },
+        {
+          "say": "That means if n choose a equals n choose b, then either a equals b, or a plus b equals n. For example, if n choose nine equals n choose eight, then n is seventeen, and n choose seventeen is one.",
+          "show": "ⁿC₉ = ⁿC₈  →  n = 17",
+          "audio": "videos/M11-06-03-EN/audio/s04_l01.mp3",
+          "seconds": 12.648
+        },
+        {
+          "say": "And neighbours add up: n choose r plus n choose r minus one equals n plus one, choose r. This one will build a famous triangle later.",
+          "show": "ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ",
+          "audio": "videos/M11-06-03-EN/audio/s04_l02.mp3",
+          "seconds": 8.4
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Forming a committee",
+      "data": {
+        "steps": [
+          {
+            "text": "Any 3 of 5: ⁵C₃ = 10",
+            "line": 0
+          },
+          {
+            "text": "1 man: ²C₁ = 2",
+            "line": 1
+          },
+          {
+            "text": "2 women: ³C₂ = 3",
+            "via": "×",
+            "line": 1
+          },
+          {
+            "text": "6 committees",
+            "via": "=",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A committee of three is to be formed from two men and three women. Order doesn't matter, so it's five choose three: ten committees.",
+          "show": "⁵C₃ = 10",
+          "audio": "videos/M11-06-03-EN/audio/s05_l00.mp3",
+          "seconds": 7.92
+        },
+        {
+          "say": "How many have exactly one man and two women? One man from two in two choose one ways, two women from three in three choose two ways. Two times three: six.",
+          "show": "²C₁ × ³C₂ = *6*",
+          "tone": "key",
+          "audio": "videos/M11-06-03-EN/audio/s05_l01.mp3",
+          "seconds": 10.848
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Four cards from a pack",
+      "data": {
+        "headers": [
+          "4 cards that are…",
+          "Ways"
+        ],
+        "rows": [
+          [
+            "any",
+            "⁵²C₄ = 270725"
+          ],
+          [
+            "of the same suit",
+            "4 × ¹³C₄ = 2860"
+          ],
+          [
+            "one from each suit",
+            "13⁴"
+          ],
+          [
+            "face cards",
+            "¹²C₄ = 495"
+          ],
+          [
+            "2 red and 2 black",
+            "(²⁶C₂)² = 105625"
+          ],
+          [
+            "of the same colour",
+            "2 × ²⁶C₄ = 29900"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Choose four cards from a pack of fifty two. Fifty two choose four is two hundred seventy thousand, seven hundred twenty five.",
+          "show": "⁵²C₄ = 270725",
+          "audio": "videos/M11-06-03-EN/audio/s06_l00.mp3",
+          "seconds": 7.488
+        },
+        {
+          "say": "All four from the same suit: thirteen choose four for each of the four suits, two thousand eight hundred sixty in total. One card from each suit: thirteen to the power four.",
+          "show": "Same suit: 2860",
+          "audio": "videos/M11-06-03-EN/audio/s06_l01.mp3",
+          "seconds": 10.416
+        },
+        {
+          "say": "All face cards: twelve choose four, four hundred ninety five. Two red and two black: twenty six choose two, squared, one hundred five thousand, six hundred twenty five. And all the same colour: twice twenty six choose four, twenty nine thousand nine hundred.",
+          "show": "Face cards: ¹²C₄ = 495",
+          "audio": "videos/M11-06-03-EN/audio/s06_l02.mp3",
+          "seconds": 16.608
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Choose, then arrange",
+      "data": {
+        "steps": [
+          {
+            "text": "Vowels: ⁴C₃ = 4",
+            "line": 1
+          },
+          {
+            "text": "Consonants: ⁴C₂ = 6",
+            "via": "×",
+            "line": 1
+          },
+          {
+            "text": "Arrange: 5! = 120",
+            "via": "×",
+            "line": 2
+          },
+          {
+            "text": "2880 words",
+            "via": "=",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Finally, both ideas together. How many words of three vowels and two consonants can be formed from the letters of involute? It has four vowels, I, O, U, E, and four consonants, N, V, L, T.",
+          "show": "INVOLUTE: 4 vowels, 4 consonants",
+          "audio": "videos/M11-06-03-EN/audio/s07_l00.mp3",
+          "seconds": 14.616
+        },
+        {
+          "say": "Choose three vowels: four choose three, which is four. Choose two consonants: four choose two, which is six. That's twenty four selections.",
+          "show": "⁴C₃ × ⁴C₂ = 24",
+          "audio": "videos/M11-06-03-EN/audio/s07_l01.mp3",
+          "seconds": 9.168
+        },
+        {
+          "say": "Each selection has five letters, which can be arranged in five factorial ways. Twenty four times one hundred twenty: two thousand eight hundred eighty words.",
+          "show": "24 × 5! = *2880*",
+          "tone": "key",
+          "audio": "videos/M11-06-03-EN/audio/s07_l02.mp3",
+          "seconds": 10.44
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Order not important",
+          "ⁿCᵣ = n!/(r!(n − r)!)",
+          "ⁿPᵣ = ⁿCᵣ × r!",
+          "ⁿCₙ₋ᵣ = ⁿCᵣ"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. In a combination, order doesn't matter. n choose r is n factorial over r factorial times n minus r factorial, and n P r is n choose r times r factorial. Choosing r is the same as rejecting n minus r. And for words, choose first, then arrange.",
+          "show": "Combinations, recapped",
+          "tone": "quick",
+          "audio": "videos/M11-06-03-EN/audio/s08_l00.mp3",
+          "seconds": 16.968
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Those n choose r numbers come back soon, inside the binomial theorem.",
+          "show": "Next: *binomial theorem*",
+          "audio": "videos/M11-06-03-EN/audio/s09_l00.mp3",
+          "seconds": 4.296
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-06-03-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

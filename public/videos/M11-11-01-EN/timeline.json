@@ -1,0 +1,1624 @@
+{
+  "id": "M11-11-01-EN",
+  "format": "long",
+  "title": "Locating a Point in Space: Three Axes and Eight Octants",
+  "sources": [
+    "NCERT Mathematics Class XI, Introduction to Three Dimensional Geometry (kemh111, Reprint 2026-27): introduction: to locate the lowest tip of a bulb hanging from the ceiling we need distances from two perpendicular walls and the height from the floor: three numbers; three mutually perpendicular planes meeting at O intersect along X'OX, Y'OY, Z'OZ = x, y, z-axes (rectangular coordinate system); XY, YZ, ZX planes = coordinate planes; distances upwards from the XY-plane positive, downwards negative; right of ZX-plane along OY positive; in front of the YZ-plane along OX positive; O = origin; the three planes divide space into eight octants I..VIII; coordinates: perpendicular PM to the XY-plane, ML perpendicular to the x-axis, OL = x, LM = y, MP = z; one to one correspondence between points and ordered triplets; planes through P parallel to the coordinate planes meet the axes at A, B, C with OA = x, OB = y, OC = z; x, y, z are distances from the YZ, ZX and XY planes; origin (0,0,0), x-axis (x,0,0), YZ-plane (0,y,z); sign table: I +++, II -++, III --+, IV +-+, V ++-, VI -+-, VII ---, VIII +--; Example 1: P(2,4,5), F = (2,0,5); Example 2: (-3,1,2) in octant II, (-3,1,-2) in octant VI; distance: P(x1,y1,z1), Q(x2,y2,z2), planes parallel to the coordinate planes form a rectangular parallelopiped with diagonal PQ; PQ^2 = PA^2 + AQ^2, AQ^2 = AN^2 + NQ^2, PA = y2 - y1, AN = x2 - x1, NQ = z2 - z1, PQ = sqrt((x2-x1)^2 + (y2-y1)^2 + (z2-z1)^2); from the origin OQ = sqrt(x2^2 + y2^2 + z2^2); Example 3: P(1,-3,4), Q(-4,1,2): PQ = sqrt(25+16+4) = sqrt45 = 3 sqrt5; Example 4: P(-2,3,5), Q(1,2,3), R(7,0,-1): PQ = sqrt14, QR = 2 sqrt14, PR = 3 sqrt14, PQ + QR = PR so collinear"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Where exactly is it?",
+      "data": {
+        "emoji": "💡"
+      },
+      "lines": [
+        {
+          "say": "To pin down the lowest tip of a bulb hanging from a ceiling, two distances from the walls are not enough. You also need its height above the floor. So how do we locate any point in space?",
+          "show": "Two numbers are *not enough*",
+          "tone": "question",
+          "audio": "videos/M11-11-01-EN/audio/s00_l00.mp3",
+          "seconds": 10.224
+        },
+        {
+          "say": "Hey friends, welcome to CollegeLancer. Today we step into three dimensions: the axes, the coordinate planes, the eight octants, and the distance between two points in space.",
+          "show": "Geometry in *3D*",
+          "audio": "videos/M11-11-01-EN/audio/s00_l01.mp3",
+          "seconds": 10.896
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Three planes, three axes",
+      "data": {
+        "view": [
+          1180,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                227.7,
+                445.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                215.4,
+                456.2
+              ],
+              [
+                222.5,
+                439.7
+              ],
+              [
+                232.8,
+                452.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                404.2,
+                297.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 197.4,
+            "y": 482.2,
+            "t": "X",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                655.0,
+                360.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                671.0,
+                360.0
+              ],
+              [
+                655.0,
+                368.0
+              ],
+              [
+                655.0,
+                352.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                187.0,
+                360.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 693.0,
+            "y": 368.0,
+            "t": "Y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                330.0,
+                51.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                35.5
+              ],
+              [
+                338.0,
+                51.5
+              ],
+              [
+                322.0,
+                51.5
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                330.0,
+                437.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 352.0,
+            "y": 43.5,
+            "t": "Z",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 312,
+            "y": 348,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                605.0,
+                360.0
+              ],
+              [
+                503.9,
+                444.8
+              ],
+              [
+                228.9,
+                444.8
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 1,
+            "op": 0.9
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                605.0,
+                360.0
+              ],
+              [
+                605.0,
+                112.5
+              ],
+              [
+                330.0,
+                112.5
+              ]
+            ],
+            "fill": "#7ee78722",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 0.9
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                228.9,
+                444.8
+              ],
+              [
+                228.9,
+                197.3
+              ],
+              [
+                330.0,
+                112.5
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 0.9
+          },
+          {
+            "k": "text",
+            "x": 460.6,
+            "y": 426.6,
+            "t": "XY-plane",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 528.0,
+            "y": 162.0,
+            "t": "YZ-plane",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 229.1,
+            "y": 229.9,
+            "t": "ZX-plane",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 120,
+            "t": "+z: above the XY-plane",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 170,
+            "t": "+y: right of the ZX-plane",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 220,
+            "t": "+x: in front of the YZ-plane",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Take three planes that meet at a point O, each perpendicular to the other two. They cross along three lines: the x, y and z axes, which are also mutually perpendicular. O is the origin.",
+          "show": "Three perpendicular *axes*",
+          "tone": "key",
+          "audio": "videos/M11-11-01-EN/audio/s01_l00.mp3",
+          "seconds": 13.584
+        },
+        {
+          "say": "The planes themselves are the coordinate planes: the X Y plane, the Y Z plane, and the Z X plane.",
+          "show": "Three *coordinate planes*",
+          "audio": "videos/M11-11-01-EN/audio/s01_l01.mp3",
+          "seconds": 6.696
+        },
+        {
+          "say": "Signs work like this: distances above the X Y plane are positive, and below it negative. To the right of the Z X plane, y is positive. In front of the Y Z plane, x is positive.",
+          "show": "Which side is *positive*?",
+          "audio": "videos/M11-11-01-EN/audio/s01_l02.mp3",
+          "seconds": 11.928
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Coordinates of a point",
+      "data": {
+        "view": [
+          1180,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                227.7,
+                445.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                215.4,
+                456.2
+              ],
+              [
+                222.5,
+                439.7
+              ],
+              [
+                232.8,
+                452.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 197.4,
+            "y": 482.2,
+            "t": "X",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                655.0,
+                360.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                671.0,
+                360.0
+              ],
+              [
+                655.0,
+                368.0
+              ],
+              [
+                655.0,
+                352.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 693.0,
+            "y": 368.0,
+            "t": "Y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                330.0,
+                51.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                35.5
+              ],
+              [
+                338.0,
+                51.5
+              ],
+              [
+                322.0,
+                51.5
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 352.0,
+            "y": 43.5,
+            "t": "Z",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                482.6,
+                141.6
+              ],
+              [
+                482.6,
+                416.6
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 482.6,
+            "y": 141.6,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 498.6,
+            "y": 133.6,
+            "t": "P",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 482.6,
+            "y": 416.6,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 496.6,
+            "y": 446.6,
+            "t": "M",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                482.6,
+                416.6
+              ],
+              [
+                262.6,
+                416.6
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 262.6,
+            "y": 416.6,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 250.6,
+            "y": 424.6,
+            "t": "L",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                262.6,
+                416.6
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262.6,
+                416.6
+              ],
+              [
+                482.6,
+                416.6
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                482.6,
+                416.6
+              ],
+              [
+                482.6,
+                141.6
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 120,
+            "t": "OL = x,  LM = y,  MP = z",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 175,
+            "t": "P(x, y, z)",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                85.0
+              ],
+              [
+                262.6,
+                141.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                85.0
+              ],
+              [
+                550.0,
+                85.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550.0,
+                360.0
+              ],
+              [
+                550.0,
+                85.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550.0,
+                85.0
+              ],
+              [
+                482.6,
+                141.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262.6,
+                141.6
+              ],
+              [
+                482.6,
+                141.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262.6,
+                416.6
+              ],
+              [
+                262.6,
+                141.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550.0,
+                360.0
+              ],
+              [
+                482.6,
+                416.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "dot",
+            "x": 262.6,
+            "y": 141.6,
+            "color": "#4fd1ff",
+            "line": 3,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 248.6,
+            "y": 135.6,
+            "t": "F",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 3,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 260,
+            "t": "P = (2, 4, 5)",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 3,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 310,
+            "t": "F = (2, 0, 5)",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 3,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now take any point P in space. Drop a perpendicular from P to the X Y plane, and call its foot M.",
+          "show": "Drop P to the *XY-plane*",
+          "audio": "videos/M11-11-01-EN/audio/s02_l00.mp3",
+          "seconds": 6.36
+        },
+        {
+          "say": "From M, draw a perpendicular to the x-axis, meeting it at L.",
+          "show": "From M to the *x-axis*",
+          "audio": "videos/M11-11-01-EN/audio/s02_l01.mp3",
+          "seconds": 4.224
+        },
+        {
+          "say": "Then O L is x, L M is y, and M P is z. These three numbers are the coordinates of P, written as the ordered triplet x, y, z. Every point gives one triplet, and every triplet gives one point.",
+          "show": "P(x, y, z)",
+          "tone": "key",
+          "audio": "videos/M11-11-01-EN/audio/s02_l02.mp3",
+          "seconds": 14.472
+        },
+        {
+          "say": "Another view: planes through P, parallel to the coordinate planes, make a box. If P is two, four, five, the corner F of that box lies in the Z X plane, so its y is zero: F is two, zero, five.",
+          "show": "F = (2, 0, 5)",
+          "audio": "videos/M11-11-01-EN/audio/s02_l03.mp3",
+          "seconds": 14.256
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "On an axis or a plane",
+      "data": {
+        "headers": [
+          "Where",
+          "Coordinates"
+        ],
+        "rows": [
+          [
+            "Origin",
+            "(0, 0, 0)"
+          ],
+          [
+            "x-axis",
+            "(x, 0, 0)"
+          ],
+          [
+            "y-axis",
+            "(0, y, 0)"
+          ],
+          [
+            "z-axis",
+            "(0, 0, z)"
+          ],
+          [
+            "YZ-plane",
+            "(0, y, z)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "So x, y and z are just the distances from the Y Z, Z X and X Y planes. That makes special points easy: the origin is zero, zero, zero.",
+          "show": "Origin: *(0, 0, 0)*",
+          "audio": "videos/M11-11-01-EN/audio/s03_l00.mp3",
+          "seconds": 11.016
+        },
+        {
+          "say": "A point on the x-axis looks like x, zero, zero, and similarly for the other axes. A point in the Y Z plane has x equal to zero, so it looks like zero, y, z.",
+          "show": "On the x-axis: *(x, 0, 0)*",
+          "audio": "videos/M11-11-01-EN/audio/s03_l01.mp3",
+          "seconds": 11.856
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Eight octants",
+      "data": {
+        "headers": [
+          "Octant",
+          "x",
+          "y",
+          "z"
+        ],
+        "rows": [
+          [
+            "I",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "II",
+            "−",
+            "+",
+            "+"
+          ],
+          [
+            "III",
+            "−",
+            "−",
+            "+"
+          ],
+          [
+            "IV",
+            "+",
+            "−",
+            "+"
+          ],
+          [
+            "V",
+            "+",
+            "+",
+            "−"
+          ],
+          [
+            "VI",
+            "−",
+            "+",
+            "−"
+          ],
+          [
+            "VII",
+            "−",
+            "−",
+            "−"
+          ],
+          [
+            "VIII",
+            "+",
+            "−",
+            "−"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "(−3, 1, 2): octant II;   (−3, 1, −2): octant VI",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "The three coordinate planes cut space into eight parts, called octants, numbered one to eight. In the first four, z is positive.",
+          "show": "Space splits into *8 octants*",
+          "tone": "key",
+          "audio": "videos/M11-11-01-EN/audio/s04_l00.mp3",
+          "seconds": 9.096
+        },
+        {
+          "say": "In octants five to eight, z is negative, and the signs of x and y repeat the same pattern as before.",
+          "show": "Octants V to VIII: *z negative*",
+          "audio": "videos/M11-11-01-EN/audio/s04_l01.mp3",
+          "seconds": 6.528
+        },
+        {
+          "say": "So the signs tell you the octant. The point minus three, one, two has x negative and y, z positive: octant two. Make z negative, minus three, one, minus two, and it moves to octant six.",
+          "show": "(−3, 1, 2): II   (−3, 1, −2): VI",
+          "tone": "emph",
+          "audio": "videos/M11-11-01-EN/audio/s04_l02.mp3",
+          "seconds": 14.616
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Distance between two points",
+      "data": {
+        "view": [
+          1180,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                378.5
+              ],
+              [
+                297.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                378.5
+              ],
+              [
+                495.4,
+                378.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                202.5
+              ],
+              [
+                495.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                495.4,
+                378.5
+              ],
+              [
+                495.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                305.0
+              ],
+              [
+                297.4,
+                378.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                305.0
+              ],
+              [
+                385.0,
+                129.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                305.0
+              ],
+              [
+                583.0,
+                305.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                129.0
+              ],
+              [
+                297.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                129.0
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                583.0,
+                305.0
+              ],
+              [
+                495.4,
+                378.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                583.0,
+                305.0
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                583.0,
+                129.0
+              ],
+              [
+                495.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                378.5
+              ],
+              [
+                495.4,
+                378.5
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                495.4,
+                378.5
+              ],
+              [
+                583.0,
+                305.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                583.0,
+                305.0
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                495.4,
+                378.5
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                378.5
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 297.4,
+            "y": 378.5,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 283.4,
+            "y": 388.5,
+            "t": "P",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 495.4,
+            "y": 378.5,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 509.4,
+            "y": 368.5,
+            "t": "A",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 583.0,
+            "y": 305.0,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 597.0,
+            "y": 335.0,
+            "t": "N",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 583.0,
+            "y": 129.0,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 597.0,
+            "y": 119.0,
+            "t": "Q",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 110,
+            "t": "PA = y₂ − y₁",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 155,
+            "t": "AN = x₂ − x₁",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 200,
+            "t": "NQ = z₂ − z₁",
+            "color": "#b48cff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 270,
+            "t": "PQ² = PA² + AQ²",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 315,
+            "t": "AQ² = AN² + NQ²",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 385,
+            "t": "PQ² = PA² + AN² + NQ²",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Take two points, P with coordinates x one, y one, z one, and Q with x two, y two, z two. Planes through them, parallel to the coordinate planes, form a box with P Q as a diagonal.",
+          "show": "PQ: diagonal of a *box*",
+          "audio": "videos/M11-11-01-EN/audio/s05_l00.mp3",
+          "seconds": 13.104
+        },
+        {
+          "say": "Angle P A Q is a right angle, so P Q squared equals P A squared plus A Q squared. Triangle A N Q is right angled too, so A Q squared equals A N squared plus N Q squared.",
+          "show": "Two *right triangles*",
+          "audio": "videos/M11-11-01-EN/audio/s05_l01.mp3",
+          "seconds": 13.032
+        },
+        {
+          "say": "Putting these together, P Q squared is P A squared plus A N squared plus N Q squared, and those edges are just the differences in y, x and z.",
+          "show": "PQ² = PA² + AN² + NQ²",
+          "tone": "key",
+          "audio": "videos/M11-11-01-EN/audio/s05_l02.mp3",
+          "seconds": 10.584
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The distance formula",
+      "data": {
+        "formula": "PQ = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)",
+        "size": 66,
+        "terms": [
+          [
+            "From the origin",
+            "OQ = √(x₂² + y₂² + z₂²)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "So here is the distance between two points in space.",
+          "show": "Distance in *3D*",
+          "audio": "videos/M11-11-01-EN/audio/s06_l00.mp3",
+          "seconds": 3.12
+        },
+        {
+          "say": "P Q equals the square root of: x two minus x one, squared, plus y two minus y one, squared, plus z two minus z one, squared.",
+          "show": "PQ = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)",
+          "tone": "key",
+          "audio": "videos/M11-11-01-EN/audio/s06_l01.mp3",
+          "seconds": 10.632
+        },
+        {
+          "say": "If P is the origin, it becomes simply the square root of x squared plus y squared plus z squared.",
+          "show": "From the origin: *√(x² + y² + z²)*",
+          "audio": "videos/M11-11-01-EN/audio/s06_l02.mp3",
+          "seconds": 5.952
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Try it",
+      "data": {
+        "bullets": [
+          "P(1, −3, 4),  Q(−4, 1, 2)",
+          "(−4 − 1)² + (1 + 3)² + (2 − 4)²",
+          "= 25 + 16 + 4 = 45",
+          "PQ = √45 = 3√5 units"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Find the distance between P, one, minus three, four, and Q, minus four, one, two. The differences are minus five, four and minus two.",
+          "show": "Differences: *−5, 4, −2*",
+          "audio": "videos/M11-11-01-EN/audio/s07_l00.mp3",
+          "seconds": 10.584
+        },
+        {
+          "say": "Square and add: twenty five plus sixteen plus four is forty five. So P Q is root forty five, which is three root five units.",
+          "show": "PQ = √45 = *3√5*",
+          "tone": "key",
+          "audio": "videos/M11-11-01-EN/audio/s07_l01.mp3",
+          "seconds": 9.84
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Are they on one line?",
+      "data": {
+        "bullets": [
+          "PQ = √(9 + 1 + 4) = √14",
+          "QR = √(36 + 4 + 16) = 2√14",
+          "PR = √(81 + 9 + 36) = 3√14",
+          "PQ + QR = PR:  collinear"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Are the points P, minus two, three, five, Q, one, two, three, and R, seven, zero, minus one, collinear, that is, on one straight line?",
+          "show": "Three points: *one line*?",
+          "tone": "question",
+          "audio": "videos/M11-11-01-EN/audio/s08_l00.mp3",
+          "seconds": 12.816
+        },
+        {
+          "say": "Use the formula three times. P Q is root fourteen. Q R is root fifty six, which is two root fourteen. And P R is root one twenty six, which is three root fourteen.",
+          "show": "√14,  2√14,  3√14",
+          "audio": "videos/M11-11-01-EN/audio/s08_l01.mp3",
+          "seconds": 11.112
+        },
+        {
+          "say": "Since P Q plus Q R equals P R, Q lies on the straight path from P to R. The three points are collinear.",
+          "show": "PQ + QR = PR → *collinear*",
+          "tone": "key",
+          "audio": "videos/M11-11-01-EN/audio/s08_l02.mp3",
+          "seconds": 7.704
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "x, y, z axes;  XY, YZ, ZX planes",
+          "8 octants, decided by the signs",
+          "P(x, y, z): distances from YZ, ZX, XY planes",
+          "PQ = √(Δx² + Δy² + Δz²)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. In space we use three perpendicular axes and three coordinate planes, which split space into eight octants. A point is a triplet x, y, z: its distances from the Y Z, Z X and X Y planes. And the distance between two points is the square root of the sum of the squared differences in x, y and z.",
+          "show": "3D basics, *at a glance*",
+          "tone": "quick",
+          "audio": "videos/M11-11-01-EN/audio/s09_l00.mp3",
+          "seconds": 18.96
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next up, we start calculus with limits: what happens as x gets closer and closer to a value.",
+          "show": "Next: *limits*",
+          "audio": "videos/M11-11-01-EN/audio/s10_l00.mp3",
+          "seconds": 6.168
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-11-01-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

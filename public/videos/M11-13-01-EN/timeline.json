@@ -1,0 +1,1009 @@
+{
+  "id": "M11-13-01-EN",
+  "format": "long",
+  "title": "Same Average, Different Spread: Range and Mean Deviation",
+  "sources": [
+    "NCERT Mathematics Class XI, Statistics (kemh113, Reprint 2026-27): runs of two batsmen in ten matches: A: 30, 91, 0, 64, 42, 80, 30, 5, 117, 71; B: 53, 46, 48, 50, 53, 53, 58, 60, 57, 52; mean and median of both = 53; A varies from 0 to 117, B from 46 to 60; dots on a number line: B clustered around the centre, A spread out; measures of central tendency are not sufficient; measure of dispersion; measures: range, quartile deviation, mean deviation, standard deviation; range = maximum - minimum: A 117 - 0 = 117, B 60 - 46 = 14; range gives a rough idea but not the dispersion from a central value; deviation x - a; sum of deviations from the mean is zero, so the mean of deviations is useless; mean deviation about a = mean of the absolute values of deviations, M.D.(a) = sum |xi - a| / n; commonly about the mean and the median; Example 1: 6, 7, 10, 12, 13, 4, 8, 12: mean 72/8 = 9, deviations -3, -2, 1, 3, 4, -5, -1, 3, absolute values sum 22, M.D. = 22/8 = 2.75; Example 3: 3, 9, 5, 3, 12, 10, 18, 4, 7, 19, 21: 11 observations, median = 6th = 9, |xi - M| = 6, 6, 5, 4, 2, 0, 1, 3, 9, 10, 12, sum 58, M.D.(M) = 58/11 = 5.27; discrete frequency distribution: mean = sum fi xi / N, M.D. = (1/N) sum fi |xi - mean|; Example 4: xi 2, 5, 6, 8, 10, 12; fi 2, 8, 10, 7, 8, 5; N = 40, sum fi xi = 300, mean 7.5, sum fi|xi - mean| = 92, M.D. = 2.3; continuous distribution: use class mid-points; Example 6 (marks 10-20 ... 70-80, frequencies 2, 3, 8, 14, 8, 3, 2): mean 45, M.D. = 400/40 = 10; median of a continuous distribution = l + ((N/2 - C)/f) x h; Example 7: median 28, M.D.(M) = 508/50 = 10.16; limitations: mean deviation uses absolute values, so it cannot be subjected to further algebraic treatment; with very high variability the median is not representative; standard deviation is such another measure"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Same average, different players",
+      "data": {
+        "emoji": "🏏"
+      },
+      "lines": [
+        {
+          "say": "Two batsmen, ten matches each. Both have a mean score of fifty three, and a median of fifty three too. So did they perform the same? Clearly not. How do we put a number on that difference?",
+          "show": "Same mean, *different story*",
+          "tone": "question",
+          "audio": "videos/M11-13-01-EN/audio/s00_l00.mp3",
+          "seconds": 11.424
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: measures of dispersion, starting with the range and the mean deviation.",
+          "show": "How *spread out* is data?",
+          "audio": "videos/M11-13-01-EN/audio/s00_l01.mp3",
+          "seconds": 7.488
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Dots on a number line",
+      "data": {
+        "view": [
+          1100,
+          430
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                70,
+                170
+              ],
+              [
+                1065.0,
+                170
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 100,
+            "t": "Batsman A",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                90.0,
+                162
+              ],
+              [
+                90.0,
+                178
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 90.0,
+            "y": 208,
+            "t": "0",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                246.0,
+                162
+              ],
+              [
+                246.0,
+                178
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 246.0,
+            "y": 208,
+            "t": "20",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                402.0,
+                162
+              ],
+              [
+                402.0,
+                178
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 402.0,
+            "y": 208,
+            "t": "40",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                558.0,
+                162
+              ],
+              [
+                558.0,
+                178
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 558.0,
+            "y": 208,
+            "t": "60",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                714.0,
+                162
+              ],
+              [
+                714.0,
+                178
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 714.0,
+            "y": 208,
+            "t": "80",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                870.0,
+                162
+              ],
+              [
+                870.0,
+                178
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 870.0,
+            "y": 208,
+            "t": "100",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                1026.0,
+                162
+              ],
+              [
+                1026.0,
+                178
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 1026.0,
+            "y": 208,
+            "t": "120",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 324.0,
+            "y": 156,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 799.8,
+            "y": 156,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 90.0,
+            "y": 156,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 589.2,
+            "y": 156,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 417.6,
+            "y": 156,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 714.0,
+            "y": 156,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 324.0,
+            "y": 139,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 129.0,
+            "y": 156,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 1002.6,
+            "y": 156,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 643.8,
+            "y": 156,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                70,
+                370
+              ],
+              [
+                1065.0,
+                370
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 300,
+            "t": "Batsman B",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                90.0,
+                362
+              ],
+              [
+                90.0,
+                378
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 90.0,
+            "y": 408,
+            "t": "0",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                246.0,
+                362
+              ],
+              [
+                246.0,
+                378
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 246.0,
+            "y": 408,
+            "t": "20",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                402.0,
+                362
+              ],
+              [
+                402.0,
+                378
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 402.0,
+            "y": 408,
+            "t": "40",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                558.0,
+                362
+              ],
+              [
+                558.0,
+                378
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 558.0,
+            "y": 408,
+            "t": "60",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                714.0,
+                362
+              ],
+              [
+                714.0,
+                378
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 714.0,
+            "y": 408,
+            "t": "80",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                870.0,
+                362
+              ],
+              [
+                870.0,
+                378
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 870.0,
+            "y": 408,
+            "t": "100",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                1026.0,
+                362
+              ],
+              [
+                1026.0,
+                378
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 1026.0,
+            "y": 408,
+            "t": "120",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 503.4,
+            "y": 356,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 448.8,
+            "y": 356,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 464.4,
+            "y": 356,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 480.0,
+            "y": 356,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 503.4,
+            "y": 339,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 503.4,
+            "y": 322,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 542.4,
+            "y": 356,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 558.0,
+            "y": 356,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 534.6,
+            "y": 356,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "dot",
+            "x": 495.6,
+            "y": 356,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                503.4,
+                90
+              ],
+              [
+                503.4,
+                400
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 2,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 513.4,
+            "y": 110,
+            "t": "mean = median = 53",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here are batsman A's ten scores as dots: thirty, ninety one, zero, sixty four, forty two, eighty, thirty, five, one seventeen and seventy one. They are scattered all over, from zero to one hundred and seventeen.",
+          "show": "A: *scattered*",
+          "audio": "videos/M11-13-01-EN/audio/s01_l00.mp3",
+          "seconds": 15.048
+        },
+        {
+          "say": "Batsman B scored between forty six and sixty in every match. His dots huddle close together.",
+          "show": "B: *clustered*",
+          "audio": "videos/M11-13-01-EN/audio/s01_l01.mp3",
+          "seconds": 6.0
+        },
+        {
+          "say": "Both sets centre on fifty three, yet they look completely different. A measure of central tendency is not enough. We also need one number for the scatter, called a measure of dispersion.",
+          "show": "Need a measure of *dispersion*",
+          "tone": "key",
+          "audio": "videos/M11-13-01-EN/audio/s01_l02.mp3",
+          "seconds": 11.424
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Range",
+      "data": {
+        "bars": [
+          {
+            "label": "Batsman A",
+            "value": 117,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "label": "Batsman B",
+            "value": 14,
+            "color": "#7ee787",
+            "line": 0
+          }
+        ],
+        "unit": " runs"
+      },
+      "lines": [
+        {
+          "say": "The simplest measure is the range: the maximum value minus the minimum value. For A, that's one seventeen minus zero, one hundred and seventeen. For B, sixty minus forty six, just fourteen.",
+          "show": "Range = max − min",
+          "tone": "key",
+          "audio": "videos/M11-13-01-EN/audio/s02_l00.mp3",
+          "seconds": 14.16
+        },
+        {
+          "say": "The range gives a rough idea of the scatter, but it uses only two values and says nothing about how far the data lie from the centre.",
+          "show": "Rough, *only two values*",
+          "tone": "emph",
+          "audio": "videos/M11-13-01-EN/audio/s02_l01.mp3",
+          "seconds": 7.824
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Mean deviation",
+      "data": {
+        "formula": "M.D.(a) = Σ |xᵢ − a| / n",
+        "size": 100,
+        "terms": [
+          [
+            "About the mean",
+            "a = x̄"
+          ],
+          [
+            "About the median",
+            "a = M"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "So let's measure distances from a central value a. The deviation of x from a is x minus a. Why not just average these deviations? Because some are negative and some positive, and about the mean, they add up to exactly zero.",
+          "show": "Deviations from the mean *sum to 0*",
+          "tone": "emph",
+          "audio": "videos/M11-13-01-EN/audio/s03_l00.mp3",
+          "seconds": 13.992
+        },
+        {
+          "say": "The fix: ignore the signs. The mean deviation about a is the mean of the absolute values of the deviations: the sum of the absolute values of x i minus a, divided by n.",
+          "show": "M.D.(a) = Σ |xᵢ − a| / n",
+          "tone": "key",
+          "audio": "videos/M11-13-01-EN/audio/s03_l01.mp3",
+          "seconds": 12.168
+        },
+        {
+          "say": "Any central value can be used, but the mean and the median are the usual choices.",
+          "show": "About the *mean* or the *median*",
+          "audio": "videos/M11-13-01-EN/audio/s03_l02.mp3",
+          "seconds": 5.136
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "About the mean",
+      "data": {
+        "bullets": [
+          "x̄ = 72/8 = 9",
+          "xᵢ − x̄:  −3, −2, 1, 3, 4, −5, −1, 3",
+          "|xᵢ − x̄|:  3, 2, 1, 3, 4, 5, 1, 3  (sum 22)",
+          "M.D.(x̄) = 22/8 = 2.75"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's find the mean deviation about the mean for six, seven, ten, twelve, thirteen, four, eight, twelve. The sum is seventy two and there are eight numbers, so the mean is nine.",
+          "show": "Mean = 72/8 = *9*",
+          "audio": "videos/M11-13-01-EN/audio/s04_l00.mp3",
+          "seconds": 12.576
+        },
+        {
+          "say": "Subtract nine from each: minus three, minus two, one, three, four, minus five, minus one, three.",
+          "show": "Deviations from 9",
+          "audio": "videos/M11-13-01-EN/audio/s04_l01.mp3",
+          "seconds": 8.712
+        },
+        {
+          "say": "Drop the signs: three, two, one, three, four, five, one, three. These add up to twenty two.",
+          "show": "Absolute values: *sum 22*",
+          "audio": "videos/M11-13-01-EN/audio/s04_l02.mp3",
+          "seconds": 8.736
+        },
+        {
+          "say": "Divide by eight: the mean deviation about the mean is two point seven five.",
+          "show": "M.D.(x̄) = *2.75*",
+          "tone": "key",
+          "audio": "videos/M11-13-01-EN/audio/s04_l03.mp3",
+          "seconds": 5.424
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "About the median",
+      "data": {
+        "bullets": [
+          "Sorted: 3, 3, 4, 5, 7, 9, 10, 12, 18, 19, 21",
+          "Median M = 6th value = 9",
+          "|xᵢ − M| sum to 58",
+          "M.D.(M) = 58/11 = 5.27"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now about the median, for three, nine, five, three, twelve, ten, eighteen, four, seven, nineteen, twenty one. There are eleven values, an odd number, so after sorting them, the median is the sixth: nine.",
+          "show": "Median = *9*",
+          "audio": "videos/M11-13-01-EN/audio/s05_l00.mp3",
+          "seconds": 16.584
+        },
+        {
+          "say": "The distances from nine are six, six, five, four, two, zero, one, three, nine, ten and twelve, adding up to fifty eight.",
+          "show": "Σ |xᵢ − M| = 58",
+          "audio": "videos/M11-13-01-EN/audio/s05_l01.mp3",
+          "seconds": 11.232
+        },
+        {
+          "say": "So the mean deviation about the median is fifty eight over eleven: about five point two seven.",
+          "show": "M.D.(M) = *5.27*",
+          "tone": "key",
+          "audio": "videos/M11-13-01-EN/audio/s05_l02.mp3",
+          "seconds": 6.408
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "With frequencies",
+      "data": {
+        "headers": [
+          "xᵢ",
+          "fᵢ",
+          "|xᵢ − x̄|",
+          "fᵢ|xᵢ − x̄|"
+        ],
+        "rows": [
+          [
+            "2",
+            "2",
+            "5.5",
+            "11"
+          ],
+          [
+            "5",
+            "8",
+            "2.5",
+            "20"
+          ],
+          [
+            "6",
+            "10",
+            "1.5",
+            "15"
+          ],
+          [
+            "8",
+            "7",
+            "0.5",
+            "3.5"
+          ],
+          [
+            "10",
+            "8",
+            "2.5",
+            "20"
+          ],
+          [
+            "12",
+            "5",
+            "4.5",
+            "22.5"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "N = 40,  x̄ = 7.5,  Σ fᵢ|xᵢ − x̄| = 92,  M.D. = 2.3",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "When values repeat, use a frequency table. Each value x i appears f i times, N is the total frequency, the mean is the sum of f i x i over N, and the mean deviation is the sum of f i times the absolute deviation, over N.",
+          "show": "M.D. = Σ fᵢ|xᵢ − x̄| / N",
+          "tone": "key",
+          "audio": "videos/M11-13-01-EN/audio/s06_l00.mp3",
+          "seconds": 16.392
+        },
+        {
+          "say": "Here, N is forty and the sum of f i x i is three hundred, so the mean is seven point five. Then multiply each absolute deviation by its frequency.",
+          "show": "x̄ = 300/40 = *7.5*",
+          "audio": "videos/M11-13-01-EN/audio/s06_l01.mp3",
+          "seconds": 9.72
+        },
+        {
+          "say": "These products add up to ninety two, so the mean deviation is ninety two over forty: two point three.",
+          "show": "M.D. = 92/40 = *2.3*",
+          "tone": "key",
+          "audio": "videos/M11-13-01-EN/audio/s06_l02.mp3",
+          "seconds": 7.128
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Data in classes",
+      "data": {
+        "bullets": [
+          "Classes → mid-points xᵢ",
+          "Marks example: x̄ = 45,  M.D.(x̄) = 400/40 = 10",
+          "Median = l + ((N/2 − C)/f) × h",
+          "Example: M = 28,  M.D.(M) = 10.16"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "For data grouped in classes, like marks of ten to twenty, twenty to thirty and so on, we treat each class as sitting at its mid-point, and then proceed exactly as with a frequency table.",
+          "show": "Use class *mid-points*",
+          "audio": "videos/M11-13-01-EN/audio/s07_l00.mp3",
+          "seconds": 10.632
+        },
+        {
+          "say": "For one such set of marks of forty students, the mean comes out as forty five, and the mean deviation about it is four hundred over forty: ten.",
+          "show": "M.D.(x̄) = *10*",
+          "audio": "videos/M11-13-01-EN/audio/s07_l01.mp3",
+          "seconds": 8.664
+        },
+        {
+          "say": "About the median, first find the median with the formula l plus, N by two minus C, over f, times h. In one example this gives a median of twenty eight, and a mean deviation about it of ten point one six.",
+          "show": "Median = l + ((N/2 − C)/f) × h",
+          "audio": "videos/M11-13-01-EN/audio/s07_l02.mp3",
+          "seconds": 13.68
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Where it falls short",
+      "data": {
+        "bullets": [
+          "Scattered data: median not representative",
+          "Absolute values: no further algebra",
+          "Next: standard deviation"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Mean deviation has limits. With very scattered data the median isn't a good centre. And since it is built on absolute values, mean deviation can't be taken further with algebra. That is why we need another measure: the standard deviation.",
+          "show": "Absolute values: *a dead end*",
+          "tone": "emph",
+          "audio": "videos/M11-13-01-EN/audio/s08_l00.mp3",
+          "seconds": 15.264
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Range = max − min",
+          "M.D.(a) = Σ |xᵢ − a| / n",
+          "Frequencies: Σ fᵢ|xᵢ − a| / N",
+          "Classes: use mid-points"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Same average doesn't mean same spread. The range is maximum minus minimum. The mean deviation is the average distance from the mean or median, using absolute values. With frequencies, weight each distance by its frequency, and for classes, use mid-points.",
+          "show": "Spread, *summed up*",
+          "tone": "quick",
+          "audio": "videos/M11-13-01-EN/audio/s09_l00.mp3",
+          "seconds": 15.72
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: variance and standard deviation, where we square the deviations instead.",
+          "show": "Next: *standard deviation*",
+          "audio": "videos/M11-13-01-EN/audio/s10_l00.mp3",
+          "seconds": 5.016
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-13-01-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

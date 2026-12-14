@@ -1,0 +1,432 @@
+{
+ "id": "M11-13-02-EN",
+ "format": "long",
+ "title": "Variance and Standard Deviation: Measuring the Scatter",
+ "sources": [
+  "NCERT Mathematics Class XI, Statistics (kemh113, Reprint 2026-27): 13.5 variance and standard deviation: absolute values were taken so deviations don't cancel; another way: square all deviations (non-negative); sum of squared deviations zero only if every observation equals the mean; small sum -> observations close to the mean, large sum -> higher dispersion; set A: 5, 15, 25, 35, 45, 55, mean 30, sum of squares 1750; set B: 31 observations 15, 16, ..., 45, mean 30, sum of squares 2480; the sum would wrongly say A is less dispersed, though A is more scattered (deviations -25 to 25 vs -15 to 15); mean of squares: A 1750/6 = 291.67, B 2480/31 = 80; variance sigma^2 = (1/n) sum (xi - mean)^2 (read sigma square); units of variance differ from the observations, so standard deviation sigma = positive square root of the variance; Example 8: 6, 8, 10, ..., 24 (n = 10), mean 15 (step deviation, assumed mean 14: 14 + 5/10 x 2), sum of squared deviations 330, variance 33, sigma = 5.74; discrete frequency: sigma = sqrt((1/N) sum fi (xi - mean)^2); Example 9: xi 4, 8, 11, 17, 20, 24, 32; fi 3, 5, 9, 5, 4, 3, 1; N = 30, sum fi xi = 420, mean 14, sum fi (xi - mean)^2 = 1374, variance 45.8, sigma = 6.77; continuous: replace each class by its mid-point; another formula sigma = (1/N) sqrt(N sum fi xi^2 - (sum fi xi)^2); Example 11: xi 3, 8, 13, 18, 23, fi 7, 10, 15, 10, 6: N = 48, sum fi xi = 614, sum fi xi^2 = 9652, sigma = (1/48) sqrt(463296 - 376996) = 293.77/48 = 6.12; shortcut: yi = (xi - A)/h, mean = A + h * mean(y), sigma_x = h sigma_y; Example 12: classes 30-40 ... 90-100, frequencies 3, 7, 12, 15, 8, 3, 2, A = 65, h = 10, sum fi yi = -15, sum fi yi^2 = 105: mean = 65 - 15/50 x 10 = 62, variance = (100/2500)(50 x 105 - 225) = 201, sigma = 14.18"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Square them",
+   "data": {
+    "emoji": "📊"
+   },
+   "lines": [
+    {
+     "say": "Deviations from the mean always cancel out. Mean deviation fixes that with absolute values, but there's a smarter fix: square them. So why do we then divide by n, and why take a square root at the end?",
+     "show": "Why *square* the deviations?",
+     "tone": "question"
+    },
+    {
+     "say": "Hi everyone, welcome back to CollegeLancer. This time: variance and standard deviation, the proper measure of scatter about the mean, with three ways to calculate it.",
+     "show": "Variance and *standard deviation*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Squares never cancel",
+   "data": {
+    "bullets": [
+     "(xᵢ − x̄)² ≥ 0",
+     "Σ(xᵢ − x̄)² = 0  →  all values equal x̄",
+     "Small sum: low scatter;  large sum: high scatter"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take the squares of the deviations from the mean, x i minus x bar, all squared. Squares are never negative, so nothing cancels.",
+     "show": "Squares are *never negative*"
+    },
+    {
+     "say": "If the sum of these squares is zero, every observation equals the mean: no scatter at all. A small sum means the data sit close to the mean; a large sum means more scatter.",
+     "show": "Small sum → *close to the mean*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Is the sum enough?",
+   "data": {
+    "headers": [
+     "Set",
+     "n",
+     "Σ(xᵢ − x̄)²",
+     "Mean of squares"
+    ],
+    "rows": [
+     [
+      "A: 5, 15, …, 55",
+      "6",
+      "1750",
+      "291.67"
+     ],
+     [
+      "B: 15, 16, …, 45",
+      "31",
+      "2480",
+      "80"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "But is the plain sum a fair measure? Set A has six values: five, fifteen, up to fifty five, with mean thirty. Its sum of squared deviations is seventeen fifty.",
+     "show": "Set A: sum *1750*"
+    },
+    {
+     "say": "Set B has thirty one values: fifteen, sixteen, seventeen, all the way to forty five, also with mean thirty. Its sum is twenty four eighty, bigger! Yet A's deviations run from minus twenty five to twenty five, and B's only from minus fifteen to fifteen. A is clearly more spread out.",
+     "show": "Bigger sum, *less spread*?!",
+     "tone": "emph"
+    },
+    {
+     "say": "The fix is to take the mean of the squares: divide by the number of observations. A gives two ninety one point six seven, and B gives eighty. Now A correctly shows more scatter.",
+     "show": "Divide by n: *291.67 vs 80*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Variance",
+   "data": {
+    "formula": "σ² = (1/n) Σ (xᵢ − x̄)²",
+    "size": 100,
+    "terms": [
+     [
+      "σ²",
+      "variance, read as sigma square"
+     ],
+     [
+      "x̄",
+      "mean of the n observations"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "That mean of the squared deviations from the mean has a name: the variance.",
+     "show": "Mean of the *squares*"
+    },
+    {
+     "say": "We write it as sigma squared, read as sigma square, and it equals one over n times the sum of x i minus x bar, squared.",
+     "show": "σ² = (1/n) Σ (xᵢ − x̄)²",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Standard deviation",
+   "data": {
+    "formula": "σ = √( (1/n) Σ (xᵢ − x̄)² )",
+    "size": 96,
+    "terms": [
+     [
+      "σ",
+      "standard deviation"
+     ],
+     [
+      "Same units as",
+      "the observations"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "There's a catch: because we squared, the variance is not in the same units as the data.",
+     "show": "Variance: *squared units*",
+     "tone": "emph"
+    },
+    {
+     "say": "So we take its positive square root. That is the standard deviation, sigma, the proper measure of scatter about the mean.",
+     "show": "σ = √variance",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "Squared deviations from 15",
+   "data": {
+    "bars": [
+     {
+      "label": "x = 6",
+      "value": 81,
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "label": "x = 8",
+      "value": 49,
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "label": "x = 10",
+      "value": 25,
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "label": "x = 12",
+      "value": 9,
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "label": "x = 14",
+      "value": 1,
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "label": "x = 16",
+      "value": 1,
+      "line": 1,
+      "color": "#b48cff"
+     },
+     {
+      "label": "x = 18",
+      "value": 9,
+      "line": 1,
+      "color": "#b48cff"
+     },
+     {
+      "label": "x = 20",
+      "value": 25,
+      "line": 1,
+      "color": "#b48cff"
+     },
+     {
+      "label": "x = 22",
+      "value": 49,
+      "line": 1,
+      "color": "#b48cff"
+     },
+     {
+      "label": "x = 24",
+      "value": 81,
+      "line": 1,
+      "color": "#b48cff"
+     }
+    ],
+    "max": 81
+   },
+   "lines": [
+    {
+     "say": "Let's find the variance of six, eight, ten, and so on up to twenty four: ten numbers. Their mean is fifteen.",
+     "show": "Mean = *15*"
+    },
+    {
+     "say": "The deviations from fifteen are minus nine, minus seven, and so on up to nine. Their squares are eighty one, forty nine, twenty five, nine, one, then the same again: a total of three hundred and thirty.",
+     "show": "Σ(xᵢ − x̄)² = *330*"
+    },
+    {
+     "say": "So the variance is three thirty over ten, which is thirty three, and the standard deviation is root thirty three, about five point seven four.",
+     "show": "σ² = 33,  σ ≈ *5.74*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "With frequencies",
+   "data": {
+    "headers": [
+     "xᵢ",
+     "fᵢ",
+     "(xᵢ − x̄)²",
+     "fᵢ(xᵢ − x̄)²"
+    ],
+    "rows": [
+     [
+      "4",
+      "3",
+      "100",
+      "300"
+     ],
+     [
+      "8",
+      "5",
+      "36",
+      "180"
+     ],
+     [
+      "11",
+      "9",
+      "9",
+      "81"
+     ],
+     [
+      "17",
+      "5",
+      "9",
+      "45"
+     ],
+     [
+      "20",
+      "4",
+      "36",
+      "144"
+     ],
+     [
+      "24",
+      "3",
+      "100",
+      "300"
+     ],
+     [
+      "32",
+      "1",
+      "324",
+      "324"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "footer": "Σ = 1374,   σ² = 1374/30 = 45.8,   σ ≈ 6.77",
+    "footerLine": 2
+   },
+   "lines": [
+    {
+     "say": "With a frequency table, multiply each squared deviation by its frequency, add, and divide by N. Here N is thirty and the sum of f i x i is four twenty, so the mean is fourteen.",
+     "show": "x̄ = 420/30 = *14*"
+    },
+    {
+     "say": "Square each deviation from fourteen, and weight it by its frequency: three hundred, one eighty, eighty one, and so on.",
+     "show": "fᵢ (xᵢ − x̄)²"
+    },
+    {
+     "say": "The total is thirteen seventy four. So the variance is thirteen seventy four over thirty, forty five point eight, and the standard deviation is about six point seven seven.",
+     "show": "σ² = 45.8,  σ ≈ *6.77*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "A formula without deviations",
+   "data": {
+    "formula": "σ = (1/N) √( N Σfᵢxᵢ² − (Σfᵢxᵢ)² )",
+    "size": 78,
+    "terms": [
+     [
+      "Example",
+      "N = 48,  Σfᵢxᵢ = 614,  Σfᵢxᵢ² = 9652"
+     ],
+     [
+      "Result",
+      "σ = 293.77 / 48 ≈ 6.12"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Finding every deviation can be tedious. Expanding the square gives another formula that uses only the sums of f i x i and f i x i squared.",
+     "show": "No deviations *needed*"
+    },
+    {
+     "say": "Sigma equals one over N, times the square root of N times the sum of f i x i squared, minus the square of the sum of f i x i.",
+     "show": "σ = (1/N) √(N Σfᵢxᵢ² − (Σfᵢxᵢ)²)",
+     "tone": "key"
+    },
+    {
+     "say": "In one example, N is forty eight, the sum of f i x i is six fourteen, and the sum of f i x i squared is ninety six fifty two. That gives a standard deviation of about six point one two.",
+     "show": "Example: σ ≈ *6.12*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Step-deviation shortcut",
+   "data": {
+    "bullets": [
+     "yᵢ = (xᵢ − A)/h",
+     "x̄ = A + h ȳ;   σₓ = h σᵧ",
+     "A = 65, h = 10:  x̄ = 62,  σ² = 201,  σ ≈ 14.18"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "When the values are large, shift and shrink them first. Pick an assumed mean A and the class width h, and use y i equals x i minus A, over h.",
+     "show": "yᵢ = (xᵢ − A) / h"
+    },
+    {
+     "say": "Then the mean of x is A plus h times the mean of y, and the standard deviation of x is h times the standard deviation of y.",
+     "show": "σₓ = h σᵧ",
+     "tone": "key"
+    },
+    {
+     "say": "For classes thirty to forty up to ninety to a hundred, with A equal to sixty five and h equal to ten, this quickly gives a mean of sixty two, a variance of two hundred and one, and a standard deviation of about fourteen point one eight.",
+     "show": "x̄ = 62,  σ² = 201,  σ ≈ *14.18*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "σ² = (1/n) Σ (xᵢ − x̄)²",
+     "σ = √σ²  (same units as data)",
+     "Frequencies: σ² = (1/N) Σ fᵢ(xᵢ − x̄)²",
+     "Shortcut: σₓ = h σᵧ"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Squaring stops deviations from cancelling. Dividing by n makes sets of different sizes comparable: that's the variance, sigma squared. Its square root, the standard deviation, is back in the data's units. With frequencies, weight by f i; and the shortcut formulas save effort with big numbers.",
+     "show": "Variance and SD, *recapped*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next we move to probability: events, and how to combine them.",
+     "show": "Next: *probability*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

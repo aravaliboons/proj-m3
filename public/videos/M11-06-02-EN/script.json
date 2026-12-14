@@ -1,0 +1,568 @@
+{
+ "id": "M11-06-02-EN",
+ "format": "long",
+ "title": "How Many Ways to Arrange Letters? Permutations and n!",
+ "sources": [
+  "NCERT Mathematics Class XI, Permutations and Combinations (kemh106, Reprint 2026-27): 6.3 permutations: arrangements of ROSE, order important; 3-letter words from NUMBER without repetition 6 x 5 x 4 = 120, with repetition 6^3 = 216; Definition 1: a permutation is an arrangement in a definite order of a number of objects taken some or all at a time; Theorem 1 nPr = n(n - 1)(n - 2)...(n - r + 1), proof by filling r places; factorial: n! = 1 x 2 x ... x n, 0! = 1 defined, 5! = 5 x 4! ..., n! = n (n - 1)!; Example 5 5! = 120, 7! = 5040, 7! - 5! = 4920; Example 6 7!/5! = 42, 12!/(10! 2!) = 66; derivation nPr = n!/(n - r)!, nPn = n!/0! = n!, nP0 = 1; Theorem 2 repetition allowed: n^r; ROSE 4P4 = 24, 4^4 = 256; chairman and vice-chairman from 12 persons 12P2 = 132; ROOT: treat the two O's as O1, O2: 4! arrangements, each counted 2! times, 4!/2! = 12; INSTITUTE 9!/(2! 3!); Theorem 3 n!/p!; Theorem 4 n!/(p1! p2! ... pk!); Example 9 ALLAHABAD 9!/(4! 2!) = 7560; Example 10 4-digit numbers from 1 to 9 without repetition 9P4 = 3024; Example 14 DAUGHTER vowels together 6! x 3! = 4320, not all together 8! - 6! x 3! = 36000; Example 15 4 red, 3 yellow, 2 green discs 9!/(4! 3! 2!) = 1260"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Same letters, fewer words?",
+   "data": {
+    "emoji": "🔤"
+   },
+   "lines": [
+    {
+     "say": "The four letters of the word rose can be arranged in twenty four ways. The four letters of root, only in twelve. Why does a repeated letter cut the count in half?",
+     "show": "ROSE: 24.  ROOT: *only 12?*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello everyone, welcome to CollegeLancer. This lesson is all about arrangements: permutations, and the handy factorial sign.",
+     "show": "Permutations and *n!*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "What is a permutation?",
+   "data": {
+    "headers": [
+     "Words from the letters of",
+     "No repetition",
+     "Repetition allowed"
+    ],
+    "rows": [
+     [
+      "ROSE, all 4 letters",
+      "4 × 3 × 2 × 1 = 24",
+      "4⁴ = 256"
+     ],
+     [
+      "NUMBER, 3 letters",
+      "6 × 5 × 4 = 120",
+      "6³ = 216"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Rose, reos and so on: each arrangement of the letters is different, because the order of writing them matters. A permutation is an arrangement, in a definite order, of some or all of a number of objects.",
+     "show": "Arrangement in a *definite order*",
+     "tone": "key"
+    },
+    {
+     "say": "How many three letter words come from the six letters of the word number, without repeating a letter? Six times five times four: one hundred twenty. With repetition allowed, six times six times six, two hundred sixteen.",
+     "show": "6 × 5 × 4 = 120"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Factorial notation",
+   "data": {
+    "headers": [
+     "n",
+     "n!"
+    ],
+    "rows": [
+     [
+      "1",
+      "1"
+     ],
+     [
+      "2",
+      "2"
+     ],
+     [
+      "3",
+      "6"
+     ],
+     [
+      "4",
+      "24"
+     ],
+     [
+      "5",
+      "120"
+     ],
+     [
+      "7",
+      "5040"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "footer": "7!/5! = 7 × 6 = 42     12!/(10! 2!) = 66"
+   },
+   "lines": [
+    {
+     "say": "Products like four times three times two times one appear all the time, so we give them a short name. n factorial, written n with an exclamation mark, is the product of the first n natural numbers.",
+     "show": "n! = 1 × 2 × 3 × … × n",
+     "tone": "key"
+    },
+    {
+     "say": "Five factorial is one hundred twenty, and seven factorial is five thousand and forty. We also define zero factorial to be one.",
+     "show": "0! = 1  (defined)"
+    },
+    {
+     "say": "And each factorial contains the one before it: n factorial equals n times n minus one factorial. So seven factorial over five factorial is just seven times six, forty two. Twelve factorial over ten factorial times two factorial is sixty six.",
+     "show": "n! = n × (n − 1)!"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Filling r places",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        40,
+        120
+       ],
+       [
+        210,
+        120
+       ],
+       [
+        210,
+        250
+       ],
+       [
+        40,
+        250
+       ]
+      ],
+      "fill": "#4fd1ff18",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 125,
+      "y": 200,
+      "t": "n",
+      "color": "#ffcc33",
+      "size": 38,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 125,
+      "y": 290,
+      "t": "1st",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        230,
+        120
+       ],
+       [
+        400,
+        120
+       ],
+       [
+        400,
+        250
+       ],
+       [
+        230,
+        250
+       ]
+      ],
+      "fill": "#4fd1ff18",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 315,
+      "y": 200,
+      "t": "n − 1",
+      "color": "#ffcc33",
+      "size": 38,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 315,
+      "y": 290,
+      "t": "2nd",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        420,
+        120
+       ],
+       [
+        590,
+        120
+       ],
+       [
+        590,
+        250
+       ],
+       [
+        420,
+        250
+       ]
+      ],
+      "fill": "#4fd1ff18",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 505,
+      "y": 200,
+      "t": "n − 2",
+      "color": "#ffcc33",
+      "size": 38,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 505,
+      "y": 290,
+      "t": "3rd",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 690,
+      "y": 200,
+      "t": "…",
+      "color": "#e8ecff",
+      "size": 60,
+      "line": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        800,
+        120
+       ],
+       [
+        970,
+        120
+       ],
+       [
+        970,
+        250
+       ],
+       [
+        800,
+        250
+       ]
+      ],
+      "fill": "#4fd1ff18",
+      "stroke": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 885,
+      "y": 200,
+      "t": "n − r + 1",
+      "color": "#ffcc33",
+      "size": 38,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 885,
+      "y": 290,
+      "t": "r-th",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 400,
+      "t": "nPr = n (n − 1) (n − 2) … (n − r + 1)",
+      "color": "#7ee787",
+      "size": 40,
+      "line": 2
+     }
+    ],
+    "view": [
+     1000,
+     440
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now the general count. Take n different objects and r empty places, with no repetition. The first place can be filled in n ways.",
+     "show": "First place: *n* ways"
+    },
+    {
+     "say": "Then the second in n minus one ways, the third in n minus two, and so on, until the r-th place, which has n minus r plus one choices.",
+     "show": "Down to n − r + 1"
+    },
+    {
+     "say": "Multiply them all. That product is the number of permutations of n things taken r at a time, written n P r.",
+     "show": "Multiply: *nPr*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The neat formula",
+   "data": {
+    "formula": "ⁿPᵣ = n! / (n − r)!",
+    "size": 100,
+    "terms": [
+     [
+      "All n objects",
+      "ⁿPₙ = n!"
+     ],
+     [
+      "No object",
+      "ⁿP₀ = 1"
+     ],
+     [
+      "With repetition",
+      "nʳ"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "That long product is clumsy. Multiply it top and bottom by n minus r factorial, and it becomes much neater.",
+     "show": "Tidy it with factorials"
+    },
+    {
+     "say": "n P r equals n factorial over n minus r factorial. Arranging all n objects gives n factorial over zero factorial, which is n factorial. And arranging no object at all can be done in just one way, so n P zero is one.",
+     "show": "nPr = n! / (n − r)!",
+     "tone": "key"
+    },
+    {
+     "say": "If repetition is allowed, every place has all n choices, so the count is n to the power r.",
+     "show": "Repetition allowed: nʳ"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Putting it to work",
+   "data": {
+    "headers": [
+     "Question",
+     "Count"
+    ],
+    "rows": [
+     [
+      "Chairman and vice-chairman from 12 people",
+      "¹²P₂ = 132"
+     ],
+     [
+      "4-digit numbers from digits 1 to 9, no repeats",
+      "⁹P₄ = 3024"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "A chairman and a vice chairman from twelve people, if nobody holds both posts: twelve P two, which is one hundred thirty two.",
+     "show": "¹²P₂ = 132"
+    },
+    {
+     "say": "Four digit numbers from the digits one to nine with no repeats: nine P four, which is nine times eight times seven times six, three thousand and twenty four.",
+     "show": "⁹P₄ = 3024"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "When letters repeat",
+   "data": {
+    "headers": [
+     "Two O's labelled",
+     "Two O's the same"
+    ],
+    "rows": [
+     [
+      "RO₁O₂T,  RO₂O₁T",
+      "ROOT"
+     ],
+     [
+      "TO₁O₂R,  TO₂O₁R",
+      "TOOR"
+     ],
+     [
+      "RO₁TO₂,  RO₂TO₁",
+      "ROTO"
+     ],
+     [
+      "O₁O₂RT,  O₂O₁RT",
+      "OORT"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "footer": "4! / 2! = 12 different words"
+   },
+   "lines": [
+    {
+     "say": "Back to root. Pretend for a moment the two O's are different, O one and O two. Then there are four factorial, twenty four arrangements.",
+     "show": "O₁ ≠ O₂:  4! = 24"
+    },
+    {
+     "say": "But R O one O two T and R O two O one T are really the same word, root. Every word has been counted two factorial times. So the true count is twenty four over two, which is twelve.",
+     "show": "24 ÷ 2! = *12*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Objects of the same kind",
+   "data": {
+    "formula": "n! / (p₁! p₂! … pₖ!)",
+    "size": 96,
+    "terms": [
+     [
+      "ALLAHABAD",
+      "9! / (4! 2!) = 7560"
+     ],
+     [
+      "4 red, 3 yellow, 2 green discs",
+      "9! / (4! 3! 2!) = 1260"
+     ],
+     [
+      "INSTITUTE",
+      "9! / (2! 3!)"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "In general, with n objects where p one are of one kind, p two of a second kind, and so on, divide n factorial by the factorial of each group size.",
+     "show": "Divide by each group's factorial"
+    },
+    {
+     "say": "Allahabad has nine letters, with four A's and two L's: nine factorial over four factorial times two factorial, which is seven thousand five hundred sixty. Four red, three yellow and two green discs in a row: nine factorial over four, three and two factorial, twelve hundred sixty ways.",
+     "show": "ALLAHABAD: *7560*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Keep the vowels together",
+   "data": {
+    "steps": [
+     {
+      "text": "(AUE) + 5 letters = 6 objects",
+      "line": 0
+     },
+     {
+      "text": "6! × 3! = 4320",
+      "line": 1,
+      "tone": "good"
+     },
+     {
+      "text": "Not together: 8! − 4320 = 36000",
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Last one. Arrange the eight different letters of daughter so that the vowels A, U and E stay together. Glue the three vowels into a single block. Now there are six objects, which can be arranged in six factorial ways.",
+     "show": "Vowels as one block: 6!"
+    },
+    {
+     "say": "Inside the block, the three vowels can be arranged in three factorial ways. So the count is six factorial times three factorial, four thousand three hundred twenty.",
+     "show": "6! × 3! = *4320*"
+    },
+    {
+     "say": "And if the vowels must not all be together? Take all eight factorial arrangements and subtract those four thousand three hundred twenty. That leaves thirty six thousand.",
+     "show": "8! − 4320 = *36000*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "n! = 1 × 2 × … × n,  0! = 1",
+     "ⁿPᵣ = n!/(n − r)!",
+     "Repetition allowed: nʳ",
+     "Alike objects: n!/(p₁! p₂! …)"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. A permutation is an arrangement where order matters. n P r is n factorial over n minus r factorial. With repetition, it's n to the power r. And when some objects are alike, divide by the factorial of each group.",
+     "show": "Permutations, recapped",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next time, order stops mattering: combinations.",
+     "show": "Next: *combinations*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

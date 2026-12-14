@@ -1,0 +1,1005 @@
+{
+ "id": "M11-12-01-EN",
+ "format": "long",
+ "title": "Getting Closer and Closer: The Idea of a Limit",
+ "sources": [
+  "NCERT Mathematics Class XI, Limits and Derivatives (kemh112, Reprint 2026-27): 12.3 limits: f(x) = x^2, as x gets close to 0, f(x) moves towards 0, lim x->0 f(x) = 0, read 'limit of f(x) as x tends to zero equals zero'; the limit is the value f(x) should assume at the point; h(x) = (x^2 - 4)/(x - 2), x != 2: values near 2 are near 4; two ways to approach a: from the left and from the right -> left hand and right hand limits; f(x) = 1 for x <= 0, 2 for x > 0: left hand limit at 0 = 1, right hand limit = 2, so the limit at 0 does not exist (even though f is defined at 0); if the right and left hand limits coincide, that common value is the limit; Illustration 1: f(x) = x + 10 near 5: x = 4.9, 4.95, 4.99, 4.995 -> 14.9, 14.95, 14.99, 14.995; 5.001, 5.01, 5.1 -> 15.001, 15.01, 15.1; limit 15, value at 5 also 15; Illustration 10: f(x) = x + 2 for x != 1, 0 at x = 1: limit 3 at x = 1, but f(1) = 0: the value and the limit may differ; Theorem 1 (algebra of limits): limit of sum, difference, product = sum, difference, product of limits; quotient = quotient of limits when the denominator is non zero; lim (lambda f) = lambda lim f; polynomial: lim x->a f(x) = f(a); rational g/h: lim = g(a)/h(a) if h(a) != 0; form 0/0: cancel the factors causing it; Example 1: lim x->1 (x^3 - x^2 + 1) = 1, lim x->3 x(x + 1) = 12; Example 2(iv): lim x->2 (x^3 - 2x^2)/(x^2 - 5x + 6) = lim x^2(x - 2)/((x - 2)(x - 3)) = lim x^2/(x - 3) = 4/(2 - 3) = -4; we could cancel (x - 2) because x != 2"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Close, but not there",
+   "data": {
+    "emoji": "🎯"
+   },
+   "lines": [
+    {
+     "say": "The function x squared minus four, over x minus two, isn't even defined at x equals two. Yet for x near two, its values huddle around four. How can a function head towards a value it never takes?",
+     "show": "Undefined at 2, yet *near 4*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Calculus starts here: today, the idea of a limit, left and right hand limits, and the rules that make limits easy.",
+     "show": "The idea of a *limit*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Creeping up on five",
+   "data": {
+    "headers": [
+     "x",
+     "f(x) = x + 10"
+    ],
+    "rows": [
+     [
+      "4.9",
+      "14.9"
+     ],
+     [
+      "4.99",
+      "14.99"
+     ],
+     [
+      "4.995",
+      "14.995"
+     ],
+     [
+      "5.001",
+      "15.001"
+     ],
+     [
+      "5.01",
+      "15.01"
+     ],
+     [
+      "5.1",
+      "15.1"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take f of x equals x plus ten, and slide x towards five from the left: four point nine, four point nine nine, four point nine nine five. The values are fourteen point nine, fourteen point nine nine, fourteen point nine nine five.",
+     "show": "From the left: *towards 15*"
+    },
+    {
+     "say": "Now come from the right: five point one, five point zero one, five point zero zero one. The values fall towards fifteen from above.",
+     "show": "From the right: *also 15*"
+    },
+    {
+     "say": "Both sides point at fifteen, so the limit of x plus ten as x tends to five is fifteen. Here the value of the function at five also happens to be fifteen.",
+     "show": "The limit is *15*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "How we write it",
+   "data": {
+    "formula": "lim (x→a) f(x) = l",
+    "size": 110,
+    "terms": [
+     [
+      "Read as",
+      "the limit of f(x) as x tends to a is l"
+     ],
+     [
+      "Meaning",
+      "the value f should take at a, judging by nearby values"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "If f of x gets close to a number l as x gets close to a, we call l the limit of f at a.",
+     "show": "As x → a,  f(x) → l"
+    },
+    {
+     "say": "We write it as lim, with x arrow a underneath, of f of x, equals l, and read it as: the limit of f of x as x tends to a equals l. Think of it as the value f should take at a, judging by its values nearby.",
+     "show": "lim x→a f(x) = l",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "From the left, from the right",
+   "data": {
+    "view": [
+     1000,
+     400
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        230.0,
+        290.0
+       ],
+       [
+        774.0,
+        290.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        790.0,
+        290.0
+       ],
+       [
+        774.0,
+        298.0
+       ],
+       [
+        774.0,
+        282.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        344.0
+       ],
+       [
+        500.0,
+        16.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500.0,
+        0.0
+       ],
+       [
+        508.0,
+        16.0
+       ],
+       [
+        492.0,
+        16.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 790.0,
+      "y": 330.0,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 486.0,
+      "y": 16.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        230.0,
+        200.0
+       ],
+       [
+        500.0,
+        200.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 1,
+      "w": 6
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        500.0,
+        110.0
+       ],
+       [
+        770.0,
+        110.0
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 500.0,
+      "y": 200.0,
+      "color": "#4fd1ff",
+      "line": 1,
+      "r": 10
+     },
+     {
+      "k": "dot",
+      "x": 500.0,
+      "y": 110.0,
+      "color": "#131a3c",
+      "line": 1,
+      "r": 10
+     },
+     {
+      "k": "circle",
+      "cx": 500.0,
+      "cy": 110.0,
+      "r": 10,
+      "color": "#7ee787",
+      "line": 1,
+      "w": 3
+     },
+     {
+      "k": "text",
+      "x": 365.0,
+      "y": 184.0,
+      "t": "f(x) = 1",
+      "color": "#4fd1ff",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 635.0,
+      "y": 94.0,
+      "t": "f(x) = 2",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 492.0,
+      "y": 322.0,
+      "t": "0",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0,
+      "anchor": "end"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "There are two ways to approach a number: from values less than it, or from values greater than it. These give the left hand limit and the right hand limit.",
+     "show": "*Left* and *right* hand limits",
+     "tone": "key"
+    },
+    {
+     "say": "Look at this function: f is one for x up to zero, and two for x greater than zero. Coming from the left, the values say one. Coming from the right, they say two.",
+     "show": "Left: 1,  right: 2"
+    },
+    {
+     "say": "The two sides disagree, so the limit at zero does not exist, even though f of zero is perfectly defined.",
+     "show": "They differ → *no limit*",
+     "tone": "emph"
+    },
+    {
+     "say": "The rule: the limit exists only when the left and right hand limits coincide, and then that common value is the limit.",
+     "show": "Limit = common value of *both sides*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Value versus limit",
+   "data": {
+    "view": [
+     1000,
+     420
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        250.0,
+        349.4
+       ],
+       [
+        754.0,
+        349.4
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        770.0,
+        349.4
+       ],
+       [
+        754.0,
+        357.4
+       ],
+       [
+        754.0,
+        341.4
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        400.0,
+        410.0
+       ],
+       [
+        400.0,
+        6.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        400.0,
+        -10.0
+       ],
+       [
+        408.0,
+        6.0
+       ],
+       [
+        392.0,
+        6.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 770.0,
+      "y": 389.4,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 386.0,
+      "y": 6.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        250.0,
+        319.1
+       ],
+       [
+        255.9,
+        315.5
+       ],
+       [
+        261.8,
+        312.0
+       ],
+       [
+        267.6,
+        308.4
+       ],
+       [
+        273.5,
+        304.8
+       ],
+       [
+        279.4,
+        301.3
+       ],
+       [
+        285.2,
+        297.7
+       ],
+       [
+        291.1,
+        294.2
+       ],
+       [
+        297.0,
+        290.6
+       ],
+       [
+        302.9,
+        287.0
+       ],
+       [
+        308.8,
+        283.5
+       ],
+       [
+        314.6,
+        279.9
+       ],
+       [
+        320.5,
+        276.4
+       ],
+       [
+        326.4,
+        272.8
+       ],
+       [
+        332.2,
+        269.2
+       ],
+       [
+        338.1,
+        265.7
+       ],
+       [
+        344.0,
+        262.1
+       ],
+       [
+        349.9,
+        258.6
+       ],
+       [
+        355.8,
+        255.0
+       ],
+       [
+        361.6,
+        251.4
+       ],
+       [
+        367.5,
+        247.9
+       ],
+       [
+        373.4,
+        244.3
+       ],
+       [
+        379.2,
+        240.8
+       ],
+       [
+        385.1,
+        237.2
+       ],
+       [
+        391.0,
+        233.6
+       ],
+       [
+        396.9,
+        230.1
+       ],
+       [
+        402.8,
+        226.5
+       ],
+       [
+        408.6,
+        223.0
+       ],
+       [
+        414.5,
+        219.4
+       ],
+       [
+        420.4,
+        215.8
+       ],
+       [
+        426.2,
+        212.3
+       ],
+       [
+        432.1,
+        208.7
+       ],
+       [
+        438.0,
+        205.2
+       ],
+       [
+        443.9,
+        201.6
+       ],
+       [
+        449.8,
+        198.0
+       ],
+       [
+        455.6,
+        194.5
+       ],
+       [
+        461.5,
+        190.9
+       ],
+       [
+        467.4,
+        187.3
+       ],
+       [
+        473.2,
+        183.8
+       ],
+       [
+        479.1,
+        180.2
+       ],
+       [
+        485.0,
+        176.7
+       ],
+       [
+        490.9,
+        173.1
+       ],
+       [
+        496.8,
+        169.5
+       ],
+       [
+        502.6,
+        166.0
+       ],
+       [
+        508.5,
+        162.4
+       ],
+       [
+        514.4,
+        158.9
+       ],
+       [
+        520.2,
+        155.3
+       ],
+       [
+        526.1,
+        151.7
+       ],
+       [
+        532.0,
+        148.2
+       ],
+       [
+        537.9,
+        144.6
+       ],
+       [
+        543.8,
+        141.1
+       ],
+       [
+        549.6,
+        137.5
+       ],
+       [
+        555.5,
+        133.9
+       ],
+       [
+        561.4,
+        130.4
+       ],
+       [
+        567.2,
+        126.8
+       ],
+       [
+        573.1,
+        123.3
+       ],
+       [
+        579.0,
+        119.7
+       ],
+       [
+        584.9,
+        116.1
+       ],
+       [
+        590.8,
+        112.6
+       ],
+       [
+        596.6,
+        109.0
+       ],
+       [
+        602.5,
+        105.5
+       ],
+       [
+        608.4,
+        101.9
+       ],
+       [
+        614.2,
+        98.3
+       ],
+       [
+        620.1,
+        94.8
+       ],
+       [
+        626.0,
+        91.2
+       ],
+       [
+        631.9,
+        87.7
+       ],
+       [
+        637.8,
+        84.1
+       ],
+       [
+        643.6,
+        80.5
+       ],
+       [
+        649.5,
+        77.0
+       ],
+       [
+        655.4,
+        73.4
+       ],
+       [
+        661.2,
+        69.8
+       ],
+       [
+        667.1,
+        66.3
+       ],
+       [
+        673.0,
+        62.7
+       ],
+       [
+        678.9,
+        59.2
+       ],
+       [
+        684.8,
+        55.6
+       ],
+       [
+        690.6,
+        52.0
+       ],
+       [
+        696.5,
+        48.5
+       ],
+       [
+        702.4,
+        44.9
+       ],
+       [
+        708.2,
+        41.4
+       ],
+       [
+        714.1,
+        37.8
+       ],
+       [
+        720.0,
+        34.2
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        410.0
+       ],
+       [
+        500.0,
+        10.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0,
+      "dash": true
+     },
+     {
+      "k": "dot",
+      "x": 500.0,
+      "y": 167.6,
+      "color": "#131a3c",
+      "line": 0,
+      "r": 10
+     },
+     {
+      "k": "circle",
+      "cx": 500.0,
+      "cy": 167.6,
+      "r": 10,
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "dot",
+      "x": 500.0,
+      "y": 349.4,
+      "color": "#ff6b6b",
+      "line": 1,
+      "r": 10
+     },
+     {
+      "k": "text",
+      "x": 514.0,
+      "y": 383.4,
+      "t": "f(1) = 0",
+      "color": "#ff6b6b",
+      "size": 26,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 520.0,
+      "y": 177.6,
+      "t": "limit = 3",
+      "color": "#ffcc33",
+      "size": 28,
+      "line": 0,
+      "anchor": "start"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Another twist. Let f of x be x plus two everywhere except at x equals one, where we set f of one to zero. Near one, from both sides, the values crowd around three, so the limit is three.",
+     "show": "Limit at 1 = *3*"
+    },
+    {
+     "say": "But the function's actual value at one is zero. So at a point, the value of a function and its limit can be different, even when both exist.",
+     "show": "Value ≠ limit, *possible*!",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Algebra of limits",
+   "data": {
+    "headers": [
+     "Limit of",
+     "equals"
+    ],
+    "rows": [
+     [
+      "f + g",
+      "lim f + lim g"
+     ],
+     [
+      "f − g",
+      "lim f − lim g"
+     ],
+     [
+      "f · g",
+      "lim f · lim g"
+     ],
+     [
+      "f / g",
+      "lim f / lim g  (lim g ≠ 0)"
+     ],
+     [
+      "λ f",
+      "λ lim f"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Luckily, limits follow simple rules. If the limits of f and g at a both exist, then the limit of a sum is the sum of the limits, and the limit of a difference is the difference.",
+     "show": "Sum and difference *split*",
+     "tone": "key"
+    },
+    {
+     "say": "The limit of a product is the product of the limits. The limit of a quotient is the quotient of the limits, as long as the denominator's limit is not zero.",
+     "show": "Product and *quotient*",
+     "tone": "key"
+    },
+    {
+     "say": "And as a special case, a constant multiplier can come outside the limit.",
+     "show": "Constants come *outside*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Polynomials: just substitute",
+   "data": {
+    "bullets": [
+     "lim x→a f(x) = f(a)",
+     "lim x→1 (x³ − x² + 1) = 1 − 1 + 1 = 1",
+     "lim x→3 x(x + 1) = 3 × 4 = 12"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "These rules give a shortcut for polynomials: the limit as x tends to a is simply the value of the polynomial at a.",
+     "show": "Polynomial: limit = *f(a)*",
+     "tone": "key"
+    },
+    {
+     "say": "So the limit of x cubed minus x squared plus one as x tends to one is one minus one plus one, which is one. And the limit of x times x plus one, as x tends to three, is three times four: twelve.",
+     "show": "Answers: *1* and *12*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "When you get zero over zero",
+   "data": {
+    "bullets": [
+     "(x³ − 2x²)/(x² − 5x + 6)  →  0/0 at x = 2",
+     "= x²(x − 2) / ((x − 2)(x − 3))",
+     "= x²/(x − 3),   x ≠ 2",
+     "→ 4/(2 − 3) = −4"
+    ],
+    "bulletLines": [
+     1,
+     2,
+     2,
+     3
+    ]
+   },
+   "lines": [
+    {
+     "say": "For a rational function, a polynomial over a polynomial, substitute too, as long as the denominator isn't zero. But what if both top and bottom become zero?",
+     "show": "Top and bottom both *zero*?",
+     "tone": "question"
+    },
+    {
+     "say": "Then find the factor causing it and cancel. Take x cubed minus two x squared, over x squared minus five x plus six, as x tends to two. At two, it's zero over zero.",
+     "show": "At x = 2:  0/0"
+    },
+    {
+     "say": "Factor: the top is x squared times x minus two, the bottom is x minus two times x minus three. Since x is not equal to two, we can cancel x minus two.",
+     "show": "Cancel *(x − 2)*",
+     "tone": "key"
+    },
+    {
+     "say": "What's left is x squared over x minus three. At two, that's four over minus one: so the limit is minus four.",
+     "show": "Limit = *−4*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Limit: the value suggested by nearby points",
+     "Exists only if left limit = right limit",
+     "Split over +, −, ×, ÷",
+     "0/0: cancel the common factor"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. A limit is the value a function should take at a point, judging by its values nearby. Left and right hand limits must agree for the limit to exist, and the limit can differ from the actual value. Limits split over sums, products and quotients, polynomials just need substitution, and a zero over zero form needs the common factor cancelled first.",
+     "show": "Limits, *in a nutshell*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next, a famous limit: why sine x over x approaches one.",
+     "show": "Next: *sin x / x*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

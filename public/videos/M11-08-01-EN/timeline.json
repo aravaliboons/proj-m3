@@ -1,0 +1,547 @@
+{
+  "id": "M11-08-01-EN",
+  "format": "long",
+  "title": "Pattern or Random? Sequences and Series",
+  "sources": [
+    "NCERT Mathematics Class XI, Sequences and Series (kemh108, Reprint 2026-27): 8.1 a sequence is a collection listed in order with first, second, third member...; sequences following specific patterns are called progressions; 8.2 ancestors over 300 years with a 30-year generation gap: 10 generations, 2, 4, 8, 16, 32, ..., 1024; successive quotients in dividing 10 by 3: 3, 3.3, 3.33, 3.333, ...; terms a1, a2, ..., an, nth term = general term; a1 = 2, a2 = 4, a3 = 8, ..., a10 = 1024; finite sequence (ancestors, 10 terms), infinite (quotients); even numbers an = 2n, odd numbers an = 2n - 1; Fibonacci 1, 1, 2, 3, 5, 8, ...: a1 = a2 = 1, an = a(n-2) + a(n-1), n > 2; primes 2, 3, 5, 7, ... have no formula, only a verbal description; a sequence is a function whose domain is the natural numbers or a subset; 8.3 series a1 + a2 + ... + an, sigma notation; a series is the indicated sum: 1 + 3 + 5 + 7 is a finite series, its sum is 16; Example 1 an = 2n + 5: 7, 9, 11; an = (n - 3)/4: -1/2, -1/4, 0; Example 2 an = (n - 1)(2 - n)(3 + n), a20 = 19 x (-18) x 23 = -7866; Example 3 a1 = 1, an = a(n-1) + 2: 1, 3, 5, 7, 9, series 1 + 3 + 5 + 7 + 9 + ..."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Pattern or random?",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "Two, four, eight, sixteen. You can guess what comes next. But two, three, five, seven, the primes? No formula gives the next one. Both are sequences. So what exactly is a sequence?",
+          "show": "Is there always a *rule?*",
+          "tone": "question",
+          "audio": "videos/M11-08-01-EN/audio/s00_l00.mp3",
+          "seconds": 14.04
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: sequences, their terms, and the series we get by adding them.",
+          "show": "Sequences and *series*",
+          "audio": "videos/M11-08-01-EN/audio/s00_l01.mp3",
+          "seconds": 7.464
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Counting ancestors",
+      "data": {
+        "bars": [
+          {
+            "label": "1st generation",
+            "value": 2,
+            "line": 1
+          },
+          {
+            "label": "2nd",
+            "value": 4,
+            "line": 1
+          },
+          {
+            "label": "3rd",
+            "value": 8,
+            "line": 1
+          },
+          {
+            "label": "4th",
+            "value": 16,
+            "line": 1
+          },
+          {
+            "label": "5th",
+            "value": 32,
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Suppose a generation is thirty years. How many ancestors does a person have, going back three hundred years? That's ten generations.",
+          "show": "300 ÷ 30 = 10 generations",
+          "audio": "videos/M11-08-01-EN/audio/s01_l00.mp3",
+          "seconds": 8.328
+        },
+        {
+          "say": "Two parents, four grandparents, eight great grandparents, then sixteen, thirty two, and so on, until one thousand twenty four in the tenth generation. Numbers listed in order like this form a sequence.",
+          "show": "2, 4, 8, 16, 32, …, *1024*",
+          "tone": "key",
+          "audio": "videos/M11-08-01-EN/audio/s01_l01.mp3",
+          "seconds": 13.608
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Terms and their positions",
+      "data": {
+        "headers": [
+          "Sequence",
+          "Terms",
+          "Kind"
+        ],
+        "rows": [
+          [
+            "Ancestors",
+            "a₁ = 2, a₂ = 4, …, a₁₀ = 1024",
+            "finite (10 terms)"
+          ],
+          [
+            "Quotients of 10 ÷ 3",
+            "3, 3.3, 3.33, 3.333, …",
+            "infinite"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "The numbers in a sequence are its terms. We call them a one, a two, a three, and so on, where the little number shows the position. The n-th term, a n, is also called the general term.",
+          "show": "aₙ: the *general term*",
+          "tone": "key",
+          "audio": "videos/M11-08-01-EN/audio/s02_l00.mp3",
+          "seconds": 13.296
+        },
+        {
+          "say": "The ancestor sequence stops after ten terms, so it's a finite sequence. Now divide ten by three, step by step: three, three point three, three point three three, and on and on. That sequence never ends: it's infinite.",
+          "show": "Finite or *infinite*",
+          "audio": "videos/M11-08-01-EN/audio/s02_l01.mp3",
+          "seconds": 15.0
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A formula for the n-th term",
+      "data": {
+        "headers": [
+          "Formula",
+          "Terms"
+        ],
+        "rows": [
+          [
+            "aₙ = 2n",
+            "2, 4, 6, …"
+          ],
+          [
+            "aₙ = 2n − 1",
+            "1, 3, 5, …"
+          ],
+          [
+            "aₙ = 2n + 5",
+            "7, 9, 11, …"
+          ],
+          [
+            "aₙ = (n − 3)/4",
+            "−1/2, −1/4, 0, …"
+          ],
+          [
+            "aₙ = (n − 1)(2 − n)(3 + n)",
+            "a₂₀ = −7866"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Often a formula gives every term. For the even numbers two, four, six, the n-th term is two n. For the odd numbers one, three, five, it's two n minus one.",
+          "show": "aₙ = 2n,  aₙ = 2n − 1",
+          "audio": "videos/M11-08-01-EN/audio/s03_l00.mp3",
+          "seconds": 11.136
+        },
+        {
+          "say": "If a n is two n plus five, put n equal to one, two, three: the first terms are seven, nine and eleven. If a n is n minus three, over four, they are minus one half, minus one quarter, and zero.",
+          "show": "Plug in n = 1, 2, 3",
+          "audio": "videos/M11-08-01-EN/audio/s03_l01.mp3",
+          "seconds": 15.48
+        },
+        {
+          "say": "And a formula takes you straight to any term. If a n is n minus one, times two minus n, times three plus n, then the twentieth term is nineteen times minus eighteen times twenty three: minus seven thousand eight hundred sixty six.",
+          "show": "a₂₀ = 19 × (−18) × 23 = *−7866*",
+          "audio": "videos/M11-08-01-EN/audio/s03_l02.mp3",
+          "seconds": 14.976
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A rule without a formula",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 110,
+            "y": 170,
+            "t": "1",
+            "color": "#4fd1ff",
+            "size": 64,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 110,
+            "y": 100,
+            "t": "a₁",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 266,
+            "y": 170,
+            "t": "1",
+            "color": "#4fd1ff",
+            "size": 64,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 266,
+            "y": 100,
+            "t": "a₂",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 422,
+            "y": 170,
+            "t": "2",
+            "color": "#ffcc33",
+            "size": 64,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 422,
+            "y": 100,
+            "t": "a₃",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 422,
+            "y": 260,
+            "t": "1 + 1",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 578,
+            "y": 170,
+            "t": "3",
+            "color": "#ffcc33",
+            "size": 64,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 578,
+            "y": 100,
+            "t": "a₄",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 578,
+            "y": 260,
+            "t": "1 + 2",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 734,
+            "y": 170,
+            "t": "5",
+            "color": "#ffcc33",
+            "size": 64,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 734,
+            "y": 100,
+            "t": "a₅",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 734,
+            "y": 260,
+            "t": "2 + 3",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 890,
+            "y": 170,
+            "t": "8",
+            "color": "#ffcc33",
+            "size": 64,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 890,
+            "y": 100,
+            "t": "a₆",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 890,
+            "y": 260,
+            "t": "3 + 5",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 980,
+            "y": 175,
+            "t": "…",
+            "color": "#e8ecff",
+            "size": 64,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 360,
+            "t": "aₙ = aₙ₋₂ + aₙ₋₁,   n > 2",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 2
+          }
+        ],
+        "view": [
+          1000,
+          400
+        ],
+        "tags": [
+          {
+            "t": "Fibonacci: 1, 1, 2, 3, 5, 8, …",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Some sequences are made by a rule instead. Here the first two terms are both one.",
+          "show": "a₁ = a₂ = 1",
+          "audio": "videos/M11-08-01-EN/audio/s04_l00.mp3",
+          "seconds": 5.088
+        },
+        {
+          "say": "After that, each term is the sum of the two before it: one plus one is two, one plus two is three, two plus three is five, three plus five is eight.",
+          "show": "Add the *two before*",
+          "tone": "key",
+          "audio": "videos/M11-08-01-EN/audio/s04_l01.mp3",
+          "seconds": 11.664
+        },
+        {
+          "say": "This is the Fibonacci sequence. The rule is: a n equals a n minus two plus a n minus one, for n greater than two.",
+          "show": "The *Fibonacci* sequence",
+          "audio": "videos/M11-08-01-EN/audio/s04_l02.mp3",
+          "seconds": 9.0
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "No formula? Still a sequence",
+      "data": {
+        "bullets": [
+          "Formula:  aₙ = 2n",
+          "Recurrence:  aₙ = aₙ₋₂ + aₙ₋₁",
+          "Words only:  the primes",
+          "A function with domain ℕ"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "And the primes, two, three, five, seven? There's no formula for the n-th prime. That sequence can only be described in words.",
+          "show": "Primes: *described in words*",
+          "audio": "videos/M11-08-01-EN/audio/s05_l00.mp3",
+          "seconds": 9.288
+        },
+        {
+          "say": "So we don't always expect a formula, but we do expect a rule that produces the first, second, third terms in turn. In fact, a sequence is a function whose domain is the natural numbers, or a part of them.",
+          "show": "Sequence = function on *ℕ*",
+          "tone": "key",
+          "audio": "videos/M11-08-01-EN/audio/s05_l01.mp3",
+          "seconds": 13.8
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "From sequence to series",
+      "data": {
+        "formula": "a₁ + a₂ + … + aₙ = Σ aₖ  (k = 1 to n)",
+        "size": 66,
+        "terms": [
+          [
+            "Series",
+            "the indicated sum"
+          ],
+          [
+            "Sum of the series",
+            "the number: 1 + 3 + 5 + 7 = 16"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now add the terms. If a one, a two, a three and so on is a sequence, then a one plus a two plus a three, and so on, is the series of that sequence. Like the sequence, it can be finite or infinite.",
+          "show": "Add the terms: a *series*",
+          "audio": "videos/M11-08-01-EN/audio/s06_l00.mp3",
+          "seconds": 12.936
+        },
+        {
+          "say": "We write it compactly with the Greek letter sigma: the sum of a k, from k equals one to n.",
+          "show": "Σ aₖ, k = 1 to n",
+          "tone": "key",
+          "audio": "videos/M11-08-01-EN/audio/s06_l01.mp3",
+          "seconds": 6.24
+        },
+        {
+          "say": "Careful: the series means the indicated sum. One plus three plus five plus seven is a finite series with four terms; the sum of the series is sixteen.",
+          "show": "1 + 3 + 5 + 7: sum *16*",
+          "tone": "emph",
+          "audio": "videos/M11-08-01-EN/audio/s06_l02.mp3",
+          "seconds": 10.248
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Build a sequence, then a series",
+      "data": {
+        "steps": [
+          {
+            "text": "a₁ = 1",
+            "line": 0
+          },
+          {
+            "text": "aₙ = aₙ₋₁ + 2",
+            "line": 0
+          },
+          {
+            "text": "1, 3, 5, 7, 9",
+            "line": 1
+          },
+          {
+            "text": "1 + 3 + 5 + 7 + 9 + …",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "One last example. Start with a one equal to one, and make each new term the previous term plus two.",
+          "show": "a₁ = 1,  aₙ = aₙ₋₁ + 2",
+          "audio": "videos/M11-08-01-EN/audio/s07_l00.mp3",
+          "seconds": 6.12
+        },
+        {
+          "say": "The first five terms are one, three, five, seven and nine, and the matching series is one plus three plus five plus seven plus nine, and so on.",
+          "show": "1 + 3 + 5 + 7 + 9 + …",
+          "tone": "key",
+          "audio": "videos/M11-08-01-EN/audio/s07_l01.mp3",
+          "seconds": 11.448
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Terms a₁, a₂, …, aₙ (general term)",
+          "Finite or infinite",
+          "Series: a₁ + a₂ + … = Σ aₖ",
+          "Patterned sequences: *progressions*"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. A sequence lists numbers in order, by a formula, a rule, or just in words. It can be finite or infinite. Adding its terms gives a series, written with sigma. Sequences that follow a fixed pattern are called progressions, and the geometric one is coming next.",
+          "show": "Sequences, recapped",
+          "tone": "quick",
+          "audio": "videos/M11-08-01-EN/audio/s08_l00.mp3",
+          "seconds": 16.296
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: geometric progressions, where every step multiplies.",
+          "show": "Next: *geometric progressions*",
+          "audio": "videos/M11-08-01-EN/audio/s09_l00.mp3",
+          "seconds": 4.032
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-08-01-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

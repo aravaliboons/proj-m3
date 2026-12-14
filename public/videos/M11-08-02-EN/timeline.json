@@ -1,0 +1,401 @@
+{
+  "id": "M11-08-02-EN",
+  "format": "long",
+  "title": "Doubling Every Step: Geometric Progressions and Their Sums",
+  "sources": [
+    "NCERT Mathematics Class XI, Sequences and Series (kemh108, Reprint 2026-27): 8.4 G.P.: sequences 2, 4, 8, 16 (ratio 2); 1/9, -1/27, 1/81, -1/243 (ratio -1/3); .01, .0001, .000001 (ratio 0.01); definition: each term non-zero and a(k+1)/a(k) = r constant; a, ar, ar^2, ...; first term a, common ratio r; general term an = a r^(n-1), a16 = a r^15; finite and infinite geometric series; sum: Sn = a + ar + ... + ar^(n-1), r = 1: Sn = na; otherwise multiply by r and subtract: (1 - r) Sn = a(1 - r^n), Sn = a(1 - r^n)/(1 - r) = a(r^n - 1)/(r - 1); Example 4 5, 25, 125: a10 = 5^10, an = 5^n; Example 5 2, 8, 32, ...: 131072 = 2(4)^(n-1), 65536 = 4^(n-1) = 4^8, n = 9; Example 6 a3 = 24, a6 = 192: r = 2, a = 6, a10 = 3072; Example 8 3, 3/2, 3/4, ...: Sn = 3069/512 -> 1 - 1/2^n = 3069/3072 -> 2^n = 1024, n = 10; Example 11 ancestors a = 2, r = 2, n = 10: S10 = 2(2^10 - 1) = 2046.",
+    "CBSE Mathematics (041) syllabus 2026-27, Class XI, Sequence and Series: 'infinite G.P. and its sum'. The sum to infinity a/(1 - r) for |r| < 1 is shown here from the text's Sn = a(1 - r^n)/(1 - r): r^n shrinks towards 0, so Sn approaches a/(1 - r); checked with the text's own G.P. 3, 3/2, 3/4, ... (S10 = 3069/512, just below 6 = 3/(1 - 1/2))."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Two thousand ancestors?",
+      "data": {
+        "emoji": "📈"
+      },
+      "lines": [
+        {
+          "say": "Two parents, four grandparents, eight great grandparents. Go back ten generations, and how many ancestors is that in all? More than two thousand!",
+          "show": "Ten generations: *how many?*",
+          "tone": "question",
+          "audio": "videos/M11-08-02-EN/audio/s00_l00.mp3",
+          "seconds": 8.496
+        },
+        {
+          "say": "Welcome to CollegeLancer, friends. Today: geometric progressions, where every term is the one before it times the same number.",
+          "show": "*Geometric* progressions",
+          "audio": "videos/M11-08-02-EN/audio/s00_l01.mp3",
+          "seconds": 7.632
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A constant ratio",
+      "data": {
+        "headers": [
+          "Sequence",
+          "Common ratio r"
+        ],
+        "rows": [
+          [
+            "2, 4, 8, 16, …",
+            "2"
+          ],
+          [
+            "1/9, −1/27, 1/81, −1/243, …",
+            "−1/3"
+          ],
+          [
+            ".01, .0001, .000001, …",
+            "0.01"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ],
+        "footer": "a, ar, ar², ar³, …"
+      },
+      "lines": [
+        {
+          "say": "Look at these three sequences. In two, four, eight, sixteen, each term divided by the one before gives two.",
+          "show": "Ratio 2",
+          "audio": "videos/M11-08-02-EN/audio/s01_l00.mp3",
+          "seconds": 7.488
+        },
+        {
+          "say": "In one ninth, minus one twenty seventh, one eighty first, minus one over two hundred forty three, the ratio is always minus one third. And in point zero one, point zero zero zero one, and so on, it's zero point zero one.",
+          "show": "Ratio −1/3, then 0.01",
+          "audio": "videos/M11-08-02-EN/audio/s01_l01.mp3",
+          "seconds": 14.592
+        },
+        {
+          "say": "A sequence of non-zero terms in which every term bears a constant ratio to the one before is a geometric progression, or G P. That constant is the common ratio, r, and the first term is a.",
+          "show": "Constant ratio: a *G.P.*",
+          "tone": "key",
+          "audio": "videos/M11-08-02-EN/audio/s01_l02.mp3",
+          "seconds": 13.464
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Doubling every step",
+      "data": {
+        "bars": [
+          {
+            "label": "a₁ = a",
+            "value": 2,
+            "line": 0
+          },
+          {
+            "label": "a₂ = ar",
+            "value": 4,
+            "line": 0
+          },
+          {
+            "label": "a₃ = ar²",
+            "value": 8,
+            "line": 0
+          },
+          {
+            "label": "a₄ = ar³",
+            "value": 16,
+            "line": 0
+          },
+          {
+            "label": "a₅ = ar⁴",
+            "value": 32,
+            "line": 0,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "With first term two and common ratio two, every bar is double the last: two, four, eight, sixteen, thirty two.",
+          "show": "Each term × r",
+          "audio": "videos/M11-08-02-EN/audio/s02_l00.mp3",
+          "seconds": 8.784
+        },
+        {
+          "say": "In general a G P reads a, a r, a r squared, a r cubed. The power of r is always one less than the position: the sixteenth term is a r to the fifteen. So the n-th term is a times r to the power n minus one.",
+          "show": "aₙ = a rⁿ⁻¹",
+          "tone": "key",
+          "audio": "videos/M11-08-02-EN/audio/s02_l01.mp3",
+          "seconds": 16.416
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Using the general term",
+      "data": {
+        "headers": [
+          "Given",
+          "Found"
+        ],
+        "rows": [
+          [
+            "5, 25, 125, …",
+            "a₁₀ = 5¹⁰,  aₙ = 5ⁿ"
+          ],
+          [
+            "2, 8, 32, … = 131072?",
+            "4ⁿ⁻¹ = 4⁸ → n = 9"
+          ],
+          [
+            "a₃ = 24,  a₆ = 192",
+            "r = 2, a = 6 → a₁₀ = 3072"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "For five, twenty five, one twenty five, a is five and r is five. The tenth term is five times five to the nine, which is five to the ten, and the n-th term is five to the n.",
+          "show": "a₁₀ = 5¹⁰,  aₙ = 5ⁿ",
+          "audio": "videos/M11-08-02-EN/audio/s03_l00.mp3",
+          "seconds": 12.216
+        },
+        {
+          "say": "Which term of two, eight, thirty two is one hundred thirty one thousand and seventy two? Here r is four. Setting two times four to the n minus one equal to it gives four to the n minus one equals sixty five thousand five hundred thirty six, which is four to the eight. So n is nine.",
+          "show": "131072 is the *9th* term",
+          "audio": "videos/M11-08-02-EN/audio/s03_l01.mp3",
+          "seconds": 16.848
+        },
+        {
+          "say": "And if the third term is twenty four and the sixth is one hundred ninety two, dividing gives r cubed equals eight, so r is two and a is six. The tenth term is six times two to the nine: three thousand seventy two.",
+          "show": "a₁₀ = 6 × 2⁹ = 3072",
+          "audio": "videos/M11-08-02-EN/audio/s03_l02.mp3",
+          "seconds": 13.392
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Adding n terms",
+      "data": {
+        "formula": "Sₙ = a (1 − rⁿ) / (1 − r)",
+        "size": 100,
+        "terms": [
+          [
+            "Same as",
+            "a (rⁿ − 1) / (r − 1)"
+          ],
+          [
+            "r = 1",
+            "Sₙ = na"
+          ],
+          [
+            "Trick",
+            "multiply by r, subtract"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the sum of the first n terms, S n, equals a plus a r plus a r squared, up to a r to the n minus one. If r is one, every term is a, so S n is n a.",
+          "show": "r = 1:  Sₙ = na",
+          "audio": "videos/M11-08-02-EN/audio/s04_l00.mp3",
+          "seconds": 11.832
+        },
+        {
+          "say": "Otherwise, multiply the whole sum by r. The new list is the same terms shifted one step along. Subtract, and almost everything cancels: one minus r, times S n, equals a minus a r to the n. So S n equals a times one minus r to the n, over one minus r.",
+          "show": "Sₙ = a(1 − rⁿ)/(1 − r)",
+          "tone": "key",
+          "audio": "videos/M11-08-02-EN/audio/s04_l01.mp3",
+          "seconds": 19.224
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Back to the ancestors",
+      "data": {
+        "steps": [
+          {
+            "text": "a = 2, r = 2, n = 10",
+            "line": 0
+          },
+          {
+            "text": "S₁₀ = 2(2¹⁰ − 1)/(2 − 1)",
+            "line": 1
+          },
+          {
+            "text": "2046 ancestors",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the ancestor question. Ten generations back: a is two, r is two, n is ten.",
+          "show": "a = 2, r = 2, n = 10",
+          "audio": "videos/M11-08-02-EN/audio/s05_l00.mp3",
+          "seconds": 6.168
+        },
+        {
+          "say": "S ten equals two times two to the ten minus one, over two minus one. Two to the ten is one thousand twenty four, so the answer is two times one thousand twenty three: two thousand forty six ancestors!",
+          "show": "S₁₀ = *2046*",
+          "tone": "key",
+          "audio": "videos/M11-08-02-EN/audio/s05_l01.mp3",
+          "seconds": 13.752
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "How many terms?",
+      "data": {
+        "steps": [
+          {
+            "text": "Sₙ = 3(1 − 1/2ⁿ)/(1 − 1/2)",
+            "line": 0
+          },
+          {
+            "text": "1 − 1/2ⁿ = 3069/3072",
+            "line": 1
+          },
+          {
+            "text": "2ⁿ = 1024",
+            "line": 1
+          },
+          {
+            "text": "n = 10",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Another one. How many terms of three, three halves, three quarters, and so on, add up to three thousand sixty nine over five hundred twelve? Here a is three and r is one half.",
+          "show": "a = 3, r = 1/2",
+          "audio": "videos/M11-08-02-EN/audio/s06_l00.mp3",
+          "seconds": 11.28
+        },
+        {
+          "say": "The sum formula gives six times one minus one over two to the n. Set it equal: one minus one over two to the n is three thousand sixty nine over three thousand seventy two. So one over two to the n is three over three thousand seventy two, which is one over one thousand twenty four. So n is ten.",
+          "show": "2ⁿ = 1024 → *n = 10*",
+          "tone": "key",
+          "audio": "videos/M11-08-02-EN/audio/s06_l01.mp3",
+          "seconds": 19.728
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "What if it never stops?",
+      "data": {
+        "bars": [
+          {
+            "label": "S₁",
+            "value": 3,
+            "line": 0
+          },
+          {
+            "label": "S₂",
+            "value": 4.5,
+            "line": 0
+          },
+          {
+            "label": "S₃",
+            "value": 5.25,
+            "line": 0
+          },
+          {
+            "label": "S₄",
+            "value": 5.625,
+            "line": 0
+          },
+          {
+            "label": "S₁₀",
+            "value": 5.994,
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "Infinite sum",
+            "value": 6,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 6,
+        "decimals": 3
+      },
+      "lines": [
+        {
+          "say": "Keep adding terms of that same G P and watch the sums: three, four point five, five point two five, five point six two five. After ten terms, five point nine nine four. They creep closer and closer to six, but never pass it.",
+          "show": "Sums creep up to *6*",
+          "audio": "videos/M11-08-02-EN/audio/s07_l00.mp3",
+          "seconds": 16.008
+        },
+        {
+          "say": "Here's why. When r is between minus one and one, r to the n shrinks towards zero as n grows. So the sum of n terms gets as close as we like to a over one minus r. That's the sum of an infinite G P. For our example, three over one minus one half is exactly six.",
+          "show": "|r| < 1:  S = a / (1 − r)",
+          "tone": "key",
+          "audio": "videos/M11-08-02-EN/audio/s07_l01.mp3",
+          "seconds": 18.528
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "aₙ = a rⁿ⁻¹",
+          "Sₙ = a(1 − rⁿ)/(1 − r),  r ≠ 1",
+          "r = 1:  Sₙ = na",
+          "|r| < 1:  infinite sum a/(1 − r)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. In a G P each term is the previous one times the common ratio r. The n-th term is a r to the n minus one. The sum of n terms is a times one minus r to the n, over one minus r. And when r lies between minus one and one, the infinite sum is a over one minus r.",
+          "show": "G.P. in four lines",
+          "tone": "quick",
+          "audio": "videos/M11-08-02-EN/audio/s08_l00.mp3",
+          "seconds": 17.208
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: the arithmetic mean and the geometric mean, face to face.",
+          "show": "Next: *A.M. vs G.M.*",
+          "audio": "videos/M11-08-02-EN/audio/s09_l00.mp3",
+          "seconds": 4.632
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-08-02-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

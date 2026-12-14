@@ -1,0 +1,265 @@
+{
+  "id": "M11-14-S02-EN",
+  "format": "short",
+  "title": "Why P(A or B) Subtracts P(A and B)",
+  "sources": [
+    "NCERT Mathematics Class XI, Probability (kemh114, Reprint 2026-27): tossing a coin thrice, equally likely outcomes, A = {HHT, HTH, THH}, B = {HTH, THH, HHH}; A u B = {HHT, HTH, THH, HHH}, P(A u B) = 4/8 = 1/2; P(A) = P(B) = 3/8, P(A) + P(B) = 6/8, so P(A u B) != P(A) + P(B); HTH and THH (the points of A n B) are included twice; P(A u B) = P(A) + P(B) - P(A n B)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Adding goes wrong",
+      "data": {
+        "emoji": "➗"
+      },
+      "lines": [
+        {
+          "say": "To get the probability of A or B, can't you just add P of A and P of B? Try it, and you can get the wrong answer. Here's why.",
+          "show": "P(A) + P(B)?  *Not quite*",
+          "tone": "question",
+          "audio": "videos/M11-14-S02-EN/audio/s00_l00.mp3",
+          "seconds": 8.568
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Counted twice",
+      "data": {
+        "view": [
+          600,
+          420
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                20
+              ],
+              [
+                580,
+                20
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                20,
+                400
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 45,
+            "y": 60,
+            "t": "S",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "circle",
+            "cx": 220,
+            "cy": 210,
+            "r": 140,
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "circle",
+            "cx": 380,
+            "cy": 210,
+            "r": 140,
+            "color": "#7ee787",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "text",
+            "x": 120,
+            "y": 70,
+            "t": "A",
+            "color": "#ff6b6b",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 480,
+            "y": 70,
+            "t": "B",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 220,
+            "t": "HHT",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 185,
+            "t": "HTH",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 250,
+            "t": "THH",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 450,
+            "y": 220,
+            "t": "HHH",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 80,
+            "y": 370,
+            "t": "HTT",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 170,
+            "y": 370,
+            "t": "THT",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 370,
+            "t": "TTH",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 370,
+            "t": "TTT",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 300,
+            "cy": 218,
+            "r": 58,
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 135,
+            "t": "×2",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Toss three coins: eight equally likely outcomes. A has three of them and so does B, so each has probability three eighths. Together that's six eighths.",
+          "show": "3/8 + 3/8 = 6/8",
+          "audio": "videos/M11-14-S02-EN/audio/s01_l00.mp3",
+          "seconds": 9.648
+        },
+        {
+          "say": "But A or B really has only four outcomes: four eighths, one half. Head tail head and tail head head sit in both A and B, so adding counts them twice.",
+          "show": "Overlap *counted twice*",
+          "tone": "emph",
+          "audio": "videos/M11-14-S02-EN/audio/s01_l01.mp3",
+          "seconds": 10.56
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Subtract the overlap",
+      "data": {
+        "formula": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+        "size": 48,
+        "terms": [
+          [
+            "Here",
+            "3/8 + 3/8 − 2/8 = 4/8 = 1/2"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "So subtract the overlap once.",
+          "show": "Subtract it *once*",
+          "audio": "videos/M11-14-S02-EN/audio/s02_l00.mp3",
+          "seconds": 2.208
+        },
+        {
+          "say": "P of A or B equals P of A plus P of B minus P of A and B. Here: three eighths plus three eighths minus two eighths: four eighths, one half.",
+          "show": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+          "tone": "key",
+          "audio": "videos/M11-14-S02-EN/audio/s02_l01.mp3",
+          "seconds": 10.68
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "The addition rule",
+      "lines": [
+        {
+          "say": "The axioms and all three rules of probability: the full lesson is on our channel.",
+          "show": "Full lesson on *our channel*",
+          "audio": "videos/M11-14-S02-EN/audio/s03_l00.mp3",
+          "seconds": 5.16
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-14-S02-EN/audio/s03_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
