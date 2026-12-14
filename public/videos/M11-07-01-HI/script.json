@@ -1,0 +1,787 @@
+{
+  "id": "M11-07-01-HI",
+  "format": "long",
+  "title": "(a + b) की Power सात, बिना गुणा किए? Pascal का Triangle",
+  "sources": [
+    "NCERT Mathematics Class XI, Binomial Theorem (kemh107, Reprint 2026-27): introduction: (98)^2 = (100 - 2)^2, (999)^3; higher powers like (98)^5, (101)^6 are difficult by repeated multiplication; expansions (a + b)^0 = 1, (a + b)^1, (a + b)^2 = a^2 + 2ab + b^2, (a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3, (a + b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4; observations: number of terms is one more than the index; powers of a decrease by 1 and of b increase by 1; sum of indices equals the index; coefficient pattern: adding 1's of row 1 gives 2 of row 2 etc., 1 at the beginning and end of each row; Pascal's triangle, also known as Meru Prastara by Pingla; (2x + 3y)^5 with row 1 5 10 10 5 1 = 32x^5 + 240x^4y + 720x^3y^2 + 1080x^2y^3 + 810xy^4 + 243y^5; rows rewritten as nC0 ... nCn; row for index 7 is 7C0 ... 7C7; binomial theorem (a + b)^n = nC0 a^n + nC1 a^(n-1) b + ... + nCn b^n, proof by mathematical induction; (x + 2)^6 = x^6 + 12x^5 + 60x^4 + 160x^3 + 240x^2 + 192x + 64; binomial coefficients; n + 1 terms; special cases (x - y)^n with alternating signs, (x - 2y)^5 = x^5 - 10x^4y + 40x^3y^2 - 80x^2y^3 + 80xy^4 - 32y^5; (1 + x)^n; x = 1 gives 2^n = nC0 + nC1 + ... + nCn"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Power seven, by hand?",
+      "data": {
+        "emoji": "🔺"
+      },
+      "lines": [
+        {
+          "say": "a plus b का square? आसान। Cube? शायद याद होगा। लेकिन a plus b की power सात? गुणा करते-करते ज़माना बीत जाएगा। Numbers का एक simple triangle ज़्यादातर काम आपके लिए कर देता है।",
+          "show": "(a + b)⁷ *without multiplying?*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। चलो Pascal's triangle बनाते हैं और binomial theorem तक पहुँचते हैं।",
+          "show": "Pascal's triangle → *binomial theorem*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Expansions you know",
+      "data": {
+        "headers": [
+          "Power",
+          "Expansion"
+        ],
+        "rows": [
+          [
+            "(a + b)⁰",
+            "1"
+          ],
+          [
+            "(a + b)¹",
+            "a + b"
+          ],
+          [
+            "(a + b)²",
+            "a² + 2ab + b²"
+          ],
+          [
+            "(a + b)³",
+            "a³ + 3a²b + 3ab² + b³"
+          ],
+          [
+            "(a + b)⁴",
+            "a⁴ + 4a³b + 6a²b² + 4ab³ + b⁴"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये हैं a plus b की पहली कुछ powers। Power zero पर, एक। Power one पर, a plus b। Square, a square plus दो a b plus b square।",
+          "show": "(a + b)² = a² + 2ab + b²"
+        },
+        {
+          "say": "Cube: a cube plus तीन a square b plus तीन a b square plus b cube। और power चार के लिए, एक बार और a plus b से गुणा करो: a की power चार, plus चार a cube b, plus छह a square b square, plus चार a b cube, plus b की power चार।",
+          "show": "Up to power *four*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Three patterns",
+      "data": {
+        "bullets": [
+          "Number of terms = index + 1",
+          "Power of a falls by 1, power of b rises by 1",
+          "In each term, the powers add up to the index"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "ध्यान से देखो, तो तीन patterns दिखते हैं। पहला, terms की संख्या हमेशा power से एक ज़्यादा होती है।",
+          "show": "Terms = power + 1"
+        },
+        {
+          "say": "दूसरा, हर term में a की power एक कम होती जाती है, और b की power एक बढ़ती जाती है।",
+          "show": "a's power ↓,  b's power ↑"
+        },
+        {
+          "say": "तीसरा, हर term में a और b की powers का जोड़, a plus b की power के बराबर होता है। जैसे a square b square में, दो plus दो, चार।",
+          "show": "Powers always add to *n*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Pascal's triangle",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 560.0,
+            "y": 70,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 148,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 148,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 455.0,
+            "y": 226,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 560.0,
+            "y": 226,
+            "t": "2",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 560.0,
+            "y": 226,
+            "t": "2",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 665.0,
+            "y": 226,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 402.5,
+            "y": 304,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 304,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 304,
+            "t": "3",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 304,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 304,
+            "t": "3",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 717.5,
+            "y": 304,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 350.0,
+            "y": 382,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 455.0,
+            "y": 382,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 560.0,
+            "y": 382,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 665.0,
+            "y": 382,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 770.0,
+            "y": 382,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 297.5,
+            "y": 460,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 402.5,
+            "y": 460,
+            "t": "5",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 460,
+            "t": "10",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 507.5,
+            "y": 460,
+            "t": "10",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 460,
+            "t": "10",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 612.5,
+            "y": 460,
+            "t": "10",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 717.5,
+            "y": 460,
+            "t": "5",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 822.5,
+            "y": 460,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 70,
+            "t": "n = 0",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 148,
+            "t": "n = 1",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 226,
+            "t": "n = 2",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 304,
+            "t": "n = 3",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 382,
+            "t": "n = 4",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 70,
+            "y": 460,
+            "t": "n = 5",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 3,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 520,
+            "t": "1   5   10   10   5   1  →  (a + b)⁵",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 3
+          }
+        ],
+        "view": [
+          1000,
+          550
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब सिर्फ़ coefficients लिखो, हर power के लिए एक row। हर row एक से शुरू होती है और एक पर खत्म।",
+          "show": "1 at both ends"
+        },
+        {
+          "say": "और trick ये है: ऊपर वाली row के एक और एक को जोड़ो, तो नीचे दो मिलता है। एक और दो जोड़ो तो तीन, दो और एक से फिर तीन।",
+          "show": "Add the two numbers above"
+        },
+        {
+          "say": "आगे चलो: एक, चार, छह, चार, एक। इस array को Pascal's triangle कहते हैं, French mathematician Blaise Pascal के नाम पर। इसे मेरु प्रस्तार भी कहा जाता था, जो पिंगल ने दिया था।",
+          "show": "Meru Prastara: *Pascal's triangle*",
+          "tone": "key"
+        },
+        {
+          "say": "Power पाँच की row है एक, पाँच, दस, दस, पाँच, एक। देखो, हर दस अपने ऊपर के चार और छह का जोड़ है।",
+          "show": "Row 5: 1 5 10 10 5 1"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Using a row",
+      "data": {
+        "formula": "(2x + 3y)⁵ = 32x⁵ + 240x⁴y + 720x³y² + 1080x²y³ + 810xy⁴ + 243y⁵",
+        "size": 46,
+        "terms": [
+          [
+            "Row used",
+            "1  5  10  10  5  1"
+          ],
+          [
+            "Problem",
+            "power 12 needs every row up to 12"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "उसी row से दो x plus तीन y की power पाँच expand करते हैं। तीनों patterns follow करो: दो x की power पाँच से zero तक गिरती है, तीन y की power zero से पाँच तक बढ़ती है, और coefficients row से आते हैं।",
+          "show": "Coefficients 1, 5, 10, 10, 5, 1"
+        },
+        {
+          "say": "हर term निकालने पर मिलता है बत्तीस x की power पाँच, plus दो सौ चालीस x की power चार y, plus सात सौ बीस x cube y square, plus एक हज़ार अस्सी x square y cube, plus आठ सौ दस x y की power चार, plus दो सौ तैंतालीस y की power पाँच।",
+          "show": "(2x + 3y)⁵ expanded",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The triangle in disguise",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 60,
+            "t": "⁰C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 445.0,
+            "y": 145,
+            "t": "¹C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 595.0,
+            "y": 145,
+            "t": "¹C₁",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 370.0,
+            "y": 230,
+            "t": "²C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 230,
+            "t": "²C₁",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 670.0,
+            "y": 230,
+            "t": "²C₂",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 295.0,
+            "y": 315,
+            "t": "³C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 445.0,
+            "y": 315,
+            "t": "³C₁",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 595.0,
+            "y": 315,
+            "t": "³C₂",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 745.0,
+            "y": 315,
+            "t": "³C₃",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 220.0,
+            "y": 400,
+            "t": "⁴C₀",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 370.0,
+            "y": 400,
+            "t": "⁴C₁",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 520.0,
+            "y": 400,
+            "t": "⁴C₂",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 670.0,
+            "y": 400,
+            "t": "⁴C₃",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 820.0,
+            "y": 400,
+            "t": "⁴C₄",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 525,
+            "t": "Row 7:   ⁷C₀   ⁷C₁   ⁷C₂   ⁷C₃   ⁷C₄   ⁷C₅   ⁷C₆   ⁷C₇",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          }
+        ],
+        "view": [
+          1000,
+          550
+        ]
+      },
+      "lines": [
+        {
+          "say": "Power बारह के लिए, बारह तक की हर row लिखनी पड़ेगी। एक shortcut है: triangle के numbers ठीक combinations n C r हैं। Row n पढ़ती है n C zero, n C one, और ऐसे n C n तक।",
+          "show": "Entries = *ⁿCᵣ*",
+          "tone": "key"
+        },
+        {
+          "say": "तो कोई भी row सीधे लिख सकते हो। Power सात की row है सात C zero, सात C one, और ऐसे सात C सात तक।",
+          "show": "Row 7: ⁷C₀ … ⁷C₇"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The binomial theorem",
+      "data": {
+        "formula": "(a + b)ⁿ = ⁿC₀aⁿ + ⁿC₁aⁿ⁻¹b + ⁿC₂aⁿ⁻²b² + … + ⁿCₙbⁿ",
+        "size": 50,
+        "terms": [
+          [
+            "ⁿCᵣ",
+            "binomial coefficients"
+          ],
+          [
+            "Number of terms",
+            "n + 1"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "सब कुछ जोड़ो, तो मिलता है binomial theorem, किसी भी positive integer n के लिए।",
+          "show": "For any positive integer n"
+        },
+        {
+          "say": "a plus b की power n बराबर n C zero a की power n, plus n C one a की power n minus one b, plus n C two a की power n minus two b square, और ऐसे, n C n b की power n तक। इसे mathematical induction से prove किया जाता है।",
+          "show": "(a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ",
+          "tone": "key"
+        },
+        {
+          "say": "यहाँ के n C r numbers को binomial coefficients कहते हैं, और terms n plus one होते हैं।",
+          "show": "*Binomial coefficients*"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Expand (x + 2)⁶",
+      "data": {
+        "steps": [
+          {
+            "text": "(x + 2)⁶",
+            "line": 0
+          },
+          {
+            "text": "⁶C₀x⁶ + ⁶C₁x⁵·2 + ⁶C₂x⁴·2² + … + ⁶C₆·2⁶",
+            "line": 0
+          },
+          {
+            "text": "x⁶ + 12x⁵ + 60x⁴ + 160x³ + 240x² + 192x + 64",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "x plus दो की power छह try करो। Coefficients हैं छह C zero से छह C छह तक, और दो की powers zero से छह तक बढ़ती हैं।",
+          "show": "⁶C₀x⁶ + ⁶C₁x⁵·2 + …"
+        },
+        {
+          "say": "Result: x की power छह, plus बारह x की power पाँच, plus साठ x की power चार, plus एक सौ साठ x cube, plus दो सौ चालीस x square, plus एक सौ बानवे x, plus चौंसठ।",
+          "show": "(x + 2)⁶ expanded",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Special cases",
+      "data": {
+        "headers": [
+          "Case",
+          "Result"
+        ],
+        "rows": [
+          [
+            "(x − 2y)⁵",
+            "x⁵ − 10x⁴y + 40x³y² − 80x²y³ + 80xy⁴ − 32y⁵"
+          ],
+          [
+            "(1 + x)ⁿ",
+            "ⁿC₀ + ⁿC₁x + ⁿC₂x² + … + ⁿCₙxⁿ"
+          ],
+          [
+            "x = 1",
+            "2ⁿ = ⁿC₀ + ⁿC₁ + … + ⁿCₙ"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "b की जगह minus y रखो, तो signs बारी-बारी बदलते हैं: plus, minus, plus, minus। जैसे, x minus दो y की power पाँच है x की power पाँच, minus दस x की power चार y, plus चालीस x cube y square, minus अस्सी x square y cube, plus अस्सी x y की power चार, minus बत्तीस y की power पाँच।",
+          "show": "(x − y)ⁿ: signs *alternate*"
+        },
+        {
+          "say": "a बराबर एक और b बराबर x रखो, तो एक plus x की power n, n C r गुणा x की power r का sum है। x बराबर एक रखो, और पूरी row का जोड़ आता है दो की power n।",
+          "show": "Row sum = 2ⁿ",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Inside entry = sum of the two above",
+          "Row n: ⁿC₀, ⁿC₁, …, ⁿCₙ",
+          "(a + b)ⁿ has n + 1 terms",
+          "Powers add up to n in every term"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Pascal's triangle की हर row एक से शुरू और एक पर खत्म होती है, और अंदर का हर number ऊपर के दो numbers का जोड़ है। ये numbers n C r हैं। Binomial theorem इन्हीं से a plus b को किसी भी positive power n तक expand करता है, n plus one terms में।",
+          "show": "Pascal and the binomial theorem",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे, यही theorem कुछ बड़े numbers वाली पहेलियाँ सुलझाएगा।",
+          "show": "Next: *big numbers*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-07-01-EN"
+}

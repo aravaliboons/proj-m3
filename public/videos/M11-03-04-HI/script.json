@@ -1,0 +1,410 @@
+{
+  "id": "M11-03-04-HI",
+  "format": "long",
+  "title": "Angle को double-triple करो: Trig Identities का पूरा Toolkit",
+  "sources": [
+    "NCERT Mathematics Class XI, Trigonometric Functions (kemh103, Reprint 2026-27): 3.4 identity 14: cos 2x = cos^2 x - sin^2 x = 2cos^2 x - 1 = 1 - 2 sin^2 x = (1 - tan^2 x)/(1 + tan^2 x) (replace y by x in cos(x + y)); 15: sin 2x = 2 sin x cos x = 2 tan x/(1 + tan^2 x); 16: tan 2x = 2 tan x/(1 - tan^2 x), 2x != n pi + pi/2; 17: sin 3x = 3 sin x - 4 sin^3 x, derived as sin(2x + x) = sin 2x cos x + cos 2x sin x = 2 sin x cos^2 x + (1 - 2 sin^2 x) sin x = 2 sin x (1 - sin^2 x) + sin x - 2 sin^3 x; 18: cos 3x = 4 cos^3 x - 3 cos x; 19: tan 3x = (3 tan x - tan^3 x)/(1 - 3 tan^2 x); 20: cos x + cos y = 2 cos((x+y)/2) cos((x-y)/2), cos x - cos y = -2 sin((x+y)/2) sin((x-y)/2), sin x + sin y = 2 sin((x+y)/2) cos((x-y)/2), sin x - sin y = 2 cos((x+y)/2) sin((x-y)/2); 21: 2 cos x cos y = cos(x + y) + cos(x - y), -2 sin x sin y = cos(x + y) - cos(x - y), 2 sin x cos y = sin(x + y) + sin(x - y), 2 cos x sin y = sin(x + y) - sin(x - y)",
+    "Example 15: cos(pi/4 + x) + cos(pi/4 - x) = 2 cos(pi/4) cos x = sqrt2 cos x; Example 16: (cos 7x + cos 5x)/(sin 7x - sin 5x) = 2 cos 6x cos x / (2 cos 6x sin x) = cot x; Example 20: tan pi/8: with x = pi/8, tan(pi/4) = 2 tan(pi/8)/(1 - tan^2(pi/8)); y = tan pi/8: 1 = 2y/(1 - y^2), y^2 + 2y - 1 = 0, y = -1 +- sqrt2; pi/8 in the first quadrant so tan pi/8 = sqrt2 - 1"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Add an angle to itself",
+      "data": {
+        "emoji": "🧰"
+      },
+      "lines": [
+        {
+          "say": "Angle को खुद में जोड़ो तो क्या होगा? या तीन बार? एक formula, cos of x plus y, identities का पूरा toolkit खोल देता है।",
+          "show": "x + x = *2x*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज का toolkit: double angles, triple angles, और sum-to-product formulas।",
+          "show": "The *identity toolkit*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Four faces of cos 2x",
+      "data": {
+        "formula": "cos 2x = cos²x − sin²x",
+        "size": 96,
+        "terms": [
+          [
+            "Using sin²x = 1 − cos²x",
+            "2cos²x − 1"
+          ],
+          [
+            "Using cos²x = 1 − sin²x",
+            "1 − 2sin²x"
+          ],
+          [
+            "Dividing by cos²x",
+            "(1 − tan²x)/(1 + tan²x)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Cos of x plus y से शुरू करो और y की जगह x रखो। मिलता है cos two x equals cos square x minus sin square x।",
+          "show": "cos 2x = cos²x − sin²x",
+          "tone": "key"
+        },
+        {
+          "say": "Sin square की जगह one minus cos square रखो, तो ये बनता है two cos square x minus one। उल्टा swap करो, तो one minus two sin square x। ऊपर और नीचे को cos square x से divide करो, तो one minus tan square x, over one plus tan square x।",
+          "show": "Pick the form that *fits*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "sin 2x and tan 2x",
+      "data": {
+        "headers": [
+          "Identity",
+          "Forms"
+        ],
+        "rows": [
+          [
+            "sin 2x",
+            "2 sin x cos x  =  2 tan x / (1 + tan²x)"
+          ],
+          [
+            "cos 2x",
+            "cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x"
+          ],
+          [
+            "tan 2x",
+            "2 tan x / (1 − tan²x)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Sin of x plus y के साथ भी यही करो: sin two x equals two sin x cos x। Cos square x plus sin square x से divide करके फिर cos square x से divide करो, तो मिलता है two tan x over one plus tan square x।",
+          "show": "sin 2x = 2 sin x cos x",
+          "tone": "key"
+        },
+        {
+          "say": "और tan of x plus y से: tan two x equals two tan x over one minus tan square x, जब तक two x, pi by two का odd multiple न हो।",
+          "show": "tan 2x = 2 tan x/(1 − tan²x)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Building sin 3x",
+      "data": {
+        "headers": [
+          "Step",
+          "Expression"
+        ],
+        "rows": [
+          [
+            "1",
+            "sin 2x cos x + cos 2x sin x"
+          ],
+          [
+            "2",
+            "2 sin x cos²x + (1 − 2sin²x) sin x"
+          ],
+          [
+            "3",
+            "2 sin x (1 − sin²x) + sin x − 2 sin³x"
+          ],
+          [
+            "4",
+            "3 sin x − 4 sin³x"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Three x के लिए, इसे two x plus x लिखो। तब sin three x बराबर sin two x cos x plus cos two x sin x।",
+          "show": "sin 3x = sin(2x + x)"
+        },
+        {
+          "say": "Two sin x cos x और one minus two sin square x डालो। Cos square की जगह one minus sin square रखो, और terms इकट्ठा करो: three sin x minus four sin cube x।",
+          "show": "sin 3x = 3 sin x − 4 sin³x",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The triple-angle set",
+      "data": {
+        "headers": [
+          "Identity",
+          "Result"
+        ],
+        "rows": [
+          [
+            "sin 3x",
+            "3 sin x − 4 sin³x"
+          ],
+          [
+            "cos 3x",
+            "4 cos³x − 3 cos x"
+          ],
+          [
+            "tan 3x",
+            "(3 tan x − tan³x) / (1 − 3 tan²x)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "इसी तरह, cos three x बराबर four cos cube x minus three cos x। ध्यान दो, sine के मुकाबले order उल्टा है।",
+          "show": "cos 3x = 4cos³x − 3cos x",
+          "tone": "emph"
+        },
+        {
+          "say": "और tan three x बराबर three tan x minus tan cube x, over one minus three tan square x।",
+          "show": "tan 3x = (3tan x − tan³x)/(1 − 3tan²x)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Turning sums into products",
+      "data": {
+        "headers": [
+          "Sum or difference",
+          "Product"
+        ],
+        "rows": [
+          [
+            "cos x + cos y",
+            "2 cos ½(x + y) · cos ½(x − y)"
+          ],
+          [
+            "cos x − cos y",
+            "−2 sin ½(x + y) · sin ½(x − y)"
+          ],
+          [
+            "sin x + sin y",
+            "2 sin ½(x + y) · cos ½(x − y)"
+          ],
+          [
+            "sin x − sin y",
+            "2 cos ½(x + y) · sin ½(x − y)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब sum और difference formulas को जोड़ो और घटाओ, और x plus y और x minus y को नया नाम दो। निकलते हैं sum-to-product formulas। Cos x plus cos y बराबर two cos of x plus y by two, गुणा cos of x minus y by two।",
+          "show": "cos x + cos y = 2 cos ½(x+y) cos ½(x−y)",
+          "tone": "key"
+        },
+        {
+          "say": "Cos x minus cos y में minus two और दो sines आते हैं। Sin x plus sin y है two sin, half the sum, गुणा cos, half the difference। और sin x minus sin y है two cos, half the sum, गुणा sin, half the difference।",
+          "show": "Half-sum, *half-difference*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "And products into sums",
+      "data": {
+        "headers": [
+          "Product",
+          "Sum"
+        ],
+        "rows": [
+          [
+            "2 cos x cos y",
+            "cos(x + y) + cos(x − y)"
+          ],
+          [
+            "−2 sin x sin y",
+            "cos(x + y) − cos(x − y)"
+          ],
+          [
+            "2 sin x cos y",
+            "sin(x + y) + sin(x − y)"
+          ],
+          [
+            "2 cos x sin y",
+            "sin(x + y) − sin(x − y)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "इन्हीं results को उल्टा पढ़ो, तो products sums बन जाते हैं। Two cos x cos y है cos of x plus y plus cos of x minus y। Minus two sin x sin y है cos of x plus y minus cos of x minus y।",
+          "show": "2 cos x cos y = cos(x+y) + cos(x−y)",
+          "tone": "key"
+        },
+        {
+          "say": "Two sin x cos y है sin of x plus y plus sin of x minus y, और two cos x sin y है sin of x plus y minus sin of x minus y।",
+          "show": "2 sin x cos y = sin(x+y) + sin(x−y)"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The toolkit at work",
+      "data": {
+        "headers": [
+          "Expression",
+          "Using",
+          "Result"
+        ],
+        "rows": [
+          [
+            "(cos 7x + cos 5x)/(sin 7x − sin 5x)",
+            "sum-to-product",
+            "cot x"
+          ],
+          [
+            "cos(π/4 + x) + cos(π/4 − x)",
+            "2 cos π/4 cos x",
+            "√2 cos x"
+          ]
+        ],
+        "rowLines": [
+          0,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Prove करो कि cos seven x plus cos five x, over sin seven x minus sin five x, बराबर cot x। ऊपर, sum-to-product देता है two cos six x cos x। नीचे, two cos six x sin x।",
+          "show": "2 cos 6x cos x / 2 cos 6x sin x"
+        },
+        {
+          "say": "Two cos six x cancel करो, और बचता है cos x over sin x: cot x।",
+          "show": "= cot x",
+          "tone": "key"
+        },
+        {
+          "say": "एक और: cos of pi by four plus x, plus cos of pi by four minus x। Sum-to-product देता है two cos pi by four cos x, जो है root two cos x।",
+          "show": "= √2 cos x"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "tan of pi by eight",
+      "data": {
+        "headers": [
+          "Step",
+          "Result"
+        ],
+        "rows": [
+          [
+            "tan 2x with x = π/8",
+            "1 = 2y / (1 − y²)"
+          ],
+          [
+            "Rearrange",
+            "y² + 2y − 1 = 0"
+          ],
+          [
+            "Solve",
+            "y = −1 ± √2"
+          ],
+          [
+            "First quadrant: y > 0",
+            "tan π/8 = √2 − 1"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "आखिरी: tan pi by eight निकालो। Pi by four, pi by eight का दोगुना है, तो tan pi by four बराबर two y over one minus y square, जहाँ y है tan pi by eight। और tan pi by four one है।",
+          "show": "1 = 2y/(1 − y²)"
+        },
+        {
+          "say": "इससे मिलता है y square plus two y minus one equals zero, तो y है minus one plus or minus root two। Pi by eight first quadrant में है, जहाँ tan positive है, तो tan pi by eight है root two minus one।",
+          "show": "tan π/8 = √2 − 1",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "sin 2x = 2 sin x cos x",
+          "cos 2x = 2cos²x − 1 = 1 − 2sin²x",
+          "sin 3x = 3 sin x − 4 sin³x,  cos 3x = 4cos³x − 3cos x",
+          "Sum ↔ product with ½(x + y), ½(x − y)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "जल्दी से recap। Double angles: sin two x है two sin x cos x, और cos two x के चार forms हैं। Triple angles: three sin x minus four sin cube x, और four cos cube x minus three cos x। Sum-to-product में half the sum और half the difference आते हैं, और product-to-sum उन्हें उल्टा पढ़ता है।",
+          "show": "Your *trig toolkit*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Happy practising!",
+      "lines": [
+        {
+          "say": "आगे, हम real numbers को पीछे छोड़कर उस number से मिलेंगे जिसका square minus one है।",
+          "show": "Next: *complex numbers*"
+        },
+        {
+          "say": "Comments में बताओ: अगला कौन सा topic चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-03-04-EN"
+}

@@ -1,0 +1,1304 @@
+{
+  "id": "M11-06-01-HI",
+  "format": "long",
+  "title": "तीन Pants, दो Shirts: कितने Outfits? गिनती का बुनियादी Rule",
+  "sources": [
+    "NCERT Mathematics Class XI, Permutations and Combinations (kemh106, Reprint 2026-27): introduction (counting without listing); fundamental principle of counting: Mohan has 3 pants and 2 shirts, 3 x 2 = 6 pairs (P1, P2, P3; S1, S2, tree figure); Sabnam has 2 school bags, 3 tiffin boxes, 2 water bottles: 2 x 3 = 6, 6 x 2 = 12 ways; principle: if an event can occur in m different ways, following which another event can occur in n different ways, the total number of occurrences in the given order is m x n; generalised to m x n x p; Example 1 4-letter words from ROSE without repetition 4 x 3 x 2 x 1 = 24, with repetition 4 x 4 x 4 x 4 = 256; Example 2 4 flags of different colours, signal of 2 flags one below the other: 4 x 3 = 12; Example 3 2-digit even numbers from 1, 2, 3, 4, 5 with repetition: unit's place first (2 or 4), 2 x 5 = 10; Example 4 signals with at least 2 of 5 flags: 20 + 60 + 120 + 120 = 320"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "How many outfits?",
+      "data": {
+        "emoji": "👕"
+      },
+      "lines": [
+        {
+          "say": "तीन pants और दो shirts। कितने अलग outfits बन सकते हैं? हर एक की list बना सकते हो, या बस गुणा कर सकते हो।",
+          "show": "List them, or *multiply?*",
+          "tone": "question",
+          "audio": "videos/M11-06-01-HI/audio/s00_l00.mp3",
+          "seconds": 10.656
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज का topic है counting का सबसे basic tool: fundamental principle of counting।",
+          "show": "The *counting principle*",
+          "audio": "videos/M11-06-01-HI/audio/s00_l01.mp3",
+          "seconds": 10.848
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Pants first, then shirts",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 90,
+            "y": 260,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 10
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                90,
+                260
+              ],
+              [
+                360,
+                90
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 360,
+            "y": 90,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 68,
+            "t": "P₁",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                90
+              ],
+              [
+                640,
+                42
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 42,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 53,
+            "t": "P₁ S₁",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                90
+              ],
+              [
+                640,
+                138
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 138,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 149,
+            "t": "P₁ S₂",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                90,
+                260
+              ],
+              [
+                360,
+                260
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 360,
+            "y": 260,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 238,
+            "t": "P₂",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                260
+              ],
+              [
+                640,
+                212
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 212,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 223,
+            "t": "P₂ S₁",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                260
+              ],
+              [
+                640,
+                308
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 308,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 319,
+            "t": "P₂ S₂",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                90,
+                260
+              ],
+              [
+                360,
+                430
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 360,
+            "y": 430,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 360,
+            "y": 408,
+            "t": "P₃",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                430
+              ],
+              [
+                640,
+                382
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 382,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 393,
+            "t": "P₃ S₁",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                430
+              ],
+              [
+                640,
+                478
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 478,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 489,
+            "t": "P₃ S₂",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 275,
+            "t": "3 × 2 = 6",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 2
+          }
+        ],
+        "view": [
+          1000,
+          500
+        ],
+        "tags": [
+          {
+            "t": "Every pant branches into 2 shirts",
+            "line": 1
+          },
+          {
+            "t": "6 pairs, without listing a single one",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "मोहन के पास तीन pants हैं: P one, P two और P three। वो pant तीन तरीकों से चुन सकता है।",
+          "show": "3 ways to pick a pant",
+          "audio": "videos/M11-06-01-HI/audio/s01_l00.mp3",
+          "seconds": 8.832
+        },
+        {
+          "say": "हर pant के साथ पहनने के लिए दो shirts हैं, S one या S two।",
+          "show": "Then 2 ways for a shirt",
+          "audio": "videos/M11-06-01-HI/audio/s01_l01.mp3",
+          "seconds": 5.448
+        },
+        {
+          "say": "Branches को follow करो: तीन गुणा दो, यानी pant और shirt के छह अलग pairs।",
+          "show": "3 × 2 = *6* outfits",
+          "tone": "key",
+          "audio": "videos/M11-06-01-HI/audio/s01_l02.mp3",
+          "seconds": 6.864
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Three choices in a row",
+      "data": {
+        "steps": [
+          {
+            "text": "Bag: 2",
+            "line": 0
+          },
+          {
+            "text": "Tiffin: 3",
+            "via": "×",
+            "line": 0
+          },
+          {
+            "text": "Bottle: 2",
+            "via": "×",
+            "line": 1
+          },
+          {
+            "text": "12 ways",
+            "via": "=",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "शबनम के पास दो school bags, तीन tiffin boxes और दो water bottles हैं, और वो हर एक में से एक लेती है। Bag दो तरीकों से चुन सकती है, फिर tiffin box तीन तरीकों से, तो bag और box के छह pairs।",
+          "show": "2 × 3 = 6 pairs",
+          "audio": "videos/M11-06-01-HI/audio/s02_l00.mp3",
+          "seconds": 16.608
+        },
+        {
+          "say": "उन छह pairs में से हर एक के लिए water bottle दो तरीकों से चुनी जा सकती है। छह गुणा दो: अपना सामान school ले जाने के बारह अलग तरीके।",
+          "show": "6 × 2 = *12* ways",
+          "tone": "key",
+          "audio": "videos/M11-06-01-HI/audio/s02_l01.mp3",
+          "seconds": 12.888
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The principle",
+      "data": {
+        "formula": "m ways, then n ways  →  m × n",
+        "size": 76,
+        "terms": [
+          [
+            "Three events",
+            "m × n × p"
+          ],
+          [
+            "Also called",
+            "the multiplication principle"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "दोनों problems के पीछे का idea ये है।",
+          "show": "The rule behind it",
+          "audio": "videos/M11-06-01-HI/audio/s03_l00.mp3",
+          "seconds": 4.104
+        },
+        {
+          "say": "अगर कोई event m अलग तरीकों से हो सकता है, और उसके बाद दूसरा event n अलग तरीकों से, तो दोनों events, इसी order में, m गुणा n तरीकों से हो सकते हैं। तीसरा event p तरीकों वाला हो, तो m गुणा n गुणा p।",
+          "show": "m ways, then n ways: *m × n*",
+          "tone": "key",
+          "audio": "videos/M11-06-01-HI/audio/s03_l01.mp3",
+          "seconds": 18.888
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Fill the places",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                70
+              ],
+              [
+                230,
+                70
+              ],
+              [
+                230,
+                190
+              ],
+              [
+                110,
+                190
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 170.0,
+            "y": 148.0,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 170.0,
+            "y": 230,
+            "t": "1st",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                254,
+                70
+              ],
+              [
+                374,
+                70
+              ],
+              [
+                374,
+                190
+              ],
+              [
+                254,
+                190
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 314.0,
+            "y": 148.0,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 314.0,
+            "y": 230,
+            "t": "2nd",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                398,
+                70
+              ],
+              [
+                518,
+                70
+              ],
+              [
+                518,
+                190
+              ],
+              [
+                398,
+                190
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 458.0,
+            "y": 148.0,
+            "t": "2",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 458.0,
+            "y": 230,
+            "t": "3rd",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                542,
+                70
+              ],
+              [
+                662,
+                70
+              ],
+              [
+                662,
+                190
+              ],
+              [
+                542,
+                190
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 602.0,
+            "y": 148.0,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 602.0,
+            "y": 230,
+            "t": "4th",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 150,
+            "t": "= 24",
+            "color": "#4fd1ff",
+            "size": 54,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                300
+              ],
+              [
+                230,
+                300
+              ],
+              [
+                230,
+                420
+              ],
+              [
+                110,
+                420
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#b48cff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 170.0,
+            "y": 378.0,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                254,
+                300
+              ],
+              [
+                374,
+                300
+              ],
+              [
+                374,
+                420
+              ],
+              [
+                254,
+                420
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#b48cff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 314.0,
+            "y": 378.0,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                398,
+                300
+              ],
+              [
+                518,
+                300
+              ],
+              [
+                518,
+                420
+              ],
+              [
+                398,
+                420
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#b48cff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 458.0,
+            "y": 378.0,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                542,
+                300
+              ],
+              [
+                662,
+                300
+              ],
+              [
+                662,
+                420
+              ],
+              [
+                542,
+                420
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#b48cff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 602.0,
+            "y": 378.0,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 380,
+            "t": "= 256",
+            "color": "#b48cff",
+            "size": 54,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 386,
+            "y": 285,
+            "t": "with repetition",
+            "color": "#b48cff",
+            "size": 28,
+            "line": 1
+          }
+        ],
+        "view": [
+          1000,
+          480
+        ],
+        "tags": [
+          {
+            "t": "Letters R, O, S, E: no repetition",
+            "line": 0
+          },
+          {
+            "t": "Repetition allowed",
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Rose word के letters से चार letter वाले कितने words बन सकते हैं, meaning हो या न हो, कोई letter repeat किए बिना? चार खाली जगहें सोचो। पहली चार तरीकों से भर सकती है, दूसरी बचे हुए तीन में से एक से, फिर दो, फिर एक। चार गुणा तीन गुणा दो गुणा एक: चौबीस words।",
+          "show": "4 × 3 × 2 × 1 = *24*",
+          "audio": "videos/M11-06-01-HI/audio/s04_l00.mp3",
+          "seconds": 22.128
+        },
+        {
+          "say": "अगर letters repeat हो सकते, तो हर जगह के लिए चारों choices होतीं: चार गुणा चार गुणा चार गुणा चार, यानी दो सौ छप्पन।",
+          "show": "Repetition allowed: 4⁴ = 256",
+          "audio": "videos/M11-06-01-HI/audio/s04_l01.mp3",
+          "seconds": 9.336
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Flag signals",
+      "data": {
+        "headers": [
+          "Flags in the signal",
+          "Ways (5 flags)"
+        ],
+        "rows": [
+          [
+            "2",
+            "5 × 4 = 20"
+          ],
+          [
+            "3",
+            "5 × 4 × 3 = 60"
+          ],
+          [
+            "4",
+            "5 × 4 × 3 × 2 = 120"
+          ],
+          [
+            "5",
+            "5 × 4 × 3 × 2 × 1 = 120"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "Total = 20 + 60 + 120 + 120 = 320"
+      },
+      "lines": [
+        {
+          "say": "अलग-अलग रंग के चार flags, और एक signal में दो flags, एक के नीचे एक। ऊपर वाली जगह पर चारों में से कोई भी flag, नीचे वाली पर बचे तीन में से एक। यानी बारह signals।",
+          "show": "4 × 3 = *12* signals",
+          "audio": "videos/M11-06-01-HI/audio/s05_l00.mp3",
+          "seconds": 14.808
+        },
+        {
+          "say": "अब पाँच अलग flags के साथ, कम से कम दो flags वाले कितने signals? हर size अलग से गिनो: दो flags से पाँच गुणा चार, बीस। तीन flags से साठ। चार flags से एक सौ बीस, और पाँचों flags से भी एक सौ बीस।",
+          "show": "2, 3, 4 or 5 flags",
+          "audio": "videos/M11-06-01-HI/audio/s05_l01.mp3",
+          "seconds": 18.456
+        },
+        {
+          "say": "सबको जोड़ो: बीस plus साठ plus एक सौ बीस plus एक सौ बीस। यानी तीन सौ बीस signals।",
+          "show": "Total: *320* signals",
+          "tone": "key",
+          "audio": "videos/M11-06-01-HI/audio/s05_l02.mp3",
+          "seconds": 9.24
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Start with the fussy place",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                110
+              ],
+              [
+                450,
+                110
+              ],
+              [
+                450,
+                260
+              ],
+              [
+                300,
+                260
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 375.0,
+            "y": 203.0,
+            "t": "5",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 375.0,
+            "y": 300,
+            "t": "ten's place",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                474,
+                110
+              ],
+              [
+                624,
+                110
+              ],
+              [
+                624,
+                260
+              ],
+              [
+                474,
+                260
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 549.0,
+            "y": 203.0,
+            "t": "2",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 549.0,
+            "y": 300,
+            "t": "unit's place",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 549,
+            "y": 340,
+            "t": "only 2 or 4",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 720,
+            "y": 205,
+            "t": "= 10",
+            "color": "#ffcc33",
+            "size": 60,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "view": [
+          1000,
+          420
+        ],
+        "tags": [
+          {
+            "t": "Fill the restricted place first",
+            "line": 0,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक से पाँच तक के digits से दो digit वाले कितने even numbers बन सकते हैं, अगर digits repeat हो सकते हैं? Unit's place से शुरू करो, क्योंकि सिर्फ़ दो या चार ही number को even बनाएँगे। यानी दो तरीके।",
+          "show": "Unit's place first: *2 ways*",
+          "tone": "emph",
+          "audio": "videos/M11-06-01-HI/audio/s06_l00.mp3",
+          "seconds": 17.88
+        },
+        {
+          "say": "फिर ten's place पर पाँचों में से कोई भी digit आ सकता है। दो गुणा पाँच: दस even numbers।",
+          "show": "2 × 5 = *10*",
+          "tone": "key",
+          "audio": "videos/M11-06-01-HI/audio/s06_l01.mp3",
+          "seconds": 9.336
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The forgotten lock code",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                120
+              ],
+              [
+                310,
+                120
+              ],
+              [
+                310,
+                260
+              ],
+              [
+                170,
+                260
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 240.0,
+            "y": 208.0,
+            "t": "7",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 240.0,
+            "y": 300,
+            "t": "known",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                334,
+                120
+              ],
+              [
+                474,
+                120
+              ],
+              [
+                474,
+                260
+              ],
+              [
+                334,
+                260
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 404.0,
+            "y": 208.0,
+            "t": "9",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 404.0,
+            "y": 300,
+            "t": "2nd",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                498,
+                120
+              ],
+              [
+                638,
+                120
+              ],
+              [
+                638,
+                260
+              ],
+              [
+                498,
+                260
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 568.0,
+            "y": 208.0,
+            "t": "8",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 568.0,
+            "y": 300,
+            "t": "3rd",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                662,
+                120
+              ],
+              [
+                802,
+                120
+              ],
+              [
+                802,
+                260
+              ],
+              [
+                662,
+                260
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 732.0,
+            "y": 208.0,
+            "t": "7",
+            "color": "#e8ecff",
+            "size": 54,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 732.0,
+            "y": 300,
+            "t": "4th",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 210,
+            "t": "= 504",
+            "color": "#4fd1ff",
+            "size": 58,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "view": [
+          1000,
+          380
+        ],
+        "tags": [
+          {
+            "t": "No digit repeated",
+            "line": 1
+          },
+          {
+            "t": "Counted without listing",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब एक puzzle। Suitcase के lock में चार wheels हैं, हर एक पर zero से नौ तक के digits। ये चार खास digits के एक खास order में खुलता है, कोई digit repeat नहीं। तुम code भूल गए हो, पर याद है कि पहला digit सात है।",
+          "show": "First digit: 7",
+          "audio": "videos/M11-06-01-HI/audio/s07_l00.mp3",
+          "seconds": 18.936
+        },
+        {
+          "say": "दूसरा wheel बचे हुए नौ digits में से कोई भी हो सकता है, तीसरा उसके बाद बचे आठ में से, और चौथा सात में से।",
+          "show": "9, then 8, then 7",
+          "audio": "videos/M11-06-01-HI/audio/s07_l01.mp3",
+          "seconds": 8.88
+        },
+        {
+          "say": "तो तुम्हें नौ गुणा आठ गुणा सात check करने पड़ सकते हैं: पाँच सौ चार sequences, और एक की भी list नहीं बनानी पड़ी।",
+          "show": "9 × 8 × 7 = *504*",
+          "tone": "key",
+          "audio": "videos/M11-06-01-HI/audio/s07_l02.mp3",
+          "seconds": 10.104
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Step after step: multiply",
+          "No repetition: choices shrink 4, 3, 2, 1",
+          "Restricted place first",
+          "Separate cases: add them"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. जब choices एक के बाद एक हों, तो हर step के तरीकों को गुणा करो। खाली जगहें सोचो, जिस जगह पर शर्त है उसे पहले भरो, और जब problem में कई cases हों, तो हर case गिनो और जोड़ दो।",
+          "show": "Counting in one go",
+          "tone": "quick",
+          "audio": "videos/M11-06-01-HI/audio/s08_l00.mp3",
+          "seconds": 15.072
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे, arrangements गिनना बनता है permutations और factorials।",
+          "show": "Next: *permutations*",
+          "audio": "videos/M11-06-01-HI/audio/s09_l00.mp3",
+          "seconds": 5.208
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-06-01-HI/audio/s09_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-06-01-EN"
+}

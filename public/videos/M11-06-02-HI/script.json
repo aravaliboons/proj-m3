@@ -1,0 +1,569 @@
+{
+  "id": "M11-06-02-HI",
+  "format": "long",
+  "title": "ROSE के 24 Arrangements, ROOT के 12 क्यों? Permutations",
+  "sources": [
+    "NCERT Mathematics Class XI, Permutations and Combinations (kemh106, Reprint 2026-27): 6.3 permutations: arrangements of ROSE, order important; 3-letter words from NUMBER without repetition 6 x 5 x 4 = 120, with repetition 6^3 = 216; Definition 1: a permutation is an arrangement in a definite order of a number of objects taken some or all at a time; Theorem 1 nPr = n(n - 1)(n - 2)...(n - r + 1), proof by filling r places; factorial: n! = 1 x 2 x ... x n, 0! = 1 defined, 5! = 5 x 4! ..., n! = n (n - 1)!; Example 5 5! = 120, 7! = 5040, 7! - 5! = 4920; Example 6 7!/5! = 42, 12!/(10! 2!) = 66; derivation nPr = n!/(n - r)!, nPn = n!/0! = n!, nP0 = 1; Theorem 2 repetition allowed: n^r; ROSE 4P4 = 24, 4^4 = 256; chairman and vice-chairman from 12 persons 12P2 = 132; ROOT: treat the two O's as O1, O2: 4! arrangements, each counted 2! times, 4!/2! = 12; INSTITUTE 9!/(2! 3!); Theorem 3 n!/p!; Theorem 4 n!/(p1! p2! ... pk!); Example 9 ALLAHABAD 9!/(4! 2!) = 7560; Example 10 4-digit numbers from 1 to 9 without repetition 9P4 = 3024; Example 14 DAUGHTER vowels together 6! x 3! = 4320, not all together 8! - 6! x 3! = 36000; Example 15 4 red, 3 yellow, 2 green discs 9!/(4! 3! 2!) = 1260"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Same letters, fewer words?",
+      "data": {
+        "emoji": "🔤"
+      },
+      "lines": [
+        {
+          "say": "Rose word के चार letters चौबीस तरीकों से arrange हो सकते हैं। Root के चार letters, सिर्फ़ बारह तरीकों से। एक repeated letter count को आधा क्यों कर देता है?",
+          "show": "ROSE: 24.  ROOT: *only 12?*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। ये lesson पूरा arrangements के बारे में है: permutations, और काम का factorial sign।",
+          "show": "Permutations and *n!*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What is a permutation?",
+      "data": {
+        "headers": [
+          "Words from the letters of",
+          "No repetition",
+          "Repetition allowed"
+        ],
+        "rows": [
+          [
+            "ROSE, all 4 letters",
+            "4 × 3 × 2 × 1 = 24",
+            "4⁴ = 256"
+          ],
+          [
+            "NUMBER, 3 letters",
+            "6 × 5 × 4 = 120",
+            "6³ = 216"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Rose, reos वगैरह: letters का हर arrangement अलग है, क्योंकि लिखने का order मायने रखता है। Permutation, कुछ objects में से कुछ या सब का, एक तय order में arrangement है।",
+          "show": "Arrangement in a *definite order*",
+          "tone": "key"
+        },
+        {
+          "say": "Number word के छह letters से, letter repeat किए बिना, तीन letter वाले कितने words? छह गुणा पाँच गुणा चार: एक सौ बीस। Repetition allowed हो तो छह गुणा छह गुणा छह, दो सौ सोलह।",
+          "show": "6 × 5 × 4 = 120"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Factorial notation",
+      "data": {
+        "headers": [
+          "n",
+          "n!"
+        ],
+        "rows": [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "2",
+            "2"
+          ],
+          [
+            "3",
+            "6"
+          ],
+          [
+            "4",
+            "24"
+          ],
+          [
+            "5",
+            "120"
+          ],
+          [
+            "7",
+            "5040"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "footer": "7!/5! = 7 × 6 = 42;   12!/(10! 2!) = 66"
+      },
+      "lines": [
+        {
+          "say": "चार गुणा तीन गुणा दो गुणा एक जैसे products बार-बार आते हैं, तो इन्हें छोटा नाम देते हैं। n factorial, जिसे n के साथ exclamation mark लगाकर लिखते हैं, पहले n natural numbers का product है।",
+          "show": "n! = 1 × 2 × 3 × … × n",
+          "tone": "key"
+        },
+        {
+          "say": "पाँच factorial है एक सौ बीस, और सात factorial है पाँच हज़ार चालीस। Zero factorial को हम एक define करते हैं।",
+          "show": "0! = 1  (defined)"
+        },
+        {
+          "say": "और हर factorial में उससे पहले वाला छिपा होता है: n factorial बराबर n गुणा, n minus one factorial। तो सात factorial बटा पाँच factorial बस सात गुणा छह है, बयालीस। बारह factorial बटा, दस factorial गुणा दो factorial, छियासठ है।",
+          "show": "n! = n × (n − 1)!"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Filling r places",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40,
+                120
+              ],
+              [
+                210,
+                120
+              ],
+              [
+                210,
+                250
+              ],
+              [
+                40,
+                250
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 125,
+            "y": 200,
+            "t": "n",
+            "color": "#ffcc33",
+            "size": 38,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 125,
+            "y": 290,
+            "t": "1st",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                230,
+                120
+              ],
+              [
+                400,
+                120
+              ],
+              [
+                400,
+                250
+              ],
+              [
+                230,
+                250
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 315,
+            "y": 200,
+            "t": "n − 1",
+            "color": "#ffcc33",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 315,
+            "y": 290,
+            "t": "2nd",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                420,
+                120
+              ],
+              [
+                590,
+                120
+              ],
+              [
+                590,
+                250
+              ],
+              [
+                420,
+                250
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 505,
+            "y": 200,
+            "t": "n − 2",
+            "color": "#ffcc33",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 505,
+            "y": 290,
+            "t": "3rd",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 200,
+            "t": "…",
+            "color": "#e8ecff",
+            "size": 60,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                800,
+                120
+              ],
+              [
+                970,
+                120
+              ],
+              [
+                970,
+                250
+              ],
+              [
+                800,
+                250
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 885,
+            "y": 200,
+            "t": "n − r + 1",
+            "color": "#ffcc33",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 885,
+            "y": 290,
+            "t": "r-th",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 400,
+            "t": "nPr = n (n − 1) (n − 2) … (n − r + 1)",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 2
+          }
+        ],
+        "view": [
+          1000,
+          440
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब general count। n अलग objects लो और r खाली जगहें, बिना repetition। पहली जगह n तरीकों से भर सकती है।",
+          "show": "First place: *n* ways"
+        },
+        {
+          "say": "फिर दूसरी n minus one तरीकों से, तीसरी n minus two से, और ऐसे ही, r-th जगह तक, जिसके लिए n minus r plus one choices हैं।",
+          "show": "Down to n − r + 1"
+        },
+        {
+          "say": "सबको गुणा करो। ये product है n चीज़ों के r at a time permutations की संख्या, जिसे n P r लिखते हैं।",
+          "show": "Multiply: *nPr*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The neat formula",
+      "data": {
+        "formula": "ⁿPᵣ = n! / (n − r)!",
+        "size": 100,
+        "terms": [
+          [
+            "All n objects",
+            "ⁿPₙ = n!"
+          ],
+          [
+            "No object",
+            "ⁿP₀ = 1"
+          ],
+          [
+            "With repetition",
+            "nʳ"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये लंबा product भारी लगता है। इसे ऊपर-नीचे n minus r factorial से गुणा करो, और ये काफ़ी साफ़ हो जाता है।",
+          "show": "Tidy it with factorials"
+        },
+        {
+          "say": "n P r बराबर n factorial बटा n minus r factorial। सारे n objects arrange करो तो n factorial बटा zero factorial, यानी n factorial। और कोई भी object arrange न करना सिर्फ़ एक तरीके से हो सकता है, तो n P zero एक है।",
+          "show": "nPr = n! / (n − r)!",
+          "tone": "key"
+        },
+        {
+          "say": "अगर repetition allowed है, तो हर जगह के लिए सारे n choices हैं, तो count है n की power r।",
+          "show": "Repetition allowed: nʳ"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Putting it to work",
+      "data": {
+        "headers": [
+          "Question",
+          "Count"
+        ],
+        "rows": [
+          [
+            "Chairman and vice-chairman from 12 people",
+            "¹²P₂ = 132"
+          ],
+          [
+            "4-digit numbers from digits 1 to 9, no repeats",
+            "⁹P₄ = 3024"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "बारह लोगों में से एक chairman और एक vice chairman, अगर कोई दोनों posts न रखे: बारह P दो, यानी एक सौ बत्तीस।",
+          "show": "¹²P₂ = 132"
+        },
+        {
+          "say": "एक से नौ तक के digits से, बिना repeat, चार digit वाले numbers: नौ P चार, यानी नौ गुणा आठ गुणा सात गुणा छह, तीन हज़ार चौबीस।",
+          "show": "⁹P₄ = 3024"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "When letters repeat",
+      "data": {
+        "headers": [
+          "Two O's labelled",
+          "Two O's the same"
+        ],
+        "rows": [
+          [
+            "RO₁O₂T,  RO₂O₁T",
+            "ROOT"
+          ],
+          [
+            "TO₁O₂R,  TO₂O₁R",
+            "TOOR"
+          ],
+          [
+            "RO₁TO₂,  RO₂TO₁",
+            "ROTO"
+          ],
+          [
+            "O₁O₂RT,  O₂O₁RT",
+            "OORT"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "footer": "4! / 2! = 12 different words"
+      },
+      "lines": [
+        {
+          "say": "वापस root पर। थोड़ी देर के लिए मान लो दोनों O अलग हैं, O one और O two। तब चार factorial, यानी चौबीस arrangements हैं।",
+          "show": "O₁ ≠ O₂:  4! = 24"
+        },
+        {
+          "say": "लेकिन R O one O two T और R O two O one T असल में एक ही word हैं, root। हर word दो factorial बार गिना गया है। तो सही count है चौबीस बटा दो, यानी बारह।",
+          "show": "24 ÷ 2! = *12*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Objects of the same kind",
+      "data": {
+        "formula": "n! / (p₁! p₂! … pₖ!)",
+        "size": 96,
+        "terms": [
+          [
+            "ALLAHABAD",
+            "9! / (4! 2!) = 7560"
+          ],
+          [
+            "4 red, 3 yellow, 2 green discs",
+            "9! / (4! 3! 2!) = 1260"
+          ],
+          [
+            "INSTITUTE",
+            "9! / (2! 3!)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "General रूप में, n objects जिनमें p one एक तरह के, p two दूसरी तरह के, और ऐसे आगे हों, तो n factorial को हर group size के factorial से भाग दो।",
+          "show": "Divide by each group's factorial"
+        },
+        {
+          "say": "Allahabad में नौ letters हैं, चार A और दो L: नौ factorial बटा, चार factorial गुणा दो factorial, यानी सात हज़ार पाँच सौ साठ। चार लाल, तीन पीली और दो हरी discs एक row में: नौ factorial बटा चार, तीन और दो factorial, बारह सौ साठ तरीके।",
+          "show": "ALLAHABAD: *7560*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Keep the vowels together",
+      "data": {
+        "steps": [
+          {
+            "text": "(AUE) + 5 letters = 6 objects",
+            "line": 0
+          },
+          {
+            "text": "6! × 3! = 4320",
+            "line": 1,
+            "tone": "good"
+          },
+          {
+            "text": "Not together: 8! − 4320 = 36000",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "आखिरी। Daughter के आठ अलग letters ऐसे arrange करो कि vowels A, U और E साथ रहें। तीनों vowels को चिपकाकर एक block बना दो। अब छह objects हैं, जो छह factorial तरीकों से arrange हो सकते हैं।",
+          "show": "Vowels as one block: 6!"
+        },
+        {
+          "say": "Block के अंदर तीनों vowels तीन factorial तरीकों से arrange हो सकते हैं। तो count है छह factorial गुणा तीन factorial, चार हज़ार तीन सौ बीस।",
+          "show": "6! × 3! = *4320*"
+        },
+        {
+          "say": "और अगर vowels सब एक साथ नहीं होने चाहिए? सारे आठ factorial arrangements लो और उनमें से वो चार हज़ार तीन सौ बीस घटा दो। बचते हैं छत्तीस हज़ार।",
+          "show": "8! − 4320 = *36000*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "n! = 1 × 2 × … × n,  0! = 1",
+          "ⁿPᵣ = n!/(n − r)!",
+          "Repetition allowed: nʳ",
+          "Alike objects: n!/(p₁! p₂! …)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Permutation एक arrangement है जिसमें order मायने रखता है। n P r है n factorial बटा n minus r factorial। Repetition के साथ, n की power r। और जब कुछ objects एक जैसे हों, तो हर group के factorial से भाग दो।",
+          "show": "Permutations, recapped",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "अगली बार order मायने नहीं रखेगा: combinations।",
+          "show": "Next: *combinations*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-06-02-EN"
+}

@@ -1,0 +1,1899 @@
+{
+  "id": "M11-09-01-HI",
+  "format": "long",
+  "title": "कौन सी सड़क ज़्यादा खड़ी? Slope और दो Lines के बीच का Angle",
+  "sources": [
+    "NCERT Mathematics Class XI, Straight Lines (kemh109, Reprint 2026-27): recall: distance formula, section formula, area of triangle; area zero means collinear; 9.2 inclination theta: angle with the positive x-axis measured anticlockwise, 0 <= theta < 180 deg; lines parallel to x-axis 0 deg, vertical 90 deg; Definition 1 slope m = tan theta (theta != 90 deg), slope of x-axis 0, of y-axis not defined; 9.2.1 slope through (x1, y1), (x2, y2): m = (y2 - y1)/(x2 - x1) for acute and obtuse inclination; 9.2.2 non-vertical lines parallel iff slopes equal; perpendicular iff m1 m2 = -1 (beta = alpha + 90 deg, tan beta = -cot alpha); Example 1 slopes: (3,-2),(-1,4): -3/2; (3,-2),(7,-2): 0; (3,-2),(3,4): not defined; inclination 60 deg: sqrt 3; 9.2.3 acute angle between lines: tan theta = |(m2 - m1)/(1 + m1 m2)|, 1 + m1 m2 != 0, obtuse angle 180 - theta; Example 2 angle pi/4, one slope 1/2: other slope 3 or -1/3; Example 3 line through (-2, 6), (4, 8) perpendicular to line through (8, 12), (x, 24): m1 = 1/3, m2 = 12/(x - 8), x = 4; 9.3.3 three points P1, P2, P collinear: slope P1P = slope P1P2; exercise 9.2: points (3, 0), (-2, -2), (8, 2) are collinear (slopes computed here: 2/5 and 2/5)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Steeper or gentler?",
+      "data": {
+        "emoji": "⛰️"
+      },
+      "lines": [
+        {
+          "say": "दो सड़कें, दोनों ऊपर चढ़ती हैं, पर एक साफ़ तौर पर ज़्यादा खड़ी है। Straight line कितनी खड़ी है, इसके लिए एक exact number कैसे दें?",
+          "show": "A *number* for steepness?",
+          "tone": "question",
+          "audio": "videos/M11-09-01-HI/audio/s00_l00.mp3",
+          "seconds": 11.712
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! इस बार है line का slope, और slopes parallel, perpendicular और एक-दूसरे को काटती lines के बारे में क्या बताते हैं।",
+          "show": "Slope of a *straight line*",
+          "audio": "videos/M11-09-01-HI/audio/s00_l01.mp3",
+          "seconds": 13.92
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Inclination and slope",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                440
+              ],
+              [
+                924.0,
+                440.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                940,
+                440
+              ],
+              [
+                924.0,
+                448.0
+              ],
+              [
+                924.0,
+                432.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                200,
+                500
+              ],
+              [
+                200.0,
+                46.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                200,
+                30.0
+              ],
+              [
+                208.0,
+                46.0
+              ],
+              [
+                192.0,
+                46.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 938,
+            "y": 480,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 178,
+            "y": 46.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                204.0,
+                482.0
+              ],
+              [
+                756.0,
+                68.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 729.8,
+            "y": 101.1,
+            "t": "l",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 260,
+            "cy": 440,
+            "r": 70,
+            "a0": 0,
+            "a1": -36.87,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 352,
+            "y": 422,
+            "t": "θ",
+            "color": "#7ee787",
+            "size": 36,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110.0,
+                290.0
+              ],
+              [
+                860,
+                290.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 860,
+            "y": 274.0,
+            "t": "θ = 0°, m = 0",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                740,
+                488.0
+              ],
+              [
+                740,
+                68.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 78.0,
+            "t": "θ = 90°: m not defined",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "end"
+          }
+        ],
+        "view": [
+          1000,
+          500
+        ],
+        "tags": [
+          {
+            "t": "m = tan θ,  0° ≤ θ < 180°",
+            "line": 0
+          },
+          {
+            "t": "Horizontal: m = 0.  Vertical: m not defined",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Line, x-axis की positive direction के साथ एक angle बनाती है, जो anticlockwise नापा जाता है। ये angle theta line का inclination है, और ये zero से लेकर एक सौ अस्सी degree तक होता है, एक सौ अस्सी शामिल नहीं। Inclination का tangent, यानी tan theta, line का slope है, जिसे आमतौर पर m कहते हैं।",
+          "show": "Slope m = tan θ",
+          "tone": "key",
+          "audio": "videos/M11-09-01-HI/audio/s01_l00.mp3",
+          "seconds": 28.176
+        },
+        {
+          "say": "Horizontal line का inclination zero है, तो उसका slope zero है। Vertical line का inclination नब्बे degree है, और उसका slope defined नहीं है।",
+          "show": "Vertical: slope *not defined*",
+          "tone": "emph",
+          "audio": "videos/M11-09-01-HI/audio/s01_l01.mp3",
+          "seconds": 13.224
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Slope from two points",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                90,
+                450
+              ],
+              [
+                934.0,
+                450.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                950,
+                450
+              ],
+              [
+                934.0,
+                458.0
+              ],
+              [
+                934.0,
+                442.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                492.0
+              ],
+              [
+                150.0,
+                56.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                150,
+                40.0
+              ],
+              [
+                158.0,
+                56.0
+              ],
+              [
+                142.0,
+                56.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 948,
+            "y": 490,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 128,
+            "y": 56.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                108.0,
+                452.6
+              ],
+              [
+                763.5,
+                78.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 270,
+            "y": 360.0,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 334.0,
+            "t": "P(x₁, y₁)",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 690,
+            "y": 120.0,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 94.0,
+            "t": "Q(x₂, y₂)",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                270,
+                360.0
+              ],
+              [
+                690,
+                360.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                690,
+                360.0
+              ],
+              [
+                690,
+                120.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 480.0,
+            "y": 400.0,
+            "t": "run: x₂ − x₁",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 706,
+            "y": 250.0,
+            "t": "rise: y₂ − y₁",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "view": [
+          1000,
+          500
+        ],
+        "tags": [
+          {
+            "t": "m = (y₂ − y₁) / (x₂ − x₁)",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "आमतौर पर हमें line पर दो points पता होते हैं, P जिसके coordinates हैं x one, y one, और Q, x two, y two के साथ।",
+          "show": "Two points P and Q",
+          "audio": "videos/M11-09-01-HI/audio/s02_l00.mp3",
+          "seconds": 9.888
+        },
+        {
+          "say": "P से आगे चलो, फिर ऊपर Q तक। Run है x two minus x one, और rise है y two minus y one। Slope है rise बटा run: y two minus y one, बटा x two minus x one। और ये formula चलता है, inclination acute हो या obtuse।",
+          "show": "m = (y₂ − y₁)/(x₂ − x₁)",
+          "tone": "key",
+          "audio": "videos/M11-09-01-HI/audio/s02_l01.mp3",
+          "seconds": 22.896
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Four quick slopes",
+      "data": {
+        "headers": [
+          "Line",
+          "Slope"
+        ],
+        "rows": [
+          [
+            "(3, −2) and (−1, 4)",
+            "−3/2"
+          ],
+          [
+            "(3, −2) and (7, −2)",
+            "0"
+          ],
+          [
+            "(3, −2) and (3, 4)",
+            "not defined"
+          ],
+          [
+            "inclination 60°",
+            "√3"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "तीन, minus दो और minus एक, चार से होकर: slope है चार minus minus दो, बटा minus एक minus तीन। यानी छह बटा minus चार, minus तीन बटा दो।",
+          "show": "m = 6/(−4) = −3/2",
+          "audio": "videos/M11-09-01-HI/audio/s03_l00.mp3",
+          "seconds": 13.32
+        },
+        {
+          "say": "तीन, minus दो और सात, minus दो से होकर: rise zero है, तो slope zero, एक horizontal line। तीन, minus दो और तीन, चार से होकर: run zero है, तो slope defined नहीं; line vertical है।",
+          "show": "0  and  not defined",
+          "audio": "videos/M11-09-01-HI/audio/s03_l01.mp3",
+          "seconds": 16.392
+        },
+        {
+          "say": "और साठ degree inclination वाली line का slope है tan साठ degree, यानी root तीन।",
+          "show": "θ = 60°:  m = √3",
+          "audio": "videos/M11-09-01-HI/audio/s03_l02.mp3",
+          "seconds": 6.72
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Parallel and perpendicular",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                134,
+                270
+              ],
+              [
+                474.0,
+                270.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                490,
+                270
+              ],
+              [
+                474.0,
+                278.0
+              ],
+              [
+                474.0,
+                262.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                438
+              ],
+              [
+                260.0,
+                77.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                260,
+                61.0
+              ],
+              [
+                268.0,
+                77.0
+              ],
+              [
+                252.0,
+                77.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 488,
+            "y": 310,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 238,
+            "y": 77.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                146.6,
+                276.3
+              ],
+              [
+                457.4,
+                120.9
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 441.9,
+            "y": 110.7,
+            "t": "m₁",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                146.6,
+                389.7
+              ],
+              [
+                457.4,
+                234.3
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 441.9,
+            "y": 224.1,
+            "t": "m₂",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 260,
+            "y": 500,
+            "t": "parallel: m₁ = m₂",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                572,
+                270
+              ],
+              [
+                912.0,
+                270.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                928,
+                270
+              ],
+              [
+                912.0,
+                278.0
+              ],
+              [
+                912.0,
+                262.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                740,
+                438
+              ],
+              [
+                740.0,
+                77.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                740,
+                61.0
+              ],
+              [
+                748.0,
+                77.0
+              ],
+              [
+                732.0,
+                77.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 926,
+            "y": 310,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 718,
+            "y": 77.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                584.6,
+                321.8
+              ],
+              [
+                895.4,
+                218.2
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 886.1,
+            "y": 201.3,
+            "t": "m₁ = 1/3",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                681.2,
+                93.6
+              ],
+              [
+                791.8,
+                425.4
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 853.0,
+            "y": 398.9,
+            "t": "m₂ = −3",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 740,
+            "y": 500,
+            "t": "perpendicular: m₁m₂ = −1",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          }
+        ],
+        "view": [
+          1000,
+          530
+        ]
+      },
+      "lines": [
+        {
+          "say": "Parallel lines के inclinations बराबर होते हैं, तो उनके slopes भी बराबर। और उल्टा भी: बराबर slopes वाली दो non-vertical lines parallel होती हैं।",
+          "show": "Parallel ⇔ *m₁ = m₂*",
+          "tone": "key",
+          "audio": "videos/M11-09-01-HI/audio/s04_l00.mp3",
+          "seconds": 13.176
+        },
+        {
+          "say": "Perpendicular lines में, एक inclination दूसरे plus नब्बे degree होता है। इससे उनके slopes negative reciprocals बनते हैं: m two बराबर minus एक बटा m one, या m one गुणा m two बराबर minus एक। जैसे एक तिहाई और minus तीन।",
+          "show": "Perpendicular ⇔ *m₁m₂ = −1*",
+          "tone": "key",
+          "audio": "videos/M11-09-01-HI/audio/s04_l01.mp3",
+          "seconds": 21.216
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The angle between two lines",
+      "data": {
+        "formula": "tan θ = | (m₂ − m₁) / (1 + m₁m₂) |",
+        "size": 80,
+        "terms": [
+          [
+            "θ",
+            "the acute angle"
+          ],
+          [
+            "Obtuse angle",
+            "180° − θ"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "जब दो lines काटती हैं, तो कौन सा angle बनाती हैं? अगर उनके slopes m one और m two हैं, तो उनके बीच का acute angle theta इस formula से मिलता है।",
+          "show": "Acute angle between lines",
+          "audio": "videos/M11-09-01-HI/audio/s05_l00.mp3",
+          "seconds": 13.416
+        },
+        {
+          "say": "tan theta बराबर, m two minus m one, बटा एक plus m one m two, की absolute value, बशर्ते एक plus m one m two zero न हो। फिर obtuse angle है एक सौ अस्सी degree minus theta।",
+          "show": "tan θ = |(m₂ − m₁)/(1 + m₁m₂)|",
+          "tone": "key",
+          "audio": "videos/M11-09-01-HI/audio/s05_l01.mp3",
+          "seconds": 16.8
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Two answers, both right",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                115,
+                290
+              ],
+              [
+                889.0,
+                290.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                905,
+                290
+              ],
+              [
+                889.0,
+                298.0
+              ],
+              [
+                889.0,
+                282.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                537.5
+              ],
+              [
+                500.0,
+                55.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                39.0
+              ],
+              [
+                508.0,
+                55.0
+              ],
+              [
+                492.0,
+                55.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 903,
+            "y": 330,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 478,
+            "y": 55.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                131.5,
+                474.2
+              ],
+              [
+                868.5,
+                105.8
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 846.4,
+            "y": 96.8,
+            "t": "m₁ = 1/2",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                423.0,
+                521.0
+              ],
+              [
+                571.5,
+                75.5
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 599.6,
+            "y": 111.1,
+            "t": "m = 3",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                131.5,
+                167.2
+              ],
+              [
+                868.5,
+                412.8
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 175.7,
+            "y": 161.9,
+            "t": "m = −1/3",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 290,
+            "r": 95,
+            "a0": -26.56505117707799,
+            "a1": -71.56505117707799,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "arc",
+            "cx": 500,
+            "cy": 290,
+            "r": 130,
+            "a0": 198.43494882292202,
+            "a1": 153.43494882292202,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 610,
+            "y": 175,
+            "t": "45°",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 300,
+            "t": "45°",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          }
+        ],
+        "view": [
+          1000,
+          540
+        ],
+        "tags": [
+          {
+            "t": "Two lines make 45° with the line of slope 1/2",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो lines के बीच का angle पैंतालीस degree है, और एक का slope आधा है। दूसरी का slope क्या है? Formula में tan पैंतालीस, यानी एक, डालो।",
+          "show": "θ = 45°,  m₁ = 1/2",
+          "audio": "videos/M11-09-01-HI/audio/s06_l00.mp3",
+          "seconds": 13.416
+        },
+        {
+          "say": "Solve करने पर दो answers मिलते हैं: m बराबर तीन, या m बराबर minus एक तिहाई। Picture बताती है क्यों: पहली line के साथ पैंतालीस degree बनाने वाली दो lines हैं, दोनों तरफ़ एक-एक।",
+          "show": "m = 3  or  m = −1/3",
+          "tone": "key",
+          "audio": "videos/M11-09-01-HI/audio/s06_l01.mp3",
+          "seconds": 16.512
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Find the missing x",
+      "data": {
+        "steps": [
+          {
+            "text": "m₁ = 2/6 = 1/3",
+            "line": 0
+          },
+          {
+            "text": "m₂ = 12/(x − 8)",
+            "line": 0
+          },
+          {
+            "text": "m₁ m₂ = −1",
+            "line": 1
+          },
+          {
+            "text": "x = 4",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Minus दो, छह और चार, आठ से जाने वाली line, आठ, बारह और x, चौबीस से जाने वाली line पर perpendicular है। x निकालो। पहला slope है दो बटा छह, एक तिहाई। दूसरा है बारह बटा x minus आठ।",
+          "show": "m₁ = 1/3,  m₂ = 12/(x − 8)",
+          "audio": "videos/M11-09-01-HI/audio/s07_l00.mp3",
+          "seconds": 18.792
+        },
+        {
+          "say": "Perpendicular का मतलब product minus एक: एक तिहाई गुणा, बारह बटा x minus आठ, बराबर minus एक। तो x minus आठ, minus चार है, और x बराबर चार।",
+          "show": "x = *4*",
+          "tone": "key",
+          "audio": "videos/M11-09-01-HI/audio/s07_l01.mp3",
+          "seconds": 14.544
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Are three points in a line?",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                127.0,
+                270
+              ],
+              [
+                885.0,
+                270.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                901.0,
+                270
+              ],
+              [
+                885.0,
+                278.0
+              ],
+              [
+                885.0,
+                262.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                467.2
+              ],
+              [
+                330.0,
+                68.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                52.8
+              ],
+              [
+                338.0,
+                68.8
+              ],
+              [
+                322.0,
+                68.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 899.0,
+            "y": 310,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 308,
+            "y": 68.8,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                156,
+                264
+              ],
+              [
+                156,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 156,
+            "y": 300,
+            "t": "−3",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                214,
+                264
+              ],
+              [
+                214,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 214,
+            "y": 300,
+            "t": "−2",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                272,
+                264
+              ],
+              [
+                272,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 272,
+            "y": 300,
+            "t": "−1",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                388,
+                264
+              ],
+              [
+                388,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 388,
+            "y": 300,
+            "t": "1",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                446,
+                264
+              ],
+              [
+                446,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 446,
+            "y": 300,
+            "t": "2",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                504,
+                264
+              ],
+              [
+                504,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 504,
+            "y": 300,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                562,
+                264
+              ],
+              [
+                562,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 562,
+            "y": 300,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620,
+                264
+              ],
+              [
+                620,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 300,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                678,
+                264
+              ],
+              [
+                678,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 678,
+            "y": 300,
+            "t": "6",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                736,
+                264
+              ],
+              [
+                736,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 736,
+            "y": 300,
+            "t": "7",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                794,
+                264
+              ],
+              [
+                794,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 794,
+            "y": 300,
+            "t": "8",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                852,
+                264
+              ],
+              [
+                852,
+                276
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 852,
+            "y": 300,
+            "t": "9",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                444
+              ],
+              [
+                336,
+                444
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 452,
+            "t": "−3",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                386
+              ],
+              [
+                336,
+                386
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 394,
+            "t": "−2",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                328
+              ],
+              [
+                336,
+                328
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 336,
+            "t": "−1",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                212
+              ],
+              [
+                336,
+                212
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 220,
+            "t": "1",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                154
+              ],
+              [
+                336,
+                154
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 162,
+            "t": "2",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                96
+              ],
+              [
+                336,
+                96
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 104,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 504,
+            "y": 270,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 504,
+            "y": 246,
+            "t": "(3, 0)",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 214,
+            "y": 386,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 224,
+            "y": 426,
+            "t": "(−2, −2)",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 794,
+            "y": 154,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 794,
+            "y": 130,
+            "t": "(8, 2)",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                214,
+                386
+              ],
+              [
+                504,
+                270
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                504,
+                270
+              ],
+              [
+                794,
+                154
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 440.2,
+            "y": 367.0,
+            "t": "slope 2/5",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 585.2,
+            "y": 177.2,
+            "t": "slope 2/5",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1
+          }
+        ],
+        "view": [
+          1000,
+          520
+        ]
+      },
+      "lines": [
+        {
+          "say": "Slopes ये भी test करते हैं कि तीन points एक line पर हैं या नहीं। अगर पहले point से दूसरे तक का slope, पहले point से तीसरे तक के slope के बराबर है, तो तीनों points collinear हैं।",
+          "show": "Equal slopes ⇒ *collinear*",
+          "tone": "key",
+          "audio": "videos/M11-09-01-HI/audio/s08_l00.mp3",
+          "seconds": 16.344
+        },
+        {
+          "say": "Points तीन, zero; minus दो, minus दो; और आठ, दो check करो। तीन, zero से minus दो, minus दो तक slope है minus दो बटा minus पाँच: दो बटा पाँच। तीन, zero से आठ, दो तक, दो बटा पाँच: फिर से दो बटा पाँच। तीनों एक ही straight line पर हैं!",
+          "show": "2/5 = 2/5  →  one line",
+          "audio": "videos/M11-09-01-HI/audio/s08_l01.mp3",
+          "seconds": 22.2
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "m = tan θ = (y₂ − y₁)/(x₂ − x₁)",
+          "Parallel: m₁ = m₂",
+          "Perpendicular: m₁m₂ = −1",
+          "tan θ = |(m₂ − m₁)/(1 + m₁m₂)|"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Slope है inclination का tan, या दो points के बीच rise बटा run। Parallel lines का slope same होता है, perpendicular slopes का गुणा minus एक होता है, और lines के बीच का angle मिलता है tan theta बराबर, m two minus m one बटा एक plus m one m two, की absolute value से।",
+          "show": "Slopes in a nutshell",
+          "tone": "quick",
+          "audio": "videos/M11-09-01-HI/audio/s09_l00.mp3",
+          "seconds": 21.384
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे, slopes को lines की equations में बदलेंगे।",
+          "show": "Next: *equations of a line*",
+          "audio": "videos/M11-09-01-HI/audio/s10_l00.mp3",
+          "seconds": 4.32
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-09-01-HI/audio/s10_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-09-01-EN"
+}

@@ -1,0 +1,403 @@
+{
+  "id": "M11-08-02-HI",
+  "format": "long",
+  "title": "दस पीढ़ियों में 2046 पूर्वज! Geometric Progression का कमाल",
+  "sources": [
+    "NCERT Mathematics Class XI, Sequences and Series (kemh108, Reprint 2026-27): 8.4 G.P.: sequences 2, 4, 8, 16 (ratio 2); 1/9, -1/27, 1/81, -1/243 (ratio -1/3); .01, .0001, .000001 (ratio 0.01); definition: each term non-zero and a(k+1)/a(k) = r constant; a, ar, ar^2, ...; first term a, common ratio r; general term an = a r^(n-1), a16 = a r^15; finite and infinite geometric series; sum: Sn = a + ar + ... + ar^(n-1), r = 1: Sn = na; otherwise multiply by r and subtract: (1 - r) Sn = a(1 - r^n), Sn = a(1 - r^n)/(1 - r) = a(r^n - 1)/(r - 1); Example 4 5, 25, 125: a10 = 5^10, an = 5^n; Example 5 2, 8, 32, ...: 131072 = 2(4)^(n-1), 65536 = 4^(n-1) = 4^8, n = 9; Example 6 a3 = 24, a6 = 192: r = 2, a = 6, a10 = 3072; Example 8 3, 3/2, 3/4, ...: Sn = 3069/512 -> 1 - 1/2^n = 3069/3072 -> 2^n = 1024, n = 10; Example 11 ancestors a = 2, r = 2, n = 10: S10 = 2(2^10 - 1) = 2046.",
+    "CBSE Mathematics (041) syllabus 2026-27, Class XI, Sequence and Series: 'infinite G.P. and its sum'. The sum to infinity a/(1 - r) for |r| < 1 is shown here from the text's Sn = a(1 - r^n)/(1 - r): r^n shrinks towards 0, so Sn approaches a/(1 - r); checked with the text's own G.P. 3, 3/2, 3/4, ... (S10 = 3069/512, just below 6 = 3/(1 - 1/2))."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Two thousand ancestors?",
+      "data": {
+        "emoji": "📈"
+      },
+      "lines": [
+        {
+          "say": "दो माता-पिता, चार दादा-दादी नाना-नानी, आठ परदादा-परदादी। दस generations पीछे जाओ, तो कुल कितने ancestors हुए? दो हज़ार से ज़्यादा!",
+          "show": "Ten generations: *how many?*",
+          "tone": "question",
+          "audio": "videos/M11-08-02-HI/audio/s00_l00.mp3",
+          "seconds": 12.288
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: geometric progressions, जहाँ हर term पिछले term गुणा एक ही number होता है।",
+          "show": "*Geometric* progressions",
+          "audio": "videos/M11-08-02-HI/audio/s00_l01.mp3",
+          "seconds": 11.496
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A constant ratio",
+      "data": {
+        "headers": [
+          "Sequence",
+          "Common ratio r"
+        ],
+        "rows": [
+          [
+            "2, 4, 8, 16, …",
+            "2"
+          ],
+          [
+            "1/9, −1/27, 1/81, −1/243, …",
+            "−1/3"
+          ],
+          [
+            ".01, .0001, .000001, …",
+            "0.01"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ],
+        "footer": "a, ar, ar², ar³, …"
+      },
+      "lines": [
+        {
+          "say": "इन तीन sequences को देखो। दो, चार, आठ, सोलह में, हर term को पिछले से भाग दो तो दो मिलता है।",
+          "show": "Ratio 2",
+          "audio": "videos/M11-08-02-HI/audio/s01_l00.mp3",
+          "seconds": 9.216
+        },
+        {
+          "say": "एक बटा नौ, minus एक बटा सत्ताईस, एक बटा इक्यासी, minus एक बटा दो सौ तैंतालीस में ratio हमेशा minus एक तिहाई है। और point zero एक, point zero zero zero एक, और आगे में, ये zero point zero एक है।",
+          "show": "Ratio −1/3, then 0.01",
+          "audio": "videos/M11-08-02-HI/audio/s01_l01.mp3",
+          "seconds": 18.168
+        },
+        {
+          "say": "Non-zero terms का ऐसा sequence, जिसमें हर term का पिछले term से ratio constant हो, geometric progression या G P कहलाता है। वो constant है common ratio, r, और पहला term है a।",
+          "show": "Constant ratio: a *G.P.*",
+          "tone": "key",
+          "audio": "videos/M11-08-02-HI/audio/s01_l02.mp3",
+          "seconds": 16.752
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Doubling every step",
+      "data": {
+        "bars": [
+          {
+            "label": "a₁ = a",
+            "value": 2,
+            "line": 0
+          },
+          {
+            "label": "a₂ = ar",
+            "value": 4,
+            "line": 0
+          },
+          {
+            "label": "a₃ = ar²",
+            "value": 8,
+            "line": 0
+          },
+          {
+            "label": "a₄ = ar³",
+            "value": 16,
+            "line": 0
+          },
+          {
+            "label": "a₅ = ar⁴",
+            "value": 32,
+            "line": 0,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहला term दो और common ratio दो हो, तो हर bar पिछली का दुगना है: दो, चार, आठ, सोलह, बत्तीस।",
+          "show": "Each term × r",
+          "audio": "videos/M11-08-02-HI/audio/s02_l00.mp3",
+          "seconds": 7.992
+        },
+        {
+          "say": "General रूप में G P पढ़ती है a, a r, a r square, a r cube। r की power हमेशा position से एक कम होती है: सोलहवाँ term है a r की power पंद्रह। तो n-th term है a गुणा r की power n minus one।",
+          "show": "aₙ = a rⁿ⁻¹",
+          "tone": "key",
+          "audio": "videos/M11-08-02-HI/audio/s02_l01.mp3",
+          "seconds": 20.064
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Using the general term",
+      "data": {
+        "headers": [
+          "Given",
+          "Found"
+        ],
+        "rows": [
+          [
+            "5, 25, 125, …",
+            "a₁₀ = 5¹⁰,  aₙ = 5ⁿ"
+          ],
+          [
+            "2, 8, 32, … = 131072?",
+            "4ⁿ⁻¹ = 4⁸ → n = 9"
+          ],
+          [
+            "a₃ = 24,  a₆ = 192",
+            "r = 2, a = 6 → a₁₀ = 3072"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "पाँच, पच्चीस, एक सौ पच्चीस के लिए a पाँच है और r पाँच है। दसवाँ term है पाँच गुणा पाँच की power नौ, यानी पाँच की power दस, और n-th term है पाँच की power n।",
+          "show": "a₁₀ = 5¹⁰,  aₙ = 5ⁿ",
+          "audio": "videos/M11-08-02-HI/audio/s03_l00.mp3",
+          "seconds": 14.688
+        },
+        {
+          "say": "दो, आठ, बत्तीस का कौन सा term एक लाख इकतीस हज़ार बहत्तर है? यहाँ r चार है। दो गुणा चार की power n minus one को इसके बराबर रखो, तो चार की power n minus one बराबर पैंसठ हज़ार पाँच सौ छत्तीस, जो चार की power आठ है। तो n नौ है।",
+          "show": "131072 is the *9th* term",
+          "audio": "videos/M11-08-02-HI/audio/s03_l01.mp3",
+          "seconds": 23.208
+        },
+        {
+          "say": "और अगर तीसरा term चौबीस है और छठा एक सौ बानवे, तो भाग देने पर r cube बराबर आठ, तो r दो है और a छह। दसवाँ term है छह गुणा दो की power नौ: तीन हज़ार बहत्तर।",
+          "show": "a₁₀ = 6 × 2⁹ = 3072",
+          "audio": "videos/M11-08-02-HI/audio/s03_l02.mp3",
+          "seconds": 14.664
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Adding n terms",
+      "data": {
+        "formula": "Sₙ = a (1 − rⁿ) / (1 − r)",
+        "size": 100,
+        "terms": [
+          [
+            "Same as",
+            "a (rⁿ − 1) / (r − 1)"
+          ],
+          [
+            "r = 1",
+            "Sₙ = na"
+          ],
+          [
+            "Trick",
+            "multiply by r, subtract"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब पहले n terms का sum, S n, बराबर a plus a r plus a r square, a r की power n minus one तक। अगर r एक है, तो हर term a है, तो S n है n a।",
+          "show": "r = 1:  Sₙ = na",
+          "audio": "videos/M11-08-02-HI/audio/s04_l00.mp3",
+          "seconds": 14.16
+        },
+        {
+          "say": "वरना पूरे sum को r से गुणा करो। नई list वही terms हैं, बस एक step खिसके हुए। घटाओ, और लगभग सब cancel हो जाता है: एक minus r, गुणा S n, बराबर a minus a r की power n। तो S n बराबर a गुणा, एक minus r की power n, बटा एक minus r।",
+          "show": "Sₙ = a(1 − rⁿ)/(1 − r)",
+          "tone": "key",
+          "audio": "videos/M11-08-02-HI/audio/s04_l01.mp3",
+          "seconds": 25.08
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Back to the ancestors",
+      "data": {
+        "steps": [
+          {
+            "text": "a = 2, r = 2, n = 10",
+            "line": 0
+          },
+          {
+            "text": "S₁₀ = 2(2¹⁰ − 1)/(2 − 1)",
+            "line": 1
+          },
+          {
+            "text": "2046 ancestors",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब ancestors वाला सवाल। दस generations पीछे: a दो है, r दो है, n दस है।",
+          "show": "a = 2, r = 2, n = 10",
+          "audio": "videos/M11-08-02-HI/audio/s05_l00.mp3",
+          "seconds": 8.352
+        },
+        {
+          "say": "S दस बराबर दो गुणा, दो की power दस minus एक, बटा दो minus एक। दो की power दस है एक हज़ार चौबीस, तो answer है दो गुणा एक हज़ार तेईस: दो हज़ार छियालीस ancestors!",
+          "show": "S₁₀ = *2046*",
+          "tone": "key",
+          "audio": "videos/M11-08-02-HI/audio/s05_l01.mp3",
+          "seconds": 16.416
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "How many terms?",
+      "data": {
+        "steps": [
+          {
+            "text": "a = 3, r = 1/2",
+            "line": 0
+          },
+          {
+            "text": "1 − 1/2ⁿ = 3069/3072",
+            "via": "sum formula",
+            "line": 1
+          },
+          {
+            "text": "2ⁿ = 1024",
+            "line": 1
+          },
+          {
+            "text": "n = 10",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक और। तीन, तीन बटा दो, तीन बटा चार, और आगे के कितने terms जोड़ने पर तीन हज़ार उनहत्तर बटा पाँच सौ बारह आता है? यहाँ a तीन है और r आधा।",
+          "show": "a = 3, r = 1/2",
+          "audio": "videos/M11-08-02-HI/audio/s06_l00.mp3",
+          "seconds": 14.136
+        },
+        {
+          "say": "Sum का formula देता है छह गुणा, एक minus एक बटा दो की power n। बराबर रखो: एक minus एक बटा दो की power n, बराबर तीन हज़ार उनहत्तर बटा तीन हज़ार बहत्तर। तो एक बटा दो की power n है तीन बटा तीन हज़ार बहत्तर, यानी एक बटा एक हज़ार चौबीस। तो n दस है।",
+          "show": "2ⁿ = 1024 → *n = 10*",
+          "tone": "key",
+          "audio": "videos/M11-08-02-HI/audio/s06_l01.mp3",
+          "seconds": 26.784
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "What if it never stops?",
+      "data": {
+        "bars": [
+          {
+            "label": "S₁",
+            "value": 3,
+            "line": 0
+          },
+          {
+            "label": "S₂",
+            "value": 4.5,
+            "line": 0
+          },
+          {
+            "label": "S₃",
+            "value": 5.25,
+            "line": 0
+          },
+          {
+            "label": "S₄",
+            "value": 5.625,
+            "line": 0
+          },
+          {
+            "label": "S₁₀",
+            "value": 5.994,
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "Infinite sum",
+            "value": 6,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 6,
+        "decimals": 3
+      },
+      "lines": [
+        {
+          "say": "उसी G P के terms जोड़ते जाओ और sums देखो: तीन, चार point पाँच, पाँच point दो पाँच, पाँच point छह दो पाँच। दस terms के बाद, पाँच point नौ नौ चार। ये छह के करीब और करीब आते हैं, पर कभी उसे पार नहीं करते।",
+          "show": "Sums creep up to *6*",
+          "audio": "videos/M11-08-02-HI/audio/s07_l00.mp3",
+          "seconds": 18.048
+        },
+        {
+          "say": "वजह ये है। जब r, minus one और one के बीच हो, तो n बढ़ने पर r की power n zero की तरफ़ सिकुड़ती है। तो n terms का sum, a बटा एक minus r के जितना चाहे उतना करीब पहुँचता है। यही infinite G P का sum है। हमारे example में, तीन बटा, एक minus आधा, ठीक छह है।",
+          "show": "|r| < 1:  S = a / (1 − r)",
+          "tone": "key",
+          "audio": "videos/M11-08-02-HI/audio/s07_l01.mp3",
+          "seconds": 29.976
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "aₙ = a rⁿ⁻¹",
+          "Sₙ = a(1 − rⁿ)/(1 − r),  r ≠ 1",
+          "r = 1:  Sₙ = na",
+          "|r| < 1:  infinite sum a/(1 − r)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. G P में हर term पिछले term गुणा common ratio r है। n-th term है a r की power n minus one। n terms का sum है a गुणा, एक minus r की power n, बटा एक minus r। और जब r, minus one और one के बीच हो, तो infinite sum है a बटा एक minus r।",
+          "show": "G.P. in four lines",
+          "tone": "quick",
+          "audio": "videos/M11-08-02-HI/audio/s08_l00.mp3",
+          "seconds": 23.088
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: arithmetic mean और geometric mean, आमने-सामने।",
+          "show": "Next: *A.M. vs G.M.*",
+          "audio": "videos/M11-08-02-HI/audio/s09_l00.mp3",
+          "seconds": 4.824
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-08-02-HI/audio/s09_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-08-02-EN"
+}

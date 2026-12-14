@@ -1,0 +1,266 @@
+{
+  "id": "M11-14-S02-HI",
+  "format": "short",
+  "title": "A or B में सीधा जोड़ा तो गलत! Overlap क्यों घटाते हैं",
+  "sources": [
+    "NCERT Mathematics Class XI, Probability (kemh114, Reprint 2026-27): tossing a coin thrice, equally likely outcomes, A = {HHT, HTH, THH}, B = {HTH, THH, HHH}; A u B = {HHT, HTH, THH, HHH}, P(A u B) = 4/8 = 1/2; P(A) = P(B) = 3/8, P(A) + P(B) = 6/8, so P(A u B) != P(A) + P(B); HTH and THH (the points of A n B) are included twice; P(A u B) = P(A) + P(B) - P(A n B)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Adding goes wrong",
+      "data": {
+        "emoji": "➗"
+      },
+      "lines": [
+        {
+          "say": "A or B की probability के लिए, क्या बस P of A और P of B जोड़ नहीं सकते? करके देखो, गलत answer आ सकता है। देखो क्यों।",
+          "show": "P(A) + P(B)?  *Not quite*",
+          "tone": "question",
+          "audio": "videos/M11-14-S02-HI/audio/s00_l00.mp3",
+          "seconds": 11.736
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Counted twice",
+      "data": {
+        "view": [
+          600,
+          420
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                20
+              ],
+              [
+                580,
+                20
+              ],
+              [
+                580,
+                400
+              ],
+              [
+                20,
+                400
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 45,
+            "y": 60,
+            "t": "S",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "circle",
+            "cx": 220,
+            "cy": 210,
+            "r": 140,
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "circle",
+            "cx": 380,
+            "cy": 210,
+            "r": 140,
+            "color": "#7ee787",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "text",
+            "x": 120,
+            "y": 70,
+            "t": "A",
+            "color": "#ff6b6b",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 480,
+            "y": 70,
+            "t": "B",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 220,
+            "t": "HHT",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 192,
+            "t": "HTH",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 246,
+            "t": "THH",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 450,
+            "y": 220,
+            "t": "HHH",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 80,
+            "y": 370,
+            "t": "HTT",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 170,
+            "y": 370,
+            "t": "THT",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 430,
+            "y": 370,
+            "t": "TTH",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 370,
+            "t": "TTT",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 300,
+            "cy": 214,
+            "r": 62,
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 135,
+            "t": "×2",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "तीन coins उछालो: आठ equally likely outcomes। A में इनमें से तीन हैं और B में भी, तो दोनों की probability तीन बटा आठ। मिलाकर छह बटा आठ।",
+          "show": "3/8 + 3/8 = 6/8",
+          "audio": "videos/M11-14-S02-HI/audio/s01_l00.mp3",
+          "seconds": 12.984
+        },
+        {
+          "say": "पर A or B में असल में सिर्फ़ चार outcomes हैं: चार बटा आठ, एक बटा दो। Head tail head और tail head head, A और B दोनों में हैं, तो जोड़ने पर दो बार गिने जाते हैं।",
+          "show": "Overlap *counted twice*",
+          "tone": "emph",
+          "audio": "videos/M11-14-S02-HI/audio/s01_l01.mp3",
+          "seconds": 14.712
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Subtract the overlap",
+      "data": {
+        "formula": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+        "size": 48,
+        "terms": [
+          [
+            "Here",
+            "3/8 + 3/8 − 2/8 = 4/8 = 1/2"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो overlap को एक बार घटाओ।",
+          "show": "Subtract it *once*",
+          "audio": "videos/M11-14-S02-HI/audio/s02_l00.mp3",
+          "seconds": 3.144
+        },
+        {
+          "say": "P of A or B बराबर P of A plus P of B minus P of A and B। यहाँ: तीन बटा आठ plus तीन बटा आठ minus दो बटा आठ: चार बटा आठ, एक बटा दो।",
+          "show": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+          "tone": "key",
+          "audio": "videos/M11-14-S02-HI/audio/s02_l01.mp3",
+          "seconds": 14.952
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "The addition rule",
+      "lines": [
+        {
+          "say": "Probability के axioms और तीनों rules: पूरा lesson हमारे channel पर है।",
+          "show": "Full lesson on *our channel*",
+          "audio": "videos/M11-14-S02-HI/audio/s03_l00.mp3",
+          "seconds": 6.072
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-14-S02-HI/audio/s03_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-14-S02-EN"
+}

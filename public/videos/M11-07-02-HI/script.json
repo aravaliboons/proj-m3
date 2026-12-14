@@ -1,0 +1,335 @@
+{
+  "id": "M11-07-02-HI",
+  "format": "long",
+  "title": "1.01 की Power दस लाख, 10000 से बड़ी? Binomial बताएगा",
+  "sources": [
+    "NCERT Mathematics Class XI, Binomial Theorem (kemh107, Reprint 2026-27): binomial theorem (a + b)^n = sum nCr a^(n-r) b^r; (x - y)^n with alternating signs; (1 + x)^n = nC0 + nC1 x + ... + nCn x^n; Example 1 (x^2 + 3/x)^4 = x^8 + 12x^5 + 54x^2 + 108/x + 81/x^4; Example 2 (98)^5: 98 = 100 - 2, 5C0 (100)^5 - 5C1 (100)^4 2 + 5C2 (100)^3 2^2 - 5C3 (100)^2 2^3 + 5C4 (100) 2^4 - 5C5 2^5 = 10000000000 - 5 x 100000000 x 2 + 10 x 1000000 x 4 - 10 x 10000 x 8 + 5 x 100 x 16 - 32 = 10040008000 - 1000800032 = 9039207968; Example 3 which is larger (1.01)^1000000 or 10,000: (1 + 0.01)^1000000 = 1 + 1000000 x 0.01 + other positive terms = 1 + 10000 + other positive terms > 10000; Example 4 6^n - 5n always leaves remainder 1 when divided by 25: (1 + 5)^n = 1 + 5n + 5^2 nC2 + ... + 5^n, so 6^n - 5n = 1 + 25(nC2 + 5 nC3 + ... + 5^(n-2)) = 25k + 1; introduction: higher powers like (98)^5 are difficult by repeated multiplication"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A tiny number, a huge power",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "एक point zero एक, एक से बस ज़रा सा ज़्यादा है। इसकी power दस लाख कर दो। क्या answer दस हज़ार से बड़ा है? Calculator नहीं चाहिए, बस binomial theorem के दो terms।",
+          "show": "1.01¹⁰⁰⁰⁰⁰⁰  vs  *10000?*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज binomial theorem से कुछ बड़े numbers वाली पहेलियाँ सुलझाएँगे।",
+          "show": "Binomial theorem *at work*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Our tool",
+      "data": {
+        "formula": "(a + b)ⁿ = ⁿC₀aⁿ + ⁿC₁aⁿ⁻¹b + … + ⁿCₙbⁿ",
+        "size": 64,
+        "terms": [
+          [
+            "(a − b)ⁿ",
+            "signs alternate +, −, +, −"
+          ],
+          [
+            "Trick",
+            "split a number into an easy sum or difference"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहले tool की एक छोटी सी याद।",
+          "show": "The binomial theorem"
+        },
+        {
+          "say": "a plus b की power n, n C r गुणा a की power n minus r, गुणा b की power r का sum है। अगर दूसरा number negative है, तो signs बस बारी-बारी बदलते हैं: plus, minus, plus, minus।",
+          "show": "(a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "An old trick, a bigger power",
+      "data": {
+        "headers": [
+          "Number",
+          "Rewrite as"
+        ],
+        "rows": [
+          [
+            "98²",
+            "(100 − 2)²"
+          ],
+          [
+            "999³",
+            "(1000 − 1)³"
+          ],
+          [
+            "98⁵",
+            "(100 − 2)⁵"
+          ],
+          [
+            "101⁶",
+            "(100 + 1)⁶"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये idea तुम पहले भी लगा चुके हो। अट्ठानवे का square है सौ minus दो का square, और नौ सौ निन्यानवे का cube है एक हज़ार minus एक का cube।",
+          "show": "Squares and cubes: *done before*"
+        },
+        {
+          "say": "अट्ठानवे की power पाँच, या एक सौ एक की power छह जैसी powers के लिए, बार-बार गुणा करना बहुत थका देता है। यहीं binomial theorem काम आता है।",
+          "show": "Higher powers: *binomial theorem*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "98 to the power five",
+      "data": {
+        "headers": [
+          "Term",
+          "Value"
+        ],
+        "rows": [
+          [
+            "⁵C₀ · 100⁵",
+            "+10000000000"
+          ],
+          [
+            "⁵C₁ · 100⁴ · 2",
+            "−1000000000"
+          ],
+          [
+            "⁵C₂ · 100³ · 2²",
+            "+40000000"
+          ],
+          [
+            "⁵C₃ · 100² · 2³",
+            "−800000"
+          ],
+          [
+            "⁵C₄ · 100 · 2⁴",
+            "+8000"
+          ],
+          [
+            "⁵C₅ · 2⁵",
+            "−32"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "10040008000 − 1000800032 = 9039207968"
+      },
+      "lines": [
+        {
+          "say": "पहली पहेली: अट्ठानवे की power पाँच। अट्ठानवे को पाँच बार खुद से गुणा करना दर्दनाक है। इसके बजाय अट्ठानवे को लिखो सौ minus दो, क्योंकि सौ और दो की powers आसान हैं।",
+          "show": "98 = 100 − 2"
+        },
+        {
+          "say": "अब सौ minus दो की power पाँच expand करो। छह terms हैं: एक हज़ार करोड़, minus सौ करोड़, plus चार करोड़, minus आठ लाख, plus आठ हज़ार, minus बत्तीस।",
+          "show": "Six easy terms"
+        },
+        {
+          "say": "Positive terms जोड़ो: एक हज़ार चार करोड़ आठ हज़ार। Negative वाले घटाओ: सौ करोड़ आठ लाख बत्तीस। Answer: नौ सौ तीन करोड़, बानवे लाख, सात हज़ार, नौ सौ अड़सठ।",
+          "show": "98⁵ = *9039207968*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "1.01 to the power a million",
+      "data": {
+        "steps": [
+          {
+            "text": "(1 + 0.01)¹⁰⁰⁰⁰⁰⁰",
+            "line": 0
+          },
+          {
+            "text": "1 + 1000000 × 0.01 + …",
+            "line": 1
+          },
+          {
+            "text": "1 + 10000 + positive terms",
+            "line": 2
+          },
+          {
+            "text": "> 10000",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब hook वाला सवाल। एक point zero एक को लिखो एक plus zero point zero एक, और power दस लाख तक expand करो।",
+          "show": "(1 + 0.01)¹⁰⁰⁰⁰⁰⁰"
+        },
+        {
+          "say": "पहला term एक है। दूसरा है दस लाख C एक, यानी दस लाख, गुणा zero point zero एक। यानी दस हज़ार।",
+          "show": "1 + 1000000 × 0.01"
+        },
+        {
+          "say": "बाकी हर term भी positive है। तो total है एक, plus दस हज़ार, plus और positive terms: पक्का दस हज़ार से बड़ा। फ़ैसले के लिए दो terms काफ़ी थे!",
+          "show": "*Bigger* than 10000",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Expand (x² + 3/x)⁴",
+      "data": {
+        "headers": [
+          "Term",
+          "Simplified"
+        ],
+        "rows": [
+          [
+            "⁴C₀ (x²)⁴",
+            "x⁸"
+          ],
+          [
+            "⁴C₁ (x²)³ (3/x)",
+            "12x⁵"
+          ],
+          [
+            "⁴C₂ (x²)² (3/x)²",
+            "54x²"
+          ],
+          [
+            "⁴C₃ (x²) (3/x)³",
+            "108/x"
+          ],
+          [
+            "⁴C₄ (3/x)⁴",
+            "81/x⁴"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Theorem उलझे हुए terms भी संभाल लेता है। x square plus तीन बटा x की power चार expand करो। Coefficients हैं एक, चार, छह, चार, एक, x square की powers घटती हैं, और तीन बटा x की powers बढ़ती हैं।",
+          "show": "Coefficients 1, 4, 6, 4, 1"
+        },
+        {
+          "say": "हर term simplify करो: x की power आठ, plus बारह x की power पाँच, plus चौवन x square, plus एक सौ आठ बटा x, plus इक्यासी बटा x की power चार।",
+          "show": "Five terms, simplified",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "A remainder that never changes",
+      "data": {
+        "steps": [
+          {
+            "text": "(1 + 5)ⁿ = 1 + 5n + 5²·ⁿC₂ + … + 5ⁿ",
+            "line": 0
+          },
+          {
+            "text": "6ⁿ − 5n = 1 + 25(ⁿC₂ + 5·ⁿC₃ + …)",
+            "line": 1
+          },
+          {
+            "text": "= 25k + 1",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "आखिरी पहेली: दिखाओ कि छह की power n, minus पाँच n, को पच्चीस से भाग दो तो remainder हमेशा एक बचता है। छह को लिखो एक plus पाँच, और expand करो।",
+          "show": "6ⁿ = (1 + 5)ⁿ"
+        },
+        {
+          "say": "एक plus पाँच की power n है एक, plus पाँच n, plus पाँच square गुणा n C two, plus पाँच की ऊँची powers। दोनों sides से पाँच n घटाओ।",
+          "show": "6ⁿ − 5n = 1 + 5²(…)"
+        },
+        {
+          "say": "एक के बाद जो कुछ बचा, सब में पाँच square, यानी पच्चीस, का factor है। तो छह की power n minus पाँच n बराबर पच्चीस k plus एक, किसी natural number k के लिए। Remainder हमेशा एक।",
+          "show": "6ⁿ − 5n = 25k + *1*",
+          "tone": "key"
+        },
+        {
+          "say": "n बराबर दो से जल्दी check: छत्तीस minus दस, छब्बीस है, जो पच्चीस plus एक है।",
+          "show": "n = 2:  36 − 10 = 26 = 25 + 1"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "98 = 100 − 2:  98⁵ = 9039207968",
+          "1.01¹⁰⁰⁰⁰⁰⁰ > 10000",
+          "Awkward terms: expand, then simplify",
+          "6ⁿ − 5n = 25k + 1"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. उलझे number को आसान sum या difference में तोड़ो, जैसे सौ minus दो। Binomial theorem से expand करो और terms जोड़ो। कभी-कभी पहले दो terms ही comparison तय कर देते हैं, और theorem divisibility वाली बातें भी prove कर सकता है।",
+          "show": "Big numbers, made easy",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: sequences, और numbers की lists में छिपे patterns।",
+          "show": "Next: *sequences*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-07-02-EN"
+}

@@ -1,0 +1,855 @@
+{
+  "id": "M11-05-01-HI",
+  "format": "long",
+  "title": "Minus से गुणा किया और Inequality पलट गई! ऐसा क्यों?",
+  "sources": [
+    "NCERT Mathematics Class XI, Linear Inequalities (kemh105, Reprint 2026-27): introduction and inequalities: Ravi has Rs 200, rice packet Rs 30, 30x < 200; Reshma Rs 120, register Rs 40, pen Rs 20, 40x + 20y <= 120; definition: two real numbers or algebraic expressions related by <, >, <= or >= form an inequality; numerical (3 < 5, 7 > 5), literal (x < 5, y > 2), double (3 < 5 < 7); strict (<, >) and slack (<=, >=); linear in one variable ax + b < 0 etc. (a != 0); algebraic solutions: trial for 30x < 200, x = 0..6 true, x = 7 gives 210 < 200 false; solution = value that makes the inequality true, solution set {0,...,6}; Rule 1 equal numbers may be added to or subtracted from both sides without affecting the sign; Rule 2 both sides may be multiplied or divided by the same positive number, but the sign is reversed for a negative number; evidence 3 > 2 while -3 < -2, -8 < -7 while (-8)(-2) > (-7)(-2), i.e. 16 > 14; Example 1 30x < 200 -> x < 20/3, natural numbers {1,...,6}, integers {...,-3,...,6}; Example 2 5x - 3 < 3x + 1 -> 2x < 4 -> x < 2, integers ..., -1, 0, 1, reals (-inf, 2); henceforth solve in real numbers; Example 3 4x + 3 < 6x + 7 -> -2x < 4 -> x > -2, (-2, inf); Example 4 (5 - 2x)/3 <= x/6 - 5 -> 2(5 - 2x) <= x - 30 -> 10 - 4x <= x - 30 -> -5x <= -40 -> x >= 8, [8, inf)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Flip the sign?",
+      "data": {
+        "emoji": "⚖️"
+      },
+      "lines": [
+        {
+          "say": "Inequality के दोनों sides में पाँच जोड़ो, कुछ नहीं बदलता। लेकिन दोनों sides को minus one से गुणा करो, और अचानक sign को पलटना पड़ता है। क्यों?",
+          "show": "Why does the sign *turn around?*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज हम linear inequalities solve करेंगे, और समझेंगे कि sign ठीक कब पलटता है।",
+          "show": "Solving *linear inequalities*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Not every problem is an equation",
+      "data": {
+        "headers": [
+          "Situation",
+          "Inequality"
+        ],
+        "rows": [
+          [
+            "Ravi: rice at ₹30 a packet, has ₹200",
+            "30x < 200"
+          ],
+          [
+            "Reshma: registers ₹40, pens ₹20, has ₹120",
+            "40x + 20y ≤ 120"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ],
+        "footer": "Symbols: <   >   ≤   ≥"
+      },
+      "lines": [
+        {
+          "say": "रवि दो सौ रुपये लेकर बाज़ार जाता है। चावल एक kilogram के packet में आता है, तीस रुपये का एक। अगर वो x packets खरीदे, तो खर्च होगा तीस x रुपये, और packets पूरे ही खरीद सकता है, तो तीस x, दो सौ से कम है।",
+          "show": "30x < 200"
+        },
+        {
+          "say": "रेशमा के पास एक सौ बीस रुपये हैं, चालीस रुपये के registers और बीस रुपये के pens के लिए। उसका खर्च, चालीस x plus बीस y, एक सौ बीस से कम या बराबर है।",
+          "show": "40x + 20y ≤ 120"
+        },
+        {
+          "say": "दो real numbers या दो expressions, जो less than, greater than, less than or equal to, या greater than or equal to से जुड़े हों, एक inequality बनाते हैं।",
+          "show": "Joined by <, >, ≤, ≥: an *inequality*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Kinds of inequalities",
+      "data": {
+        "headers": [
+          "Kind",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Numerical",
+            "3 < 5,  7 > 5"
+          ],
+          [
+            "Literal",
+            "x < 5,  y > 2"
+          ],
+          [
+            "Double",
+            "3 < 5 < 7"
+          ],
+          [
+            "Strict",
+            "ax + b < 0"
+          ],
+          [
+            "Slack",
+            "ax + b ≤ 0"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "तीन less than पाँच, एक numerical inequality है। x less than पाँच, literal है, यानी variable वाली। और तीन less than पाँच less than सात, double inequality है।",
+          "show": "Numerical, literal, *double*"
+        },
+        {
+          "say": "Less than या greater than हो, तो strict inequality। Or-equal-to वाले signs हों, तो उसे slack कहते हैं। इस lesson में हम एक variable वाली linear inequalities लेंगे, जैसे a x plus b less than zero।",
+          "show": "Strict or *slack*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Trial and error",
+      "data": {
+        "headers": [
+          "x",
+          "30x",
+          "30x < 200?"
+        ],
+        "rows": [
+          [
+            "0",
+            "0",
+            "true"
+          ],
+          [
+            "3",
+            "90",
+            "true"
+          ],
+          [
+            "6",
+            "180",
+            "true"
+          ],
+          [
+            "7",
+            "210",
+            "false"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "footer": "Solution set: {0, 1, 2, 3, 4, 5, 6}"
+      },
+      "lines": [
+        {
+          "say": "वापस रवि पर। x बराबर zero रखो: zero, दो सौ से कम है, सही। आगे बढ़ो: एक, दो, छह packets तक, छह packets एक सौ अस्सी रुपये के, अब भी सही।",
+          "show": "x = 0 to 6: *true*"
+        },
+        {
+          "say": "लेकिन सात packets दो सौ दस रुपये के हैं, और वो दो सौ से कम नहीं। गलत।",
+          "show": "x = 7: *false*",
+          "tone": "emph"
+        },
+        {
+          "say": "जो भी value inequality को सही बना दे, वो solution है, और सारे solutions मिलकर solution set बनाते हैं: zero, एक, दो, तीन, चार, पाँच और छह।",
+          "show": "Solution set {0, 1, …, 6}",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Why the sign flips",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                250
+              ],
+              [
+                81.0,
+                250.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                65,
+                250
+              ],
+              [
+                81.0,
+                242.0
+              ],
+              [
+                81.0,
+                258.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                890,
+                250
+              ],
+              [
+                919.0,
+                250.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                935,
+                250
+              ],
+              [
+                919.0,
+                258.0
+              ],
+              [
+                919.0,
+                242.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                90,
+                250
+              ],
+              [
+                910,
+                250
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                90.0,
+                240
+              ],
+              [
+                90.0,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 90.0,
+            "y": 292,
+            "t": "−4",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                192.5,
+                240
+              ],
+              [
+                192.5,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 192.5,
+            "y": 292,
+            "t": "−3",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                295.0,
+                240
+              ],
+              [
+                295.0,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 295.0,
+            "y": 292,
+            "t": "−2",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                397.5,
+                240
+              ],
+              [
+                397.5,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 397.5,
+            "y": 292,
+            "t": "−1",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                240
+              ],
+              [
+                500.0,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 292,
+            "t": "0",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                602.5,
+                240
+              ],
+              [
+                602.5,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 602.5,
+            "y": 292,
+            "t": "1",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                705.0,
+                240
+              ],
+              [
+                705.0,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 705.0,
+            "y": 292,
+            "t": "2",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                807.5,
+                240
+              ],
+              [
+                807.5,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 807.5,
+            "y": 292,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                910.0,
+                240
+              ],
+              [
+                910.0,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 910.0,
+            "y": 292,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 705.0,
+            "y": 250,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 12
+          },
+          {
+            "k": "dot",
+            "x": 807.5,
+            "y": 250,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "x": 756.2,
+            "y": 175,
+            "t": "3 > 2",
+            "color": "#7ee787",
+            "size": 38,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 295.0,
+            "y": 250,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "dot",
+            "x": 192.5,
+            "y": 250,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "x": 243.8,
+            "y": 175,
+            "t": "−3 < −2",
+            "color": "#ff6b6b",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                807.5,
+                120
+              ],
+              [
+                210.5,
+                120.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                192.5,
+                120
+              ],
+              [
+                210.5,
+                111.0
+              ],
+              [
+                210.5,
+                129.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500.0,
+            "y": 100,
+            "t": "× (−1)",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1
+          }
+        ],
+        "view": [
+          1000,
+          330
+        ],
+        "tags": [
+          {
+            "t": "3 > 2",
+            "line": 0,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Multiply by −1:  −3 < −2",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Trial and error धीमा है, तो हमें rules चाहिए। पहले ये देखो: तीन, दो से बड़ा है।",
+          "show": "3 > 2"
+        },
+        {
+          "say": "दोनों को minus one से गुणा करो, तो minus तीन, minus दो से छोटा है। दोनों numbers zero के दूसरी तरफ़ कूद जाते हैं, इसलिए उनका order उलट जाता है। इसी तरह, minus आठ, minus सात से छोटा है, लेकिन दोनों को minus दो से गुणा करो तो सोलह, चौदह से बड़ा है।",
+          "show": "−3 < −2:  order *reversed*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The two rules",
+      "data": {
+        "headers": [
+          "Do this to both sides",
+          "The sign"
+        ],
+        "rows": [
+          [
+            "Add or subtract a number",
+            "stays"
+          ],
+          [
+            "× or ÷ a positive number",
+            "stays"
+          ],
+          [
+            "× or ÷ a negative number",
+            "*reverses*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Rule one: दोनों sides में same number जोड़ सकते हो, या घटा सकते हो, और sign वैसा ही रहता है।",
+          "show": "Add or subtract: *sign stays*",
+          "tone": "key"
+        },
+        {
+          "say": "Rule two: दोनों sides को same positive number से गुणा या भाग कर सकते हो, sign वैसा ही रहता है। लेकिन negative number से गुणा या भाग करो, तो sign उलटना ज़रूरी है।",
+          "show": "Negative multiplier: *reverse it*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Solve 30x < 200",
+      "data": {
+        "steps": [
+          {
+            "text": "30x < 200",
+            "line": 0
+          },
+          {
+            "text": "x < 20/3",
+            "via": "÷ 30",
+            "line": 0
+          },
+          {
+            "text": "Natural: 1, 2, …, 6",
+            "line": 1
+          },
+          {
+            "text": "Integers: …, −1, 0, 1, …, 6",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब rules लगाते हैं। तीस x less than दो सौ के दोनों sides को तीस से भाग दो, जो positive है: x, बीस बटा तीन से कम है।",
+          "show": "x < 20/3"
+        },
+        {
+          "say": "अगर x natural number होना चाहिए, तो solutions एक से छह तक हैं। अगर x कोई भी integer हो सकता है, तो छह तक के सारे integers, zero और negatives समेत।",
+          "show": "Natural: 1 to 6;  integers: up to 6"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Solve 5x − 3 < 3x + 1",
+      "data": {
+        "steps": [
+          {
+            "text": "5x − 3 < 3x + 1",
+            "line": 0
+          },
+          {
+            "text": "5x < 3x + 4",
+            "via": "+ 3",
+            "line": 0
+          },
+          {
+            "text": "2x < 4",
+            "via": "− 3x",
+            "line": 0
+          },
+          {
+            "text": "x < 2",
+            "via": "÷ 2",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगला, पाँच x minus तीन, less than तीन x plus एक। दोनों sides में तीन जोड़ो: पाँच x, less than तीन x plus चार। तीन x घटाओ: दो x, less than चार।",
+          "show": "2x < 4"
+        },
+        {
+          "say": "दो से भाग दो: x less than दो। Integers में ये है एक, zero, minus एक, और आगे। Real numbers में, दो से नीचे का हर number: minus infinity से दो तक का interval। अब से हम real numbers में solve करेंगे।",
+          "show": "x < 2:  (−∞, 2)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Here the sign flips",
+      "data": {
+        "steps": [
+          {
+            "text": "4x + 3 < 6x + 7",
+            "line": 0
+          },
+          {
+            "text": "−2x < 4",
+            "via": "− 6x − 3",
+            "line": 0
+          },
+          {
+            "text": "x > −2",
+            "via": "÷ (−2): flip!",
+            "line": 1,
+            "tone": "bad"
+          },
+          {
+            "text": "(−2, ∞)",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Solve करो चार x plus तीन, less than छह x plus सात। छह x और तीन को उस तरफ़ ले जाने पर मिलता है minus दो x, less than चार।",
+          "show": "−2x < 4"
+        },
+        {
+          "say": "अब minus दो से भाग दो। ये negative है, तो sign पलट जाता है: x greater than minus दो। Minus दो से ऊपर का हर real number solution है।",
+          "show": "x > −2:  sign *reversed*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "With fractions",
+      "data": {
+        "steps": [
+          {
+            "text": "(5 − 2x)/3 ≤ x/6 − 5",
+            "line": 0
+          },
+          {
+            "text": "10 − 4x ≤ x − 30",
+            "via": "× 6",
+            "line": 1
+          },
+          {
+            "text": "−5x ≤ −40",
+            "line": 1
+          },
+          {
+            "text": "x ≥ 8",
+            "via": "÷ (−5): flip",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक और: पाँच minus दो x, बटा तीन, less than or equal to x बटा छह, minus पाँच। दोनों sides को छह से गुणा करो, जो positive है: दो गुणा पाँच minus दो x, less than or equal to x minus तीस।",
+          "show": "× 6:  2(5 − 2x) ≤ x − 30"
+        },
+        {
+          "say": "यानी दस minus चार x, less than or equal to x minus तीस। Terms को एक तरफ़ लाओ: minus पाँच x, less than or equal to minus चालीस।",
+          "show": "−5x ≤ −40"
+        },
+        {
+          "say": "Minus पाँच से भाग दो और sign पलटो: x greater than or equal to आठ। Solution set है आठ से infinity तक, आठ शामिल।",
+          "show": "x ≥ 8:  [8, ∞)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Solution: a value that makes it true",
+          "± a number: sign stays",
+          "× or ÷ positive: sign stays",
+          "× or ÷ negative: sign reverses"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Inequality दो expressions को less than, greater than, या उनके or-equal वाले रूप से जोड़ती है। जोड़ने या घटाने से sign पर कोई असर नहीं। Positive number से गुणा या भाग करने पर sign वही रहता है, और negative से करने पर उलट जाता है।",
+          "show": "Inequalities in a nutshell",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: इन solutions को number line पर बनाना।",
+          "show": "Next: *the number line*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-05-01-EN"
+}

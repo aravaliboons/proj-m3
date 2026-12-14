@@ -1,0 +1,423 @@
+{
+  "id": "M11-01-S02-HI",
+  "format": "short",
+  "title": "Interval में round bracket या square? End point का फ़ैसला",
+  "sources": [
+    "NCERT Mathematics Class XI, Sets (kemh101, Reprint 2026-27): 1.6.2 intervals as subsets of R, a < b: open interval (a, b) = {y : a < y < b}, a and b do not belong to it; closed interval [a, b] = {x : a <= x <= b} contains the end points; [a, b) includes a, excludes b; (a, b] includes b, excludes a; {x : x in R, -5 < x <= 7} = (-5, 7]; [-3, 5) = {x : -3 <= x < 5}"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One bracket, big difference",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "Round bracket या square bracket? यही छोटा सा निशान तय करता है कि end वाला number interval के अंदर है या नहीं।",
+          "show": "( ) or [ ] ?",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Round leaves out, square keeps",
+      "data": {
+        "view": [
+          960,
+          420
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                90
+              ],
+              [
+                890,
+                90
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                398.0,
+                90
+              ],
+              [
+                662.0,
+                90
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 9,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 398.0,
+            "cy": 90,
+            "r": 12,
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 662.0,
+            "cy": 90,
+            "r": 12,
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "(a, b)",
+            "x": 90,
+            "y": 104,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a",
+            "x": 398.0,
+            "y": 148,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "b",
+            "x": 662.0,
+            "y": 148,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "ends out",
+            "x": 530.0,
+            "y": 58,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                280
+              ],
+              [
+                890,
+                280
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                398.0,
+                280
+              ],
+              [
+                662.0,
+                280
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 9,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 398.0,
+            "y": 280,
+            "color": "#4fd1ff",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "dot",
+            "x": 662.0,
+            "y": 280,
+            "color": "#4fd1ff",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "t": "[a, b]",
+            "x": 90,
+            "y": 294,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "a",
+            "x": 398.0,
+            "y": 338,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "b",
+            "x": 662.0,
+            "y": 338,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "ends in",
+            "x": 530.0,
+            "y": 248,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Empty dot: left out.  Filled dot: included",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Round bracket मतलब end point बाहर। Open interval a, b में a और b के बीच का हर number है, पर a या b नहीं। Line पर ends को खाली dots से दिखाते हैं।",
+          "show": "( ): end *not included*",
+          "tone": "key"
+        },
+        {
+          "say": "Square bracket मतलब end point शामिल। Closed interval a, b, a से b तक जाता है, दोनों ends अंदर, भरे हुए dots के साथ।",
+          "show": "[ ]: end *included*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Mixed brackets",
+      "data": {
+        "view": [
+          960,
+          420
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                60,
+                90
+              ],
+              [
+                890,
+                90
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                145.0,
+                90
+              ],
+              [
+                805.0,
+                90
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 9,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 145.0,
+            "cy": 90,
+            "r": 12,
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 805.0,
+            "y": 90,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "t": "(−5, 7]",
+            "x": 475.0,
+            "y": 60,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−5",
+            "x": 145.0,
+            "y": 148,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "7",
+            "x": 805.0,
+            "y": 148,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                60,
+                280
+              ],
+              [
+                890,
+                280
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                255.0,
+                280
+              ],
+              [
+                695.0,
+                280
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 9,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 255.0,
+            "y": 280,
+            "color": "#4fd1ff",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "circle",
+            "cx": 695.0,
+            "cy": 280,
+            "r": 12,
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "[−3, 5)",
+            "x": 475.0,
+            "y": 250,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 255.0,
+            "y": 338,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 695.0,
+            "y": 338,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "[ ] means ≤     ( ) means <",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Brackets mix भी हो सकते हैं। Minus five से seven, पहले round फिर square, मतलब minus five बाहर और seven अंदर: minus five, x से छोटा है, और x ज़्यादा से ज़्यादा seven।",
+          "show": "(−5, 7]: −5 < x ≤ 7"
+        },
+        {
+          "say": "और minus three से five, पहले square फिर round, minus three को रखता है और five को बाहर छोड़ता है।",
+          "show": "[−3, 5): −3 ≤ x < 5"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Intervals",
+      "lines": [
+        {
+          "say": "Subsets और intervals का पूरा lesson हमारे channel पर देखो।",
+          "show": "Full lesson on *our channel*"
+        },
+        {
+          "say": "Comments में बताओ: अगला कौन सा topic चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-01-S02-EN"
+}

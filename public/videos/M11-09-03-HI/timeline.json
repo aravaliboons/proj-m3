@@ -1,0 +1,1514 @@
+{
+  "id": "M11-09-03-HI",
+  "format": "long",
+  "title": "Point से Line तक सबसे छोटा रास्ता: Perpendicular Distance",
+  "sources": [
+    "NCERT Mathematics Class XI, Straight Lines (kemh109, Reprint 2026-27): recall: distance PQ = sqrt((x2 - x1)^2 + (y2 - y1)^2), area of a triangle from coordinates; 9.4 the distance of a point from a line is the length of the perpendicular drawn from the point to the line; L: Ax + By + C = 0 meets the axes at Q(-C/A, 0) and R(0, -C/B); area(PQR) = 1/2 PM.QR, so PM = 2 area/QR; giving d = |Ax1 + By1 + C| / sqrt(A^2 + B^2); 9.4.1 parallel lines y = mx + c1, y = mx + c2: d = |c1 - c2| / sqrt(1 + m^2); general form d = |C1 - C2| / sqrt(A^2 + B^2); Example 9 point (3, -5), line 3x - 4y - 26 = 0: d = |9 + 20 - 26| / 5 = 3/5; Example 10 3x - 4y + 7 = 0 and 3x - 4y + 5 = 0: d = 2/5; Example 12 distance of the line 4x - y = 0 from P(4, 1) measured along a line at 135 deg: slope -1, x + y - 5 = 0, meets at Q(1, 4), distance PQ = sqrt((1 - 4)^2 + (4 - 1)^2) = 3 sqrt 2. (Any other segment PQ from P to the line is the hypotenuse of the right triangle PMQ, so PQ > PM by the distance formula / Pythagoras.)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Which path is the distance?",
+      "data": {
+        "emoji": "📍"
+      },
+      "lines": [
+        {
+          "say": "एक point से एक line तक अनगिनत सीधे रास्ते हैं। उनमें से सिर्फ़ एक distance है। कौन सा, और बिना कुछ बनाए उसे calculate कैसे करें?",
+          "show": "Endless paths: *which one counts?*",
+          "tone": "question",
+          "audio": "videos/M11-09-03-HI/audio/s00_l00.mp3",
+          "seconds": 12.672
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज हम point से line की distance निकालेंगे, और दो parallel lines के बीच की भी।",
+          "show": "Distance to a *line*",
+          "audio": "videos/M11-09-03-HI/audio/s00_l01.mp3",
+          "seconds": 11.064
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The perpendicular",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                118,
+                420
+              ],
+              [
+                954.0,
+                420.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                970,
+                420
+              ],
+              [
+                954.0,
+                428.0
+              ],
+              [
+                954.0,
+                412.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                472
+              ],
+              [
+                170.0,
+                26.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                10.0
+              ],
+              [
+                178.0,
+                26.0
+              ],
+              [
+                162.0,
+                26.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 968,
+            "y": 460,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 148,
+            "y": 26.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                133.6,
+                81.2
+              ],
+              [
+                934.4,
+                441.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 229.7,
+            "y": 102.5,
+            "t": "L",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 716.0,
+            "y": 128.8,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 738.0,
+            "y": 118.8,
+            "t": "P",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                716.0,
+                128.8
+              ],
+              [
+                635.7,
+                307.2
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 635.7,
+            "y": 307.2,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 625.7,
+            "y": 351.2,
+            "t": "M",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                716.0,
+                128.8
+              ],
+              [
+                300.0,
+                156.1
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 300.0,
+            "y": 156.1,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                716.0,
+                128.8
+              ],
+              [
+                835.6,
+                397.1
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 835.6,
+            "y": 397.1,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 845.6,
+            "y": 441.1,
+            "t": "Q",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                652.3,
+                314.6
+              ],
+              [
+                659.8,
+                298.1
+              ],
+              [
+                643.2,
+                290.6
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 0
+          }
+        ],
+        "view": [
+          1000,
+          480
+        ],
+        "tags": [
+          {
+            "t": "Distance = length of the perpendicular PM",
+            "line": 0,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "किसी point की line से distance, उस point से line पर डाले गए perpendicular की length है। यहाँ ये P M है, जो line L से right angle पर मिलता है।",
+          "show": "Distance = *perpendicular* PM",
+          "tone": "key",
+          "audio": "videos/M11-09-03-HI/audio/s01_l00.mp3",
+          "seconds": 13.608
+        },
+        {
+          "say": "कोई भी दूसरा रास्ता, जैसे P Q, right triangle P M Q का hypotenuse है, तो distance formula से ये P M से लंबा है। Perpendicular सबसे छोटा रास्ता है।",
+          "show": "PQ > PM: perpendicular is *shortest*",
+          "audio": "videos/M11-09-03-HI/audio/s01_l01.mp3",
+          "seconds": 13.68
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Using a triangle",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                157.0,
+                400
+              ],
+              [
+                936.0,
+                400.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                952,
+                400
+              ],
+              [
+                936.0,
+                408.0
+              ],
+              [
+                936.0,
+                392.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                462
+              ],
+              [
+                250.0,
+                24.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                250,
+                8
+              ],
+              [
+                258.0,
+                24.0
+              ],
+              [
+                242.0,
+                24.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 950,
+            "y": 440,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 228,
+            "y": 24,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                175.6,
+                158.2
+              ],
+              [
+                555.9,
+                443.4
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 675.4,
+            "y": 430.6,
+            "t": "Ax + By + C = 0",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 498,
+            "y": 400,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 408,
+            "y": 440,
+            "t": "Q(−C/A, 0)",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 250,
+            "y": 214,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 208,
+            "t": "R(0, −C/B)",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 560,
+            "y": 152,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 136,
+            "t": "P(x₁, y₁)",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                498,
+                400
+              ],
+              [
+                250,
+                214
+              ],
+              [
+                560,
+                152
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                560,
+                152
+              ],
+              [
+                418.6,
+                340.5
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 392.6,
+            "y": 370.5,
+            "t": "M",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          }
+        ],
+        "view": [
+          1000,
+          470
+        ]
+      },
+      "lines": [
+        {
+          "say": "Line A x plus B y plus C बराबर zero लो, और point P, x one, y one। Line axes को मिलती है Q पर, minus C बटा A, zero, और R पर, zero, minus C बटा B।",
+          "show": "Q(−C/A, 0),  R(0, −C/B)",
+          "audio": "videos/M11-09-03-HI/audio/s02_l00.mp3",
+          "seconds": 15.432
+        },
+        {
+          "say": "Triangle P Q R का area है आधा गुणा P M गुणा Q R। तो P M बराबर दुगना area, बटा Q R। Area और Q R दोनों सीधे उन coordinate formulas से आते हैं जो तुम पहले से जानते हो।",
+          "show": "PM = 2 · area / QR",
+          "tone": "key",
+          "audio": "videos/M11-09-03-HI/audio/s02_l01.mp3",
+          "seconds": 18.36
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The distance formula",
+      "data": {
+        "formula": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+        "size": 80,
+        "terms": [
+          [
+            "Line",
+            "Ax + By + C = 0"
+          ],
+          [
+            "Point",
+            "(x₁, y₁)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Calculate करो, और लगभग सब कुछ simplify हो जाता है।",
+          "show": "After simplifying…",
+          "audio": "videos/M11-09-03-HI/audio/s03_l00.mp3",
+          "seconds": 5.232
+        },
+        {
+          "say": "Point x one, y one से line A x plus B y plus C बराबर zero की distance d है, A x one plus B y one plus C की absolute value, बटा A square plus B square का square root।",
+          "show": "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+          "tone": "key",
+          "audio": "videos/M11-09-03-HI/audio/s03_l01.mp3",
+          "seconds": 16.32
+        },
+        {
+          "say": "शब्दों में: point को line की equation के left side में डालो, absolute value लो, और root A square plus B square से भाग दो।",
+          "show": "Substitute, then *divide*",
+          "tone": "quick",
+          "audio": "videos/M11-09-03-HI/audio/s03_l02.mp3",
+          "seconds": 8.592
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Try it",
+      "data": {
+        "steps": [
+          {
+            "text": "|3·3 + (−4)(−5) − 26|",
+            "line": 1
+          },
+          {
+            "text": "|9+20−26| = 3",
+            "line": 1
+          },
+          {
+            "text": "√(3² + (−4)²) = 5",
+            "line": 1
+          },
+          {
+            "text": "d = 3/5",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Point तीन, minus पाँच की line तीन x minus चार y minus छब्बीस बराबर zero से distance निकालो। यहाँ A तीन है, B minus चार, C minus छब्बीस।",
+          "show": "A = 3,  B = −4,  C = −26",
+          "audio": "videos/M11-09-03-HI/audio/s04_l00.mp3",
+          "seconds": 12.888
+        },
+        {
+          "say": "ऊपर है तीन गुणा तीन, plus minus चार गुणा minus पाँच, minus छब्बीस: नौ plus बीस minus छब्बीस, यानी तीन। नीचे है नौ plus सोलह का square root, यानी पाँच। तो d है तीन बटा पाँच।",
+          "show": "d = 3/5",
+          "tone": "key",
+          "audio": "videos/M11-09-03-HI/audio/s04_l01.mp3",
+          "seconds": 17.736
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Two parallel lines",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                100,
+                270
+              ],
+              [
+                904.0,
+                270.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                920,
+                270
+              ],
+              [
+                904.0,
+                278.0
+              ],
+              [
+                904.0,
+                262.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                470
+              ],
+              [
+                500.0,
+                41.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                25.0
+              ],
+              [
+                508.0,
+                41.0
+              ],
+              [
+                492.0,
+                41.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 918,
+            "y": 310,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 478,
+            "y": 41.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                115.0,
+                362.5
+              ],
+              [
+                720.0,
+                60.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 689.8,
+            "y": 55.1,
+            "t": "y = mx + c₁",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                455.0
+              ],
+              [
+                885.0,
+                177.5
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 814.0,
+            "y": 299.0,
+            "t": "y = mx + c₂",
+            "color": "#b48cff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 300.0,
+            "y": 270,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 260.0,
+            "y": 244,
+            "t": "A(−c₁/m, 0)",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                270
+              ],
+              [
+                380.0,
+                430.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          }
+        ],
+        "view": [
+          1000,
+          460
+        ],
+        "tags": [
+          {
+            "t": "d = |c₁ − c₂| / √(1 + m²)",
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Parallel lines का slope same होता है, तो उन्हें लिख सकते हैं y बराबर m x plus c one, और y बराबर m x plus c two।",
+          "show": "Same slope m",
+          "audio": "videos/M11-09-03-HI/audio/s05_l00.mp3",
+          "seconds": 9.936
+        },
+        {
+          "say": "पहली line x-axis को point A पर मिलती है, minus c one बटा m, zero। Lines के बीच की distance बस A से दूसरी line की perpendicular distance है। ये बनती है c one minus c two की absolute value, बटा एक plus m square का square root।",
+          "show": "d = |c₁ − c₂| / √(1 + m²)",
+          "tone": "key",
+          "audio": "videos/M11-09-03-HI/audio/s05_l01.mp3",
+          "seconds": 22.512
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Parallel lines in general form",
+      "data": {
+        "steps": [
+          {
+            "text": "3x − 4y + 7 = 0",
+            "line": 1
+          },
+          {
+            "text": "3x − 4y + 5 = 0",
+            "line": 1
+          },
+          {
+            "text": "|7 − 5| / √(9 + 16)",
+            "line": 1
+          },
+          {
+            "text": "d = 2/5",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर lines लिखी हों A x plus B y plus C one बराबर zero और A x plus B y plus C two बराबर zero, तो distance है C one minus C two की absolute value, बटा root A square plus B square।",
+          "show": "d = |C₁ − C₂| / √(A² + B²)",
+          "tone": "key",
+          "audio": "videos/M11-09-03-HI/audio/s06_l00.mp3",
+          "seconds": 16.728
+        },
+        {
+          "say": "तीन x minus चार y plus सात बराबर zero और तीन x minus चार y plus पाँच बराबर zero के लिए, ये है सात minus पाँच बटा पाँच: दो बटा पाँच।",
+          "show": "d = 2/5",
+          "audio": "videos/M11-09-03-HI/audio/s06_l01.mp3",
+          "seconds": 11.856
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Distance along a given direction",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                225.0,
+                440
+              ],
+              [
+                894.0,
+                440.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                910,
+                440
+              ],
+              [
+                894.0,
+                448.0
+              ],
+              [
+                894.0,
+                432.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                482.0
+              ],
+              [
+                330.0,
+                30.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                14.0
+              ],
+              [
+                338.0,
+                30.0
+              ],
+              [
+                322.0,
+                30.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 908,
+            "y": 480,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 308,
+            "y": 30.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                434
+              ],
+              [
+                260,
+                446
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 260,
+            "y": 470,
+            "t": "−1",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                400,
+                434
+              ],
+              [
+                400,
+                446
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 400,
+            "y": 470,
+            "t": "1",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                434
+              ],
+              [
+                470,
+                446
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 470,
+            "y": 470,
+            "t": "2",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                540,
+                434
+              ],
+              [
+                540,
+                446
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 470,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                610,
+                434
+              ],
+              [
+                610,
+                446
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 610,
+            "y": 470,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                680,
+                434
+              ],
+              [
+                680,
+                446
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 470,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                750,
+                434
+              ],
+              [
+                750,
+                446
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 470,
+            "t": "6",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                820,
+                434
+              ],
+              [
+                820,
+                446
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 470,
+            "t": "7",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                890,
+                434
+              ],
+              [
+                890,
+                446
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 890,
+            "y": 470,
+            "t": "8",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                370
+              ],
+              [
+                336,
+                370
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 378,
+            "t": "1",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                300
+              ],
+              [
+                336,
+                300
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 308,
+            "t": "2",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                230
+              ],
+              [
+                336,
+                230
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 238,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                160
+              ],
+              [
+                336,
+                160
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 168,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324,
+                90
+              ],
+              [
+                336,
+                90
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 316,
+            "y": 98,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 20,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                324.8,
+                461.0
+              ],
+              [
+                426.2,
+                55.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 501.2,
+            "y": 85.3,
+            "t": "4x − y = 0",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 610,
+            "y": 370,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 670,
+            "y": 356,
+            "t": "P(4, 1)",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                295.0,
+                55.0
+              ],
+              [
+                701.0,
+                461.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 5,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 760.4,
+            "y": 410.4,
+            "t": "x + y − 5 = 0",
+            "color": "#b48cff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 400,
+            "y": 160,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 475,
+            "y": 146,
+            "t": "Q(1, 4)",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                610,
+                370
+              ],
+              [
+                400,
+                160
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 565.0,
+            "y": 275.0,
+            "t": "3√2",
+            "color": "#7ee787",
+            "size": 36,
+            "line": 2
+          }
+        ],
+        "view": [
+          1000,
+          500
+        ]
+      },
+      "lines": [
+        {
+          "say": "ध्यान दो: कभी-कभी सवाल किसी खास direction में नापी गई distance पूछता है, perpendicular नहीं। Line चार x minus y बराबर zero की P, चार, एक से distance निकालो, x-axis से एक सौ पैंतीस degree वाली line के along नापकर।",
+          "show": "Along 135°, *not* perpendicular",
+          "tone": "emph",
+          "audio": "videos/M11-09-03-HI/audio/s07_l00.mp3",
+          "seconds": 19.464
+        },
+        {
+          "say": "उस line का slope है tan एक सौ पैंतीस degree, minus एक, तो P से होकर ये है x plus y minus पाँच बराबर zero। ये चार x minus y बराबर zero को Q पर मिलती है, एक, चार।",
+          "show": "Meets at Q(1, 4)",
+          "audio": "videos/M11-09-03-HI/audio/s07_l01.mp3",
+          "seconds": 15.12
+        },
+        {
+          "say": "चाहिए वाली distance बस P Q है: तीन square plus तीन square का square root, यानी तीन root दो units।",
+          "show": "PQ = *3√2*",
+          "tone": "key",
+          "audio": "videos/M11-09-03-HI/audio/s07_l02.mp3",
+          "seconds": 8.832
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "d = |Ax₁ + By₁ + C| / √(A² + B²)",
+          "Parallel: |C₁ − C₂| / √(A² + B²)",
+          "or |c₁ − c₂| / √(1 + m²)",
+          "Along a direction: meeting point, then PQ"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Point से line की distance perpendicular की length है: A x one plus B y one plus C की absolute value, बटा root A square plus B square। Parallel lines के लिए, C one minus C two की absolute value, उसी root से भाग। और जब direction दी हो, तो मिलने वाला point निकालो और distance formula लगाओ।",
+          "show": "Distances, recapped",
+          "tone": "quick",
+          "audio": "videos/M11-09-03-HI/audio/s08_l00.mp3",
+          "seconds": 23.496
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "इसके साथ straight lines पूरी हुईं। हमारे साथ सीखने के लिए धन्यवाद!",
+          "show": "Straight lines: *done*",
+          "audio": "videos/M11-09-03-HI/audio/s09_l00.mp3",
+          "seconds": 6.6
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-09-03-HI/audio/s09_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-09-03-EN"
+}

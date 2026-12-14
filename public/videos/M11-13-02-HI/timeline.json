@@ -1,0 +1,485 @@
+{
+  "id": "M11-13-02-HI",
+  "format": "long",
+  "title": "Square करो, n से भाग दो, फिर root: variance और SD",
+  "sources": [
+    "NCERT Mathematics Class XI, Statistics (kemh113, Reprint 2026-27): 13.5 variance and standard deviation: absolute values were taken so deviations don't cancel; another way: square all deviations (non-negative); sum of squared deviations zero only if every observation equals the mean; small sum -> observations close to the mean, large sum -> higher dispersion; set A: 5, 15, 25, 35, 45, 55, mean 30, sum of squares 1750; set B: 31 observations 15, 16, ..., 45, mean 30, sum of squares 2480; the sum would wrongly say A is less dispersed, though A is more scattered (deviations -25 to 25 vs -15 to 15); mean of squares: A 1750/6 = 291.67, B 2480/31 = 80; variance sigma^2 = (1/n) sum (xi - mean)^2 (read sigma square); units of variance differ from the observations, so standard deviation sigma = positive square root of the variance; Example 8: 6, 8, 10, ..., 24 (n = 10), mean 15 (step deviation, assumed mean 14: 14 + 5/10 x 2), sum of squared deviations 330, variance 33, sigma = 5.74; discrete frequency: sigma = sqrt((1/N) sum fi (xi - mean)^2); Example 9: xi 4, 8, 11, 17, 20, 24, 32; fi 3, 5, 9, 5, 4, 3, 1; N = 30, sum fi xi = 420, mean 14, sum fi (xi - mean)^2 = 1374, variance 45.8, sigma = 6.77; continuous: replace each class by its mid-point; another formula sigma = (1/N) sqrt(N sum fi xi^2 - (sum fi xi)^2); Example 11: xi 3, 8, 13, 18, 23, fi 7, 10, 15, 10, 6: N = 48, sum fi xi = 614, sum fi xi^2 = 9652, sigma = (1/48) sqrt(463296 - 376996) = 293.77/48 = 6.12; shortcut: yi = (xi - A)/h, mean = A + h * mean(y), sigma_x = h sigma_y; Example 12: classes 30-40 ... 90-100, frequencies 3, 7, 12, 15, 8, 3, 2, A = 65, h = 10, sum fi yi = -15, sum fi yi^2 = 105: mean = 65 - 15/50 x 10 = 62, variance = (100/2500)(50 x 105 - 225) = 201, sigma = 14.18"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Square them",
+      "data": {
+        "emoji": "📊"
+      },
+      "lines": [
+        {
+          "say": "Mean से deviations हमेशा cancel हो जाते हैं। Mean deviation इसे absolute values से ठीक करता है, पर एक smart तरीका है: इन्हें square करो। तो फिर n से divide क्यों करते हैं, और आख़िर में square root क्यों लेते हैं?",
+          "show": "Why *square* the deviations?",
+          "tone": "question",
+          "audio": "videos/M11-13-02-HI/audio/s00_l00.mp3",
+          "seconds": 18.456
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। इस बार: variance और standard deviation, mean के बारे में बिखराव का सही measure, इसे calculate करने के तीन तरीकों के साथ।",
+          "show": "Variance and *standard deviation*",
+          "audio": "videos/M11-13-02-HI/audio/s00_l01.mp3",
+          "seconds": 14.112
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Squares never cancel",
+      "data": {
+        "bullets": [
+          "(xᵢ − x̄)² ≥ 0",
+          "Σ(xᵢ − x̄)² = 0  →  all values equal x̄",
+          "Small sum: low scatter;  large sum: high scatter"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Mean से deviations के squares लो, x i minus x bar, पूरा square। Squares कभी negative नहीं होते, तो कुछ cancel नहीं होता।",
+          "show": "Squares are *never negative*",
+          "audio": "videos/M11-13-02-HI/audio/s01_l00.mp3",
+          "seconds": 10.728
+        },
+        {
+          "say": "अगर इन squares का sum zero है, तो हर observation mean के बराबर है: कोई बिखराव नहीं। छोटा sum मतलब data mean के पास है; बड़ा sum मतलब ज़्यादा बिखराव।",
+          "show": "Small sum → *close to the mean*",
+          "audio": "videos/M11-13-02-HI/audio/s01_l01.mp3",
+          "seconds": 12.672
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Is the sum enough?",
+      "data": {
+        "headers": [
+          "Set",
+          "n",
+          "Σ(xᵢ − x̄)²",
+          "Mean of squares"
+        ],
+        "rows": [
+          [
+            "A: 5, 15, …, 55",
+            "6",
+            "1750",
+            "291.67"
+          ],
+          [
+            "B: 15, 16, …, 45",
+            "31",
+            "2480",
+            "80"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "पर क्या सीधा sum एक fair measure है? Set A में छह values हैं: पाँच, पंद्रह, ऐसे पचपन तक, mean तीस। इसके squared deviations का sum है सत्रह सौ पचास।",
+          "show": "Set A: sum *1750*",
+          "audio": "videos/M11-13-02-HI/audio/s02_l00.mp3",
+          "seconds": 13.968
+        },
+        {
+          "say": "Set B में इकत्तीस values हैं: पंद्रह, सोलह, सत्रह, ऐसे पैंतालीस तक, mean भी तीस। इसका sum है चौबीस सौ अस्सी, ज़्यादा! फिर भी A के deviations minus पच्चीस से पच्चीस तक जाते हैं, और B के सिर्फ़ minus पंद्रह से पंद्रह तक। A साफ़ तौर पर ज़्यादा फैला है।",
+          "show": "Bigger sum, *less spread*?!",
+          "tone": "emph",
+          "audio": "videos/M11-13-02-HI/audio/s02_l01.mp3",
+          "seconds": 23.76
+        },
+        {
+          "say": "हल है squares का mean लेना: observations की संख्या से divide करो। A देता है दो सौ इक्यानवे point छह सात, और B देता है अस्सी। अब A सही से ज़्यादा बिखराव दिखाता है।",
+          "show": "Divide by n: *291.67 vs 80*",
+          "tone": "key",
+          "audio": "videos/M11-13-02-HI/audio/s02_l02.mp3",
+          "seconds": 16.608
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Variance",
+      "data": {
+        "formula": "σ² = (1/n) Σ (xᵢ − x̄)²",
+        "size": 100,
+        "terms": [
+          [
+            "σ²",
+            "variance, read as sigma square"
+          ],
+          [
+            "x̄",
+            "mean of the n observations"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Mean से squared deviations के इस mean का एक नाम है: variance।",
+          "show": "Mean of the *squares*",
+          "audio": "videos/M11-13-02-HI/audio/s03_l00.mp3",
+          "seconds": 5.544
+        },
+        {
+          "say": "इसे लिखते हैं sigma squared, पढ़ते हैं sigma square, और ये बराबर है एक बटा n गुणा x i minus x bar के square का sum।",
+          "show": "σ² = (1/n) Σ (xᵢ − x̄)²",
+          "tone": "key",
+          "audio": "videos/M11-13-02-HI/audio/s03_l01.mp3",
+          "seconds": 11.088
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Standard deviation",
+      "data": {
+        "formula": "σ = √( (1/n) Σ (xᵢ − x̄)² )",
+        "size": 96,
+        "terms": [
+          [
+            "σ",
+            "standard deviation"
+          ],
+          [
+            "Same units as",
+            "the observations"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक दिक़्क़त है: square करने की वजह से variance, data की units में नहीं होता।",
+          "show": "Variance: *squared units*",
+          "tone": "emph",
+          "audio": "videos/M11-13-02-HI/audio/s04_l00.mp3",
+          "seconds": 6.672
+        },
+        {
+          "say": "तो हम इसका positive square root लेते हैं। वो है standard deviation, sigma, mean के बारे में बिखराव का सही measure।",
+          "show": "σ = √variance",
+          "tone": "key",
+          "audio": "videos/M11-13-02-HI/audio/s04_l01.mp3",
+          "seconds": 11.208
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Squared deviations from 15",
+      "data": {
+        "bars": [
+          {
+            "label": "x = 6",
+            "value": 81,
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "x = 8",
+            "value": 49,
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "x = 10",
+            "value": 25,
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "x = 12",
+            "value": 9,
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "x = 14",
+            "value": 1,
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "x = 16",
+            "value": 1,
+            "line": 1,
+            "color": "#b48cff"
+          },
+          {
+            "label": "x = 18",
+            "value": 9,
+            "line": 1,
+            "color": "#b48cff"
+          },
+          {
+            "label": "x = 20",
+            "value": 25,
+            "line": 1,
+            "color": "#b48cff"
+          },
+          {
+            "label": "x = 22",
+            "value": 49,
+            "line": 1,
+            "color": "#b48cff"
+          },
+          {
+            "label": "x = 24",
+            "value": 81,
+            "line": 1,
+            "color": "#b48cff"
+          }
+        ],
+        "max": 81
+      },
+      "lines": [
+        {
+          "say": "छह, आठ, दस, और ऐसे चौबीस तक का variance निकालते हैं: दस numbers। इनका mean पंद्रह है।",
+          "show": "Mean = *15*",
+          "audio": "videos/M11-13-02-HI/audio/s05_l00.mp3",
+          "seconds": 9.0
+        },
+        {
+          "say": "पंद्रह से deviations हैं minus नौ, minus सात, और ऐसे नौ तक। इनके squares हैं इक्यासी, उनचास, पच्चीस, नौ, एक, फिर यही दोबारा: total तीन सौ तीस।",
+          "show": "Σ(xᵢ − x̄)² = *330*",
+          "audio": "videos/M11-13-02-HI/audio/s05_l01.mp3",
+          "seconds": 13.128
+        },
+        {
+          "say": "तो variance है तीन सौ तीस बटा दस, यानी तैंतीस, और standard deviation है root तैंतीस, लगभग पाँच point सात चार।",
+          "show": "σ² = 33,  σ ≈ *5.74*",
+          "tone": "key",
+          "audio": "videos/M11-13-02-HI/audio/s05_l02.mp3",
+          "seconds": 10.632
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "With frequencies",
+      "data": {
+        "headers": [
+          "xᵢ",
+          "fᵢ",
+          "(xᵢ − x̄)²",
+          "fᵢ(xᵢ − x̄)²"
+        ],
+        "rows": [
+          [
+            "4",
+            "3",
+            "100",
+            "300"
+          ],
+          [
+            "8",
+            "5",
+            "36",
+            "180"
+          ],
+          [
+            "11",
+            "9",
+            "9",
+            "81"
+          ],
+          [
+            "17",
+            "5",
+            "9",
+            "45"
+          ],
+          [
+            "20",
+            "4",
+            "36",
+            "144"
+          ],
+          [
+            "24",
+            "3",
+            "100",
+            "300"
+          ],
+          [
+            "32",
+            "1",
+            "324",
+            "324"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "Σ = 1374,   σ² = 1374/30 = 45.8,   σ ≈ 6.77",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "Frequency table में, हर squared deviation को उसकी frequency से गुणा करो, जोड़ो, और N से divide करो। यहाँ N तीस है और f i x i का sum चार सौ बीस, तो mean चौदह है।",
+          "show": "x̄ = 420/30 = *14*",
+          "audio": "videos/M11-13-02-HI/audio/s06_l00.mp3",
+          "seconds": 14.76
+        },
+        {
+          "say": "चौदह से हर deviation को square करो, और उसकी frequency से weight करो: तीन सौ, एक सौ अस्सी, इक्यासी, वगैरह।",
+          "show": "fᵢ (xᵢ − x̄)²",
+          "audio": "videos/M11-13-02-HI/audio/s06_l01.mp3",
+          "seconds": 8.88
+        },
+        {
+          "say": "Total है तेरह सौ चौहत्तर। तो variance है तेरह सौ चौहत्तर बटा तीस, पैंतालीस point आठ, और standard deviation लगभग छह point सात सात।",
+          "show": "σ² = 45.8,  σ ≈ *6.77*",
+          "tone": "key",
+          "audio": "videos/M11-13-02-HI/audio/s06_l02.mp3",
+          "seconds": 13.08
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "A formula without deviations",
+      "data": {
+        "formula": "σ = (1/N) √( N Σfᵢxᵢ² − (Σfᵢxᵢ)² )",
+        "size": 78,
+        "terms": [
+          [
+            "Example",
+            "N = 48,  Σfᵢxᵢ = 614,  Σfᵢxᵢ² = 9652"
+          ],
+          [
+            "Result",
+            "σ = 293.77 / 48 ≈ 6.12"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर deviation निकालना थकाने वाला हो सकता है। Square को expand करने से एक और formula मिलता है जो सिर्फ़ f i x i और f i x i square के sums use करता है।",
+          "show": "No deviations *needed*",
+          "audio": "videos/M11-13-02-HI/audio/s07_l00.mp3",
+          "seconds": 14.544
+        },
+        {
+          "say": "Sigma बराबर एक बटा N, गुणा square root of N गुणा f i x i square का sum, minus f i x i के sum का square।",
+          "show": "σ = (1/N) √(N Σfᵢxᵢ² − (Σfᵢxᵢ)²)",
+          "tone": "key",
+          "audio": "videos/M11-13-02-HI/audio/s07_l01.mp3",
+          "seconds": 10.608
+        },
+        {
+          "say": "एक example में, N अड़तालीस है, f i x i का sum छह सौ चौदह, और f i x i square का sum छियानवे सौ बावन। इससे standard deviation लगभग छह point एक दो आता है।",
+          "show": "Example: σ ≈ *6.12*",
+          "audio": "videos/M11-13-02-HI/audio/s07_l02.mp3",
+          "seconds": 14.904
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Step-deviation shortcut",
+      "data": {
+        "bullets": [
+          "yᵢ = (xᵢ − A)/h",
+          "x̄ = A + h ȳ;   σₓ = h σᵧ",
+          "A = 65, h = 10:  x̄ = 62,  σ² = 201,  σ ≈ 14.18"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "जब values बड़ी हों, तो पहले उन्हें shift और छोटा करो। एक assumed mean A और class width h चुनो, और y i बराबर x i minus A, बटा h use करो।",
+          "show": "yᵢ = (xᵢ − A) / h",
+          "audio": "videos/M11-13-02-HI/audio/s08_l00.mp3",
+          "seconds": 13.248
+        },
+        {
+          "say": "तब x का mean है A plus h गुणा y का mean, और x का standard deviation है h गुणा y का standard deviation।",
+          "show": "σₓ = h σᵧ",
+          "tone": "key",
+          "audio": "videos/M11-13-02-HI/audio/s08_l01.mp3",
+          "seconds": 10.344
+        },
+        {
+          "say": "तीस से चालीस से लेकर नब्बे से सौ तक की classes के लिए, A बराबर पैंसठ और h बराबर दस के साथ, इससे जल्दी मिलता है mean बासठ, variance दो सौ एक, और standard deviation लगभग चौदह point एक आठ।",
+          "show": "x̄ = 62,  σ² = 201,  σ ≈ *14.18*",
+          "audio": "videos/M11-13-02-HI/audio/s08_l02.mp3",
+          "seconds": 15.552
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "σ² = (1/n) Σ (xᵢ − x̄)²",
+          "σ = √σ²  (same units as data)",
+          "Frequencies: σ² = (1/N) Σ fᵢ(xᵢ − x̄)²",
+          "Shortcut: σₓ = h σᵧ"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Square करने से deviations cancel नहीं होते। n से divide करने पर अलग size के sets comparable बनते हैं: ये है variance, sigma squared। इसका square root, standard deviation, वापस data की units में है। Frequencies हों तो f i से weight करो; और shortcut formulas बड़े numbers में मेहनत बचाते हैं।",
+          "show": "Variance and SD, *recapped*",
+          "tone": "quick",
+          "audio": "videos/M11-13-02-HI/audio/s09_l00.mp3",
+          "seconds": 24.792
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे हम probability पर चलते हैं: events, और उन्हें कैसे जोड़ें।",
+          "show": "Next: *probability*",
+          "audio": "videos/M11-13-02-HI/audio/s10_l00.mp3",
+          "seconds": 5.52
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-13-02-HI/audio/s10_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-13-02-EN"
+}

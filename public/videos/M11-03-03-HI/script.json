@@ -1,0 +1,837 @@
+{
+  "id": "M11-03-03-HI",
+  "format": "long",
+  "title": "45 में से 30 घटाओ, cos 15° पाओ: Sum-Difference Formulas",
+  "sources": [
+    "NCERT Mathematics Class XI, Trigonometric Functions (kemh103, Reprint 2026-27): 3.4 sin(-x) = -sin x, cos(-x) = cos x; proof of cos(x + y) = cos x cos y - sin x sin y on the unit circle: P1(cos x, sin x), P2(cos(x + y), sin(x + y)), P3(cos(-y), sin(-y)), P4(1, 0); triangles P1OP3 and P2OP4 congruent, P1P3 = P2P4, distance formula: P1P3^2 = 2 - 2(cos x cos y - sin x sin y), P2P4^2 = 2 - 2 cos(x + y); cos(x - y) = cos x cos y + sin x sin y (replace y by -y); cos(pi/2 - x) = sin x; sin(pi/2 - x) = cos x; sin(x + y) = sin x cos y + cos x sin y; sin(x - y) = sin x cos y - cos x sin y; cos(pi/2 + x) = -sin x, sin(pi/2 + x) = cos x, cos(pi - x) = -cos x, sin(pi - x) = sin x, cos(pi + x) = -cos x, sin(pi + x) = -sin x, cos(2pi - x) = cos x, sin(2pi - x) = -sin x; tan(x + y) = (tan x + tan y)/(1 - tan x tan y), tan(x - y) = (tan x - tan y)/(1 + tan x tan y); cot(x + y) = (cot x cot y - 1)/(cot y + cot x); cot(x - y) = (cot x cot y + 1)/(cot y - cot x)",
+    "Example 11: sin 15 = sin(45 - 30) = sin 45 cos 30 - cos 45 sin 30 = (sqrt3 - 1)/(2 sqrt2); Example 12: tan 13pi/12 = tan(pi + pi/12) = tan pi/12 = tan(pi/4 - pi/6) = (1 - 1/sqrt3)/(1 + 1/sqrt3) = (sqrt3 - 1)/(sqrt3 + 1) = 2 - sqrt3; Example 18: sin x = 3/5, cos y = -12/13, x and y in quadrant II: cos x = -4/5, sin y = 5/13, sin(x + y) = (3/5)(-12/13) + (-4/5)(5/13) = -36/65 - 20/65 = -56/65; values sin 30 = 1/2, cos 30 = sqrt3/2, sin 45 = cos 45 = 1/sqrt2 from the value table. cos 15 = cos(45 - 30) is worked with the cos(x - y) identity above and these table values (a direct application, the same method as Example 11)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Not in the table?",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "Cos fifteen degrees standard values की table में नहीं है। लेकिन fifteen है forty-five minus thirty, और वो दोनों table में हैं। क्या उनसे जवाब बना सकते हैं?",
+          "show": "cos 15° = *?*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज हम trigonometry के sum और difference formulas derive करेंगे, और उन्हें काम पर लगाएँगे।",
+          "show": "Sum and difference *formulas*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Where cos (x + y) comes from",
+      "data": {
+        "view": [
+          1000,
+          520
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                260
+              ],
+              [
+                665,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                665,
+                260
+              ],
+              [
+                639.4,
+                271.2
+              ],
+              [
+                639.4,
+                248.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                500
+              ],
+              [
+                360,
+                25
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                360,
+                25
+              ],
+              [
+                371.2,
+                50.6
+              ],
+              [
+                348.8,
+                50.6
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 360,
+            "cy": 260,
+            "r": 210,
+            "color": "#4fd1ff99",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                260
+              ],
+              [
+                532.0,
+                139.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                260
+              ],
+              [
+                396.5,
+                53.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360,
+                260
+              ],
+              [
+                508.5,
+                408.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 532.0,
+            "y": 139.5,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 396.5,
+            "y": 53.2,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 508.5,
+            "y": 408.5,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 570.0,
+            "y": 260.0,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "t": "P₁",
+            "x": 546.0,
+            "y": 133.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "P₂",
+            "x": 404.5,
+            "y": 39.2,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "P₃",
+            "x": 520.5,
+            "y": 438.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "P₄",
+            "x": 574.0,
+            "y": 302.0,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 360,
+            "cy": 260,
+            "r": 60,
+            "a0": 0,
+            "a1": -35,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 432,
+            "y": 242,
+            "size": 26,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 360,
+            "cy": 260,
+            "r": 85,
+            "a0": -35,
+            "a1": -80,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "y",
+            "x": 420,
+            "y": 175,
+            "size": 26,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 360,
+            "cy": 260,
+            "r": 60,
+            "a0": 0,
+            "a1": 45,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−y",
+            "x": 422,
+            "y": 312,
+            "size": 26,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                532.0,
+                139.5
+              ],
+              [
+                508.5,
+                408.5
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                396.5,
+                53.2
+              ],
+              [
+                570.0,
+                260.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "P₁P₃ = P₂P₄",
+            "x": 790,
+            "y": 150,
+            "size": 42,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "cos(x + y) =",
+            "x": 790,
+            "y": 300,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "cos x cos y − sin x sin y",
+            "x": 785,
+            "y": 360,
+            "size": 28,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "P₁(cos x, sin x),  P₂(cos(x+y), sin(x+y)),  P₃(cos y, −sin y),  P₄(1, 0)",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Unit circle पर mark करो P four को one, zero पर; P one को angle x पर; P two को angle x plus y पर; और P three को angle minus y पर।",
+          "show": "Four points on the *unit circle*"
+        },
+        {
+          "say": "Triangles P one O P three और P two O P four congruent हैं, तो chords P one P three और P two P four बराबर हैं। Distance formula से दोनों lengths का square लो, तो एक side मिलता है two minus two गुणा, cos x cos y minus sin x sin y, और दूसरी side two minus two cos of x plus y।",
+          "show": "Equal chords",
+          "tone": "key"
+        },
+        {
+          "say": "तो cos of x plus y बराबर cos x cos y minus sin x sin y।",
+          "show": "cos(x + y) = cos x cos y − sin x sin y",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The family of formulas",
+      "data": {
+        "headers": [
+          "Formula",
+          "Expansion"
+        ],
+        "rows": [
+          [
+            "cos(x + y)",
+            "cos x cos y − sin x sin y"
+          ],
+          [
+            "cos(x − y)",
+            "cos x cos y + sin x sin y"
+          ],
+          [
+            "sin(x + y)",
+            "sin x cos y + cos x sin y"
+          ],
+          [
+            "sin(x − y)",
+            "sin x cos y − cos x sin y"
+          ],
+          [
+            "cos(π/2 − x)",
+            "sin x"
+          ],
+          [
+            "sin(π/2 − x)",
+            "cos x"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "y की जगह minus y रखो, और sign पलट जाता है: cos of x minus y बराबर cos x cos y plus sin x sin y।",
+          "show": "cos(x − y): sign *flips*"
+        },
+        {
+          "say": "x की जगह pi by two रखो, और y की जगह x, तो cos of pi by two minus x निकलता है sin x। वहाँ से, sin of x plus y है sin x cos y plus cos x sin y, और sin of x minus y है sin x cos y minus cos x sin y।",
+          "show": "sin(x ± y) = sin x cos y ± cos x sin y",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Allied angles for free",
+      "data": {
+        "headers": [
+          "Angle",
+          "cos",
+          "sin"
+        ],
+        "rows": [
+          [
+            "π/2 + x",
+            "−sin x",
+            "cos x"
+          ],
+          [
+            "π − x",
+            "−cos x",
+            "sin x"
+          ],
+          [
+            "π + x",
+            "−cos x",
+            "−sin x"
+          ],
+          [
+            "2π − x",
+            "cos x",
+            "−sin x"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Special values डालो और कई results अपने आप निकल आते हैं। Cos of pi by two plus x है minus sin x, cos of pi minus x है minus cos x, और sin of pi minus x है sin x।",
+          "show": "π − x: sin *keeps* its sign"
+        },
+        {
+          "say": "साथ ही, cos of pi plus x है minus cos x, sin of pi plus x है minus sin x, cos of two pi minus x है cos x, और sin of two pi minus x है minus sin x।",
+          "show": "π + x: *both flip*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Tan and cot of a sum",
+      "data": {
+        "formula": "tan(x + y) = (tan x + tan y) / (1 − tan x tan y)",
+        "size": 62,
+        "terms": [
+          [
+            "tan(x − y)",
+            "(tan x − tan y) / (1 + tan x tan y)"
+          ],
+          [
+            "cot(x + y)",
+            "(cot x cot y − 1) / (cot y + cot x)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Sin of x plus y को cos of x plus y से divide करो, फिर ऊपर और नीचे को cos x cos y से divide करो। मिलता है tan x plus tan y, over one minus tan x tan y।",
+          "show": "Divide by *cos x cos y*"
+        },
+        {
+          "say": "ये तब सही है जब x, y और x plus y में से कोई भी pi by two का odd multiple न हो। y की जगह minus y रखो तो मिलता है tan of x minus y: tan x minus tan y, over one plus tan x tan y। इसी तरह, cot of x plus y है cot x cot y minus one, over cot y plus cot x।",
+          "show": "tan(x + y) = (tan x + tan y)/(1 − tan x tan y)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Now: fifteen degrees",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                420
+              ],
+              [
+                650,
+                420
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                420
+              ],
+              [
+                600.3,
+                160.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                420
+              ],
+              [
+                517.7,
+                52.3
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 150,
+            "cy": 420,
+            "r": 170,
+            "a0": 0,
+            "a1": -30,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "30°",
+            "x": 340,
+            "y": 380,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 150,
+            "cy": 420,
+            "r": 300,
+            "a0": -30,
+            "a1": -45,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 150,
+            "cy": 420,
+            "r": 306,
+            "a0": -30,
+            "a1": -45,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "15°",
+            "x": 350,
+            "y": 292,
+            "size": 32,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "45°",
+            "x": 510,
+            "y": 50,
+            "size": 30,
+            "color": "#7ee787",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "15° = 45° − 30°",
+            "x": 820,
+            "y": 120,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 0
+          }
+        ],
+        "tags": [
+          {
+            "t": "sin 45° = cos 45° = 1/√2,   sin 30° = 1/2,   cos 30° = √3/2",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Hook पर वापस। Fifteen degrees, forty-five degrees और thirty degrees के बीच का फ़र्क है। और इन दोनों के sine और cosine हम जानते हैं।",
+          "show": "15° = 45° − 30°",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "cos 15° and sin 15°",
+      "data": {
+        "headers": [
+          "",
+          "cos 15° = cos(45° − 30°)",
+          "sin 15° = sin(45° − 30°)"
+        ],
+        "rows": [
+          [
+            "Formula",
+            "cos 45° cos 30° + sin 45° sin 30°",
+            "sin 45° cos 30° − cos 45° sin 30°"
+          ],
+          [
+            "Values",
+            "(1/√2)(√3/2) + (1/√2)(1/2)",
+            "(1/√2)(√3/2) − (1/√2)(1/2)"
+          ],
+          [
+            "Answer",
+            "(√3 + 1)/(2√2)",
+            "(√3 − 1)/(2√2)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Cos of x minus y use करो। Cos fifteen बराबर cos forty-five cos thirty plus sin forty-five sin thirty: one over root two गुणा root three by two, plus one over root two गुणा one half।",
+          "show": "cos 45° cos 30° + sin 45° sin 30°"
+        },
+        {
+          "say": "ये जुड़कर बनता है root three plus one, over two root two। कोई table नहीं चाहिए!",
+          "show": "cos 15° = (√3 + 1)/(2√2)",
+          "tone": "key"
+        },
+        {
+          "say": "Sin fifteen भी ऐसे ही, sin of x minus y formula से: sin forty-five cos thirty minus cos forty-five sin thirty, जो है root three minus one, over two root two।",
+          "show": "sin 15° = (√3 − 1)/(2√2)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A tan value in radians",
+      "data": {
+        "headers": [
+          "Step",
+          "Value"
+        ],
+        "rows": [
+          [
+            "tan 13π/12",
+            "tan(π + π/12) = tan π/12"
+          ],
+          [
+            "tan(π/4 − π/6)",
+            "(1 − 1/√3) / (1 + 1/√3)"
+          ],
+          [
+            "Simplify",
+            "(√3 − 1)/(√3 + 1) = 2 − √3"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Tan of thirteen pi by twelve try करो। ये है pi plus pi by twelve, और tan हर pi पर repeat होता है, तो ये tan pi by twelve के बराबर है, जो tan of pi by four minus pi by six है।",
+          "show": "tan 13π/12 = tan(π/4 − π/6)"
+        },
+        {
+          "say": "Formula से: one minus one over root three, over one plus one over root three। ये simplify होकर root three minus one over root three plus one बनता है, जो two minus root three है।",
+          "show": "= 2 − √3",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Using quadrant signs",
+      "data": {
+        "headers": [
+          "Quantity",
+          "Value"
+        ],
+        "rows": [
+          [
+            "cos x",
+            "−√(1 − 9/25) = −4/5"
+          ],
+          [
+            "sin y",
+            "+√(1 − 144/169) = 5/13"
+          ],
+          [
+            "sin x cos y",
+            "(3/5)(−12/13) = −36/65"
+          ],
+          [
+            "cos x sin y",
+            "(−4/5)(5/13) = −20/65"
+          ],
+          [
+            "sin(x + y)",
+            "−56/65"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक और। Sin x है three fifths और cos y है minus twelve thirteenths, x और y दोनों second quadrant में। Second quadrant में cosine negative और sine positive है, तो cos x है minus four fifths और sin y है five thirteenths।",
+          "show": "cos x = −4/5,  sin y = 5/13"
+        },
+        {
+          "say": "फिर sin of x plus y बराबर sin x cos y plus cos x sin y: minus thirty-six sixty-fifths minus twenty sixty-fifths, जो है minus fifty-six sixty-fifths।",
+          "show": "sin(x + y) = −56/65",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "cos(x ± y) = cos x cos y ∓ sin x sin y",
+          "sin(x ± y) = sin x cos y ± cos x sin y",
+          "tan(x ± y) = (tan x ± tan y)/(1 ∓ tan x tan y)",
+          "cos 15° = (√3 + 1)/(2√2)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "जल्दी से recap। Cos of x plus or minus y है cos x cos y, minus or plus sin x sin y, sign पलटकर। Sin of x plus or minus y है sin x cos y, plus or minus cos x sin y। Sum का tan, tans का sum over one minus उनका product। और fifteen degrees जैसे मुश्किल angle को दो आसान angles में तोड़ो।",
+          "show": "Split, expand, *simplify*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे, double angles, triple angles, और sum-to-product toolkit।",
+          "show": "Next: *double and triple* angles"
+        },
+        {
+          "say": "Comments में बताओ: अगला कौन सा topic चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-03-03-EN"
+}

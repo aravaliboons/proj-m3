@@ -1,0 +1,548 @@
+{
+  "id": "M11-08-01-HI",
+  "format": "long",
+  "title": "2, 4, 8 आसान, Primes मुश्किल: Sequence आखिर है क्या?",
+  "sources": [
+    "NCERT Mathematics Class XI, Sequences and Series (kemh108, Reprint 2026-27): 8.1 a sequence is a collection listed in order with first, second, third member...; sequences following specific patterns are called progressions; 8.2 ancestors over 300 years with a 30-year generation gap: 10 generations, 2, 4, 8, 16, 32, ..., 1024; successive quotients in dividing 10 by 3: 3, 3.3, 3.33, 3.333, ...; terms a1, a2, ..., an, nth term = general term; a1 = 2, a2 = 4, a3 = 8, ..., a10 = 1024; finite sequence (ancestors, 10 terms), infinite (quotients); even numbers an = 2n, odd numbers an = 2n - 1; Fibonacci 1, 1, 2, 3, 5, 8, ...: a1 = a2 = 1, an = a(n-2) + a(n-1), n > 2; primes 2, 3, 5, 7, ... have no formula, only a verbal description; a sequence is a function whose domain is the natural numbers or a subset; 8.3 series a1 + a2 + ... + an, sigma notation; a series is the indicated sum: 1 + 3 + 5 + 7 is a finite series, its sum is 16; Example 1 an = 2n + 5: 7, 9, 11; an = (n - 3)/4: -1/2, -1/4, 0; Example 2 an = (n - 1)(2 - n)(3 + n), a20 = 19 x (-18) x 23 = -7866; Example 3 a1 = 1, an = a(n-1) + 2: 1, 3, 5, 7, 9, series 1 + 3 + 5 + 7 + 9 + ..."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Pattern or random?",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "दो, चार, आठ, सोलह। अगला क्या आएगा, guess कर सकते हो। लेकिन दो, तीन, पाँच, सात, यानी primes? कोई formula अगला नहीं बताता। दोनों sequences हैं। तो sequence आखिर है क्या?",
+          "show": "Is there always a *rule?*",
+          "tone": "question",
+          "audio": "videos/M11-08-01-HI/audio/s00_l00.mp3",
+          "seconds": 18.12
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: sequences, उनके terms, और उन्हें जोड़ने पर बनने वाली series।",
+          "show": "Sequences and *series*",
+          "audio": "videos/M11-08-01-HI/audio/s00_l01.mp3",
+          "seconds": 10.392
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Counting ancestors",
+      "data": {
+        "bars": [
+          {
+            "label": "1st generation",
+            "value": 2,
+            "line": 1
+          },
+          {
+            "label": "2nd",
+            "value": 4,
+            "line": 1
+          },
+          {
+            "label": "3rd",
+            "value": 8,
+            "line": 1
+          },
+          {
+            "label": "4th",
+            "value": 16,
+            "line": 1
+          },
+          {
+            "label": "5th",
+            "value": 32,
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो एक generation तीस साल की है। तीन सौ साल पीछे जाएँ, तो एक इंसान के कितने ancestors हैं? ये दस generations हुईं।",
+          "show": "300 ÷ 30 = 10 generations",
+          "audio": "videos/M11-08-01-HI/audio/s01_l00.mp3",
+          "seconds": 12.408
+        },
+        {
+          "say": "दो माता-पिता, चार दादा-दादी नाना-नानी, आठ परदादा-परदादी, फिर सोलह, बत्तीस, और आगे, दसवीं generation में एक हज़ार चौबीस तक। इस तरह order में लिखे numbers एक sequence बनाते हैं।",
+          "show": "2, 4, 8, 16, 32, …, *1024*",
+          "tone": "key",
+          "audio": "videos/M11-08-01-HI/audio/s01_l01.mp3",
+          "seconds": 16.992
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Terms and their positions",
+      "data": {
+        "headers": [
+          "Sequence",
+          "Terms",
+          "Kind"
+        ],
+        "rows": [
+          [
+            "Ancestors",
+            "a₁ = 2, a₂ = 4, …, a₁₀ = 1024",
+            "finite (10 terms)"
+          ],
+          [
+            "Quotients of 10 ÷ 3",
+            "3, 3.3, 3.33, 3.333, …",
+            "infinite"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Sequence के numbers उसके terms हैं। इन्हें a one, a two, a three, और आगे कहते हैं, जहाँ छोटा number position बताता है। n-th term, a n, को general term भी कहते हैं।",
+          "show": "aₙ: the *general term*",
+          "tone": "key",
+          "audio": "videos/M11-08-01-HI/audio/s02_l00.mp3",
+          "seconds": 17.448
+        },
+        {
+          "say": "Ancestors वाला sequence दस terms के बाद रुक जाता है, तो ये finite sequence है। अब दस को तीन से step by step भाग दो: तीन, तीन point तीन, तीन point तीन तीन, और चलता ही जाता है। वो sequence कभी खत्म नहीं होता: ये infinite है।",
+          "show": "Finite or *infinite*",
+          "audio": "videos/M11-08-01-HI/audio/s02_l01.mp3",
+          "seconds": 21.024
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A formula for the n-th term",
+      "data": {
+        "headers": [
+          "Formula",
+          "Terms"
+        ],
+        "rows": [
+          [
+            "aₙ = 2n",
+            "2, 4, 6, …"
+          ],
+          [
+            "aₙ = 2n − 1",
+            "1, 3, 5, …"
+          ],
+          [
+            "aₙ = 2n + 5",
+            "7, 9, 11, …"
+          ],
+          [
+            "aₙ = (n − 3)/4",
+            "−1/2, −1/4, 0, …"
+          ],
+          [
+            "aₙ = (n − 1)(2 − n)(3 + n)",
+            "a₂₀ = −7866"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "अक्सर एक formula हर term दे देता है। Even numbers दो, चार, छह के लिए, n-th term है दो n। Odd numbers एक, तीन, पाँच के लिए, दो n minus one।",
+          "show": "aₙ = 2n,  aₙ = 2n − 1",
+          "audio": "videos/M11-08-01-HI/audio/s03_l00.mp3",
+          "seconds": 14.208
+        },
+        {
+          "say": "अगर a n है दो n plus पाँच, तो n बराबर एक, दो, तीन रखो: पहले terms हैं सात, नौ और ग्यारह। अगर a n है n minus तीन, बटा चार, तो वो हैं minus आधा, minus एक चौथाई, और zero।",
+          "show": "Plug in n = 1, 2, 3",
+          "audio": "videos/M11-08-01-HI/audio/s03_l01.mp3",
+          "seconds": 16.44
+        },
+        {
+          "say": "और formula सीधे किसी भी term तक ले जाता है। अगर a n है n minus one, गुणा दो minus n, गुणा तीन plus n, तो बीसवाँ term है उन्नीस गुणा minus अठारह गुणा तेईस: minus सात हज़ार आठ सौ छियासठ।",
+          "show": "a₂₀ = 19 × (−18) × 23 = *−7866*",
+          "audio": "videos/M11-08-01-HI/audio/s03_l02.mp3",
+          "seconds": 17.112
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A rule without a formula",
+      "data": {
+        "items": [
+          {
+            "k": "text",
+            "x": 110,
+            "y": 170,
+            "t": "1",
+            "color": "#4fd1ff",
+            "size": 64,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 110,
+            "y": 100,
+            "t": "a₁",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 266,
+            "y": 170,
+            "t": "1",
+            "color": "#4fd1ff",
+            "size": 64,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 266,
+            "y": 100,
+            "t": "a₂",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 422,
+            "y": 170,
+            "t": "2",
+            "color": "#ffcc33",
+            "size": 64,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 422,
+            "y": 100,
+            "t": "a₃",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 422,
+            "y": 260,
+            "t": "1 + 1",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 578,
+            "y": 170,
+            "t": "3",
+            "color": "#ffcc33",
+            "size": 64,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 578,
+            "y": 100,
+            "t": "a₄",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 578,
+            "y": 260,
+            "t": "1 + 2",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 734,
+            "y": 170,
+            "t": "5",
+            "color": "#ffcc33",
+            "size": 64,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 734,
+            "y": 100,
+            "t": "a₅",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 734,
+            "y": 260,
+            "t": "2 + 3",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 890,
+            "y": 170,
+            "t": "8",
+            "color": "#ffcc33",
+            "size": 64,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 890,
+            "y": 100,
+            "t": "a₆",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 890,
+            "y": 260,
+            "t": "3 + 5",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 980,
+            "y": 175,
+            "t": "…",
+            "color": "#e8ecff",
+            "size": 64,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 360,
+            "t": "aₙ = aₙ₋₂ + aₙ₋₁,   n > 2",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 2
+          }
+        ],
+        "view": [
+          1000,
+          400
+        ],
+        "tags": [
+          {
+            "t": "Fibonacci: 1, 1, 2, 3, 5, 8, …",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "कुछ sequences formula से नहीं, एक rule से बनते हैं। यहाँ पहले दोनों terms एक हैं।",
+          "show": "a₁ = a₂ = 1",
+          "audio": "videos/M11-08-01-HI/audio/s04_l00.mp3",
+          "seconds": 8.448
+        },
+        {
+          "say": "उसके बाद, हर term अपने पहले वाले दो terms का जोड़ है: एक plus एक, दो, एक plus दो, तीन, दो plus तीन, पाँच, तीन plus पाँच, आठ।",
+          "show": "Add the *two before*",
+          "tone": "key",
+          "audio": "videos/M11-08-01-HI/audio/s04_l01.mp3",
+          "seconds": 11.832
+        },
+        {
+          "say": "ये है Fibonacci sequence। Rule है: a n बराबर a n minus two plus a n minus one, n दो से बड़ा हो तो।",
+          "show": "The *Fibonacci* sequence",
+          "audio": "videos/M11-08-01-HI/audio/s04_l02.mp3",
+          "seconds": 9.96
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "No formula? Still a sequence",
+      "data": {
+        "bullets": [
+          "Formula:  aₙ = 2n",
+          "Recurrence:  aₙ = aₙ₋₂ + aₙ₋₁",
+          "Words only:  the primes",
+          "A function with domain ℕ"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "और primes, दो, तीन, पाँच, सात? n-th prime का कोई formula नहीं है। उस sequence को सिर्फ़ शब्दों में बताया जा सकता है।",
+          "show": "Primes: *described in words*",
+          "audio": "videos/M11-08-01-HI/audio/s05_l00.mp3",
+          "seconds": 11.688
+        },
+        {
+          "say": "तो हम हमेशा formula की उम्मीद नहीं करते, पर ऐसे rule की ज़रूर करते हैं जो पहला, दूसरा, तीसरा term बारी-बारी दे। असल में, sequence एक function है जिसका domain natural numbers हैं, या उनका एक हिस्सा।",
+          "show": "Sequence = function on *ℕ*",
+          "tone": "key",
+          "audio": "videos/M11-08-01-HI/audio/s05_l01.mp3",
+          "seconds": 18.36
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "From sequence to series",
+      "data": {
+        "formula": "a₁ + a₂ + … + aₙ = Σ aₖ  (k = 1 to n)",
+        "size": 66,
+        "terms": [
+          [
+            "Series",
+            "the indicated sum"
+          ],
+          [
+            "Sum of the series",
+            "the number: 1 + 3 + 5 + 7 = 16"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब terms जोड़ो। अगर a one, a two, a three और आगे एक sequence है, तो a one plus a two plus a three, और आगे, उस sequence की series है। Sequence की तरह, ये भी finite या infinite हो सकती है।",
+          "show": "Add the terms: a *series*",
+          "audio": "videos/M11-08-01-HI/audio/s06_l00.mp3",
+          "seconds": 17.664
+        },
+        {
+          "say": "इसे Greek letter sigma से छोटे में लिखते हैं: a k का sum, k बराबर एक से n तक।",
+          "show": "Σ aₖ, k = 1 to n",
+          "tone": "key",
+          "audio": "videos/M11-08-01-HI/audio/s06_l01.mp3",
+          "seconds": 7.704
+        },
+        {
+          "say": "ध्यान दो: series का मतलब है लिखा हुआ जोड़। एक plus तीन plus पाँच plus सात, चार terms वाली finite series है; इस series का sum सोलह है।",
+          "show": "1 + 3 + 5 + 7: sum *16*",
+          "tone": "emph",
+          "audio": "videos/M11-08-01-HI/audio/s06_l02.mp3",
+          "seconds": 12.864
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Build a sequence, then a series",
+      "data": {
+        "steps": [
+          {
+            "text": "a₁ = 1",
+            "line": 0
+          },
+          {
+            "text": "aₙ = aₙ₋₁ + 2",
+            "line": 0
+          },
+          {
+            "text": "1, 3, 5, 7, 9",
+            "line": 1
+          },
+          {
+            "text": "1 + 3 + 5 + 7 + 9 + …",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक आखिरी example। a one बराबर एक से शुरू करो, और हर नया term पिछले term plus दो बनाओ।",
+          "show": "a₁ = 1,  aₙ = aₙ₋₁ + 2",
+          "audio": "videos/M11-08-01-HI/audio/s07_l00.mp3",
+          "seconds": 8.424
+        },
+        {
+          "say": "पहले पाँच terms हैं एक, तीन, पाँच, सात और नौ, और उसकी series है एक plus तीन plus पाँच plus सात plus नौ, और आगे।",
+          "show": "1 + 3 + 5 + 7 + 9 + …",
+          "tone": "key",
+          "audio": "videos/M11-08-01-HI/audio/s07_l01.mp3",
+          "seconds": 11.16
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Terms a₁, a₂, …, aₙ (general term)",
+          "Finite or infinite",
+          "Series: a₁ + a₂ + … = Σ aₖ",
+          "Patterned sequences: progressions"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Sequence numbers को order में लिखता है, formula से, rule से, या बस शब्दों में। ये finite या infinite हो सकता है। Terms जोड़ने से series बनती है, जिसे sigma से लिखते हैं। जो sequences एक fixed pattern follow करते हैं, उन्हें progressions कहते हैं, और geometric वाली अगली है।",
+          "show": "Sequences, recapped",
+          "tone": "quick",
+          "audio": "videos/M11-08-01-HI/audio/s08_l00.mp3",
+          "seconds": 24.264
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: geometric progressions, जहाँ हर step पर गुणा होता है।",
+          "show": "Next: *geometric progressions*",
+          "audio": "videos/M11-08-01-HI/audio/s09_l00.mp3",
+          "seconds": 5.424
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-08-01-HI/audio/s09_l01.mp3",
+          "seconds": 9.312
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-08-01-EN"
+}

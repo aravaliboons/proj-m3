@@ -1,0 +1,950 @@
+{
+  "id": "M11-03-01-HI",
+  "format": "long",
+  "title": "Protractor कहे 360, maths कहे 2π: Degree से Radian",
+  "sources": [
+    "NCERT Mathematics Class XI, Trigonometric Functions (kemh103, Reprint 2026-27): 3.2 angle = measure of rotation of a ray about its initial point; initial side, terminal side, vertex; anticlockwise rotation positive, clockwise negative; 3.2.1 one degree = 1/360 of a revolution, 1 degree = 60 minutes, 1 minute = 60 seconds; 3.2.2 one radian = angle subtended at the centre of a unit circle by an arc of length 1; circumference of the unit circle 2 pi, so one complete revolution = 2 pi radian; in a circle of radius r an arc of length r subtends 1 radian, arc l subtends theta = l/r, l = r theta; 3.2.4 2 pi radian = 360 degrees, pi radian = 180 degrees; 1 radian = 180/pi degrees = 57 degrees 16 minutes approximately; 1 degree = pi/180 radian = 0.01746 radian approximately; table 30, 45, 60, 90, 180, 270, 360 degrees = pi/6, pi/4, pi/3, pi/2, pi, 3pi/2, 2pi; radian measure = (pi/180) x degree measure, degree measure = (180/pi) x radian measure",
+    "Example 1: 40 degrees 20 minutes = 40 1/3 degrees = (pi/180)(121/3) = 121 pi/540 radian; Example 2: 6 radians = (180/pi) x 6 degrees = 1080 x 7/22 = 343 7/11 degrees = 343 degrees 38 minutes 11 seconds approximately (pi = 22/7); Example 3: central angle 60 degrees intercepts arc 37.4 cm: theta = pi/3, r = l/theta = 37.4 x 3 x 7/22 = 35.7 cm; Example 4: minute hand 1.5 cm long, in 40 minutes turns 2/3 revolution = 240 degrees = 4 pi/3 radian, l = r theta = 1.5 x 4 pi/3 = 2 pi cm = 6.28 cm (pi = 3.14)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "360, or two pi?",
+      "data": {
+        "emoji": "🔄"
+      },
+      "lines": [
+        {
+          "say": "Protractor कहता है पूरा चक्कर three hundred sixty degrees है। Mathematician कहता है ये two pi radians है। दोनों सही हैं। तो ये two pi आता कहाँ से है?",
+          "show": "Full turn = 360° = *2π*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: positive और negative angles, degrees और radians, और इनके बीच switch कैसे करें।",
+          "show": "Degrees vs *radians*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "An angle is a rotation",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                320
+              ],
+              [
+                560,
+                320
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                320
+              ],
+              [
+                402.1,
+                74.3
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 320,
+            "color": "#ffffff",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "arc",
+            "cx": 230,
+            "cy": 320,
+            "r": 90,
+            "a0": 0,
+            "a1": -55,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                281.6,
+                246.3
+              ],
+              [
+                301.7,
+                252.2
+              ],
+              [
+                290.9,
+                265.1
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "vertex",
+            "x": 230,
+            "y": 370,
+            "size": 28,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "initial side",
+            "x": 450,
+            "y": 360,
+            "size": 28,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "terminal side",
+            "x": 412.1,
+            "y": 56.3,
+            "size": 28,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "anticlockwise: +",
+            "x": 330,
+            "y": 440,
+            "size": 32,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                640,
+                180
+              ],
+              [
+                940,
+                180
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                640,
+                180
+              ],
+              [
+                839.2,
+                347.1
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 640,
+            "y": 180,
+            "color": "#ffffff",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "arc",
+            "cx": 640,
+            "cy": 180,
+            "r": 90,
+            "a0": 0,
+            "a1": 40,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                708.9,
+                237.9
+              ],
+              [
+                713.1,
+                217.3
+              ],
+              [
+                726.8,
+                226.9
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "clockwise: −",
+            "x": 790,
+            "y": 440,
+            "size": 32,
+            "color": "#ff6b6b",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Angle = amount of rotation from the initial side to the terminal side",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Angle बताता है कि एक ray अपने starting point के चारों ओर कितना घूमी। शुरुआती position initial side है, आखिरी position terminal side, और घूमने का point vertex। Anticlockwise घूमने से positive angle मिलता है।",
+          "show": "Anticlockwise: *positive*",
+          "tone": "key"
+        },
+        {
+          "say": "Clockwise घूमने से negative angle मिलता है।",
+          "show": "Clockwise: *negative*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Degree measure",
+      "data": {
+        "bullets": [
+          "One revolution = 360°",
+          "1° = 60′ (minutes)",
+          "1′ = 60″ (seconds)"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Degrees के लिए, एक पूरे revolution को three hundred sixty बराबर हिस्सों में बाँटो। हर हिस्सा एक degree है।",
+          "show": "1° = 1/360 of a turn",
+          "tone": "key"
+        },
+        {
+          "say": "एक degree sixty minutes में बँटती है, और एक minute sixty seconds में। तो forty degrees twenty minutes मतलब forty और one third degrees।",
+          "show": "1° = 60′,  1′ = 60″"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "What is one radian?",
+      "data": {
+        "view": [
+          1000,
+          520
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 330,
+            "cy": 270,
+            "r": 200,
+            "color": "#b9c3ff88",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 330,
+            "y": 270,
+            "color": "#ffffff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                270
+              ],
+              [
+                530.0,
+                270.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                270
+              ],
+              [
+                438.1,
+                101.7
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "r",
+            "x": 430.0,
+            "y": 310,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "r",
+            "x": 336.0,
+            "y": 185.9,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 330,
+            "cy": 270,
+            "r": 200,
+            "a0": 0,
+            "a1": -57.29577951308232,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 330,
+            "cy": 270,
+            "r": 203,
+            "a0": 0,
+            "a1": -57.29577951308232,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "arc = r",
+            "x": 498.1,
+            "y": 155.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 330,
+            "cy": 270,
+            "r": 60,
+            "a0": 0,
+            "a1": -57.29577951308232,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1 rad",
+            "x": 405,
+            "y": 240,
+            "size": 28,
+            "color": "#7ee787",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "θ = l / r",
+            "x": 780,
+            "y": 200,
+            "size": 60,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "l = r θ",
+            "x": 780,
+            "y": 310,
+            "size": 60,
+            "color": "#4fd1ff",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "θ (in radians) = arc length / radius",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब radians। Radius r वाले circle में, ऐसा arc लो जिसकी length ठीक r हो। ये centre पर जो angle बनाता है, वो एक radian है। Unit circle के लिए, ये length one का arc है।",
+          "show": "Arc = radius → *1 radian*",
+          "tone": "key"
+        },
+        {
+          "say": "बराबर arcs बराबर angles बनाते हैं, तो length l का arc, l over r radians का angle बनाता है। इससे मिलता है key relation: l equals r theta।",
+          "show": "l = r θ",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "So a full turn is two pi",
+      "data": {
+        "formula": "π radian = 180°",
+        "size": 120,
+        "terms": [
+          [
+            "1 radian",
+            "180°/π ≈ 57° 16′"
+          ],
+          [
+            "1°",
+            "π/180 rad ≈ 0.01746 rad"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Unit circle की circumference two pi है। तो एक पूरा revolution two pi length का arc लपेटता है, जो two pi radians है।",
+          "show": "Full turn = *2π radians*",
+          "tone": "key"
+        },
+        {
+          "say": "और पूरा चक्कर three hundred sixty degrees भी है। तो two pi radians बराबर three hundred sixty degrees, यानी pi radians बराबर one hundred eighty degrees।",
+          "show": "π rad = 180°",
+          "tone": "key"
+        },
+        {
+          "say": "मतलब एक radian है one eighty over pi degrees, लगभग fifty-seven degrees sixteen minutes। और एक degree है pi over one eighty radians, लगभग zero point zero one seven four six radians।",
+          "show": "1 rad ≈ 57° 16′",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Common angles in radians",
+      "data": {
+        "headers": [
+          "Degrees",
+          "30°",
+          "45°",
+          "60°",
+          "90°",
+          "180°",
+          "270°",
+          "360°"
+        ],
+        "rows": [
+          [
+            "Radians",
+            "π/6",
+            "π/4",
+            "π/3",
+            "π/2",
+            "π",
+            "3π/2",
+            "2π"
+          ]
+        ],
+        "rowLines": [
+          0
+        ],
+        "footer": "Radian = (π/180) × degree;   degree = (180/π) × radian",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "ये रहे common angles। Thirty degrees है pi by six, forty-five है pi by four, sixty है pi by three, और ninety है pi by two।",
+          "show": "90° = π/2"
+        },
+        {
+          "say": "One eighty है pi, two seventy है three pi by two, और three sixty है two pi। Convert करने के लिए, degrees को pi over one eighty से गुणा करो, या radians को one eighty over pi से।",
+          "show": "× π/180  or  × 180/π",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Converting, step by step",
+      "data": {
+        "headers": [
+          "Step",
+          "40° 20′ → radians",
+          "6 rad → degrees"
+        ],
+        "rows": [
+          [
+            "1",
+            "40⅓° = 121/3 degree",
+            "(180/π) × 6 degree"
+          ],
+          [
+            "2",
+            "(π/180) × 121/3",
+            "1080 × 7/22 degree"
+          ],
+          [
+            "Answer",
+            "121π/540 rad",
+            "343° 38′ 11″ (approx.)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Forty degrees twenty minutes को radians में बदलो। Twenty minutes एक degree का one third है, तो हमारे पास forty और one third है, यानी one hundred twenty-one over three degrees। Pi over one eighty से गुणा करो: one hundred twenty-one pi over five hundred forty radians।",
+          "show": "40° 20′ = 121π/540 rad"
+        },
+        {
+          "say": "अब six radians को degrees में। One eighty over pi से गुणा करो, pi को twenty-two over seven लेकर: one thousand eighty गुणा seven over twenty-two, जो है three hundred forty-three और seven elevenths degrees।",
+          "show": "6 rad = 343 7/11°"
+        },
+        {
+          "say": "Fraction को minutes और seconds में बदलो, तो six radians लगभग three hundred forty-three degrees, thirty-eight minutes, eleven seconds निकलता है।",
+          "show": "≈ 343° 38′ 11″",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Arc length in action",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 330,
+            "cy": 260,
+            "r": 190,
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 330,
+            "y": 260,
+            "color": "#ffffff",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                70.0
+              ],
+              [
+                330.0,
+                90.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                425.0,
+                95.5
+              ],
+              [
+                415.0,
+                112.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                494.5,
+                165.0
+              ],
+              [
+                477.2,
+                175.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520.0,
+                260.0
+              ],
+              [
+                500.0,
+                260.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                494.5,
+                355.0
+              ],
+              [
+                477.2,
+                345.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                425.0,
+                424.5
+              ],
+              [
+                415.0,
+                407.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                450.0
+              ],
+              [
+                330.0,
+                430.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                235.0,
+                424.5
+              ],
+              [
+                245.0,
+                407.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                165.5,
+                355.0
+              ],
+              [
+                182.8,
+                345.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140.0,
+                260.0
+              ],
+              [
+                160.0,
+                260.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                165.5,
+                165.0
+              ],
+              [
+                182.8,
+                175.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                235.0,
+                95.5
+              ],
+              [
+                245.0,
+                112.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                260
+              ],
+              [
+                330.0,
+                100.0
+              ]
+            ],
+            "color": "#ffffff88",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                260
+              ],
+              [
+                191.4,
+                340.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 330,
+            "cy": 260,
+            "r": 208,
+            "a0": -90,
+            "a1": 150,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1.5 cm",
+            "x": 350,
+            "y": 180,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "40 min = ⅔ turn",
+            "x": 760,
+            "y": 110,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "θ = ⅔ × 360° = 240°",
+            "x": 760,
+            "y": 190,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "= 4π/3 rad",
+            "x": 760,
+            "y": 245,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "l = r θ = 1.5 × 4π/3",
+            "x": 760,
+            "y": 330,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "= 2π cm ≈ 6.28 cm",
+            "x": 760,
+            "y": 390,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Always use θ in radians in l = r θ",
+            "line": 1
+          },
+          {
+            "t": "60° = π/3:  r = 37.4 × 3 / π = 35.7 cm  (π = 22/7)",
+            "line": 2,
+            "color": "#4fd1ff"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक घड़ी की minute hand डेढ़ centimetre लंबी है। Forty minutes में उसकी नोक कितनी दूर जाती है? Sixty minutes में ये एक पूरा चक्कर लगाती है, तो forty में two thirds चक्कर: two hundred forty degrees, यानी four pi by three radians।",
+          "show": "θ = 240° = 4π/3"
+        },
+        {
+          "say": "फिर l equals r theta: one point five गुणा four pi by three, जो two pi centimetres है। Pi को three point one four लो, तो ये six point two eight centimetres है।",
+          "show": "l = 2π cm ≈ *6.28 cm*",
+          "tone": "key"
+        },
+        {
+          "say": "ये उल्टा भी चलता है। अगर sixty degrees का central angle thirty-seven point four centimetres का arc काटे, तो r equals l over theta, जो thirty-five point seven centimetres आता है।",
+          "show": "r = l/θ = 35.7 cm"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Anticlockwise +,  clockwise −",
+          "1° = 1/360 turn;  1° = 60′,  1′ = 60″",
+          "1 radian: arc = radius;  l = r θ",
+          "2π rad = 360°,  π rad = 180°"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "जल्दी से recap। Anticlockwise angles positive हैं, clockwise negative। एक degree एक चक्कर का three-sixtieth हिस्सा है। एक radian वो angle है जो radius के बराबर arc बनाता है, तो l equals r theta। पूरा चक्कर two pi radians है, और pi radians one eighty degrees।",
+          "show": "Angles, *wrapped up*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे, हम इन angles को unit circle पर रखेंगे और sine और cosine से functions की तरह मिलेंगे।",
+          "show": "Next: *sine and cosine*"
+        },
+        {
+          "say": "Comments में बताओ: अगला कौन सा topic चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-03-01-EN"
+}

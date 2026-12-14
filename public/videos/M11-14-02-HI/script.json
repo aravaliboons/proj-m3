@@ -1,0 +1,561 @@
+{
+  "id": "M11-14-02-HI",
+  "format": "long",
+  "title": "Head की probability एक चौथाई भी चलेगी? Probability के axioms",
+  "sources": [
+    "NCERT Mathematics Class XI, Probability (kemh114, Reprint 2026-27): 14.2 axiomatic approach: P is a real valued function on the power set of S with range [0, 1]: (i) P(E) >= 0, (ii) P(S) = 1, (iii) E, F mutually exclusive: P(E u F) = P(E) + P(F); it follows that P(empty) = 0; 0 <= P(wi) <= 1, sum P(wi) = 1, P(A) = sum of P(wi) for wi in A; coin: P(H) = P(T) = 1/2 valid, also P(H) = 1/4, P(T) = 3/4 valid; any p and 1 - p with 0 <= p <= 1; Example 4: S = {w1..w6}: (a) all 1/6 valid, (b) 1, 0, 0, 0, 0, 0 valid, (c) negative values not valid, (d) p(w6) = 3/2 > 1 not valid, (e) 0.1 ... 0.6 sum 2.1 not valid; 14.2.1 pens: S = {BBB, BBG, BGB, GBB, BGG, GBG, GGB, GGG}, each 1/8, exactly one defective {BGG, GBG, GGB}: 3/8, at least two defective: 4/8 = 1/2; 14.2.2 equally likely outcomes: p = 1/n, P(E) = m/n = number of outcomes favourable to E / total possible outcomes; 14.2.3 three tosses: A = {HHT, HTH, THH}, B = {HTH, THH, HHH}, A u B = {HHT, HTH, THH, HHH}, P(A u B) = 4/8 = 1/2, P(A) + P(B) = 6/8, HTH and THH counted twice, P(A u B) = P(A) + P(B) - P(A n B); mutually exclusive: P(A u B) = P(A) + P(B); 14.2.4 cards numbered 1 to 10, A = {2, 4, 6, 8}, P(A) = 4/10 = 2/5, not A = {1, 3, 5, 7, 9, 10}, P(A') = 6/10 = 3/5 = 1 - P(A); P(not A) = 1 - P(A); Example 5: 52 cards: diamond 13/52 = 1/4, not an ace 1 - 4/52 = 12/13, black card 26/52 = 1/2, not a diamond 3/4, not black 1/2; Example 7: Anil 0.05, Ashima 0.10, both 0.02: P(E u F) = 0.13, both will not qualify 1 - 0.13 = 0.87, at least one will not qualify 1 - 0.02 = 0.98, only one will qualify 0.05 - 0.02 + 0.10 - 0.02 = 0.11"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Is it always one half?",
+      "data": {
+        "emoji": "🃏"
+      },
+      "lines": [
+        {
+          "say": "क्या coin पर head की probability एक बटा दो होनी ही चाहिए? हैरानी की बात है, probability के rules head के लिए एक चौथाई और tail के लिए तीन चौथाई भी मान लेंगे। तो हर probability को कौन से rules मानने ही पड़ते हैं?",
+          "show": "Heads: ½?  Or *¼*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: axioms से probability, और not, and, और or के rules, ढेर सारे solved examples के साथ।",
+          "show": "The *axioms* of probability"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Three axioms",
+      "data": {
+        "headers": [
+          "Axiom",
+          "Statement"
+        ],
+        "rows": [
+          [
+            "(i)",
+            "P(E) ≥ 0 for every event E"
+          ],
+          [
+            "(ii)",
+            "P(S) = 1"
+          ],
+          [
+            "(iii)",
+            "E, F mutually exclusive:  P(E ∪ F) = P(E) + P(F)"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          2
+        ],
+        "footer": "Consequence:  P(∅) = 0",
+        "footerLine": 3
+      },
+      "lines": [
+        {
+          "say": "Axiomatic approach में, probability P एक function है जो sample space S के हर event को zero और एक के बीच एक number देता है, तीन rules मानते हुए।",
+          "show": "P: events → *[0, 1]*"
+        },
+        {
+          "say": "पहला: किसी भी event E के लिए, P of E कम से कम zero है। दूसरा: पूरे sample space की probability एक है।",
+          "show": "P(E) ≥ 0,   *P(S) = 1*",
+          "tone": "key"
+        },
+        {
+          "say": "तीसरा: अगर E और F mutually exclusive हैं, तो E or F की probability है P of E plus P of F।",
+          "show": "Exclusive: P(E ∪ F) = P(E) + P(F)",
+          "tone": "key"
+        },
+        {
+          "say": "इनसे, impossible event को zero मिलता है: E और empty set disjoint हैं, तो P of E बराबर P of E plus P of empty set।",
+          "show": "So *P(∅) = 0*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Valid or not?",
+      "data": {
+        "headers": [
+          "Die outcomes 1 to 6",
+          "Valid?"
+        ],
+        "rows": [
+          [
+            "1/6 each",
+            "yes"
+          ],
+          [
+            "1, 0, 0, 0, 0, 0",
+            "yes"
+          ],
+          [
+            "some negative values",
+            "no"
+          ],
+          [
+            "one value is 3/2",
+            "no"
+          ],
+          [
+            "0.1, 0.2, …, 0.6 (sum 2.1)",
+            "no"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो अकेले outcomes के लिए, हर probability zero और एक के बीच है, और सब मिलकर एक बनती हैं। Coin के लिए, एक बटा दो और एक बटा दो चलता है। पर एक चौथाई और तीन चौथाई भी चलता है: कोई भी p और एक minus p।",
+          "show": "Each in [0, 1],  *total 1*",
+          "tone": "key"
+        },
+        {
+          "say": "Die के लिए, हर एक को एक बटा छह valid है। वैसे ही एक, zero, zero, zero, zero, zero भी।",
+          "show": "Valid assignments"
+        },
+        {
+          "say": "पर negative numbers वाला assignment valid नहीं, न ही तीन बटा दो probability वाला, जो एक से ज़्यादा है, न ही वो जिसके छह numbers जुड़कर दो point एक बनें।",
+          "show": "Negative, > 1, or sum ≠ 1: *invalid*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Probability of an event",
+      "data": {
+        "bullets": [
+          "P(A) = sum of P(ω) for ω in A",
+          "8 outcomes, 1/8 each",
+          "Exactly one bad pen: 3/8",
+          "At least two bad pens: 4/8 = 1/2"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "किसी event की probability उसके अंदर के outcomes की probabilities का जोड़ है। एक machine लगातार तीन pens बनाती है, हर एक good या bad, जिससे आठ outcomes बनते हैं, हर एक को एक बटा आठ।",
+          "show": "Add up its *outcomes*"
+        },
+        {
+          "say": "ठीक एक bad pen में तीन outcomes हैं, तो उसकी probability है तीन बटा आठ। कम से कम दो bad pens में चार outcomes हैं: चार बटा आठ, यानी एक बटा दो।",
+          "show": "3/8  and  *1/2*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Equally likely outcomes",
+      "data": {
+        "formula": "P(E) = m / n",
+        "size": 120,
+        "terms": [
+          [
+            "m",
+            "outcomes favourable to E"
+          ],
+          [
+            "n",
+            "total possible outcomes"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "जब सभी n outcomes equally likely हों, तो हर एक को मिलता है एक बटा n, क्योंकि n बराबर हिस्से जुड़कर एक होने चाहिए।",
+          "show": "Each outcome: *1/n*"
+        },
+        {
+          "say": "तब m outcomes वाले event की probability है m बटा n: E के favourable outcomes की संख्या, बटा total possible outcomes की संख्या।",
+          "show": "P(E) = m / n",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Why not just add?",
+      "data": {
+        "view": [
+          1000,
+          420
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                20
+              ],
+              [
+                880,
+                20
+              ],
+              [
+                880,
+                400
+              ],
+              [
+                120,
+                400
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 60,
+            "t": "S",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "circle",
+            "cx": 410,
+            "cy": 200,
+            "r": 150,
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "circle",
+            "cx": 590,
+            "cy": 200,
+            "r": 150,
+            "color": "#7ee787",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 105,
+            "t": "A",
+            "color": "#ff6b6b",
+            "size": 34,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 105,
+            "t": "B",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 340,
+            "y": 210,
+            "t": "HHT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 185,
+            "t": "HTH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 242,
+            "t": "THH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 210,
+            "t": "HHH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 330,
+            "t": "HTT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 200,
+            "y": 375,
+            "t": "THT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 330,
+            "t": "TTH",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 375,
+            "t": "TTT",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 210,
+            "r": 66,
+            "color": "#ffcc33",
+            "line": 2,
+            "w": 5
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "तीन coins उछालो। A लो head head tail, head tail head और tail head head, और B लो head tail head, tail head head, head head head। दोनों में आठ में से तीन outcomes हैं: तीन बटा आठ।",
+          "show": "P(A) = P(B) = 3/8"
+        },
+        {
+          "say": "A or B में चार outcomes हैं, तो इसकी probability है चार बटा आठ, एक बटा दो। पर P of A plus P of B है छह बटा आठ। ये match नहीं करते!",
+          "show": "4/8 ≠ 6/8 ?!",
+          "tone": "emph"
+        },
+        {
+          "say": "वजह: head tail head और tail head head, A और B दोनों में हैं, तो जोड़ने पर ये दो बार गिने जाते हैं। Overlap को एक बार घटाना पड़ेगा।",
+          "show": "The overlap is *counted twice*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The addition rule",
+      "data": {
+        "formula": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+        "size": 80,
+        "terms": [
+          [
+            "Mutually exclusive",
+            "P(A ∪ B) = P(A) + P(B)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "इससे मिलता है A or B का rule, किन्हीं भी दो events के लिए।",
+          "show": "P(A or B)"
+        },
+        {
+          "say": "P of A union B बराबर P of A plus P of B minus P of A intersection B। और अगर A और B mutually exclusive हैं, तो intersection empty है, तो ये बस P of A plus P of B है: फिर से तीसरा axiom।",
+          "show": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The rule for not A",
+      "data": {
+        "formula": "P(not A) = 1 − P(A)",
+        "size": 110,
+        "terms": [
+          [
+            "Cards 1 to 10",
+            "A = {2, 4, 6, 8}:  P(A) = 2/5"
+          ],
+          [
+            "not A",
+            "6/10 = 3/5 = 1 − 2/5"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "A और not A mutually exclusive हैं और मिलकर S बनाते हैं। तो P of A plus P of not A एक है, यानी P of not A है एक minus P of A।",
+          "show": "P(not A) = 1 − P(A)",
+          "tone": "key"
+        },
+        {
+          "say": "Check करो: एक से दस तक numbered दस cards में से एक निकालो। A, आठ तक का even number, है दो, चार, छह, आठ: probability चार बटा दस, यानी दो बटा पाँच। Not A में छह cards हैं: छह बटा दस, तीन बटा पाँच, जो ठीक एक minus दो बटा पाँच है।",
+          "show": "3/5 = 1 − *2/5*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "One card from a deck",
+      "data": {
+        "headers": [
+          "Event",
+          "Probability"
+        ],
+        "rows": [
+          [
+            "a diamond",
+            "13/52 = 1/4"
+          ],
+          [
+            "not a diamond",
+            "1 − 1/4 = 3/4"
+          ],
+          [
+            "not an ace",
+            "1 − 4/52 = 12/13"
+          ],
+          [
+            "a black card",
+            "26/52 = 1/2"
+          ],
+          [
+            "not a black card",
+            "1 − 1/2 = 1/2"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "अच्छे से फेंटी गई बावन cards की गड्डी से एक card निकालो। Diamond: बावन में से तेरह, एक चौथाई। तो diamond नहीं, है तीन चौथाई।",
+          "show": "Diamond: *1/4*"
+        },
+        {
+          "say": "चार aces हैं, तो ace की probability है चार बटा बावन, और ace नहीं, है एक minus एक बटा तेरह: बारह बटा तेरह।",
+          "show": "Not an ace: *12/13*"
+        },
+        {
+          "say": "छब्बीस cards black हैं, तो black card की probability एक बटा दो, और black नहीं, वो भी एक बटा दो।",
+          "show": "Black: *1/2*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Two students, one exam",
+      "data": {
+        "bullets": [
+          "P(E ∪ F) = 0.05 + 0.10 − 0.02 = 0.13",
+          "Neither:  1 − 0.13 = 0.87",
+          "At least one fails:  1 − 0.02 = 0.98",
+          "Only one:  0.03 + 0.08 = 0.11"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Anil एक exam zero point zero पाँच probability से qualify करता है, Ashima zero point एक zero से, और दोनों के qualify करने की probability zero point zero दो है।",
+          "show": "0.05,  0.10,  both 0.02"
+        },
+        {
+          "say": "कम से कम एक के qualify करने की probability: zero point zero पाँच plus zero point एक zero minus zero point zero दो, यानी zero point एक तीन। तो किसी के भी qualify न करने की probability है एक minus वो: zero point आठ सात।",
+          "show": "Neither: 1 − 0.13 = *0.87*",
+          "tone": "key"
+        },
+        {
+          "say": "कम से कम एक qualify नहीं करेगा: यानी दोनों का qualify न करना, तो एक minus zero point zero दो: zero point नौ आठ।",
+          "show": "At least one fails: *0.98*"
+        },
+        {
+          "say": "और ठीक एक qualify करे: सिर्फ़ Anil, zero point zero तीन, plus सिर्फ़ Ashima, zero point zero आठ, यानी zero point एक एक।",
+          "show": "Only one: *0.11*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "P(E) ≥ 0,  P(S) = 1,  exclusive events add",
+          "Equally likely:  P(E) = m/n",
+          "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+          "P(not A) = 1 − P(A)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Probabilities कभी negative नहीं होतीं, sample space की probability एक है, और mutually exclusive events की probabilities जुड़ती हैं। किसी event की probability उसके outcomes का जोड़ है, या equally likely outcomes में m बटा n। किन्हीं दो events के लिए, P of A or B है P of A plus P of B minus P of A and B, और P of not A है एक minus P of A।",
+          "show": "Probability rules, *recapped*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "इसके साथ probability की basics पूरी हुईं: axioms, events और तीन rules।",
+          "show": "Probability: *done*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-14-02-EN"
+}

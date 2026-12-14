@@ -1,0 +1,1569 @@
+{
+  "id": "M11-11-01-HI",
+  "format": "long",
+  "title": "छत से लटका bulb कहाँ है? 3D में point ढूँढना और octants",
+  "sources": [
+    "NCERT Mathematics Class XI, Introduction to Three Dimensional Geometry (kemh111, Reprint 2026-27): introduction: to locate the lowest tip of a bulb hanging from the ceiling we need distances from two perpendicular walls and the height from the floor: three numbers; three mutually perpendicular planes meeting at O intersect along X'OX, Y'OY, Z'OZ = x, y, z-axes (rectangular coordinate system); XY, YZ, ZX planes = coordinate planes; distances upwards from the XY-plane positive, downwards negative; right of ZX-plane along OY positive; in front of the YZ-plane along OX positive; O = origin; the three planes divide space into eight octants I..VIII; coordinates: perpendicular PM to the XY-plane, ML perpendicular to the x-axis, OL = x, LM = y, MP = z; one to one correspondence between points and ordered triplets; planes through P parallel to the coordinate planes meet the axes at A, B, C with OA = x, OB = y, OC = z; x, y, z are distances from the YZ, ZX and XY planes; origin (0,0,0), x-axis (x,0,0), YZ-plane (0,y,z); sign table: I +++, II -++, III --+, IV +-+, V ++-, VI -+-, VII ---, VIII +--; Example 1: P(2,4,5), F = (2,0,5); Example 2: (-3,1,2) in octant II, (-3,1,-2) in octant VI; distance: P(x1,y1,z1), Q(x2,y2,z2), planes parallel to the coordinate planes form a rectangular parallelopiped with diagonal PQ; PQ^2 = PA^2 + AQ^2, AQ^2 = AN^2 + NQ^2, PA = y2 - y1, AN = x2 - x1, NQ = z2 - z1, PQ = sqrt((x2-x1)^2 + (y2-y1)^2 + (z2-z1)^2); from the origin OQ = sqrt(x2^2 + y2^2 + z2^2); Example 3: P(1,-3,4), Q(-4,1,2): PQ = sqrt(25+16+4) = sqrt45 = 3 sqrt5; Example 4: P(-2,3,5), Q(1,2,3), R(7,0,-1): PQ = sqrt14, QR = 2 sqrt14, PR = 3 sqrt14, PQ + QR = PR so collinear"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Where exactly is it?",
+      "data": {
+        "emoji": "💡"
+      },
+      "lines": [
+        {
+          "say": "छत से लटके bulb की सबसे निचली नोक को pin-point करने के लिए दीवारों से दो दूरियाँ काफ़ी नहीं हैं। फ़र्श से उसकी ऊँचाई भी चाहिए। तो space में किसी भी point को कैसे locate करें?",
+          "show": "Two numbers are *not enough*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज हम three dimensions में कदम रखते हैं: axes, coordinate planes, आठ octants, और space में दो points के बीच की दूरी।",
+          "show": "Geometry in *3D*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Three planes, three axes",
+      "data": {
+        "view": [
+          1180,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                227.7,
+                445.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                215.4,
+                456.2
+              ],
+              [
+                222.5,
+                439.7
+              ],
+              [
+                232.8,
+                452.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                404.2,
+                297.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 197.4,
+            "y": 482.2,
+            "t": "X",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                655.0,
+                360.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                671.0,
+                360.0
+              ],
+              [
+                655.0,
+                368.0
+              ],
+              [
+                655.0,
+                352.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                187.0,
+                360.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 693.0,
+            "y": 368.0,
+            "t": "Y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                330.0,
+                51.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                35.5
+              ],
+              [
+                338.0,
+                51.5
+              ],
+              [
+                322.0,
+                51.5
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                330.0,
+                437.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 352.0,
+            "y": 43.5,
+            "t": "Z",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 312,
+            "y": 348,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                605.0,
+                360.0
+              ],
+              [
+                503.9,
+                444.8
+              ],
+              [
+                228.9,
+                444.8
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 1,
+            "op": 0.9
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                605.0,
+                360.0
+              ],
+              [
+                605.0,
+                112.5
+              ],
+              [
+                330.0,
+                112.5
+              ]
+            ],
+            "fill": "#7ee78722",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 0.9
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                228.9,
+                444.8
+              ],
+              [
+                228.9,
+                197.3
+              ],
+              [
+                330.0,
+                112.5
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 0.9
+          },
+          {
+            "k": "text",
+            "x": 460.6,
+            "y": 426.6,
+            "t": "XY-plane",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 528.0,
+            "y": 162.0,
+            "t": "YZ-plane",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 214.9,
+            "y": 229.9,
+            "t": "ZX-plane",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 120,
+            "t": "+z: above the XY-plane",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 170,
+            "t": "+y: right of the ZX-plane",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 220,
+            "t": "+x: in front of the YZ-plane",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "तीन planes लो जो एक point O पर मिलते हैं, हर एक बाकी दोनों पर perpendicular। ये तीन lines पर cross करते हैं: x, y और z axes, जो भी आपस में perpendicular हैं। O origin है।",
+          "show": "Three perpendicular *axes*",
+          "tone": "key"
+        },
+        {
+          "say": "ये planes ख़ुद coordinate planes हैं: X Y plane, Y Z plane, और Z X plane।",
+          "show": "Three *coordinate planes*"
+        },
+        {
+          "say": "Signs ऐसे चलते हैं: X Y plane के ऊपर की दूरियाँ positive, और नीचे negative। Z X plane के right में, y positive है। Y Z plane के सामने, x positive है।",
+          "show": "Which side is *positive*?"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Coordinates of a point",
+      "data": {
+        "view": [
+          1180,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                227.7,
+                445.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                215.4,
+                456.2
+              ],
+              [
+                222.5,
+                439.7
+              ],
+              [
+                232.8,
+                452.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 197.4,
+            "y": 482.2,
+            "t": "X",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                655.0,
+                360.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                671.0,
+                360.0
+              ],
+              [
+                655.0,
+                368.0
+              ],
+              [
+                655.0,
+                352.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 693.0,
+            "y": 368.0,
+            "t": "Y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                330.0,
+                51.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                35.5
+              ],
+              [
+                338.0,
+                51.5
+              ],
+              [
+                322.0,
+                51.5
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 352.0,
+            "y": 43.5,
+            "t": "Z",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                482.6,
+                141.6
+              ],
+              [
+                482.6,
+                416.6
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 482.6,
+            "y": 141.6,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 498.6,
+            "y": 133.6,
+            "t": "P",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 482.6,
+            "y": 416.6,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 496.6,
+            "y": 446.6,
+            "t": "M",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                482.6,
+                416.6
+              ],
+              [
+                262.6,
+                416.6
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 262.6,
+            "y": 416.6,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 250.6,
+            "y": 424.6,
+            "t": "L",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                360.0
+              ],
+              [
+                262.6,
+                416.6
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262.6,
+                416.6
+              ],
+              [
+                482.6,
+                416.6
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                482.6,
+                416.6
+              ],
+              [
+                482.6,
+                141.6
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 120,
+            "t": "OL = x,  LM = y,  MP = z",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 175,
+            "t": "P(x, y, z)",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                85.0
+              ],
+              [
+                262.6,
+                141.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                85.0
+              ],
+              [
+                550.0,
+                85.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550.0,
+                360.0
+              ],
+              [
+                550.0,
+                85.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550.0,
+                85.0
+              ],
+              [
+                482.6,
+                141.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262.6,
+                141.6
+              ],
+              [
+                482.6,
+                141.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262.6,
+                416.6
+              ],
+              [
+                262.6,
+                141.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550.0,
+                360.0
+              ],
+              [
+                482.6,
+                416.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 2,
+            "line": 3
+          },
+          {
+            "k": "dot",
+            "x": 262.6,
+            "y": 141.6,
+            "color": "#4fd1ff",
+            "line": 3,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 248.6,
+            "y": 135.6,
+            "t": "F",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 3,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 260,
+            "t": "P = (2, 4, 5)",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 3,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 310,
+            "t": "F = (2, 0, 5)",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 3,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब space में कोई भी point P लो। P से X Y plane पर perpendicular गिराओ, और उसके foot को M कहो।",
+          "show": "Drop P to the *XY-plane*"
+        },
+        {
+          "say": "M से x-axis पर perpendicular खींचो, जो उसे L पर मिले।",
+          "show": "From M to the *x-axis*"
+        },
+        {
+          "say": "तब O L है x, L M है y, और M P है z। ये तीन numbers P के coordinates हैं, ordered triplet x, y, z की तरह लिखे जाते हैं। हर point से एक triplet मिलता है, और हर triplet से एक point।",
+          "show": "P(x, y, z)",
+          "tone": "key"
+        },
+        {
+          "say": "दूसरा नज़रिया: P से होकर, coordinate planes के parallel planes एक box बनाते हैं। अगर P है दो, चार, पाँच, तो उस box का corner F, Z X plane में है, तो उसका y zero है: F है दो, zero, पाँच।",
+          "show": "F = (2, 0, 5)"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "On an axis or a plane",
+      "data": {
+        "headers": [
+          "Where",
+          "Coordinates"
+        ],
+        "rows": [
+          [
+            "Origin",
+            "(0, 0, 0)"
+          ],
+          [
+            "x-axis",
+            "(x, 0, 0)"
+          ],
+          [
+            "y-axis",
+            "(0, y, 0)"
+          ],
+          [
+            "z-axis",
+            "(0, 0, z)"
+          ],
+          [
+            "YZ-plane",
+            "(0, y, z)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो x, y और z बस Y Z, Z X और X Y planes से दूरियाँ हैं। इससे ख़ास points आसान हो जाते हैं: origin है zero, zero, zero।",
+          "show": "Origin: *(0, 0, 0)*"
+        },
+        {
+          "say": "x-axis पर point ऐसा दिखता है: x, zero, zero, और बाकी axes पर भी ऐसा ही। Y Z plane में point का x zero होता है, तो वो दिखता है zero, y, z।",
+          "show": "On the x-axis: *(x, 0, 0)*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Eight octants",
+      "data": {
+        "headers": [
+          "Octant",
+          "x",
+          "y",
+          "z"
+        ],
+        "rows": [
+          [
+            "I",
+            "+",
+            "+",
+            "+"
+          ],
+          [
+            "II",
+            "−",
+            "+",
+            "+"
+          ],
+          [
+            "III",
+            "−",
+            "−",
+            "+"
+          ],
+          [
+            "IV",
+            "+",
+            "−",
+            "+"
+          ],
+          [
+            "V",
+            "+",
+            "+",
+            "−"
+          ],
+          [
+            "VI",
+            "−",
+            "+",
+            "−"
+          ],
+          [
+            "VII",
+            "−",
+            "−",
+            "−"
+          ],
+          [
+            "VIII",
+            "+",
+            "−",
+            "−"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "footer": "(−3, 1, 2): octant II;   (−3, 1, −2): octant VI",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "तीनों coordinate planes space को आठ हिस्सों में काटते हैं, जिन्हें octants कहते हैं, एक से आठ तक numbered। पहले चार में z positive है।",
+          "show": "Space splits into *8 octants*",
+          "tone": "key"
+        },
+        {
+          "say": "Octants पाँच से आठ में z negative है, और x और y के signs पहले वाला pattern ही दोहराते हैं।",
+          "show": "Octants V to VIII: *z negative*"
+        },
+        {
+          "say": "तो signs से octant पता चलता है। Point minus तीन, एक, दो में x negative और y, z positive हैं: octant दो। z को negative करो, minus तीन, एक, minus दो, तो ये octant छह में चला जाता है।",
+          "show": "(−3, 1, 2): II;  (−3, 1, −2): VI",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Distance between two points",
+      "data": {
+        "view": [
+          1180,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                378.5
+              ],
+              [
+                297.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                378.5
+              ],
+              [
+                495.4,
+                378.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                202.5
+              ],
+              [
+                495.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                495.4,
+                378.5
+              ],
+              [
+                495.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                305.0
+              ],
+              [
+                297.4,
+                378.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                305.0
+              ],
+              [
+                385.0,
+                129.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                305.0
+              ],
+              [
+                583.0,
+                305.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                129.0
+              ],
+              [
+                297.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                385.0,
+                129.0
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                583.0,
+                305.0
+              ],
+              [
+                495.4,
+                378.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                583.0,
+                305.0
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                583.0,
+                129.0
+              ],
+              [
+                495.4,
+                202.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                378.5
+              ],
+              [
+                495.4,
+                378.5
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                495.4,
+                378.5
+              ],
+              [
+                583.0,
+                305.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                583.0,
+                305.0
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                495.4,
+                378.5
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                297.4,
+                378.5
+              ],
+              [
+                583.0,
+                129.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 7,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 297.4,
+            "y": 378.5,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 283.4,
+            "y": 388.5,
+            "t": "P",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 495.4,
+            "y": 378.5,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 501.4,
+            "y": 416.5,
+            "t": "A",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 583.0,
+            "y": 305.0,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 597.0,
+            "y": 335.0,
+            "t": "N",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 583.0,
+            "y": 129.0,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 597.0,
+            "y": 119.0,
+            "t": "Q",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 110,
+            "t": "PA = y₂ − y₁",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 155,
+            "t": "AN = x₂ − x₁",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 200,
+            "t": "NQ = z₂ − z₁",
+            "color": "#b48cff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 270,
+            "t": "PQ² = PA² + AQ²",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 315,
+            "t": "AQ² = AN² + NQ²",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 385,
+            "t": "PQ² = PA² + AN² + NQ²",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो points लो, P जिसके coordinates x one, y one, z one हैं, और Q, x two, y two, z two। इनसे होकर, coordinate planes के parallel planes एक box बनाते हैं जिसका diagonal P Q है।",
+          "show": "PQ: diagonal of a *box*"
+        },
+        {
+          "say": "Angle P A Q right angle है, तो P Q square बराबर P A square plus A Q square। Triangle A N Q भी right angled है, तो A Q square बराबर A N square plus N Q square।",
+          "show": "Two *right triangles*"
+        },
+        {
+          "say": "इन्हें मिलाओ, तो P Q square है P A square plus A N square plus N Q square, और ये edges बस y, x और z के अंतर हैं।",
+          "show": "PQ² = PA² + AN² + NQ²",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The distance formula",
+      "data": {
+        "formula": "PQ = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)",
+        "size": 66,
+        "terms": [
+          [
+            "From the origin",
+            "OQ = √(x₂² + y₂² + z₂²)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो ये रहा space में दो points के बीच की दूरी।",
+          "show": "Distance in *3D*"
+        },
+        {
+          "say": "P Q बराबर square root of: x two minus x one का square, plus y two minus y one का square, plus z two minus z one का square।",
+          "show": "PQ = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)",
+          "tone": "key"
+        },
+        {
+          "say": "अगर P origin हो, तो ये बस x square plus y square plus z square का square root बन जाता है।",
+          "show": "From the origin: *√(x² + y² + z²)*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Try it",
+      "data": {
+        "bullets": [
+          "P(1, −3, 4),  Q(−4, 1, 2)",
+          "(−4 − 1)² + (1 + 3)² + (2 − 4)²",
+          "= 25 + 16 + 4 = 45",
+          "PQ = √45 = 3√5 units"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "P, एक, minus तीन, चार, और Q, minus चार, एक, दो, के बीच की दूरी निकालो। अंतर हैं minus पाँच, चार और minus दो।",
+          "show": "Differences: *−5, 4, −2*"
+        },
+        {
+          "say": "Square करके जोड़ो: पच्चीस plus सोलह plus चार है पैंतालीस। तो P Q है root पैंतालीस, यानी तीन root पाँच units।",
+          "show": "PQ = √45 = *3√5*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Are they on one line?",
+      "data": {
+        "bullets": [
+          "PQ = √(9 + 1 + 4) = √14",
+          "QR = √(36 + 4 + 16) = 2√14",
+          "PR = √(81 + 9 + 36) = 3√14",
+          "PQ + QR = PR:  collinear"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "क्या points P, minus दो, तीन, पाँच, Q, एक, दो, तीन, और R, सात, zero, minus एक, collinear हैं, यानी एक straight line पर?",
+          "show": "Three points: *one line*?",
+          "tone": "question"
+        },
+        {
+          "say": "Formula तीन बार लगाओ। P Q है root चौदह। Q R है root छप्पन, यानी दो root चौदह। और P R है root एक सौ छब्बीस, यानी तीन root चौदह।",
+          "show": "√14,  2√14,  3√14"
+        },
+        {
+          "say": "क्योंकि P Q plus Q R बराबर P R, Q, P से R के straight रास्ते पर है। तीनों points collinear हैं।",
+          "show": "PQ + QR = PR → *collinear*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "x, y, z axes;  XY, YZ, ZX planes",
+          "8 octants, decided by the signs",
+          "P(x, y, z): distances from YZ, ZX, XY planes",
+          "PQ = √(Δx² + Δy² + Δz²)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Space में हम तीन perpendicular axes और तीन coordinate planes use करते हैं, जो space को आठ octants में बाँटते हैं। Point एक triplet x, y, z है: Y Z, Z X और X Y planes से उसकी दूरियाँ। और दो points के बीच की दूरी है x, y और z के अंतरों के squares के जोड़ का square root।",
+          "show": "3D basics, *at a glance*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे, हम calculus शुरू करते हैं limits से: जब x किसी value के और पास, और पास जाता है तब क्या होता है।",
+          "show": "Next: *limits*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-11-01-EN"
+}

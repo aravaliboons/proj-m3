@@ -1,0 +1,1114 @@
+{
+  "id": "M11-12-03-HI",
+  "format": "long",
+  "title": "ठीक दो second पर गिरती चीज़ कितनी तेज़? Derivative की जड़",
+  "sources": [
+    "NCERT Mathematics Class XI, Limits and Derivatives (kemh112, Reprint 2026-27): 12.2 intuitive idea of derivatives: a body dropped from a tall cliff covers s = 4.9 t^2 metres in t seconds; s(2) = 19.6 m; average velocity in the first two seconds (19.6 - 0)/(2 - 0) = 9.8 m/s; between t = 1 and 2: 14.7 m/s; Table 12.2 (t1 to 2): t1 = 0, 1, 1.5, 1.8, 1.9, 1.95, 1.99 -> v = 9.8, 14.7, 17.15, 18.62, 19.11, 19.355, 19.551; Table 12.3 (2 to t2): t2 = 4, 3, 2.5, 2.2, 2.1, 2.05, 2.01 -> v = 29.4, 24.5, 22.05, 20.58, 20.09, 19.845, 19.649; the velocity at t = 2 is between 19.551 m/s and 19.649 m/s (instantaneous velocity); velocity is the rate of change of displacement; the derivative of s = 4.9t^2 at t = 2 is between 19.551 and 19.649; instantaneous velocity = slope of the tangent to the curve s = 4.9t^2 at t = 2; 12.5 Definition 1: derivative of f at a = lim h->0 (f(a + h) - f(a))/h provided the limit exists, denoted f'(a); Example 5: f(x) = 3x, f'(2) = 3; Example 8: derivative of a constant function is zero; geometric interpretation: P(a, f(a)), Q(a + h, f(a + h)), the ratio is the slope of the chord PQ, as h -> 0, Q tends to P and the chord PQ tends to the tangent at P, f'(a) = tan(theta); Definition 2: f'(x) = lim h->0 (f(x + h) - f(x))/h, first principle of derivative; notations d/dx f(x), dy/dx, D(f(x)); Example 10: derivative of x^2 = lim (h + 2x) = 2x; Example 12: f(x) = 1/x, f'(x) = lim -1/(x(x + h)) = -1/x^2"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Speed at one instant",
+      "data": {
+        "emoji": "⏱️"
+      },
+      "lines": [
+        {
+          "say": "ऊँची चट्टान से गिराई गई चीज़ t seconds में चार point नौ t square metre गिरती है। ठीक दो seconds पर ये कितनी तेज़ है? एक पल का कोई time length नहीं होता, तो एक पल पर speed का मतलब ही क्या है?",
+          "show": "Speed at *exactly* t = 2?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। ये lesson derivative बनाता है: average speeds से, tangent के slope तक, और एक ऐसी definition तक जिसे तुम calculate कर सको।",
+          "show": "What a *derivative* is"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Averages that end at two",
+      "data": {
+        "headers": [
+          "From t₁ to 2 s",
+          "Average velocity (m/s)"
+        ],
+        "rows": [
+          [
+            "t₁ = 0",
+            "9.8"
+          ],
+          [
+            "t₁ = 1",
+            "14.7"
+          ],
+          [
+            "t₁ = 1.5",
+            "17.15"
+          ],
+          [
+            "t₁ = 1.9",
+            "19.11"
+          ],
+          [
+            "t₁ = 1.95",
+            "19.355"
+          ],
+          [
+            "t₁ = 1.99",
+            "19.551"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो seconds पर चीज़ उन्नीस point छह metre गिर चुकी है। तो पहले दो seconds में इसकी average velocity है उन्नीस point छह बटा दो: नौ point आठ metre per second।",
+          "show": "0 to 2 s:  *9.8 m/s*"
+        },
+        {
+          "say": "एक और दो seconds के बीच, ये चार point नौ से उन्नीस point छह metre तक गिरती है, average चौदह point सात metre per second।",
+          "show": "1 to 2 s:  *14.7 m/s*"
+        },
+        {
+          "say": "Interval को छोटा करते जाओ ताकि वो दो seconds पर ख़त्म हो। Averages बढ़ते हैं: उन्नीस point एक एक, उन्नीस point तीन पाँच पाँच, और एक point नौ नौ seconds से, उन्नीस point पाँच पाँच एक।",
+          "show": "Creeping up to *19.551*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Averages that start at two",
+      "data": {
+        "headers": [
+          "From 2 s to t₂",
+          "Average velocity (m/s)"
+        ],
+        "rows": [
+          [
+            "t₂ = 4",
+            "29.4"
+          ],
+          [
+            "t₂ = 3",
+            "24.5"
+          ],
+          [
+            "t₂ = 2.1",
+            "20.09"
+          ],
+          [
+            "t₂ = 2.05",
+            "19.845"
+          ],
+          [
+            "t₂ = 2.01",
+            "19.649"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "footer": "At t = 2:  between 19.551 and 19.649 m/s",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "अब दो seconds से शुरू करो और थोड़ा बाद ख़त्म करो। दो से चार seconds तक, average है उनतीस point चार। Interval छोटा करो, तो averages गिरते हैं: बीस point zero नौ, उन्नीस point आठ चार पाँच, और दो से दो point zero एक तक, उन्नीस point छह चार नौ।",
+          "show": "Falling to *19.649*"
+        },
+        {
+          "say": "तो ठीक दो seconds पर velocity, उन्नीस point पाँच पाँच एक और उन्नीस point छह चार नौ metre per second के बीच दबी है। ये है instantaneous velocity, उस पल पर distance के बदलने की rate: t बराबर दो पर चार point नौ t square का derivative।",
+          "show": "Instantaneous velocity = *derivative*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "From chord to tangent",
+      "data": {
+        "view": [
+          1180,
+          520
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                120.0,
+                470.0
+              ],
+              [
+                604.0,
+                470.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620.0,
+                470.0
+              ],
+              [
+                604.0,
+                478.0
+              ],
+              [
+                604.0,
+                462.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                160.0,
+                500.0
+              ],
+              [
+                160.0,
+                16.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160.0,
+                0.0
+              ],
+              [
+                168.0,
+                16.0
+              ],
+              [
+                152.0,
+                16.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 620.0,
+            "y": 510.0,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 146.0,
+            "y": 16.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                160.0,
+                432.5
+              ],
+              [
+                163.3,
+                432.5
+              ],
+              [
+                166.7,
+                432.4
+              ],
+              [
+                170.0,
+                432.3
+              ],
+              [
+                173.3,
+                432.1
+              ],
+              [
+                176.7,
+                431.9
+              ],
+              [
+                180.0,
+                431.6
+              ],
+              [
+                183.3,
+                431.3
+              ],
+              [
+                186.7,
+                430.9
+              ],
+              [
+                190.0,
+                430.5
+              ],
+              [
+                193.3,
+                430.0
+              ],
+              [
+                196.7,
+                429.5
+              ],
+              [
+                200.0,
+                428.9
+              ],
+              [
+                203.3,
+                428.3
+              ],
+              [
+                206.7,
+                427.6
+              ],
+              [
+                210.0,
+                426.9
+              ],
+              [
+                213.3,
+                426.1
+              ],
+              [
+                216.7,
+                425.3
+              ],
+              [
+                220.0,
+                424.4
+              ],
+              [
+                223.3,
+                423.5
+              ],
+              [
+                226.7,
+                422.5
+              ],
+              [
+                230.0,
+                421.5
+              ],
+              [
+                233.3,
+                420.4
+              ],
+              [
+                236.7,
+                419.3
+              ],
+              [
+                240.0,
+                418.1
+              ],
+              [
+                243.3,
+                416.9
+              ],
+              [
+                246.7,
+                415.6
+              ],
+              [
+                250.0,
+                414.3
+              ],
+              [
+                253.3,
+                412.9
+              ],
+              [
+                256.7,
+                411.5
+              ],
+              [
+                260.0,
+                410.0
+              ],
+              [
+                263.3,
+                408.5
+              ],
+              [
+                266.7,
+                406.9
+              ],
+              [
+                270.0,
+                405.3
+              ],
+              [
+                273.3,
+                403.6
+              ],
+              [
+                276.7,
+                401.9
+              ],
+              [
+                280.0,
+                400.1
+              ],
+              [
+                283.3,
+                398.3
+              ],
+              [
+                286.7,
+                396.4
+              ],
+              [
+                290.0,
+                394.5
+              ],
+              [
+                293.3,
+                392.5
+              ],
+              [
+                296.7,
+                390.5
+              ],
+              [
+                300.0,
+                388.4
+              ],
+              [
+                303.3,
+                386.3
+              ],
+              [
+                306.7,
+                384.1
+              ],
+              [
+                310.0,
+                381.9
+              ],
+              [
+                313.3,
+                379.6
+              ],
+              [
+                316.7,
+                377.3
+              ],
+              [
+                320.0,
+                374.9
+              ],
+              [
+                323.3,
+                372.5
+              ],
+              [
+                326.7,
+                370.0
+              ],
+              [
+                330.0,
+                367.5
+              ],
+              [
+                333.3,
+                364.9
+              ],
+              [
+                336.7,
+                362.3
+              ],
+              [
+                340.0,
+                359.6
+              ],
+              [
+                343.3,
+                356.9
+              ],
+              [
+                346.7,
+                354.1
+              ],
+              [
+                350.0,
+                351.3
+              ],
+              [
+                353.3,
+                348.4
+              ],
+              [
+                356.7,
+                345.5
+              ],
+              [
+                360.0,
+                342.5
+              ],
+              [
+                363.3,
+                339.5
+              ],
+              [
+                366.7,
+                336.4
+              ],
+              [
+                370.0,
+                333.3
+              ],
+              [
+                373.3,
+                330.1
+              ],
+              [
+                376.7,
+                326.9
+              ],
+              [
+                380.0,
+                323.6
+              ],
+              [
+                383.3,
+                320.3
+              ],
+              [
+                386.7,
+                316.9
+              ],
+              [
+                390.0,
+                313.5
+              ],
+              [
+                393.3,
+                310.0
+              ],
+              [
+                396.7,
+                306.5
+              ],
+              [
+                400.0,
+                302.9
+              ],
+              [
+                403.3,
+                299.3
+              ],
+              [
+                406.7,
+                295.6
+              ],
+              [
+                410.0,
+                291.9
+              ],
+              [
+                413.3,
+                288.1
+              ],
+              [
+                416.7,
+                284.3
+              ],
+              [
+                420.0,
+                280.4
+              ],
+              [
+                423.3,
+                276.5
+              ],
+              [
+                426.7,
+                272.5
+              ],
+              [
+                430.0,
+                268.5
+              ],
+              [
+                433.3,
+                264.4
+              ],
+              [
+                436.7,
+                260.3
+              ],
+              [
+                440.0,
+                256.1
+              ],
+              [
+                443.3,
+                251.9
+              ],
+              [
+                446.7,
+                247.6
+              ],
+              [
+                450.0,
+                243.3
+              ],
+              [
+                453.3,
+                238.9
+              ],
+              [
+                456.7,
+                234.5
+              ],
+              [
+                460.0,
+                230.0
+              ],
+              [
+                463.3,
+                225.5
+              ],
+              [
+                466.7,
+                220.9
+              ],
+              [
+                470.0,
+                216.3
+              ],
+              [
+                473.3,
+                211.6
+              ],
+              [
+                476.7,
+                206.9
+              ],
+              [
+                480.0,
+                202.1
+              ],
+              [
+                483.3,
+                197.3
+              ],
+              [
+                486.7,
+                192.4
+              ],
+              [
+                490.0,
+                187.5
+              ],
+              [
+                493.3,
+                182.5
+              ],
+              [
+                496.7,
+                177.5
+              ],
+              [
+                500.0,
+                172.4
+              ],
+              [
+                503.3,
+                167.3
+              ],
+              [
+                506.7,
+                162.1
+              ],
+              [
+                510.0,
+                156.9
+              ],
+              [
+                513.3,
+                151.6
+              ],
+              [
+                516.7,
+                146.3
+              ],
+              [
+                520.0,
+                140.9
+              ],
+              [
+                523.3,
+                135.5
+              ],
+              [
+                526.7,
+                130.0
+              ],
+              [
+                530.0,
+                124.5
+              ],
+              [
+                533.3,
+                118.9
+              ],
+              [
+                536.7,
+                113.3
+              ],
+              [
+                540.0,
+                107.6
+              ],
+              [
+                543.3,
+                101.9
+              ],
+              [
+                546.7,
+                96.1
+              ],
+              [
+                550.0,
+                90.3
+              ],
+              [
+                553.3,
+                84.4
+              ],
+              [
+                556.7,
+                78.5
+              ],
+              [
+                560.0,
+                72.5
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "dot",
+            "x": 280.0,
+            "y": 400.1,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 268.0,
+            "y": 390.1,
+            "t": "P",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                210.0,
+                475.7
+              ],
+              [
+                570.0,
+                86.9
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 520.0,
+            "y": 140.9,
+            "color": "#ff6b6b",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 532.0,
+            "y": 146.9,
+            "t": "Q",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                210.0,
+                458.4
+              ],
+              [
+                460.0,
+                250.2
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 410.0,
+            "y": 291.9,
+            "color": "#b48cff",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 422.0,
+            "y": 297.9,
+            "t": "Q",
+            "color": "#b48cff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                210.0,
+                446.6
+              ],
+              [
+                385.0,
+                330.4
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 335.0,
+            "y": 363.6,
+            "color": "#7ee787",
+            "line": 2,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 345.0,
+            "y": 393.6,
+            "t": "Q",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140.0,
+                475.7
+              ],
+              [
+                560.0,
+                248.9
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 120,
+            "t": "slope of PQ = (f(a + h) − f(a)) / h",
+            "color": "#e8ecff",
+            "size": 24,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 200,
+            "t": "h → 0:  Q slides to P",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 280,
+            "t": "chord → tangent at P",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 700,
+            "y": 340,
+            "t": "f′(a) = tan θ",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये रही picture। y बराबर f of x के graph पर, P लो a, f of a पर, और Q लो a plus h, f of a plus h पर। Ratio f of a plus h minus f of a, बटा h, chord P Q का slope है।",
+          "show": "Ratio = slope of *chord PQ*"
+        },
+        {
+          "say": "अब h को zero की ओर छोटा करो। Q curve पर P की ओर खिसकता है, और chord घूम जाती है।",
+          "show": "h → 0:  Q *slides to P*"
+        },
+        {
+          "say": "Limit में, chord P पर tangent बन जाती है। तो ratio की limit tangent का slope है, tan theta। गिरती चीज़ के लिए, दो seconds पर speed उसके distance-time curve पर वहाँ के tangent का slope है।",
+          "show": "Limit = slope of the *tangent*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Derivative at a point",
+      "data": {
+        "formula": "f′(a) = lim (h→0) [f(a + h) − f(a)] / h",
+        "size": 78,
+        "terms": [
+          [
+            "Measures",
+            "the change in f(x) at a, with respect to x"
+          ],
+          [
+            "Geometry",
+            "slope of the tangent at a"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो इसे official बनाएँ। मान लो f एक real function है और a उसके domain में एक point है।",
+          "show": "f real,  a in its domain"
+        },
+        {
+          "say": "a पर f का derivative है, h tends to zero पर, f of a plus h minus f of a, पूरा बटा h, की limit, बशर्ते ये limit exist करे। इसे लिखते हैं f dash a।",
+          "show": "f′(a) = lim (f(a+h) − f(a)) / h",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Try the definition",
+      "data": {
+        "bullets": [
+          "[3(2 + h) − 3(2)] / h",
+          "= 3h / h = 3",
+          "f(x) = 3:  (3 − 3)/h = 0"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "x बराबर दो पर f of x बराबर तीन x का derivative निकालो। Ratio है तीन गुणा दो plus h, minus तीन गुणा दो, बटा h।",
+          "show": "f(x) = 3x at x = 2"
+        },
+        {
+          "say": "ये है छह plus तीन h minus छह, बटा h: तीन h बटा h, जो तीन है। तो दो पर तीन x का derivative तीन है।",
+          "show": "f′(2) = *3*",
+          "tone": "key"
+        },
+        {
+          "say": "और constant function के लिए, जैसे f of x बराबर तीन, ऊपर हमेशा तीन minus तीन, यानी zero है। तो इसका derivative हर point पर zero है: constant बदलता नहीं।",
+          "show": "Constant → derivative *0*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The first principle",
+      "data": {
+        "formula": "f′(x) = lim (h→0) [f(x + h) − f(x)] / h",
+        "size": 78,
+        "terms": [
+          [
+            "Other notations",
+            "d/dx f(x),  dy/dx,  D(f(x))"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर point x पर derivative निकालो, तो एक नया function मिलता है, f का derivative।",
+          "show": "A whole new *function*"
+        },
+        {
+          "say": "f dash x बराबर h tends to zero पर f of x plus h minus f of x, बटा h, की limit। इसे derivative का first principle कहते हैं।",
+          "show": "f′(x) = lim (f(x+h) − f(x)) / h",
+          "tone": "key"
+        },
+        {
+          "say": "इसके कई नाम हैं: f dash x, d by d x of f of x, या अगर y बराबर f of x हो, तो d y by d x। तुम्हें capital D of f of x भी दिख सकता है।",
+          "show": "Also written *dy/dx*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Derivative of x squared",
+      "data": {
+        "bullets": [
+          "[(x + h)² − x²] / h",
+          "= (2xh + h²) / h = 2x + h",
+          "→ 2x   as h → 0"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "f of x बराबर x square लो। Ratio है x plus h का square, minus x square, बटा h। Expand करो, x square cancel होता है और मिलता है दो x h plus h square, बटा h, जो है दो x plus h।",
+          "show": "= 2x + h"
+        },
+        {
+          "say": "h को zero की ओर ले जाओ, और x square का derivative है दो x।",
+          "show": "d/dx (x²) = *2x*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Derivative of one over x",
+      "data": {
+        "bullets": [
+          "[1/(x + h) − 1/x] / h",
+          "= −h / [h · x(x + h)]",
+          "= −1 / [x(x + h)]  →  −1/x²"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक और: f of x बराबर एक बटा x। Ratio है एक बटा x plus h, minus एक बटा x, पूरा बटा h। Fractions मिलाओ, तो ऊपर बनता है minus h, बटा x गुणा x plus h।",
+          "show": "Combine the *fractions*"
+        },
+        {
+          "say": "h cancel होता है, बचता है minus एक बटा x गुणा x plus h। h tends to zero पर, ये बन जाता है minus एक बटा x square।",
+          "show": "d/dx (1/x) = *−1/x²*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Average → instantaneous rate of change",
+          "Chord → tangent:  f′(a) = tan θ",
+          "f′(x) = lim [f(x + h) − f(x)] / h",
+          "(x²)′ = 2x;   (1/x)′ = −1/x²"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Time intervals को छोटा करते जाने से average velocities एक पल की velocity बन जाती हैं। Geometry में, chord P Q tangent बन जाती है। a पर f का derivative है f of a plus h minus f of a बटा h की limit, और हर x पर ये करने से first principle मिलता है। अब तक के derivatives: constant से zero, x square से दो x, और एक बटा x से minus एक बटा x square।",
+          "show": "Derivatives, *from scratch*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: sum, product और quotient rules, ताकि हर बार first principle न लगाना पड़े।",
+          "show": "Next: *derivative rules*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-12-03-EN"
+}

@@ -1,0 +1,1006 @@
+{
+  "id": "M11-02-01-HI",
+  "format": "long",
+  "title": "दो रंग, तीन चीज़ें: कितने जोड़े? Cartesian Product",
+  "sources": [
+    "NCERT Mathematics Class XI, Relations and Functions (kemh102, Reprint 2026-27): 2.2 A = {red, blue}, B = {b, c, s} (bag, coat, shirt): 6 distinct pairs (red, b), (red, c), (red, s), (blue, b), (blue, c), (blue, s); ordered pair (p, q); P x Q = {(p, q) : p in P, q in Q}; if P or Q is empty, P x Q is empty; A = {DL, MP, KA} (Delhi, Madhya Pradesh, Karnataka), B = {01, 02, 03} licence plate codes: 9 pairs, (DL, 01) is not the same as (01, DL); remarks: ordered pairs equal iff first elements equal and second elements equal; n(A) = p, n(B) = q => n(A x B) = pq; if A or B is infinite (both non-empty) so is A x B; A x A x A = {(a, b, c)}, ordered triplet",
+    "Example 1: (x + 1, y - 2) = (3, 1) -> x = 2, y = 3; Example 2: P = {a, b, c}, Q = {r}: P x Q = {(a, r), (b, r), (c, r)}, Q x P = {(r, a), (r, b), (r, c)}, P x Q != Q x P but same number of elements; Example 3: A = {1, 2, 3}, B = {3, 4}, C = {4, 5, 6}: B n C = {4}, A x (B n C) = {(1, 4), (2, 4), (3, 4)} = (A x B) n (A x C); Example 4: P = {1, 2}, P x P x P has the 8 triplets (1,1,1) ... (2,2,2); Example 5: R x R = {(x, y)} coordinates of points in two dimensional space, R x R x R = {(x, y, z)} points in three-dimensional space; Example 6: A x B = {(p, q), (p, r), (m, q), (m, r)} -> A = {p, m}, B = {q, r}"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Colours meet objects",
+      "data": {
+        "emoji": "🎨"
+      },
+      "lines": [
+        {
+          "say": "तुम्हारे पास दो रंग हैं, red और blue, और तीन चीज़ें: एक bag, एक coat और एक shirt। कितनी अलग-अलग रंगीन चीज़ें बना सकते हो?",
+          "show": "2 colours × 3 objects = *?*",
+          "tone": "question",
+          "audio": "videos/M11-02-01-HI/audio/s00_l00.mp3",
+          "seconds": 10.752
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज का idea ठीक यही गिनता है: ordered pairs, और दो sets का Cartesian product।",
+          "show": "The *Cartesian product*",
+          "audio": "videos/M11-02-01-HI/audio/s00_l01.mp3",
+          "seconds": 11.544
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Pair every colour with every object",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "text",
+            "t": "B →",
+            "x": 230,
+            "y": 80,
+            "size": 32,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A ↓",
+            "x": 120,
+            "y": 80,
+            "size": 32,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "bag  b",
+            "x": 400,
+            "y": 80,
+            "size": 32,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "coat  c",
+            "x": 610,
+            "y": 80,
+            "size": 32,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "shirt  s",
+            "x": 820,
+            "y": 80,
+            "size": 32,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "red",
+            "x": 120,
+            "y": 210,
+            "size": 36,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                200,
+                200
+              ],
+              [
+                900,
+                200
+              ]
+            ],
+            "color": "#b9c3ff55",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "blue",
+            "x": 120,
+            "y": 370,
+            "size": 36,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                200,
+                360
+              ],
+              [
+                900,
+                360
+              ]
+            ],
+            "color": "#b9c3ff55",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                400,
+                130
+              ],
+              [
+                400,
+                420
+              ]
+            ],
+            "color": "#b9c3ff55",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                610,
+                130
+              ],
+              [
+                610,
+                420
+              ]
+            ],
+            "color": "#b9c3ff55",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                820,
+                130
+              ],
+              [
+                820,
+                420
+              ]
+            ],
+            "color": "#b9c3ff55",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 400,
+            "y": 200,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "t": "(red, b)",
+            "x": 400,
+            "y": 248,
+            "size": 26,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 610,
+            "y": 200,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "t": "(red, c)",
+            "x": 610,
+            "y": 248,
+            "size": 26,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 820,
+            "y": 200,
+            "color": "#ff6b6b",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "t": "(red, s)",
+            "x": 820,
+            "y": 248,
+            "size": 26,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 400,
+            "y": 360,
+            "color": "#4fd1ff",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "t": "(blue, b)",
+            "x": 400,
+            "y": 408,
+            "size": 26,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 610,
+            "y": 360,
+            "color": "#4fd1ff",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "t": "(blue, c)",
+            "x": 610,
+            "y": 408,
+            "size": 26,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 820,
+            "y": 360,
+            "color": "#4fd1ff",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "t": "(blue, s)",
+            "x": 820,
+            "y": 408,
+            "size": 26,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "2 × 3 = 6 pairs",
+            "x": 560,
+            "y": 475,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "A × B = {(red, b), (red, c), (red, s), (blue, b), (blue, c), (blue, s)}",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो A है red और blue का set, और B है bag, coat और shirt का set। A को side में नीचे की तरफ़ लिखो और B को ऊपर।",
+          "show": "A = {red, blue},  B = {b, c, s}",
+          "audio": "videos/M11-02-01-HI/audio/s01_l00.mp3",
+          "seconds": 10.08
+        },
+        {
+          "say": "अब हर रंग को हर चीज़ से जोड़ो: red bag, red coat, red shirt, blue bag, blue coat, blue shirt। छह अलग pairs, न ज़्यादा, न कम।",
+          "show": "*6* pairs",
+          "tone": "key",
+          "audio": "videos/M11-02-01-HI/audio/s01_l01.mp3",
+          "seconds": 11.712
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The Cartesian product",
+      "data": {
+        "formula": "P × Q = {(p, q) : p ∈ P, q ∈ Q}",
+        "size": 84,
+        "terms": [
+          [
+            "(p, q)",
+            "ordered pair: order matters"
+          ],
+          [
+            "P or Q = ∅",
+            "P × Q = ∅"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर pair एक ordered pair है: पहले P का element, फिर Q का element, round brackets में लिखा हुआ।",
+          "show": "Ordered pair *(p, q)*",
+          "audio": "videos/M11-02-01-HI/audio/s02_l00.mp3",
+          "seconds": 7.488
+        },
+        {
+          "say": "Cartesian product P cross Q उन सारे ordered pairs का set है जिनका पहला element P से और दूसरा Q से हो। अगर कोई भी set empty है, तो product भी empty है।",
+          "show": "P × Q = {(p, q) : p ∈ P, q ∈ Q}",
+          "tone": "key",
+          "audio": "videos/M11-02-01-HI/audio/s02_l01.mp3",
+          "seconds": 14.832
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Licence plate codes",
+      "data": {
+        "headers": [
+          "State",
+          "01",
+          "02",
+          "03"
+        ],
+        "rows": [
+          [
+            "DL",
+            "(DL, 01)",
+            "(DL, 02)",
+            "(DL, 03)"
+          ],
+          [
+            "MP",
+            "(MP, 01)",
+            "(MP, 02)",
+            "(MP, 03)"
+          ],
+          [
+            "KA",
+            "(KA, 01)",
+            "(KA, 02)",
+            "(KA, 03)"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ],
+        "footer": "Order matters: (DL, 01) ≠ (01, DL)",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "एक और। तीन states, Delhi, Madhya Pradesh और Karnataka, licence plate codes बनाते हैं जो state से शुरू होते हैं और zero one, zero two या zero three पर खत्म।",
+          "show": "3 states × 3 codes",
+          "audio": "videos/M11-02-01-HI/audio/s03_l00.mp3",
+          "seconds": 13.08
+        },
+        {
+          "say": "हर state हर code से जुड़ता है, तो कुल तीन गुणा तीन, नौ codes हैं।",
+          "show": "*9* possible codes",
+          "tone": "key",
+          "audio": "videos/M11-02-01-HI/audio/s03_l01.mp3",
+          "seconds": 6.672
+        },
+        {
+          "say": "और order बहुत ज़रूरी है: code Delhi zero one, zero one Delhi के same नहीं है।",
+          "show": "(DL, 01) ≠ (01, DL)",
+          "tone": "emph",
+          "audio": "videos/M11-02-01-HI/audio/s03_l02.mp3",
+          "seconds": 7.416
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Counting pairs and matching pairs",
+      "data": {
+        "bullets": [
+          "n(A) = p, n(B) = q  ⇒  n(A × B) = pq",
+          "(x + 1, y − 2) = (3, 1)  ⇒  x = 2, y = 3",
+          "P × Q = {(a, r), (b, r), (c, r)}",
+          "Q × P = {(r, a), (r, b), (r, c)}"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "गिनती का rule ये है। अगर A में p elements हैं और B में q elements, तो A cross B में p गुणा q elements हैं। और अगर कोई भी set infinite है, तो product infinite है।",
+          "show": "n(A × B) = p q",
+          "tone": "key",
+          "audio": "videos/M11-02-01-HI/audio/s04_l00.mp3",
+          "seconds": 17.136
+        },
+        {
+          "say": "दो ordered pairs तभी equal हैं जब उनके पहले elements equal हों और दूसरे elements equal हों। तो अगर x plus one, y minus two बराबर तीन, एक, तो x plus one तीन है और y minus two एक है। इससे x बराबर दो और y बराबर तीन।",
+          "show": "(x + 1, y − 2) = (3, 1) → *x = 2, y = 3*",
+          "audio": "videos/M11-02-01-HI/audio/s04_l01.mp3",
+          "seconds": 20.256
+        },
+        {
+          "say": "Order product को भी बदलता है। P बराबर a, b, c और Q बराबर r लो, तो P cross Q में a, r जैसे pairs हैं, जबकि Q cross P में r, a। तो P cross Q, Q cross P के बराबर नहीं, हालाँकि दोनों में तीन elements हैं।",
+          "show": "P × Q ≠ Q × P",
+          "tone": "emph",
+          "audio": "videos/M11-02-01-HI/audio/s04_l02.mp3",
+          "seconds": 20.592
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Products with unions and intersections",
+      "data": {
+        "headers": [
+          "Set",
+          "Elements"
+        ],
+        "rows": [
+          [
+            "B ∩ C",
+            "{4}"
+          ],
+          [
+            "A × (B ∩ C)",
+            "{(1, 4), (2, 4), (3, 4)}"
+          ],
+          [
+            "A × B",
+            "{(1,3), (1,4), (2,3), (2,4), (3,3), (3,4)}"
+          ],
+          [
+            "(A × B) ∩ (A × C)",
+            "{(1, 4), (2, 4), (3, 4)}"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो A है एक, दो, तीन, B है तीन, चार, और C है चार, पाँच, छह। B intersection C सिर्फ़ चार है, तो A cross, B intersection C, है एक-चार, दो-चार और तीन-चार।",
+          "show": "A × (B ∩ C) = {(1,4), (2,4), (3,4)}",
+          "audio": "videos/M11-02-01-HI/audio/s05_l00.mp3",
+          "seconds": 14.856
+        },
+        {
+          "say": "अब A cross B और A cross C अलग-अलग निकालो और उनका intersection लो। दोनों में common pairs फिर से हैं एक-चार, दो-चार और तीन-चार। वही जवाब।",
+          "show": "= (A × B) ∩ (A × C)",
+          "tone": "key",
+          "audio": "videos/M11-02-01-HI/audio/s05_l01.mp3",
+          "seconds": 14.16
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Ordered triplets",
+      "data": {
+        "headers": [
+          "First = 1",
+          "First = 2"
+        ],
+        "rows": [
+          [
+            "(1, 1, 1)",
+            "(2, 1, 1)"
+          ],
+          [
+            "(1, 1, 2)",
+            "(2, 1, 2)"
+          ],
+          [
+            "(1, 2, 1)",
+            "(2, 2, 1)"
+          ],
+          [
+            "(1, 2, 2)",
+            "(2, 2, 2)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "हम तीन sets को भी multiply कर सकते हैं। A cross A cross A, ordered triplets a, b, c से बनता है। P बराबर एक और दो के लिए, P cross P cross P में दो गुणा दो गुणा दो, आठ triplets हैं।",
+          "show": "2 × 2 × 2 = *8* triplets",
+          "tone": "key",
+          "audio": "videos/M11-02-01-HI/audio/s06_l00.mp3",
+          "seconds": 19.32
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "R × R and R × R × R",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                30,
+                348.0
+              ],
+              [
+                465,
+                348.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                465,
+                348.0
+              ],
+              [
+                439.4,
+                359.2
+              ],
+              [
+                439.4,
+                336.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                106.7,
+                430
+              ],
+              [
+                106.7,
+                35
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                106.7,
+                35
+              ],
+              [
+                117.9,
+                60.6
+              ],
+              [
+                95.5,
+                60.6
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 460,
+            "y": 388.0,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "y",
+            "x": 132.7,
+            "y": 55,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 306.7,
+            "y": 204.0,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "t": "(x, y)",
+            "x": 306.7,
+            "y": 184.0,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                306.7,
+                348.0
+              ],
+              [
+                306.7,
+                204.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                106.7,
+                204.0
+              ],
+              [
+                306.7,
+                204.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "t": "R × R: the plane",
+            "x": 240,
+            "y": 480,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                300
+              ],
+              [
+                930,
+                300
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                930,
+                300
+              ],
+              [
+                904.4,
+                311.2
+              ],
+              [
+                904.4,
+                288.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                300
+              ],
+              [
+                700,
+                60
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                700,
+                60
+              ],
+              [
+                711.2,
+                85.6
+              ],
+              [
+                688.8,
+                85.6
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                300
+              ],
+              [
+                560,
+                440
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                560,
+                440
+              ],
+              [
+                570.2,
+                414.0
+              ],
+              [
+                586.0,
+                429.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "y",
+            "x": 945,
+            "y": 315,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "z",
+            "x": 715,
+            "y": 55,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 540,
+            "y": 455,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 820,
+            "y": 200,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "t": "(x, y, z)",
+            "x": 840,
+            "y": 180,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                820,
+                200
+              ],
+              [
+                820,
+                360
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                820,
+                360
+              ],
+              [
+                700,
+                300
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "t": "R × R × R: space",
+            "x": 740,
+            "y": 480,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "R × R = {(x, y) : x, y ∈ R}",
+            "line": 0
+          },
+          {
+            "t": "R × R × R = {(x, y, z) : x, y, z ∈ R}",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब real numbers R लो। R cross R, real numbers के सारे pairs x, y का set है: plane के हर point के coordinates।",
+          "show": "R × R: points of the *plane*",
+          "tone": "key",
+          "audio": "videos/M11-02-01-HI/audio/s07_l00.mp3",
+          "seconds": 11.4
+        },
+        {
+          "say": "और R cross R cross R, सारे triplets x, y, z का set है: three-dimensional space के हर point के coordinates।",
+          "show": "R × R × R: *3D space*",
+          "tone": "key",
+          "audio": "videos/M11-02-01-HI/audio/s07_l01.mp3",
+          "seconds": 10.128
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Working backwards",
+      "data": {
+        "bullets": [
+          "A × B = {(p, q), (p, r), (m, q), (m, r)}",
+          "A = set of first elements = {p, m}",
+          "B = set of second elements = {q, r}"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "क्या उल्टा चल सकते हैं? अगर A cross B है p-q, p-r, m-q, m-r, तो A पहले elements का set है, p और m, और B दूसरे elements का set है, q और r।",
+          "show": "First elements → A,  second → *B*",
+          "audio": "videos/M11-02-01-HI/audio/s08_l00.mp3",
+          "seconds": 13.968
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "A × B = {(a, b) : a ∈ A, b ∈ B}",
+          "n(A × B) = n(A) · n(B)",
+          "(a, b) = (x, y) ⇔ a = x and b = y",
+          "In general A × B ≠ B × A",
+          "R × R: plane;  R × R × R: space"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "जल्दी से recap। A cross B उन सारे ordered pairs a, b का set है जहाँ a, A से और b, B से है। इसका size p गुणा q है। Order मायने रखता है, तो A cross B आमतौर पर B cross A से अलग होता है। और R cross R plane है, जबकि R cross R cross R space।",
+          "show": "Pairs, counted and *ordered*",
+          "tone": "quick",
+          "audio": "videos/M11-02-01-HI/audio/s09_l00.mp3",
+          "seconds": 23.088
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे, हम product में से खास pairs चुनेंगे, और relations और functions से मिलेंगे।",
+          "show": "Next: *relations* and *functions*",
+          "audio": "videos/M11-02-01-HI/audio/s10_l00.mp3",
+          "seconds": 6.648
+        },
+        {
+          "say": "Comments में बताओ: अगला कौन सा topic चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-02-01-HI/audio/s10_l01.mp3",
+          "seconds": 8.832
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-02-01-EN"
+}

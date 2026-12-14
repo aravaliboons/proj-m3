@@ -1,0 +1,520 @@
+{
+  "id": "M11-06-03-HI",
+  "format": "long",
+  "title": "XY और YX एक ही Team? Combinations में Order की छुट्टी",
+  "sources": [
+    "NCERT Mathematics Class XI, Permutations and Combinations (kemh106, Reprint 2026-27): 6.4 combinations: lawn tennis players X, Y, Z, team of 2: XY, YZ, ZX, only 3 ways, order not important; handshakes among 12 persons = combinations of 12 things taken 2 at a time; chords joining 7 points on a circle; A, B, C, D taken 2: AB, AC, AD, BC, BD, CD, 4C2 = 6, each gives 2! permutations, 4P2 = 4C2 x 2!; 5 objects taken 3: 5P3 = 5C3 x 3!; Theorem 5 nPr = nCr x r!; nCr = n!/(r!(n - r)!), nCn = 1, nC0 = 1 defined (selecting nothing = leaving all behind, one way); nC(n - r) = nCr (selecting r = rejecting n - r); nCa = nCb => a = b or a = n - b; Theorem 6 nCr + nC(r - 1) = (n + 1)Cr; Example 17 nC9 = nC8 -> n = 17, nC17 = 1; Example 18 committee of 3 from 2 men and 3 women: 5C3 = 10, 1 man and 2 women: 2C1 x 3C2 = 6; Example 19 4 cards from 52: 52C4 = 270725, same suit 4 x 13C4 = 2860, four different suits 13^4, face cards 12C4 = 495, two red two black (26C2)^2 = 105625, same colour 2 x 26C4 = 29900; Example 20 INVOLUTE, 3 vowels of 4 (4C3 = 4) and 2 consonants of 4 (4C2 = 6): 24 combinations, each arranged 5! ways: 2880"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Is XY the same team as YX?",
+      "data": {
+        "emoji": "🎾"
+      },
+      "lines": [
+        {
+          "say": "तीन tennis players, X, Y और Z में से दो की team बनानी है। क्या team X और Y, team Y और X से अलग है? बिल्कुल नहीं। तो teams सिर्फ़ तीन हैं, छह नहीं।",
+          "show": "XY = YX:  *order doesn't matter*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज हम ऐसे selections गिनेंगे जिनमें order मायने नहीं रखता: combinations।",
+          "show": "Combinations: *nCr*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Selections, not arrangements",
+      "data": {
+        "items": [
+          {
+            "k": "dot",
+            "x": 250,
+            "y": 390,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 16
+          },
+          {
+            "k": "dot",
+            "x": 750,
+            "y": 390,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 16
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 90,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 16
+          },
+          {
+            "k": "text",
+            "x": 210,
+            "y": 402,
+            "t": "X",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 790,
+            "y": 402,
+            "t": "Y",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 60,
+            "t": "Z",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                390
+              ],
+              [
+                750,
+                390
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                750,
+                390
+              ],
+              [
+                500,
+                90
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                90
+              ],
+              [
+                250,
+                390
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 440,
+            "t": "XY",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 670,
+            "y": 230,
+            "t": "YZ",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 230,
+            "t": "ZX",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 300,
+            "t": "3 teams",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 2
+          }
+        ],
+        "view": [
+          1000,
+          470
+        ],
+        "tags": [
+          {
+            "t": "Teams: XY, YZ, ZX",
+            "line": 1
+          },
+          {
+            "t": "12 people shaking hands:  combinations of 12 taken 2",
+            "line": 2,
+            "color": "#7ee787"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर team, तीन में से दो players चुनने का एक तरीका है।",
+          "show": "Choose 2 of 3"
+        },
+        {
+          "say": "तीन teams हैं X Y, Y Z और Z X। ऐसे हर selection को combination कहते हैं, और combination में order ज़रूरी नहीं होता।",
+          "show": "A *combination*: order not important",
+          "tone": "key"
+        },
+        {
+          "say": "यही idea handshakes भी गिनता है: अगर बारह लोग बाकी सबसे हाथ मिलाएँ, तो X का Y से हाथ मिलाना वही handshake है जो Y का X से। और circle पर सात points को जोड़ों में मिलाकर chords बनाना भी combination की गिनती है।",
+          "show": "Handshakes, chords: *combinations*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Choosing versus arranging",
+      "data": {
+        "headers": [
+          "Selection",
+          "Its arrangements"
+        ],
+        "rows": [
+          [
+            "AB",
+            "AB, BA"
+          ],
+          [
+            "AC",
+            "AC, CA"
+          ],
+          [
+            "AD",
+            "AD, DA"
+          ],
+          [
+            "BC",
+            "BC, CB"
+          ],
+          [
+            "BD",
+            "BD, DB"
+          ],
+          [
+            "CD",
+            "CD, DC"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "footer": "6 selections × 2! = 12 arrangements"
+      },
+      "lines": [
+        {
+          "say": "चार objects लो, A, B, C और D, दो-दो करके। Selections के रूप में छह हैं: A B, A C, A D, B C, B D और C D। तो चार C दो, छह है।",
+          "show": "⁴C₂ = 6 selections"
+        },
+        {
+          "say": "दो का हर selection दो factorial तरीकों से arrange हो सकता है, A B और B A। तो arrangements हैं छह गुणा दो, बारह, जो बिल्कुल चार P दो है।",
+          "show": "⁴P₂ = ⁴C₂ × 2! = 12",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The combination formula",
+      "data": {
+        "formula": "ⁿCᵣ = n! / (r! (n − r)!)",
+        "size": 96,
+        "terms": [
+          [
+            "Link",
+            "ⁿPᵣ = ⁿCᵣ × r!"
+          ],
+          [
+            "Choose all",
+            "ⁿCₙ = 1"
+          ],
+          [
+            "Choose none",
+            "ⁿC₀ = 1"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये हर बार चलता है। r objects का हर combination r factorial तरीकों से फिर से arrange हो सकता है, तो n P r बराबर n C r गुणा r factorial।",
+          "show": "ⁿPᵣ = ⁿCᵣ × r!",
+          "tone": "key"
+        },
+        {
+          "say": "r factorial से भाग दो: n C r बराबर n factorial, बटा r factorial गुणा n minus r factorial। सारे n चुनना एक तरीका है, और कुछ भी न चुनना, सब कुछ छोड़ देना, वो भी एक तरीका है, तो n C zero एक है।",
+          "show": "ⁿCᵣ = n! / (r! (n − r)!)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Handy properties",
+      "data": {
+        "headers": [
+          "Property",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "ⁿCₙ₋ᵣ = ⁿCᵣ",
+            "choosing r = rejecting n − r"
+          ],
+          [
+            "ⁿC₉ = ⁿC₈",
+            "9 + 8 = n, so n = 17"
+          ],
+          [
+            "ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ",
+            "neighbours add up"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "n में से r objects चुनना, बाकी n minus r को reject करने के बराबर है। तो n C, n minus r, बराबर n C r।",
+          "show": "ⁿCₙ₋ᵣ = ⁿCᵣ",
+          "tone": "key"
+        },
+        {
+          "say": "मतलब अगर n C a बराबर n C b, तो या तो a बराबर b, या a plus b बराबर n। जैसे, अगर n C नौ बराबर n C आठ, तो n सत्रह है, और n C सत्रह एक है।",
+          "show": "ⁿC₉ = ⁿC₈  →  n = 17"
+        },
+        {
+          "say": "और पड़ोसी जुड़ते हैं: n C r plus n C, r minus one, बराबर n plus one C r। यही आगे चलकर एक मशहूर triangle बनाएगा।",
+          "show": "ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Forming a committee",
+      "data": {
+        "steps": [
+          {
+            "text": "Any 3 of 5: ⁵C₃ = 10",
+            "line": 0
+          },
+          {
+            "text": "1 man: ²C₁ = 2",
+            "line": 1
+          },
+          {
+            "text": "2 women: ³C₂ = 3",
+            "via": "×",
+            "line": 1
+          },
+          {
+            "text": "6 committees",
+            "via": "=",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो आदमियों और तीन औरतों में से तीन की committee बनानी है। Order मायने नहीं रखता, तो ये है पाँच C तीन: दस committees।",
+          "show": "⁵C₃ = 10"
+        },
+        {
+          "say": "इनमें से कितनी में ठीक एक आदमी और दो औरतें हैं? दो में से एक आदमी, दो C एक तरीकों से, तीन में से दो औरतें, तीन C दो तरीकों से। दो गुणा तीन: छह।",
+          "show": "²C₁ × ³C₂ = *6*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Four cards from a pack",
+      "data": {
+        "headers": [
+          "4 cards that are…",
+          "Ways"
+        ],
+        "rows": [
+          [
+            "any",
+            "⁵²C₄ = 270725"
+          ],
+          [
+            "of the same suit",
+            "4 × ¹³C₄ = 2860"
+          ],
+          [
+            "one from each suit",
+            "13⁴"
+          ],
+          [
+            "face cards",
+            "¹²C₄ = 495"
+          ],
+          [
+            "2 red and 2 black",
+            "(²⁶C₂)² = 105625"
+          ],
+          [
+            "of the same colour",
+            "2 × ²⁶C₄ = 29900"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "बावन cards की pack से चार cards चुनो। बावन C चार है दो लाख सत्तर हज़ार सात सौ पच्चीस।",
+          "show": "⁵²C₄ = 270725"
+        },
+        {
+          "say": "चारों एक ही suit से: चारों suits में से हर एक के लिए तेरह C चार, कुल दो हज़ार आठ सौ साठ। हर suit से एक card: तेरह की power चार।",
+          "show": "Same suit: 2860"
+        },
+        {
+          "say": "सारे face cards: बारह C चार, चार सौ पचानवे। दो लाल और दो काले: छब्बीस C दो का square, एक लाख पाँच हज़ार छह सौ पच्चीस। और सारे एक ही रंग के: छब्बीस C चार का दुगना, उनतीस हज़ार नौ सौ।",
+          "show": "Face cards: ¹²C₄ = 495"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Choose, then arrange",
+      "data": {
+        "steps": [
+          {
+            "text": "Vowels: ⁴C₃ = 4",
+            "line": 1
+          },
+          {
+            "text": "Consonants: ⁴C₂ = 6",
+            "via": "×",
+            "line": 1
+          },
+          {
+            "text": "Arrange: 5! = 120",
+            "via": "×",
+            "line": 2
+          },
+          {
+            "text": "2880 words",
+            "via": "=",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "आखिर में, दोनों ideas साथ। Involute के letters से तीन vowels और दो consonants वाले कितने words बन सकते हैं? इसमें चार vowels हैं, I, O, U, E, और चार consonants, N, V, L, T।",
+          "show": "INVOLUTE: 4 vowels, 4 consonants"
+        },
+        {
+          "say": "तीन vowels चुनो: चार C तीन, यानी चार। दो consonants चुनो: चार C दो, यानी छह। ये हुए चौबीस selections।",
+          "show": "⁴C₃ × ⁴C₂ = 24"
+        },
+        {
+          "say": "हर selection में पाँच letters हैं, जो पाँच factorial तरीकों से arrange हो सकते हैं। चौबीस गुणा एक सौ बीस: दो हज़ार आठ सौ अस्सी words।",
+          "show": "24 × 5! = *2880*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Order not important",
+          "ⁿCᵣ = n!/(r!(n − r)!)",
+          "ⁿPᵣ = ⁿCᵣ × r!",
+          "ⁿCₙ₋ᵣ = ⁿCᵣ"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Combination में order मायने नहीं रखता। n C r है n factorial बटा, r factorial गुणा n minus r factorial, और n P r है n C r गुणा r factorial। r चुनना, n minus r को reject करने जैसा है। और words के लिए, पहले चुनो, फिर arrange करो।",
+          "show": "Combinations, recapped",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "ये n C r वाले numbers जल्द ही वापस आएँगे, binomial theorem के अंदर।",
+          "show": "Next: *binomial theorem*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-06-03-EN"
+}

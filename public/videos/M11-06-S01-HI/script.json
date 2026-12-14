@@ -1,0 +1,118 @@
+{
+  "id": "M11-06-S01-HI",
+  "format": "short",
+  "title": "कुछ भी गुणा नहीं किया, फिर भी 0! = 1 क्यों?",
+  "sources": [
+    "NCERT Mathematics Class XI, Permutations and Combinations (kemh106, Reprint 2026-27): factorial notation n! = 1 x 2 x ... x n; 1 = 1!, 1 x 2 = 2!, ...; 'We define 0! = 1'; 5! = 5 x 4! = 5 x 4 x 3! = 5 x 4 x 3 x 2! = 5 x 4 x 3 x 2 x 1!; n! = n (n - 1)!; derivation of nPr = n!/(n - r)!: in particular when r = n, nPn = n!/0! = n!; arranging no object at all is the same as leaving behind all the objects and there is only one way of doing so, nP0 = 1 = n!/n! = n!/(n - 0)!. (The ladder step 1! = 1 x 0! is the pattern n! = n (n - 1)! carried one step further, which the definition 0! = 1 keeps true.)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Nothing times nothing?",
+      "data": {
+        "emoji": "0️⃣"
+      },
+      "lines": [
+        {
+          "say": "Zero factorial का मतलब है, कोई भी number गुणा नहीं करना। तो ये एक के बराबर क्यों है, zero क्यों नहीं?",
+          "show": "0! = 1  *Why?*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Walk down the ladder",
+      "data": {
+        "headers": [
+          "Factorial",
+          "Step down"
+        ],
+        "rows": [
+          [
+            "5! = 120",
+            "5 × 4!"
+          ],
+          [
+            "4! = 24",
+            "4 × 3!"
+          ],
+          [
+            "3! = 6",
+            "3 × 2!"
+          ],
+          [
+            "2! = 2",
+            "2 × 1!"
+          ],
+          [
+            "1! = 1",
+            "1 × *0!*"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर factorial एक number गुणा उसके ठीक नीचे वाला factorial है। पाँच factorial है पाँच गुणा चार factorial, चार factorial है चार गुणा तीन factorial, और ऐसे ही नीचे एक factorial तक।",
+          "show": "n! = n × (n − 1)!",
+          "tone": "key"
+        },
+        {
+          "say": "एक step और चलो: एक factorial होना चाहिए एक गुणा zero factorial। एक factorial एक है, तो pattern बना रहे, इसके लिए zero factorial एक होना चाहिए।",
+          "show": "1! = 1 × 0!  →  *0! = 1*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "It fits the formula too",
+      "data": {
+        "formula": "ⁿPₙ = n! / 0! = n!",
+        "size": 84,
+        "terms": [
+          [
+            "Arrange all n objects",
+            "n! ways"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "और permutation का formula भी यही कहता है।",
+          "show": "Check with ⁿPᵣ"
+        },
+        {
+          "say": "सारे n objects को arrange करना n factorial तरीकों से होता है, और formula देता है n factorial बटा zero factorial। ये दोनों तभी बराबर हैं जब zero factorial एक हो, और इसे ठीक ऐसे ही define किया गया है।",
+          "show": "0! = 1 by *definition*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Zero factorial",
+      "lines": [
+        {
+          "say": "Factorials और permutations, पूरे detail में, हमारे channel पर।",
+          "show": "Full lesson on *our channel*"
+        },
+        {
+          "say": "Comments में बताओ: अगला topic आपको कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-06-S01-EN"
+}

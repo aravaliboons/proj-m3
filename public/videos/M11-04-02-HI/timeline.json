@@ -1,0 +1,642 @@
+{
+  "id": "M11-04-02-HI",
+  "format": "long",
+  "title": "2 − 3i से divide कैसे करें? Conjugate वाली mirror trick",
+  "sources": [
+    "NCERT Mathematics Class XI, Complex Numbers and Quadratic Equations (kemh104, Reprint 2026-27): 4.3.5 i^3 = -i, i^4 = 1, i^5 = i, i^6 = -1; i^-1 = -i, i^-2 = -1, i^-3 = i, i^-4 = 1; for any integer k: i^4k = 1, i^(4k+1) = i, i^(4k+2) = -1, i^(4k+3) = -i; Example 6(ii): i^-35 = 1/i^35 = 1/((i^2)^17 i) = 1/(-i) = i; 4.3.6 square roots of -1 are i and -i, but sqrt(-1) means i only; square roots of -3 are sqrt3 i and -sqrt3 i, sqrt(-3) = sqrt3 i; sqrt(-a) = sqrt(a) i for a > 0; sqrt a x sqrt b = sqrt(ab) fails when a and b are both negative: i^2 = sqrt(-1) sqrt(-1) would be sqrt 1 = 1, a contradiction; 4.3.7 (z1 + z2)^2 = z1^2 + 2 z1 z2 + z2^2, (z1 - z2)^2, (z1 + z2)^3, (z1 - z2)^3, z1^2 - z2^2 = (z1 + z2)(z1 - z2)",
+    "4.4 modulus |z| = sqrt(a^2 + b^2), conjugate z-bar = a - ib; |3 + i| = sqrt10, |2 - 5i| = sqrt29; conj(3 + i) = 3 - i, conj(2 - 5i) = 2 + 5i, conj(-3i - 5) = 3i - 5; z^-1 = (a - ib)/(a^2 + b^2) = z-bar/|z|^2, z z-bar = |z|^2; |z1 z2| = |z1||z2|, |z1/z2| = |z1|/|z2|, conj(z1 z2) = conj z1 conj z2, conj(z1 +- z2) = conj z1 +- conj z2, conj(z1/z2) = conj z1/conj z2; Example 5: inverse of 2 - 3i: z-bar = 2 + 3i, |z|^2 = 13, z^-1 = 2/13 + 3i/13; Example 6(i): (5 + sqrt2 i)/(1 - sqrt2 i) x (1 + sqrt2 i)/(1 + sqrt2 i) = (5 + 5 sqrt2 i + sqrt2 i - 2)/(1 + 2) = (3 + 6 sqrt2 i)/3 = 1 + 2 sqrt2 i; 4.5 the complex number x + iy is the point (x, y) of the plane"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Dividing by 2 − 3i?",
+      "data": {
+        "emoji": "🪞"
+      },
+      "lines": [
+        {
+          "say": "Two minus three i जैसे number से divide कैसे करें? Conjugate नाम की एक mirror-image trick इसे आम division बना देती है।",
+          "show": "Divide by *2 − 3i*?",
+          "tone": "question",
+          "audio": "videos/M11-04-02-HI/audio/s00_l00.mp3",
+          "seconds": 10.128
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। इस lesson में: i की powers, negative numbers के square roots, और complex number का modulus और conjugate।",
+          "show": "Modulus and *conjugate*",
+          "audio": "videos/M11-04-02-HI/audio/s00_l01.mp3",
+          "seconds": 12.912
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Powers of i go round in fours",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                250,
+                255.0
+              ],
+              [
+                765,
+                255.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                765,
+                255.0
+              ],
+              [
+                739.4,
+                266.2
+              ],
+              [
+                739.4,
+                243.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                465
+              ],
+              [
+                500.0,
+                30
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500.0,
+                30
+              ],
+              [
+                511.2,
+                55.6
+              ],
+              [
+                488.8,
+                55.6
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Re",
+            "x": 760,
+            "y": 295.0,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Im",
+            "x": 526.0,
+            "y": 50,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500.0,
+            "y": 112.1,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "t": "i, i⁵",
+            "x": 518.0,
+            "y": 102.1,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 350.0,
+            "y": 255.0,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "t": "i², i⁶ = −1",
+            "x": 350.0,
+            "y": 231.0,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500.0,
+            "y": 397.9,
+            "color": "#7ee787",
+            "line": 0,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "t": "i³ = −i",
+            "x": 518.0,
+            "y": 427.9,
+            "size": 30,
+            "color": "#7ee787",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 650.0,
+            "y": 255.0,
+            "color": "#b48cff",
+            "line": 0,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "t": "i⁴ = 1",
+            "x": 650.0,
+            "y": 231.0,
+            "size": 30,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "repeats every 4",
+            "x": 267.5,
+            "y": 83.6,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "i⁴ᵏ = 1,   i⁴ᵏ⁺¹ = i,   i⁴ᵏ⁺² = −1,   i⁴ᵏ⁺³ = −i",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "गुणा करते चलो। i square है minus one, i cube है minus i, और i to the four है one। फिर i to the five फिर से i है, और i to the six minus one। Points की तरह plot करो, तो ये axes के चारों सिरों पर बैठते हैं।",
+          "show": "i, −1, −i, 1, i, …",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s01_l00.mp3",
+          "seconds": 20.928
+        },
+        {
+          "say": "तो किसी भी integer k के लिए, i to the four k है one, i to the four k plus one है i, plus two देता है minus one, और plus three देता है minus i।",
+          "show": "i⁴ᵏ = 1",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s01_l01.mp3",
+          "seconds": 12.816
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Negative powers too",
+      "data": {
+        "headers": [
+          "Power",
+          "i⁻¹",
+          "i⁻²",
+          "i⁻³",
+          "i⁻⁴",
+          "i^(−35)"
+        ],
+        "rows": [
+          [
+            "Value",
+            "−i",
+            "−1",
+            "i",
+            "1",
+            "i"
+          ]
+        ],
+        "rowLines": [
+          0
+        ],
+        "footer": "i^(−35) = 1/((i²)^17 · i) = 1/(−i) = i",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "Negative powers भी इसी cycle में चलती हैं। One over i है minus i, i to the minus two है minus one, i to the minus three है i, और i to the minus four है one।",
+          "show": "i⁻¹ = −i",
+          "audio": "videos/M11-04-02-HI/audio/s02_l00.mp3",
+          "seconds": 14.256
+        },
+        {
+          "say": "तो i to the minus thirty-five क्या है? ये है one over i to the thirty-five, यानी one over, i square to the seventeen, गुणा i। ये है one over minus i, जो i के बराबर है।",
+          "show": "i^(−35) = *i*",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s02_l01.mp3",
+          "seconds": 17.592
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Square roots of negative numbers",
+      "data": {
+        "headers": [
+          "Number",
+          "Square roots",
+          "Symbol means"
+        ],
+        "rows": [
+          [
+            "−1",
+            "i,  −i",
+            "√−1 = i"
+          ],
+          [
+            "−3",
+            "√3 i,  −√3 i",
+            "√−3 = √3 i"
+          ],
+          [
+            "−a (a > 0)",
+            "±√a i",
+            "√−a = √a i"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1
+        ],
+        "footer": "√−1 · √−1 = i² = −1,  not √1 = 1",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "i square और minus i का square, दोनों minus one हैं, तो minus one के दो square roots हैं, i और minus i। लेकिन symbol root minus one का मतलब सिर्फ़ i है।",
+          "show": "√−1 = i (not −i)",
+          "audio": "videos/M11-04-02-HI/audio/s03_l00.mp3",
+          "seconds": 14.088
+        },
+        {
+          "say": "इसी तरह, minus three के square roots हैं root three i और minus root three i। आम तौर पर, positive number a के लिए, root of minus a है root a गुणा i।",
+          "show": "√−a = √a · i",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s03_l01.mp3",
+          "seconds": 14.28
+        },
+        {
+          "say": "ध्यान दो: root a गुणा root b बराबर root a b, तब fail होता है जब दोनों negative हों। अगर ये सही होता, तो root minus one गुणा root minus one होता root one, यानी one। लेकिन ये i square है, minus one!",
+          "show": "√a·√b ≠ √(ab) if *both* negative",
+          "tone": "emph",
+          "audio": "videos/M11-04-02-HI/audio/s03_l02.mp3",
+          "seconds": 18.768
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Old identities, new numbers",
+      "data": {
+        "headers": [
+          "Identity"
+        ],
+        "rows": [
+          [
+            "(z₁ + z₂)² = z₁² + 2z₁z₂ + z₂²"
+          ],
+          [
+            "(z₁ − z₂)² = z₁² − 2z₁z₂ + z₂²"
+          ],
+          [
+            "(z₁ + z₂)³ = z₁³ + 3z₁²z₂ + 3z₁z₂² + z₂³"
+          ],
+          [
+            "z₁² − z₂² = (z₁ + z₂)(z₁ − z₂)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Real numbers की जो algebra identities तुम जानते हो, वो complex numbers के लिए भी सही हैं। जैसे, z one plus z two का पूरा square है z one square plus two z one z two plus z two square।",
+          "show": "(z₁ + z₂)² = z₁² + 2z₁z₂ + z₂²",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s04_l00.mp3",
+          "seconds": 17.448
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Modulus and conjugate",
+      "data": {
+        "headers": [
+          "z",
+          "Modulus |z|",
+          "Conjugate z̄"
+        ],
+        "rows": [
+          [
+            "3 + i",
+            "√(9 + 1) = √10",
+            "3 − i"
+          ],
+          [
+            "2 − 5i",
+            "√(4 + 25) = √29",
+            "2 + 5i"
+          ],
+          [
+            "−3i − 5",
+            "√34",
+            "3i − 5"
+          ]
+        ],
+        "rowLines": [
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "z बराबर a plus i b के लिए, modulus, जिसे दो bars से लिखते हैं, a square plus b square का square root है। ये कभी negative नहीं होता।",
+          "show": "|z| = √(a² + b²)",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s05_l00.mp3",
+          "seconds": 13.128
+        },
+        {
+          "say": "Conjugate, जिसे z bar लिखते हैं, बस imaginary part का sign पलट देता है: a minus i b।",
+          "show": "z̄ = a − ib",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s05_l01.mp3",
+          "seconds": 8.568
+        },
+        {
+          "say": "तो three plus i का modulus root ten है, और two minus five i का root twenty-nine। Three plus i का conjugate three minus i है, और two minus five i का two plus five i।",
+          "show": "Flip the *imaginary* sign",
+          "audio": "videos/M11-04-02-HI/audio/s05_l02.mp3",
+          "seconds": 13.416
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The key link",
+      "data": {
+        "formula": "z⁻¹ = z̄ / |z|²",
+        "size": 120,
+        "terms": [
+          [
+            "z z̄",
+            "|z|² = a² + b²"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Conjugate क्यों ज़रूरी है, ये रहा। z को z bar से गुणा करो, और i cancel हो जाते हैं, बचता है a square plus b square: modulus का square।",
+          "show": "z z̄ = |z|²",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s06_l00.mp3",
+          "seconds": 13.104
+        },
+        {
+          "say": "तो z का inverse है z bar over modulus of z का square। Divide करना बन जाता है conjugate से गुणा करना और एक real number से divide करना।",
+          "show": "z⁻¹ = z̄ / |z|²",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s06_l01.mp3",
+          "seconds": 13.296
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Inverse of 2 − 3i",
+      "data": {
+        "headers": [
+          "Step",
+          "Value"
+        ],
+        "rows": [
+          [
+            "z",
+            "2 − 3i"
+          ],
+          [
+            "Conjugate z̄",
+            "2 + 3i"
+          ],
+          [
+            "|z|²",
+            "2² + (−3)² = 13"
+          ],
+          [
+            "z⁻¹ = z̄ / |z|²",
+            "2/13 + (3/13) i"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Hook पर वापस। मान लो z है two minus three i। इसका conjugate two plus three i है, और modulus का square है two square plus three square, thirteen।",
+          "show": "z̄ = 2 + 3i,  |z|² = 13",
+          "audio": "videos/M11-04-02-HI/audio/s07_l00.mp3",
+          "seconds": 12.768
+        },
+        {
+          "say": "तो one over two minus three i है two plus three i over thirteen: two thirteenths plus three thirteenths i।",
+          "show": "z⁻¹ = 2/13 + (3/13)i",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s07_l01.mp3",
+          "seconds": 8.832
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A full division",
+      "data": {
+        "headers": [
+          "Part",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Numerator",
+            "5 + 5√2 i + √2 i − 2 = 3 + 6√2 i"
+          ],
+          [
+            "Denominator",
+            "1 + 2 = 3"
+          ],
+          [
+            "Answer",
+            "1 + 2√2 i"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब five plus root two i को one minus root two i से divide करो। ऊपर और नीचे दोनों को नीचे वाले के conjugate, one plus root two i, से गुणा करो।",
+          "show": "× (1 + √2 i)/(1 + √2 i)",
+          "audio": "videos/M11-04-02-HI/audio/s08_l00.mp3",
+          "seconds": 11.88
+        },
+        {
+          "say": "ऊपर बनता है five plus five root two i plus root two i minus two। नीचे बनता है one plus two, यानी three। तो मिलता है three plus six root two i, over three: one plus two root two i।",
+          "show": "= 1 + 2√2 i",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s08_l01.mp3",
+          "seconds": 16.896
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Handy properties",
+      "data": {
+        "headers": [
+          "Modulus",
+          "Conjugate"
+        ],
+        "rows": [
+          [
+            "|z₁ z₂| = |z₁| |z₂|",
+            "conj(z₁ z₂) = z̄₁ z̄₂"
+          ],
+          [
+            "|z₁/z₂| = |z₁| / |z₂|",
+            "conj(z₁ ± z₂) = z̄₁ ± z̄₂"
+          ],
+          [
+            "",
+            "conj(z₁/z₂) = z̄₁ / z̄₂"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "कुछ properties काम आसान करती हैं। Product का modulus, moduli का product है, और quotient के लिए भी यही। Sum, difference, product या quotient का conjugate, conjugates का sum, difference, product या quotient है।",
+          "show": "|z₁z₂| = |z₁||z₂|",
+          "tone": "key",
+          "audio": "videos/M11-04-02-HI/audio/s09_l00.mp3",
+          "seconds": 19.248
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "i⁴ᵏ = 1, i⁴ᵏ⁺¹ = i, i⁴ᵏ⁺² = −1, i⁴ᵏ⁺³ = −i",
+          "√−a = √a i  (a > 0)",
+          "|z| = √(a² + b²),  z̄ = a − ib",
+          "z z̄ = |z|²,  z⁻¹ = z̄/|z|²"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "जल्दी से recap। i की powers हर चार पर repeat होती हैं: i, minus one, minus i, one। Root of minus a है root a गुणा i। Modulus है root of a square plus b square, conjugate है a minus i b, और z गुणा z bar modulus का square है। Divide करने के लिए ऊपर और नीचे को conjugate से गुणा करो।",
+          "show": "Conjugates make division *easy*",
+          "tone": "quick",
+          "audio": "videos/M11-04-02-HI/audio/s10_l00.mp3",
+          "seconds": 24.216
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "See you soon!",
+      "lines": [
+        {
+          "say": "आगे, हम complex numbers को एक plane पर points की तरह plot करेंगे, Argand plane।",
+          "show": "Next: the *Argand plane*",
+          "audio": "videos/M11-04-02-HI/audio/s11_l00.mp3",
+          "seconds": 6.528
+        },
+        {
+          "say": "Comments में बताओ: अगला कौन सा topic चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M11-04-02-HI/audio/s11_l01.mp3",
+          "seconds": 8.832
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-04-02-EN"
+}

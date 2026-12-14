@@ -1,0 +1,957 @@
+{
+  "id": "M11-04-01-HI",
+  "format": "long",
+  "title": "किस number का square minus one? Complex Numbers और i",
+  "sources": [
+    "NCERT Mathematics Class XI, Complex Numbers and Quadratic Equations (kemh104, Reprint 2026-27): 4.1 x^2 + 1 = 0 has no real solution since x^2 = -1 and the square of every real number is non-negative; aim: solve ax^2 + bx + c = 0 with D = b^2 - 4ac < 0; 4.2 i = sqrt(-1), i^2 = -1, i is a solution of x^2 + 1 = 0; a + ib (a, b real) is a complex number, e.g. 2 + i3, (-1) + i sqrt3, 4 + i(-1/11); z = a + ib: Re z = a, Im z = b; z = 2 + i5: Re z = 2, Im z = 5; z1 = a + ib, z2 = c + id equal iff a = c and b = d; Example 1: 4x + i(3x - y) = 3 + i(-6) -> 4x = 3, 3x - y = -6 -> x = 3/4, y = 33/4",
+    "4.3.1 z1 + z2 = (a + c) + i(b + d); (2 + i3) + (-6 + i5) = -4 + i8; closure, commutative, associative laws; additive identity 0 + i0; additive inverse -a + i(-b); 4.3.2 z1 - z2 = z1 + (-z2): (6 + 3i) - (2 - i) = 4 + 4i, (2 - i) - (6 + 3i) = -4 - 4i; 4.3.3 z1 z2 = (ac - bd) + i(ad + bc); (3 + i5)(2 + i6) = (6 - 30) + i(18 + 10) = -24 + i28; closure, commutative, associative, multiplicative identity 1 + i0, multiplicative inverse a/(a^2 + b^2) + i(-b)/(a^2 + b^2), distributive laws; 4.3.4 z1/z2 = z1 x (1/z2): (6 + 3i)/(2 - i) = (6 + 3i)(2/5 + i/5) = (1/5)(12 - 3 + i(6 + 6)) = (1/5)(9 + 12i); Example 3: (5 - 3i)^3 = 125 - 225i - 135 + 27i = -10 - 198i"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A square that is negative?",
+      "data": {
+        "emoji": "❓"
+      },
+      "lines": [
+        {
+          "say": "किसी भी real number का square लो, positive हो या negative, जवाब कभी zero से नीचे नहीं जाता। तो कौन सा number square होकर minus one बन सकता है?",
+          "show": "x² = −1 ?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज हम i से मिलेंगे, complex numbers बनाएँगे, और उन्हें जोड़ना, घटाना, गुणा और divide करना सीखेंगे।",
+          "show": "Meet *i*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "No real solution",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                210,
+                365.0
+              ],
+              [
+                805,
+                365.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                805,
+                365.0
+              ],
+              [
+                779.4,
+                376.2
+              ],
+              [
+                779.4,
+                353.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                480
+              ],
+              [
+                500.0,
+                25
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500.0,
+                25
+              ],
+              [
+                511.2,
+                50.6
+              ],
+              [
+                488.8,
+                50.6
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 800,
+            "y": 405.0,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "y",
+            "x": 526.0,
+            "y": 45,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                313.3,
+                357.0
+              ],
+              [
+                313.3,
+                373.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−2",
+            "x": 313.3,
+            "y": 399.0,
+            "size": 26,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                686.7,
+                357.0
+              ],
+              [
+                686.7,
+                373.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 686.7,
+            "y": 399.0,
+            "size": 26,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                492.0,
+                312.5
+              ],
+              [
+                508.0,
+                312.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 486.0,
+            "y": 321.5,
+            "size": 26,
+            "color": "#b9c3ff",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                492.0,
+                155.0
+              ],
+              [
+                508.0,
+                155.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 486.0,
+            "y": 164.0,
+            "size": 26,
+            "color": "#b9c3ff",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                276.0,
+                62.6
+              ],
+              [
+                281.6,
+                77.5
+              ],
+              [
+                287.2,
+                92.1
+              ],
+              [
+                292.8,
+                106.3
+              ],
+              [
+                298.4,
+                120.1
+              ],
+              [
+                304.0,
+                133.5
+              ],
+              [
+                309.6,
+                146.5
+              ],
+              [
+                315.2,
+                159.2
+              ],
+              [
+                320.8,
+                171.5
+              ],
+              [
+                326.4,
+                183.4
+              ],
+              [
+                332.0,
+                194.9
+              ],
+              [
+                337.6,
+                206.1
+              ],
+              [
+                343.2,
+                216.8
+              ],
+              [
+                348.8,
+                227.2
+              ],
+              [
+                354.4,
+                237.2
+              ],
+              [
+                360.0,
+                246.9
+              ],
+              [
+                365.6,
+                256.1
+              ],
+              [
+                371.2,
+                265.0
+              ],
+              [
+                376.8,
+                273.5
+              ],
+              [
+                382.4,
+                281.7
+              ],
+              [
+                388.0,
+                289.4
+              ],
+              [
+                393.6,
+                296.8
+              ],
+              [
+                399.2,
+                303.8
+              ],
+              [
+                404.8,
+                310.4
+              ],
+              [
+                410.4,
+                316.6
+              ],
+              [
+                416.0,
+                322.5
+              ],
+              [
+                421.6,
+                328.0
+              ],
+              [
+                427.2,
+                333.1
+              ],
+              [
+                432.8,
+                337.8
+              ],
+              [
+                438.4,
+                342.1
+              ],
+              [
+                444.0,
+                346.1
+              ],
+              [
+                449.6,
+                349.7
+              ],
+              [
+                455.2,
+                352.9
+              ],
+              [
+                460.8,
+                355.7
+              ],
+              [
+                466.4,
+                358.2
+              ],
+              [
+                472.0,
+                360.3
+              ],
+              [
+                477.6,
+                362.0
+              ],
+              [
+                483.2,
+                363.3
+              ],
+              [
+                488.8,
+                364.2
+              ],
+              [
+                494.4,
+                364.8
+              ],
+              [
+                500.0,
+                365.0
+              ],
+              [
+                505.6,
+                364.8
+              ],
+              [
+                511.2,
+                364.2
+              ],
+              [
+                516.8,
+                363.3
+              ],
+              [
+                522.4,
+                362.0
+              ],
+              [
+                528.0,
+                360.3
+              ],
+              [
+                533.6,
+                358.2
+              ],
+              [
+                539.2,
+                355.7
+              ],
+              [
+                544.8,
+                352.9
+              ],
+              [
+                550.4,
+                349.7
+              ],
+              [
+                556.0,
+                346.1
+              ],
+              [
+                561.6,
+                342.1
+              ],
+              [
+                567.2,
+                337.8
+              ],
+              [
+                572.8,
+                333.1
+              ],
+              [
+                578.4,
+                328.0
+              ],
+              [
+                584.0,
+                322.5
+              ],
+              [
+                589.6,
+                316.6
+              ],
+              [
+                595.2,
+                310.4
+              ],
+              [
+                600.8,
+                303.8
+              ],
+              [
+                606.4,
+                296.8
+              ],
+              [
+                612.0,
+                289.4
+              ],
+              [
+                617.6,
+                281.7
+              ],
+              [
+                623.2,
+                273.5
+              ],
+              [
+                628.8,
+                265.0
+              ],
+              [
+                634.4,
+                256.1
+              ],
+              [
+                640.0,
+                246.9
+              ],
+              [
+                645.6,
+                237.2
+              ],
+              [
+                651.2,
+                227.2
+              ],
+              [
+                656.8,
+                216.8
+              ],
+              [
+                662.4,
+                206.1
+              ],
+              [
+                668.0,
+                194.9
+              ],
+              [
+                673.6,
+                183.4
+              ],
+              [
+                679.2,
+                171.5
+              ],
+              [
+                684.8,
+                159.2
+              ],
+              [
+                690.4,
+                146.5
+              ],
+              [
+                696.0,
+                133.5
+              ],
+              [
+                701.6,
+                120.1
+              ],
+              [
+                707.2,
+                106.3
+              ],
+              [
+                712.8,
+                92.1
+              ],
+              [
+                718.4,
+                77.5
+              ],
+              [
+                724.0,
+                62.6
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "y = x²",
+            "x": 705.3,
+            "y": 86.8,
+            "size": 32,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                229.3,
+                417.5
+              ],
+              [
+                770.7,
+                417.5
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "t": "y = −1",
+            "x": 770.7,
+            "y": 453.5,
+            "size": 30,
+            "color": "#ff6b6b",
+            "line": 1,
+            "anchor": "end"
+          }
+        ],
+        "tags": [
+          {
+            "t": "x² ≥ 0 for every real x",
+            "line": 0
+          },
+          {
+            "t": "Goal: solve ax² + bx + c = 0 even when b² − 4ac < 0",
+            "line": 1,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "x square का graph देखो। ये कभी x-axis से नीचे नहीं जाता, क्योंकि हर real number का square non-negative होता है।",
+          "show": "x² ≥ 0, *always*"
+        },
+        {
+          "say": "तो ये कभी minus one तक नहीं पहुँच सकता। Equation x square plus one equals zero, यानी x square equals minus one, का कोई real solution नहीं। इसे, और हर उस quadratic को जिसका discriminant b square minus four a c negative हो, solve करने के लिए real numbers को आगे बढ़ाना होगा।",
+          "show": "x² + 1 = 0: *no real root*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The number i",
+      "data": {
+        "formula": "i² = −1",
+        "size": 150,
+        "terms": [
+          [
+            "i",
+            "√−1"
+          ],
+          [
+            "Solves",
+            "x² + 1 = 0"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो हम एक नया number बनाते हैं। Minus one के square root को i कहते हैं।",
+          "show": "Let √−1 = *i*"
+        },
+        {
+          "say": "तब i square बराबर minus one, और i, x square plus one equals zero का solution है।",
+          "show": "i² = −1",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Complex numbers a + i b",
+      "data": {
+        "headers": [
+          "z",
+          "Re z",
+          "Im z"
+        ],
+        "rows": [
+          [
+            "2 + i3",
+            "2",
+            "3"
+          ],
+          [
+            "(−1) + i√3",
+            "−1",
+            "√3"
+          ],
+          [
+            "4 + i(−1/11)",
+            "4",
+            "−1/11"
+          ],
+          [
+            "2 + i5",
+            "2",
+            "5"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "a plus i b form का number, जहाँ a और b real numbers हैं, complex number है। Two plus i three ऐसा ही है। Minus one plus i root three भी।",
+          "show": "z = a + ib",
+          "tone": "key"
+        },
+        {
+          "say": "z बराबर a plus i b के लिए, a को z का real part कहते हैं, और b को z का imaginary part। Two plus i five में real part two है और imaginary part five।",
+          "show": "Re z = a,  Im z = b",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "When are two complex numbers equal?",
+      "data": {
+        "headers": [
+          "Part",
+          "Equation",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Real",
+            "4x = 3",
+            "x = 3/4"
+          ],
+          [
+            "Imaginary",
+            "3x − y = −6",
+            "y = 33/4"
+          ]
+        ],
+        "rowLines": [
+          1,
+          2
+        ],
+        "footer": "4x + i(3x − y) = 3 + i(−6)",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "दो complex numbers a plus i b और c plus i d तभी equal हैं जब a बराबर c और b बराबर d: real parts match हों और imaginary parts match हों।",
+          "show": "Match real, match *imaginary*",
+          "tone": "key"
+        },
+        {
+          "say": "Example: four x plus i गुणा three x minus y, बराबर three plus i गुणा minus six। Real parts बराबर करो: four x बराबर three, तो x है three quarters।",
+          "show": "4x = 3 → x = 3/4"
+        },
+        {
+          "say": "Imaginary parts बराबर करो: three x minus y बराबर minus six। x three quarters रखो, तो y निकलता है thirty-three quarters।",
+          "show": "y = 33/4"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Adding and subtracting",
+      "data": {
+        "headers": [
+          "Operation",
+          "Result"
+        ],
+        "rows": [
+          [
+            "(2 + i3) + (−6 + i5)",
+            "−4 + i8"
+          ],
+          [
+            "(6 + 3i) − (2 − i)",
+            "4 + 4i"
+          ],
+          [
+            "(2 − i) − (6 + 3i)",
+            "−4 − 4i"
+          ]
+        ],
+        "rowLines": [
+          0,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "जोड़ने के लिए, real parts जोड़ो और imaginary parts जोड़ो: a plus c, plus i गुणा b plus d। तो two plus i three, plus minus six plus i five, है minus four plus i eight।",
+          "show": "(a + c) + i(b + d)",
+          "tone": "key"
+        },
+        {
+          "say": "Addition closed, commutative और associative है। Zero plus i zero additive identity है, और minus a plus i गुणा minus b, a plus i b का additive inverse है।",
+          "show": "Identity 0,  inverse −z"
+        },
+        {
+          "say": "घटाने का मतलब inverse जोड़ना। Six plus three i, minus two minus i, है four plus four i। इन्हें swap करो तो मिलता है minus four minus four i।",
+          "show": "z₁ − z₂ = z₁ + (−z₂)"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Multiplying",
+      "data": {
+        "headers": [
+          "Step",
+          "(3 + i5)(2 + i6)"
+        ],
+        "rows": [
+          [
+            "Real part: ac − bd",
+            "3 × 2 − 5 × 6 = −24"
+          ],
+          [
+            "Imaginary part: ad + bc",
+            "3 × 6 + 5 × 2 = 28"
+          ],
+          [
+            "Product",
+            "−24 + i28"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Product के लिए, a plus i b गुणा c plus i d बराबर a c minus b d, plus i गुणा a d plus b c। Minus sign इसलिए आता है क्योंकि i square minus one है।",
+          "show": "z₁z₂ = (ac − bd) + i(ad + bc)",
+          "tone": "key"
+        },
+        {
+          "say": "तो three plus i five गुणा two plus i six है six minus thirty, plus i गुणा eighteen plus ten: minus twenty-four plus i twenty-eight।",
+          "show": "= −24 + i28"
+        },
+        {
+          "say": "Multiplication भी closed, commutative और associative है, और addition पर distribute होता है। One plus i zero multiplicative identity है।",
+          "show": "Identity: *1 + i0*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Dividing: use the inverse",
+      "data": {
+        "formula": "1/(a + ib) = a/(a² + b²) + i(−b)/(a² + b²)",
+        "size": 62,
+        "terms": [
+          [
+            "1/(2 − i)",
+            "2/5 + i/5"
+          ],
+          [
+            "(6 + 3i) × (2/5 + i/5)",
+            "(1/5)(9 + 12i)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर non-zero complex number a plus i b का multiplicative inverse होता है: a over a square plus b square, plus i गुणा minus b over a square plus b square। इनका product one है।",
+          "show": "1/z exists for z ≠ 0",
+          "tone": "key"
+        },
+        {
+          "say": "Divide करने का मतलब inverse से गुणा करना। Six plus three i over two minus i के लिए, two minus i का inverse है two fifths plus i fifths। गुणा करने पर मिलता है nine plus twelve i का one fifth।",
+          "show": "(6 + 3i)/(2 − i) = (9 + 12i)/5"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A cube, step by step",
+      "data": {
+        "headers": [
+          "Term",
+          "Value"
+        ],
+        "rows": [
+          [
+            "5³",
+            "125"
+          ],
+          [
+            "−3 × 5² × (3i)",
+            "−225i"
+          ],
+          [
+            "3 × 5 × (3i)²",
+            "−135"
+          ],
+          [
+            "−(3i)³",
+            "+27i"
+          ],
+          [
+            "Total",
+            "−10 − 198i"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Real numbers की identities यहाँ भी चलती हैं। Five minus three i का cube निकालने के लिए, difference का cube use करो: one twenty-five, minus two twenty-five i, minus one thirty-five, plus twenty-seven i। यानी minus ten minus one ninety-eight i।",
+          "show": "(5 − 3i)³ = −10 − 198i",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "i = √−1,  i² = −1",
+          "z = a + ib:  Re z = a,  Im z = b",
+          "Equal ⇔ real parts and imaginary parts equal",
+          "(a + ib)(c + id) = (ac − bd) + i(ad + bc)",
+          "z⁻¹ = a/(a² + b²) + i(−b)/(a² + b²)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "जल्दी से recap। i, minus one का square root है, तो i square minus one है। Complex number है a plus i b, real part a और imaginary part b। दो numbers equal हैं जब दोनों parts match हों। Part by part जोड़ो, i square equals minus one से गुणा करो, और inverse से गुणा करके divide करो।",
+          "show": "Complex numbers, *quickly*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: i की powers, conjugates और modulus, और complex numbers को divide करने का आसान तरीका।",
+          "show": "Next: *conjugate and modulus*"
+        },
+        {
+          "say": "Comments में बताओ: अगला कौन सा topic चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M11-04-01-EN"
+}
