@@ -1,0 +1,1187 @@
+{
+ "id": "M12-03-05-EN",
+ "format": "long",
+ "title": "Can a Matrix Be Undone? Invertible Matrices",
+ "sources": [
+  "NCERT Mathematics Part I, Matrices (lemh103, Reprint 2026-27), Invertible Matrices: Definition 6: if A is square of order m and there is a square matrix B of the same order with AB = BA = I, then B is the inverse of A, written A^-1, and A is invertible; example A = [[2, 3], [1, 2]], B = [[2, -3], [-1, 2]]: AB = [[4 - 3, -6 + 6], [2 - 2, -3 + 4]] = I, BA = I, so B = A^-1 and A = B^-1; Note 1: a rectangular matrix has no inverse, since AB and BA defined and equal needs square matrices of the same order; Note 2: if B is the inverse of A, A is the inverse of B; Theorem 3 (uniqueness): if B and C are inverses of A, AB = BA = I and AC = CA = I, then B = BI = B(AC) = (BA)C = IC = C; Theorem 4: A, B invertible of the same order: (AB)^-1 = B^-1 A^-1, proof: (AB)(AB)^-1 = I, premultiply by A^-1: B(AB)^-1 = A^-1, premultiply by B^-1: (AB)^-1 = B^-1 A^-1; identity property IA = AI = A"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Undo a matrix",
+   "data": {
+    "emoji": "↩️"
+   },
+   "lines": [
+    {
+     "say": "With numbers, five times one fifth gives one. Can a matrix have a partner that multiplies with it to give the identity matrix, from both sides?",
+     "show": "A × ? = *I*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello and welcome to CollegeLancer! Today: invertible matrices, why an inverse can only be one, and the inverse of a product.",
+     "show": "Invertible *matrices*"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The definition",
+   "data": {
+    "formula": "AB = BA = I  ⇒  B = A⁻¹",
+    "size": 90,
+    "terms": [
+     [
+      "A, B",
+      "square, same order"
+     ],
+     [
+      "I",
+      "identity matrix"
+     ],
+     [
+      "A",
+      "invertible"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let A be a square matrix of order m. If there is another square matrix B of the same order with A B equal to B A equal to I, then B is called the inverse of A.",
+     "show": "AB = BA = *I*",
+     "tone": "key"
+    },
+    {
+     "say": "We write B as A inverse, and we say A is invertible.",
+     "show": "B = A⁻¹"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Checking an inverse",
+   "data": {
+    "view": [
+     1000,
+     560
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        130.0,
+        46.0
+       ],
+       [
+        114.0,
+        46.0
+       ],
+       [
+        114.0,
+        194.0
+       ],
+       [
+        130.0,
+        194.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        250.0,
+        46.0
+       ],
+       [
+        266.0,
+        46.0
+       ],
+       [
+        266.0,
+        194.0
+       ],
+       [
+        250.0,
+        194.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "A =",
+      "x": 96.0,
+      "y": 134.0,
+      "size": 40,
+      "color": "#ffcc33",
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "t": "2",
+      "x": 155.0,
+      "y": 99.0,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "3",
+      "x": 225.0,
+      "y": 99.0,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "1",
+      "x": 155.0,
+      "y": 169.0,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "2",
+      "x": 225.0,
+      "y": 169.0,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        570.0,
+        46.0
+       ],
+       [
+        554.0,
+        46.0
+       ],
+       [
+        554.0,
+        194.0
+       ],
+       [
+        570.0,
+        194.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        710.0,
+        46.0
+       ],
+       [
+        726.0,
+        46.0
+       ],
+       [
+        726.0,
+        194.0
+       ],
+       [
+        710.0,
+        194.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "B =",
+      "x": 536.0,
+      "y": 134.0,
+      "size": 40,
+      "color": "#ffcc33",
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "t": "2",
+      "x": 600.0,
+      "y": 99.0,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "−3",
+      "x": 680.0,
+      "y": 99.0,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "−1",
+      "x": 600.0,
+      "y": 169.0,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "2",
+      "x": 680.0,
+      "y": 169.0,
+      "size": 40,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        260.0,
+        238.0
+       ],
+       [
+        244.0,
+        238.0
+       ],
+       [
+        244.0,
+        362.0
+       ],
+       [
+        260.0,
+        362.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        238.0
+       ],
+       [
+        516.0,
+        238.0
+       ],
+       [
+        516.0,
+        362.0
+       ],
+       [
+        500.0,
+        362.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "AB =",
+      "x": 226.0,
+      "y": 311.2,
+      "size": 32,
+      "color": "#ffcc33",
+      "line": 1,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "t": "4 − 3",
+      "x": 315.0,
+      "y": 282.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "−6 + 6",
+      "x": 445.0,
+      "y": 282.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "2 − 2",
+      "x": 315.0,
+      "y": 340.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "−3 + 4",
+      "x": 445.0,
+      "y": 340.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        260.0,
+        398.0
+       ],
+       [
+        244.0,
+        398.0
+       ],
+       [
+        244.0,
+        522.0
+       ],
+       [
+        260.0,
+        522.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 2
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        398.0
+       ],
+       [
+        516.0,
+        398.0
+       ],
+       [
+        516.0,
+        522.0
+       ],
+       [
+        500.0,
+        522.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "t": "BA =",
+      "x": 226.0,
+      "y": 471.2,
+      "size": 32,
+      "color": "#ffcc33",
+      "line": 2,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "t": "4 − 3",
+      "x": 315.0,
+      "y": 442.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 2
+     },
+     {
+      "k": "text",
+      "t": "6 − 6",
+      "x": 445.0,
+      "y": 442.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 2
+     },
+     {
+      "k": "text",
+      "t": "−2 + 2",
+      "x": 315.0,
+      "y": 500.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 2
+     },
+     {
+      "k": "text",
+      "t": "−3 + 4",
+      "x": 445.0,
+      "y": 500.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 2
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        252.0,
+        246.0
+       ],
+       [
+        508.0,
+        246.0
+       ],
+       [
+        508.0,
+        296.0
+       ],
+       [
+        252.0,
+        296.0
+       ]
+      ],
+      "fill": "#ffcc3322",
+      "stroke": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "= I",
+      "x": 640,
+      "y": 312,
+      "size": 48,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "= I",
+      "x": 640,
+      "y": 472,
+      "size": 48,
+      "color": "#7ee787",
+      "line": 2
+     },
+     {
+      "k": "text",
+      "t": "B = A⁻¹",
+      "x": 840,
+      "y": 400,
+      "size": 54,
+      "color": "#ffcc33",
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take A with rows two, three and one, two, and B with rows two, minus three and minus one, two.",
+     "show": "A and B"
+    },
+    {
+     "say": "Multiply: the first row of A B is four minus three, and minus six plus six, that's one and zero. The second row is two minus two, and minus three plus four: zero and one. So A B is I.",
+     "show": "AB = *I*",
+     "tone": "key"
+    },
+    {
+     "say": "Multiplying the other way, B A gives four minus three, six minus six, then minus two plus two, minus three plus four. That is I again. So B is the inverse of A, and A is the inverse of B.",
+     "show": "BA = I:  B = *A⁻¹*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Why only square matrices?",
+   "data": {
+    "view": [
+     1000,
+     565
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        120.0,
+        50.0
+       ],
+       [
+        104.0,
+        50.0
+       ],
+       [
+        104.0,
+        170.0
+       ],
+       [
+        120.0,
+        170.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        280.0,
+        50.0
+       ],
+       [
+        296.0,
+        50.0
+       ],
+       [
+        296.0,
+        170.0
+       ],
+       [
+        280.0,
+        170.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "A =",
+      "x": 86.0,
+      "y": 121.2,
+      "size": 32,
+      "color": "#ffcc33",
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "t": "1",
+      "x": 140.0,
+      "y": 93.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "−2",
+      "x": 200.0,
+      "y": 93.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "3",
+      "x": 260.0,
+      "y": 93.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "−4",
+      "x": 140.0,
+      "y": 149.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "2",
+      "x": 200.0,
+      "y": 149.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "5",
+      "x": 260.0,
+      "y": 149.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        650.0,
+        42.0
+       ],
+       [
+        634.0,
+        42.0
+       ],
+       [
+        634.0,
+        218.0
+       ],
+       [
+        650.0,
+        218.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        750.0,
+        42.0
+       ],
+       [
+        766.0,
+        42.0
+       ],
+       [
+        766.0,
+        218.0
+       ],
+       [
+        750.0,
+        218.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "B =",
+      "x": 616.0,
+      "y": 141.2,
+      "size": 32,
+      "color": "#ffcc33",
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "t": "2",
+      "x": 670.0,
+      "y": 85.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "3",
+      "x": 730.0,
+      "y": 85.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "4",
+      "x": 670.0,
+      "y": 141.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "5",
+      "x": 730.0,
+      "y": 141.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "2",
+      "x": 670.0,
+      "y": 197.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "1",
+      "x": 730.0,
+      "y": 197.2,
+      "size": 32,
+      "color": "#ffffff",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        174.0,
+        326.0
+       ],
+       [
+        158.0,
+        326.0
+       ],
+       [
+        158.0,
+        454.0
+       ],
+       [
+        174.0,
+        454.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        286.0,
+        326.0
+       ],
+       [
+        302.0,
+        326.0
+       ],
+       [
+        302.0,
+        454.0
+       ],
+       [
+        286.0,
+        454.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "AB =",
+      "x": 140.0,
+      "y": 401.9,
+      "size": 34,
+      "color": "#ffcc33",
+      "line": 1,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "t": "0",
+      "x": 197.0,
+      "y": 371.9,
+      "size": 34,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "−4",
+      "x": 263.0,
+      "y": 371.9,
+      "size": 34,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "10",
+      "x": 197.0,
+      "y": 431.9,
+      "size": 34,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "3",
+      "x": 263.0,
+      "y": 431.9,
+      "size": 34,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        599.0,
+        296.0
+       ],
+       [
+        583.0,
+        296.0
+       ],
+       [
+        583.0,
+        484.0
+       ],
+       [
+        599.0,
+        484.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        801.0,
+        296.0
+       ],
+       [
+        817.0,
+        296.0
+       ],
+       [
+        817.0,
+        484.0
+       ],
+       [
+        801.0,
+        484.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "BA =",
+      "x": 565.0,
+      "y": 401.9,
+      "size": 34,
+      "color": "#ffcc33",
+      "line": 1,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "t": "−10",
+      "x": 626.0,
+      "y": 341.9,
+      "size": 34,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "2",
+      "x": 700.0,
+      "y": 341.9,
+      "size": 34,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "21",
+      "x": 774.0,
+      "y": 341.9,
+      "size": 34,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "−16",
+      "x": 626.0,
+      "y": 401.9,
+      "size": 34,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "2",
+      "x": 700.0,
+      "y": 401.9,
+      "size": 34,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "37",
+      "x": 774.0,
+      "y": 401.9,
+      "size": 34,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "−2",
+      "x": 626.0,
+      "y": 461.9,
+      "size": 34,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "−2",
+      "x": 700.0,
+      "y": 461.9,
+      "size": 34,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "11",
+      "x": 774.0,
+      "y": 461.9,
+      "size": 34,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "2 × 3",
+      "x": 200,
+      "y": 210,
+      "size": 28,
+      "color": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "3 × 2",
+      "x": 700,
+      "y": 260,
+      "size": 28,
+      "color": "#b9c3ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "t": "2 × 2",
+      "x": 230,
+      "y": 510,
+      "size": 30,
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "3 × 3",
+      "x": 700,
+      "y": 540,
+      "size": 30,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "t": "≠",
+      "x": 420,
+      "y": 400,
+      "size": 60,
+      "color": "#ff6b6b",
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Why must A and B be square? Take a two by three matrix A and a three by two matrix B. Both products exist.",
+     "show": "2 × 3 and 3 × 2"
+    },
+    {
+     "say": "But A B is two by two, while B A is three by three. Matrices of different orders can never be equal, so A B equals B A equals I is impossible here.",
+     "show": "AB: 2 × 2,  BA: 3 × 3",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Two quick notes",
+   "data": {
+    "bullets": [
+     "Only square matrices can be invertible",
+     "AB = BA = I needs the same order",
+     "B = A⁻¹  ⇔  A = B⁻¹"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "First, a rectangular matrix has no inverse. For A B and B A to both be defined and equal, A and B must be square matrices of the same order.",
+     "show": "Rectangular: *no inverse*",
+     "tone": "emph"
+    },
+    {
+     "say": "Second, the relationship goes both ways: if B is the inverse of A, then A is the inverse of B.",
+     "show": "Inverse of the inverse"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Why the inverse is unique",
+   "data": {
+    "steps": [
+     {
+      "text": "B = BI",
+      "line": 1
+     },
+     {
+      "text": "= B(AC)",
+      "line": 1
+     },
+     {
+      "text": "= (BA)C",
+      "line": 2
+     },
+     {
+      "text": "= IC = C",
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Can a matrix have two different inverses? Suppose B and C are both inverses of A. Then A B equals B A equals I, and A C equals C A equals I.",
+     "show": "Suppose two inverses *B, C*",
+     "tone": "question"
+    },
+    {
+     "say": "Now start from B. B is B times I, and I is A C, so B equals B times A C. Regroup: that's B A, times C.",
+     "show": "B = B(AC) = (BA)C"
+    },
+    {
+     "say": "But B A is I, so we get I C, which is just C. So B equals C: the inverse, if it exists, is unique.",
+     "show": "B = C: *unique*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Inverse of a product",
+   "data": {
+    "steps": [
+     {
+      "text": "(AB)(AB)⁻¹ = I",
+      "line": 0
+     },
+     {
+      "text": "B(AB)⁻¹ = A⁻¹",
+      "via": "× A⁻¹ on the left",
+      "line": 1
+     },
+     {
+      "text": "(AB)⁻¹ = B⁻¹A⁻¹",
+      "via": "× B⁻¹ on the left",
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "If A and B are invertible and of the same order, what is the inverse of A B? Start from A B times its inverse, which equals I.",
+     "show": "(AB)(AB)⁻¹ = I"
+    },
+    {
+     "say": "Premultiply both sides by A inverse. A inverse A becomes I, leaving B times the inverse of A B equal to A inverse.",
+     "show": "B(AB)⁻¹ = A⁻¹"
+    },
+    {
+     "say": "Premultiply by B inverse. B inverse B becomes I, and we get: the inverse of A B equals B inverse A inverse. Just like the transpose, the order flips.",
+     "show": "(AB)⁻¹ = *B⁻¹A⁻¹*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "A⁻¹: AA⁻¹ = A⁻¹A = I",
+     "Square matrices only",
+     "The inverse is unique",
+     "(AB)⁻¹ = B⁻¹A⁻¹"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. B is the inverse of A when A B equals B A equals I. Only square matrices can have inverses, an inverse is unique, and the inverse of A B is B inverse A inverse, with the order reversed.",
+     "show": "Undo, *uniquely*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next, we turn every square matrix into a single number: its determinant.",
+     "show": "Next: *determinants*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

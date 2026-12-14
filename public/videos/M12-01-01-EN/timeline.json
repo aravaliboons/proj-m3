@@ -1,0 +1,1201 @@
+{
+  "id": "M12-01-01-EN",
+  "format": "long",
+  "title": "Reflexive, Symmetric, Transitive: When Is a Relation Fair?",
+  "sources": [
+    "NCERT Mathematics Part I, Relations and Functions (lemh101, Reprint 2026-27), Types of Relations: a relation in A is a subset of A x A; empty relation (no element related to any element, R = empty set) and universal relation (R = A x A), both called trivial relations; A = {1, 2, 3, 4}: R = {(a, b) : a - b = 10} is empty, R = {(a, b) : |a - b| >= 0} is A x A; boys school: 'a is sister of b' is empty, 'difference of heights less than 3 metres' is universal; Definition 3: reflexive ((a, a) in R for every a), symmetric ((a1, a2) in R implies (a2, a1) in R), transitive ((a1, a2), (a2, a3) in R implies (a1, a3) in R); Definition 4: equivalence = reflexive, symmetric and transitive; Example 2: congruent triangles is an equivalence relation; Example 3: perpendicular lines: symmetric, not reflexive, not transitive (L1 perpendicular to L2, L2 perpendicular to L3 gives L1 parallel to L3); Example 4: R = {(1,1), (2,2), (3,3), (1,2), (2,3)} on {1, 2, 3} is reflexive, not symmetric ((2,1) missing), not transitive ((1,3) missing); Example 5: R = {(a, b) : 2 divides a - b} on Z is an equivalence relation (a - c = (a - b) + (b - c)); even integers related to 0, odd integers related to 1; E = [0], O = [1], disjoint, Z = E union O; equivalence classes partition the set; R = {(a, b) : 3 divides a - b}: A1 = [0] = {..., -6, -3, 0, 3, 6, ...}, A2 = [1] = {..., -5, -2, 1, 4, 7, ...}, A3 = [2] = {..., -4, -1, 2, 5, 8, ...}"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Related to itself?",
+      "data": {
+        "emoji": "⚖️"
+      },
+      "lines": [
+        {
+          "say": "A triangle is always congruent to itself. A line is never perpendicular to itself. Small fact, big difference: it decides whether a relation is an equivalence relation.",
+          "show": "Congruent vs *perpendicular*",
+          "tone": "question",
+          "audio": "videos/M12-01-01-EN/audio/s00_l00.mp3",
+          "seconds": 10.872
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer! In this lesson we sort relations by three tests: reflexive, symmetric and transitive. Pass all three, and you get an equivalence relation.",
+          "show": "Three tests for a *relation*",
+          "audio": "videos/M12-01-01-EN/audio/s00_l01.mp3",
+          "seconds": 11.424
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Two extreme relations",
+      "data": {
+        "headers": [
+          "Relation",
+          "Pairs in it",
+          "Type"
+        ],
+        "rows": [
+          [
+            "a − b = 10 on {1, 2, 3, 4}",
+            "none",
+            "Empty"
+          ],
+          [
+            "|a − b| ≥ 0 on {1, 2, 3, 4}",
+            "all of A × A",
+            "Universal"
+          ],
+          [
+            "a is sister of b (boys school)",
+            "none",
+            "Empty"
+          ],
+          [
+            "height difference < 3 m",
+            "every pair",
+            "Universal"
+          ]
+        ],
+        "rowLines": [
+          1,
+          2,
+          3,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "A relation in a set A is just a subset of A cross A. The two extremes are the empty set and the whole of A cross A.",
+          "show": "R ⊂ *A × A*",
+          "tone": "key",
+          "audio": "videos/M12-01-01-EN/audio/s01_l00.mp3",
+          "seconds": 8.064
+        },
+        {
+          "say": "Take A as one, two, three, four. The relation a minus b equals ten contains no pair at all, so it is the empty relation.",
+          "show": "a − b = 10: *empty*",
+          "audio": "videos/M12-01-01-EN/audio/s01_l01.mp3",
+          "seconds": 8.568
+        },
+        {
+          "say": "But modulus of a minus b, greater than or equal to zero, holds for every pair. So it is all of A cross A: the universal relation.",
+          "show": "|a − b| ≥ 0: *universal*",
+          "audio": "videos/M12-01-01-EN/audio/s01_l02.mp3",
+          "seconds": 8.616
+        },
+        {
+          "say": "In a boys school, a is sister of b is empty, while the difference of heights being less than three metres is universal. Together, these two are called trivial relations.",
+          "show": "Both: *trivial* relations",
+          "audio": "videos/M12-01-01-EN/audio/s01_l03.mp3",
+          "seconds": 9.768
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The three tests",
+      "data": {
+        "headers": [
+          "Test",
+          "Rule (for all elements of A)"
+        ],
+        "rows": [
+          [
+            "Reflexive",
+            "(a, a) ∈ R for every a"
+          ],
+          [
+            "Symmetric",
+            "(a₁, a₂) ∈ R ⇒ (a₂, a₁) ∈ R"
+          ],
+          [
+            "Transitive",
+            "(a₁, a₂), (a₂, a₃) ∈ R ⇒ (a₁, a₃) ∈ R"
+          ],
+          [
+            "Equivalence",
+            "reflexive + symmetric + transitive"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the three tests. A relation is reflexive if every element is related to itself: a comma a is in R for every a in A.",
+          "show": "Reflexive: *(a, a) ∈ R*",
+          "tone": "key",
+          "audio": "videos/M12-01-01-EN/audio/s02_l00.mp3",
+          "seconds": 8.4
+        },
+        {
+          "say": "It is symmetric if whenever a one is related to a two, a two is also related back to a one.",
+          "show": "Symmetric: *flip* stays in",
+          "tone": "key",
+          "audio": "videos/M12-01-01-EN/audio/s02_l01.mp3",
+          "seconds": 5.952
+        },
+        {
+          "say": "And it is transitive if a one related to a two, and a two related to a three, together force a one related to a three.",
+          "show": "Transitive: *chain* closes",
+          "tone": "key",
+          "audio": "videos/M12-01-01-EN/audio/s02_l02.mp3",
+          "seconds": 8.208
+        },
+        {
+          "say": "A relation that passes all three tests is called an equivalence relation.",
+          "show": "All three: *equivalence*",
+          "tone": "key",
+          "audio": "videos/M12-01-01-EN/audio/s02_l03.mp3",
+          "seconds": 4.872
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Checking one relation",
+      "data": {
+        "view": [
+          1000,
+          545
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 220,
+            "y": 280,
+            "color": "#ffffff",
+            "line": 0,
+            "r": 28
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 220,
+            "y": 293,
+            "size": 38,
+            "color": "#131a3c",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 220,
+            "cy": 226,
+            "r": 26,
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 500,
+            "y": 280,
+            "color": "#ffffff",
+            "line": 0,
+            "r": 28
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 500,
+            "y": 293,
+            "size": 38,
+            "color": "#131a3c",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 226,
+            "r": 26,
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 780,
+            "y": 280,
+            "color": "#ffffff",
+            "line": 0,
+            "r": 28
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 780,
+            "y": 293,
+            "size": 38,
+            "color": "#131a3c",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 780,
+            "cy": 226,
+            "r": 26,
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                254,
+                280
+              ],
+              [
+                466,
+                280
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                534,
+                280
+              ],
+              [
+                746,
+                280
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                316.0
+              ],
+              [
+                488.3,
+                325.1
+              ],
+              [
+                476.7,
+                334.1
+              ],
+              [
+                465.0,
+                342.8
+              ],
+              [
+                453.3,
+                351.0
+              ],
+              [
+                441.7,
+                358.6
+              ],
+              [
+                430.0,
+                365.5
+              ],
+              [
+                418.3,
+                371.5
+              ],
+              [
+                406.7,
+                376.6
+              ],
+              [
+                395.0,
+                380.7
+              ],
+              [
+                383.3,
+                383.6
+              ],
+              [
+                371.7,
+                385.4
+              ],
+              [
+                360.0,
+                386.0
+              ],
+              [
+                348.3,
+                385.4
+              ],
+              [
+                336.7,
+                383.6
+              ],
+              [
+                325.0,
+                380.7
+              ],
+              [
+                313.3,
+                376.6
+              ],
+              [
+                301.7,
+                371.5
+              ],
+              [
+                290.0,
+                365.5
+              ],
+              [
+                278.3,
+                358.6
+              ],
+              [
+                266.7,
+                351.0
+              ],
+              [
+                255.0,
+                342.8
+              ],
+              [
+                243.3,
+                334.1
+              ],
+              [
+                231.7,
+                325.1
+              ],
+              [
+                220.0,
+                316.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "dash": true,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "(2, 1) missing",
+            "x": 360,
+            "y": 430,
+            "size": 30,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                220.0,
+                184.0
+              ],
+              [
+                243.3,
+                169.6
+              ],
+              [
+                266.7,
+                155.5
+              ],
+              [
+                290.0,
+                141.9
+              ],
+              [
+                313.3,
+                129.0
+              ],
+              [
+                336.7,
+                117.0
+              ],
+              [
+                360.0,
+                106.2
+              ],
+              [
+                383.3,
+                96.7
+              ],
+              [
+                406.7,
+                88.7
+              ],
+              [
+                430.0,
+                82.4
+              ],
+              [
+                453.3,
+                77.7
+              ],
+              [
+                476.7,
+                74.9
+              ],
+              [
+                500.0,
+                74.0
+              ],
+              [
+                523.3,
+                74.9
+              ],
+              [
+                546.7,
+                77.7
+              ],
+              [
+                570.0,
+                82.4
+              ],
+              [
+                593.3,
+                88.7
+              ],
+              [
+                616.7,
+                96.7
+              ],
+              [
+                640.0,
+                106.2
+              ],
+              [
+                663.3,
+                117.0
+              ],
+              [
+                686.7,
+                129.0
+              ],
+              [
+                710.0,
+                141.9
+              ],
+              [
+                733.3,
+                155.5
+              ],
+              [
+                756.7,
+                169.6
+              ],
+              [
+                780.0,
+                184.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "dash": true,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "(1, 3) missing",
+            "x": 500,
+            "y": 58,
+            "size": 30,
+            "color": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "Reflexive ✓",
+            "x": 130,
+            "y": 520,
+            "size": 32,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Symmetric ✗",
+            "x": 500,
+            "y": 520,
+            "size": 32,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "Transitive ✗",
+            "x": 860,
+            "y": 520,
+            "size": 32,
+            "color": "#ff6b6b",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "R = {(1, 1), (2, 2), (3, 3), (1, 2), (2, 3)}",
+            "line": 0
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's test R on the set one, two, three, with pairs one-one, two-two, three-three, one-two and two-three. Every element has its loop, so R is reflexive.",
+          "show": "Every loop present: *reflexive*",
+          "audio": "videos/M12-01-01-EN/audio/s03_l00.mp3",
+          "seconds": 10.968
+        },
+        {
+          "say": "One is related to two, but two is not related back to one. So R is not symmetric.",
+          "show": "(1, 2) in, (2, 1) out: *not symmetric*",
+          "tone": "emph",
+          "audio": "videos/M12-01-01-EN/audio/s03_l01.mp3",
+          "seconds": 5.616
+        },
+        {
+          "say": "One goes to two, two goes to three, but one does not go to three. The chain doesn't close, so R is not transitive either.",
+          "show": "Chain broken: *not transitive*",
+          "audio": "videos/M12-01-01-EN/audio/s03_l02.mp3",
+          "seconds": 7.656
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Perpendicular lines",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                80,
+                260
+              ],
+              [
+                920,
+                260
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "L₂",
+            "x": 950,
+            "y": 270,
+            "size": 38,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                50
+              ],
+              [
+                300,
+                470
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "L₁",
+            "x": 300,
+            "y": 40,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                236
+              ],
+              [
+                324,
+                236
+              ],
+              [
+                324,
+                260
+              ]
+            ],
+            "color": "#ffffff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                50
+              ],
+              [
+                700,
+                470
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "L₃",
+            "x": 700,
+            "y": 40,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                236
+              ],
+              [
+                724,
+                236
+              ],
+              [
+                724,
+                260
+              ]
+            ],
+            "color": "#ffffff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "L₁ ∥ L₃",
+            "x": 500,
+            "y": 380,
+            "size": 40,
+            "color": "#ff6b6b",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Symmetric, but neither reflexive nor transitive",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now take all lines in a plane, with L one related to L two when L one is perpendicular to L two. A line can never be perpendicular to itself, so this is not reflexive.",
+          "show": "L ⊥ L? *Never*",
+          "audio": "videos/M12-01-01-EN/audio/s04_l00.mp3",
+          "seconds": 10.488
+        },
+        {
+          "say": "If L one is perpendicular to L two, then L two is perpendicular to L one. So it is symmetric.",
+          "show": "Symmetric *✓*",
+          "audio": "videos/M12-01-01-EN/audio/s04_l01.mp3",
+          "seconds": 6.288
+        },
+        {
+          "say": "But if L one is perpendicular to L two, and L two is perpendicular to L three, then L one is parallel to L three, not perpendicular. So it is not transitive.",
+          "show": "L₁ ∥ L₃: *not transitive*",
+          "tone": "emph",
+          "audio": "videos/M12-01-01-EN/audio/s04_l02.mp3",
+          "seconds": 11.424
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Congruent triangles pass",
+      "data": {
+        "headers": [
+          "Test",
+          "Congruent triangles",
+          "Perpendicular lines"
+        ],
+        "rows": [
+          [
+            "Reflexive",
+            "✓",
+            "✗"
+          ],
+          [
+            "Symmetric",
+            "✓",
+            "✓"
+          ],
+          [
+            "Transitive",
+            "✓",
+            "✗"
+          ],
+          [
+            "Equivalence?",
+            "Yes",
+            "No"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Compare that with triangles. Let T one be related to T two when T one is congruent to T two.",
+          "show": "T₁ ≅ T₂",
+          "audio": "videos/M12-01-01-EN/audio/s05_l00.mp3",
+          "seconds": 5.832
+        },
+        {
+          "say": "Every triangle is congruent to itself. If T one is congruent to T two, then T two is congruent to T one. And if T one is congruent to T two, and T two to T three, then T one is congruent to T three. All three tests pass, so it is an equivalence relation.",
+          "show": "All three: *equivalence*",
+          "tone": "key",
+          "audio": "videos/M12-01-01-EN/audio/s05_l01.mp3",
+          "seconds": 17.904
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Divisible by two",
+      "data": {
+        "formula": "R = {(a, b) : 2 divides a − b}",
+        "size": 80,
+        "terms": [
+          [
+            "a − a = 0",
+            "divisible by 2"
+          ],
+          [
+            "b − a",
+            "−(a − b)"
+          ],
+          [
+            "a − c",
+            "(a − b) + (b − c)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "A number example. On the integers, let a be related to b when two divides a minus b.",
+          "show": "R on *Z*",
+          "audio": "videos/M12-01-01-EN/audio/s06_l00.mp3",
+          "seconds": 5.496
+        },
+        {
+          "say": "Two divides a minus a, which is zero, so R is reflexive. If two divides a minus b, it also divides b minus a, so R is symmetric.",
+          "show": "Reflexive and *symmetric*",
+          "audio": "videos/M12-01-01-EN/audio/s06_l01.mp3",
+          "seconds": 9.6
+        },
+        {
+          "say": "And if two divides a minus b and b minus c, then a minus c is their sum, which is even. So R is transitive, and an equivalence relation.",
+          "show": "a − c = (a − b) + (b − c)",
+          "tone": "key",
+          "audio": "videos/M12-01-01-EN/audio/s06_l02.mp3",
+          "seconds": 10.056
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Equivalence classes",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                120
+              ],
+              [
+                460,
+                120
+              ],
+              [
+                460,
+                380
+              ],
+              [
+                60,
+                380
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "E = [0]",
+            "x": 260,
+            "y": 100,
+            "size": 38,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "…, −4, −2, 0, 2, 4, …",
+            "x": 260,
+            "y": 265,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "even integers",
+            "x": 260,
+            "y": 330,
+            "size": 28,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540,
+                120
+              ],
+              [
+                940,
+                120
+              ],
+              [
+                940,
+                380
+              ],
+              [
+                540,
+                380
+              ]
+            ],
+            "fill": "#7ee78718",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "O = [1]",
+            "x": 740,
+            "y": 100,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "…, −3, −1, 1, 3, …",
+            "x": 740,
+            "y": 265,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "odd integers",
+            "x": 740,
+            "y": 330,
+            "size": 28,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "Z = E ∪ O,   E ∩ O = ∅",
+            "x": 500,
+            "y": 450,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Equivalence classes: disjoint, and their union is Z",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Look at what this relation does to the integers. Every even integer is related to zero, and no odd integer is.",
+          "show": "Evens ~ *0*",
+          "audio": "videos/M12-01-01-EN/audio/s07_l00.mp3",
+          "seconds": 6.648
+        },
+        {
+          "say": "So the integers split into two boxes: E, the even integers, called the class of zero, and O, the odd integers, called the class of one. Inside a box, all elements are related; across boxes, none are.",
+          "show": "Classes *[0]* and *[1]*",
+          "tone": "key",
+          "audio": "videos/M12-01-01-EN/audio/s07_l01.mp3",
+          "seconds": 14.424
+        },
+        {
+          "say": "The boxes don't overlap, and together they make up all the integers. These boxes are called equivalence classes.",
+          "show": "Z = E ∪ O",
+          "audio": "videos/M12-01-01-EN/audio/s07_l02.mp3",
+          "seconds": 6.72
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Three classes",
+      "data": {
+        "view": [
+          1000,
+          450
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                30,
+                110
+              ],
+              [
+                330,
+                110
+              ],
+              [
+                330,
+                340
+              ],
+              [
+                30,
+                340
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₁ = [0]",
+            "x": 180,
+            "y": 90,
+            "size": 36,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "…, −6, −3, 0, 3, 6, …",
+            "x": 180,
+            "y": 235,
+            "size": 26,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                350,
+                110
+              ],
+              [
+                650,
+                110
+              ],
+              [
+                650,
+                340
+              ],
+              [
+                350,
+                340
+              ]
+            ],
+            "fill": "#7ee78718",
+            "stroke": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₂ = [1]",
+            "x": 500,
+            "y": 90,
+            "size": 36,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "…, −5, −2, 1, 4, 7, …",
+            "x": 500,
+            "y": 235,
+            "size": 26,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                670,
+                110
+              ],
+              [
+                970,
+                110
+              ],
+              [
+                970,
+                340
+              ],
+              [
+                670,
+                340
+              ]
+            ],
+            "fill": "#b48cff18",
+            "stroke": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₃ = [2]",
+            "x": 820,
+            "y": 90,
+            "size": 36,
+            "color": "#b48cff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "…, −4, −1, 2, 5, 8, …",
+            "x": 820,
+            "y": 235,
+            "size": 26,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3 divides a − b",
+            "x": 500,
+            "y": 420,
+            "size": 36,
+            "color": "#ffcc33",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "A₁ = [0],  A₂ = [1],  A₃ = [2]",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Change two to three: a related to b when three divides a minus b. This is also an equivalence relation, and now the integers fall into three classes.",
+          "show": "Three *classes*",
+          "audio": "videos/M12-01-01-EN/audio/s08_l00.mp3",
+          "seconds": 9.216
+        },
+        {
+          "say": "The multiples of three form the class of zero. One, four, seven and so on, with minus two and minus five, form the class of one. Two, five, eight and the others form the class of two.",
+          "show": "[0], [1], [2]",
+          "audio": "videos/M12-01-01-EN/audio/s08_l01.mp3",
+          "seconds": 12.792
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Empty: no pairs;  universal: all of A × A",
+          "Reflexive, symmetric, transitive",
+          "All three = equivalence relation",
+          "Equivalence classes: disjoint, cover the set"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Empty and universal relations are the two extremes. Reflexive means every element relates to itself, symmetric means pairs flip, transitive means chains close. All three together make an equivalence relation, which splits the set into disjoint classes.",
+          "show": "Three tests, *one verdict*",
+          "tone": "quick",
+          "audio": "videos/M12-01-01-EN/audio/s09_l00.mp3",
+          "seconds": 14.904
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Up next: functions that never share an image, and functions that hit every target.",
+          "show": "Next: *one-one and onto*",
+          "audio": "videos/M12-01-01-EN/audio/s10_l00.mp3",
+          "seconds": 4.824
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-01-01-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

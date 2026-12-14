@@ -1,0 +1,1660 @@
+{
+  "id": "M12-04-01-EN",
+  "format": "long",
+  "title": "One Number From a Square Matrix: The Determinant",
+  "sources": [
+    "NCERT Mathematics Part I, Determinants (lemh104, Reprint 2026-27), Introduction: a1 x + b1 y = c1, a2 x + b2 y = c2 has a unique solution if a1 b2 - a2 b1 != 0; this number is the determinant; Determinant: every square matrix A is associated with a number |A| or det A or Delta; |A| is read 'determinant of A', not modulus; only square matrices have determinants; order 1: det [a] = a; order 2: |A| = a11 a22 - a21 a12; Example 1: |2 4; -1 2| = 2(2) - 4(-1) = 8; Example 2: |x x+1; x-1 x| = x^2 - (x^2 - 1) = 1; order 3: expansion along R1: (-1)^(1+1) a11 |a22 a23; a32 a33| + (-1)^(1+2) a12 |a21 a23; a31 a33| + (-1)^(1+3) a13 |a21 a22; a31 a32|; six ways of expansion (R1, R2, R3, C1, C2, C3) give the same value; remarks: expand along the row or column with most zeros; multiply by +1 or -1 as i + j is even or odd; A = [[2, 2], [4, 0]] = 2B with B = [[1, 1], [2, 0]]: |A| = -8, |B| = -2, |A| = 2^2 |B|; in general A = kB of order n gives |A| = k^n |B|; Example 3: |1 2 4; -1 3 0; 4 1 0| expanded along C3 = 4(-1 - 12) - 0 + 0 = -52; Example 5: |3 x; x 1| = |3 2; 4 1| gives 3 - x^2 = 3 - 8, x^2 = 8, x = +/- 2 sqrt 2"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One number decides",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "Two equations, a one x plus b one y equals c one, and a two x plus b two y equals c two. Whether they have exactly one solution depends on just one number: a one b two minus a two b one.",
+          "show": "One number *decides*",
+          "tone": "question",
+          "audio": "videos/M12-04-01-EN/audio/s00_l00.mp3",
+          "seconds": 12.432
+        },
+        {
+          "say": "Hello friends, welcome to CollegeLancer! That number is the determinant. Today we compute determinants of orders one, two and three.",
+          "show": "The *determinant*",
+          "audio": "videos/M12-04-01-EN/audio/s00_l01.mp3",
+          "seconds": 8.448
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "A number for every square matrix",
+      "data": {
+        "formula": "det [a] = a",
+        "size": 120,
+        "terms": [
+          [
+            "|A|",
+            "determinant of A (not modulus)"
+          ],
+          [
+            "Defined for",
+            "square matrices only"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "To every square matrix A we attach a number, called the determinant of A, written with vertical bars as mod A, or det A.",
+          "show": "|A| or *det A*",
+          "audio": "videos/M12-04-01-EN/audio/s01_l00.mp3",
+          "seconds": 7.944
+        },
+        {
+          "say": "Careful: here the bars mean determinant, not modulus. Only square matrices have determinants. For a one by one matrix, the determinant is simply its single entry.",
+          "show": "Square matrices *only*",
+          "tone": "emph",
+          "audio": "videos/M12-04-01-EN/audio/s01_l01.mp3",
+          "seconds": 11.136
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The two by two rule",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                94.0,
+                96.0
+              ],
+              [
+                94.0,
+                304.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                366.0,
+                96.0
+              ],
+              [
+                366.0,
+                304.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₁₁",
+            "x": 165.0,
+            "y": 165.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₁₂",
+            "x": 295.0,
+            "y": 165.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₁",
+            "x": 165.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₂",
+            "x": 295.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                185.0,
+                160.0
+              ],
+              [
+                275.0,
+                225.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 4
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                185.0,
+                225.0
+              ],
+              [
+                275.0,
+                160.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 4
+          },
+          {
+            "k": "text",
+            "t": "a₁₁a₂₂ − a₂₁a₁₂",
+            "x": 230,
+            "y": 390,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                584.0,
+                96.0
+              ],
+              [
+                584.0,
+                304.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                816.0,
+                96.0
+              ],
+              [
+                816.0,
+                304.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 645.0,
+            "y": 166.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 755.0,
+            "y": 166.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 645.0,
+            "y": 266.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 755.0,
+            "y": 266.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "2·2 − 4·(−1)",
+            "x": 700,
+            "y": 390,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "= 4 + 4 = 8",
+            "x": 700,
+            "y": 450,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "For a two by two matrix, multiply along the main diagonal, then subtract the product along the other diagonal.",
+          "show": "Cross *multiply*",
+          "audio": "videos/M12-04-01-EN/audio/s02_l00.mp3",
+          "seconds": 6.792
+        },
+        {
+          "say": "That's a one one times a two two, minus a two one times a one two.",
+          "show": "a₁₁a₂₂ − a₂₁a₁₂",
+          "tone": "key",
+          "audio": "videos/M12-04-01-EN/audio/s02_l01.mp3",
+          "seconds": 4.872
+        },
+        {
+          "say": "Try it: the determinant with rows two, four and minus one, two. Two times two, minus four times minus one, is four plus four, eight.",
+          "show": "Answer: *8*",
+          "audio": "videos/M12-04-01-EN/audio/s02_l02.mp3",
+          "seconds": 9.96
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Letters work too",
+      "data": {
+        "view": [
+          1000,
+          420
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                114.0,
+                106.0
+              ],
+              [
+                114.0,
+                334.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                446.0,
+                106.0
+              ],
+              [
+                446.0,
+                334.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 200.0,
+            "y": 181.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x + 1",
+            "x": 360.0,
+            "y": 181.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x − 1",
+            "x": 200.0,
+            "y": 291.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 360.0,
+            "y": 291.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "= x·x − (x + 1)(x − 1)",
+            "x": 700,
+            "y": 150,
+            "size": 36,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "= x² − (x² − 1)",
+            "x": 700,
+            "y": 230,
+            "size": 36,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "= 1",
+            "x": 700,
+            "y": 330,
+            "size": 64,
+            "color": "#ffcc33",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Entries can be expressions. Here the rows are x, x plus one, and x minus one, x.",
+          "show": "With *x*",
+          "audio": "videos/M12-04-01-EN/audio/s03_l00.mp3",
+          "seconds": 6.168
+        },
+        {
+          "say": "Cross multiply: x times x, minus x plus one times x minus one. That's x squared minus x squared minus one, which is just one, whatever x is!",
+          "show": "Always *1*",
+          "tone": "key",
+          "audio": "videos/M12-04-01-EN/audio/s03_l01.mp3",
+          "seconds": 10.608
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Expanding a three by three",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                314.0,
+                57.0
+              ],
+              [
+                314.0,
+                263.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                686.0,
+                57.0
+              ],
+              [
+                686.0,
+                263.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₁₁",
+            "x": 380.0,
+            "y": 108.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₁₂",
+            "x": 500.0,
+            "y": 108.7,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₁₃",
+            "x": 620.0,
+            "y": 108.7,
+            "size": 42,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₁",
+            "x": 380.0,
+            "y": 174.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₂",
+            "x": 500.0,
+            "y": 174.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₃",
+            "x": 620.0,
+            "y": 174.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₃₁",
+            "x": 380.0,
+            "y": 240.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₃₂",
+            "x": 500.0,
+            "y": 240.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₃₃",
+            "x": 620.0,
+            "y": 240.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                322.0,
+                65.0
+              ],
+              [
+                678.0,
+                65.0
+              ],
+              [
+                678.0,
+                123.0
+              ],
+              [
+                322.0,
+                123.0
+              ]
+            ],
+            "fill": "#b9c3ff22",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "+ a₁₁",
+            "x": 120,
+            "y": 410,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                164.0,
+                350.0
+              ],
+              [
+                164.0,
+                450.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                316.0,
+                350.0
+              ],
+              [
+                316.0,
+                450.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₂",
+            "x": 205.0,
+            "y": 386.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₃",
+            "x": 275.0,
+            "y": 386.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₃₂",
+            "x": 205.0,
+            "y": 432.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₃₃",
+            "x": 275.0,
+            "y": 432.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "− a₁₂",
+            "x": 440,
+            "y": 410,
+            "size": 34,
+            "color": "#4fd1ff",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                484.0,
+                350.0
+              ],
+              [
+                484.0,
+                450.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                636.0,
+                350.0
+              ],
+              [
+                636.0,
+                450.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "a₂₁",
+            "x": 525.0,
+            "y": 386.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "a₂₃",
+            "x": 595.0,
+            "y": 386.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "a₃₁",
+            "x": 525.0,
+            "y": 432.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "a₃₃",
+            "x": 595.0,
+            "y": 432.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "+ a₁₃",
+            "x": 760,
+            "y": 410,
+            "size": 34,
+            "color": "#7ee787",
+            "line": 2,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                804.0,
+                350.0
+              ],
+              [
+                804.0,
+                450.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                956.0,
+                350.0
+              ],
+              [
+                956.0,
+                450.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "a₂₁",
+            "x": 845.0,
+            "y": 386.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "a₂₂",
+            "x": 915.0,
+            "y": 386.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "a₃₁",
+            "x": 845.0,
+            "y": 432.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "a₃₂",
+            "x": 915.0,
+            "y": 432.8,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "For order three, we expand along a row. Take the first row. The first term is plus a one one, times the two by two determinant left after deleting row one and column one.",
+          "show": "+ a₁₁ × (2 × 2)",
+          "audio": "videos/M12-04-01-EN/audio/s04_l00.mp3",
+          "seconds": 10.704
+        },
+        {
+          "say": "The second term is minus a one two, times the determinant left after deleting row one and column two.",
+          "show": "− a₁₂ × (2 × 2)",
+          "audio": "videos/M12-04-01-EN/audio/s04_l01.mp3",
+          "seconds": 6.36
+        },
+        {
+          "say": "The third is plus a one three, times what's left after deleting row one and column three. Add the three terms, and you have the determinant.",
+          "show": "+ a₁₃ × (2 × 2)",
+          "tone": "key",
+          "audio": "videos/M12-04-01-EN/audio/s04_l02.mp3",
+          "seconds": 8.904
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Plus, minus, plus",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                145.0,
+                96.0
+              ],
+              [
+                129.0,
+                96.0
+              ],
+              [
+                129.0,
+                404.0
+              ],
+              [
+                145.0,
+                404.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                455.0,
+                96.0
+              ],
+              [
+                471.0,
+                96.0
+              ],
+              [
+                471.0,
+                404.0
+              ],
+              [
+                455.0,
+                404.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "+",
+            "x": 190.0,
+            "y": 171.0,
+            "size": 60,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−",
+            "x": 300.0,
+            "y": 171.0,
+            "size": 60,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "+",
+            "x": 410.0,
+            "y": 171.0,
+            "size": 60,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−",
+            "x": 190.0,
+            "y": 271.0,
+            "size": 60,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "+",
+            "x": 300.0,
+            "y": 271.0,
+            "size": 60,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−",
+            "x": 410.0,
+            "y": 271.0,
+            "size": 60,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "+",
+            "x": 190.0,
+            "y": 371.0,
+            "size": 60,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−",
+            "x": 300.0,
+            "y": 371.0,
+            "size": 60,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "+",
+            "x": 410.0,
+            "y": 371.0,
+            "size": 60,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "(−1)ⁱ⁺ʲ",
+            "x": 760,
+            "y": 150,
+            "size": 52,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "i + j even → +",
+            "x": 760,
+            "y": 250,
+            "size": 36,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "i + j odd → −",
+            "x": 760,
+            "y": 320,
+            "size": 36,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Any row or column:",
+            "x": 760,
+            "y": 420,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "same value",
+            "x": 760,
+            "y": 470,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Where do the signs come from? The entry in row i and column j gets the sign minus one to the power i plus j: plus when i plus j is even, minus when it's odd.",
+          "show": "Sign: *(−1)ⁱ⁺ʲ*",
+          "tone": "key",
+          "audio": "videos/M12-04-01-EN/audio/s05_l00.mp3",
+          "seconds": 11.136
+        },
+        {
+          "say": "And here's a useful fact: expanding along any row or any column, six ways in all for order three, gives the same value.",
+          "show": "Any row, any column",
+          "audio": "videos/M12-04-01-EN/audio/s05_l01.mp3",
+          "seconds": 8.04
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Pick the easy column",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                89.0,
+                97.0
+              ],
+              [
+                89.0,
+                363.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                371.0,
+                97.0
+              ],
+              [
+                371.0,
+                363.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 140.0,
+            "y": 159.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 230.0,
+            "y": 159.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 320.0,
+            "y": 159.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 140.0,
+            "y": 245.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 230.0,
+            "y": 245.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 320.0,
+            "y": 245.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 140.0,
+            "y": 331.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 230.0,
+            "y": 331.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 320.0,
+            "y": 331.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                279.0,
+                103.0
+              ],
+              [
+                361.0,
+                103.0
+              ],
+              [
+                361.0,
+                357.0
+              ],
+              [
+                279.0,
+                357.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "two zeros",
+            "x": 320.0,
+            "y": 90,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                99.0,
+                144.0
+              ],
+              [
+                361.0,
+                144.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                320.0,
+                105.0
+              ],
+              [
+                320.0,
+                355.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                614.0,
+                122.0
+              ],
+              [
+                614.0,
+                278.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                786.0,
+                122.0
+              ],
+              [
+                786.0,
+                278.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "Δ = 4 ×",
+            "x": 596.0,
+            "y": 214.0,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 660.0,
+            "y": 177.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 740.0,
+            "y": 177.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 660.0,
+            "y": 251.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 740.0,
+            "y": 251.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "= 4(−1 − 12)",
+            "x": 720,
+            "y": 360,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "= −52",
+            "x": 720,
+            "y": 440,
+            "size": 56,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "So choose the row or column with the most zeros. In this determinant, the third column has two zeros.",
+          "show": "Most *zeros*",
+          "tone": "key",
+          "audio": "videos/M12-04-01-EN/audio/s06_l00.mp3",
+          "seconds": 7.344
+        },
+        {
+          "say": "Expanding along column three, only the four survives. Its sign is plus, since one plus three is even. Delete its row and column, leaving minus one, three, four, one.",
+          "show": "Only 4 *survives*",
+          "audio": "videos/M12-04-01-EN/audio/s06_l01.mp3",
+          "seconds": 11.568
+        },
+        {
+          "say": "That small determinant is minus one minus twelve, minus thirteen. Times four gives minus fifty-two.",
+          "show": "Δ = *−52*",
+          "audio": "videos/M12-04-01-EN/audio/s06_l02.mp3",
+          "seconds": 6.264
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Scaling a matrix",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                130.0,
+                76.0
+              ],
+              [
+                114.0,
+                76.0
+              ],
+              [
+                114.0,
+                244.0
+              ],
+              [
+                130.0,
+                244.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                270.0,
+                76.0
+              ],
+              [
+                286.0,
+                76.0
+              ],
+              [
+                286.0,
+                244.0
+              ],
+              [
+                270.0,
+                244.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 96.0,
+            "y": 174.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 160.0,
+            "y": 134.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 240.0,
+            "y": 134.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 160.0,
+            "y": 214.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 240.0,
+            "y": 214.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                490.0,
+                76.0
+              ],
+              [
+                474.0,
+                76.0
+              ],
+              [
+                474.0,
+                244.0
+              ],
+              [
+                490.0,
+                244.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                630.0,
+                76.0
+              ],
+              [
+                646.0,
+                76.0
+              ],
+              [
+                646.0,
+                244.0
+              ],
+              [
+                630.0,
+                244.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "= 2 ×",
+            "x": 456.0,
+            "y": 174.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 520.0,
+            "y": 134.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 600.0,
+            "y": 134.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 520.0,
+            "y": 214.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 600.0,
+            "y": 214.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "= 2B",
+            "x": 800,
+            "y": 175,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "|A| = 0 − 8 = −8",
+            "x": 260,
+            "y": 360,
+            "size": 38,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "|B| = 0 − 2 = −2",
+            "x": 740,
+            "y": 360,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−8 = 2² × (−2)",
+            "x": 500,
+            "y": 450,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "What happens to a determinant when a matrix is scaled? Here A, with rows two, two and four, zero, is two times B, with rows one, one and two, zero.",
+          "show": "A = 2B",
+          "audio": "videos/M12-04-01-EN/audio/s07_l00.mp3",
+          "seconds": 11.04
+        },
+        {
+          "say": "The determinant of A is minus eight, and of B is minus two. So mod A is two squared times mod B. In general, if A equals k B for square matrices of order n, then mod A is k to the n, times mod B.",
+          "show": "|kB| = *kⁿ|B|*",
+          "tone": "emph",
+          "audio": "videos/M12-04-01-EN/audio/s07_l01.mp3",
+          "seconds": 15.024
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Solving for x",
+      "data": {
+        "formula": "3 − x² = 3 − 8",
+        "size": 110,
+        "terms": [
+          [
+            "x²",
+            "8"
+          ],
+          [
+            "x",
+            "±2√2"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Determinants can be equations too. Find x if the determinant with rows three, x and x, one equals the determinant with rows three, two and four, one.",
+          "show": "|3 x; x 1| = |3 2; 4 1|",
+          "audio": "videos/M12-04-01-EN/audio/s08_l00.mp3",
+          "seconds": 10.584
+        },
+        {
+          "say": "Expanding both sides: three minus x squared equals three minus eight. So x squared is eight, and x is plus or minus two root two.",
+          "show": "x = *±2√2*",
+          "tone": "key",
+          "audio": "videos/M12-04-01-EN/audio/s08_l01.mp3",
+          "seconds": 9.888
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "|a| = a  (order 1)",
+          "Order 2: a₁₁a₂₂ − a₂₁a₁₂",
+          "Order 3: expand along any row or column",
+          "A = kB ⇒ |A| = kⁿ|B|"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Every square matrix has a determinant. For order two, cross multiply and subtract. For order three, expand along any row or column using the signs plus, minus, plus, and choose a line with many zeros. And scaling a matrix of order n by k scales its determinant by k to the n.",
+          "show": "Cross, expand, *sign*",
+          "tone": "quick",
+          "audio": "videos/M12-04-01-EN/audio/s09_l00.mp3",
+          "seconds": 18.384
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Great job today!",
+      "lines": [
+        {
+          "say": "Next, we use a determinant to find the area of a triangle from its corners.",
+          "show": "Next: *area of a triangle*",
+          "audio": "videos/M12-04-01-EN/audio/s10_l00.mp3",
+          "seconds": 4.464
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-04-01-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

@@ -1,0 +1,1221 @@
+{
+  "id": "M12-04-04-EN",
+  "format": "long",
+  "title": "Finding the Inverse: Singular or Non-singular?",
+  "sources": [
+    "NCERT Mathematics Part I, Determinants (lemh104, Reprint 2026-27), Adjoint and Inverse of a Matrix: Definition 4: A is singular if |A| = 0, e.g. [[1, 2], [4, 8]]; Definition 5: non-singular if |A| != 0, e.g. [[1, 2], [3, 4]], |A| = 4 - 6 = -2; Theorem 2: if A and B are non-singular of the same order, AB and BA are non-singular; Theorem 3: |AB| = |A||B|; remark: |adj A| = |A|^(n - 1); Theorem 4: A is invertible iff A is non-singular; proof: AB = BA = I gives |A||B| = |I| = 1 so |A| != 0; conversely A(adj A) = (adj A)A = |A| I gives A((1/|A|) adj A) = I, so A^-1 = (1/|A|) adj A; Example 13: A = [[1, 3, 3], [1, 4, 3], [1, 3, 4]]: |A| = 1(16 - 9) - 3(4 - 3) + 3(3 - 4) = 1; A11 = 7, A12 = -1, A13 = -1, A21 = -3, A22 = 1, A23 = 0, A31 = -3, A32 = 0, A33 = 1; adj A = [[7, -3, -3], [-1, 1, 0], [-1, 0, 1]]; A(adj A) = I = |A| I; A^-1 = adj A; Example 15: A = [[2, 3], [1, 2]]: A^2 = [[7, 12], [4, 7]], A^2 - 4A + I = O; post-multiplying by A^-1: A - 4I = -A^-1, so A^-1 = 4I - A = [[2, -3], [-1, 2]]"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Does an inverse exist?",
+      "data": {
+        "emoji": "🔑"
+      },
+      "lines": [
+        {
+          "say": "Some square matrices simply have no inverse. Before doing any work, one number tells you whether the inverse exists. Which number?",
+          "show": "Inverse or *no inverse*?",
+          "tone": "question",
+          "audio": "videos/M12-04-04-EN/audio/s00_l00.mp3",
+          "seconds": 7.992
+        },
+        {
+          "say": "Welcome back to CollegeLancer, friends! This lesson: singular and non-singular matrices, and finding the inverse with the adjoint.",
+          "show": "Inverse by *adjoint*",
+          "audio": "videos/M12-04-04-EN/audio/s00_l01.mp3",
+          "seconds": 8.088
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Singular or non-singular?",
+      "data": {
+        "view": [
+          1000,
+          470
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                160.0,
+                94.0
+              ],
+              [
+                144.0,
+                94.0
+              ],
+              [
+                144.0,
+                286.0
+              ],
+              [
+                160.0,
+                286.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                320.0,
+                94.0
+              ],
+              [
+                336.0,
+                94.0
+              ],
+              [
+                336.0,
+                286.0
+              ],
+              [
+                320.0,
+                286.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 195.0,
+            "y": 160.8,
+            "size": 48,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 285.0,
+            "y": 160.8,
+            "size": 48,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 195.0,
+            "y": 252.8,
+            "size": 48,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "8",
+            "x": 285.0,
+            "y": 252.8,
+            "size": 48,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                660.0,
+                94.0
+              ],
+              [
+                644.0,
+                94.0
+              ],
+              [
+                644.0,
+                286.0
+              ],
+              [
+                660.0,
+                286.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                820.0,
+                94.0
+              ],
+              [
+                836.0,
+                94.0
+              ],
+              [
+                836.0,
+                286.0
+              ],
+              [
+                820.0,
+                286.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 695.0,
+            "y": 160.8,
+            "size": 48,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 785.0,
+            "y": 160.8,
+            "size": 48,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 695.0,
+            "y": 252.8,
+            "size": 48,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 785.0,
+            "y": 252.8,
+            "size": 48,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "|A| = 8 − 8 = 0",
+            "x": 240,
+            "y": 370,
+            "size": 38,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "singular",
+            "x": 240,
+            "y": 430,
+            "size": 40,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "|A| = 4 − 6 = −2",
+            "x": 740,
+            "y": 370,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "non-singular",
+            "x": 740,
+            "y": 430,
+            "size": 40,
+            "color": "#7ee787",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A square matrix is called singular if its determinant is zero. For rows one, two and four, eight, the determinant is eight minus eight, zero. Singular.",
+          "show": "|A| = 0: *singular*",
+          "tone": "key",
+          "audio": "videos/M12-04-04-EN/audio/s01_l00.mp3",
+          "seconds": 12.072
+        },
+        {
+          "say": "If the determinant is not zero, the matrix is non-singular. For rows one, two and three, four, the determinant is four minus six, minus two. Non-singular.",
+          "show": "|A| ≠ 0: *non-singular*",
+          "tone": "key",
+          "audio": "videos/M12-04-04-EN/audio/s01_l01.mp3",
+          "seconds": 12.216
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The inverse formula",
+      "data": {
+        "formula": "A⁻¹ = (1/|A|) adj A",
+        "size": 110,
+        "terms": [
+          [
+            "Needs",
+            "|A| ≠ 0"
+          ],
+          [
+            "adj A",
+            "transpose of the cofactor matrix"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here's the key theorem. A square matrix A is invertible if and only if it is non-singular.",
+          "show": "Invertible ⇔ *|A| ≠ 0*",
+          "tone": "key",
+          "audio": "videos/M12-04-04-EN/audio/s02_l00.mp3",
+          "seconds": 6.456
+        },
+        {
+          "say": "And then its inverse is one over mod A, times the adjoint of A.",
+          "show": "A⁻¹ = adj A / |A|",
+          "tone": "key",
+          "audio": "videos/M12-04-04-EN/audio/s02_l01.mp3",
+          "seconds": 4.296
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Why it works",
+      "data": {
+        "steps": [
+          {
+            "text": "AB = I",
+            "line": 0
+          },
+          {
+            "text": "|A| |B| = 1",
+            "line": 0
+          },
+          {
+            "text": "|A| ≠ 0",
+            "line": 1
+          },
+          {
+            "text": "A⁻¹ = adj A / |A|",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Why must the determinant be non-zero? If A B equals I, take determinants. Mod of A B is mod A times mod B, and mod I is one.",
+          "show": "|AB| = |A||B| = 1",
+          "audio": "videos/M12-04-04-EN/audio/s03_l00.mp3",
+          "seconds": 8.664
+        },
+        {
+          "say": "A product equal to one can't have a zero factor, so mod A is not zero.",
+          "show": "So *|A| ≠ 0*",
+          "audio": "videos/M12-04-04-EN/audio/s03_l01.mp3",
+          "seconds": 5.04
+        },
+        {
+          "say": "Conversely, if mod A is not zero, divide A times adj A equals mod A times I by mod A. Then A times adj A over mod A is I, so that matrix is the inverse.",
+          "show": "A · (adj A / |A|) = *I*",
+          "audio": "videos/M12-04-04-EN/audio/s03_l02.mp3",
+          "seconds": 11.76
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Step one: the determinant",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                125.0,
+                84.0
+              ],
+              [
+                109.0,
+                84.0
+              ],
+              [
+                109.0,
+                356.0
+              ],
+              [
+                125.0,
+                356.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                375.0,
+                84.0
+              ],
+              [
+                391.0,
+                84.0
+              ],
+              [
+                391.0,
+                356.0
+              ],
+              [
+                375.0,
+                356.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 91.0,
+            "y": 236.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 160.0,
+            "y": 148.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 250.0,
+            "y": 148.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 340.0,
+            "y": 148.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 160.0,
+            "y": 236.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 250.0,
+            "y": 236.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 340.0,
+            "y": 236.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 160.0,
+            "y": 324.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 250.0,
+            "y": 324.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 340.0,
+            "y": 324.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                117.0,
+                92.0
+              ],
+              [
+                383.0,
+                92.0
+              ],
+              [
+                383.0,
+                172.0
+              ],
+              [
+                117.0,
+                172.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "|A| = 1(16 − 9) − 3(4 − 3) + 3(3 − 4)",
+            "x": 710,
+            "y": 150,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "= 7 − 3 − 3",
+            "x": 710,
+            "y": 220,
+            "size": 36,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "= 1 ≠ 0",
+            "x": 710,
+            "y": 300,
+            "size": 52,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "so A⁻¹ exists",
+            "x": 710,
+            "y": 370,
+            "size": 34,
+            "color": "#7ee787",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's invert A with rows one, three, three; one, four, three; and one, three, four. First, its determinant.",
+          "show": "Find *|A|*",
+          "audio": "videos/M12-04-04-EN/audio/s04_l00.mp3",
+          "seconds": 9.696
+        },
+        {
+          "say": "Expanding along the first row: one times sixteen minus nine, minus three times four minus three, plus three times three minus four. That's seven minus three minus three, one. Not zero, so the inverse exists.",
+          "show": "|A| = *1*",
+          "tone": "key",
+          "audio": "videos/M12-04-04-EN/audio/s04_l01.mp3",
+          "seconds": 15.72
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Step two: cofactors and adjoint",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "text",
+            "t": "A₁₁ = 7,  A₁₂ = −1,  A₁₃ = −1",
+            "x": 780,
+            "y": 110,
+            "size": 28,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₂₁ = −3,  A₂₂ = 1,  A₂₃ = 0",
+            "x": 780,
+            "y": 155,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₃₁ = −3,  A₃₂ = 0,  A₃₃ = 1",
+            "x": 780,
+            "y": 200,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                215.0,
+                117.0
+              ],
+              [
+                199.0,
+                117.0
+              ],
+              [
+                199.0,
+                383.0
+              ],
+              [
+                215.0,
+                383.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                465.0,
+                117.0
+              ],
+              [
+                481.0,
+                117.0
+              ],
+              [
+                481.0,
+                383.0
+              ],
+              [
+                465.0,
+                383.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "adj A =",
+            "x": 181.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "7",
+            "x": 250.0,
+            "y": 179.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 340.0,
+            "y": 179.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 430.0,
+            "y": 179.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 250.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 340.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 430.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 250.0,
+            "y": 351.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 340.0,
+            "y": 351.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 430.0,
+            "y": 351.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                209.0,
+                123.0
+              ],
+              [
+                291.0,
+                123.0
+              ],
+              [
+                291.0,
+                377.0
+              ],
+              [
+                209.0,
+                377.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A⁻¹ = adj A / 1",
+            "x": 780,
+            "y": 320,
+            "size": 40,
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "= adj A",
+            "x": 780,
+            "y": 380,
+            "size": 40,
+            "color": "#7ee787",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Next, all nine cofactors. A one one is seven, A one two is minus one, A one three is minus one, then minus three, one, zero, and minus three, zero, one.",
+          "show": "Nine *cofactors*",
+          "audio": "videos/M12-04-04-EN/audio/s05_l00.mp3",
+          "seconds": 12.6
+        },
+        {
+          "say": "Transpose them to get the adjoint. The first row of cofactors, seven, minus one, minus one, becomes the first column.",
+          "show": "adj A = *transpose*",
+          "audio": "videos/M12-04-04-EN/audio/s05_l01.mp3",
+          "seconds": 7.944
+        },
+        {
+          "say": "Finally, divide by the determinant. Since mod A is one, the inverse of A is just its adjoint.",
+          "show": "A⁻¹ = *adj A*",
+          "tone": "key",
+          "audio": "videos/M12-04-04-EN/audio/s05_l02.mp3",
+          "seconds": 7.032
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "An inverse from an equation",
+      "data": {
+        "view": [
+          1000,
+          520
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                110.0,
+                40.0
+              ],
+              [
+                94.0,
+                40.0
+              ],
+              [
+                94.0,
+                180.0
+              ],
+              [
+                110.0,
+                180.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230.0,
+                40.0
+              ],
+              [
+                246.0,
+                40.0
+              ],
+              [
+                246.0,
+                180.0
+              ],
+              [
+                230.0,
+                180.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 76.0,
+            "y": 123.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 135.0,
+            "y": 90.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 205.0,
+            "y": 90.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 135.0,
+            "y": 156.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 205.0,
+            "y": 156.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                530.0,
+                40.0
+              ],
+              [
+                514.0,
+                40.0
+              ],
+              [
+                514.0,
+                180.0
+              ],
+              [
+                530.0,
+                180.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670.0,
+                40.0
+              ],
+              [
+                686.0,
+                40.0
+              ],
+              [
+                686.0,
+                180.0
+              ],
+              [
+                670.0,
+                180.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A² =",
+            "x": 496.0,
+            "y": 123.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "7",
+            "x": 560.0,
+            "y": 90.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "12",
+            "x": 640.0,
+            "y": 90.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 560.0,
+            "y": 156.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "7",
+            "x": 640.0,
+            "y": 156.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A² − 4A + I = O",
+            "x": 500,
+            "y": 270,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "× A⁻¹:  A − 4I = −A⁻¹",
+            "x": 500,
+            "y": 340,
+            "size": 36,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                530.0,
+                374.0
+              ],
+              [
+                514.0,
+                374.0
+              ],
+              [
+                514.0,
+                506.0
+              ],
+              [
+                530.0,
+                506.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670.0,
+                374.0
+              ],
+              [
+                686.0,
+                374.0
+              ],
+              [
+                686.0,
+                506.0
+              ],
+              [
+                670.0,
+                506.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "A⁻¹ = 4I − A =",
+            "x": 496.0,
+            "y": 453.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 2,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 560.0,
+            "y": 422.3,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 640.0,
+            "y": 422.3,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 560.0,
+            "y": 484.3,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 640.0,
+            "y": 484.3,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Another route. For A with rows two, three and one, two, A squared is seven, twelve, four, seven. You can check that A squared minus four A plus I is the zero matrix.",
+          "show": "A² − 4A + I = O",
+          "audio": "videos/M12-04-04-EN/audio/s06_l00.mp3",
+          "seconds": 12.552
+        },
+        {
+          "say": "Multiply this equation by A inverse on the right. A squared times A inverse is A, four A times A inverse is four I, and I times A inverse is A inverse. So A minus four I equals minus A inverse.",
+          "show": "A − 4I = −A⁻¹",
+          "audio": "videos/M12-04-04-EN/audio/s06_l01.mp3",
+          "seconds": 14.04
+        },
+        {
+          "say": "So A inverse is four I minus A: rows two, minus three and minus one, two.",
+          "show": "A⁻¹ = *4I − A*",
+          "tone": "key",
+          "audio": "videos/M12-04-04-EN/audio/s06_l02.mp3",
+          "seconds": 6.768
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Handy facts",
+      "data": {
+        "bullets": [
+          "|AB| = |A| |B|",
+          "A, B non-singular ⇒ AB, BA non-singular",
+          "|adj A| = |A|ⁿ⁻¹ (order n)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "A few handy facts. The determinant of a product is the product of the determinants. If A and B are non-singular of the same order, so are A B and B A.",
+          "show": "|AB| = |A||B|",
+          "audio": "videos/M12-04-04-EN/audio/s07_l00.mp3",
+          "seconds": 10.056
+        },
+        {
+          "say": "And for a square matrix of order n, the determinant of adj A is mod A to the power n minus one.",
+          "show": "|adj A| = *|A|ⁿ⁻¹*",
+          "audio": "videos/M12-04-04-EN/audio/s07_l01.mp3",
+          "seconds": 6.552
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Singular: |A| = 0  (no inverse)",
+          "Invertible ⇔ |A| ≠ 0",
+          "A⁻¹ = adj A / |A|",
+          "Steps: |A|, cofactors, transpose, divide"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Singular means determinant zero, non-singular means not zero. Only non-singular matrices are invertible, and their inverse is adj A divided by mod A. Find the determinant first, then the cofactors, transpose them, and divide.",
+          "show": "Check |A|, then *divide*",
+          "tone": "quick",
+          "audio": "videos/M12-04-04-EN/audio/s08_l00.mp3",
+          "seconds": 15.696
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Keep it up!",
+      "lines": [
+        {
+          "say": "Next, we put inverses to work and solve systems of linear equations with matrices.",
+          "show": "Next: *solving equations*",
+          "audio": "videos/M12-04-04-EN/audio/s09_l00.mp3",
+          "seconds": 5.28
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-04-04-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

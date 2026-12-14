@@ -1,0 +1,1497 @@
+{
+  "id": "M12-04-03-EN",
+  "format": "long",
+  "title": "Minors, Cofactors and the Adjoint",
+  "sources": [
+    "NCERT Mathematics Part I, Determinants (lemh104, Reprint 2026-27), Minors and Cofactors: Definition 1: the minor M_ij of a_ij is the determinant left after deleting its ith row and jth column; a minor of an order n determinant has order n - 1; Example 8: in |1 2 3; 4 5 6; 7 8 9| the minor of 6 (row 2, column 3) is M23 = |1 2; 7 8| = 8 - 14 = -6; Definition 2: cofactor A_ij = (-1)^(i+j) M_ij; Example 9: |1 -2; 4 3|: M11 = 3, M12 = 4, M21 = -2, M22 = 1; A11 = 3, A12 = -4, A21 = 2, A22 = 1; Delta = a11 A11 + a12 A12 + a13 A13 (sum of products of elements of any row or column with their cofactors); if elements of a row are multiplied with cofactors of another row, the sum is zero; Example 11: |2 -3 5; 6 0 4; 1 5 -7|: A31 = -12, A32 = 22, A33 = 18, a11 A31 + a12 A32 + a13 A33 = 2(-12) + (-3)(22) + 5(18) = -24 - 66 + 90 = 0; Adjoint: Definition 3: adj A = transpose of the matrix of cofactors [A_ij]; Example 12: A = [[2, 3], [1, 4]]: A11 = 4, A12 = -1, A21 = -3, A22 = 2, adj A = [[4, -3], [-1, 2]]; remark: for order 2, interchange a11 and a22 and change the signs of a12 and a21; Theorem 1: A(adj A) = (adj A)A = |A| I (diagonal entries |A|, others zero)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Cover and compute",
+      "data": {
+        "emoji": "✂️"
+      },
+      "lines": [
+        {
+          "say": "Cover one row and one column of a determinant with your fingers. The small determinant that's left over has a name, and it unlocks the inverse of a matrix.",
+          "show": "What's *left over*?",
+          "tone": "question",
+          "audio": "videos/M12-04-03-EN/audio/s00_l00.mp3",
+          "seconds": 8.928
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: minors, cofactors, and the adjoint of a matrix.",
+          "show": "Minors, cofactors, *adjoint*",
+          "audio": "videos/M12-04-03-EN/audio/s00_l01.mp3",
+          "seconds": 7.056
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The minor",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                94.0,
+                91.0
+              ],
+              [
+                94.0,
+                369.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                406.0,
+                91.0
+              ],
+              [
+                406.0,
+                369.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 150.0,
+            "y": 156.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 250.0,
+            "y": 156.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 350.0,
+            "y": 156.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 150.0,
+            "y": 246.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 250.0,
+            "y": 246.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "6",
+            "x": 350.0,
+            "y": 246.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "7",
+            "x": 150.0,
+            "y": 336.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "8",
+            "x": 250.0,
+            "y": 336.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "9",
+            "x": 350.0,
+            "y": 336.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                304.0,
+                189.0
+              ],
+              [
+                396.0,
+                189.0
+              ],
+              [
+                396.0,
+                271.0
+              ],
+              [
+                304.0,
+                271.0
+              ]
+            ],
+            "fill": "#ffcc3333",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "row 2, column 3",
+            "x": 250,
+            "y": 70,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                104.0,
+                230.0
+              ],
+              [
+                396.0,
+                230.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                350.0,
+                99.0
+              ],
+              [
+                350.0,
+                361.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                664.0,
+                110.0
+              ],
+              [
+                664.0,
+                290.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                856.0,
+                110.0
+              ],
+              [
+                856.0,
+                290.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "M₂₃ =",
+            "x": 646.0,
+            "y": 215.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 715.0,
+            "y": 172.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 805.0,
+            "y": 172.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "7",
+            "x": 715.0,
+            "y": 258.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "8",
+            "x": 805.0,
+            "y": 258.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "= 8 − 14 = −6",
+            "x": 760,
+            "y": 390,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "The minor of an entry a i j is the determinant left after deleting the i-th row and the j-th column. Take the entry six in this determinant: it sits in row two, column three.",
+          "show": "Minor *Mᵢⱼ*",
+          "tone": "key",
+          "audio": "videos/M12-04-03-EN/audio/s01_l00.mp3",
+          "seconds": 12.48
+        },
+        {
+          "say": "Delete row two and column three. What remains is one, two, seven, eight.",
+          "show": "Delete *R₂* and *C₃*",
+          "audio": "videos/M12-04-03-EN/audio/s01_l01.mp3",
+          "seconds": 5.808
+        },
+        {
+          "say": "So the minor M two three is one times eight minus seven times two: eight minus fourteen, minus six. Note that a minor of a three by three determinant is two by two.",
+          "show": "M₂₃ = *−6*",
+          "audio": "videos/M12-04-03-EN/audio/s01_l02.mp3",
+          "seconds": 10.632
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The cofactor",
+      "data": {
+        "view": [
+          1000,
+          420
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                120.0,
+                106.0
+              ],
+              [
+                104.0,
+                106.0
+              ],
+              [
+                104.0,
+                334.0
+              ],
+              [
+                120.0,
+                334.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                340.0,
+                106.0
+              ],
+              [
+                356.0,
+                106.0
+              ],
+              [
+                356.0,
+                334.0
+              ],
+              [
+                340.0,
+                334.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "+",
+            "x": 170.0,
+            "y": 187.4,
+            "size": 64,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−",
+            "x": 290.0,
+            "y": 187.4,
+            "size": 64,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−",
+            "x": 170.0,
+            "y": 297.4,
+            "size": 64,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "+",
+            "x": 290.0,
+            "y": 297.4,
+            "size": 64,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ",
+            "x": 700,
+            "y": 120,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "i + j even: Aᵢⱼ = Mᵢⱼ",
+            "x": 700,
+            "y": 230,
+            "size": 34,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "i + j odd: Aᵢⱼ = −Mᵢⱼ",
+            "x": 700,
+            "y": 300,
+            "size": 34,
+            "color": "#ff6b6b",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "The cofactor A i j is the minor with a sign: minus one to the power i plus j, times M i j.",
+          "show": "Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ",
+          "tone": "key",
+          "audio": "videos/M12-04-03-EN/audio/s02_l00.mp3",
+          "seconds": 7.44
+        },
+        {
+          "say": "So when i plus j is even, the cofactor equals the minor. When i plus j is odd, it's the minor with its sign changed.",
+          "show": "Odd i + j: *flip the sign*",
+          "audio": "videos/M12-04-03-EN/audio/s02_l01.mp3",
+          "seconds": 7.536
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "All minors and cofactors",
+      "data": {
+        "headers": [
+          "Entry",
+          "Minor",
+          "Sign",
+          "Cofactor"
+        ],
+        "rows": [
+          [
+            "a₁₁ = 1",
+            "M₁₁ = 3",
+            "+",
+            "A₁₁ = 3"
+          ],
+          [
+            "a₁₂ = −2",
+            "M₁₂ = 4",
+            "−",
+            "A₁₂ = −4"
+          ],
+          [
+            "a₂₁ = 4",
+            "M₂₁ = −2",
+            "−",
+            "A₂₁ = 2"
+          ],
+          [
+            "a₂₂ = 3",
+            "M₂₂ = 1",
+            "+",
+            "A₂₂ = 1"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Let's find every minor and cofactor of the determinant with rows one, minus two and four, three. Each minor is just the single entry left over.",
+          "show": "|1 −2; 4 3|",
+          "audio": "videos/M12-04-03-EN/audio/s03_l00.mp3",
+          "seconds": 9.24
+        },
+        {
+          "say": "M one one is three, M one two is four, M two one is minus two, and M two two is one.",
+          "show": "Minors: *3, 4, −2, 1*",
+          "audio": "videos/M12-04-03-EN/audio/s03_l01.mp3",
+          "seconds": 6.384
+        },
+        {
+          "say": "Now apply the signs. A one one is three, A one two is minus four, A two one is two, and A two two is one.",
+          "show": "Cofactors: *3, −4, 2, 1*",
+          "tone": "key",
+          "audio": "videos/M12-04-03-EN/audio/s03_l02.mp3",
+          "seconds": 9.096
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Expanding with cofactors",
+      "data": {
+        "formula": "Δ = a₁₁A₁₁ + a₁₂A₁₂ + a₁₃A₁₃",
+        "size": 80,
+        "terms": [
+          [
+            "Any row or column",
+            "same value"
+          ],
+          [
+            "Aᵢⱼ",
+            "cofactor of aᵢⱼ"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Cofactors give a compact way to write the expansion of a determinant.",
+          "show": "Compact *expansion*",
+          "audio": "videos/M12-04-03-EN/audio/s04_l00.mp3",
+          "seconds": 4.176
+        },
+        {
+          "say": "The determinant equals the sum of each element of a row times its own cofactor. The same works for any row or any column.",
+          "show": "Δ = a₁₁A₁₁ + a₁₂A₁₂ + a₁₃A₁₃",
+          "tone": "key",
+          "audio": "videos/M12-04-03-EN/audio/s04_l01.mp3",
+          "seconds": 8.328
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The wrong cofactors give zero",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                90.0,
+                87.0
+              ],
+              [
+                90.0,
+                353.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                390.0,
+                87.0
+              ],
+              [
+                390.0,
+                353.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 144.0,
+            "y": 149.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 240.0,
+            "y": 149.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 336.0,
+            "y": 149.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "6",
+            "x": 144.0,
+            "y": 235.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 240.0,
+            "y": 235.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 336.0,
+            "y": 235.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 144.0,
+            "y": 321.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 240.0,
+            "y": 321.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−7",
+            "x": 336.0,
+            "y": 321.4,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                98.0,
+                95.0
+              ],
+              [
+                382.0,
+                95.0
+              ],
+              [
+                382.0,
+                173.0
+              ],
+              [
+                98.0,
+                173.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                98.0,
+                267.0
+              ],
+              [
+                382.0,
+                267.0
+              ],
+              [
+                382.0,
+                345.0
+              ],
+              [
+                98.0,
+                345.0
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₃₁ = −12",
+            "x": 720,
+            "y": 110,
+            "size": 36,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₃₂ = 22",
+            "x": 720,
+            "y": 165,
+            "size": 36,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₃₃ = 18",
+            "x": 720,
+            "y": 220,
+            "size": 36,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "2(−12) + (−3)(22) + 5(18)",
+            "x": 690,
+            "y": 330,
+            "size": 36,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "= −24 − 66 + 90 = 0",
+            "x": 690,
+            "y": 400,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here's a surprise. Take the elements of the first row: two, minus three, five.",
+          "show": "Row 1: *2, −3, 5*",
+          "audio": "videos/M12-04-03-EN/audio/s05_l00.mp3",
+          "seconds": 6.144
+        },
+        {
+          "say": "But multiply them with the cofactors of the third row instead: minus twelve, twenty-two and eighteen.",
+          "show": "Cofactors of *row 3*",
+          "audio": "videos/M12-04-03-EN/audio/s05_l01.mp3",
+          "seconds": 6.336
+        },
+        {
+          "say": "Two times minus twelve, plus minus three times twenty-two, plus five times eighteen: minus twenty-four minus sixty-six plus ninety, which is zero! Elements of one row with cofactors of another row always give zero.",
+          "show": "Another row's cofactors: *0*",
+          "tone": "emph",
+          "audio": "videos/M12-04-03-EN/audio/s05_l02.mp3",
+          "seconds": 14.712
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The adjoint",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                130.0,
+                132.0
+              ],
+              [
+                114.0,
+                132.0
+              ],
+              [
+                114.0,
+                368.0
+              ],
+              [
+                130.0,
+                368.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                410.0,
+                132.0
+              ],
+              [
+                426.0,
+                132.0
+              ],
+              [
+                426.0,
+                368.0
+              ],
+              [
+                410.0,
+                368.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₁₁",
+            "x": 170.0,
+            "y": 187.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₁₂",
+            "x": 270.0,
+            "y": 187.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₁₃",
+            "x": 370.0,
+            "y": 187.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₂₁",
+            "x": 170.0,
+            "y": 263.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₂₂",
+            "x": 270.0,
+            "y": 263.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₂₃",
+            "x": 370.0,
+            "y": 263.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₃₁",
+            "x": 170.0,
+            "y": 339.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₃₂",
+            "x": 270.0,
+            "y": 339.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A₃₃",
+            "x": 370.0,
+            "y": 339.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620.0,
+                132.0
+              ],
+              [
+                604.0,
+                132.0
+              ],
+              [
+                604.0,
+                368.0
+              ],
+              [
+                620.0,
+                368.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                900.0,
+                132.0
+              ],
+              [
+                916.0,
+                132.0
+              ],
+              [
+                916.0,
+                368.0
+              ],
+              [
+                900.0,
+                368.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "adj A =",
+            "x": 586.0,
+            "y": 263.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "A₁₁",
+            "x": 660.0,
+            "y": 187.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₂₁",
+            "x": 760.0,
+            "y": 187.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₃₁",
+            "x": 860.0,
+            "y": 187.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₁₂",
+            "x": 660.0,
+            "y": 263.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₂₂",
+            "x": 760.0,
+            "y": 263.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₃₂",
+            "x": 860.0,
+            "y": 263.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₁₃",
+            "x": 660.0,
+            "y": 339.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₂₃",
+            "x": 760.0,
+            "y": 339.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₃₃",
+            "x": 860.0,
+            "y": 339.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "cofactors",
+            "x": 270,
+            "y": 90,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "transpose",
+            "x": 760,
+            "y": 90,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                122.0,
+                140.0
+              ],
+              [
+                418.0,
+                140.0
+              ],
+              [
+                418.0,
+                208.0
+              ],
+              [
+                122.0,
+                208.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                614.0,
+                138.0
+              ],
+              [
+                706.0,
+                138.0
+              ],
+              [
+                706.0,
+                362.0
+              ],
+              [
+                614.0,
+                362.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now build the matrix of all the cofactors, A i j, in their own positions.",
+          "show": "Matrix of *cofactors*",
+          "audio": "videos/M12-04-03-EN/audio/s06_l00.mp3",
+          "seconds": 4.848
+        },
+        {
+          "say": "The adjoint of A, written adj A, is the transpose of this cofactor matrix. So the cofactors of the first row become the first column.",
+          "show": "adj A = *transpose* of [Aᵢⱼ]",
+          "tone": "key",
+          "audio": "videos/M12-04-03-EN/audio/s06_l01.mp3",
+          "seconds": 9.6
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A two by two adjoint",
+      "data": {
+        "view": [
+          1000,
+          520
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                120.0,
+                106.0
+              ],
+              [
+                104.0,
+                106.0
+              ],
+              [
+                104.0,
+                294.0
+              ],
+              [
+                120.0,
+                294.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                280.0,
+                106.0
+              ],
+              [
+                296.0,
+                106.0
+              ],
+              [
+                296.0,
+                294.0
+              ],
+              [
+                280.0,
+                294.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 86.0,
+            "y": 216.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 155.0,
+            "y": 171.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 245.0,
+            "y": 171.1,
+            "size": 46,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 155.0,
+            "y": 261.1,
+            "size": 46,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 245.0,
+            "y": 261.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                640.0,
+                106.0
+              ],
+              [
+                624.0,
+                106.0
+              ],
+              [
+                624.0,
+                294.0
+              ],
+              [
+                640.0,
+                294.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                820.0,
+                106.0
+              ],
+              [
+                836.0,
+                106.0
+              ],
+              [
+                836.0,
+                294.0
+              ],
+              [
+                820.0,
+                294.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "adj A =",
+            "x": 606.0,
+            "y": 216.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 680.0,
+            "y": 171.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 780.0,
+            "y": 171.1,
+            "size": 46,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 680.0,
+            "y": 261.1,
+            "size": 46,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 780.0,
+            "y": 261.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A₁₁ = 4, A₁₂ = −1, A₂₁ = −3, A₂₂ = 2",
+            "x": 500,
+            "y": 400,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "swap the diagonal",
+            "x": 500,
+            "y": 450,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "change the other signs",
+            "x": 500,
+            "y": 495,
+            "size": 30,
+            "color": "#ff6b6b",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "For A with rows two, three and one, four, the cofactors are A one one equal to four, A one two minus one, A two one minus three, and A two two equal to two.",
+          "show": "Cofactors: *4, −1, −3, 2*",
+          "audio": "videos/M12-04-03-EN/audio/s07_l00.mp3",
+          "seconds": 11.808
+        },
+        {
+          "say": "Transposing gives adj A with rows four, minus three and minus one, two.",
+          "show": "adj A = [4 −3; −1 2]",
+          "tone": "key",
+          "audio": "videos/M12-04-03-EN/audio/s07_l01.mp3",
+          "seconds": 6.648
+        },
+        {
+          "say": "For any two by two matrix there's a shortcut: swap the two diagonal entries, and change the signs of the other two.",
+          "show": "Swap, then *flip signs*",
+          "tone": "emph",
+          "audio": "videos/M12-04-03-EN/audio/s07_l02.mp3",
+          "seconds": 7.344
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The adjoint theorem",
+      "data": {
+        "formula": "A (adj A) = (adj A) A = |A| I",
+        "size": 86,
+        "terms": [
+          [
+            "Diagonal",
+            "own row × own cofactors = |A|"
+          ],
+          [
+            "Off-diagonal",
+            "other row's cofactors = 0"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "And here's why the adjoint matters. A times adj A equals adj A times A, which equals mod A times the identity matrix.",
+          "show": "A(adj A) = *|A| I*",
+          "tone": "key",
+          "audio": "videos/M12-04-03-EN/audio/s08_l00.mp3",
+          "seconds": 9.792
+        },
+        {
+          "say": "On the diagonal, each row meets its own cofactors and gives mod A. Everywhere else, a row meets another row's cofactors and gives zero, just as we saw.",
+          "show": "Diagonal |A|, *rest 0*",
+          "audio": "videos/M12-04-03-EN/audio/s08_l01.mp3",
+          "seconds": 9.744
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Mᵢⱼ: delete row i and column j",
+          "Aᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ",
+          "adj A = transpose of [Aᵢⱼ]",
+          "A(adj A) = |A| I"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. The minor deletes a row and a column. The cofactor adds the sign minus one to the power i plus j. A determinant is a row times its own cofactors, while another row's cofactors give zero. The adjoint is the transpose of the cofactor matrix, and A times adj A is mod A times I.",
+          "show": "Minor, sign, *transpose*",
+          "tone": "quick",
+          "audio": "videos/M12-04-03-EN/audio/s09_l00.mp3",
+          "seconds": 17.832
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "That's all for today!",
+      "lines": [
+        {
+          "say": "Next, we use the adjoint to find the inverse of a matrix, and see when it can't exist.",
+          "show": "Next: *the inverse*",
+          "audio": "videos/M12-04-03-EN/audio/s10_l00.mp3",
+          "seconds": 5.376
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-04-03-EN/audio/s10_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
