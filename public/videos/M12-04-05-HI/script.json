@@ -1,0 +1,1512 @@
+{
+  "id": "M12-04-05-HI",
+  "format": "long",
+  "title": "Elimination छोड़ो! A X = B से तीन equations एक साथ हल",
+  "sources": [
+    "NCERT Mathematics Part I, Determinants (lemh104, Reprint 2026-27), Applications of Determinants and Matrices: Definition 6: a system is consistent if a solution (one or more) exists, inconsistent if none exists; solution using the inverse: a1 x + b1 y + c1 z = d1 etc. written AX = B; if |A| != 0, X = A^-1 B, a unique solution; if |A| = 0, compute (adj A)B: if (adj A)B != O no solution (inconsistent); if (adj A)B = O the system may be consistent with infinitely many solutions or inconsistent; Example 16: 2x + 5y = 1, 3x + 2y = 7: |A| = -11, A^-1 = -(1/11)[[2, -5], [-3, 2]], X = -(1/11)[-33, 11], x = 3, y = -1; Example 17: 3x - 2y + 3z = 8, 2x + y - z = 1, 4x - 3y + 2z = 4: |A| = 3(2 - 3) + 2(4 + 4) + 3(-6 - 4) = -17; A11 = -1, A12 = -8, A13 = -10, A21 = -5, A22 = -6, A23 = 1, A31 = -1, A32 = 9, A33 = 7; A^-1 = -(1/17)[[-1, -5, -1], [-8, -6, 9], [-10, 1, 7]]; X = -(1/17)[-17, -34, -51] = [1, 2, 3]; Example 18: sum of three numbers is 6; third times 3 plus second gives 11; first plus third gives double the second: x + y + z = 6, y + 3z = 11, x + z = 2y i.e. x - 2y + z = 0: |A| = 9, adj A = [[7, -3, 2], [3, 0, -3], [-1, 3, 1]], X = (1/9)[9, 18, 27], x = 1, y = 2, z = 3",
+    "Same chapter, exercise on consistency: x + 3y = 5, 2x + 6y = 8: |A| = 0; adj A = [[6, -3], [-2, 1]], (adj A)B = [6, -2] != O, so inconsistent (worked here from the rule above)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Three equations, one move",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "तीन equations, तीन unknowns. एक-एक variable eliminate करने के बजाय, अगर एक ही matrix multiplication सबको एक साथ solve कर दे तो?",
+          "show": "One *multiplication*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज हम matrix के inverse से linear equations के systems solve करेंगे।",
+          "show": "Solve with *A⁻¹*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Consistent or not?",
+      "data": {
+        "bullets": [
+          "Consistent: one or more solutions",
+          "Inconsistent: no solution"
+        ],
+        "bulletLines": [
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहले दो शब्द. Equations का system consistent है अगर उसका solution हो, एक या ज़्यादा। Inconsistent है अगर कोई solution न हो।",
+          "show": "Consistent vs *inconsistent*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Equations as one matrix equation",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                130.0,
+                102.0
+              ],
+              [
+                114.0,
+                102.0
+              ],
+              [
+                114.0,
+                338.0
+              ],
+              [
+                130.0,
+                338.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                350.0,
+                102.0
+              ],
+              [
+                366.0,
+                102.0
+              ],
+              [
+                366.0,
+                338.0
+              ],
+              [
+                350.0,
+                338.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₁",
+            "x": 160.0,
+            "y": 157.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "b₁",
+            "x": 240.0,
+            "y": 157.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "c₁",
+            "x": 320.0,
+            "y": 157.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂",
+            "x": 160.0,
+            "y": 233.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "b₂",
+            "x": 240.0,
+            "y": 233.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "c₂",
+            "x": 320.0,
+            "y": 233.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₃",
+            "x": 160.0,
+            "y": 309.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "b₃",
+            "x": 240.0,
+            "y": 309.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "c₃",
+            "x": 320.0,
+            "y": 309.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                102.0
+              ],
+              [
+                484.0,
+                102.0
+              ],
+              [
+                484.0,
+                338.0
+              ],
+              [
+                500.0,
+                338.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                540.0,
+                102.0
+              ],
+              [
+                556.0,
+                102.0
+              ],
+              [
+                556.0,
+                338.0
+              ],
+              [
+                540.0,
+                338.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 520.0,
+            "y": 157.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "y",
+            "x": 520.0,
+            "y": 233.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "z",
+            "x": 520.0,
+            "y": 309.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                740.0,
+                102.0
+              ],
+              [
+                724.0,
+                102.0
+              ],
+              [
+                724.0,
+                338.0
+              ],
+              [
+                740.0,
+                338.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                780.0,
+                102.0
+              ],
+              [
+                796.0,
+                102.0
+              ],
+              [
+                796.0,
+                338.0
+              ],
+              [
+                780.0,
+                338.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "d₁",
+            "x": 760.0,
+            "y": 157.3,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "d₂",
+            "x": 760.0,
+            "y": 233.3,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "d₃",
+            "x": 760.0,
+            "y": 309.3,
+            "size": 38,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "=",
+            "x": 640,
+            "y": 232,
+            "size": 52,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A",
+            "x": 240,
+            "y": 400,
+            "size": 48,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "X",
+            "x": 520,
+            "y": 400,
+            "size": 48,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "B",
+            "x": 760,
+            "y": 400,
+            "size": 48,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "coefficients",
+            "x": 240,
+            "y": 450,
+            "size": 26,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "unknowns",
+            "x": 520,
+            "y": 450,
+            "size": 26,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "constants",
+            "x": 760,
+            "y": 450,
+            "size": 26,
+            "color": "#b9c3ff",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "a one x plus b one y plus c one z equals d one, और ऐसे ही, कोई भी system एक matrix equation में लिखा जा सकता है: A X equals B.",
+          "show": "Write it as *AX = B*",
+          "tone": "key"
+        },
+        {
+          "say": "A में coefficients हैं, X में unknowns, और B में right side के constants.",
+          "show": "Coefficients, unknowns, *constants*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Multiply by the inverse",
+      "data": {
+        "formula": "X = A⁻¹B",
+        "size": 140,
+        "terms": [
+          [
+            "Needs",
+            "|A| ≠ 0"
+          ],
+          [
+            "Gives",
+            "a unique solution"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर A non-singular है, तो उसका inverse exist करता है। A X equals B की दोनों sides को A inverse से multiply करो, और X equals A inverse B.",
+          "show": "X = *A⁻¹B*",
+          "tone": "key"
+        },
+        {
+          "say": "और क्योंकि matrix का inverse एक ही होता है, ये solution unique है।",
+          "show": "Unique *solution*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Two equations first",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                130.0,
+                50.0
+              ],
+              [
+                114.0,
+                50.0
+              ],
+              [
+                114.0,
+                190.0
+              ],
+              [
+                130.0,
+                190.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250.0,
+                50.0
+              ],
+              [
+                266.0,
+                50.0
+              ],
+              [
+                266.0,
+                190.0
+              ],
+              [
+                250.0,
+                190.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 96.0,
+            "y": 133.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 155.0,
+            "y": 100.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 225.0,
+            "y": 100.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 155.0,
+            "y": 166.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 225.0,
+            "y": 166.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                450.0,
+                50.0
+              ],
+              [
+                434.0,
+                50.0
+              ],
+              [
+                434.0,
+                190.0
+              ],
+              [
+                450.0,
+                190.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                490.0,
+                50.0
+              ],
+              [
+                506.0,
+                50.0
+              ],
+              [
+                506.0,
+                190.0
+              ],
+              [
+                490.0,
+                190.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "B =",
+            "x": 416.0,
+            "y": 133.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 470.0,
+            "y": 100.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "7",
+            "x": 470.0,
+            "y": 166.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "|A| = 4 − 15 = −11 ≠ 0",
+            "x": 780,
+            "y": 130,
+            "size": 34,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                310.0,
+                254.0
+              ],
+              [
+                294.0,
+                254.0
+              ],
+              [
+                294.0,
+                386.0
+              ],
+              [
+                310.0,
+                386.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                450.0,
+                254.0
+              ],
+              [
+                466.0,
+                254.0
+              ],
+              [
+                466.0,
+                386.0
+              ],
+              [
+                450.0,
+                386.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A⁻¹ = −(1/11)",
+            "x": 276.0,
+            "y": 332.6,
+            "size": 36,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 340.0,
+            "y": 301.6,
+            "size": 36,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−5",
+            "x": 420.0,
+            "y": 301.6,
+            "size": 36,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 340.0,
+            "y": 363.6,
+            "size": 36,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 420.0,
+            "y": 363.6,
+            "size": 36,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "X = A⁻¹B = −(1/11)[−33, 11]",
+            "x": 500,
+            "y": 450,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "x = 3,  y = −1",
+            "x": 830,
+            "y": 320,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Solve करो two x plus five y equals one, और three x plus two y equals seven. यहाँ mod A है four minus fifteen, minus eleven. Zero नहीं, तो आगे बढ़ सकते हैं।",
+          "show": "|A| = *−11*"
+        },
+        {
+          "say": "A inverse है minus one over eleven times matrix two, minus five, minus three, two. B से multiply करो: minus one over eleven times minus thirty-three, eleven.",
+          "show": "X = A⁻¹B"
+        },
+        {
+          "say": "तो x equals three और y equals minus one.",
+          "show": "x = *3*, y = *−1*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Three equations",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                105.0,
+                59.0
+              ],
+              [
+                89.0,
+                59.0
+              ],
+              [
+                89.0,
+                241.0
+              ],
+              [
+                105.0,
+                241.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                295.0,
+                59.0
+              ],
+              [
+                311.0,
+                59.0
+              ],
+              [
+                311.0,
+                241.0
+              ],
+              [
+                295.0,
+                241.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 71.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 130.0,
+            "y": 103.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−2",
+            "x": 200.0,
+            "y": 103.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 270.0,
+            "y": 103.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 130.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 200.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 270.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 130.0,
+            "y": 219.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 200.0,
+            "y": 219.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 270.0,
+            "y": 219.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                425.0,
+                59.0
+              ],
+              [
+                409.0,
+                59.0
+              ],
+              [
+                409.0,
+                241.0
+              ],
+              [
+                425.0,
+                241.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                455.0,
+                59.0
+              ],
+              [
+                471.0,
+                59.0
+              ],
+              [
+                471.0,
+                241.0
+              ],
+              [
+                455.0,
+                241.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "B =",
+            "x": 391.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "8",
+            "x": 440.0,
+            "y": 103.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 440.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 440.0,
+            "y": 219.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "|A| = 3(2 − 3) + 2(4 + 4) + 3(−6 − 4)",
+            "x": 760,
+            "y": 110,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "= −17",
+            "x": 760,
+            "y": 170,
+            "size": 44,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                235.0,
+                315.0
+              ],
+              [
+                219.0,
+                315.0
+              ],
+              [
+                219.0,
+                485.0
+              ],
+              [
+                235.0,
+                485.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                425.0,
+                315.0
+              ],
+              [
+                441.0,
+                315.0
+              ],
+              [
+                441.0,
+                485.0
+              ],
+              [
+                425.0,
+                485.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A⁻¹ = −(1/17)",
+            "x": 201.0,
+            "y": 411.2,
+            "size": 32,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 260.0,
+            "y": 357.2,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−5",
+            "x": 330.0,
+            "y": 357.2,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 400.0,
+            "y": 357.2,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−8",
+            "x": 260.0,
+            "y": 411.2,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−6",
+            "x": 330.0,
+            "y": 411.2,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "9",
+            "x": 400.0,
+            "y": 411.2,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−10",
+            "x": 260.0,
+            "y": 465.2,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 330.0,
+            "y": 465.2,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "7",
+            "x": 400.0,
+            "y": 465.2,
+            "size": 32,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "X = −(1/17)[−17, −34, −51]",
+            "x": 760,
+            "y": 370,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "x = 1, y = 2, z = 3",
+            "x": 760,
+            "y": 440,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब तीन equations: three x minus two y plus three z equals eight; two x plus y minus z equals one; और four x minus three y plus two z equals four.",
+          "show": "Three *unknowns*"
+        },
+        {
+          "say": "A का determinant निकलता है minus seventeen. नौ cofactors निकालो, transpose करो, और A inverse है minus one over seventeen times ये adjoint.",
+          "show": "|A| = *−17*"
+        },
+        {
+          "say": "B से multiply करो तो मिलता है minus one over seventeen times minus seventeen, minus thirty-four, minus fifty-one. तो x है one, y है two और z है three.",
+          "show": "x = 1, y = 2, *z = 3*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "A word problem",
+      "data": {
+        "steps": [
+          {
+            "text": "x + y + z = 6",
+            "line": 0
+          },
+          {
+            "text": "y + 3z = 11",
+            "line": 1
+          },
+          {
+            "text": "x − 2y + z = 0",
+            "line": 1
+          },
+          {
+            "text": "1, 2, 3",
+            "via": "|A| = 9",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Matrices word problems भी solve करती हैं। तीन numbers का sum six है। इन्हें x, y और z कहो, तो x plus y plus z equals six.",
+          "show": "x + y + z = 6"
+        },
+        {
+          "say": "तीसरे number का तीन गुना, plus दूसरा, eleven देता है: y plus three z equals eleven. और पहला plus तीसरा, दूसरे का double है: x plus z equals two y, यानी x minus two y plus z equals zero.",
+          "show": "Two more *equations*"
+        },
+        {
+          "say": "यहाँ mod A है nine. A inverse है adjoint का one ninth, और A inverse B है one ninth of nine, eighteen, twenty-seven. Numbers हैं one, two और three.",
+          "show": "Numbers: *1, 2, 3*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "When the determinant is zero",
+      "data": {
+        "view": [
+          1000,
+          530
+        ],
+        "items": [
+          {
+            "k": "text",
+            "t": "|A| ≠ 0",
+            "x": 180,
+            "y": 100,
+            "size": 44,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "X = A⁻¹B",
+            "x": 180,
+            "y": 170,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "unique solution",
+            "x": 180,
+            "y": 220,
+            "size": 30,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "|A| = 0: find (adj A)B",
+            "x": 650,
+            "y": 100,
+            "size": 40,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "(adj A)B ≠ O",
+            "x": 520,
+            "y": 210,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "no solution",
+            "x": 520,
+            "y": 260,
+            "size": 30,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "(inconsistent)",
+            "x": 520,
+            "y": 300,
+            "size": 26,
+            "color": "#b9c3ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "(adj A)B = O",
+            "x": 800,
+            "y": 210,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "infinitely many",
+            "x": 800,
+            "y": 260,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "or none",
+            "x": 800,
+            "y": 300,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "x + 3y = 5,  2x + 6y = 8",
+            "x": 230,
+            "y": 385,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                234.0,
+                405.0
+              ],
+              [
+                218.0,
+                405.0
+              ],
+              [
+                218.0,
+                505.0
+              ],
+              [
+                234.0,
+                505.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                326.0,
+                405.0
+              ],
+              [
+                342.0,
+                405.0
+              ],
+              [
+                342.0,
+                505.0
+              ],
+              [
+                326.0,
+                505.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 200.0,
+            "y": 465.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 3,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 252.0,
+            "y": 442.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 308.0,
+            "y": 442.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 252.0,
+            "y": 488.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "6",
+            "x": 308.0,
+            "y": 488.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "|A| = 6 − 6 = 0",
+            "x": 680,
+            "y": 420,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "(adj A)B = [6, −2] ≠ O ⇒ inconsistent",
+            "x": 680,
+            "y": 475,
+            "size": 28,
+            "color": "#ff6b6b",
+            "line": 3
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "पर अगर mod A zero हो तो? तब A inverse exist नहीं करता, तो उसकी जगह adj A times B निकालते हैं।",
+          "show": "|A| = 0: find *(adj A)B*",
+          "tone": "emph"
+        },
+        {
+          "say": "अगर adj A times B zero matrix नहीं है, तो system का कोई solution नहीं: ये inconsistent है। अगर ये zero matrix है, तो system के infinitely many solutions हो सकते हैं, या कोई भी नहीं।",
+          "show": "≠ O: *no solution*",
+          "tone": "key"
+        },
+        {
+          "say": "जैसे, x plus three y equals five, और two x plus six y equals eight. Mod A है six minus six, zero. Adj A times B आता है six, minus two: zero नहीं, तो ये equations inconsistent हैं।",
+          "show": "Inconsistent *example*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Write the system as AX = B",
+          "|A| ≠ 0: X = A⁻¹B (unique)",
+          "|A| = 0, (adj A)B ≠ O: no solution",
+          "|A| = 0, (adj A)B = O: infinitely many or none"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. System को A X equals B लिखो। अगर mod A zero नहीं है, तो X equals A inverse B, और solution unique है। अगर mod A zero है, तो adj A times B check करो: non-zero यानी कोई solution नहीं, zero यानी infinitely many solutions या कोई नहीं।",
+          "show": "AX = B, then *check |A|*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Nicely done!",
+      "lines": [
+        {
+          "say": "Determinants यहीं पूरे हुए। अगली बार शुरू करेंगे functions की continuity.",
+          "show": "Next: *continuity*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन-सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-04-05-EN"
+}

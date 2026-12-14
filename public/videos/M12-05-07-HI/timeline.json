@@ -1,0 +1,1613 @@
+{
+  "id": "M12-05-07-HI",
+  "format": "long",
+  "title": "y निकाले बिना circle का slope: Parametric और d²y/dx²",
+  "sources": [
+    "NCERT Mathematics Class XII Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): 5.6 parametric forms: a relation expressed via a third variable, the parameter: x = f(t), y = g(t); by the chain rule dy/dt = dy/dx . dx/dt, so dy/dx = (dy/dt)/(dx/dt) = g'(t)/f'(t) provided f'(t) != 0; Example 31: x = a cos theta, y = a sin theta: dx/dtheta = -a sin theta, dy/dtheta = a cos theta, dy/dx = -cot theta; Example 32: x = at^2, y = 2at: dy/dx = 2a/(2at) = 1/t; Example 33: x = a(theta + sin theta), y = a(1 - cos theta): dy/dx = a sin theta / (a(1 + cos theta)) = tan(theta/2); note dy/dx is expressed in terms of the parameter only; Example 34: x^(2/3) + y^(2/3) = a^(2/3): x = a cos^3 theta, y = a sin^3 theta, dy/dx = -tan theta = -cuberoot(y/x); 5.7 second order derivative: d/dx(dy/dx) = d2y/dx2, also f''(x), D^2 y, y'', y2; Example 35: y = x^3 + tan x: dy/dx = 3x^2 + sec^2 x, d2y/dx2 = 6x + 2 sec^2 x tan x; Example 36: y = A sin x + B cos x: y' = A cos x - B sin x, y'' = -A sin x - B cos x = -y, so y'' + y = 0; Example 37: y = 3e^2x + 2e^3x: y' = 6(e^2x + e^3x), y'' = 6(2e^2x + 3e^3x), y'' - 5y' + 6y = 0; Example 38: y = sin^-1 x: (1 - x^2) y'' - x y' = 0"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A point on the move",
+      "data": {
+        "emoji": "🎡"
+      },
+      "lines": [
+        {
+          "say": "Angle theta बढ़ने के साथ एक point circle पर घूमता है: x है a cos theta और y है a sine theta। y को x में लिखे बिना, हर point पर circle कितना steep है?",
+          "show": "Slope, *without* y = f(x)?",
+          "tone": "question",
+          "audio": "videos/M12-05-07-HI/audio/s00_l00.mp3",
+          "seconds": 13.848
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज के menu में: parameter से दिए गए curves के derivatives, और second order derivatives।",
+          "show": "Parametric and *second order*",
+          "audio": "videos/M12-05-07-HI/audio/s00_l01.mp3",
+          "seconds": 11.4
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Through a third variable",
+      "data": {
+        "formula": "dy/dx = (dy/dt) ÷ (dx/dt)",
+        "size": 90,
+        "terms": [
+          [
+            "Parameter",
+            "the third variable t"
+          ],
+          [
+            "Provided",
+            "dx/dt ≠ 0"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "कभी-कभी x और y सीधे नहीं जुड़े होते। बल्कि दोनों एक तीसरे variable t से जुड़े होते हैं, जिसे parameter कहते हैं: x equals f of t, और y equals g of t। इसे parametric form कहते हैं।",
+          "show": "x = f(t),  y = g(t)",
+          "tone": "key",
+          "audio": "videos/M12-05-07-HI/audio/s01_l00.mp3",
+          "seconds": 19.464
+        },
+        {
+          "say": "Chain rule से, d y by d t बराबर d y by d x into d x by d t। तो d y by d x है d y by d t divided by d x by d t, यानी g dash t by f dash t, बशर्ते f dash t zero न हो।",
+          "show": "dy/dx = g′(t) / f′(t)",
+          "tone": "key",
+          "audio": "videos/M12-05-07-HI/audio/s01_l01.mp3",
+          "seconds": 19.248
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Round the circle",
+      "data": {
+        "view": [
+          1180,
+          520
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                70,
+                270
+              ],
+              [
+                530,
+                270
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                40
+              ],
+              [
+                300,
+                500
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 300,
+            "cy": 270,
+            "r": 200,
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                270
+              ],
+              [
+                428.6,
+                116.8
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "arc",
+            "cx": 300,
+            "cy": 270,
+            "r": 55,
+            "a0": 0,
+            "a1": -50,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 378,
+            "y": 248,
+            "t": "θ",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 428.6,
+            "y": 116.8,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 446.6,
+            "y": 100.8,
+            "t": "(a cos θ, a sin θ)",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                558.8,
+                226.1
+              ],
+              [
+                298.3,
+                7.5
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 200,
+            "t": "x = a cos θ,   y = a sin θ",
+            "color": "#e8ecff",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 270,
+            "t": "dx/dθ = −a sin θ",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 325,
+            "t": "dy/dθ = a cos θ",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 410,
+            "t": "dy/dx = −cot θ",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "वापस circle पर: x equals a cos theta, y equals a sine theta, theta parameter है।",
+          "show": "Parameter: *θ*",
+          "audio": "videos/M12-05-07-HI/audio/s02_l00.mp3",
+          "seconds": 8.208
+        },
+        {
+          "say": "d x by d theta है minus a sine theta, और d y by d theta है a cos theta।",
+          "show": "−a sin θ  and  a cos θ",
+          "audio": "videos/M12-05-07-HI/audio/s02_l01.mp3",
+          "seconds": 7.296
+        },
+        {
+          "say": "Divide करो: d y by d x बराबर a cos theta by minus a sine theta, यानी minus cot theta। ये theta वाले point पर tangent का slope है।",
+          "show": "dy/dx = *−cot θ*",
+          "tone": "key",
+          "audio": "videos/M12-05-07-HI/audio/s02_l02.mp3",
+          "seconds": 13.896
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Answers in the parameter",
+      "data": {
+        "headers": [
+          "x",
+          "y",
+          "dy/dx"
+        ],
+        "rows": [
+          [
+            "a cos θ",
+            "a sin θ",
+            "−cot θ"
+          ],
+          [
+            "at²",
+            "2at",
+            "1/t"
+          ],
+          [
+            "a(θ + sin θ)",
+            "a(1 − cos θ)",
+            "tan(θ/2)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "x equals a t square, y equals two a t लेकर देखो। d x by d t है two a t और d y by d t है two a, तो d y by d x है एक by t।",
+          "show": "x = at², y = 2at  →  *1/t*",
+          "audio": "videos/M12-05-07-HI/audio/s03_l00.mp3",
+          "seconds": 13.152
+        },
+        {
+          "say": "और x equals a into theta plus sine theta, y equals a into एक minus cos theta। d x by d theta है a into एक plus cos theta, d y by d theta है a sine theta, और ratio simplify होकर tan of theta by two बनता है।",
+          "show": "→ *tan(θ/2)*",
+          "audio": "videos/M12-05-07-HI/audio/s03_l01.mp3",
+          "seconds": 19.344
+        },
+        {
+          "say": "ध्यान दो: ये slopes सिर्फ़ parameter में आते हैं, x और y को सीधे use किए बिना।",
+          "show": "Slope in terms of the *parameter*",
+          "tone": "key",
+          "audio": "videos/M12-05-07-HI/audio/s03_l02.mp3",
+          "seconds": 7.536
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A star-shaped curve",
+      "data": {
+        "view": [
+          1100,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                240.0
+              ],
+              [
+                774.0,
+                240.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                790.0,
+                240.0
+              ],
+              [
+                774.0,
+                248.0
+              ],
+              [
+                774.0,
+                232.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                550.0,
+                460.0
+              ],
+              [
+                550.0,
+                16.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                550.0,
+                0.0
+              ],
+              [
+                558.0,
+                16.0
+              ],
+              [
+                542.0,
+                16.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 790.0,
+            "y": 280.0,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 536.0,
+            "y": 16.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                719.2,
+                240.0
+              ],
+              [
+                719.1,
+                240.0
+              ],
+              [
+                718.5,
+                240.0
+              ],
+              [
+                717.7,
+                239.9
+              ],
+              [
+                716.5,
+                239.8
+              ],
+              [
+                714.9,
+                239.6
+              ],
+              [
+                713.1,
+                239.4
+              ],
+              [
+                710.9,
+                239.0
+              ],
+              [
+                708.4,
+                238.5
+              ],
+              [
+                705.6,
+                237.8
+              ],
+              [
+                702.5,
+                237.1
+              ],
+              [
+                699.2,
+                236.1
+              ],
+              [
+                695.6,
+                235.0
+              ],
+              [
+                691.7,
+                233.7
+              ],
+              [
+                687.7,
+                232.2
+              ],
+              [
+                683.5,
+                230.5
+              ],
+              [
+                679.0,
+                228.6
+              ],
+              [
+                674.4,
+                226.5
+              ],
+              [
+                669.7,
+                224.2
+              ],
+              [
+                664.9,
+                221.6
+              ],
+              [
+                659.9,
+                218.8
+              ],
+              [
+                654.9,
+                215.9
+              ],
+              [
+                649.8,
+                212.7
+              ],
+              [
+                644.7,
+                209.2
+              ],
+              [
+                639.6,
+                205.6
+              ],
+              [
+                634.5,
+                201.8
+              ],
+              [
+                629.4,
+                197.8
+              ],
+              [
+                624.4,
+                193.6
+              ],
+              [
+                619.5,
+                189.3
+              ],
+              [
+                614.6,
+                184.8
+              ],
+              [
+                609.8,
+                180.2
+              ],
+              [
+                605.2,
+                175.4
+              ],
+              [
+                600.7,
+                170.5
+              ],
+              [
+                596.4,
+                165.6
+              ],
+              [
+                592.2,
+                160.6
+              ],
+              [
+                588.2,
+                155.5
+              ],
+              [
+                584.4,
+                150.4
+              ],
+              [
+                580.8,
+                145.3
+              ],
+              [
+                577.3,
+                140.2
+              ],
+              [
+                574.1,
+                135.1
+              ],
+              [
+                571.2,
+                130.1
+              ],
+              [
+                568.4,
+                125.1
+              ],
+              [
+                565.8,
+                120.3
+              ],
+              [
+                563.5,
+                115.6
+              ],
+              [
+                561.4,
+                111.0
+              ],
+              [
+                559.5,
+                106.5
+              ],
+              [
+                557.8,
+                102.3
+              ],
+              [
+                556.3,
+                98.3
+              ],
+              [
+                555.0,
+                94.4
+              ],
+              [
+                553.9,
+                90.8
+              ],
+              [
+                552.9,
+                87.5
+              ],
+              [
+                552.2,
+                84.4
+              ],
+              [
+                551.5,
+                81.6
+              ],
+              [
+                551.0,
+                79.1
+              ],
+              [
+                550.6,
+                76.9
+              ],
+              [
+                550.4,
+                75.1
+              ],
+              [
+                550.2,
+                73.5
+              ],
+              [
+                550.1,
+                72.3
+              ],
+              [
+                550.0,
+                71.5
+              ],
+              [
+                550.0,
+                70.9
+              ],
+              [
+                550.0,
+                70.8
+              ],
+              [
+                550.0,
+                70.9
+              ],
+              [
+                550.0,
+                71.5
+              ],
+              [
+                549.9,
+                72.3
+              ],
+              [
+                549.8,
+                73.5
+              ],
+              [
+                549.6,
+                75.1
+              ],
+              [
+                549.4,
+                76.9
+              ],
+              [
+                549.0,
+                79.1
+              ],
+              [
+                548.5,
+                81.6
+              ],
+              [
+                547.8,
+                84.4
+              ],
+              [
+                547.1,
+                87.5
+              ],
+              [
+                546.1,
+                90.8
+              ],
+              [
+                545.0,
+                94.4
+              ],
+              [
+                543.7,
+                98.3
+              ],
+              [
+                542.2,
+                102.3
+              ],
+              [
+                540.5,
+                106.5
+              ],
+              [
+                538.6,
+                111.0
+              ],
+              [
+                536.5,
+                115.6
+              ],
+              [
+                534.2,
+                120.3
+              ],
+              [
+                531.6,
+                125.1
+              ],
+              [
+                528.8,
+                130.1
+              ],
+              [
+                525.9,
+                135.1
+              ],
+              [
+                522.7,
+                140.2
+              ],
+              [
+                519.2,
+                145.3
+              ],
+              [
+                515.6,
+                150.4
+              ],
+              [
+                511.8,
+                155.5
+              ],
+              [
+                507.8,
+                160.6
+              ],
+              [
+                503.6,
+                165.6
+              ],
+              [
+                499.3,
+                170.5
+              ],
+              [
+                494.8,
+                175.4
+              ],
+              [
+                490.2,
+                180.2
+              ],
+              [
+                485.4,
+                184.8
+              ],
+              [
+                480.5,
+                189.3
+              ],
+              [
+                475.6,
+                193.6
+              ],
+              [
+                470.6,
+                197.8
+              ],
+              [
+                465.5,
+                201.8
+              ],
+              [
+                460.4,
+                205.6
+              ],
+              [
+                455.3,
+                209.2
+              ],
+              [
+                450.2,
+                212.7
+              ],
+              [
+                445.1,
+                215.9
+              ],
+              [
+                440.1,
+                218.8
+              ],
+              [
+                435.1,
+                221.6
+              ],
+              [
+                430.3,
+                224.2
+              ],
+              [
+                425.6,
+                226.5
+              ],
+              [
+                421.0,
+                228.6
+              ],
+              [
+                416.5,
+                230.5
+              ],
+              [
+                412.3,
+                232.2
+              ],
+              [
+                408.3,
+                233.7
+              ],
+              [
+                404.4,
+                235.0
+              ],
+              [
+                400.8,
+                236.1
+              ],
+              [
+                397.5,
+                237.1
+              ],
+              [
+                394.4,
+                237.8
+              ],
+              [
+                391.6,
+                238.5
+              ],
+              [
+                389.1,
+                239.0
+              ],
+              [
+                386.9,
+                239.4
+              ],
+              [
+                385.1,
+                239.6
+              ],
+              [
+                383.5,
+                239.8
+              ],
+              [
+                382.3,
+                239.9
+              ],
+              [
+                381.5,
+                240.0
+              ],
+              [
+                380.9,
+                240.0
+              ],
+              [
+                380.8,
+                240.0
+              ],
+              [
+                380.9,
+                240.0
+              ],
+              [
+                381.5,
+                240.0
+              ],
+              [
+                382.3,
+                240.1
+              ],
+              [
+                383.5,
+                240.2
+              ],
+              [
+                385.1,
+                240.4
+              ],
+              [
+                386.9,
+                240.6
+              ],
+              [
+                389.1,
+                241.0
+              ],
+              [
+                391.6,
+                241.5
+              ],
+              [
+                394.4,
+                242.2
+              ],
+              [
+                397.5,
+                242.9
+              ],
+              [
+                400.8,
+                243.9
+              ],
+              [
+                404.4,
+                245.0
+              ],
+              [
+                408.3,
+                246.3
+              ],
+              [
+                412.3,
+                247.8
+              ],
+              [
+                416.5,
+                249.5
+              ],
+              [
+                421.0,
+                251.4
+              ],
+              [
+                425.6,
+                253.5
+              ],
+              [
+                430.3,
+                255.8
+              ],
+              [
+                435.1,
+                258.4
+              ],
+              [
+                440.1,
+                261.2
+              ],
+              [
+                445.1,
+                264.1
+              ],
+              [
+                450.2,
+                267.3
+              ],
+              [
+                455.3,
+                270.8
+              ],
+              [
+                460.4,
+                274.4
+              ],
+              [
+                465.5,
+                278.2
+              ],
+              [
+                470.6,
+                282.2
+              ],
+              [
+                475.6,
+                286.4
+              ],
+              [
+                480.5,
+                290.7
+              ],
+              [
+                485.4,
+                295.2
+              ],
+              [
+                490.2,
+                299.8
+              ],
+              [
+                494.8,
+                304.6
+              ],
+              [
+                499.3,
+                309.5
+              ],
+              [
+                503.6,
+                314.4
+              ],
+              [
+                507.8,
+                319.4
+              ],
+              [
+                511.8,
+                324.5
+              ],
+              [
+                515.6,
+                329.6
+              ],
+              [
+                519.2,
+                334.7
+              ],
+              [
+                522.7,
+                339.8
+              ],
+              [
+                525.9,
+                344.9
+              ],
+              [
+                528.8,
+                349.9
+              ],
+              [
+                531.6,
+                354.9
+              ],
+              [
+                534.2,
+                359.7
+              ],
+              [
+                536.5,
+                364.4
+              ],
+              [
+                538.6,
+                369.0
+              ],
+              [
+                540.5,
+                373.5
+              ],
+              [
+                542.2,
+                377.7
+              ],
+              [
+                543.7,
+                381.7
+              ],
+              [
+                545.0,
+                385.6
+              ],
+              [
+                546.1,
+                389.2
+              ],
+              [
+                547.1,
+                392.5
+              ],
+              [
+                547.8,
+                395.6
+              ],
+              [
+                548.5,
+                398.4
+              ],
+              [
+                549.0,
+                400.9
+              ],
+              [
+                549.4,
+                403.1
+              ],
+              [
+                549.6,
+                404.9
+              ],
+              [
+                549.8,
+                406.5
+              ],
+              [
+                549.9,
+                407.7
+              ],
+              [
+                550.0,
+                408.5
+              ],
+              [
+                550.0,
+                409.1
+              ],
+              [
+                550.0,
+                409.2
+              ],
+              [
+                550.0,
+                409.1
+              ],
+              [
+                550.0,
+                408.5
+              ],
+              [
+                550.1,
+                407.7
+              ],
+              [
+                550.2,
+                406.5
+              ],
+              [
+                550.4,
+                404.9
+              ],
+              [
+                550.6,
+                403.1
+              ],
+              [
+                551.0,
+                400.9
+              ],
+              [
+                551.5,
+                398.4
+              ],
+              [
+                552.2,
+                395.6
+              ],
+              [
+                552.9,
+                392.5
+              ],
+              [
+                553.9,
+                389.2
+              ],
+              [
+                555.0,
+                385.6
+              ],
+              [
+                556.3,
+                381.7
+              ],
+              [
+                557.8,
+                377.7
+              ],
+              [
+                559.5,
+                373.5
+              ],
+              [
+                561.4,
+                369.0
+              ],
+              [
+                563.5,
+                364.4
+              ],
+              [
+                565.8,
+                359.7
+              ],
+              [
+                568.4,
+                354.9
+              ],
+              [
+                571.2,
+                349.9
+              ],
+              [
+                574.1,
+                344.9
+              ],
+              [
+                577.3,
+                339.8
+              ],
+              [
+                580.8,
+                334.7
+              ],
+              [
+                584.4,
+                329.6
+              ],
+              [
+                588.2,
+                324.5
+              ],
+              [
+                592.2,
+                319.4
+              ],
+              [
+                596.4,
+                314.4
+              ],
+              [
+                600.7,
+                309.5
+              ],
+              [
+                605.2,
+                304.6
+              ],
+              [
+                609.8,
+                299.8
+              ],
+              [
+                614.6,
+                295.2
+              ],
+              [
+                619.5,
+                290.7
+              ],
+              [
+                624.4,
+                286.4
+              ],
+              [
+                629.4,
+                282.2
+              ],
+              [
+                634.5,
+                278.2
+              ],
+              [
+                639.6,
+                274.4
+              ],
+              [
+                644.7,
+                270.8
+              ],
+              [
+                649.8,
+                267.3
+              ],
+              [
+                654.9,
+                264.1
+              ],
+              [
+                659.9,
+                261.2
+              ],
+              [
+                664.9,
+                258.4
+              ],
+              [
+                669.7,
+                255.8
+              ],
+              [
+                674.4,
+                253.5
+              ],
+              [
+                679.0,
+                251.4
+              ],
+              [
+                683.5,
+                249.5
+              ],
+              [
+                687.7,
+                247.8
+              ],
+              [
+                691.7,
+                246.3
+              ],
+              [
+                695.6,
+                245.0
+              ],
+              [
+                699.2,
+                243.9
+              ],
+              [
+                702.5,
+                242.9
+              ],
+              [
+                705.6,
+                242.2
+              ],
+              [
+                708.4,
+                241.5
+              ],
+              [
+                710.9,
+                241.0
+              ],
+              [
+                713.1,
+                240.6
+              ],
+              [
+                714.9,
+                240.4
+              ],
+              [
+                716.5,
+                240.2
+              ],
+              [
+                717.7,
+                240.1
+              ],
+              [
+                718.5,
+                240.0
+              ],
+              [
+                719.1,
+                240.0
+              ],
+              [
+                719.2,
+                240.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 725.2,
+            "y": 270.0,
+            "t": "a",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 560.0,
+            "y": 70.8,
+            "t": "a",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 150,
+            "t": "∛x² + ∛y² = ∛a²",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 150,
+            "t": "x = a cos³θ",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 200,
+            "t": "y = a sin³θ",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 300,
+            "t": "dy/dx = −tan θ",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Parameters implicit curves में भी मदद करते हैं। x to the two thirds plus y to the two thirds equals a to the two thirds लो। x को a cos cube theta और y को a sine cube theta रखो; ये equation satisfy करते हैं, क्योंकि cos square plus sine square एक है।",
+          "show": "x = a cos³θ,  y = a sin³θ",
+          "audio": "videos/M12-05-07-HI/audio/s04_l00.mp3",
+          "seconds": 21.12
+        },
+        {
+          "say": "तब d x by d theta है minus three a cos square theta sine theta, d y by d theta है three a sine square theta cos theta, और d y by d x है minus tan theta, जो बराबर है minus, y by x का cube root।",
+          "show": "dy/dx = −tan θ = *−∛(y/x)*",
+          "tone": "key",
+          "audio": "videos/M12-05-07-HI/audio/s04_l01.mp3",
+          "seconds": 18.792
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Differentiate twice",
+      "data": {
+        "formula": "d²y/dx² = d/dx (dy/dx)",
+        "size": 96,
+        "terms": [
+          [
+            "Also written",
+            "f″(x),  D²y,  y″,  y₂"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब दूसरा idea। अगर y equals f of x, तो d y by d x है f dash x। अगर वो भी differentiable है, तो फिर से differentiate कर सकते हैं।",
+          "show": "Differentiate *again*",
+          "audio": "videos/M12-05-07-HI/audio/s05_l00.mp3",
+          "seconds": 13.56
+        },
+        {
+          "say": "d by d x of d y by d x, second order derivative है, जिसे d two y by d x square लिखते हैं। इसे f double dash x, D square y, y double dash, या y two भी लिखते हैं।",
+          "show": "d²y/dx² = d/dx (dy/dx)",
+          "tone": "key",
+          "audio": "videos/M12-05-07-HI/audio/s05_l01.mp3",
+          "seconds": 18.264
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "x cubed plus tan x",
+      "data": {
+        "steps": [
+          {
+            "text": "x³ + tan x",
+            "line": 0
+          },
+          {
+            "text": "3x² + sec²x",
+            "via": "d/dx",
+            "line": 0
+          },
+          {
+            "text": "6x + 2 sec²x tan x",
+            "via": "d/dx",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "y equals x cube plus tan x का second derivative निकालो। पहला: d y by d x बराबर three x square plus sec square x।",
+          "show": "y′ = 3x² + sec²x",
+          "audio": "videos/M12-05-07-HI/audio/s06_l00.mp3",
+          "seconds": 11.04
+        },
+        {
+          "say": "फिर से: three x square से six x, और sec square x से two sec x, into sec x tan x। तो second derivative है six x plus two sec square x tan x।",
+          "show": "y″ = *6x + 2 sec²x tan x*",
+          "tone": "key",
+          "audio": "videos/M12-05-07-HI/audio/s06_l01.mp3",
+          "seconds": 13.848
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Prove an equation",
+      "data": {
+        "bullets": [
+          "y = A sin x + B cos x  ⇒  y″ = −y",
+          "y = 3e²ˣ + 2e³ˣ",
+          "y′ = 6(e²ˣ + e³ˣ),   y″ = 6(2e²ˣ + 3e³ˣ)",
+          "y″ − 5y′ + 6y = 0"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Second derivatives अक्सर proofs में आते हैं। अगर y equals A sine x plus B cos x, तो y dash है A cos x minus B sine x, और y double dash है minus A sine x minus B cos x, जो minus y है। तो y double dash plus y equals zero।",
+          "show": "y″ + y = *0*",
+          "tone": "key",
+          "audio": "videos/M12-05-07-HI/audio/s07_l00.mp3",
+          "seconds": 24.984
+        },
+        {
+          "say": "एक और: y equals three e to the two x plus two e to the three x। तब y dash है six into, e to the two x plus e to the three x, और y double dash है six into, two e to the two x plus three e to the three x।",
+          "show": "Differentiate *twice*",
+          "audio": "videos/M12-05-07-HI/audio/s07_l01.mp3",
+          "seconds": 16.176
+        },
+        {
+          "say": "y double dash minus five y dash plus six y में रखो। e to the two x वाले terms देते हैं twelve minus thirty plus eighteen, zero, और e to the three x वाले terms देते हैं eighteen minus thirty plus twelve, वो भी zero।",
+          "show": "y″ − 5y′ + 6y = *0*",
+          "tone": "key",
+          "audio": "videos/M12-05-07-HI/audio/s07_l02.mp3",
+          "seconds": 19.128
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "dy/dx = (dy/dt) ÷ (dx/dt),  dx/dt ≠ 0",
+          "Circle: dy/dx = −cot θ",
+          "y″ = d/dx (dy/dx)",
+          "A sin x + B cos x:  y″ + y = 0"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। x equals f of t और y equals g of t के लिए, d y by d x है d y by d t by d x by d t, और answer parameter में ही रह सकता है। Circle देता है minus cot theta। Second order derivative, derivative का derivative है, जिसे d two y by d x square या y double dash लिखते हैं।",
+          "show": "Parameter in, *slope* out",
+          "tone": "quick",
+          "audio": "videos/M12-05-07-HI/audio/s08_l00.mp3",
+          "seconds": 24.6
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Brilliant!",
+      "lines": [
+        {
+          "say": "आगे derivatives काम पर लगेंगे: चीज़ें कितनी तेज़ी से बदलती हैं, ये नापने में।",
+          "show": "Next: *rates of change*",
+          "audio": "videos/M12-05-07-HI/audio/s09_l00.mp3",
+          "seconds": 6.624
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-05-07-HI/audio/s09_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-05-07-EN"
+}

@@ -1,0 +1,2552 @@
+{
+  "id": "M12-03-01-HI",
+  "format": "long",
+  "title": "Notebooks और pens का हिसाब एक box में: Matrix क्या है?",
+  "sources": [
+    "NCERT Mathematics Part I, Matrices (lemh103, Reprint 2026-27), Matrix: Radha 15 notebooks and 6 pens, Fauzia 10 and 2, Simran 13 and 5, arranged in rows (people) and columns (notebooks, pens) or the other way round; Definition 1: a matrix is an ordered rectangular array of numbers or functions, called its elements or entries; horizontal lines = rows, vertical lines = columns; order: m rows and n columns is an m x n matrix with mn elements; a_ij is the element in the ith row and jth column; Example 1: men and women workers in factories I, II, III: [[30, 25], [25, 31], [27, 26]], entry in third row second column = women workers in factory III; Example 2: 8 elements: orders 1 x 8, 8 x 1, 4 x 2, 2 x 4; Example 3: 3 x 2 matrix with a_ij = |i - 3j| / 2: a11 = 1, a12 = 5/2, a21 = 1/2, a22 = 2, a31 = 0, a32 = 3/2; Types: column matrix (one column, e.g. [0, sqrt 3, -1, 1/2] of order 4 x 1), row matrix (one row, e.g. [-1/2, sqrt 5, 2, 3] of order 1 x 4), square matrix (m = n, order n), diagonal elements a11, a22, ..., ann (for [[1, -3, 1], [2, 4, -1], [3, 5, 6]] they are 1, 4, 6); diagonal matrix (non-diagonal elements zero, e.g. [[-1.1, 0, 0], [0, 2, 0], [0, 0, 3]]); scalar matrix (diagonal matrix with equal diagonal elements, e.g. [[3, 0, 0], [0, 3, 0], [0, 0, 3]]); identity matrix (diagonal 1, rest 0, I_n); zero matrix O (all elements zero); Equality: same order and a_ij = b_ij for all i, j; Example 5: [[2a + b, a - 2b], [5c - d, 4c + 3d]] = [[4, -3], [11, 24]] gives 2a + b = 4, a - 2b = -3, 5c - d = 11, 4c + 3d = 24, so a = 1, b = 2, c = 3, d = 4"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Numbers in a box",
+      "data": {
+        "emoji": "📒"
+      },
+      "lines": [
+        {
+          "say": "Radha के पास पंद्रह notebooks और छह pens हैं। Fauzia के पास दस notebooks और दो pens. Simran के पास तेरह notebooks और पाँच pens. ये सब एक ही object में साफ़-सुथरा कैसे रखें?",
+          "show": "Six numbers, *one object*",
+          "tone": "question",
+          "audio": "videos/M12-03-01-HI/audio/s00_l00.mp3",
+          "seconds": 16.416
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज मिलते हैं matrix से: ये क्या है, इसकी entries के नाम कैसे रखते हैं, और इसके main types कौन-से हैं।",
+          "show": "Meet the *matrix*",
+          "audio": "videos/M12-03-01-HI/audio/s00_l01.mp3",
+          "seconds": 13.536
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "From a table to a matrix",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                280.0,
+                137.0
+              ],
+              [
+                264.0,
+                137.0
+              ],
+              [
+                264.0,
+                403.0
+              ],
+              [
+                280.0,
+                403.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                560.0,
+                137.0
+              ],
+              [
+                576.0,
+                137.0
+              ],
+              [
+                576.0,
+                403.0
+              ],
+              [
+                560.0,
+                403.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "15",
+            "x": 345.0,
+            "y": 200.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "6",
+            "x": 495.0,
+            "y": 200.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "10",
+            "x": 345.0,
+            "y": 286.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 495.0,
+            "y": 286.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "13",
+            "x": 345.0,
+            "y": 372.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 495.0,
+            "y": 372.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Notebooks",
+            "x": 345.0,
+            "y": 120,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Pens",
+            "x": 495.0,
+            "y": 120,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Radha",
+            "x": 230.0,
+            "y": 195.0,
+            "size": 32,
+            "color": "#b9c3ff",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "Fauzia",
+            "x": 230.0,
+            "y": 281.0,
+            "size": 32,
+            "color": "#b9c3ff",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "Simran",
+            "x": 230.0,
+            "y": 367.0,
+            "size": 32,
+            "color": "#b9c3ff",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                272.0,
+                145.0
+              ],
+              [
+                568.0,
+                145.0
+              ],
+              [
+                568.0,
+                223.0
+              ],
+              [
+                272.0,
+                223.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "Radha: 15 notebooks, 6 pens",
+            "x": 420,
+            "y": 462,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3 rows × 2 columns",
+            "x": 800,
+            "y": 210,
+            "size": 34,
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "order 3 × 2",
+            "x": 800,
+            "y": 270,
+            "size": 40,
+            "color": "#7ee787",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Numbers को एक table में सजाओ: हर दोस्त के लिए एक row, एक column notebooks का और एक pens का।",
+          "show": "Rows: people;  columns: items",
+          "audio": "videos/M12-03-01-HI/audio/s01_l00.mp3",
+          "seconds": 7.824
+        },
+        {
+          "say": "हर row एक इंसान की कहानी बताती है। पहली row, fifteen और six, Radha की है। पूरी arrangement को brackets में रख दो, और ये बन जाती है matrix.",
+          "show": "Bracket it: a *matrix*",
+          "tone": "key",
+          "audio": "videos/M12-03-01-HI/audio/s01_l01.mp3",
+          "seconds": 15.0
+        },
+        {
+          "say": "इसमें तीन rows और दो columns हैं, तो इसे three by two matrix कहते हैं। हम items को rows में और लोगों को columns में भी रख सकते थे; तब ये two by three matrix होती।",
+          "show": "Order *3 × 2*",
+          "audio": "videos/M12-03-01-HI/audio/s01_l02.mp3",
+          "seconds": 13.584
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "What is a matrix?",
+      "data": {
+        "formula": "A = [aᵢⱼ],  order m × n",
+        "size": 96,
+        "terms": [
+          [
+            "Rows",
+            "horizontal lines of elements"
+          ],
+          [
+            "Columns",
+            "vertical lines of elements"
+          ],
+          [
+            "Elements",
+            "the entries of the matrix"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Formally, matrix numbers या functions का एक ordered rectangular array है। इसके हर number को element या entry कहते हैं।",
+          "show": "Ordered *rectangular array*",
+          "tone": "key",
+          "audio": "videos/M12-03-01-HI/audio/s02_l00.mp3",
+          "seconds": 12.288
+        },
+        {
+          "say": "Elements की horizontal lines rows हैं, और vertical lines columns. Matrices के नाम capital letters से रखते हैं, जैसे A, B और C.",
+          "show": "Rows ↔,  columns ↕",
+          "audio": "videos/M12-03-01-HI/audio/s02_l01.mp3",
+          "seconds": 11.04
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Naming every entry",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                145.0,
+                114.0
+              ],
+              [
+                129.0,
+                114.0
+              ],
+              [
+                129.0,
+                386.0
+              ],
+              [
+                145.0,
+                386.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                515.0,
+                114.0
+              ],
+              [
+                531.0,
+                114.0
+              ],
+              [
+                531.0,
+                386.0
+              ],
+              [
+                515.0,
+                386.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 111.0,
+            "y": 264.0,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "a₁₁",
+            "x": 200.0,
+            "y": 176.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₁₂",
+            "x": 330.0,
+            "y": 176.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₁₃",
+            "x": 460.0,
+            "y": 176.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₁",
+            "x": 200.0,
+            "y": 264.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₂",
+            "x": 330.0,
+            "y": 264.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₂₃",
+            "x": 460.0,
+            "y": 264.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₃₁",
+            "x": 200.0,
+            "y": 352.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₃₂",
+            "x": 330.0,
+            "y": 352.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₃₃",
+            "x": 460.0,
+            "y": 352.0,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                137.0,
+                210.0
+              ],
+              [
+                523.0,
+                210.0
+              ],
+              [
+                523.0,
+                290.0
+              ],
+              [
+                137.0,
+                290.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                399.0,
+                120.0
+              ],
+              [
+                521.0,
+                120.0
+              ],
+              [
+                521.0,
+                380.0
+              ],
+              [
+                399.0,
+                380.0
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                399.0,
+                210.0
+              ],
+              [
+                521.0,
+                210.0
+              ],
+              [
+                521.0,
+                290.0
+              ],
+              [
+                399.0,
+                290.0
+              ]
+            ],
+            "fill": "#ff6b6b33",
+            "stroke": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "row 2",
+            "x": 565.0,
+            "y": 260.0,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "column 3",
+            "x": 460.0,
+            "y": 96.0,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "a₂₃: row 2, column 3",
+            "x": 800,
+            "y": 120,
+            "size": 32,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "m × n matrix",
+            "x": 800,
+            "y": 330,
+            "size": 36,
+            "color": "#7ee787",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "m rows, n columns",
+            "x": 800,
+            "y": 385,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "mn elements",
+            "x": 800,
+            "y": 440,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर entry का एक address होता है। General matrix A में entry a i j, row i और column j में बैठती है।",
+          "show": "aᵢⱼ: row i, *column j*",
+          "audio": "videos/M12-03-01-HI/audio/s03_l00.mp3",
+          "seconds": 10.224
+        },
+        {
+          "say": "तो a two three है दूसरी row और तीसरे column में। उसकी row और उसका column ठीक वहीं मिलते हैं।",
+          "show": "a₂₃: row 2, column 3",
+          "tone": "key",
+          "audio": "videos/M12-03-01-HI/audio/s03_l01.mp3",
+          "seconds": 9.312
+        },
+        {
+          "say": "m rows और n columns वाली matrix का order m by n है, और उसमें m times n elements होते हैं।",
+          "show": "m × n → *mn* elements",
+          "audio": "videos/M12-03-01-HI/audio/s03_l02.mp3",
+          "seconds": 8.328
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Reading an entry",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                310.0,
+                137.0
+              ],
+              [
+                294.0,
+                137.0
+              ],
+              [
+                294.0,
+                403.0
+              ],
+              [
+                310.0,
+                403.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                590.0,
+                137.0
+              ],
+              [
+                606.0,
+                137.0
+              ],
+              [
+                606.0,
+                403.0
+              ],
+              [
+                590.0,
+                403.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 276.0,
+            "y": 286.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "30",
+            "x": 375.0,
+            "y": 200.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "25",
+            "x": 525.0,
+            "y": 200.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "25",
+            "x": 375.0,
+            "y": 286.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "31",
+            "x": 525.0,
+            "y": 286.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "27",
+            "x": 375.0,
+            "y": 372.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "26",
+            "x": 525.0,
+            "y": 372.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Men",
+            "x": 375.0,
+            "y": 120,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "Women",
+            "x": 525.0,
+            "y": 120,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "I",
+            "x": 640.0,
+            "y": 195.0,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "II",
+            "x": 640.0,
+            "y": 281.0,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "III",
+            "x": 640.0,
+            "y": 367.0,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                454.0,
+                317.0
+              ],
+              [
+                596.0,
+                317.0
+              ],
+              [
+                596.0,
+                395.0
+              ],
+              [
+                454.0,
+                395.0
+              ]
+            ],
+            "fill": "#ffcc3333",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "a₃₂ = 26",
+            "x": 820,
+            "y": 250,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "women workers,",
+            "x": 820,
+            "y": 310,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "factory III",
+            "x": 820,
+            "y": 350,
+            "size": 28,
+            "color": "#ffffff",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये रही तीन factories के workers की matrix: पहला column men गिनता है और दूसरा women, हर factory की एक row.",
+          "show": "Factories I, II, III",
+          "audio": "videos/M12-03-01-HI/audio/s04_l00.mp3",
+          "seconds": 8.784
+        },
+        {
+          "say": "तीसरी row और दूसरे column वाली entry का मतलब क्या है? ये twenty-six है: factory three में women workers की संख्या।",
+          "show": "a₃₂ = *26*",
+          "tone": "key",
+          "audio": "videos/M12-03-01-HI/audio/s04_l01.mp3",
+          "seconds": 10.872
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "How many shapes for eight entries?",
+      "data": {
+        "formula": "m × n = 8",
+        "size": 120,
+        "terms": [
+          [
+            "(1, 8), (8, 1)",
+            "1 × 8 and 8 × 1"
+          ],
+          [
+            "(4, 2), (2, 4)",
+            "4 × 2 and 2 × 4"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर matrix में आठ elements हैं, तो इसके कौन-से orders हो सकते हैं? हमें natural numbers m और n चाहिए जिनका m times n आठ हो।",
+          "show": "mn = 8",
+          "audio": "videos/M12-03-01-HI/audio/s05_l00.mp3",
+          "seconds": 11.688
+        },
+        {
+          "say": "Pairs हैं one और eight, eight और one, four और two, और two और four. तो possible orders हैं one by eight, eight by one, four by two और two by four.",
+          "show": "1×8,  8×1,  4×2,  *2×4*",
+          "tone": "key",
+          "audio": "videos/M12-03-01-HI/audio/s05_l01.mp3",
+          "seconds": 13.44
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Building a matrix from a rule",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                500.0,
+                121.0
+              ],
+              [
+                484.0,
+                121.0
+              ],
+              [
+                484.0,
+                399.0
+              ],
+              [
+                500.0,
+                399.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                780.0,
+                121.0
+              ],
+              [
+                796.0,
+                121.0
+              ],
+              [
+                796.0,
+                399.0
+              ],
+              [
+                780.0,
+                399.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 466.0,
+            "y": 276.1,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 565.0,
+            "y": 186.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "5/2",
+            "x": 715.0,
+            "y": 186.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1/2",
+            "x": 565.0,
+            "y": 276.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 715.0,
+            "y": 276.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 565.0,
+            "y": 366.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "3/2",
+            "x": 715.0,
+            "y": 366.1,
+            "size": 46,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "aᵢⱼ = ½ |i − 3j|",
+            "x": 230,
+            "y": 80,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a₁₁ = ½|1 − 3| = 1",
+            "x": 40,
+            "y": 200,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "a₁₂ = ½|1 − 6| = 5/2",
+            "x": 40,
+            "y": 250,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "a₂₁ = ½|2 − 3| = 1/2",
+            "x": 40,
+            "y": 320,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "a₂₂ = ½|2 − 6| = 2",
+            "x": 40,
+            "y": 365,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "a₃₁ = ½|3 − 3| = 0",
+            "x": 40,
+            "y": 410,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "t": "a₃₂ = ½|3 − 6| = 3/2",
+            "x": 40,
+            "y": 455,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो एक three by two matrix बनाएँ जिसकी entries इस rule से चलें: a i j equals half of modulus of i minus three j.",
+          "show": "aᵢⱼ = ½|i − 3j|",
+          "audio": "videos/M12-03-01-HI/audio/s06_l00.mp3",
+          "seconds": 9.864
+        },
+        {
+          "say": "पहली row के लिए i है one. a one one है half of modulus one minus three, यानी one. a one two है half of modulus one minus six, यानी five by two.",
+          "show": "Row 1: *1,  5/2*",
+          "audio": "videos/M12-03-01-HI/audio/s06_l01.mp3",
+          "seconds": 13.392
+        },
+        {
+          "say": "Rows two और three के लिए भी यही करो। मिलता है one half और two, फिर zero और three by two. और matrix पूरी हो गई।",
+          "show": "Rows 2, 3: *1/2, 2;  0, 3/2*",
+          "audio": "videos/M12-03-01-HI/audio/s06_l02.mp3",
+          "seconds": 10.512
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Column, row and square",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                118.3,
+                130.0
+              ],
+              [
+                102.3,
+                130.0
+              ],
+              [
+                102.3,
+                370.0
+              ],
+              [
+                118.3,
+                370.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                181.7,
+                130.0
+              ],
+              [
+                197.7,
+                130.0
+              ],
+              [
+                197.7,
+                370.0
+              ],
+              [
+                181.7,
+                370.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 150.0,
+            "y": 174.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "√3",
+            "x": 150.0,
+            "y": 232.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 150.0,
+            "y": 290.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1/2",
+            "x": 150.0,
+            "y": 348.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                27.2,
+                439.0
+              ],
+              [
+                272.8,
+                439.0
+              ],
+              [
+                272.8,
+                481.0
+              ],
+              [
+                27.2,
+                481.0
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "column · 4 × 1",
+            "x": 150,
+            "y": 469.8,
+            "size": 28,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                306.0,
+                130.5
+              ],
+              [
+                290.0,
+                130.5
+              ],
+              [
+                290.0,
+                189.5
+              ],
+              [
+                306.0,
+                189.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                694.0,
+                130.5
+              ],
+              [
+                710.0,
+                130.5
+              ],
+              [
+                710.0,
+                189.5
+              ],
+              [
+                694.0,
+                189.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−1/2",
+            "x": 347.0,
+            "y": 171.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "√5",
+            "x": 449.0,
+            "y": 171.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 551.0,
+            "y": 171.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 653.0,
+            "y": 171.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                760.3,
+                139.0
+              ],
+              [
+                959.7,
+                139.0
+              ],
+              [
+                959.7,
+                181.0
+              ],
+              [
+                760.3,
+                181.0
+              ]
+            ],
+            "fill": "#7ee78722",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "row · 1 × 4",
+            "x": 860,
+            "y": 169.8,
+            "size": 28,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                459.0,
+                306.0
+              ],
+              [
+                521.0,
+                306.0
+              ],
+              [
+                521.0,
+                350.0
+              ],
+              [
+                459.0,
+                350.0
+              ]
+            ],
+            "fill": "#ffcc3333",
+            "stroke": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                529.0,
+                358.0
+              ],
+              [
+                591.0,
+                358.0
+              ],
+              [
+                591.0,
+                402.0
+              ],
+              [
+                529.0,
+                402.0
+              ]
+            ],
+            "fill": "#ffcc3333",
+            "stroke": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                599.0,
+                410.0
+              ],
+              [
+                661.0,
+                410.0
+              ],
+              [
+                661.0,
+                454.0
+              ],
+              [
+                599.0,
+                454.0
+              ]
+            ],
+            "fill": "#ffcc3333",
+            "stroke": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                465.0,
+                298.0
+              ],
+              [
+                449.0,
+                298.0
+              ],
+              [
+                449.0,
+                462.0
+              ],
+              [
+                465.0,
+                462.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                655.0,
+                298.0
+              ],
+              [
+                671.0,
+                298.0
+              ],
+              [
+                671.0,
+                462.0
+              ],
+              [
+                655.0,
+                462.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 490.0,
+            "y": 339.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 560.0,
+            "y": 339.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 630.0,
+            "y": 339.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 490.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 560.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 630.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 490.0,
+            "y": 443.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 560.0,
+            "y": 443.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "6",
+            "x": 630.0,
+            "y": 443.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                701.8,
+                319.0
+              ],
+              [
+                978.2,
+                319.0
+              ],
+              [
+                978.2,
+                361.0
+              ],
+              [
+                701.8,
+                361.0
+              ]
+            ],
+            "fill": "#b48cff22",
+            "stroke": "#b48cff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "square · order 3",
+            "x": 840,
+            "y": 349.8,
+            "size": 28,
+            "color": "#b48cff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "diagonal: 1, 4, 6",
+            "x": 840,
+            "y": 420,
+            "size": 28,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब types. सिर्फ़ एक column वाली matrix, column matrix है। इसमें चार rows हैं, तो इसका order four by one है।",
+          "show": "Column matrix: *m × 1*",
+          "audio": "videos/M12-03-01-HI/audio/s07_l00.mp3",
+          "seconds": 10.968
+        },
+        {
+          "say": "सिर्फ़ एक row वाली matrix, row matrix है, यहाँ order one by four.",
+          "show": "Row matrix: *1 × n*",
+          "audio": "videos/M12-03-01-HI/audio/s07_l01.mp3",
+          "seconds": 5.856
+        },
+        {
+          "say": "जब rows की संख्या columns के बराबर हो, तो ये square matrix है। Square matrix में entries a one one, a two two, a three three, diagonal बनाती हैं। यहाँ ये हैं one, four और six.",
+          "show": "Square: *m = n*",
+          "tone": "key",
+          "audio": "videos/M12-03-01-HI/audio/s07_l02.mp3",
+          "seconds": 17.856
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Diagonal, scalar, identity, zero",
+      "data": {
+        "view": [
+          1000,
+          540
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                112.0,
+                73.0
+              ],
+              [
+                96.0,
+                73.0
+              ],
+              [
+                96.0,
+                207.0
+              ],
+              [
+                112.0,
+                207.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                368.0,
+                73.0
+              ],
+              [
+                384.0,
+                73.0
+              ],
+              [
+                384.0,
+                207.0
+              ],
+              [
+                368.0,
+                207.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−1.1",
+            "x": 148.0,
+            "y": 108.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 240.0,
+            "y": 108.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 332.0,
+            "y": 108.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 148.0,
+            "y": 150.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 240.0,
+            "y": 150.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 332.0,
+            "y": 150.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 148.0,
+            "y": 192.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 240.0,
+            "y": 192.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 332.0,
+            "y": 192.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                163.4,
+                224.0
+              ],
+              [
+                316.6,
+                224.0
+              ],
+              [
+                316.6,
+                266.0
+              ],
+              [
+                163.4,
+                266.0
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "diagonal",
+            "x": 240,
+            "y": 254.8,
+            "size": 28,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                657.0,
+                73.0
+              ],
+              [
+                641.0,
+                73.0
+              ],
+              [
+                641.0,
+                207.0
+              ],
+              [
+                657.0,
+                207.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                823.0,
+                73.0
+              ],
+              [
+                839.0,
+                73.0
+              ],
+              [
+                839.0,
+                207.0
+              ],
+              [
+                823.0,
+                207.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 678.0,
+            "y": 108.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 740.0,
+            "y": 108.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 802.0,
+            "y": 108.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 678.0,
+            "y": 150.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 740.0,
+            "y": 150.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 802.0,
+            "y": 150.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 678.0,
+            "y": 192.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 740.0,
+            "y": 192.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 802.0,
+            "y": 192.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                678.8,
+                224.0
+              ],
+              [
+                801.2,
+                224.0
+              ],
+              [
+                801.2,
+                266.0
+              ],
+              [
+                678.8,
+                266.0
+              ]
+            ],
+            "fill": "#7ee78722",
+            "stroke": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "scalar",
+            "x": 740,
+            "y": 254.8,
+            "size": 28,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                157.0,
+                333.0
+              ],
+              [
+                141.0,
+                333.0
+              ],
+              [
+                141.0,
+                467.0
+              ],
+              [
+                157.0,
+                467.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                323.0,
+                333.0
+              ],
+              [
+                339.0,
+                333.0
+              ],
+              [
+                339.0,
+                467.0
+              ],
+              [
+                323.0,
+                467.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 178.0,
+            "y": 368.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 240.0,
+            "y": 368.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 302.0,
+            "y": 368.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 178.0,
+            "y": 410.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 240.0,
+            "y": 410.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 302.0,
+            "y": 410.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 178.0,
+            "y": 452.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 240.0,
+            "y": 452.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 302.0,
+            "y": 452.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                140.3,
+                484.0
+              ],
+              [
+                339.7,
+                484.0
+              ],
+              [
+                339.7,
+                526.0
+              ],
+              [
+                140.3,
+                526.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "identity I₃",
+            "x": 240,
+            "y": 514.8,
+            "size": 28,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                688.0,
+                354.0
+              ],
+              [
+                672.0,
+                354.0
+              ],
+              [
+                672.0,
+                446.0
+              ],
+              [
+                688.0,
+                446.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                792.0,
+                354.0
+              ],
+              [
+                808.0,
+                354.0
+              ],
+              [
+                808.0,
+                446.0
+              ],
+              [
+                792.0,
+                446.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 709.0,
+            "y": 389.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 771.0,
+            "y": 389.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 709.0,
+            "y": 431.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 771.0,
+            "y": 431.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 3
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                678.8,
+                484.0
+              ],
+              [
+                801.2,
+                484.0
+              ],
+              [
+                801.2,
+                526.0
+              ],
+              [
+                678.8,
+                526.0
+              ]
+            ],
+            "fill": "#ff6b6b22",
+            "stroke": "#ff6b6b",
+            "line": 3
+          },
+          {
+            "k": "text",
+            "t": "zero O",
+            "x": 740,
+            "y": 514.8,
+            "size": 28,
+            "color": "#ff6b6b",
+            "line": 3
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "जिस square matrix की सारी non-diagonal entries zero हों, वो diagonal matrix है।",
+          "show": "Off-diagonal = *0*",
+          "audio": "videos/M12-03-01-HI/audio/s08_l00.mp3",
+          "seconds": 7.152
+        },
+        {
+          "say": "अगर साथ में उसकी सारी diagonal entries बराबर हों, तो वो scalar matrix है। यहाँ हर diagonal entry three है।",
+          "show": "Equal diagonal: *scalar*",
+          "audio": "videos/M12-03-01-HI/audio/s08_l01.mp3",
+          "seconds": 10.392
+        },
+        {
+          "say": "अगर diagonal entries सब one हों, और बाकी zero, तो ये identity matrix है, जिसे I लिखते हैं। तो identity matrix, k equals one वाली scalar matrix है।",
+          "show": "Identity *I*",
+          "tone": "key",
+          "audio": "videos/M12-03-01-HI/audio/s08_l02.mp3",
+          "seconds": 15.816
+        },
+        {
+          "say": "और जिस matrix की हर entry zero हो, वो zero matrix है, जिसे capital O लिखते हैं।",
+          "show": "Zero matrix *O*",
+          "audio": "videos/M12-03-01-HI/audio/s08_l03.mp3",
+          "seconds": 7.344
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "When are two matrices equal?",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                141.9,
+                62.0
+              ],
+              [
+                125.9,
+                62.0
+              ],
+              [
+                125.9,
+                198.0
+              ],
+              [
+                141.9,
+                198.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                438.1,
+                62.0
+              ],
+              [
+                454.1,
+                62.0
+              ],
+              [
+                454.1,
+                198.0
+              ],
+              [
+                438.1,
+                198.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2a + b",
+            "x": 210.9,
+            "y": 109.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "a − 2b",
+            "x": 369.1,
+            "y": 109.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "5c − d",
+            "x": 210.9,
+            "y": 173.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4c + 3d",
+            "x": 369.1,
+            "y": 173.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620.0,
+                62.0
+              ],
+              [
+                604.0,
+                62.0
+              ],
+              [
+                604.0,
+                198.0
+              ],
+              [
+                620.0,
+                198.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                780.0,
+                62.0
+              ],
+              [
+                796.0,
+                62.0
+              ],
+              [
+                796.0,
+                198.0
+              ],
+              [
+                780.0,
+                198.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 655.0,
+            "y": 109.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 745.0,
+            "y": 109.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "11",
+            "x": 655.0,
+            "y": 173.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "24",
+            "x": 745.0,
+            "y": 173.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "=",
+            "x": 560,
+            "y": 142,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2a + b = 4",
+            "x": 270,
+            "y": 290,
+            "size": 32,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "a − 2b = −3",
+            "x": 270,
+            "y": 340,
+            "size": 32,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "5c − d = 11",
+            "x": 730,
+            "y": 290,
+            "size": 32,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "4c + 3d = 24",
+            "x": 730,
+            "y": 340,
+            "size": 32,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "a = 1,  b = 2",
+            "x": 270,
+            "y": 440,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "c = 3,  d = 4",
+            "x": 730,
+            "y": 440,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो matrices बराबर तब होती हैं जब उनका order एक हो, और एक की हर entry दूसरी की matching entry के बराबर हो। यहाँ दोनों matrices two by two हैं।",
+          "show": "Same order, *same entries*",
+          "tone": "key",
+          "audio": "videos/M12-03-01-HI/audio/s09_l00.mp3",
+          "seconds": 14.136
+        },
+        {
+          "say": "तो entry by entry match करो: two a plus b equals four, a minus two b equals minus three, five c minus d equals eleven, और four c plus three d equals twenty-four.",
+          "show": "Match *entry by entry*",
+          "audio": "videos/M12-03-01-HI/audio/s09_l01.mp3",
+          "seconds": 13.224
+        },
+        {
+          "say": "इन equations को solve करने पर a equals one, b equals two, c equals three और d equals four मिलता है।",
+          "show": "a = 1, b = 2, *c = 3, d = 4*",
+          "audio": "videos/M12-03-01-HI/audio/s09_l02.mp3",
+          "seconds": 9.024
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Order m × n: m rows, n columns, mn entries",
+          "aᵢⱼ: row i, column j",
+          "Column, row, square, diagonal, scalar, identity, zero",
+          "Equal: same order, matching entries"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Matrix एक ordered rectangular array है। इसका order है rows by columns, और a i j, row i, column j में बैठती है। हमने देखीं column, row, square, diagonal, scalar, identity और zero matrices. और equal matrices का order और entries दोनों एक जैसे होते हैं।",
+          "show": "Rows, columns, *types*",
+          "tone": "quick",
+          "audio": "videos/M12-03-01-HI/audio/s10_l00.mp3",
+          "seconds": 23.928
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Great work today!",
+      "lines": [
+        {
+          "say": "अगली बार matrices को जोड़ेंगे और numbers से multiply करेंगे, entry by entry.",
+          "show": "Next: *adding matrices*",
+          "audio": "videos/M12-03-01-HI/audio/s11_l00.mp3",
+          "seconds": 6.696
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन-सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-03-01-HI/audio/s11_l01.mp3",
+          "seconds": 9.456
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-03-01-EN"
+}

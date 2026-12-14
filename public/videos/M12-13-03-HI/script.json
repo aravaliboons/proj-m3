@@ -1,0 +1,1022 @@
+{
+  "id": "M12-13-03-HI",
+  "format": "long",
+  "title": "Red ball निकली, किस bag से आई? Bayes' theorem से पता करो",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Probability (lemh207, Reprint 2026-27): 13.5 introduction: Bag I with 2 white and 3 red balls, Bag II with 4 white and 5 red; probability of choosing a bag and a ball of given colour is easy; the reverse - the probability that the ball came from a particular bag given its colour - is the reverse probability, found by Bayes' theorem (John Bayes, 1763); 13.5.1 partition: E1, ..., En pairwise disjoint, exhaustive (union S) and P(Ei) > 0; e.g. any nonempty E and its complement E'; 13.5.2 theorem of total probability: P(A) = sum P(Ej) P(A|Ej); Example 15: P(strike) = 0.65, P(complete on time | strike) = 0.32, P(on time | no strike) = 0.80: P(A) = 0.65 x 0.32 + 0.35 x 0.8 = 0.208 + 0.28 = 0.488",
+    "13.5.3 Bayes' theorem: P(Ei|A) = P(Ei) P(A|Ei) / sum P(Ej) P(A|Ej); remark: Ei are hypotheses, P(Ei) a priori probability, P(Ei|A) a posteriori probability; also called the formula for the probability of 'causes'; Example 16: Bag I 3 red 4 black, Bag II 5 red 6 black, one bag at random, ball red: P(Bag II | red) = (1/2 x 5/11)/(1/2 x 3/7 + 1/2 x 5/11) = 35/68; Example 19: bolts made by machines A, B, C: 25%, 35%, 40% of output, defective 5, 4, 2 percent; a bolt drawn at random is defective: P(B | defective) = (0.35 x 0.04)/(0.25 x 0.05 + 0.35 x 0.04 + 0.40 x 0.02) = 0.0140/0.0345 = 28/69"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Working backwards",
+      "data": {
+        "emoji": "🔍"
+      },
+      "lines": [
+        {
+          "say": "दो bags में से एक से निकाली गई ball red निकली। ज़्यादा संभावना किस bag की है? ये है उल्टी चलती probability, effect से cause की ओर।",
+          "show": "From the result, *back to the cause*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: partitions, total probability का theorem, और Bayes' theorem, तीन solved examples के साथ।",
+          "show": "Total probability and *Bayes*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The reverse question",
+      "data": {
+        "headers": [
+          "Bag",
+          "White",
+          "Red"
+        ],
+        "rows": [
+          [
+            "Bag I",
+            "2",
+            "3"
+          ],
+          [
+            "Bag II",
+            "4",
+            "5"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Bag one लो, दो सफ़ेद और तीन red balls, और Bag two, चार सफ़ेद और पाँच red। Bag चुनकर, फिर मान लो red ball का chance निकालना आसान है।",
+          "show": "Bag, then ball: *easy*"
+        },
+        {
+          "say": "उल्टा मुश्किल है: पता है ball red है, तो उसके Bag two से आने की probability क्या है? ये उल्टी probability mathematician Bayes ने निकाली, एक result में जो सत्रह सौ तिरसठ में publish हुआ।",
+          "show": "Ball, then bag: *reverse probability*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Partition of a sample space",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                100,
+                40
+              ],
+              [
+                900,
+                40
+              ],
+              [
+                900,
+                390
+              ],
+              [
+                100,
+                390
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 120,
+            "y": 80,
+            "t": "S",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300,
+                40
+              ],
+              [
+                300,
+                390
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 200.0,
+            "y": 125,
+            "t": "E₁",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520,
+                40
+              ],
+              [
+                520,
+                390
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 410.0,
+            "y": 125,
+            "t": "E₂",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                700,
+                40
+              ],
+              [
+                700,
+                390
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 610.0,
+            "y": 125,
+            "t": "E₃",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 800.0,
+            "y": 125,
+            "t": "E₄",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160,
+                225
+              ],
+              [
+                860,
+                205
+              ],
+              [
+                840,
+                335
+              ],
+              [
+                180,
+                355
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 295,
+            "t": "A",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 460,
+            "t": "A = (A ∩ E₁) ∪ (A ∩ E₂) ∪ (A ∩ E₃) ∪ (A ∩ E₄)",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहले, partition। Events E one, E two, से E n तक, sample space S का partition करते हैं अगर वो overlap न करें, मिलकर पूरा S cover करें, और हर एक की probability nonzero हो। सबसे simple है एक event E और उसका complement।",
+          "show": "Disjoint, cover S, *P > 0*",
+          "tone": "key"
+        },
+        {
+          "say": "अब कोई भी event A लो। Partition, A को टुकड़ों में काट देता है: A के साथ E one, A के साथ E two, वगैरह।",
+          "show": "A cut into pieces"
+        },
+        {
+          "say": "ये टुकड़े overlap नहीं करते, तो P of A इनकी probabilities का जोड़ है।",
+          "show": "Add up the pieces"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Theorem of total probability",
+      "data": {
+        "formula": "P(A) = Σ P(Eⱼ) · P(A|Eⱼ)",
+        "size": 88,
+        "terms": [
+          [
+            "E₁, …, Eₙ",
+            "a partition of S"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर टुकड़े, A intersection E j, की probability multiplication theorem से है P of E j गुणा P of A given E j।",
+          "show": "P(A ∩ Eⱼ) = P(Eⱼ) P(A|Eⱼ)"
+        },
+        {
+          "say": "इन्हें जोड़ो तो total probability का theorem मिलता है: P of A equals j पर sum, P of E j गुणा P of A given E j।",
+          "show": "P(A) = Σ P(Eⱼ) P(A|Eⱼ)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: will the job finish on time?",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 170,
+            "y": 227.5,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 156,
+            "y": 236.5,
+            "t": "Start",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                178,
+                227.5
+              ],
+              [
+                360,
+                115.8
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 270.0,
+            "y": 159.7,
+            "t": "0.65",
+            "color": "#ff6b6b",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 370,
+            "y": 124.8,
+            "t": "Strike",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                476.5,
+                115.8
+              ],
+              [
+                666.5,
+                60.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 576.5,
+            "y": 75.9,
+            "t": "0.32",
+            "color": "#7ee787",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 676.5,
+            "y": 69.0,
+            "t": "on time",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 800.0,
+            "y": 69.0,
+            "t": "→ 0.208",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                476.5,
+                115.8
+              ],
+              [
+                666.5,
+                171.7
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 576.5,
+            "y": 131.8,
+            "t": "0.68",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 676.5,
+            "y": 180.7,
+            "t": "late",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                178,
+                227.5
+              ],
+              [
+                360,
+                339.2
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 270.0,
+            "y": 271.3,
+            "t": "0.35",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 370,
+            "y": 348.2,
+            "t": "No strike",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                521.7,
+                339.2
+              ],
+              [
+                711.7,
+                283.3
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 621.7,
+            "y": 299.2,
+            "t": "0.80",
+            "color": "#7ee787",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 721.7,
+            "y": 292.3,
+            "t": "on time",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 845.3,
+            "y": 292.3,
+            "t": "→ 0.28",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                521.7,
+                339.2
+              ],
+              [
+                711.7,
+                395.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 621.7,
+            "y": 355.1,
+            "t": "0.20",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 721.7,
+            "y": 404.0,
+            "t": "late",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 485,
+            "t": "P(on time) = 0.208 + 0.28 = 0.488",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक व्यक्ति के पास construction का काम है। Strike की probability zero point six five है। Strike हो तो काम time पर ख़त्म होने की probability zero point three two है, और न हो तो zero point eight।",
+          "show": "Strike: 0.65"
+        },
+        {
+          "say": "Strike और no strike एक partition बनाते हैं, probabilities zero point six five और zero point three five। हर branch को on time तक follow करो।",
+          "show": "Two branches to *on time*"
+        },
+        {
+          "say": "तो P of on time है zero point six five गुणा zero point three two, plus zero point three five गुणा zero point eight: zero point two zero eight plus zero point two eight, यानी zero point four eight eight।",
+          "show": "P(on time) = *0.488*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Bayes' theorem",
+      "data": {
+        "formula": "P(Eᵢ|A) = P(Eᵢ) P(A|Eᵢ) / Σ P(Eⱼ) P(A|Eⱼ)",
+        "size": 58,
+        "terms": [
+          [
+            "Top",
+            "one branch"
+          ],
+          [
+            "Bottom",
+            "all branches to A"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब इसे उल्टा करो। A हो चुका है, तो cause E i होने की probability क्या है? Definition से, ये है P of E i intersection A over P of A।",
+          "show": "P(Eᵢ|A) = P(Eᵢ ∩ A) / P(A)"
+        },
+        {
+          "say": "ऊपर वाला multiplication theorem से लिखो और नीचे वाला total probability से। यही Bayes' theorem है: P of E i given A equals P of E i गुणा P of A given E i, over P of E j गुणा P of A given E j का sum।",
+          "show": "Bayes' theorem",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Priors and posteriors",
+      "data": {
+        "headers": [
+          "Term",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Hypotheses",
+            "the events E₁, …, Eₙ"
+          ],
+          [
+            "A priori",
+            "P(Eᵢ), before A is seen"
+          ],
+          [
+            "A posteriori",
+            "P(Eᵢ|A), after A is seen"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Events E i को hypotheses कहते हैं। P of E i, जो A देखने से पहले पता है, a priori probability है। P of E i given A, A देखने के बाद, a posteriori probability है।",
+          "show": "Prior → *posterior*",
+          "tone": "key"
+        },
+        {
+          "say": "क्योंकि ये देखे गए result से हर cause का chance निकालता है, Bayes' theorem को probability of causes का formula भी कहते हैं।",
+          "show": "Probability of *causes*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: which bag?",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 130,
+            "y": 227.5,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 116,
+            "y": 236.5,
+            "t": "Pick",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                138,
+                227.5
+              ],
+              [
+                310,
+                115.8
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 225.0,
+            "y": 159.7,
+            "t": "1/2",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 320,
+            "y": 124.8,
+            "t": "Bag I",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                411.4,
+                115.8
+              ],
+              [
+                591.4,
+                60.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 506.4,
+            "y": 75.9,
+            "t": "3/7",
+            "color": "#ff6b6b",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 601.4,
+            "y": 69.0,
+            "t": "red",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 664.6,
+            "y": 69.0,
+            "t": "1/2 × 3/7",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                411.4,
+                115.8
+              ],
+              [
+                591.4,
+                171.7
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 506.4,
+            "y": 131.8,
+            "t": "4/7",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 601.4,
+            "y": 180.7,
+            "t": "black",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                138,
+                227.5
+              ],
+              [
+                310,
+                339.2
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 225.0,
+            "y": 271.3,
+            "t": "1/2",
+            "color": "#b48cff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 320,
+            "y": 348.2,
+            "t": "Bag II",
+            "color": "#b48cff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                426.5,
+                339.2
+              ],
+              [
+                606.5,
+                283.3
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 521.5,
+            "y": 299.2,
+            "t": "5/11",
+            "color": "#ff6b6b",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 616.5,
+            "y": 292.3,
+            "t": "red",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 679.7,
+            "y": 292.3,
+            "t": "1/2 × 5/11",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                426.5,
+                339.2
+              ],
+              [
+                606.5,
+                395.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 521.5,
+            "y": 355.1,
+            "t": "6/11",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 616.5,
+            "y": 404.0,
+            "t": "black",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 470,
+            "t": "P(Bag II | red) = (5/22) / (3/14 + 5/22) = 35/68",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Bag one में तीन red और चार काली balls हैं; Bag two में पाँच red और छह काली। एक bag random चुना गया और उससे निकाली ball red है। उसके Bag two से आने की probability क्या है?",
+          "show": "Ball is red: *which bag?*",
+          "tone": "question"
+        },
+        {
+          "say": "हर bag की probability one half है। Red तक दो रास्तों से पहुँचते हैं: Bag one से one half गुणा three sevenths, और Bag two से one half गुणा five elevenths।",
+          "show": "Two ways to red"
+        },
+        {
+          "say": "Bayes, Bag two वाली branch को दोनों के जोड़ से divide करता है: one half गुणा five elevenths, over one half गुणा three sevenths plus one half गुणा five elevenths। यानी thirty five over sixty eight।",
+          "show": "P(Bag II | red) = *35/68*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Example: the defective bolt",
+      "data": {
+        "headers": [
+          "Machine",
+          "Share",
+          "Defective",
+          "Product"
+        ],
+        "rows": [
+          [
+            "A",
+            "0.25",
+            "0.05",
+            "0.0125"
+          ],
+          [
+            "B",
+            "0.35",
+            "0.04",
+            "*0.0140*"
+          ],
+          [
+            "C",
+            "0.40",
+            "0.02",
+            "0.0080"
+          ],
+          [
+            "Total",
+            "",
+            "",
+            "0.0345"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक factory में तीन machines हैं, A, B और C, जो उसके bolts का पच्चीस, पैंतीस और चालीस percent बनाती हैं। इनके output में से पाँच, चार और दो percent defective हैं।",
+          "show": "Output 25%, 35%, 40%"
+        },
+        {
+          "say": "Random उठाया एक bolt defective है। Defective की total probability: zero point two five गुणा zero point zero five, plus zero point three five गुणा zero point zero four, plus zero point four गुणा zero point zero two, यानी zero point zero three four five।",
+          "show": "P(defective) = 0.0345"
+        },
+        {
+          "say": "तो इसके machine B से बने होने की probability है zero point zero one four over zero point zero three four five: twenty eight over sixty nine।",
+          "show": "P(B | defective) = *28/69*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Partition: disjoint, covers S, each P > 0",
+          "Total: P(A) = Σ P(Eⱼ) P(A|Eⱼ)",
+          "Bayes: P(Eᵢ|A) = P(Eᵢ) P(A|Eᵢ) / Σ P(Eⱼ) P(A|Eⱼ)",
+          "Prior P(Eᵢ) → posterior P(Eᵢ|A)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Partition E one से E n के लिए total probability कहती है P of A है P of E j गुणा P of A given E j का sum। Bayes' theorem इसे उल्टा करता है: A दिया हो तो एक cause का chance है उस cause की branch, divided by A तक जाने वाली सारी branches का जोड़।",
+          "show": "Branches, *then divide*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "यही है total probability और Bayes' theorem: पहले branches, फिर divide।",
+          "show": "Branches, *then divide*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-13-03-EN"
+}

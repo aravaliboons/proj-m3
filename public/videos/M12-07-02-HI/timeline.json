@@ -1,0 +1,418 @@
+{
+  "id": "M12-07-02-HI",
+  "format": "long",
+  "title": "एक variable बदला, integral आसान! Substitution का जादू",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Integrals (lemh201, Reprint 2026-27): 7.3 methods: substitution, partial fractions, parts; 7.3.1: change x to t by x = g(t), dx = g'(t) dt, int f(x) dx = int f(g(t)) g'(t) dt; usually substitute for a function whose derivative also occurs in the integrand; Example 5: (i) sin mx: mx = t, -(1/m) cos mx + C; (ii) 2x sin(x^2 + 1): x^2 + 1 = t, 2x dx = dt, -cos(x^2 + 1) + C; (iv) sin(tan^-1 x)/(1 + x^2): tan^-1 x = t, -cos(tan^-1 x) + C; standard integrals: int tan x dx = log|sec x| + C (put cos x = t), int cot x dx = log|sin x| + C, int sec x dx = log|sec x + tan x| + C, int cosec x dx = log|cosec x - cot x| + C; Example 6(i): sin^3 x cos^2 x = (1 - cos^2 x) cos^2 x sin x, t = cos x: -cos^3 x/3 + cos^5 x/5 + C; 7.3.2 trig identities, Example 7: (i) cos^2 x = (1 + cos 2x)/2: x/2 + sin 2x/4 + C; (ii) sin x cos y = 1/2[sin(x + y) + sin(x - y)]: int sin 2x cos 3x dx = -cos 5x/10 + cos x/2 + C; (iii) sin^3 x = (3 sin x - sin 3x)/4: -3/4 cos x + 1/12 cos 3x + C; alternatively -cos x + cos^3 x/3 + C (both answers equivalent)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Swap the variable",
+      "data": {
+        "emoji": "🔄"
+      },
+      "lines": [
+        {
+          "say": "Two x into sine of x square plus one का integral मुश्किल दिखता है। पर variable की एक चालाक अदला-बदली इसे sine t का integral बना देती है: जो तुम पहले से जानते हो। कौन सी अदला-बदली?",
+          "show": "One swap makes it *easy*",
+          "tone": "question",
+          "audio": "videos/M12-07-02-HI/audio/s00_l00.mp3",
+          "seconds": 16.056
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज का method है integration by substitution, साथ में कुछ trig identity tricks।",
+          "show": "Integration by *substitution*",
+          "audio": "videos/M12-07-02-HI/audio/s00_l01.mp3",
+          "seconds": 11.136
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Change the variable",
+      "data": {
+        "formula": "∫ f(x) dx = ∫ f(g(t)) g′(t) dt",
+        "size": 90,
+        "terms": [
+          [
+            "Substitute",
+            "x = g(t),  dx = g′(t) dt"
+          ],
+          [
+            "Tip",
+            "choose a function whose derivative is also present"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Idea ये है। Integral of f of x d x में variable बदलो: x equals g of t रखो। तब d x by d t है g dash t, तो d x बन जाता है g dash t d t।",
+          "show": "x = g(t),  dx = g′(t) dt",
+          "audio": "videos/M12-07-02-HI/audio/s01_l00.mp3",
+          "seconds": 15.216
+        },
+        {
+          "say": "Integral बन जाता है integral of f of g of t, into g dash t, d t। Trick है एक अच्छा substitution guess करना। आमतौर पर, उस function को substitute करते हैं जिसका derivative भी integrand में मौजूद हो।",
+          "show": "Pick one whose *derivative* appears",
+          "tone": "key",
+          "audio": "videos/M12-07-02-HI/audio/s01_l01.mp3",
+          "seconds": 18.84
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The swap in action",
+      "data": {
+        "view": [
+          1080,
+          470
+        ],
+        "items": [
+          {
+            "k": "text",
+            "x": 540,
+            "y": 100,
+            "t": "∫ 2x · sin(x² + 1) dx",
+            "color": "#e8ecff",
+            "size": 48,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 200,
+            "t": "t = x² + 1",
+            "color": "#ffcc33",
+            "size": 38,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 200,
+            "t": "dt = 2x dx",
+            "color": "#4fd1ff",
+            "size": 38,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                540,
+                235
+              ],
+              [
+                540.0,
+                282.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540,
+                300
+              ],
+              [
+                531.0,
+                282.0
+              ],
+              [
+                549.0,
+                282.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 360,
+            "t": "∫ sin t dt",
+            "color": "#7ee787",
+            "size": 46,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 440,
+            "t": "= −cos t + C = −cos(x² + 1) + C",
+            "color": "#7ee787",
+            "size": 38,
+            "line": 3
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "वापस two x sine of x square plus one पर। x square plus one का derivative two x है, और two x वहीं बैठा है। तो t equals x square plus one रखो।",
+          "show": "t = x² + 1",
+          "audio": "videos/M12-07-02-HI/audio/s02_l00.mp3",
+          "seconds": 13.896
+        },
+        {
+          "say": "तब two x d x बराबर d t। Two x और d x दोनों एक साथ निगल लिए गए।",
+          "show": "2x dx = *dt*",
+          "audio": "videos/M12-07-02-HI/audio/s02_l01.mp3",
+          "seconds": 7.272
+        },
+        {
+          "say": "Integral बन जाता है integral of sine t d t...",
+          "show": "∫ sin t dt",
+          "audio": "videos/M12-07-02-HI/audio/s02_l02.mp3",
+          "seconds": 4.272
+        },
+        {
+          "say": "...जो है minus cos t plus C। t वापस रखो: minus cos of x square plus one, plus C।",
+          "show": "= *−cos(x² + 1) + C*",
+          "tone": "key",
+          "audio": "videos/M12-07-02-HI/audio/s02_l03.mp3",
+          "seconds": 9.12
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "More quick swaps",
+      "data": {
+        "headers": [
+          "Integrand",
+          "Put",
+          "Integral"
+        ],
+        "rows": [
+          [
+            "sin mx",
+            "t = mx",
+            "−(1/m) cos mx + C"
+          ],
+          [
+            "sin(tan⁻¹x) / (1 + x²)",
+            "t = tan⁻¹x",
+            "−cos(tan⁻¹x) + C"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Sine m x: m x equals t रखो, तो m d x बराबर d t। Answer है minus एक by m, cos m x, plus C।",
+          "show": "sin mx → *−(1/m) cos mx*",
+          "audio": "videos/M12-07-02-HI/audio/s03_l00.mp3",
+          "seconds": 10.656
+        },
+        {
+          "say": "Sine of tan inverse x, by एक plus x square: tan inverse x का derivative है एक by एक plus x square, और वो वहीं है। t equals tan inverse x रखो, और मिलता है minus cos of tan inverse x, plus C।",
+          "show": "t = tan⁻¹x",
+          "audio": "videos/M12-07-02-HI/audio/s03_l01.mp3",
+          "seconds": 18.168
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Four trig integrals",
+      "data": {
+        "headers": [
+          "∫ … dx",
+          "= … + C"
+        ],
+        "rows": [
+          [
+            "tan x",
+            "log |sec x|"
+          ],
+          [
+            "cot x",
+            "log |sin x|"
+          ],
+          [
+            "sec x",
+            "log |sec x + tan x|"
+          ],
+          [
+            "cosec x",
+            "log |cosec x − cot x|"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Substitution से चार standard trig integrals भी मिलते हैं। Tan x है sine x by cos x। Cos x equals t रखो, तो sine x d x है minus d t। मिलता है minus log of mod t, यानी log of mod sec x, plus C।",
+          "show": "∫tan x dx = *log|sec x| + C*",
+          "tone": "key",
+          "audio": "videos/M12-07-02-HI/audio/s04_l00.mp3",
+          "seconds": 22.104
+        },
+        {
+          "say": "ऐसे ही, cot x देता है log of mod sine x। Sec x को ऊपर-नीचे sec x plus tan x से multiply करने पर मिलता है log of mod sec x plus tan x। और cosec x देता है log of mod cosec x minus cot x।",
+          "show": "cot, sec, *cosec*",
+          "audio": "videos/M12-07-02-HI/audio/s04_l01.mp3",
+          "seconds": 17.568
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Sine cubed, cos squared",
+      "data": {
+        "bullets": [
+          "sin³x cos²x = (1 − cos²x) cos²x · sin x",
+          "t = cos x,  dt = −sin x dx",
+          "−∫ (t² − t⁴) dt = −t³/3 + t⁵/5",
+          "= −⅓ cos³x + ⅕ cos⁵x + C"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Sine cube x cos square x करके देखो। एक sine x अलग करो: sine square x cos square x into sine x, और sine square x को लिखो एक minus cos square x।",
+          "show": "(1 − cos²x) cos²x · sin x",
+          "audio": "videos/M12-07-02-HI/audio/s05_l00.mp3",
+          "seconds": 13.896
+        },
+        {
+          "say": "अब t equals cos x रखो, तो d t है minus sine x d x। Integral बन जाता है minus integral of t square minus t to the four, जो है minus, t cube by three plus t to the five by five।",
+          "show": "−∫ (t² − t⁴) dt",
+          "audio": "videos/M12-07-02-HI/audio/s05_l01.mp3",
+          "seconds": 15.288
+        },
+        {
+          "say": "तो answer है minus one third cos cube x, plus one fifth cos to the five x, plus C।",
+          "show": "= *−⅓ cos³x + ⅕ cos⁵x + C*",
+          "tone": "key",
+          "audio": "videos/M12-07-02-HI/audio/s05_l02.mp3",
+          "seconds": 8.136
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Identities do the work",
+      "data": {
+        "headers": [
+          "Integrand",
+          "Identity",
+          "Integral (+ C)"
+        ],
+        "rows": [
+          [
+            "cos²x",
+            "(1 + cos 2x)/2",
+            "x/2 + sin 2x/4"
+          ],
+          [
+            "sin 2x cos 3x",
+            "½(sin 5x − sin x)",
+            "−cos 5x/10 + cos x/2"
+          ],
+          [
+            "sin³x",
+            "(3 sin x − sin 3x)/4",
+            "−¾ cos x + cos 3x/12"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "कुछ trig integrals को बस एक identity चाहिए। Cos square x बराबर एक plus cos two x, by two। तो इसका integral है x by two, plus sine two x by four, plus C।",
+          "show": "∫cos²x dx = *x/2 + sin 2x/4 + C*",
+          "audio": "videos/M12-07-02-HI/audio/s06_l00.mp3",
+          "seconds": 14.28
+        },
+        {
+          "say": "Sine two x cos three x के लिए, use करो sine x cos y बराबर half of, sine of x plus y plus sine of x minus y। इससे मिलता है half of sine five x minus sine x, जिसका integral है minus one tenth cos five x plus half cos x, plus C।",
+          "show": "sin 2x cos 3x → *½(sin 5x − sin x)*",
+          "audio": "videos/M12-07-02-HI/audio/s06_l01.mp3",
+          "seconds": 21.168
+        },
+        {
+          "say": "और sine cube x बराबर three sine x minus sine three x, by four। Integrate करने पर: minus three quarters cos x plus one twelfth cos three x, plus C। Substitution से answer अलग दिखता है, पर दोनों equivalent हैं।",
+          "show": "Two answers, *equivalent*",
+          "audio": "videos/M12-07-02-HI/audio/s06_l02.mp3",
+          "seconds": 18.792
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Put t = g(x) when g′(x) also appears",
+          "∫tan x dx = log|sec x| + C",
+          "∫sec x dx = log|sec x + tan x| + C",
+          "Use identities: cos²x = (1 + cos 2x)/2"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Substitution variable बदलता है: ऐसा function पहचानो जिसका derivative भी integrand में हो, उसे t कहो, और d x को उसी हिसाब से बदलो। फिर t में integrate करो और आख़िर में x वापस रखो। Tan, cot, sec और cosec सब logs में integrate होते हैं, और cos square x बराबर एक plus cos two x by two जैसी identities मुश्किल trig products को आसान sums में बदल देती हैं।",
+          "show": "Spot it, *swap it*, solve it",
+          "tone": "quick",
+          "audio": "videos/M12-07-02-HI/audio/s07_l00.mp3",
+          "seconds": 28.416
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Keep practising!",
+      "lines": [
+        {
+          "say": "आगे: x square plus या minus a square वाले special integrals, जो ज़ुबानी याद होने चाहिए।",
+          "show": "Next: *special integrals*",
+          "audio": "videos/M12-07-02-HI/audio/s08_l00.mp3",
+          "seconds": 7.368
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-07-02-HI/audio/s08_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-07-02-EN"
+}

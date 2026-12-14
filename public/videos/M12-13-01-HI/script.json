@@ -1,0 +1,1981 @@
+{
+  "id": "M12-13-01-HI",
+  "format": "long",
+  "title": "पहला coin tail निकला, अब chance बदला? Conditional probability",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Probability (lemh207, Reprint 2026-27): 13.2: tossing three fair coins, S = {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT}, each 1/8; E = at least two heads = {HHH, HHT, HTH, THH}, F = first coin shows tail = {THH, THT, TTH, TTT}; P(E) = 1/2, P(F) = 1/2, E n F = {THH}, P(E n F) = 1/8; given F, the sample space reduces from S to F; THH is the only point of F favourable to E: P(E|F) = 1/4; P(E|F) = n(E n F)/n(F) = P(E n F)/P(F), valid when P(F) != 0; Definition 1: P(E|F) = P(E n F)/P(F), P(F) != 0; properties: P(S|F) = P(F|F) = 1; P((A u B)|F) = P(A|F) + P(B|F) - P((A n B)|F), and for disjoint A, B: P(A|F) + P(B|F); P(E'|F) = 1 - P(E|F)",
+    "Example 1: P(A) = 7/13, P(B) = 9/13, P(A n B) = 4/13: P(A|B) = 4/9; Example 2: two children, both boys given at least one boy: S = {(b,b), (g,b), (b,g), (g,g)}, E = {(b,b)}, F = {(b,b), (g,b), (b,g)}, P(F) = 3/4, P(E n F) = 1/4, P(E|F) = 1/3; Example 3: cards 1 to 10, number more than 3, probability even: A = {2, 4, 6, 8, 10}, B = {4, ..., 10}, A n B = {4, 6, 8, 10}, P(A|B) = (4/10)/(7/10) = 4/7; Example 6: die thrown twice, sum 6, number 4 at least once: F = {(1,5), (2,4), (3,3), (4,2), (5,1)}, E n F = {(2,4), (4,2)}, P(E|F) = (2/36)/(5/36) = 2/5"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "New information changes the odds",
+      "data": {
+        "emoji": "🎲"
+      },
+      "lines": [
+        {
+          "say": "तीन coins उछालो। कम से कम दो heads का chance one half है। पर मान लो कोई बताए कि पहला coin tail पर गिरा। क्या chance बदलता है?",
+          "show": "Given new information… *does P change?*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: conditional probability, यानी एक event की probability जब पता हो कि दूसरा हो चुका है, चार solved examples के साथ।",
+          "show": "*Conditional* probability"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Three coins",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                70
+              ],
+              [
+                297,
+                70
+              ],
+              [
+                297,
+                172
+              ],
+              [
+                110,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 203.5,
+            "y": 132.9,
+            "t": "HHH",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                305,
+                70
+              ],
+              [
+                492,
+                70
+              ],
+              [
+                492,
+                172
+              ],
+              [
+                305,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 398.5,
+            "y": 132.9,
+            "t": "HHT",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                70
+              ],
+              [
+                687,
+                70
+              ],
+              [
+                687,
+                172
+              ],
+              [
+                500,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 593.5,
+            "y": 132.9,
+            "t": "HTH",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                695,
+                70
+              ],
+              [
+                882,
+                70
+              ],
+              [
+                882,
+                172
+              ],
+              [
+                695,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 788.5,
+            "y": 132.9,
+            "t": "THH",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                180
+              ],
+              [
+                297,
+                180
+              ],
+              [
+                297,
+                282
+              ],
+              [
+                110,
+                282
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 203.5,
+            "y": 242.9,
+            "t": "HTT",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                305,
+                180
+              ],
+              [
+                492,
+                180
+              ],
+              [
+                492,
+                282
+              ],
+              [
+                305,
+                282
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 398.5,
+            "y": 242.9,
+            "t": "THT",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                180
+              ],
+              [
+                687,
+                180
+              ],
+              [
+                687,
+                282
+              ],
+              [
+                500,
+                282
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 593.5,
+            "y": 242.9,
+            "t": "TTH",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                695,
+                180
+              ],
+              [
+                882,
+                180
+              ],
+              [
+                882,
+                282
+              ],
+              [
+                695,
+                282
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 788.5,
+            "y": 242.9,
+            "t": "TTT",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                70
+              ],
+              [
+                297,
+                70
+              ],
+              [
+                297,
+                172
+              ],
+              [
+                110,
+                172
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                305,
+                70
+              ],
+              [
+                492,
+                70
+              ],
+              [
+                492,
+                172
+              ],
+              [
+                305,
+                172
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                70
+              ],
+              [
+                687,
+                70
+              ],
+              [
+                687,
+                172
+              ],
+              [
+                500,
+                172
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                695,
+                70
+              ],
+              [
+                882,
+                70
+              ],
+              [
+                882,
+                172
+              ],
+              [
+                695,
+                172
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 20,
+            "y": 140,
+            "t": "E",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                695,
+                70
+              ],
+              [
+                882,
+                70
+              ],
+              [
+                882,
+                172
+              ],
+              [
+                695,
+                172
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                305,
+                180
+              ],
+              [
+                492,
+                180
+              ],
+              [
+                492,
+                282
+              ],
+              [
+                305,
+                282
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                180
+              ],
+              [
+                687,
+                180
+              ],
+              [
+                687,
+                282
+              ],
+              [
+                500,
+                282
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                695,
+                180
+              ],
+              [
+                882,
+                180
+              ],
+              [
+                882,
+                282
+              ],
+              [
+                695,
+                282
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 20,
+            "y": 250,
+            "t": "F",
+            "color": "#4fd1ff",
+            "size": 40,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 330,
+            "t": "S: 8 equally likely outcomes",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 380,
+            "t": "P(E) = 4/8 = 1/2",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 430,
+            "t": "P(F) = 1/2,   E ∩ F = {THH}: 1/8",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "तीन fair coins उछालने पर आठ equally likely outcomes मिलते हैं, हर एक की probability one eighth।",
+          "show": "8 outcomes, each *1/8*"
+        },
+        {
+          "say": "मान लो E है event कम से कम दो heads: H H H, H H T, H T H और T H H। चार outcomes, तो P of E है one half।",
+          "show": "E: at least two heads"
+        },
+        {
+          "say": "मान लो F है event पहला coin tail दिखाए: T H H, T H T, T T H और T T T। P of F भी one half है, और E और F में सिर्फ़ एक outcome common है, T H H, तो P of E intersection F है one eighth।",
+          "show": "F: first coin tail"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The sample space shrinks",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                90
+              ],
+              [
+                297,
+                90
+              ],
+              [
+                297,
+                202
+              ],
+              [
+                110,
+                202
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 203.5,
+            "y": 158.6,
+            "t": "THH",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                305,
+                90
+              ],
+              [
+                492,
+                90
+              ],
+              [
+                492,
+                202
+              ],
+              [
+                305,
+                202
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 398.5,
+            "y": 158.6,
+            "t": "THT",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                90
+              ],
+              [
+                687,
+                90
+              ],
+              [
+                687,
+                202
+              ],
+              [
+                500,
+                202
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 593.5,
+            "y": 158.6,
+            "t": "TTH",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                695,
+                90
+              ],
+              [
+                882,
+                90
+              ],
+              [
+                882,
+                202
+              ],
+              [
+                695,
+                202
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 788.5,
+            "y": 158.6,
+            "t": "TTT",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                90
+              ],
+              [
+                297,
+                90
+              ],
+              [
+                297,
+                202
+              ],
+              [
+                110,
+                202
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 203,
+            "y": 260,
+            "t": "favours E",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 350,
+            "t": "Only F's 4 outcomes count",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 420,
+            "t": "P(E | F) = 1/4",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब हमें बताया गया कि F हो चुका है: पहला coin tail है। जिन outcomes में पहला coin head है, वो अब मुमकिन नहीं। Sample space S से सिकुड़कर F बन जाता है, सिर्फ़ चार outcomes।",
+          "show": "New sample space: *F*",
+          "tone": "key"
+        },
+        {
+          "say": "इन चार में से सिर्फ़ T H H कम से कम दो heads देता है।",
+          "show": "Only THH favours E"
+        },
+        {
+          "say": "तो F होने के बाद E की probability one quarter है। इसे लिखते हैं P of E given F, और ये P of E से अलग है, जो one half था।",
+          "show": "P(E | F) = *1/4*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The definition",
+      "data": {
+        "formula": "P(E|F) = P(E ∩ F) / P(F)",
+        "size": 96,
+        "terms": [
+          [
+            "Condition",
+            "P(F) ≠ 0"
+          ],
+          [
+            "Equally likely outcomes",
+            "n(E ∩ F) / n(F)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "ध्यान दो, F के जो outcomes E के favour में हैं, वो ठीक E intersection F वाले हैं। तो P of E given F है E intersection F के outcomes की गिनती, over F के outcomes की गिनती।",
+          "show": "n(E ∩ F) / n(F)"
+        },
+        {
+          "say": "ऊपर और नीचे को total outcomes से divide करो, तो definition मिलती है: P of E given F equals P of E intersection F over P of F, बशर्ते P of F zero न हो।",
+          "show": "P(E|F) = P(E ∩ F) / P(F)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Three properties",
+      "data": {
+        "headers": [
+          "Property",
+          "Statement"
+        ],
+        "rows": [
+          [
+            "1",
+            "P(S|F) = P(F|F) = 1"
+          ],
+          [
+            "2",
+            "P(A ∪ B | F) = P(A|F) + P(B|F) − P(A ∩ B | F)"
+          ],
+          [
+            "3",
+            "P(E′|F) = 1 − P(E|F)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Conditional probability आम probability की तरह behave करती है। पहला, P of S given F और P of F given F दोनों one हैं।",
+          "show": "P(S|F) = P(F|F) = 1"
+        },
+        {
+          "say": "दूसरा, events A और B के लिए: P of A union B given F equals P of A given F plus P of B given F, minus P of A intersection B given F। अगर A और B disjoint हैं, तो आख़िरी term zero है।",
+          "show": "Addition rule, *given F*"
+        },
+        {
+          "say": "तीसरा, P of not E given F equals one minus P of E given F।",
+          "show": "P(E′|F) = 1 − P(E|F)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: straight from the formula",
+      "data": {
+        "bullets": [
+          "P(A) = 7/13,  P(B) = 9/13,  P(A ∩ B) = 4/13",
+          "P(A|B) = P(A ∩ B) / P(B)",
+          "= (4/13) / (9/13) = 4/9"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर P of A है seven thirteenths, P of B है nine thirteenths, और P of A intersection B है four thirteenths, तो P of A given B है four thirteenths divided by nine thirteenths, यानी four ninths।",
+          "show": "P(A|B) = (4/13)/(9/13) = *4/9*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: two children",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                90
+              ],
+              [
+                297,
+                90
+              ],
+              [
+                297,
+                202
+              ],
+              [
+                110,
+                202
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 203.5,
+            "y": 158.6,
+            "t": "(b, b)",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                305,
+                90
+              ],
+              [
+                492,
+                90
+              ],
+              [
+                492,
+                202
+              ],
+              [
+                305,
+                202
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 398.5,
+            "y": 158.6,
+            "t": "(g, b)",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                90
+              ],
+              [
+                687,
+                90
+              ],
+              [
+                687,
+                202
+              ],
+              [
+                500,
+                202
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 593.5,
+            "y": 158.6,
+            "t": "(b, g)",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                695,
+                90
+              ],
+              [
+                882,
+                90
+              ],
+              [
+                882,
+                202
+              ],
+              [
+                695,
+                202
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 788.5,
+            "y": 158.6,
+            "t": "(g, g)",
+            "color": "#e8ecff",
+            "size": 36,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                90
+              ],
+              [
+                297,
+                90
+              ],
+              [
+                297,
+                202
+              ],
+              [
+                110,
+                202
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                305,
+                90
+              ],
+              [
+                492,
+                90
+              ],
+              [
+                492,
+                202
+              ],
+              [
+                305,
+                202
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                90
+              ],
+              [
+                687,
+                90
+              ],
+              [
+                687,
+                202
+              ],
+              [
+                500,
+                202
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                90
+              ],
+              [
+                297,
+                90
+              ],
+              [
+                297,
+                202
+              ],
+              [
+                110,
+                202
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 300,
+            "t": "F: at least one boy (3 outcomes)",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 350,
+            "t": "E ∩ F: both boys (1 outcome)",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 420,
+            "t": "P(E | F) = (1/4) / (3/4) = 1/3",
+            "color": "#ffcc33",
+            "size": 36,
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक family में दो बच्चे हैं। दोनों लड़के होने की probability क्या है, जब पता है कि कम से कम एक लड़का है? Sample space है b b, g b, b g, g g। कम से कम एक लड़का, event F, इनमें से तीन को cover करता है।",
+          "show": "F: at least one boy"
+        },
+        {
+          "say": "दोनों लड़के और कम से कम एक लड़का, एक साथ सिर्फ़ b b है। तो P of E given F है one quarter over three quarters: one third।",
+          "show": "P(E|F) = *1/3*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: numbered cards",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160,
+                50
+              ],
+              [
+                292,
+                50
+              ],
+              [
+                292,
+                152
+              ],
+              [
+                160,
+                152
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 226.0,
+            "y": 115.0,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                50
+              ],
+              [
+                432,
+                50
+              ],
+              [
+                432,
+                152
+              ],
+              [
+                300,
+                152
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 366.0,
+            "y": 115.0,
+            "t": "2",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                440,
+                50
+              ],
+              [
+                572,
+                50
+              ],
+              [
+                572,
+                152
+              ],
+              [
+                440,
+                152
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 506.0,
+            "y": 115.0,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                50
+              ],
+              [
+                712,
+                50
+              ],
+              [
+                712,
+                152
+              ],
+              [
+                580,
+                152
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 646.0,
+            "y": 115.0,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                50
+              ],
+              [
+                852,
+                50
+              ],
+              [
+                852,
+                152
+              ],
+              [
+                720,
+                152
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 786.0,
+            "y": 115.0,
+            "t": "5",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160,
+                160
+              ],
+              [
+                292,
+                160
+              ],
+              [
+                292,
+                262
+              ],
+              [
+                160,
+                262
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 226.0,
+            "y": 225.0,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                160
+              ],
+              [
+                432,
+                160
+              ],
+              [
+                432,
+                262
+              ],
+              [
+                300,
+                262
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 366.0,
+            "y": 225.0,
+            "t": "7",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                440,
+                160
+              ],
+              [
+                572,
+                160
+              ],
+              [
+                572,
+                262
+              ],
+              [
+                440,
+                262
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 506.0,
+            "y": 225.0,
+            "t": "8",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                160
+              ],
+              [
+                712,
+                160
+              ],
+              [
+                712,
+                262
+              ],
+              [
+                580,
+                262
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 646.0,
+            "y": 225.0,
+            "t": "9",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                160
+              ],
+              [
+                852,
+                160
+              ],
+              [
+                852,
+                262
+              ],
+              [
+                720,
+                262
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 786.0,
+            "y": 225.0,
+            "t": "10",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160,
+                50
+              ],
+              [
+                292,
+                50
+              ],
+              [
+                292,
+                152
+              ],
+              [
+                160,
+                152
+              ]
+            ],
+            "fill": "#0b1026cc",
+            "stroke": "#555a7a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                50
+              ],
+              [
+                432,
+                50
+              ],
+              [
+                432,
+                152
+              ],
+              [
+                300,
+                152
+              ]
+            ],
+            "fill": "#0b1026cc",
+            "stroke": "#555a7a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                440,
+                50
+              ],
+              [
+                572,
+                50
+              ],
+              [
+                572,
+                152
+              ],
+              [
+                440,
+                152
+              ]
+            ],
+            "fill": "#0b1026cc",
+            "stroke": "#555a7a",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                50
+              ],
+              [
+                712,
+                50
+              ],
+              [
+                712,
+                152
+              ],
+              [
+                580,
+                152
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                50
+              ],
+              [
+                852,
+                50
+              ],
+              [
+                852,
+                152
+              ],
+              [
+                720,
+                152
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160,
+                160
+              ],
+              [
+                292,
+                160
+              ],
+              [
+                292,
+                262
+              ],
+              [
+                160,
+                262
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                160
+              ],
+              [
+                432,
+                160
+              ],
+              [
+                432,
+                262
+              ],
+              [
+                300,
+                262
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                440,
+                160
+              ],
+              [
+                572,
+                160
+              ],
+              [
+                572,
+                262
+              ],
+              [
+                440,
+                262
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                160
+              ],
+              [
+                712,
+                160
+              ],
+              [
+                712,
+                262
+              ],
+              [
+                580,
+                262
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                160
+              ],
+              [
+                852,
+                160
+              ],
+              [
+                852,
+                262
+              ],
+              [
+                720,
+                262
+              ]
+            ],
+            "fill": "#4fd1ff33",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                50
+              ],
+              [
+                712,
+                50
+              ],
+              [
+                712,
+                152
+              ],
+              [
+                580,
+                152
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160,
+                160
+              ],
+              [
+                292,
+                160
+              ],
+              [
+                292,
+                262
+              ],
+              [
+                160,
+                262
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                440,
+                160
+              ],
+              [
+                572,
+                160
+              ],
+              [
+                572,
+                262
+              ],
+              [
+                440,
+                262
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                160
+              ],
+              [
+                852,
+                160
+              ],
+              [
+                852,
+                262
+              ],
+              [
+                720,
+                262
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 330,
+            "t": "B: more than 3  →  7 cards",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 380,
+            "t": "Even among them: 4, 6, 8, 10",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 440,
+            "t": "P(A | B) = 4/7",
+            "color": "#ffcc33",
+            "size": 38,
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "One से ten तक numbered दस cards एक box में मिलाए गए और एक निकाला गया। पता है कि number three से बड़ा है। अब सिर्फ़ four से ten तक के सात cards मुमकिन हैं।",
+          "show": "Given: *more than 3*"
+        },
+        {
+          "say": "उन सात में even हैं four, six, eight और ten। तो three से बड़ा होने पर even number की probability four sevenths है।",
+          "show": "P(even | > 3) = *4/7*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: two dice",
+      "data": {
+        "bullets": [
+          "F: sum 6 = (1,5), (2,4), (3,3), (4,2), (5,1)",
+          "E ∩ F = (2,4), (4,2)",
+          "P(E|F) = (2/36) / (5/36) = 2/5"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक die दो बार फेंका गया और sum six आया। कम से कम एक बार four आने की probability क्या है? Sum six पाँच तरीकों से आ सकता है: one five, two four, three three, four two, five one।",
+          "show": "Sum 6: *5 outcomes*"
+        },
+        {
+          "say": "इनमें से दो में four है: two four और four two। तो probability है two thirty sixths over five thirty sixths, यानी two fifths।",
+          "show": "P = (2/36)/(5/36) = *2/5*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Given F: the sample space becomes F",
+          "P(E|F) = P(E ∩ F) / P(F),  P(F) ≠ 0",
+          "P(S|F) = P(F|F) = 1",
+          "P(E′|F) = 1 − P(E|F)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. F हो चुका है, ये जानना sample space को F तक सिकोड़ देता है। तो P of E given F है P of E intersection F over P of F, जब तक P of F zero न हो। ये आम rules मानती है, complement के लिए one minus समेत।",
+          "show": "Shrink to F, *then count*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: multiplication theorem, और दो events के independent होने का मतलब।",
+          "show": "Next: *independent events*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-13-01-EN"
+}

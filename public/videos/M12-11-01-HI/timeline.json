@@ -1,0 +1,1063 @@
+{
+  "id": "M12-11-01-HI",
+  "format": "long",
+  "title": "Space में line का झुकाव तीन numbers में: Direction cosines",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Three Dimensional Geometry (lemh205, Reprint 2026-27): 11.2: a directed line L through the origin makes angles alpha, beta, gamma (direction angles) with the x, y, z axes; cos alpha, cos beta, cos gamma are its direction cosines; reversing L replaces the angles by their supplements, so the signs of the direction cosines reverse; a line can be extended in two directions, so it has two sets of direction cosines; for a unique set take a directed line: l, m, n; a line not through the origin: draw a parallel line through the origin (parallel lines have the same direction cosines); direction ratios: any three numbers proportional to the direction cosines: a = lambda l, b = lambda m, c = lambda n; l/a = m/b = n/c = k, l^2 + m^2 + n^2 = 1, k = +-1/sqrt(a^2 + b^2 + c^2), l = +-a/sqrt(a^2 + b^2 + c^2) etc.; ka, kb, kc also direction ratios; infinitely many sets, any two proportional",
+    "11.2.1: line through P(x1, y1, z1) and Q(x2, y2, z2): perpendiculars from P, Q to the XY-plane meet it at R, S; perpendicular from P to QS meets it at N; in right triangle PNQ, angle PQN = gamma, cos gamma = NQ/PQ = (z2 - z1)/PQ; similarly cos alpha = (x2 - x1)/PQ, cos beta = (y2 - y1)/PQ; PQ = sqrt((x2-x1)^2 + (y2-y1)^2 + (z2-z1)^2); direction ratios x2 - x1, y2 - y1, z2 - z1 (or x1 - x2, ...); Example 1: angles 90, 60, 30 degrees: l = 0, m = 1/2, n = sqrt3/2; Example 2: direction ratios 2, -1, -2: direction cosines 2/3, -1/3, -2/3; Example 3: (-2, 4, -5) and (1, 2, 3): PQ = sqrt77, direction cosines 3/sqrt77, -2/sqrt77, 8/sqrt77; Example 4: x-axis 1, 0, 0; y-axis 0, 1, 0; z-axis 0, 0, 1; Example 5: A(2, 3, -4), B(1, -2, 3), C(3, 8, -11): AB ratios -1, -5, 7; BC ratios 2, 10, -14, proportional, B common, collinear"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Which way does a line point?",
+      "data": {
+        "emoji": "🧵"
+      },
+      "lines": [
+        {
+          "say": "Space में एक line किसी भी direction में झुक सकती है। उस झुकाव को सिर्फ़ तीन numbers से कैसे बताएँ? तीनों axes से बने angles के cosines से।",
+          "show": "Three numbers for a *direction*",
+          "tone": "question",
+          "audio": "videos/M12-11-01-HI/audio/s00_l00.mp3",
+          "seconds": 12.768
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: line के direction cosines और direction ratios, दो points से जाने वाली line, और पाँच छोटे examples।",
+          "show": "Direction cosines and *ratios*",
+          "audio": "videos/M12-11-01-HI/audio/s00_l01.mp3",
+          "seconds": 13.272
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Direction angles of a line",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                320.0
+              ],
+              [
+                245.2,
+                391.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                232.9,
+                401.5
+              ],
+              [
+                240.0,
+                385.0
+              ],
+              [
+                250.3,
+                397.3
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 212.9,
+            "y": 427.5,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                320.0
+              ],
+              [
+                670.4,
+                320.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                686.4,
+                320.0
+              ],
+              [
+                670.4,
+                328.0
+              ],
+              [
+                670.4,
+                312.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 708.4,
+            "y": 330.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                320.0
+              ],
+              [
+                330.0,
+                58.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                42.8
+              ],
+              [
+                338.0,
+                58.8
+              ],
+              [
+                322.0,
+                58.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 348.0,
+            "y": 42.8,
+            "t": "z",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                244.5,
+                380.3
+              ],
+              [
+                524.4,
+                183.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                477.8,
+                215.9
+              ],
+              [
+                508.1,
+                194.6
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                524.4,
+                183.0
+              ],
+              [
+                513.8,
+                202.7
+              ],
+              [
+                502.3,
+                186.4
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 538.4,
+            "y": 183.0,
+            "t": "L",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 367.8,
+            "y": 379.6,
+            "t": "α",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 434.9,
+            "y": 297.3,
+            "t": "β",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 360.4,
+            "y": 271.9,
+            "t": "γ",
+            "color": "#b48cff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 140,
+            "t": "l = cos α",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 190,
+            "t": "m = cos β",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 690,
+            "y": 240,
+            "t": "n = cos γ",
+            "color": "#b48cff",
+            "size": 32,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 720,
+            "y": 410,
+            "t": "Reverse L:",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 720,
+            "y": 450,
+            "t": "−l, −m, −n",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Origin से जाने वाली एक directed line L लो। ये positive x, y और z axes से angles alpha, beta और gamma बनाती है। इनके cosines इसके direction cosines हैं, लिखते हैं l, m और n।",
+          "show": "l = cos α,  m = cos β,  n = cos γ",
+          "tone": "key",
+          "audio": "videos/M12-11-01-HI/audio/s01_l00.mp3",
+          "seconds": 19.32
+        },
+        {
+          "say": "अगर L की direction उल्टी कर दें, तो हर angle अपने supplement से बदल जाता है, तो तीनों cosines का sign बदल जाता है। इसीलिए line के direction cosines के दो sets होते हैं, और direction चुनकर हम एक fix करते हैं।",
+          "show": "Reverse: *signs flip*",
+          "audio": "videos/M12-11-01-HI/audio/s01_l01.mp3",
+          "seconds": 17.544
+        },
+        {
+          "say": "और अगर line origin से नहीं गुज़रती, तो origin से एक parallel line बनाओ। Parallel lines के direction cosines same होते हैं।",
+          "show": "Parallel lines: *same* l, m, n",
+          "audio": "videos/M12-11-01-HI/audio/s01_l02.mp3",
+          "seconds": 10.632
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Direction ratios",
+      "data": {
+        "headers": [
+          "",
+          "Direction cosines",
+          "Direction ratios"
+        ],
+        "rows": [
+          [
+            "Symbols",
+            "l, m, n",
+            "a, b, c"
+          ],
+          [
+            "How many sets?",
+            "one (for a directed line)",
+            "infinitely many"
+          ],
+          [
+            "Sum of squares",
+            "1",
+            "not 1 in general"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Direction cosines के proportional कोई भी तीन numbers, line के direction ratios कहलाते हैं। अगर l, m, n direction cosines हैं, तो a equals lambda l, b equals lambda m, c equals lambda n, किसी भी nonzero lambda के लिए।",
+          "show": "Ratios ∝ cosines",
+          "tone": "key",
+          "audio": "videos/M12-11-01-HI/audio/s02_l00.mp3",
+          "seconds": 20.928
+        },
+        {
+          "say": "तो line के direction ratios के अनगिनत sets होते हैं: अगर a, b, c एक set है, तो k a, k b, k c भी। कोई भी दो sets proportional होते हैं।",
+          "show": "ka, kb, kc: *also* ratios",
+          "audio": "videos/M12-11-01-HI/audio/s02_l01.mp3",
+          "seconds": 13.296
+        },
+        {
+          "say": "पर direction cosines ख़ास हैं: l square plus m square plus n square हमेशा one होता है।",
+          "show": "l² + m² + n² = 1",
+          "tone": "emph",
+          "audio": "videos/M12-11-01-HI/audio/s02_l02.mp3",
+          "seconds": 8.328
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "From ratios to cosines",
+      "data": {
+        "formula": "l = ±a/√(a² + b² + c²)",
+        "size": 84,
+        "terms": [
+          [
+            "m",
+            "±b/√(a² + b² + c²)"
+          ],
+          [
+            "n",
+            "±c/√(a² + b² + c²)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो ratios को cosines में कैसे बदलें? क्योंकि l over a equals m over b equals n over c, मान लो k, तो l equals a k, वगैरह। इन्हें l square plus m square plus n square equals one में रखो।",
+          "show": "k²(a² + b² + c²) = 1",
+          "audio": "videos/M12-11-01-HI/audio/s03_l00.mp3",
+          "seconds": 17.856
+        },
+        {
+          "say": "इससे k equals plus or minus one over root of a square plus b square plus c square। तो l है a over वो root, m है b over उसी root, n है c over उसी root, sign उस direction के हिसाब से जो चाहिए।",
+          "show": "l = ±a / √(a² + b² + c²)",
+          "tone": "key",
+          "audio": "videos/M12-11-01-HI/audio/s03_l01.mp3",
+          "seconds": 18.336
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A line through two points",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                380.0
+              ],
+              [
+                209.1,
+                456.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                196.9,
+                466.5
+              ],
+              [
+                204.0,
+                450.1
+              ],
+              [
+                214.3,
+                462.4
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 176.9,
+            "y": 492.5,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                380.0
+              ],
+              [
+                680.0,
+                380.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                696.0,
+                380.0
+              ],
+              [
+                680.0,
+                388.0
+              ],
+              [
+                680.0,
+                372.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 718.0,
+            "y": 390.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                380.0
+              ],
+              [
+                300.0,
+                92.4
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300.0,
+                76.4
+              ],
+              [
+                308.0,
+                92.4
+              ],
+              [
+                292.0,
+                92.4
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 318.0,
+            "y": 76.4,
+            "t": "z",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                375.3,
+                313.1
+              ],
+              [
+                375.3,
+                405.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                578.3,
+                146.0
+              ],
+              [
+                578.3,
+                390.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                375.3,
+                405.5
+              ],
+              [
+                578.3,
+                390.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                375.3,
+                313.1
+              ],
+              [
+                578.3,
+                146.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 375.3,
+            "y": 313.1,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "dot",
+            "x": 578.3,
+            "y": 146.0,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 389.3,
+            "y": 343.1,
+            "t": "P(x₁, y₁, z₁)",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 590.3,
+            "y": 140.0,
+            "t": "Q(x₂, y₂, z₂)",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 375.3,
+            "y": 405.5,
+            "color": "#b9c3ff",
+            "line": 0,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 365.3,
+            "y": 425.5,
+            "t": "R",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 578.3,
+            "y": 390.2,
+            "color": "#b9c3ff",
+            "line": 0,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 588.3,
+            "y": 412.2,
+            "t": "S",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                375.3,
+                313.1
+              ],
+              [
+                578.3,
+                297.8
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 578.3,
+            "y": 297.8,
+            "color": "#4fd1ff",
+            "line": 1,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 590.3,
+            "y": 315.8,
+            "t": "N",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                578.3,
+                297.8
+              ],
+              [
+                578.3,
+                146.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 592.3,
+            "y": 221.9,
+            "t": "z₂ − z₁",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 554.4,
+            "y": 206.4,
+            "t": "γ",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 745,
+            "y": 440,
+            "t": "cos γ = NQ / PQ",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 745,
+            "y": 482,
+            "t": "= (z₂ − z₁)/PQ",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "PQ = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²)",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो points P और Q से ठीक एक line गुज़रती है। P और Q से X Y plane पर perpendiculars गिराओ, जो उसे R और S पर मिलें।",
+          "show": "Feet R and S on the *XY-plane*",
+          "audio": "videos/M12-11-01-HI/audio/s04_l00.mp3",
+          "seconds": 11.544
+        },
+        {
+          "say": "P से Q S पर perpendicular बनाओ, जो उसे N पर मिले। Right triangle P N Q में Q पर angle gamma है, और N Q है z two minus z one।",
+          "show": "NQ = z₂ − z₁",
+          "audio": "videos/M12-11-01-HI/audio/s04_l01.mp3",
+          "seconds": 12.096
+        },
+        {
+          "say": "तो cos gamma है z two minus z one over P Q। इसी तरह cos alpha है x two minus x one over P Q, और cos beta है y two minus y one over P Q। ये differences, x two minus x one, y two minus y one, z two minus z one, खुद line के direction ratios हैं।",
+          "show": "Ratios: x₂ − x₁,  y₂ − y₁,  z₂ − z₁",
+          "tone": "key",
+          "audio": "videos/M12-11-01-HI/audio/s04_l02.mp3",
+          "seconds": 25.992
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: from the angles",
+      "data": {
+        "bullets": [
+          "l = cos 90° = 0",
+          "m = cos 60° = 1/2",
+          "n = cos 30° = √3/2"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक line positive x, y और z axes से ninety, sixty और thirty degree के angles बनाती है। इसके direction cosines निकालो।",
+          "show": "90°,  60°,  30°",
+          "audio": "videos/M12-11-01-HI/audio/s05_l00.mp3",
+          "seconds": 11.688
+        },
+        {
+          "say": "बस cosines लो: cos ninety है zero, cos sixty है one half, cos thirty है root three by two।",
+          "show": "l, m, n = 0, ½, √3/2",
+          "tone": "key",
+          "audio": "videos/M12-11-01-HI/audio/s05_l01.mp3",
+          "seconds": 8.712
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: from the ratios",
+      "data": {
+        "bullets": [
+          "Ratios: 2, −1, −2",
+          "√(2² + (−1)² + (−2)²) = 3",
+          "Cosines: 2/3,  −1/3,  −2/3"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक line के direction ratios हैं two, minus one, minus two। Four plus one plus four का root है three।",
+          "show": "√(4 + 1 + 4) = 3",
+          "audio": "videos/M12-11-01-HI/audio/s06_l00.mp3",
+          "seconds": 9.0
+        },
+        {
+          "say": "हर ratio को three से divide करो: direction cosines हैं two thirds, minus one third, minus two thirds।",
+          "show": "2/3,  −1/3,  −2/3",
+          "tone": "key",
+          "audio": "videos/M12-11-01-HI/audio/s06_l01.mp3",
+          "seconds": 9.264
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: through two points",
+      "data": {
+        "bullets": [
+          "P(−2, 4, −5),  Q(1, 2, 3)",
+          "PQ = √(9 + 4 + 64) = √77",
+          "l, m, n = 3/√77,  −2/√77,  8/√77"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Minus two, four, minus five, और one, two, three से जाने वाली line के direction cosines निकालो। Differences हैं three, minus two और eight।",
+          "show": "Differences: 3, −2, 8",
+          "audio": "videos/M12-11-01-HI/audio/s07_l00.mp3",
+          "seconds": 11.28
+        },
+        {
+          "say": "P Q है nine plus four plus sixty four का root, root seventy seven। तो direction cosines हैं three over root seventy seven, minus two over root seventy seven, और eight over root seventy seven।",
+          "show": "3/√77,  −2/√77,  8/√77",
+          "tone": "key",
+          "audio": "videos/M12-11-01-HI/audio/s07_l01.mp3",
+          "seconds": 16.512
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Example: the axes themselves",
+      "data": {
+        "headers": [
+          "Axis",
+          "Angles",
+          "Direction cosines"
+        ],
+        "rows": [
+          [
+            "x-axis",
+            "0°, 90°, 90°",
+            "1, 0, 0"
+          ],
+          [
+            "y-axis",
+            "90°, 0°, 90°",
+            "0, 1, 0"
+          ],
+          [
+            "z-axis",
+            "90°, 90°, 0°",
+            "0, 0, 1"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Axes के direction cosines क्या हैं? x-axis तीनों axes से zero, ninety और ninety degree के angles बनाता है, तो इसके direction cosines हैं one, zero, zero। इसी तरह y-axis के zero, one, zero, और z-axis के zero, zero, one।",
+          "show": "x-axis: *1, 0, 0*",
+          "audio": "videos/M12-11-01-HI/audio/s08_l00.mp3",
+          "seconds": 20.616
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: three points on one line",
+      "data": {
+        "bullets": [
+          "AB: 1 − 2, −2 − 3, 3 + 4  =  −1, −5, 7",
+          "BC: 3 − 1, 8 + 2, −11 − 3  =  2, 10, −14",
+          "Proportional → AB ∥ BC",
+          "B is common → collinear"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "दिखाओ कि A, two, three, minus four; B, one, minus two, three; और C, three, eight, minus eleven collinear हैं। A B के direction ratios हैं minus one, minus five, seven।",
+          "show": "AB: −1, −5, 7",
+          "audio": "videos/M12-11-01-HI/audio/s09_l00.mp3",
+          "seconds": 15.408
+        },
+        {
+          "say": "B C के direction ratios हैं two, ten, minus fourteen। ये पहले set का minus two गुना है, तो ये proportional हैं, और A B, B C के parallel है।",
+          "show": "BC: 2, 10, −14  ∝  AB",
+          "audio": "videos/M12-11-01-HI/audio/s09_l01.mp3",
+          "seconds": 12.552
+        },
+        {
+          "say": "Parallel, और point B दोनों में common: तो A, B और C एक ही straight line पर हैं।",
+          "show": "Common point B → *collinear*",
+          "tone": "key",
+          "audio": "videos/M12-11-01-HI/audio/s09_l02.mp3",
+          "seconds": 7.704
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "l, m, n = cos α, cos β, cos γ",
+          "l² + m² + n² = 1",
+          "a, b, c ∝ l, m, n",
+          "l = a/√(a² + b² + c²)",
+          "Two points: x₂ − x₁, y₂ − y₁, z₂ − z₁"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Direction cosines, line के axes से angles के cosines हैं, और इनके squares का जोड़ one है। Direction ratios इनके proportional कोई भी numbers हैं; squares के जोड़ के root से divide करो, cosines वापस मिल जाते हैं। दो points से जाने वाली line के लिए coordinates के differences direction ratios हैं।",
+          "show": "Cosines and *ratios*",
+          "tone": "quick",
+          "audio": "videos/M12-11-01-HI/audio/s10_l00.mp3",
+          "seconds": 24.456
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: space में line की equation लिखेंगे, vector और Cartesian form में।",
+          "show": "Next: *equation of a line*",
+          "audio": "videos/M12-11-01-HI/audio/s11_l00.mp3",
+          "seconds": 6.168
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-11-01-HI/audio/s11_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-11-01-EN"
+}

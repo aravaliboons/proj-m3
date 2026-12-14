@@ -1,0 +1,754 @@
+{
+  "id": "M12-05-03-HI",
+  "format": "long",
+  "title": "(2x+1) की power सौ, फिर भी बिना expand किए: Chain Rule",
+  "sources": [
+    "NCERT Mathematics Class XII Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): 5.3.1 derivatives of composite functions: f(x) = (2x + 1)^3: expanding, d/dx (8x^3 + 12x^2 + 6x + 1) = 24x^2 + 24x + 6 = 6(2x + 1)^2; f = h o g with g(x) = 2x + 1, h(x) = x^3; put t = 2x + 1, f = t^3, df/dx = 3(2x + 1)^2 . 2 = 3t^2 . 2 = dh/dt . dt/dx; this simplifies finding the derivative of, say, (2x + 1)^100; Theorem 4 (chain rule): f = v o u, t = u(x), if dt/dx and dv/dt exist, df/dx = dv/dt . dt/dx; extension: f = (w o u) o v, t = v(x), s = u(t): df/dx = dw/ds . ds/dt . dt/dx; Example 21: f(x) = sin(x^2): t = x^2, v(t) = sin t, dv/dt = cos t, dt/dx = 2x, df/dx = cos t . 2x = 2x cos x^2 (normal practice to express the final result in terms of x only); Exercise 5.2 functions sin(x^2 + 5), cos(sin x), sin(ax + b) differentiated by the chain rule; 5.2 Theorem 2: composite of continuous functions is continuous"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Functions inside functions",
+      "data": {
+        "emoji": "🪆"
+      },
+      "lines": [
+        {
+          "say": "Two x plus one, पूरा power सौ, इसका derivative क्या है? इसे expand करने में तो उम्र निकल जाएगी। क्या कोई shortcut है?",
+          "show": "Expand (2x + 1)¹⁰⁰? *No way!*",
+          "tone": "question",
+          "audio": "videos/M12-05-03-HI/audio/s00_l00.mp3",
+          "seconds": 11.568
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज का tool एक function के अंदर बैठे दूसरे function को संभालता है: chain rule।",
+          "show": "The *chain rule*",
+          "audio": "videos/M12-05-03-HI/audio/s00_l01.mp3",
+          "seconds": 11.04
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "The long way first",
+      "data": {
+        "steps": [
+          {
+            "text": "(2x + 1)³",
+            "line": 0
+          },
+          {
+            "text": "8x³ + 12x² + 6x + 1",
+            "via": "expand",
+            "line": 0
+          },
+          {
+            "text": "24x² + 24x + 6",
+            "via": "d/dx",
+            "line": 1
+          },
+          {
+            "text": "6(2x + 1)²",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "छोटे से शुरू करो, two x plus one का cube। एक तरीका है binomial theorem से expand करना: eight x cube plus twelve x square plus six x plus one।",
+          "show": "Expand: 8x³ + 12x² + 6x + 1",
+          "audio": "videos/M12-05-03-HI/audio/s01_l00.mp3",
+          "seconds": 12.216
+        },
+        {
+          "say": "Term by term differentiate करो: twenty four x square plus twenty four x plus six।",
+          "show": "= 24x² + 24x + 6",
+          "audio": "videos/M12-05-03-HI/audio/s01_l01.mp3",
+          "seconds": 6.576
+        },
+        {
+          "say": "अब ध्यान दो: ये ठीक six times two x plus one का square है। ये pattern याद रखना।",
+          "show": "= *6(2x + 1)²*",
+          "tone": "key",
+          "audio": "videos/M12-05-03-HI/audio/s01_l02.mp3",
+          "seconds": 8.784
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Peel it like a doll",
+      "data": {
+        "view": [
+          1180,
+          520
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160,
+                60
+              ],
+              [
+                840,
+                60
+              ],
+              [
+                840,
+                360
+              ],
+              [
+                160,
+                360
+              ]
+            ],
+            "fill": "#ffcc3314",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 110,
+            "t": "outer:  h(t) = t³",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                170
+              ],
+              [
+                670,
+                170
+              ],
+              [
+                670,
+                300
+              ],
+              [
+                330,
+                300
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 250,
+            "t": "inner:  t = 2x + 1",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 420,
+            "t": "dh/dt = 3t²",
+            "color": "#ffcc33",
+            "size": 36,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 480,
+            "t": "dt/dx = 2",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 1010,
+            "y": 225,
+            "t": "df/dx = 3t² × 2",
+            "color": "#e8ecff",
+            "size": 32,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 1010,
+            "y": 285,
+            "t": "= 6(2x + 1)²",
+            "color": "#7ee787",
+            "size": 38,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Function को दो layers में देखो। अंदर की layer है t equals two x plus one। बाहर की layer अंदर जो भी है उसका cube करती है: h of t equals t cube। तो f है h of g of x।",
+          "show": "Outer *t³*, inner *2x + 1*",
+          "audio": "videos/M12-05-03-HI/audio/s02_l00.mp3",
+          "seconds": 16.104
+        },
+        {
+          "say": "हर layer को अलग differentiate करो: d h by d t है three t square, और d t by d x है two।",
+          "show": "3t²  and  2",
+          "audio": "videos/M12-05-03-HI/audio/s02_l01.mp3",
+          "seconds": 7.992
+        },
+        {
+          "say": "इन्हें multiply करो: three t square into two, यानी three times two x plus one का square, into two। ये है six times two x plus one square, वही answer, बिना expand किए!",
+          "show": "Same answer: *6(2x + 1)²*",
+          "tone": "key",
+          "audio": "videos/M12-05-03-HI/audio/s02_l02.mp3",
+          "seconds": 15.072
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The chain rule",
+      "data": {
+        "formula": "df/dx = (dv/dt) · (dt/dx)",
+        "size": 90,
+        "terms": [
+          [
+            "f",
+            "v ∘ u, with t = u(x)"
+          ],
+          [
+            "Needs",
+            "dt/dx and dv/dt to exist"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "General rule ये है। मान लो f दो functions u और v का composite है, तो f है v of u। t equals u of x रखो।",
+          "show": "f = v ∘ u,   t = u(x)",
+          "audio": "videos/M12-05-03-HI/audio/s03_l00.mp3",
+          "seconds": 11.424
+        },
+        {
+          "say": "अगर d t by d x और d v by d t दोनों exist करते हैं, तो d f by d x बराबर d v by d t, into d t by d x।",
+          "show": "df/dx = dv/dt · dt/dx",
+          "tone": "key",
+          "audio": "videos/M12-05-03-HI/audio/s03_l01.mp3",
+          "seconds": 11.328
+        },
+        {
+          "say": "शब्दों में: बाहर की layer का derivative, अंदर वाली के respect में, into अंदर की layer का derivative।",
+          "show": "Outer′ × *inner′*",
+          "audio": "videos/M12-05-03-HI/audio/s03_l02.mp3",
+          "seconds": 7.368
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Longer chains",
+      "data": {
+        "view": [
+          1100,
+          320
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                80
+              ],
+              [
+                220,
+                80
+              ],
+              [
+                220,
+                170
+              ],
+              [
+                20,
+                170
+              ]
+            ],
+            "fill": "#ffffff10",
+            "stroke": "#e8ecff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 120,
+            "y": 138,
+            "t": "x",
+            "color": "#e8ecff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                80
+              ],
+              [
+                500,
+                80
+              ],
+              [
+                500,
+                170
+              ],
+              [
+                300,
+                170
+              ]
+            ],
+            "fill": "#ffffff10",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 400,
+            "y": 138,
+            "t": "t = v(x)",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                80
+              ],
+              [
+                780,
+                80
+              ],
+              [
+                780,
+                170
+              ],
+              [
+                580,
+                170
+              ]
+            ],
+            "fill": "#ffffff10",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 138,
+            "t": "s = u(t)",
+            "color": "#b48cff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                860,
+                80
+              ],
+              [
+                1060,
+                80
+              ],
+              [
+                1060,
+                170
+              ],
+              [
+                860,
+                170
+              ]
+            ],
+            "fill": "#ffffff10",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 960,
+            "y": 138,
+            "t": "f = w(s)",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                225,
+                125
+              ],
+              [
+                279.0,
+                125.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                295,
+                125
+              ],
+              [
+                279.0,
+                133.0
+              ],
+              [
+                279.0,
+                117.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 260.0,
+            "y": 75,
+            "t": "dt/dx",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                505,
+                125
+              ],
+              [
+                559.0,
+                125.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                575,
+                125
+              ],
+              [
+                559.0,
+                133.0
+              ],
+              [
+                559.0,
+                117.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 540.0,
+            "y": 75,
+            "t": "ds/dt",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                785,
+                125
+              ],
+              [
+                839.0,
+                125.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                855,
+                125
+              ],
+              [
+                839.0,
+                133.0
+              ],
+              [
+                839.0,
+                117.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 820.0,
+            "y": 75,
+            "t": "dw/ds",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 540,
+            "y": 270,
+            "t": "df/dx = dw/ds · ds/dt · dt/dx",
+            "color": "#ffcc33",
+            "size": 40,
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये rule और layers तक भी चलता है। अगर t है v of x, s है u of t, और f है w of s, तो...",
+          "show": "Three layers",
+          "audio": "videos/M12-05-03-HI/audio/s04_l00.mp3",
+          "seconds": 9.624
+        },
+        {
+          "say": "...d f by d x बराबर d w by d s, into d s by d t, into d t by d x, बशर्ते ये सारे derivatives exist करें। Chain की हर कड़ी का एक factor।",
+          "show": "One factor *per link*",
+          "tone": "key",
+          "audio": "videos/M12-05-03-HI/audio/s04_l01.mp3",
+          "seconds": 14.856
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Sine of x squared",
+      "data": {
+        "steps": [
+          {
+            "text": "sin(x²)",
+            "line": 0
+          },
+          {
+            "text": "t = x²",
+            "via": "inner",
+            "line": 0
+          },
+          {
+            "text": "cos t · 2x",
+            "via": "chain rule",
+            "line": 1
+          },
+          {
+            "text": "2x cos x²",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक करके देखते हैं: sine of x square को differentiate करो। अंदर का function है t equals x square, और बाहर का v of t equals sine t।",
+          "show": "t = x²,  v = sin t",
+          "audio": "videos/M12-05-03-HI/audio/s05_l00.mp3",
+          "seconds": 11.808
+        },
+        {
+          "say": "तो d v by d t है cos t, और d t by d x है two x। Chain rule से, d f by d x है cos t into two x।",
+          "show": "cos t · 2x",
+          "audio": "videos/M12-05-03-HI/audio/s05_l01.mp3",
+          "seconds": 10.008
+        },
+        {
+          "say": "Final answer सिर्फ़ x में लिखना normal practice है। तो sine of x square का derivative है two x cos of x square।",
+          "show": "d/dx sin(x²) = *2x cos x²*",
+          "tone": "key",
+          "audio": "videos/M12-05-03-HI/audio/s05_l02.mp3",
+          "seconds": 11.112
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Back to the power hundred",
+      "data": {
+        "bullets": [
+          "f(x) = (2x + 1)¹⁰⁰",
+          "outer: t¹⁰⁰ → 100 t⁹⁹;   inner: 2x + 1 → 2",
+          "f′(x) = 200 (2x + 1)⁹⁹"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "और शुरू वाला डरावना सवाल? t equals two x plus one लेकर, बाहर की layer है t to the hundred, जिसका derivative hundred t to the ninety nine, और अंदर की layer देती है two।",
+          "show": "100 t⁹⁹  ×  2",
+          "audio": "videos/M12-05-03-HI/audio/s06_l00.mp3",
+          "seconds": 13.248
+        },
+        {
+          "say": "तो derivative है two hundred times two x plus one, power ninety nine। कोई expansion नहीं चाहिए।",
+          "show": "= *200(2x + 1)⁹⁹*",
+          "tone": "key",
+          "audio": "videos/M12-05-03-HI/audio/s06_l01.mp3",
+          "seconds": 9.024
+        },
+        {
+          "say": "Continuity से एक और link: continuous functions का composite भी continuous होता है, इसीलिए sine of x square शुरू से continuous था।",
+          "show": "Composites stay *continuous*",
+          "audio": "videos/M12-05-03-HI/audio/s06_l02.mp3",
+          "seconds": 9.984
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Spot the layers",
+      "data": {
+        "headers": [
+          "f(x)",
+          "Inner t",
+          "f′(x)"
+        ],
+        "rows": [
+          [
+            "sin(x² + 5)",
+            "x² + 5",
+            "2x cos(x² + 5)"
+          ],
+          [
+            "cos(sin x)",
+            "sin x",
+            "−sin(sin x) · cos x"
+          ],
+          [
+            "sin(ax + b)",
+            "ax + b",
+            "a cos(ax + b)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Layers पहचानने की practice करो। Sine of x square plus five: अंदर की layer है x square plus five, derivative two x, तो answer है two x cos of x square plus five।",
+          "show": "sin(x² + 5) → *2x cos(x² + 5)*",
+          "audio": "videos/M12-05-03-HI/audio/s07_l00.mp3",
+          "seconds": 13.368
+        },
+        {
+          "say": "Cos of sine x: बाहर का derivative है minus sine of sine x, और अंदर का cos x। दोनों को multiply करो।",
+          "show": "cos(sin x) → *−sin(sin x) · cos x*",
+          "audio": "videos/M12-05-03-HI/audio/s07_l01.mp3",
+          "seconds": 9.744
+        },
+        {
+          "say": "Sine of a x plus b: अंदर की layer a x plus b से सिर्फ़ a मिलता है, तो answer है a cos of a x plus b।",
+          "show": "sin(ax + b) → *a cos(ax + b)*",
+          "audio": "videos/M12-05-03-HI/audio/s07_l02.mp3",
+          "seconds": 9.096
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "f = v(u(x)),  t = u(x)",
+          "df/dx = dv/dt · dt/dx",
+          "More layers: dw/ds · ds/dt · dt/dx",
+          "sin(x²) → 2x cos x²"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Composite function में layers होती हैं। बाहर की layer को अंदर वाली के respect में differentiate करो, फिर अंदर की layer के derivative से multiply करो: d f by d x बराबर d v by d t into d t by d x। लंबी chain में हर कड़ी का एक factor multiply करो, और answer हमेशा x में ख़त्म करो।",
+          "show": "Peel, differentiate, *multiply*",
+          "tone": "quick",
+          "audio": "videos/M12-05-03-HI/audio/s08_l00.mp3",
+          "seconds": 23.448
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Great work!",
+      "lines": [
+        {
+          "say": "आगे हम ऐसे curves differentiate करेंगे जो y के लिए आसानी से solve नहीं होते, और साथ में inverse trig functions।",
+          "show": "Next: *implicit* functions",
+          "audio": "videos/M12-05-03-HI/audio/s09_l00.mp3",
+          "seconds": 9.288
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-05-03-HI/audio/s09_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-05-03-EN"
+}

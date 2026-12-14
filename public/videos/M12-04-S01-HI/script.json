@@ -1,0 +1,329 @@
+{
+  "id": "M12-04-S01-HI",
+  "format": "short",
+  "title": "Determinant zero होते ही inverse गायब! वजह क्या है?",
+  "sources": [
+    "NCERT Mathematics Part I, Determinants (lemh104, Reprint 2026-27), Adjoint and Inverse of a Matrix: Definition 4: singular if |A| = 0, e.g. [[1, 2], [4, 8]]; Definition 5: non-singular if |A| != 0, e.g. [[1, 2], [3, 4]], |A| = 4 - 6 = -2; Theorem 3: |AB| = |A||B|; Theorem 4: A is invertible iff non-singular (AB = BA = I gives |A||B| = |I| = 1, so |A| != 0); A^-1 = (1/|A|) adj A"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A wall at zero",
+      "data": {
+        "emoji": "🚫"
+      },
+      "lines": [
+        {
+          "say": "एक number तय करता है कि matrix को undo किया जा सकता है या नहीं। और जब वो number zero हो, तो inverse exist ही नहीं करता। क्यों?",
+          "show": "Zero means *no inverse*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Singular versus non-singular",
+      "data": {
+        "view": [
+          960,
+          600
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                154.0,
+                11.0
+              ],
+              [
+                138.0,
+                11.0
+              ],
+              [
+                138.0,
+                179.0
+              ],
+              [
+                154.0,
+                179.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                326.0,
+                11.0
+              ],
+              [
+                342.0,
+                11.0
+              ],
+              [
+                342.0,
+                179.0
+              ],
+              [
+                326.0,
+                179.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 192.0,
+            "y": 72.5,
+            "size": 50,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 288.0,
+            "y": 72.5,
+            "size": 50,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 192.0,
+            "y": 152.5,
+            "size": 50,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "8",
+            "x": 288.0,
+            "y": 152.5,
+            "size": 50,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                634.0,
+                11.0
+              ],
+              [
+                618.0,
+                11.0
+              ],
+              [
+                618.0,
+                179.0
+              ],
+              [
+                634.0,
+                179.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                806.0,
+                11.0
+              ],
+              [
+                822.0,
+                11.0
+              ],
+              [
+                822.0,
+                179.0
+              ],
+              [
+                806.0,
+                179.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 672.0,
+            "y": 72.5,
+            "size": 50,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 768.0,
+            "y": 72.5,
+            "size": 50,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 672.0,
+            "y": 152.5,
+            "size": 50,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 768.0,
+            "y": 152.5,
+            "size": 50,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "|A| = 8 − 8",
+            "x": 240,
+            "y": 230,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "= 0",
+            "x": 240,
+            "y": 290,
+            "size": 50,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "|A| = 4 − 6",
+            "x": 720,
+            "y": 230,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "= −2",
+            "x": 720,
+            "y": 290,
+            "size": 50,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A⁻¹ = adj A / |A|",
+            "x": 480,
+            "y": 375,
+            "size": 46,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "÷ 0 ?",
+            "x": 240,
+            "y": 445,
+            "size": 46,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "no inverse",
+            "x": 240,
+            "y": 497,
+            "size": 34,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "÷ (−2) ✓",
+            "x": 720,
+            "y": 445,
+            "size": 46,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "inverse exists",
+            "x": 720,
+            "y": 497,
+            "size": 34,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "AB = I ⇒ |A||B| = 1, so |A| ≠ 0",
+            "x": 480,
+            "y": 572,
+            "size": 36,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Rows one, two और four, eight वाली matrix लो। इसका determinant है eight minus eight: zero. ऐसी matrix को singular कहते हैं। तुलना करो rows one, two और three, four से, जिसका determinant minus two है।",
+          "show": "|A| = 0: *singular*",
+          "tone": "key"
+        },
+        {
+          "say": "Inverse है adj A divided by mod A. पहली matrix के लिए इसका मतलब zero से divide करना, जो नामुमकिन है। दूसरी के लिए हम minus two से divide करते हैं, और inverse exist करता है।",
+          "show": "Can't divide by *0*"
+        },
+        {
+          "say": "एक गहरी वजह भी है। अगर A B equals I, तो mod A times mod B equals one, तो mod A कभी zero नहीं हो सकता। Square matrix invertible ठीक तभी है जब उसका determinant zero न हो।",
+          "show": "Invertible ⇔ *|A| ≠ 0*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Singular matrices",
+      "lines": [
+        {
+          "say": "पूरा inverse step by step निकलते देखना है? Full lesson हमारे channel पर है।",
+          "show": "Full lesson on *our channel*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन-सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-04-S01-EN"
+}

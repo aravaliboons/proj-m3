@@ -1,0 +1,952 @@
+{
+  "id": "M12-13-02-HI",
+  "format": "long",
+  "title": "Ace पता चला, तो spade का chance बदला? Independent events",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Probability (lemh207, Reprint 2026-27): 13.3 multiplication theorem: P(E n F) = P(E) P(F|E), P(E) != 0, and P(E n F) = P(F) P(E|F), P(F) != 0; Example 8: urn with 10 black and 5 white balls, two drawn one after the other without replacement: P(both black) = 10/15 x 9/14 = 3/7; three events: P(E n F n G) = P(E) P(F|E) P(G|(E n F)); Example 9: three cards drawn one by one without replacement, first two kings and third an ace: P(KKA) = 4/52 x 3/51 x 4/50 = 2/5525",
+    "13.4 independent events: card from a well shuffled pack of 52, E = card is a spade, F = card is an ace: P(E) = 13/52 = 1/4, P(F) = 4/52 = 1/13, E n F = ace of spades, P(E n F) = 1/52; P(E|F) = 1/4 = P(E), P(F|E) = 1/13 = P(F); definition: E and F independent if P(F|E) = P(F) (P(E) != 0) and P(E|F) = P(E) (P(F) != 0); equivalently P(E n F) = P(E) P(F); dependent otherwise; remarks: independent is defined in terms of probability, mutually exclusive in terms of events; mutually exclusive events never have an outcome common, independent events may; two independent events having nonzero probabilities cannot be mutually exclusive and conversely; two experiments independent if P(E n F) = P(E) P(F) for every pair; three events mutually independent: all pairwise products and P(A n B n C) = P(A) P(B) P(C)",
+    "Example 10: die thrown, E = multiple of 3 = {3, 6}, F = even = {2, 4, 6}: P(E) = 1/3, P(F) = 1/2, E n F = {6}, P(E n F) = 1/6 = P(E) P(F): independent; Example 11: unbiased die thrown twice, A = odd on first throw, B = odd on second: P(A) = P(B) = 18/36 = 1/2, P(A n B) = 9/36 = 1/4 = P(A) P(B): independent; Example 12: three coins, E = three heads or three tails, F = at least two heads, G = at most two heads: E = {HHH, TTT}, F = {HHH, HHT, HTH, THH}, G = {HHT, HTH, THH, HTT, THT, TTH, TTT}; E n F = {HHH}, E n G = {TTT}, F n G = {HHT, HTH, THH}; P(E) = 1/4, P(F) = 1/2, P(G) = 7/8; P(E n F) = 1/8 = P(E) P(F): independent; P(E n G) = 1/8 != 7/32: dependent; P(F n G) = 3/8 != 7/16: dependent; Example 14: P(at least one of A, B) = 1 - P(A') P(B') for independent A, B"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "When one event doesn't care",
+      "data": {
+        "emoji": "🃏"
+      },
+      "lines": [
+        {
+          "say": "एक card निकालो। पता है कि वो ace है, तो क्या उसके spade होने का chance कम या ज़्यादा हुआ? बिल्कुल नहीं। ऐसे events का एक ख़ास नाम है: independent।",
+          "show": "Does knowing one *change* the other?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज हम probabilities गुणा करेंगे: multiplication theorem, independent events, और independent, mutually exclusive से कैसे अलग है।",
+          "show": "Multiplication and *independence*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The multiplication theorem",
+      "data": {
+        "formula": "P(E ∩ F) = P(E) · P(F|E)",
+        "size": 88,
+        "terms": [
+          [
+            "Also",
+            "P(E ∩ F) = P(F) · P(E|F)"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Conditional probability की definition से शुरू करो: P of F given E है P of E intersection F over P of E। दोनों sides को P of E से गुणा करो।",
+          "show": "From P(F|E) = P(E ∩ F)/P(E)"
+        },
+        {
+          "say": "मिलता है multiplication theorem: P of E intersection F equals P of E गुणा P of F given E, जब P of E zero न हो। इसी तरह ये P of F गुणा P of E given F भी है।",
+          "show": "P(E ∩ F) = P(E) P(F|E)",
+          "tone": "key"
+        },
+        {
+          "say": "शब्दों में: दोनों के होने का chance है पहले का chance, गुणा पहला हो जाने के बाद दूसरे का chance।",
+          "show": "First, then *second given first*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: two balls, no replacement",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 150,
+            "y": 250.0,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 136,
+            "y": 259.0,
+            "t": "Draw 1",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                158,
+                250.0
+              ],
+              [
+                370,
+                160.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 265.0,
+            "y": 193.0,
+            "t": "10/15",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 169.0,
+            "t": "Black",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                477.2,
+                160.0
+              ],
+              [
+                697.2,
+                70.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 592.2,
+            "y": 103.0,
+            "t": "9/14",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 707.2,
+            "y": 79.0,
+            "t": "Black",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 806.4,
+            "y": 79.0,
+            "t": "both black",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                477.2,
+                160.0
+              ],
+              [
+                697.2,
+                250.0
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 592.2,
+            "y": 193.0,
+            "t": "5/14",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 707.2,
+            "y": 259.0,
+            "t": "White",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                158,
+                250.0
+              ],
+              [
+                370,
+                430.0
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 3,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 265.0,
+            "y": 328.0,
+            "t": "5/15",
+            "color": "#e8ecff",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 380,
+            "y": 439.0,
+            "t": "White",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 380,
+            "t": "10/15 × 9/14 = 3/7",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक urn में दस काली और पाँच सफ़ेद balls हैं। दो balls एक के बाद एक निकाली जाती हैं, पहली को वापस रखे बिना। दोनों काली होने की probability क्या है?",
+          "show": "10 black, 5 white, *no replacement*"
+        },
+        {
+          "say": "पहली के काली होने की probability है fifteen में से ten।",
+          "show": "First black: 10/15"
+        },
+        {
+          "say": "अब चौदह balls बचीं, जिनमें नौ काली, तो दूसरी के काली होने की probability nine fourteenths है। गुणा करो: ten fifteenths गुणा nine fourteenths है three sevenths।",
+          "show": "Both black: *3/7*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Three events in a row",
+      "data": {
+        "bullets": [
+          "P(E ∩ F ∩ G) = P(E) P(F|E) P(G|E ∩ F)",
+          "King first: 4/52",
+          "King again: 3/51",
+          "Then an ace: 4/50",
+          "4/52 × 3/51 × 4/50 = 2/5525"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Theorem तीन events तक फैलता है: P of E, F और G एक साथ है P of E, गुणा P of F given E, गुणा P of G given E and F।",
+          "show": "P(E ∩ F ∩ G) = P(E) P(F|E) P(G|E ∩ F)",
+          "tone": "key"
+        },
+        {
+          "say": "Example: तीन cards एक-एक करके, बिना replacement के। पहले दो kings और तीसरा ace होने का chance है four fifty seconds, गुणा three fifty firsts, गुणा four fiftieths, यानी two over five thousand five hundred twenty five।",
+          "show": "P(K, K, A) = *2/5525*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The spade and the ace",
+      "data": {
+        "headers": [
+          "Probability",
+          "Value"
+        ],
+        "rows": [
+          [
+            "P(E): spade",
+            "13/52 = 1/4"
+          ],
+          [
+            "P(F): ace",
+            "4/52 = 1/13"
+          ],
+          [
+            "P(E ∩ F): ace of spades",
+            "1/52"
+          ],
+          [
+            "P(E|F)",
+            "1/4 = P(E)"
+          ],
+          [
+            "P(F|E)",
+            "1/13 = P(F)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब fifty two के pack से एक card निकालो। E है card spade है, और F है card ace है। P of E है one quarter, P of F है one thirteenth, और E intersection F है ace of spades, fifty two में एक।",
+          "show": "Spade: 1/4,  ace: 1/13"
+        },
+        {
+          "say": "तो P of E given F है one fifty second over one thirteenth: one quarter, P of E जितना ही। और P of F given E है one thirteenth, P of F जितना ही। एक को जानने से दूसरे के बारे में कुछ पता नहीं चलता।",
+          "show": "P(E|F) = P(E),  P(F|E) = P(F)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Independent events",
+      "data": {
+        "formula": "P(E ∩ F) = P(E) · P(F)",
+        "size": 92,
+        "terms": [
+          [
+            "Otherwise",
+            "dependent"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "ऐसे events को independent कहते हैं: P of F given E equals P of F, और P of E given F equals P of E।",
+          "show": "*Independent* events",
+          "tone": "key"
+        },
+        {
+          "say": "इसे multiplication theorem में रखो, तो वो test मिलता है जो सबसे ज़्यादा use होता है: E और F ठीक तब independent हैं जब P of E intersection F equals P of E गुणा P of F। नहीं तो वो dependent हैं।",
+          "show": "P(E ∩ F) = P(E) P(F)",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: one die",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                70
+              ],
+              [
+                272,
+                70
+              ],
+              [
+                272,
+                172
+              ],
+              [
+                170,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 221.0,
+            "y": 135.0,
+            "t": "1",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                70
+              ],
+              [
+                382,
+                70
+              ],
+              [
+                382,
+                172
+              ],
+              [
+                280,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 331.0,
+            "y": 135.0,
+            "t": "2",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                390,
+                70
+              ],
+              [
+                492,
+                70
+              ],
+              [
+                492,
+                172
+              ],
+              [
+                390,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 441.0,
+            "y": 135.0,
+            "t": "3",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                70
+              ],
+              [
+                602,
+                70
+              ],
+              [
+                602,
+                172
+              ],
+              [
+                500,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 551.0,
+            "y": 135.0,
+            "t": "4",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                610,
+                70
+              ],
+              [
+                712,
+                70
+              ],
+              [
+                712,
+                172
+              ],
+              [
+                610,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 661.0,
+            "y": 135.0,
+            "t": "5",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                70
+              ],
+              [
+                822,
+                70
+              ],
+              [
+                822,
+                172
+              ],
+              [
+                720,
+                172
+              ]
+            ],
+            "fill": "#ffffff08",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 771.0,
+            "y": 135.0,
+            "t": "6",
+            "color": "#e8ecff",
+            "size": 40,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                390,
+                70
+              ],
+              [
+                492,
+                70
+              ],
+              [
+                492,
+                172
+              ],
+              [
+                390,
+                172
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                70
+              ],
+              [
+                822,
+                70
+              ],
+              [
+                822,
+                172
+              ],
+              [
+                720,
+                172
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 230,
+            "t": "E: multiple of 3 = {3, 6}   P = 1/3",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                70
+              ],
+              [
+                382,
+                70
+              ],
+              [
+                382,
+                172
+              ],
+              [
+                280,
+                172
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                70
+              ],
+              [
+                602,
+                70
+              ],
+              [
+                602,
+                172
+              ],
+              [
+                500,
+                172
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                70
+              ],
+              [
+                822,
+                70
+              ],
+              [
+                822,
+                172
+              ],
+              [
+                720,
+                172
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 280,
+            "t": "F: even = {2, 4, 6}   P = 1/2",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                70
+              ],
+              [
+                822,
+                70
+              ],
+              [
+                822,
+                172
+              ],
+              [
+                720,
+                172
+              ]
+            ],
+            "fill": "#4fe08a66",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 350,
+            "t": "E ∩ F = {6}:  P = 1/6",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 410,
+            "t": "1/3 × 1/2 = 1/6  ✓ independent",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक die फेंको। E है three का multiple: three या six, probability one third। F है even number: two, four या six, probability one half।",
+          "show": "E = {3, 6},   F = {2, 4, 6}"
+        },
+        {
+          "say": "E intersection F सिर्फ़ six है, probability one sixth। और one third गुणा one half है one sixth। तो E और F independent हैं।",
+          "show": "1/3 × 1/2 = 1/6: *independent*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Example: three coins",
+      "data": {
+        "headers": [
+          "Pair",
+          "P(both)",
+          "Product",
+          "Verdict"
+        ],
+        "rows": [
+          [
+            "E, F",
+            "1/8",
+            "1/4 × 1/2 = 1/8",
+            "independent"
+          ],
+          [
+            "E, G",
+            "1/8",
+            "1/4 × 7/8 = 7/32",
+            "dependent"
+          ],
+          [
+            "F, G",
+            "3/8",
+            "1/2 × 7/8 = 7/16",
+            "dependent"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "तीन coins उछालो। E है तीनों heads या तीनों tails, F है कम से कम दो heads, और G है ज़्यादा से ज़्यादा दो heads। P of E है one quarter, P of F one half, और P of G seven eighths।",
+          "show": "P(E) = 1/4,  P(F) = 1/2,  P(G) = 7/8"
+        },
+        {
+          "say": "E और F में सिर्फ़ H H H common है: one eighth, जो one quarter गुणा one half के बराबर है। Independent। E और G में सिर्फ़ T T T common है: one eighth, पर one quarter गुणा seven eighths है seven thirty seconds। Dependent।",
+          "show": "E, F independent;  E, G *dependent*"
+        },
+        {
+          "say": "F और G में तीन outcomes common हैं, three eighths, पर one half गुणा seven eighths है seven sixteenths। ये भी dependent।",
+          "show": "F, G dependent"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Not the same as mutually exclusive",
+      "data": {
+        "headers": [
+          "",
+          "Independent",
+          "Mutually exclusive"
+        ],
+        "rows": [
+          [
+            "Defined by",
+            "probability",
+            "the events"
+          ],
+          [
+            "Common outcome?",
+            "may have one",
+            "never"
+          ],
+          [
+            "Test",
+            "P(E ∩ F) = P(E) P(F)",
+            "E ∩ F = ∅"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "ध्यान दो: independent और mutually exclusive एक नहीं हैं। Independence probabilities से define होती है; mutually exclusive events के बारे में है, कि उनका कोई outcome common न हो।",
+          "show": "Independent ≠ *mutually exclusive*",
+          "tone": "emph"
+        },
+        {
+          "say": "असल में nonzero probabilities वाले दो independent events कभी mutually exclusive नहीं हो सकते, और nonzero probabilities वाले दो mutually exclusive events कभी independent नहीं हो सकते। Die वाले example में E और F में outcome six common था, फिर भी independent थे।",
+          "show": "Nonzero P: *can't be both*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "At least one of two",
+      "data": {
+        "bullets": [
+          "A, B independent:",
+          "P(at least one) = 1 − P(A′) P(B′)",
+          "Die twice: odd, then odd",
+          "P = 9/36 = 1/4 = 1/2 × 1/2"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक काम का result। अगर A और B independent हैं, तो कम से कम एक के होने का chance है one minus दोनों में से कोई न होने का chance: one minus P of not A गुणा P of not B।",
+          "show": "P(at least one) = 1 − P(A′) P(B′)",
+          "tone": "key"
+        },
+        {
+          "say": "यही product rule दो अलग experiments के लिए भी चलता है, जैसे die दो बार फेंकना। पहली बार odd और दूसरी बार odd, हर एक की probability one half, और दोनों एक साथ one quarter, जो one half गुणा one half है। Independent।",
+          "show": "Two throws: 1/2 × 1/2 = 1/4"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "P(E ∩ F) = P(E) P(F|E)",
+          "Independent: P(E ∩ F) = P(E) P(F)",
+          "Three events: P(E) P(F|E) P(G|E ∩ F)",
+          "Independent ≠ mutually exclusive"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. दोनों का chance है P of E गुणा P of F given E। Events independent हैं जब एक को जानने से दूसरा न बदले, यानी P of E intersection F equals P of E गुणा P of F। और independent, mutually exclusive जैसा नहीं है।",
+          "show": "Multiply, *then test*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: total probability और Bayes' theorem: जो दिखा उससे पीछे चलकर उसकी वजह तक पहुँचना।",
+          "show": "Next: *Bayes' theorem*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-13-02-EN"
+}

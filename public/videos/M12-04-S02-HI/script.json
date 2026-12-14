@@ -1,0 +1,419 @@
+{
+  "id": "M12-04-S02-HI",
+  "format": "short",
+  "title": "तीन points एक सीधी line पर हैं? Area zero हो तो हाँ!",
+  "sources": [
+    "NCERT Mathematics Part I, Determinants (lemh104, Reprint 2026-27), Area of a Triangle: area = (1/2)|x1 y1 1; x2 y2 1; x3 y3 1|; the area of the triangle formed by three collinear points is zero; Example 7: line joining A(1, 3) and B(0, 0): P(x, y) on AB makes the area of triangle ABP zero: (1/2)|0 0 1; 1 3 1; x y 1| = 0 gives (1/2)(y - 3x) = 0, so y = 3x"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Flat triangle test",
+      "data": {
+        "emoji": "📏"
+      },
+      "lines": [
+        {
+          "say": "कैसे पता करें कि तीन points एक सीधी line पर हैं? उनसे बने triangle को दबा दो। अगर area zero है, तो वो collinear हैं।",
+          "show": "Area zero = *one line*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The line through A and B",
+      "data": {
+        "view": [
+          960,
+          600
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                30,
+                516.1
+              ],
+              [
+                485,
+                516.1
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                485,
+                516.1
+              ],
+              [
+                459.4,
+                527.3
+              ],
+              [
+                459.4,
+                504.9
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                124.0,
+                585
+              ],
+              [
+                124.0,
+                20
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                124.0,
+                20
+              ],
+              [
+                135.2,
+                45.6
+              ],
+              [
+                112.8,
+                45.6
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 480,
+            "y": 556.1,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "y",
+            "x": 150.0,
+            "y": 40,
+            "size": 30,
+            "color": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                229.0,
+                295.3
+              ],
+              [
+                124.0,
+                516.1
+              ],
+              [
+                376.0,
+                280.6
+              ]
+            ],
+            "fill": "#ffcc3333",
+            "stroke": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 376.0,
+            "y": 280.6,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "t": "area > 0",
+            "x": 391.7,
+            "y": 287.9,
+            "size": 28,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                97.8,
+                571.3
+              ],
+              [
+                344.5,
+                52.4
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 313.0,
+            "y": 118.6,
+            "color": "#b48cff",
+            "line": 1,
+            "r": 12
+          },
+          {
+            "k": "text",
+            "t": "P(x, y)",
+            "x": 334.0,
+            "y": 118.6,
+            "size": 30,
+            "color": "#b48cff",
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 229.0,
+            "y": 295.3,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "t": "A(1, 3)",
+            "x": 213.2,
+            "y": 287.9,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 124.0,
+            "y": 516.1,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 11
+          },
+          {
+            "k": "text",
+            "t": "B(0, 0)",
+            "x": 139.8,
+            "y": 556.6,
+            "size": 28,
+            "color": "#4fd1ff",
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                615.0,
+                56.0
+              ],
+              [
+                615.0,
+                244.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                825.0,
+                56.0
+              ],
+              [
+                825.0,
+                244.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "½",
+            "x": 597.0,
+            "y": 163.3,
+            "size": 38,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 654.0,
+            "y": 103.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 720.0,
+            "y": 103.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 786.0,
+            "y": 103.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 654.0,
+            "y": 163.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 720.0,
+            "y": 163.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 786.0,
+            "y": 163.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "x",
+            "x": 654.0,
+            "y": 223.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "y",
+            "x": 720.0,
+            "y": 223.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 786.0,
+            "y": 223.3,
+            "size": 38,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "= 0",
+            "x": 880,
+            "y": 163,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "½ (y − 3x) = 0",
+            "x": 730,
+            "y": 340,
+            "size": 40,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "y = 3x",
+            "x": 730,
+            "y": 440,
+            "size": 60,
+            "color": "#7ee787",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Triangle का area, उसके coordinates और ones के column वाले determinant का half है। अगर तीसरा point line से हटकर है, तो area zero नहीं है।",
+          "show": "Off the line: *area > 0*"
+        },
+        {
+          "say": "अब A को one, three पर लो और B को origin पर। Point P x, y, line A B पर ठीक तभी है जब triangle A B P का area zero हो।",
+          "show": "On the line: *area 0*",
+          "tone": "key"
+        },
+        {
+          "say": "Rows zero, zero, one; one, three, one; और x, y, one वाले determinant का half zero के बराबर रखो। मिलता है half of y minus three x equals zero. तो line है y equals three x.",
+          "show": "y = *3x*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Collinear points",
+      "lines": [
+        {
+          "say": "Worked triangles के साथ पूरा area formula चाहिए? Full lesson हमारे channel पर है।",
+          "show": "Full lesson on *our channel*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन-सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-04-S02-EN"
+}

@@ -1,0 +1,1465 @@
+{
+  "id": "M12-10-02-HI",
+  "format": "long",
+  "title": "A से B, फिर B से C: आख़िर पहुँचे कहाँ? Vectors का जोड़",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Vector Algebra (lemh204, Reprint 2026-27): 10.4 addition: a girl moves from A to B and then B to C; net displacement AC = AB + BC: triangle law; to add a and b, place the initial point of one at the terminal point of the other; AC = a + b; sides of a triangle taken in order give zero resultant: AB + BC + CA = 0; negative -b, a - b = a + (-b); boat crossing a river under two velocities; parallelogram law: a and b along adjacent sides, sum = diagonal through the common point; the two laws are equivalent; properties: a + b = b + a (commutative), (a + b) + c = a + (b + c) (associative), a + 0 = 0 + a = a (zero vector = additive identity)",
+    "10.5 multiplication by a scalar: lambda a is collinear to a, same or opposite direction as lambda > 0 or < 0, |lambda a| = |lambda||a|; figure shows a, (1/2)a, 2a, -2a; lambda = -1 gives the negative (additive inverse), a + (-a) = 0; lambda = 1/|a| gives the unit vector a-hat = a/|a|; components: i, j, k unit vectors along OX, OY, OZ; position vector OP = x i + y j + z k (component form; x, y, z scalar components; xi, yj, zk vector components); |r| = sqrt(x^2 + y^2 + z^2); sum, difference componentwise; equal iff a1 = b1, a2 = b2, a3 = b3; lambda a = (lambda a1) i + (lambda a2) j + (lambda a3) k",
+    "10.5.2 vector joining P1(x1, y1, z1) and P2(x2, y2, z2): P1P2 = OP2 - OP1 = (x2 - x1) i + (y2 - y1) j + (z2 - z1) k, magnitude sqrt((x2-x1)^2 + (y2-y1)^2 + (z2-z1)^2); Example 10: P(2, 3, 0) to Q(-1, -2, -4): PQ = -3i - 5j - 4k; 10.5.3 section formula: R divides PQ internally in m : n: r = (m b + n a)/(m + n); externally: (m b - n a)/(m - n); midpoint (a + b)/2 (a, b position vectors of P, Q); Example 12: A(2i - j + k), B(i - 3j - 5k), C(3i - 4j - 4k): AB = -i - 2j - 6k, BC = 2i - j + k, CA = -i + 3j + 5k; right angled triangle (|AB|^2 = 41 = |BC|^2 + |CA|^2 = 6 + 35: arithmetic from these components)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Walk, then walk again",
+      "data": {
+        "emoji": "🧭"
+      },
+      "lines": [
+        {
+          "say": "A से B तक चलो, फिर B से C तक। असल में पहुँचे कहाँ? कुल चली गई दूरी पर नहीं, बल्कि A से सीधे C तक के एक arrow पर। Vectors ऐसे ही जुड़ते हैं।",
+          "show": "A → B → C  =  *A → C*",
+          "tone": "question",
+          "audio": "videos/M12-10-02-HI/audio/s00_l00.mp3",
+          "seconds": 14.208
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! इस lesson में: vectors को head to tail जोड़ना, घटाना, किसी number से गुणा करना, components में लिखना, और section formula।",
+          "show": "Adding vectors *head to tail*",
+          "audio": "videos/M12-10-02-HI/audio/s00_l01.mp3",
+          "seconds": 13.92
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The triangle law",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                410
+              ],
+              [
+                540.1,
+                381.5
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                560,
+                380
+              ],
+              [
+                540.8,
+                391.5
+              ],
+              [
+                539.3,
+                371.6
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 365.0,
+            "y": 435.0,
+            "t": "a",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                560,
+                380
+              ],
+              [
+                709.8,
+                127.2
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                110
+              ],
+              [
+                718.4,
+                132.3
+              ],
+              [
+                701.2,
+                122.1
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 670.0,
+            "y": 245.0,
+            "t": "b",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 170,
+            "y": 410,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 156,
+            "y": 418,
+            "t": "A",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 560,
+            "y": 380,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 574,
+            "y": 410,
+            "t": "B",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 720,
+            "y": 110,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 734,
+            "y": 104,
+            "t": "C",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                170,
+                410
+              ],
+              [
+                702.4,
+                119.6
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                720,
+                110
+              ],
+              [
+                707.2,
+                128.4
+              ],
+              [
+                697.7,
+                110.8
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 395.0,
+            "y": 246.0,
+            "t": "a + b",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Head to tail: the third side is the sum",
+            "line": 1
+          },
+          {
+            "t": "Sides in order: zero resultant",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Vector एक displacement है। मान लो तुम A से B जाते हो, और फिर B से C। पहले vector को a कहो और दूसरे को b।",
+          "show": "First a, then *b*",
+          "audio": "videos/M12-10-02-HI/audio/s01_l00.mp3",
+          "seconds": 11.352
+        },
+        {
+          "say": "तुम्हारा net displacement है vector A C। तो A B plus B C equals A C। दो vectors जोड़ने के लिए दूसरे का initial point पहले के terminal point पर रखो: triangle की तीसरी side जोड़ है। ये triangle law है।",
+          "show": "AB + BC = AC",
+          "tone": "key",
+          "audio": "videos/M12-10-02-HI/audio/s01_l01.mp3",
+          "seconds": 20.4
+        },
+        {
+          "say": "अब C से वापस A भी जाओ। तीनों sides क्रम से लेने पर तुम शुरुआत पर लौट आते हो, तो A B plus B C plus C A zero vector है।",
+          "show": "AB + BC + CA = 0",
+          "audio": "videos/M12-10-02-HI/audio/s01_l02.mp3",
+          "seconds": 11.328
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Subtracting a vector",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                250
+              ],
+              [
+                460.0,
+                250.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                480,
+                250
+              ],
+              [
+                460.0,
+                260.0
+              ],
+              [
+                460.0,
+                240.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 315.0,
+            "y": 234.0,
+            "t": "a",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                480,
+                250
+              ],
+              [
+                597.9,
+                95.9
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                610,
+                80
+              ],
+              [
+                605.8,
+                102.0
+              ],
+              [
+                589.9,
+                89.8
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 575.0,
+            "y": 165.0,
+            "t": "b",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                480,
+                250
+              ],
+              [
+                362.1,
+                404.1
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                350,
+                420
+              ],
+              [
+                354.2,
+                398.0
+              ],
+              [
+                370.1,
+                410.2
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 455.0,
+            "y": 335.0,
+            "t": "−b",
+            "color": "#ff6b6b",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150,
+                250
+              ],
+              [
+                334.8,
+                407.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                350,
+                420
+              ],
+              [
+                328.3,
+                414.7
+              ],
+              [
+                341.2,
+                399.4
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 200.0,
+            "y": 355.0,
+            "t": "a − b",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 136,
+            "y": 258,
+            "t": "A",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 486,
+            "y": 232,
+            "t": "B",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 624,
+            "y": 80,
+            "t": "C",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 364,
+            "y": 440,
+            "t": "C′",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "घटाने के लिए पहले b का negative बनाओ: length b जितनी, direction उल्टी। यहाँ ये B से C dash तक जाता है।",
+          "show": "−b: same length, *opposite way*",
+          "audio": "videos/M12-10-02-HI/audio/s02_l00.mp3",
+          "seconds": 9.648
+        },
+        {
+          "say": "फिर triangle law से जोड़ो। a plus minus b देता है vector A C dash। यही अंतर है, a minus b।",
+          "show": "a − b = a + (−b)",
+          "tone": "key",
+          "audio": "videos/M12-10-02-HI/audio/s02_l01.mp3",
+          "seconds": 10.584
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The parallelogram law",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                420
+              ],
+              [
+                620.0,
+                420.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                640,
+                420
+              ],
+              [
+                620.0,
+                430.0
+              ],
+              [
+                620.0,
+                410.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 435.0,
+            "y": 460.0,
+            "t": "a",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                420
+              ],
+              [
+                389.3,
+                166.9
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                400,
+                150
+              ],
+              [
+                397.8,
+                172.3
+              ],
+              [
+                380.9,
+                161.6
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 285.0,
+            "y": 285.0,
+            "t": "b",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                640,
+                420
+              ],
+              [
+                810,
+                150
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                400,
+                150
+              ],
+              [
+                810,
+                150
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 216,
+            "y": 430,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                420
+              ],
+              [
+                791.9,
+                158.4
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                810,
+                150
+              ],
+              [
+                796.1,
+                167.5
+              ],
+              [
+                787.6,
+                149.4
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 550.0,
+            "y": 255.0,
+            "t": "a + b",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "a + b = diagonal from the common point O",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "नदी पार करती एक boat सोचो: उसका engine उसे एक तरफ़ धकेलता है और नदी का बहाव दूसरी तरफ़ ले जाता है। दो velocities एक साथ उस पर लगती हैं। ऐसे cases के लिए parallelogram law है।",
+          "show": "Two vectors from *one point*",
+          "audio": "videos/M12-10-02-HI/audio/s03_l00.mp3",
+          "seconds": 17.544
+        },
+        {
+          "say": "a और b को एक common point से parallelogram की दो adjacent sides की तरह बनाओ। इनका जोड़ उस common point से जाने वाला diagonal है। आधे parallelogram पर triangle law लगाओ तो वही मिलता है, तो दोनों laws equivalent हैं।",
+          "show": "Sum = *diagonal*",
+          "tone": "key",
+          "audio": "videos/M12-10-02-HI/audio/s03_l01.mp3",
+          "seconds": 20.592
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rules of vector addition",
+      "data": {
+        "headers": [
+          "Property",
+          "Rule"
+        ],
+        "rows": [
+          [
+            "Commutative",
+            "a + b = b + a"
+          ],
+          [
+            "Associative",
+            "(a + b) + c = a + (b + c)"
+          ],
+          [
+            "Additive identity",
+            "a + 0 = 0 + a = a"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Vector addition जाने-पहचाने rules मानता है। ये commutative है: a plus b equals b plus a। ये associative है: a plus b, plus c, equals a plus, b plus c। तो तीन vectors बिना brackets के जोड़ सकते हैं।",
+          "show": "Commutative, *associative*",
+          "audio": "videos/M12-10-02-HI/audio/s04_l00.mp3",
+          "seconds": 19.152
+        },
+        {
+          "say": "और zero vector कुछ नहीं बदलता: a plus zero है a। तो zero additive identity है।",
+          "show": "a + 0 = a",
+          "audio": "videos/M12-10-02-HI/audio/s04_l01.mp3",
+          "seconds": 8.424
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Multiplying by a number",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                60,
+                250
+              ],
+              [
+                186.1,
+                218.4
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                205.5,
+                213.6
+              ],
+              [
+                188.5,
+                228.1
+              ],
+              [
+                183.7,
+                208.7
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 132.8,
+            "y": 205.8,
+            "t": "a",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                290,
+                250
+              ],
+              [
+                343.3,
+                236.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                362.8,
+                231.8
+              ],
+              [
+                345.8,
+                246.3
+              ],
+              [
+                340.9,
+                226.9
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 326.4,
+            "y": 214.9,
+            "t": "½ a",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                440,
+                270
+              ],
+              [
+                711.6,
+                202.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                731.0,
+                197.1
+              ],
+              [
+                714.0,
+                211.7
+              ],
+              [
+                709.2,
+                192.3
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 585.5,
+            "y": 207.6,
+            "t": "2a",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                860,
+                420
+              ],
+              [
+                588.4,
+                488.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                569.0,
+                492.9
+              ],
+              [
+                586.0,
+                478.3
+              ],
+              [
+                590.8,
+                497.7
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 714.5,
+            "y": 430.4,
+            "t": "−2a",
+            "color": "#ff6b6b",
+            "size": 32,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "λ > 0: same direction;  λ < 0: opposite",
+            "line": 0
+          },
+          {
+            "t": "Unit vector: â = a/|a|",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Vector a को scalar lambda से गुणा करो, तो मिलता है lambda a। ये हमेशा a के साथ collinear है: lambda positive हो तो same direction में, negative हो तो उल्टी direction में।",
+          "show": "λa: *collinear* with a",
+          "audio": "videos/M12-10-02-HI/audio/s05_l00.mp3",
+          "seconds": 13.608
+        },
+        {
+          "say": "इसकी length है mod lambda गुणा a की length। तो half a आधा लंबा है, two a दोगुना, और minus two a दोगुना पर उल्टा।",
+          "show": "|λa| = |λ| |a|",
+          "tone": "key",
+          "audio": "videos/M12-10-02-HI/audio/s05_l01.mp3",
+          "seconds": 11.016
+        },
+        {
+          "say": "दो special cases: lambda equals minus one देता है minus a, यानी a का negative। और lambda equals one over mod a देता है length one का vector: unit vector a hat, जो a over mod a के बराबर है।",
+          "show": "â = a / |a|",
+          "tone": "key",
+          "audio": "videos/M12-10-02-HI/audio/s05_l02.mp3",
+          "seconds": 18.6
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Components",
+      "data": {
+        "headers": [
+          "Operation",
+          "Result"
+        ],
+        "rows": [
+          [
+            "a + b",
+            "(a₁ + b₁) i + (a₂ + b₂) j + (a₃ + b₃) k"
+          ],
+          [
+            "a − b",
+            "(a₁ − b₁) i + (a₂ − b₂) j + (a₃ − b₃) k"
+          ],
+          [
+            "a = b",
+            "a₁ = b₁,  a₂ = b₂,  a₃ = b₃"
+          ],
+          [
+            "λa",
+            "(λa₁) i + (λa₂) j + (λa₃) k"
+          ]
+        ],
+        "rowLines": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो i, j और k x, y और z axes के along unit vectors हैं। तब point x, y, z का position vector है x i plus y j plus z k। ये इसका component form है।",
+          "show": "r = x i + y j + z k",
+          "tone": "key",
+          "audio": "videos/M12-10-02-HI/audio/s06_l00.mp3",
+          "seconds": 18.888
+        },
+        {
+          "say": "इसकी length, दो बार Pythagoras लगाकर, है root of x square plus y square plus z square।",
+          "show": "|r| = √(x² + y² + z²)",
+          "audio": "videos/M12-10-02-HI/audio/s06_l01.mp3",
+          "seconds": 7.368
+        },
+        {
+          "say": "Component form में सब कुछ term by term चलता है। Matching components जोड़ो या घटाओ; दो vectors तभी equal हैं जब तीनों components match करें; और lambda हर component को गुणा करता है।",
+          "show": "Work *component by component*",
+          "audio": "videos/M12-10-02-HI/audio/s06_l02.mp3",
+          "seconds": 15.072
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "From one point to another",
+      "data": {
+        "bullets": [
+          "P₁P₂ = (x₂ − x₁) i + (y₂ − y₁) j + (z₂ − z₁) k",
+          "P(2, 3, 0),  Q(−1, −2, −4)",
+          "PQ = (−1 − 2) i + (−2 − 3) j + (−4 − 0) k",
+          "PQ = −3i − 5j − 4k"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो points P one और P two को जोड़ने वाला vector है P two का position vector minus P one का: x two minus x one, i, plus y two minus y one, j, plus z two minus z one, k।",
+          "show": "P₁P₂ = OP₂ − OP₁",
+          "audio": "videos/M12-10-02-HI/audio/s07_l00.mp3",
+          "seconds": 14.304
+        },
+        {
+          "say": "जैसे, P, two, three, zero, से Q, minus one, minus two, minus four तक: minus one minus two है minus three, minus two minus three है minus five, और minus four minus zero है minus four। तो P Q है minus three i minus five j minus four k।",
+          "show": "PQ = −3i − 5j − 4k",
+          "tone": "key",
+          "audio": "videos/M12-10-02-HI/audio/s07_l01.mp3",
+          "seconds": 22.44
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The section formula",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                280,
+                130
+              ],
+              [
+                860,
+                230
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140,
+                440
+              ],
+              [
+                271.8,
+                148.2
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                130
+              ],
+              [
+                280.9,
+                152.3
+              ],
+              [
+                262.7,
+                144.1
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 180.0,
+            "y": 285.0,
+            "t": "a",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140,
+                440
+              ],
+              [
+                840.8,
+                235.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                860,
+                230
+              ],
+              [
+                843.6,
+                245.2
+              ],
+              [
+                838.0,
+                226.0
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 530.0,
+            "y": 365.0,
+            "t": "b",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 280,
+            "y": 130,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 268,
+            "y": 118,
+            "t": "P",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 860,
+            "y": 230,
+            "color": "#4fd1ff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 874,
+            "y": 222,
+            "t": "Q",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 128,
+            "y": 450,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140,
+                440
+              ],
+              [
+                621.7,
+                200.9
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                639.6,
+                192.0
+              ],
+              [
+                626.1,
+                209.8
+              ],
+              [
+                617.2,
+                191.9
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 415.8,
+            "y": 342.0,
+            "t": "r",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 639.6,
+            "y": 192.0,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 643.6,
+            "y": 170.0,
+            "t": "R",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 459.8,
+            "y": 143.0,
+            "t": "m",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 749.8,
+            "y": 193.0,
+            "t": "n",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Internal: r = (mb + na)/(m + n)",
+            "line": 1
+          },
+          {
+            "t": "External: (mb − na)/(m − n);   midpoint: (a + b)/2",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो P और Q के position vectors a और b हैं। Point R, P Q को ratio m to n में internally divide करता है जब P R to R Q, m to n हो।",
+          "show": "PR : RQ = m : n",
+          "audio": "videos/M12-10-02-HI/audio/s08_l00.mp3",
+          "seconds": 13.104
+        },
+        {
+          "say": "तब R का position vector है m b plus n a, सब over m plus n। अगर R, P Q को उसी ratio में externally divide करे, तो ये है m b minus n a, over m minus n।",
+          "show": "r = (mb + na)/(m + n)",
+          "tone": "key",
+          "audio": "videos/M12-10-02-HI/audio/s08_l01.mp3",
+          "seconds": 16.224
+        },
+        {
+          "say": "और midpoint के लिए m equals n, तो r बस a plus b, over two है।",
+          "show": "Midpoint: (a + b)/2",
+          "audio": "videos/M12-10-02-HI/audio/s08_l02.mp3",
+          "seconds": 6.336
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: a right triangle",
+      "data": {
+        "bullets": [
+          "AB = −i − 2j − 6k:  |AB|² = 41",
+          "BC = 2i − j + k:  |BC|² = 6",
+          "CA = −i + 3j + 5k:  |CA|² = 35",
+          "|BC|² + |CA|² = |AB|²"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "दिखाओ कि points A, two i minus j plus k, B, i minus three j minus five k, और C, three i minus four j minus four k, एक right angled triangle बनाते हैं।",
+          "show": "Right angled?",
+          "tone": "question",
+          "audio": "videos/M12-10-02-HI/audio/s09_l00.mp3",
+          "seconds": 14.232
+        },
+        {
+          "say": "Position vectors घटाओ: A B है minus i minus two j minus six k, B C है two i minus j plus k, और C A है minus i plus three j plus five k।",
+          "show": "AB, BC, CA",
+          "audio": "videos/M12-10-02-HI/audio/s09_l01.mp3",
+          "seconds": 13.104
+        },
+        {
+          "say": "इनकी squared lengths हैं forty one, six और thirty five। और six plus thirty five है forty one। तो Pythagoras से triangle right angled है।",
+          "show": "6 + 35 = *41*",
+          "tone": "key",
+          "audio": "videos/M12-10-02-HI/audio/s09_l02.mp3",
+          "seconds": 13.992
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Triangle law: AB + BC = AC",
+          "Parallelogram law: sum = diagonal",
+          "|λa| = |λ||a|;   â = a/|a|",
+          "r = x i + y j + z k",
+          "Section: (mb + na)/(m + n)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Vectors को head to tail जोड़ो, या parallelogram के diagonal से; घटाने के लिए negative जोड़ो। Lambda a, a को mod lambda गुना खींचता है, और a over mod a unit vector है। Components में सब term by term चलता है, और section formula segment को divide करने वाला point ढूँढता है।",
+          "show": "Head to tail, *component by component*",
+          "tone": "quick",
+          "audio": "videos/M12-10-02-HI/audio/s10_l00.mp3",
+          "seconds": 22.488
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: dot product, और ये कैसे बताता है कि दो vectors कब perpendicular हैं।",
+          "show": "Next: *the dot product*",
+          "audio": "videos/M12-10-02-HI/audio/s11_l00.mp3",
+          "seconds": 6.912
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-10-02-HI/audio/s11_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-10-02-EN"
+}

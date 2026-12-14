@@ -1,0 +1,906 @@
+{
+  "id": "M12-12-01-HI",
+  "format": "long",
+  "title": "पैसा कम, जगह कम: कितनी tables, कितनी chairs? LPP setup",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Linear Programming (lemh206, Reprint 2026-27): furniture dealer deals in tables and chairs, Rs 50,000 to invest, storage for at most 60 pieces; table costs Rs 2500, chair Rs 500; profit Rs 250 per table, Rs 75 per chair; can sell all he buys; optimisation problems: maximum profit, minimum cost, minimum use of resources; linear programming problems: a special class; tables only: 50000/2500 = 20 tables, profit Rs 5000; chairs only: 100 chairs affordable but only 60 can be stored, profit Rs 4500; 10 tables and 50 chairs: profit Rs 6250; formulation: x tables, y chairs, x >= 0, y >= 0 (non-negative constraints); 2500x + 500y <= 50000 i.e. 5x + y <= 100 (investment constraint); x + y <= 60 (storage constraint); maximise Z = 250x + 75y (objective function)",
+    "Definitions: a linear programming problem finds the optimal value (maximum or minimum) of a linear function (objective function) of several variables subject to the variables being non-negative and satisfying linear inequalities (linear constraints); 'linear': all relations linear; 'programming': determining a programme or plan of action; objective function Z = ax + by; x, y decision variables; constraints: the linear inequalities, equations or restrictions; x >= 0, y >= 0 non-negative restrictions; optimisation problem; 12.2.2 graphical method: feasible region = common region determined by all constraints including x, y >= 0 (OABC for the dealer); region other than it = infeasible region; points within and on the boundary = feasible solutions, e.g. (10, 50), (0, 60), (20, 0); outside = infeasible solution, e.g. (25, 40); optimal (feasible) solution: a point of the feasible region giving the optimal value; corners O(0, 0), A(20, 0), B(10, 50), C(0, 60)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Most profit, limited money",
+      "data": {
+        "emoji": "🪑"
+      },
+      "lines": [
+        {
+          "say": "पैसा सीमित है और जगह भी सीमित। सबसे ज़्यादा profit के लिए हर item कितना ख़रीदें? ऐसे problems का एक नाम है: linear programming।",
+          "show": "Best profit under *limits*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज हम ख़रीदारी के एक असली problem को maths में बदलेंगे: objective, constraints, और feasible region।",
+          "show": "Setting up a *linear program*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "A furniture dealer's choice",
+      "data": {
+        "headers": [
+          "Item",
+          "Cost (₹)",
+          "Profit (₹)"
+        ],
+        "rows": [
+          [
+            "Table",
+            "2500",
+            "250"
+          ],
+          [
+            "Chair",
+            "500",
+            "75"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1
+        ],
+        "footer": "Budget ₹50,000  ·  storage 60 pieces",
+        "footerLine": 0
+      },
+      "lines": [
+        {
+          "say": "एक furniture dealer सिर्फ़ tables और chairs बेचता है। उसके पास लगाने को पचास हज़ार रुपये हैं और ज़्यादा से ज़्यादा साठ pieces रखने की जगह।",
+          "show": "₹50,000,  at most *60 pieces*"
+        },
+        {
+          "say": "एक table दो हज़ार पाँच सौ रुपये की है और दो सौ पचास का profit देती है; एक chair पाँच सौ की है और पचहत्तर कमाती है। वो जो भी ख़रीदे, सब बिक जाता है। सबसे ज़्यादा profit के लिए हर एक कितनी ख़रीदे?",
+          "show": "How many of each?",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Try a few plans",
+      "data": {
+        "headers": [
+          "Plan",
+          "Tables",
+          "Chairs",
+          "Profit (₹)"
+        ],
+        "rows": [
+          [
+            "Tables only",
+            "20",
+            "0",
+            "5000"
+          ],
+          [
+            "Chairs only",
+            "0",
+            "60",
+            "4500"
+          ],
+          [
+            "A mix",
+            "10",
+            "50",
+            "6250"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "सिर्फ़ tables: पचास हज़ार divided by दो हज़ार पाँच सौ, यानी बीस tables, profit पाँच हज़ार रुपये।",
+          "show": "20 tables: ₹5000"
+        },
+        {
+          "say": "सिर्फ़ chairs: वो सौ chairs ख़रीद सकता है, पर रख सिर्फ़ साठ सकता है। साठ chairs देती हैं चार हज़ार पाँच सौ।",
+          "show": "60 chairs: ₹4500"
+        },
+        {
+          "say": "एक mix, मान लो दस tables और पचास chairs, store भर देता है और छह हज़ार दो सौ पचास देता है। अलग plans, अलग profits। तो सबसे अच्छा plan कौन सा?",
+          "show": "10 tables + 50 chairs: *₹6250*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Writing it in mathematics",
+      "data": {
+        "bullets": [
+          "Maximise  Z = 250x + 75y",
+          "5x + y ≤ 100   (investment)",
+          "x + y ≤ 60   (storage)",
+          "x ≥ 0,  y ≥ 0"
+        ],
+        "bulletLines": [
+          2,
+          1,
+          1,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो x tables की संख्या है और y chairs की। ये negative नहीं हो सकते, तो x कम से कम zero और y कम से कम zero।",
+          "show": "x ≥ 0,  y ≥ 0"
+        },
+        {
+          "say": "ख़र्च किया पैसा, दो हज़ार पाँच सौ x plus पाँच सौ y, ज़्यादा से ज़्यादा पचास हज़ार हो सकता है। पाँच सौ से divide करो: five x plus y ज़्यादा से ज़्यादा सौ। और storage से x plus y ज़्यादा से ज़्यादा साठ।",
+          "show": "5x + y ≤ 100,   x + y ≤ 60"
+        },
+        {
+          "say": "Profit है Z equals दो सौ पचास x plus पचहत्तर y, और हम इसे जितना हो सके बड़ा चाहते हैं। तो: इन constraints के साथ Z को maximise करो।",
+          "show": "Maximise Z = 250x + 75y",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The vocabulary",
+      "data": {
+        "headers": [
+          "Term",
+          "In the dealer's problem"
+        ],
+        "rows": [
+          [
+            "Objective function",
+            "Z = 250x + 75y"
+          ],
+          [
+            "Decision variables",
+            "x (tables), y (chairs)"
+          ],
+          [
+            "Constraints",
+            "5x + y ≤ 100,  x + y ≤ 60"
+          ],
+          [
+            "Non-negative restrictions",
+            "x ≥ 0,  y ≥ 0"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Z equals a x plus b y, वो linear function जिसे maximise या minimise करना है, objective function कहलाता है। यहाँ x और y decision variables हैं।",
+          "show": "Objective function, *decision variables*",
+          "tone": "key"
+        },
+        {
+          "say": "Variables पर लगी linear inequalities constraints हैं, और x और y कम से कम zero, ये non-negative restrictions हैं। ऐसे constraints में किसी function को maximise या minimise करने वाला problem optimisation problem है।",
+          "show": "Constraints,  *non-negative restrictions*"
+        },
+        {
+          "say": "Linear programming problem ऐसा optimisation problem है जिसमें objective और constraints सब linear हों, और variables non-negative। Linear यानी हर relation linear है; programming यानी action का एक plan ढूँढना।",
+          "show": "Linear + a plan = *linear programming*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The feasible region",
+      "data": {
+        "view": [
+          1180,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                430.3
+              ],
+              [
+                714.0,
+                430.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                730.0,
+                430.3
+              ],
+              [
+                714.0,
+                438.3
+              ],
+              [
+                714.0,
+                422.3
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                181.1,
+                460.0
+              ],
+              [
+                181.1,
+                26.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                181.1,
+                10.0
+              ],
+              [
+                189.1,
+                26.0
+              ],
+              [
+                173.1,
+                26.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 730.0,
+            "y": 470.3,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 167.1,
+            "y": 26.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                258.9,
+                423.3
+              ],
+              [
+                258.9,
+                437.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 258.9,
+            "y": 460.3,
+            "t": "10",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                336.7,
+                423.3
+              ],
+              [
+                336.7,
+                437.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 336.7,
+            "y": 460.3,
+            "t": "20",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                492.2,
+                423.3
+              ],
+              [
+                492.2,
+                437.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 492.2,
+            "y": 460.3,
+            "t": "40",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                647.8,
+                423.3
+              ],
+              [
+                647.8,
+                437.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 647.8,
+            "y": 460.3,
+            "t": "60",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                356.2
+              ],
+              [
+                188.1,
+                356.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 364.2,
+            "t": "20",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                282.1
+              ],
+              [
+                188.1,
+                282.1
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 290.1,
+            "t": "40",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                207.9
+              ],
+              [
+                188.1,
+                207.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 215.9,
+            "t": "60",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                133.8
+              ],
+              [
+                188.1,
+                133.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 141.8,
+            "t": "80",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                174.1,
+                59.7
+              ],
+              [
+                188.1,
+                59.7
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 67.7,
+            "t": "100",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                349.1,
+                460.0
+              ],
+              [
+                168.7,
+                30.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 237.8,
+            "y": 156.0,
+            "t": "5x + y = 100",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                193.1
+              ],
+              [
+                710.0,
+                460.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 517.8,
+            "y": 363.6,
+            "t": "x + y = 60",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                181.1,
+                430.3
+              ],
+              [
+                336.7,
+                430.3
+              ],
+              [
+                258.9,
+                245.0
+              ],
+              [
+                181.1,
+                207.9
+              ]
+            ],
+            "fill": "#ffcc3355",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 181.1,
+            "y": 430.3,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 169.1,
+            "y": 460.3,
+            "t": "O",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 336.7,
+            "y": 430.3,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 344.7,
+            "y": 418.3,
+            "t": "A",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 258.9,
+            "y": 245.0,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 274.9,
+            "y": 239.0,
+            "t": "B",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 181.1,
+            "y": 207.9,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 193.1,
+            "y": 193.9,
+            "t": "C",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 258.9,
+            "y": 245.0,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 10
+          },
+          {
+            "k": "dot",
+            "x": 375.6,
+            "y": 282.1,
+            "color": "#ff6b6b",
+            "line": 2,
+            "r": 10
+          },
+          {
+            "k": "text",
+            "x": 389.6,
+            "y": 282.1,
+            "t": "(25, 40)",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 140,
+            "t": "Feasible:",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 180,
+            "t": "(10, 50), (0, 60), (20, 0)",
+            "color": "#e8ecff",
+            "size": 24,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 250,
+            "t": "Infeasible:",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 290,
+            "t": "(25, 40)",
+            "color": "#e8ecff",
+            "size": 24,
+            "line": 2,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Corners: O(0, 0),  A(20, 0),  B(10, 50),  C(0, 60)",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब constraints का graph बनाओ। Lines five x plus y equals hundred और x plus y equals sixty खींचो।",
+          "show": "Draw the *boundary lines*"
+        },
+        {
+          "say": "सारे constraints का common region, x और y कम से कम zero समेत, shaded region O A B C है। इसे feasible region कहते हैं; बाहर का सब infeasible region है।",
+          "show": "Feasible region *OABC*",
+          "tone": "key"
+        },
+        {
+          "say": "इसके अंदर या boundary पर हर point एक feasible solution है, जैसे ten, fifty, या zero, sixty, या twenty, zero। बाहर का point, जैसे twenty five, forty, infeasible solution है: वो कोई constraint तोड़ता है।",
+          "show": "(25, 40): *infeasible*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Testing two plans",
+      "data": {
+        "headers": [
+          "Plan (x, y)",
+          "5x + y ≤ 100",
+          "x + y ≤ 60",
+          "Result"
+        ],
+        "rows": [
+          [
+            "(10, 50)",
+            "100 ✓",
+            "60 ✓",
+            "feasible"
+          ],
+          [
+            "(25, 40)",
+            "165 ✗",
+            "65 ✗",
+            "infeasible"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो plans हाथ से check करें। दस tables और पचास chairs: five गुणा ten plus fifty ठीक सौ है, और ten plus fifty ठीक साठ। दोनों constraints पूरे, तो ये feasible है।",
+          "show": "(10, 50): *both hold*"
+        },
+        {
+          "say": "पच्चीस tables और चालीस chairs: five गुणा twenty five plus forty है एक सौ पैंसठ, सौ से ज़्यादा, और पैंसठ pieces साठ वाले store में नहीं समाएँगे। ये दोनों constraints तोड़ता है, तो infeasible है।",
+          "show": "(25, 40): 165 > 100  ✗",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Which point is best?",
+      "data": {
+        "headers": [
+          "Term",
+          "Meaning"
+        ],
+        "rows": [
+          [
+            "Feasible region",
+            "common region of all constraints"
+          ],
+          [
+            "Feasible solution",
+            "any point in it or on its boundary"
+          ],
+          [
+            "Infeasible solution",
+            "a point outside it"
+          ],
+          [
+            "Optimal solution",
+            "a feasible point giving max or min Z"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Feasible region का वो point जो objective function की optimal value देता है, maximum या minimum, optimal solution कहलाता है।",
+          "show": "Optimal solution",
+          "tone": "key"
+        },
+        {
+          "say": "पर feasible region में अनगिनत points हैं। सबको test नहीं कर सकते। अगला lesson shortcut दिखाता है: region के corners ही काफ़ी हैं।",
+          "show": "Infinitely many points… *check the corners*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Decision variables: x, y ≥ 0",
+          "Objective: Z = ax + by",
+          "Constraints: linear inequalities",
+          "Feasible region: common to all constraints",
+          "Optimal solution: gives max or min Z"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Decision variables के नाम रखो, maximise या minimise करने के लिए linear objective function लिखो, और non-negative restrictions के साथ linear constraints list करो। इनका graph बनाओ: common region feasible region है, और उसमें सबसे अच्छा point optimal solution है।",
+          "show": "Variables, objective, *constraints*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: corner point method, जो dealer का problem और भी बहुत कुछ solve करता है।",
+          "show": "Next: *corner point method*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-12-01-EN"
+}

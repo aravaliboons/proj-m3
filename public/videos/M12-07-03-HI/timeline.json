@@ -1,0 +1,563 @@
+{
+  "id": "M12-07-03-HI",
+  "format": "long",
+  "title": "छह formula cards, हर x² ± a² integral हल: Special Integrals",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Integrals (lemh201, Reprint 2026-27): 7.4 integrals of some particular functions: (1) int dx/(x^2 - a^2) = 1/(2a) log|(x - a)/(x + a)| + C; (2) int dx/(a^2 - x^2) = 1/(2a) log|(a + x)/(a - x)| + C; (3) int dx/(x^2 + a^2) = (1/a) tan^-1(x/a) + C; (4) int dx/sqrt(x^2 - a^2) = log|x + sqrt(x^2 - a^2)| + C; (5) int dx/sqrt(a^2 - x^2) = sin^-1(x/a) + C; (6) int dx/sqrt(x^2 + a^2) = log|x + sqrt(x^2 + a^2)| + C; proofs: (1) 1/(x^2 - a^2) = 1/(2a)[1/(x - a) - 1/(x + a)]; (3) x = a tan theta; (4) x = a sec theta; (5) x = a sin theta; (6) x = a tan theta; (7) ax^2 + bx + c = a[(x + b/2a)^2 + (c/a - b^2/4a^2)], put x + b/2a = t; (9) px + q = A d/dx(ax^2 + bx + c) + B = A(2ax + b) + B, equate coefficients; Example 8: (i) int dx/(x^2 - 16) = 1/8 log|(x - 4)/(x + 4)| + C; (ii) int dx/sqrt(2x - x^2): x - 1 = t, sin^-1(x - 1) + C; Example 9: (i) x^2 - 6x + 13 = (x - 3)^2 + 2^2: 1/2 tan^-1((x - 3)/2) + C; (ii) int dx/(3x^2 + 13x - 10) = 1/17 log|(3x - 2)/(x + 5)| + C; Example 10(i): int (x + 2)/(2x^2 + 6x + 5) dx: x + 2 = A(4x + 6) + B, A = 1/4, B = 1/2: 1/4 log|2x^2 + 6x + 5| + 1/2 tan^-1(2x + 3) + C"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Six cards to keep",
+      "data": {
+        "emoji": "🃏"
+      },
+      "lines": [
+        {
+          "say": "एक by x square minus sixteen, या एक by root of two x minus x square जैसे integrals बार-बार आते हैं। छह formula cards इन सबको तोड़ देते हैं। कौन से छह?",
+          "show": "Six cards, *many integrals*",
+          "tone": "question",
+          "audio": "videos/M12-07-03-HI/audio/s00_l00.mp3",
+          "seconds": 15.024
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: x square plus या minus a square पर बने special integrals, और दूसरे integrals को इन forms में कैसे लाएँ।",
+          "show": "*Special* integrals",
+          "audio": "videos/M12-07-03-HI/audio/s00_l01.mp3",
+          "seconds": 13.536
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The six formula cards",
+      "data": {
+        "view": [
+          1120,
+          540
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                20
+              ],
+              [
+                540,
+                20
+              ],
+              [
+                540,
+                170
+              ],
+              [
+                20,
+                170
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 80,
+            "t": "∫ dx / (x² − a²)",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 135,
+            "t": "= (1/2a) log |(x − a)/(x + a)| + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                195
+              ],
+              [
+                540,
+                195
+              ],
+              [
+                540,
+                345
+              ],
+              [
+                20,
+                345
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 255,
+            "t": "∫ dx / (a² − x²)",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 310,
+            "t": "= (1/2a) log |(a + x)/(a − x)| + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                370
+              ],
+              [
+                540,
+                370
+              ],
+              [
+                540,
+                520
+              ],
+              [
+                20,
+                520
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 430,
+            "t": "∫ dx / (x² + a²)",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 485,
+            "t": "= (1/a) tan⁻¹(x/a) + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                20
+              ],
+              [
+                1100,
+                20
+              ],
+              [
+                1100,
+                170
+              ],
+              [
+                580,
+                170
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 80,
+            "t": "∫ dx / √(x² − a²)",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 135,
+            "t": "= log |x + √(x² − a²)| + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                195
+              ],
+              [
+                1100,
+                195
+              ],
+              [
+                1100,
+                345
+              ],
+              [
+                580,
+                345
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 255,
+            "t": "∫ dx / √(a² − x²)",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 310,
+            "t": "= sin⁻¹(x/a) + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                370
+              ],
+              [
+                1100,
+                370
+              ],
+              [
+                1100,
+                520
+              ],
+              [
+                580,
+                520
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 430,
+            "t": "∫ dx / √(x² + a²)",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 485,
+            "t": "= log |x + √(x² + a²)| + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "तीन बिना square root के: एक by x square minus a square, एक by a square minus x square, और एक by x square plus a square। पहले दो logs देते हैं, और तीसरा देता है एक by a, tan inverse x by a।",
+          "show": "No root: *logs* and *tan⁻¹*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-HI/audio/s01_l00.mp3",
+          "seconds": 18.984
+        },
+        {
+          "say": "तीन square root वाले: एक by root x square minus a square, और एक by root x square plus a square, दोनों देते हैं x plus root का log। एक by root a square minus x square देता है sine inverse x by a।",
+          "show": "With roots: *logs* and *sin⁻¹*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-HI/audio/s01_l01.mp3",
+          "seconds": 18.792
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Where they come from",
+      "data": {
+        "bullets": [
+          "1/(x² − a²) = (1/2a) [1/(x − a) − 1/(x + a)]",
+          "x = a tan θ:  ∫ dx/(x² + a²) = θ/a + C",
+          "x = a sin θ:  sin⁻¹(x/a)",
+          "x = a sec θ, a tan θ:  the two root-log cards"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये सच क्यों हैं? पहले के लिए fraction तोड़ो: एक by x square minus a square बराबर एक by two a, into, एक by x minus a, minus एक by x plus a। हर टुकड़ा log में integrate होता है।",
+          "show": "Split into *two simple fractions*",
+          "audio": "videos/M12-07-03-HI/audio/s02_l00.mp3",
+          "seconds": 17.16
+        },
+        {
+          "say": "बाकियों के लिए trig substitution काम करता है। एक by x square plus a square में x equals a tan theta रखो: d x है a sec square theta d theta, sec square cancel हो जाता है, और मिलता है theta by a, यानी एक by a, tan inverse x by a।",
+          "show": "x = a tan θ  ⇒  *(1/a) tan⁻¹(x/a)*",
+          "audio": "videos/M12-07-03-HI/audio/s02_l01.mp3",
+          "seconds": 20.304
+        },
+        {
+          "say": "ऐसे ही, x equals a sine theta से sine inverse वाला card मिलता है, और x equals a sec theta या a tan theta से दोनों root-log cards।",
+          "show": "x = a sin θ,  a sec θ",
+          "audio": "videos/M12-07-03-HI/audio/s02_l02.mp3",
+          "seconds": 10.92
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Straight onto a card",
+      "data": {
+        "headers": [
+          "Integral",
+          "Rewrite",
+          "Answer (+ C)"
+        ],
+        "rows": [
+          [
+            "∫ dx / (x² − 16)",
+            "x² − 4²",
+            "⅛ log |(x − 4)/(x + 4)|"
+          ],
+          [
+            "∫ dx / √(2x − x²)",
+            "1 − (x − 1)²",
+            "sin⁻¹(x − 1)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब इन्हें use करो। एक by x square minus sixteen पहला card है, a equals चार के साथ: one eighth log of mod x minus four by x plus four, plus C।",
+          "show": "a = 4:  *⅛ log|(x − 4)/(x + 4)|*",
+          "audio": "videos/M12-07-03-HI/audio/s03_l00.mp3",
+          "seconds": 13.416
+        },
+        {
+          "say": "एक by root of two x minus x square को थोड़ा दोबारा लिखना पड़ता है: two x minus x square बराबर एक minus, x minus one का square। t equals x minus one रखो, और sine inverse card देता है sine inverse of x minus one, plus C।",
+          "show": "2x − x² = 1 − (x − 1)²",
+          "audio": "videos/M12-07-03-HI/audio/s03_l01.mp3",
+          "seconds": 19.608
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Complete the square",
+      "data": {
+        "steps": [
+          {
+            "text": "x² − 6x + 13",
+            "line": 1
+          },
+          {
+            "text": "(x − 3)² + 2²",
+            "via": "complete",
+            "line": 1
+          },
+          {
+            "text": "t = x − 3",
+            "line": 2
+          },
+          {
+            "text": "½ tan⁻¹((x − 3)/2)",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quadratic denominator के लिए square complete करो। General में, a x square plus b x plus c बराबर a into, x plus b by two a का square, plus c by a minus b square by four a square। फिर t equals x plus b by two a रखो।",
+          "show": "Complete the *square*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-HI/audio/s04_l00.mp3",
+          "seconds": 20.592
+        },
+        {
+          "say": "एक by x square minus six x plus thirteen करके देखो। यहाँ x square minus six x plus thirteen बराबर x minus three का square, plus two square।",
+          "show": "(x − 3)² + 2²",
+          "audio": "videos/M12-07-03-HI/audio/s04_l01.mp3",
+          "seconds": 12.48
+        },
+        {
+          "say": "t equals x minus three के साथ, a equals दो वाला tan inverse card देता है: half tan inverse of x minus three by two, plus C।",
+          "show": "= *½ tan⁻¹((x − 3)/2) + C*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-HI/audio/s04_l02.mp3",
+          "seconds": 12.0
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "When the square gives a minus",
+      "data": {
+        "bullets": [
+          "3x² + 13x − 10 = 3[(x + 13/6)² − (17/6)²]",
+          "First card with a = 17/6",
+          "∫ dx/(3x² + 13x − 10) = (1/17) log|(3x − 2)/(x + 5)| + C"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "कभी-कभी completed square में minus sign बचता है। Three x square plus thirteen x minus ten के लिए, three बाहर निकालो: x plus thirteen by six का square, minus seventeen by six का square।",
+          "show": "(x + 13/6)² − (17/6)²",
+          "audio": "videos/M12-07-03-HI/audio/s05_l00.mp3",
+          "seconds": 15.936
+        },
+        {
+          "say": "ये पहले card से match करता है, और simplify करने के बाद, एक by three x square plus thirteen x minus ten का integral है one seventeenth log of mod three x minus two by x plus five, plus C।",
+          "show": "= *(1/17) log|(3x − 2)/(x + 5)|*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-HI/audio/s05_l01.mp3",
+          "seconds": 16.368
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "A linear top",
+      "data": {
+        "bullets": [
+          "x + 2 = A(4x + 6) + B  ⇒  A = ¼,  B = ½",
+          "¼ ∫ (4x + 6)/(2x² + 6x + 5) dx = ¼ log|2x² + 6x + 5|",
+          "½ ∫ dx/(2x² + 6x + 5) = ½ tan⁻¹(2x + 3)"
+        ],
+        "bulletLines": [
+          0,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर ऊपर linear हो, जैसे x plus two by two x square plus six x plus five, तो ऊपर वाले को लिखो A into नीचे वाले का derivative, plus B। यहाँ x plus two बराबर A into four x plus six, plus B।",
+          "show": "x + 2 = A(4x + 6) + B",
+          "audio": "videos/M12-07-03-HI/audio/s06_l00.mp3",
+          "seconds": 15.72
+        },
+        {
+          "say": "Coefficients match करो: four A बराबर एक और six A plus B बराबर दो, तो A है एक quarter और B है half।",
+          "show": "A = ¼,  B = ½",
+          "audio": "videos/M12-07-03-HI/audio/s06_l01.mp3",
+          "seconds": 8.52
+        },
+        {
+          "say": "A वाला हिस्सा log में integrate होता है, और B वाला हिस्सा square complete करके tan inverse card बनता है। Answer: a quarter log of mod two x square plus six x plus five, plus half tan inverse of two x plus three, plus C।",
+          "show": "¼ log|…| + *½ tan⁻¹(2x + 3)*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-HI/audio/s06_l02.mp3",
+          "seconds": 19.728
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "dx/(x² + a²) → (1/a) tan⁻¹(x/a)",
+          "dx/√(a² − x²) → sin⁻¹(x/a)",
+          "Quadratic: complete the square first",
+          "px + q = A·(derivative of bottom) + B"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। छह formula cards x square plus या minus a square को cover करते हैं, square root के साथ और बिना: logs, tan inverse और sine inverse। इन्हें use करने के लिए quadratic में square complete करो, t substitute करो, और card match करो। ऊपर linear term हो, तो उसे नीचे वाले के derivative का multiple plus एक constant में तोड़ो।",
+          "show": "Complete the square, *match a card*",
+          "tone": "quick",
+          "audio": "videos/M12-07-03-HI/audio/s07_l00.mp3",
+          "seconds": 24.456
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: partial fractions से rational functions को आसान टुकड़ों में तोड़ना।",
+          "show": "Next: *partial fractions*",
+          "audio": "videos/M12-07-03-HI/audio/s08_l00.mp3",
+          "seconds": 5.664
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-07-03-HI/audio/s08_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-07-03-EN"
+}

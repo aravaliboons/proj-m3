@@ -1,0 +1,1187 @@
+{
+  "id": "M12-10-04-HI",
+  "format": "long",
+  "title": "दो vectors दो, तीसरा दोनों पर खड़ा मिलेगा: Cross product",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Vector Algebra (lemh204, Reprint 2026-27): 10.6.3: right handed rectangular coordinate system: when the positive x-axis is rotated counterclockwise into the positive y-axis, a right handed (standard) screw advances in the direction of the positive z-axis; thumb of the right hand points along +z when the fingers curl from +x toward +y; Definition 3: a x b = |a||b| sin theta n-hat, 0 <= theta <= pi, n-hat a unit vector perpendicular to both a and b such that a, b, n-hat form a right handed system; if a = 0 or b = 0, a x b = 0; observations: a x b is a vector; for nonzero a, b: a x b = 0 iff a and b are parallel (collinear); a x a = 0, a x (-a) = 0; theta = pi/2: |a x b| = |a||b|; i x i = j x j = k x k = 0, i x j = k, j x k = i, k x i = j; sin theta = |a x b|/(|a||b|); not commutative: a x b = -(b x a); j x i = -k, k x j = -i, i x k = -j; area of triangle with adjacent sides a, b = (1/2)|a x b| (1/2 AB . CD, CD = |b| sin theta); area of parallelogram with adjacent sides a, b = |a x b| (AB . DE); distributive; component form a x b = determinant |i j k; a1 a2 a3; b1 b2 b3| = (a2b3 - a3b2) i - (a1b3 - a3b1) j + (a1b2 - a2b1) k",
+    "Example 22: a = 2i + j + 3k, b = 3i + 5j - 2k: a x b = i(-2 - 15) - (-4 - 9) j + (10 - 3) k = -17i + 13j + 7k, |a x b| = sqrt507; Example 24: A(1, 1, 1), B(1, 2, 3), C(2, 3, 1): AB = j + 2k, AC = i + 2j, AB x AC = -4i + 2j - k, |AB x AC| = sqrt21, area = (1/2) sqrt21; Example 25: parallelogram with adjacent sides 3i + j + 4k and i - j + k: a x b = 5i + j - 4k, |a x b| = sqrt42, area = sqrt42"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Perpendicular to both",
+      "data": {
+        "emoji": "✋"
+      },
+      "lines": [
+        {
+          "say": "मुझे दो vectors दो, और मैं तुम्हें एक तीसरा दूँगा जो दोनों के right angle पर खड़ा है, और जिसकी length उन दोनों से बने area के बराबर है। कैसे? Cross product से।",
+          "show": "A vector *⊥ to both*",
+          "tone": "question",
+          "audio": "videos/M12-10-04-HI/audio/s00_l00.mp3",
+          "seconds": 14.256
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: vector product, जिसे cross product भी कहते हैं। Right hand rule, determinant वाला shortcut, और triangles और parallelograms के areas।",
+          "show": "The *cross product*",
+          "audio": "videos/M12-10-04-HI/audio/s00_l01.mp3",
+          "seconds": 16.44
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A right handed system",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                360.0,
+                330.0
+              ],
+              [
+                275.7,
+                400.7
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                263.5,
+                411.0
+              ],
+              [
+                270.6,
+                394.6
+              ],
+              [
+                280.9,
+                406.8
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 243.5,
+            "y": 437.0,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360.0,
+                330.0
+              ],
+              [
+                666.0,
+                330.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                682.0,
+                330.0
+              ],
+              [
+                666.0,
+                338.0
+              ],
+              [
+                666.0,
+                322.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 704.0,
+            "y": 340.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360.0,
+                330.0
+              ],
+              [
+                360.0,
+                94.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                360.0,
+                78.0
+              ],
+              [
+                368.0,
+                94.0
+              ],
+              [
+                352.0,
+                94.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 378.0,
+            "y": 78.0,
+            "t": "z",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                326.8,
+                370.1
+              ],
+              [
+                332.7,
+                369.8
+              ],
+              [
+                338.6,
+                369.3
+              ],
+              [
+                344.5,
+                368.7
+              ],
+              [
+                350.6,
+                368.1
+              ],
+              [
+                356.6,
+                367.3
+              ],
+              [
+                362.7,
+                366.4
+              ],
+              [
+                368.7,
+                365.4
+              ],
+              [
+                374.7,
+                364.3
+              ],
+              [
+                380.7,
+                363.2
+              ],
+              [
+                386.6,
+                361.9
+              ],
+              [
+                392.5,
+                360.6
+              ],
+              [
+                398.2,
+                359.1
+              ],
+              [
+                403.9,
+                357.6
+              ],
+              [
+                409.4,
+                356.0
+              ],
+              [
+                414.8,
+                354.4
+              ],
+              [
+                420.1,
+                352.6
+              ],
+              [
+                425.1,
+                350.9
+              ],
+              [
+                430.1,
+                349.0
+              ],
+              [
+                434.8,
+                347.1
+              ],
+              [
+                439.3,
+                345.2
+              ],
+              [
+                443.6,
+                343.2
+              ],
+              [
+                447.6,
+                341.2
+              ],
+              [
+                451.5,
+                339.1
+              ],
+              [
+                455.0,
+                337.0
+              ],
+              [
+                458.3,
+                334.9
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                455.0,
+                337.0
+              ],
+              [
+                450.7,
+                339.1
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                466.9,
+                331.3
+              ],
+              [
+                454.5,
+                347.2
+              ],
+              [
+                446.8,
+                331.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                360.0,
+                309.0
+              ],
+              [
+                360.0,
+                168.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 8,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                360.0,
+                148.0
+              ],
+              [
+                370.0,
+                168.0
+              ],
+              [
+                350.0,
+                168.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 180,
+            "t": "Turn x into y,",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 230,
+            "t": "a right handed screw",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 280,
+            "t": "moves along +z",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "हम right handed coordinate system use करते हैं। Right hand की उँगलियाँ positive x-axis से positive y-axis की ओर मोड़ो: अँगूठा positive z-axis की ओर रहता है।",
+          "show": "Fingers x → y,  *thumb +z*",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s01_l00.mp3",
+          "seconds": 14.952
+        },
+        {
+          "say": "इसी तरह, अगर positive x-axis को counterclockwise घुमाकर positive y-axis पर लाएँ, तो right handed screw positive z-axis की direction में आगे बढ़ता है।",
+          "show": "Screw advances along *+z*",
+          "audio": "videos/M12-10-04-HI/audio/s01_l01.mp3",
+          "seconds": 11.904
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Defining the cross product",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                300.0
+              ],
+              [
+                615.0,
+                300.0
+              ],
+              [
+                657.1,
+                415.7
+              ],
+              [
+                372.1,
+                415.7
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff55",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                300.0
+              ],
+              [
+                595.0,
+                300.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                615.0,
+                300.0
+              ],
+              [
+                595.0,
+                310.0
+              ],
+              [
+                595.0,
+                290.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 472.5,
+            "y": 282.0,
+            "t": "a",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                300.0
+              ],
+              [
+                365.3,
+                396.9
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                372.1,
+                415.7
+              ],
+              [
+                355.9,
+                400.3
+              ],
+              [
+                374.7,
+                393.5
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 327.1,
+            "y": 379.9,
+            "t": "b",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 390.0,
+            "y": 344.0,
+            "t": "θ",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                300.0
+              ],
+              [
+                330.0,
+                110.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330.0,
+                90.0
+              ],
+              [
+                340.0,
+                110.0
+              ],
+              [
+                320.0,
+                110.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 344.0,
+            "y": 100.0,
+            "t": "n",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 160,
+            "t": "a × b = |a| |b| sin θ n",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 215,
+            "t": "n: unit vector ⊥ a and b",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 255,
+            "t": "a, b, n: right handed",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 590,
+            "y": 320,
+            "t": "a or b = 0:  a × b = 0",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो a और b nonzero vectors हैं, जिनके बीच angle theta है, zero से pi तक।",
+          "show": "Angle θ between a and b",
+          "audio": "videos/M12-10-04-HI/audio/s02_l00.mp3",
+          "seconds": 7.2
+        },
+        {
+          "say": "इनका vector product, a cross b, है mod a mod b sine theta, गुणा n hat। यहाँ n hat a और b दोनों के perpendicular एक unit vector है, ऐसे चुना हुआ कि a, b और n hat एक right handed system बनाएँ।",
+          "show": "a × b = |a| |b| sin θ n",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s02_l01.mp3",
+          "seconds": 18.0
+        },
+        {
+          "say": "अगर a या b में से कोई zero vector है, तो a cross b को zero vector define करते हैं।",
+          "show": "Zero vector: a × b = 0",
+          "audio": "videos/M12-10-04-HI/audio/s02_l02.mp3",
+          "seconds": 7.296
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What the cross product tells us",
+      "data": {
+        "headers": [
+          "Case",
+          "a × b"
+        ],
+        "rows": [
+          [
+            "a ∥ b  (θ = 0 or π)",
+            "0"
+          ],
+          [
+            "a × a",
+            "0"
+          ],
+          [
+            "θ = π/2",
+            "length |a| |b|"
+          ],
+          [
+            "b × a",
+            "−(a × b)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "a cross b एक vector है, number नहीं। Nonzero vectors के लिए ये ठीक तब zero है जब a और b parallel हों, क्योंकि sine zero या sine pi zero है। ख़ासकर a cross a zero है।",
+          "show": "a × b = 0  ⇔  *parallel*",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s03_l00.mp3",
+          "seconds": 17.736
+        },
+        {
+          "say": "जब angle ninety degree हो, तो इसकी length पूरी mod a mod b होती है। और sine theta equals mod a cross b over mod a mod b।",
+          "show": "θ = π/2:  |a × b| = |a| |b|",
+          "audio": "videos/M12-10-04-HI/audio/s03_l01.mp3",
+          "seconds": 11.04
+        },
+        {
+          "say": "ध्यान दो: ये commutative नहीं है। Order बदलने से n hat दूसरी तरफ़ पलट जाता है, तो b cross a equals minus a cross b।",
+          "show": "b × a = −(a × b)",
+          "tone": "emph",
+          "audio": "videos/M12-10-04-HI/audio/s03_l02.mp3",
+          "seconds": 11.568
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Cross products of i, j, k",
+      "data": {
+        "headers": [
+          "×",
+          "i",
+          "j",
+          "k"
+        ],
+        "rows": [
+          [
+            "i",
+            "0",
+            "k",
+            "−j"
+          ],
+          [
+            "j",
+            "−k",
+            "0",
+            "i"
+          ],
+          [
+            "k",
+            "j",
+            "−i",
+            "0"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ],
+        "footer": "row × column"
+      },
+      "lines": [
+        {
+          "say": "Unit vectors के लिए: i cross i, j cross j और k cross k सब zero हैं। क्रम से घूमो, तो i cross j है k, j cross k है i, और k cross i है j। Order उल्टा करो तो minus sign आता है: j cross i है minus k।",
+          "show": "i × j = k,   j × i = −k",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s04_l00.mp3",
+          "seconds": 21.84
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The determinant shortcut",
+      "data": {
+        "headers": [
+          "i",
+          "j",
+          "k"
+        ],
+        "rows": [
+          [
+            "a₁",
+            "a₂",
+            "a₃"
+          ],
+          [
+            "b₁",
+            "b₂",
+            "b₃"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0
+        ],
+        "footer": "(a₂b₃ − a₃b₂) i − (a₁b₃ − a₃b₁) j + (a₁b₂ − a₂b₁) k",
+        "footerLine": 1
+      },
+      "lines": [
+        {
+          "say": "a equals a one i plus a two j plus a three k, और b equals b one i plus b two j plus b three k के लिए, इन rules से गुणा खोलो। Result को determinant की तरह लिख सकते हैं: पहली row में i, j, k, दूसरी में a के components, और तीसरी में b के।",
+          "show": "a × b = *determinant*",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s05_l00.mp3",
+          "seconds": 21.408
+        },
+        {
+          "say": "पहली row के along expand करो: a two b three minus a three b two, गुणा i; minus, a one b three minus a three b one, गुणा j; plus a one b two minus a two b one, गुणा k।",
+          "show": "Expand along the *first row*",
+          "audio": "videos/M12-10-04-HI/audio/s05_l01.mp3",
+          "seconds": 13.224
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Areas from the cross product",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180,
+                410
+              ],
+              [
+                620,
+                410
+              ],
+              [
+                810,
+                170
+              ],
+              [
+                370,
+                170
+              ]
+            ],
+            "fill": "#7ee78722",
+            "stroke": "#7ee78788",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                410
+              ],
+              [
+                600.0,
+                410.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                410
+              ],
+              [
+                600.0,
+                420.0
+              ],
+              [
+                600.0,
+                400.0
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 400.0,
+            "y": 452.0,
+            "t": "a",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                180,
+                410
+              ],
+              [
+                357.6,
+                185.7
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                370,
+                170
+              ],
+              [
+                365.4,
+                191.9
+              ],
+              [
+                349.7,
+                179.5
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 245.0,
+            "y": 290.0,
+            "t": "b",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                370,
+                170
+              ],
+              [
+                370,
+                410
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 3,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 382,
+            "y": 300,
+            "t": "|b| sin θ",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "arc",
+            "cx": 180,
+            "cy": 410,
+            "r": 60,
+            "a0": 0,
+            "a1": -51.63251461513847,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 252,
+            "y": 394,
+            "t": "θ",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180,
+                410
+              ],
+              [
+                620,
+                410
+              ],
+              [
+                370,
+                170
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 90,
+            "t": "Parallelogram: |a × b|",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 470,
+            "t": "Triangle: ½ |a × b|",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर a और b एक parallelogram की adjacent sides हैं, तो उसकी height mod b sine theta है, तो area है mod a गुणा mod b sine theta: यानी mod a cross b।",
+          "show": "Parallelogram: *|a × b|*",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s06_l00.mp3",
+          "seconds": 13.704
+        },
+        {
+          "say": "Adjacent sides a और b वाला triangle उस parallelogram का आधा है, तो उसका area है mod a cross b का आधा।",
+          "show": "Triangle: *½ |a × b|*",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s06_l01.mp3",
+          "seconds": 9.792
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: compute a cross b",
+      "data": {
+        "bullets": [
+          "a = 2i + j + 3k,   b = 3i + 5j − 2k",
+          "i(−2 − 15) − j(−4 − 9) + k(10 − 3)",
+          "= −17i + 13j + 7k",
+          "|a × b| = √(289 + 169 + 49) = √507"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "a equals two i plus j plus three k, और b equals three i plus five j minus two k के लिए mod a cross b निकालो। Determinant से: i वाला हिस्सा है minus two minus fifteen, यानी minus seventeen; j वाला हिस्सा है minus, minus four minus nine, यानी plus thirteen; k वाला हिस्सा है ten minus three, seven।",
+          "show": "a × b = −17i + 13j + 7k",
+          "audio": "videos/M12-10-04-HI/audio/s07_l00.mp3",
+          "seconds": 24.24
+        },
+        {
+          "say": "तो a cross b है minus seventeen i plus thirteen j plus seven k, और इसकी length है two eighty nine plus one sixty nine plus forty nine का square root: root five hundred and seven।",
+          "show": "|a × b| = *√507*",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s07_l01.mp3",
+          "seconds": 14.952
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: area of a triangle",
+      "data": {
+        "bullets": [
+          "A(1, 1, 1),  B(1, 2, 3),  C(2, 3, 1)",
+          "AB × AC = −4i + 2j − k",
+          "|AB × AC| = √(16 + 4 + 1) = √21",
+          "Area = ½ √21"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Vertices A, one, one, one; B, one, two, three; और C, two, three, one वाले triangle का area निकालो। A से दो sides लो: A B है j plus two k, और A C है i plus two j।",
+          "show": "AB = j + 2k,   AC = i + 2j",
+          "audio": "videos/M12-10-04-HI/audio/s08_l00.mp3",
+          "seconds": 15.408
+        },
+        {
+          "say": "इनका cross product है minus four i plus two j minus k, length root of sixteen plus four plus one, यानी root twenty one। तो area है root twenty one का आधा।",
+          "show": "Area = *½ √21*",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s08_l01.mp3",
+          "seconds": 14.352
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: area of a parallelogram",
+      "data": {
+        "bullets": [
+          "a = 3i + j + 4k,   b = i − j + k",
+          "a × b = 5i + j − 4k",
+          "Area = |a × b| = √(25 + 1 + 16) = √42"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Adjacent sides three i plus j plus four k, और i minus j plus k वाले parallelogram का area निकालो। इनका cross product है five i plus j minus four k।",
+          "show": "a × b = 5i + j − 4k",
+          "audio": "videos/M12-10-04-HI/audio/s09_l00.mp3",
+          "seconds": 13.392
+        },
+        {
+          "say": "इसकी length है twenty five plus one plus sixteen का square root, root forty two। यही area है।",
+          "show": "Area = *√42*",
+          "tone": "key",
+          "audio": "videos/M12-10-04-HI/audio/s09_l01.mp3",
+          "seconds": 10.104
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "a × b = |a| |b| sin θ n",
+          "a × b = 0  ⇔  parallel;   b × a = −(a × b)",
+          "i × j = k,  j × k = i,  k × i = j",
+          "Parallelogram |a × b|;  triangle ½ |a × b|"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. a cross b equals mod a mod b sine theta n hat, एक vector जो दोनों के perpendicular है, right hand rule के हिसाब से। Parallel vectors के लिए ये zero है और order बदलने पर sign बदलता है। इसे determinant से निकालो, और इसकी length areas के लिए use करो: parallelogram के लिए पूरी length, triangle के लिए आधी।",
+          "show": "Cross product: *a vector*",
+          "tone": "quick",
+          "audio": "videos/M12-10-04-HI/audio/s10_l00.mp3",
+          "seconds": 24.696
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: vectors से space में lines describe करेंगे, उनके direction cosines से शुरू करके।",
+          "show": "Next: *lines in space*",
+          "audio": "videos/M12-10-04-HI/audio/s11_l00.mp3",
+          "seconds": 7.032
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-10-04-HI/audio/s11_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-10-04-EN"
+}

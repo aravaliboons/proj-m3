@@ -1,0 +1,323 @@
+{
+  "id": "M12-07-05-HI",
+  "format": "long",
+  "title": "x cos x पर कोई card नहीं चलता? Integration by Parts",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Integrals (lemh201, Reprint 2026-27): 7.6 integration by parts: d/dx(uv) = u dv/dx + v du/dx; integrating, uv = int u dv/dx dx + int v du/dx dx, so int u dv/dx dx = uv - int v du/dx dx; with u = f(x), dv/dx = g(x): int f g dx = f int g dx - int [f' int g dx] dx; 'integral of the product of two functions = (first function) x (integral of the second function) - integral of [(differential coefficient of the first function) x (integral of the second function)]'; Example 17: int x cos x dx = x sin x + cos x + C; taking cos x as first gives (cos x) x^2/2 + int sin x x^2/2 dx, more complicated, so the choice matters; remark (ii): no constant needed in the integral of the second function; remark (iii): usually a power of x or a polynomial is taken as the first function, but inverse trigonometric or logarithmic functions are taken as first; Example 18: int log x dx = x log x - x + C (second function 1); Example 19: int x e^x dx = x e^x - e^x + C; Example 20: int x sin^-1 x/sqrt(1 - x^2) dx with sin^-1 x as first function; Example 21: int e^x sin x dx: I = -e^x cos x + e^x sin x - I, I = e^x (sin x - cos x)/2 + C; 7.6.1: int e^x [f(x) + f'(x)] dx = e^x f(x) + C; Example 22: (i) int e^x (tan^-1 x + 1/(1 + x^2)) dx = e^x tan^-1 x + C; (ii) int (x^2 + 1) e^x/(x + 1)^2 dx = e^x [(x - 1)/(x + 1) + 2/(x + 1)^2], f = (x - 1)/(x + 1), f' = 2/(x + 1)^2, answer (x - 1)/(x + 1) e^x + C"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A product to undo",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "x cos x को integrate करके देखो। कोई substitution मदद नहीं करता, और कोई formula card fit नहीं होता। पर functions के product के लिए एक rule, differentiation के product rule में छुपा है। इसे उल्टा कैसे चलाएँ?",
+          "show": "∫ x cos x dx: *how?*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज की technique है integration by parts।",
+          "show": "Integration *by parts*"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "From the product rule",
+      "data": {
+        "steps": [
+          {
+            "text": "(uv)′ = u v′ + v u′",
+            "line": 0
+          },
+          {
+            "text": "uv = ∫u v′ + ∫v u′",
+            "via": "integrate",
+            "line": 1
+          },
+          {
+            "text": "∫u v′ dx = uv − ∫v u′ dx",
+            "via": "rearrange",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Product rule से शुरू करो: d by d x of u v बराबर u d v by d x plus v d u by d x, जहाँ u और v, x के differentiable functions हैं।",
+          "show": "(uv)′ = u v′ + v u′"
+        },
+        {
+          "say": "दोनों sides integrate करो: u v बराबर integral of u d v by d x, plus integral of v d u by d x।",
+          "show": "uv = ∫u v′ dx + ∫v u′ dx"
+        },
+        {
+          "say": "Rearrange करो: integral of u d v by d x बराबर u v minus integral of v d u by d x। यही formula है।",
+          "show": "∫u v′ dx = uv − *∫v u′ dx*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "First and second function",
+      "data": {
+        "formula": "∫ f g dx = f ∫ g dx − ∫ [ f′ ∫ g dx ] dx",
+        "size": 72,
+        "terms": [
+          [
+            "f",
+            "first function"
+          ],
+          [
+            "g",
+            "second function"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "u equals f of x और d v by d x equals g of x रखो। तब f into g का integral बराबर f into g का integral, minus, f dash into g के integral का integral।",
+          "show": "∫f g dx = f ∫g dx − ∫[f′ ∫g dx] dx",
+          "tone": "key"
+        },
+        {
+          "say": "शब्दों में: product का integral बराबर first function, into second का integral, minus, first के derivative into second के integral का integral।",
+          "show": "First × ∫second − ∫(first′ × ∫second)"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "x cos x, done right",
+      "data": {
+        "bullets": [
+          "first: x,   second: cos x",
+          "∫ x cos x dx = x sin x − ∫ 1 · sin x dx",
+          "= x sin x + cos x + C",
+          "Swap the roles → x²/2 appears: worse"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "x cos x के लिए, x को first function लो और cos x को second। Second का integral sine x है। तो मिलता है x sine x, minus integral of एक into sine x।",
+          "show": "x sin x − ∫ sin x dx"
+        },
+        {
+          "say": "यानी x sine x plus cos x, plus C।",
+          "show": "= *x sin x + cos x + C*",
+          "tone": "key"
+        },
+        {
+          "say": "अगर इन्हें बदल दें, cos x को first लें तो? मिलेगा cos x into x square by two, plus integral of sine x into x square by two: एक और मुश्किल integral, x की ऊँची power के साथ। तो first function का चुनाव सच में मायने रखता है।",
+          "show": "Wrong choice: *harder*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Choosing the first function",
+      "data": {
+        "headers": [
+          "Product",
+          "Take as first"
+        ],
+        "rows": [
+          [
+            "x cos x",
+            "x (polynomial)"
+          ],
+          [
+            "x eˣ",
+            "x (polynomial)"
+          ],
+          [
+            "log x · 1",
+            "log x"
+          ],
+          [
+            "x sin⁻¹x / √(1 − x²)",
+            "sin⁻¹x"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक काम का guide: आमतौर पर x की power या polynomial को first function लेते हैं। पर अगर दूसरा function inverse trig या log हो, तो उसे first लो।",
+          "show": "Polynomial first, unless *log / inverse trig*",
+          "tone": "key"
+        },
+        {
+          "say": "और second function को integrate करते समय वहाँ constant नहीं जोड़ते। वो वैसे भी cancel हो जाता, तो उसकी ज़रूरत नहीं।",
+          "show": "No constant for ∫ second",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Log x and x e to the x",
+      "data": {
+        "headers": [
+          "Integral",
+          "First, second",
+          "Result (+ C)"
+        ],
+        "rows": [
+          [
+            "∫ log x dx",
+            "log x,  1",
+            "x log x − x"
+          ],
+          [
+            "∫ x eˣ dx",
+            "x,  eˣ",
+            "x eˣ − eˣ"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Log x का integral? कोई function साफ़ तौर पर ऐसा नहीं जिसका derivative log x हो। तो इसे लिखो log x into एक: log x first, एक second। मिलता है x log x minus integral of एक by x into x, यानी x log x minus x, plus C।",
+          "show": "∫log x dx = *x log x − x + C*",
+          "tone": "key"
+        },
+        {
+          "say": "और x e to the x, x first और e to the x second: x e to the x minus integral of e to the x, यानी x e to the x minus e to the x, plus C।",
+          "show": "∫x eˣ dx = *x eˣ − eˣ + C*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "When the integral comes back",
+      "data": {
+        "bullets": [
+          "I = ∫ eˣ sin x dx",
+          "I = −eˣ cos x + eˣ sin x − I",
+          "2I = eˣ (sin x − cos x)",
+          "I = eˣ (sin x − cos x)/2 + C"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब e to the x sine x। इसे I कहो। e to the x को first लेकर, by parts से मिलता है minus e to the x cos x, plus integral of e to the x cos x।",
+          "show": "I = −eˣ cos x + ∫eˣ cos x dx"
+        },
+        {
+          "say": "उस नए integral पर एक बार और करो: ये बराबर है e to the x sine x minus integral of e to the x sine x, जो फिर से I है!",
+          "show": "The integral *returns*"
+        },
+        {
+          "say": "तो I बराबर minus e to the x cos x plus e to the x sine x minus I। I को इधर लाओ: two I बराबर e to the x into, sine x minus cos x। तो I है e to the x by two, into sine x minus cos x, plus C।",
+          "show": "I = *eˣ(sin x − cos x)/2 + C*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "A handy pattern",
+      "data": {
+        "formula": "∫ eˣ [ f(x) + f′(x) ] dx = eˣ f(x) + C",
+        "size": 78,
+        "terms": [
+          [
+            "(tan⁻¹x)′",
+            "1/(1 + x²)"
+          ],
+          [
+            "((x − 1)/(x + 1))′",
+            "2/(x + 1)²"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक ख़ास pattern याद रखने लायक है। e to the x into, f of x plus f dash of x, का integral बराबर e to the x f of x, plus C।",
+          "show": "∫eˣ[f + f′] dx = *eˣ f + C*",
+          "tone": "key"
+        },
+        {
+          "say": "जैसे, e to the x into, tan inverse x plus एक by एक plus x square। यहाँ f है tan inverse x, और इसका derivative ठीक दूसरा term है। तो answer है e to the x tan inverse x, plus C।",
+          "show": "eˣ (tan⁻¹x + 1/(1 + x²)) → *eˣ tan⁻¹x*"
+        },
+        {
+          "say": "और x square plus one, into e to the x, by x plus one का square, को दोबारा लिख सकते हैं e to the x into, x minus one by x plus one, plus two by x plus one का square। ये f plus f dash है, तो answer है x minus one by x plus one, into e to the x, plus C।",
+          "show": "→ *eˣ (x − 1)/(x + 1) + C*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "∫ f g dx = f ∫ g dx − ∫ [f′ ∫ g dx] dx",
+          "First: polynomial, or log / inverse trig",
+          "Integral returns? Solve for it",
+          "∫ eˣ [f + f′] dx = eˣ f + C"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। Integration by parts product rule से आता है: f g का integral है f into g का integral, minus, f dash into g के integral का integral। First function समझदारी से चुनो: आमतौर पर polynomials, पर logs और inverse trig पहले आते हैं। अगर असली integral फिर से आ जाए, तो उसके लिए solve करो। और e to the x into f plus f dash सीधे e to the x f में integrate होता है।",
+          "show": "First × ∫second, *minus the rest*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: definite integrals, areas, और fundamental theorem of calculus।",
+          "show": "Next: *definite integrals*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-07-05-EN"
+}

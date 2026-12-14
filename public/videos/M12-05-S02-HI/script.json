@@ -1,0 +1,86 @@
+{
+  "id": "M12-05-S02-HI",
+  "format": "short",
+  "title": "x की power x का derivative, सिर्फ़ तीन steps में",
+  "sources": [
+    "NCERT Mathematics Class XII Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): 5.5 logarithmic differentiation (function and base must be positive); Example 30 part: w = x^x, log w = x log x, (1/w) dw/dx = x . (1/x) + log x . 1, dw/dx = w(1 + log x) = x^x (1 + log x)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "x to the power x",
+      "data": {
+        "emoji": "🌀"
+      },
+      "lines": [
+        {
+          "say": "x to the power x: base भी बदलता है और power भी। न power rule चलता है, न exponential rule। तो इसे differentiate कैसे करें?",
+          "show": "d/dx (xˣ) = *?*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "The log trick in three steps",
+      "data": {
+        "steps": [
+          {
+            "text": "y = xˣ",
+            "line": 0
+          },
+          {
+            "text": "log y = x log x",
+            "via": "take log",
+            "line": 0
+          },
+          {
+            "text": "(1/y) y′ = 1 + log x",
+            "via": "d/dx",
+            "line": 1
+          },
+          {
+            "text": "y′ = xˣ (1 + log x)",
+            "via": "× y",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Step one: इसे y कहो, x positive, और log लो। Log y बराबर x log x। Power नीचे आ गई।",
+          "show": "log y = *x log x*"
+        },
+        {
+          "say": "Step two: दोनों sides differentiate करो। Left में, एक by y into d y by d x। Right में product rule: x into एक by x, plus log x into एक। यानी एक plus log x।",
+          "show": "(1/y) y′ = *1 + log x*"
+        },
+        {
+          "say": "Step three: y से multiply करो। x to the x का derivative है x to the x, into एक plus log x।",
+          "show": "(xˣ)′ = *xˣ(1 + log x)*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Logs to the rescue",
+      "lines": [
+        {
+          "say": "और log tricks, जैसे x to the sine x: पूरा lesson हमारे channel पर है।",
+          "show": "Full lesson on *our channel*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-05-S02-EN"
+}

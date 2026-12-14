@@ -1,0 +1,2105 @@
+{
+  "id": "M12-12-02-HI",
+  "format": "long",
+  "title": "अनगिनत points में best कौन? सिर्फ़ corners देखो: LPP method",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Linear Programming (lemh206, Reprint 2026-27): Theorem 1: R the feasible region (convex polygon), Z = ax + by; when Z has an optimal value (maximum or minimum) with linear-inequality constraints, it occurs at a corner point (vertex) of the feasible region; Theorem 2: if R is bounded, Z has both a maximum and a minimum on R, each at a corner point; remark: if R is unbounded a maximum or minimum may not exist, but if it exists it is at a corner point; corner point = intersection of two boundary lines; bounded = can be enclosed within a circle, otherwise unbounded; dealer: corners O(0, 0), A(20, 0), B(10, 50), C(0, 60) give Z = 0, 5000, 6250, 4500: maximum 6250 at (10, 50), i.e. 10 tables and 50 chairs; corner point method: 1. find the feasible region and its corner points, 2. evaluate Z at each corner, M and m the largest and smallest values, 3. (i) bounded: M and m are the max and min, (ii) unbounded: (a) M is the max if the open half plane ax + by > M has no point in common with the region, otherwise no max; (b) m is the min if ax + by < m has no common point, otherwise no min",
+    "Example 1: maximise Z = 4x + y, x + y <= 50, 3x + y <= 90, x, y >= 0: corners (0, 0), (30, 0), (20, 30), (0, 50): Z = 0, 120, 110, 50: max 120 at (30, 0); Example 2: minimise Z = 200x + 500y, x + 2y >= 10, 3x + 4y <= 24, x, y >= 0: corners (0, 5), (4, 3), (0, 6): Z = 2500, 2300, 3000: min 2300 at (4, 3); Example 3: minimise and maximise Z = 3x + 9y, x + 3y <= 60, x + y >= 10, x <= y, x, y >= 0: corners A(0, 10), B(5, 5), C(15, 15), D(0, 20): Z = 90, 60, 180, 180: min 60 at B, max 180 at C and D; every point of segment CD gives 180 (multiple optimal solutions); Example 4: minimise Z = -50x + 20y, 2x - y >= -5, 3x + y >= 3, 2x - 3y <= 12, x, y >= 0: unbounded; corners (0, 5), (0, 3), (1, 0), (6, 0): Z = 100, 60, -50, -300; half plane -50x + 20y < -300 i.e. -5x + 2y < -30 has points in common, so no minimum; Example 5: minimise Z = 3x + 2y, x + y >= 8, 3x + 5y <= 15, x, y >= 0: no feasible region, no feasible solution; remarks: the feasible region is always convex; max/min at a vertex; two corners with the same optimum: every point on the segment joining them"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Only the corners matter",
+      "data": {
+        "emoji": "📍"
+      },
+      "lines": [
+        {
+          "say": "Feasible region में अनगिनत points होते हैं। क्या best वाला ढूँढने के लिए सबको test करना पड़ेगा? नहीं। बस corners check करो।",
+          "show": "Infinitely many points: *check the corners*",
+          "tone": "question",
+          "audio": "videos/M12-12-02-HI/audio/s00_l00.mp3",
+          "seconds": 12.168
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: linear programming का corner point method, पाँच examples के साथ, जिनमें एक के कई best जवाब हैं, एक का कोई minimum नहीं, और एक का कोई solution ही नहीं।",
+          "show": "The *corner point method*",
+          "audio": "videos/M12-12-02-HI/audio/s00_l01.mp3",
+          "seconds": 16.776
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Two key theorems",
+      "data": {
+        "headers": [
+          "Region",
+          "Max and min of Z"
+        ],
+        "rows": [
+          [
+            "Bounded (fits in a circle)",
+            "both exist, at corner points"
+          ],
+          [
+            "Unbounded",
+            "may not exist; if they do, at corners"
+          ]
+        ],
+        "rowLines": [
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "पहला theorem: अगर objective function Z equals a x plus b y की feasible region पर कोई optimal value है, maximum या minimum, तो वो region के किसी corner point पर आती है। Corner point वहाँ है जहाँ दो boundary lines मिलती हैं।",
+          "show": "Optimum at a *corner point*",
+          "tone": "key",
+          "audio": "videos/M12-12-02-HI/audio/s01_l00.mp3",
+          "seconds": 20.472
+        },
+        {
+          "say": "दूसरा: अगर feasible region bounded है, तो उस पर Z का maximum और minimum दोनों होते हैं, दोनों किसी corner point पर। Bounded का मतलब region को एक circle में घेरा जा सकता है।",
+          "show": "Bounded: *both* max and min exist",
+          "audio": "videos/M12-12-02-HI/audio/s01_l01.mp3",
+          "seconds": 14.28
+        },
+        {
+          "say": "अगर region unbounded है, किसी direction में हमेशा के लिए फैला हुआ, तो maximum या minimum शायद न हो। पर अगर है, तो फिर भी corner point पर ही है।",
+          "show": "Unbounded: may *not* exist",
+          "tone": "emph",
+          "audio": "videos/M12-12-02-HI/audio/s01_l02.mp3",
+          "seconds": 13.152
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "The dealer, solved",
+      "data": {
+        "headers": [
+          "Corner",
+          "Z (₹)"
+        ],
+        "rows": [
+          [
+            "O (0, 0)",
+            "0"
+          ],
+          [
+            "A (20, 0)",
+            "5000"
+          ],
+          [
+            "B (10, 50)",
+            "*6250*  maximum"
+          ],
+          [
+            "C (0, 60)",
+            "4500"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "वापस furniture dealer पर। उसके feasible region के corners हैं O, zero, zero; A, twenty, zero; B, ten, fifty; और C, zero, sixty। हर एक को Z equals दो सौ पचास x plus पचहत्तर y में रखो।",
+          "show": "Z = 250x + 75y at each corner",
+          "audio": "videos/M12-12-02-HI/audio/s02_l00.mp3",
+          "seconds": 17.688
+        },
+        {
+          "say": "मिलता है zero, पाँच हज़ार, छह हज़ार दो सौ पचास और चार हज़ार पाँच सौ। Region bounded है, तो maximum profit छह हज़ार दो सौ पचास रुपये है, दस tables और पचास chairs पर।",
+          "show": "Max ₹6250 at *(10, 50)*",
+          "tone": "key",
+          "audio": "videos/M12-12-02-HI/audio/s02_l01.mp3",
+          "seconds": 15.936
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "The corner point method",
+      "data": {
+        "steps": [
+          {
+            "text": "Corner points",
+            "line": 0
+          },
+          {
+            "text": "Z at each corner: M, m",
+            "line": 1
+          },
+          {
+            "text": "Bounded: M = max, m = min",
+            "line": 2,
+            "tone": "good"
+          },
+          {
+            "text": "Unbounded: test ax + by > M, < m",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो method ये रहा। Step one: feasible region बनाओ और उसके corner points निकालो, देखकर या वहाँ मिलने वाली दो boundary equations solve करके।",
+          "show": "1: region and *corners*",
+          "audio": "videos/M12-12-02-HI/audio/s03_l00.mp3",
+          "seconds": 11.52
+        },
+        {
+          "say": "Step two: हर corner पर Z निकालो। सबसे बड़ी value को M कहो और सबसे छोटी को m।",
+          "show": "2: Z at each corner → *M, m*",
+          "audio": "videos/M12-12-02-HI/audio/s03_l01.mp3",
+          "seconds": 7.944
+        },
+        {
+          "say": "Step three: अगर region bounded है, तो M maximum है और m minimum। अगर unbounded है, तो M maximum तभी है जब open half plane a x plus b y greater than M का region से कोई point common न हो; और m minimum तभी है जब a x plus b y less than m का कोई point common न हो।",
+          "show": "3: bounded? If not, *test half planes*",
+          "tone": "key",
+          "audio": "videos/M12-12-02-HI/audio/s03_l02.mp3",
+          "seconds": 24.096
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: a maximum",
+      "data": {
+        "view": [
+          1060,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                444.6
+              ],
+              [
+                674.0,
+                444.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                690.0,
+                444.6
+              ],
+              [
+                674.0,
+                452.6
+              ],
+              [
+                674.0,
+                436.6
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                175.6,
+                470.0
+              ],
+              [
+                175.6,
+                26.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                175.6,
+                10.0
+              ],
+              [
+                183.6,
+                26.0
+              ],
+              [
+                167.6,
+                26.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 690.0,
+            "y": 484.6,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 161.6,
+            "y": 26.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260.8,
+                437.6
+              ],
+              [
+                260.8,
+                451.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 260.8,
+            "y": 474.6,
+            "t": "10",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                431.3,
+                437.6
+              ],
+              [
+                431.3,
+                451.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 431.3,
+            "y": 474.6,
+            "t": "30",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                601.8,
+                437.6
+              ],
+              [
+                601.8,
+                451.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 601.8,
+            "y": 474.6,
+            "t": "50",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                168.6,
+                317.7
+              ],
+              [
+                182.6,
+                317.7
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 163.6,
+            "y": 325.7,
+            "t": "30",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                168.6,
+                233.1
+              ],
+              [
+                182.6,
+                233.1
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 163.6,
+            "y": 241.1,
+            "t": "50",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                168.6,
+                63.8
+              ],
+              [
+                182.6,
+                63.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 163.6,
+            "y": 71.8,
+            "t": "90",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                220.4
+              ],
+              [
+                653.0,
+                470.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 490.5,
+            "y": 376.9,
+            "t": "x + y = 50",
+            "color": "#7ee787",
+            "size": 24,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                448.4,
+                470.0
+              ],
+              [
+                152.8,
+                30.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 253.8,
+            "y": 165.4,
+            "t": "3x + y = 90",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                175.6,
+                444.6
+              ],
+              [
+                431.3,
+                444.6
+              ],
+              [
+                346.1,
+                317.7
+              ],
+              [
+                175.6,
+                233.1
+              ]
+            ],
+            "fill": "#ffcc3355",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 431.3,
+            "y": 444.6,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 441.3,
+            "y": 430.6,
+            "t": "(30, 0)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 346.1,
+            "y": 317.7,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 360.1,
+            "y": 311.7,
+            "t": "(20, 30)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 175.6,
+            "y": 233.1,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 187.6,
+            "y": 223.1,
+            "t": "(0, 50)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 120,
+            "t": "Z = 4x + y",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 175,
+            "t": "(0, 0): 0",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 215,
+            "t": "(30, 0): 120",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 255,
+            "t": "(20, 30): 110",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 295,
+            "t": "(0, 50): 50",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 360,
+            "t": "Max = 120",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Z equals four x plus y को maximise करो, जहाँ x plus y ज़्यादा से ज़्यादा fifty, three x plus y ज़्यादा से ज़्यादा ninety, और x, y कम से कम zero। Feasible region यहाँ shaded bounded region है।",
+          "show": "Maximise Z = 4x + y",
+          "audio": "videos/M12-12-02-HI/audio/s04_l00.mp3",
+          "seconds": 17.256
+        },
+        {
+          "say": "इसके corners हैं zero, zero; thirty, zero; twenty, thirty; और zero, fifty। वहाँ Z है zero, one hundred twenty, one hundred ten और fifty।",
+          "show": "Z: 0, 120, 110, 50",
+          "audio": "videos/M12-12-02-HI/audio/s04_l01.mp3",
+          "seconds": 12.96
+        },
+        {
+          "say": "तो Z की maximum value one hundred twenty है, point thirty, zero पर।",
+          "show": "Max Z = *120* at (30, 0)",
+          "tone": "key",
+          "audio": "videos/M12-12-02-HI/audio/s04_l02.mp3",
+          "seconds": 6.288
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: a minimum",
+      "data": {
+        "view": [
+          1060,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                439.3
+              ],
+              [
+                674.0,
+                439.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                690.0,
+                439.3
+              ],
+              [
+                674.0,
+                447.3
+              ],
+              [
+                674.0,
+                431.3
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                176.9,
+                470.0
+              ],
+              [
+                176.9,
+                26.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                176.9,
+                10.0
+              ],
+              [
+                184.9,
+                26.0
+              ],
+              [
+                168.9,
+                26.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 690.0,
+            "y": 479.3,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 162.9,
+            "y": 26.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                356.2,
+                432.3
+              ],
+              [
+                356.2,
+                446.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 356.2,
+            "y": 469.3,
+            "t": "4",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                535.5,
+                432.3
+              ],
+              [
+                535.5,
+                446.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 535.5,
+            "y": 469.3,
+            "t": "8",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                625.2,
+                432.3
+              ],
+              [
+                625.2,
+                446.3
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 625.2,
+            "y": 469.3,
+            "t": "10",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                169.9,
+                285.8
+              ],
+              [
+                183.9,
+                285.8
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 164.9,
+            "y": 293.8,
+            "t": "3",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                168.1
+              ],
+              [
+                670.0,
+                464.9
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 478.3,
+            "y": 341.8,
+            "t": "x + 2y = 10",
+            "color": "#7ee787",
+            "size": 24,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                109.3
+              ],
+              [
+                571.4,
+                470.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 458.3,
+            "y": 411.7,
+            "t": "3x + 4y = 24",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                176.9,
+                183.5
+              ],
+              [
+                356.2,
+                285.8
+              ],
+              [
+                176.9,
+                132.3
+              ]
+            ],
+            "fill": "#ffcc3366",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 176.9,
+            "y": 183.5,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 142.9,
+            "y": 197.5,
+            "t": "A(0, 5)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 356.2,
+            "y": 285.8,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 342.2,
+            "y": 317.8,
+            "t": "B(4, 3)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 176.9,
+            "y": 132.3,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 142.9,
+            "y": 128.3,
+            "t": "C(0, 6)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 120,
+            "t": "Z = 200x + 500y",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 175,
+            "t": "A: 2500",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 215,
+            "t": "B: 2300",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 255,
+            "t": "C: 3000",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 320,
+            "t": "Min = 2300",
+            "color": "#7ee787",
+            "size": 32,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Z equals two hundred x plus five hundred y को minimise करो, जहाँ x plus two y कम से कम ten, three x plus four y ज़्यादा से ज़्यादा twenty four, और x, y कम से कम zero।",
+          "show": "Minimise Z = 200x + 500y",
+          "audio": "videos/M12-12-02-HI/audio/s05_l00.mp3",
+          "seconds": 13.632
+        },
+        {
+          "say": "Feasible region छोटा bounded triangle A B C है, corners zero, five; four, three; और zero, six। वहाँ Z है दो हज़ार पाँच सौ, दो हज़ार तीन सौ और तीन हज़ार।",
+          "show": "Z: 2500, 2300, 3000",
+          "audio": "videos/M12-12-02-HI/audio/s05_l01.mp3",
+          "seconds": 14.112
+        },
+        {
+          "say": "तो Z की minimum value दो हज़ार तीन सौ है, four, three पर।",
+          "show": "Min Z = *2300* at (4, 3)",
+          "tone": "key",
+          "audio": "videos/M12-12-02-HI/audio/s05_l02.mp3",
+          "seconds": 5.664
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: many best answers",
+      "data": {
+        "view": [
+          1060,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                437.4
+              ],
+              [
+                674.0,
+                437.4
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                690.0,
+                437.4
+              ],
+              [
+                674.0,
+                445.4
+              ],
+              [
+                674.0,
+                429.4
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                178.9,
+                470.0
+              ],
+              [
+                178.9,
+                26.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                178.9,
+                10.0
+              ],
+              [
+                186.9,
+                26.0
+              ],
+              [
+                170.9,
+                26.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 690.0,
+            "y": 477.4,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 164.9,
+            "y": 26.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                251.1,
+                430.4
+              ],
+              [
+                251.1,
+                444.4
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 251.1,
+            "y": 467.4,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                395.6,
+                430.4
+              ],
+              [
+                395.6,
+                444.4
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 395.6,
+            "y": 467.4,
+            "t": "15",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                612.2,
+                430.4
+              ],
+              [
+                612.2,
+                444.4
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 612.2,
+            "y": 467.4,
+            "t": "30",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                171.9,
+                355.9
+              ],
+              [
+                185.9,
+                355.9
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 166.9,
+            "y": 363.9,
+            "t": "5",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                171.9,
+                193.0
+              ],
+              [
+                185.9,
+                193.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 166.9,
+            "y": 201.0,
+            "t": "15",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                100.6
+              ],
+              [
+                670.0,
+                296.2
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 525.6,
+            "y": 229.9,
+            "t": "x + 3y = 60",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                241.9
+              ],
+              [
+                352.2,
+                470.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 318.9,
+            "y": 421.1,
+            "t": "x + y = 10",
+            "color": "#7ee787",
+            "size": 24,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                470.0
+              ],
+              [
+                540.0,
+                30.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 506.7,
+            "y": 78.9,
+            "t": "x = y",
+            "color": "#b48cff",
+            "size": 24,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                178.9,
+                274.4
+              ],
+              [
+                251.1,
+                355.9
+              ],
+              [
+                395.6,
+                193.0
+              ],
+              [
+                178.9,
+                111.5
+              ]
+            ],
+            "fill": "#ffcc3355",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "dot",
+            "x": 178.9,
+            "y": 274.4,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 192.9,
+            "y": 266.4,
+            "t": "A",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 251.1,
+            "y": 355.9,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 251.1,
+            "y": 393.9,
+            "t": "B",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 395.6,
+            "y": 193.0,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 421.6,
+            "y": 199.0,
+            "t": "C",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "dot",
+            "x": 178.9,
+            "y": 111.5,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 192.9,
+            "y": 143.5,
+            "t": "D",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                178.9,
+                111.5
+              ],
+              [
+                395.6,
+                193.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 8,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 110,
+            "t": "Z = 3x + 9y",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 160,
+            "t": "A(0, 10): 90",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 200,
+            "t": "B(5, 5): 60",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 240,
+            "t": "C(15, 15): 180",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 280,
+            "t": "D(0, 20): 180",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 345,
+            "t": "Min 60 at B",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 390,
+            "t": "Max 180 on CD",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Z equals three x plus nine y को minimise और maximise करो, जहाँ x plus three y ज़्यादा से ज़्यादा sixty, x plus y कम से कम ten, x ज़्यादा से ज़्यादा y, और x, y कम से कम zero। Bounded region A B C D के corners हैं zero, ten; five, five; fifteen, fifteen; और zero, twenty।",
+          "show": "Z = 3x + 9y on ABCD",
+          "audio": "videos/M12-12-02-HI/audio/s06_l00.mp3",
+          "seconds": 23.76
+        },
+        {
+          "say": "Corners पर Z है ninety, sixty, one eighty और one eighty। तो minimum sixty है, B पर।",
+          "show": "Min Z = *60* at B(5, 5)",
+          "tone": "key",
+          "audio": "videos/M12-12-02-HI/audio/s06_l01.mp3",
+          "seconds": 9.288
+        },
+        {
+          "say": "Maximum, one eighty, दो corners पर आता है, C और D। तब segment C D का हर point भी one eighty देता है। इस problem के multiple optimal solutions हैं।",
+          "show": "Max 180 on the whole of *CD*",
+          "tone": "emph",
+          "audio": "videos/M12-12-02-HI/audio/s06_l02.mp3",
+          "seconds": 15.12
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Example: an unbounded region",
+      "data": {
+        "view": [
+          1060,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                441.6
+              ],
+              [
+                674.0,
+                441.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                690.0,
+                441.6
+              ],
+              [
+                674.0,
+                449.6
+              ],
+              [
+                674.0,
+                433.6
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                188.5,
+                470.0
+              ],
+              [
+                188.5,
+                26.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                188.5,
+                10.0
+              ],
+              [
+                196.5,
+                26.0
+              ],
+              [
+                180.5,
+                26.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 690.0,
+            "y": 481.6,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 174.5,
+            "y": 26.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                573.7,
+                434.6
+              ],
+              [
+                573.7,
+                448.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 573.7,
+            "y": 471.6,
+            "t": "10",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                181.5,
+                157.7
+              ],
+              [
+                195.5,
+                157.7
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2.5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 176.5,
+            "y": 165.7,
+            "t": "10",
+            "color": "#b9c3ff",
+            "size": 22,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                188.5,
+                356.5
+              ],
+              [
+                188.5,
+                299.7
+              ],
+              [
+                361.9,
+                44.2
+              ],
+              [
+                670.0,
+                44.2
+              ],
+              [
+                670.0,
+                318.6
+              ],
+              [
+                419.6,
+                441.6
+              ],
+              [
+                227.0,
+                441.6
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc3300",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                356.5
+              ],
+              [
+                371.5,
+                30.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                150.0,
+                271.3
+              ],
+              [
+                239.9,
+                470.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                670.0,
+                318.6
+              ],
+              [
+                361.9,
+                470.0
+              ]
+            ],
+            "color": "#b48cff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 188.5,
+            "y": 299.7,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 142.5,
+            "y": 303.7,
+            "t": "(0, 5)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 188.5,
+            "y": 356.5,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 142.5,
+            "y": 368.5,
+            "t": "(0, 3)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 227.0,
+            "y": 441.6,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 227.0,
+            "y": 471.6,
+            "t": "(1, 0)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 419.6,
+            "y": 441.6,
+            "color": "#ffcc33",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 419.6,
+            "y": 471.6,
+            "t": "(6, 0)",
+            "color": "#ffcc33",
+            "size": 24,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                419.6,
+                441.6
+              ],
+              [
+                670.0,
+                318.6
+              ],
+              [
+                670.0,
+                44.2
+              ],
+              [
+                635.3,
+                44.2
+              ]
+            ],
+            "fill": "#ff6b6b66",
+            "stroke": "#ff6b6b",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                404.2,
+                470.0
+              ],
+              [
+                643.0,
+                30.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 3,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 110,
+            "t": "Z = −50x + 20y",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 160,
+            "t": "(0, 5): 100",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 200,
+            "t": "(0, 3): 60",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 240,
+            "t": "(1, 0): −50",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 280,
+            "t": "(6, 0): −300",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 345,
+            "t": "−5x + 2y < −30",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 390,
+            "t": "meets the region:",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 430,
+            "t": "no minimum",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Z equals minus fifty x plus twenty y का minimum निकालो, जहाँ two x minus y कम से कम minus five, three x plus y कम से कम three, two x minus three y ज़्यादा से ज़्यादा twelve, और x, y कम से कम zero। ये feasible region unbounded है।",
+          "show": "Unbounded region",
+          "audio": "videos/M12-12-02-HI/audio/s07_l00.mp3",
+          "seconds": 20.208
+        },
+        {
+          "say": "Corners zero, five; zero, three; one, zero; और six, zero पर Z है one hundred, sixty, minus fifty और minus three hundred। सबसे छोटा minus three hundred है, six, zero पर। पर क्या ये सच में minimum है?",
+          "show": "Smallest: −300 at (6, 0)",
+          "tone": "question",
+          "audio": "videos/M12-12-02-HI/audio/s07_l01.mp3",
+          "seconds": 18.576
+        },
+        {
+          "say": "Open half plane minus fifty x plus twenty y less than minus three hundred, यानी minus five x plus two y less than minus thirty, test करो। इसके region से common points हैं। तो यहाँ Z की कोई minimum value नहीं है।",
+          "show": "Half plane meets the region: *no minimum*",
+          "tone": "emph",
+          "audio": "videos/M12-12-02-HI/audio/s07_l02.mp3",
+          "seconds": 19.104
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: no feasible region",
+      "data": {
+        "bullets": [
+          "Minimise Z = 3x + 2y",
+          "x + y ≥ 8,   3x + 5y ≤ 15,   x, y ≥ 0",
+          "No common region",
+          "No feasible solution"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "और कभी-कभी optimise करने को कुछ होता ही नहीं। Z equals three x plus two y को minimise करो, जहाँ x plus y कम से कम eight, three x plus five y ज़्यादा से ज़्यादा fifteen, और x, y कम से कम zero।",
+          "show": "x + y ≥ 8,   3x + 5y ≤ 15",
+          "audio": "videos/M12-12-02-HI/audio/s08_l00.mp3",
+          "seconds": 16.944
+        },
+        {
+          "say": "Graph बनाओ, और कोई भी point सारे constraints एक साथ पूरे नहीं करता। कोई feasible region नहीं, तो कोई feasible solution भी नहीं।",
+          "show": "No feasible region → *no solution*",
+          "tone": "emph",
+          "audio": "videos/M12-12-02-HI/audio/s08_l01.mp3",
+          "seconds": 11.472
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Optimum (if any) at a corner point",
+          "Bounded: max and min both exist",
+          "Tie at two corners: whole segment optimal",
+          "Unbounded: test ax + by > M or < m",
+          "No feasible region: no solution"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Linear objective की optimal value, अगर हो, तो feasible region के किसी corner पर होती है, और ये region हमेशा convex होता है। Corners निकालो, Z निकालो, और सबसे बड़ा या सबसे छोटा चुनो। दो corners बराबर आएँ, तो उनके बीच का हर point भी बराबर। Unbounded region के लिए half plane test से पक्का करो; और feasible region ही न हो, तो कोई solution नहीं।",
+          "show": "Corners, *then compare*",
+          "tone": "quick",
+          "audio": "videos/M12-12-02-HI/audio/s09_l00.mp3",
+          "seconds": 27.864
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे, एक नया chapter: conditional probability, जब एक बात जानने से दूसरी की संभावना बदल जाती है।",
+          "show": "Next: *conditional probability*",
+          "audio": "videos/M12-12-02-HI/audio/s10_l00.mp3",
+          "seconds": 8.712
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-12-02-HI/audio/s10_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-12-02-EN"
+}

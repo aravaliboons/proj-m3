@@ -1,0 +1,220 @@
+{
+  "id": "M12-06-S02-HI",
+  "format": "short",
+  "title": "पत्थर गिरा, लहर फैली: area 80π की speed से क्यों बढ़ा?",
+  "sources": [
+    "NCERT Mathematics Class XII Part I, Application of Derivatives (lemh106, Reprint 2026-27): Example 3: a stone dropped into a quiet lake, waves move in circles at 4 cm/s; when the radius is 10 cm, dA/dt = d(pi r^2)/dr . dr/dt = 2 pi r dr/dt = 2 pi (10)(4) = 80 pi cm^2/s"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A growing ring",
+      "data": {
+        "emoji": "💧"
+      },
+      "lines": [
+        {
+          "say": "शांत झील में एक पत्थर गिरता है। लहर चार centimetre per second से फैलती है। जब radius दस centimetre हो, तो उसके अंदर का area कितनी तेज़ी से बढ़ रहा है?",
+          "show": "Area growth at *r = 10 cm*?",
+          "tone": "question",
+          "audio": "videos/M12-06-S02-HI/audio/s00_l00.mp3",
+          "seconds": 14.808
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Chain the rates",
+      "data": {
+        "view": [
+          600,
+          480
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 220,
+            "y": 250,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "circle",
+            "cx": 220,
+            "cy": 250,
+            "r": 60,
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "circle",
+            "cx": 220,
+            "cy": 250,
+            "r": 120,
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "circle",
+            "cx": 220,
+            "cy": 250,
+            "r": 180,
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 4
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                220,
+                250
+              ],
+              [
+                400,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 412,
+            "y": 261,
+            "t": "r = 10 cm",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                350,
+                120
+              ],
+              [
+                375.3,
+                94.7
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                388,
+                82
+              ],
+              [
+                381.6,
+                101.1
+              ],
+              [
+                368.9,
+                88.4
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 420,
+            "y": 62,
+            "t": "4 cm/s",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          }
+        ],
+        "tags": [
+          {
+            "t": "A = πr²",
+            "line": 0
+          },
+          {
+            "t": "2π × 10 × 4 = 80π cm²/s",
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Area है pi r square। A और r दोनों time के साथ बदलते हैं, तो chain rule लगाओ: d A by d t बराबर two pi r, into d r by d t।",
+          "show": "dA/dt = 2πr · dr/dt",
+          "tone": "key",
+          "audio": "videos/M12-06-S02-HI/audio/s01_l00.mp3",
+          "seconds": 13.056
+        },
+        {
+          "say": "r equals दस और d r by d t equals चार रखो: two pi into दस into चार, यानी eighty pi square centimetre per second।",
+          "show": "= *80π cm²/s*",
+          "tone": "key",
+          "audio": "videos/M12-06-S02-HI/audio/s01_l01.mp3",
+          "seconds": 10.656
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Faster as it spreads",
+      "data": {
+        "bullets": [
+          "dr/dt = 4 cm/s (steady)",
+          "dA/dt = 2πr × 4 = 8πr",
+          "r = 10 cm:  80π cm²/s"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "और ध्यान दो: d r by d t चार पर fixed हो, तो d A by d t है eight pi r। तो लहर जितनी चौड़ी, उसका area उतनी तेज़ी से बढ़ता है, जबकि लहर ख़ुद एक ही speed से चलती है।",
+          "show": "dA/dt = 8πr: *grows with r*",
+          "audio": "videos/M12-06-S02-HI/audio/s02_l00.mp3",
+          "seconds": 15.192
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Rates in action",
+      "lines": [
+        {
+          "say": "Cubes से rectangles तक, rates of change के और examples: पूरा lesson हमारे channel पर है।",
+          "show": "Full lesson on *our channel*",
+          "audio": "videos/M12-06-S02-HI/audio/s03_l00.mp3",
+          "seconds": 7.56
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-06-S02-HI/audio/s03_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-06-S02-EN"
+}

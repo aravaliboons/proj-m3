@@ -1,0 +1,1901 @@
+{
+  "id": "M12-03-04-HI",
+  "format": "long",
+  "title": "Rows को columns बना दो: Transpose और symmetric matrix",
+  "sources": [
+    "NCERT Mathematics Part I, Matrices (lemh103, Reprint 2026-27), Transpose: Definition 3: interchanging rows and columns of A = [a_ij] (m x n) gives the transpose A' = [a_ji] (n x m); A = [[3, 5], [sqrt 3, 1], [0, -1/5]] (3 x 2), A' = [[3, sqrt 3, 0], [5, 1, -1/5]] (2 x 3); properties: (A')' = A, (kA)' = kA', (A + B)' = A' + B', (AB)' = B'A'; Example 21: A = [-2, 4, 5] (column), B = [1, 3, -6]: AB = [[-2, -6, 12], [4, 12, -24], [5, 15, -30]], (AB)' = B'A' = [[-2, 4, 5], [-6, 12, 15], [12, -24, -30]]; Symmetric: A' = A, a_ij = a_ji, e.g. [[sqrt 3, 2, 3], [2, -1.5, -1], [3, -1, 1]]; skew symmetric: A' = -A, a_ji = -a_ij, putting i = j gives a_ii = 0, all diagonal elements zero, e.g. [[0, e, f], [-e, 0, g], [-f, -g, 0]]; Theorem 1: A + A' is symmetric and A - A' is skew symmetric; Theorem 2: any square matrix A = (1/2)(A + A') + (1/2)(A - A'); Example 22: B = [[2, -2, -4], [-1, 3, 4], [1, -2, -3]], P = (1/2)(B + B') = [[2, -3/2, -3/2], [-3/2, 3, 1], [-3/2, 1, -3]] symmetric, Q = (1/2)(B - B') = [[0, -1/2, -5/2], [1/2, 0, 3], [5/2, -3, 0]] skew symmetric, P + Q = B"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Flip it over",
+      "data": {
+        "emoji": "🔃"
+      },
+      "lines": [
+        {
+          "say": "अगर किसी matrix की हर row, column बन जाए तो? कुछ matrices पूरी बदल जाती हैं। कुछ बिल्कुल नहीं बदलतीं। क्यों?",
+          "show": "Rows → *columns*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज हम matrices को पलटेंगे: transpose, और symmetric व skew symmetric matrices.",
+          "show": "Transpose and *symmetry*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Rows become columns",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                170.0,
+                137.0
+              ],
+              [
+                154.0,
+                137.0
+              ],
+              [
+                154.0,
+                403.0
+              ],
+              [
+                170.0,
+                403.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                370.0,
+                137.0
+              ],
+              [
+                386.0,
+                137.0
+              ],
+              [
+                386.0,
+                403.0
+              ],
+              [
+                370.0,
+                403.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 136.0,
+            "y": 284.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 215.0,
+            "y": 198.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 325.0,
+            "y": 198.7,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "√3",
+            "x": 215.0,
+            "y": 284.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 325.0,
+            "y": 284.7,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 215.0,
+            "y": 370.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−1/5",
+            "x": 325.0,
+            "y": 370.7,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                575.0,
+                180.0
+              ],
+              [
+                559.0,
+                180.0
+              ],
+              [
+                559.0,
+                360.0
+              ],
+              [
+                575.0,
+                360.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                885.0,
+                180.0
+              ],
+              [
+                901.0,
+                180.0
+              ],
+              [
+                901.0,
+                360.0
+              ],
+              [
+                885.0,
+                360.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A′ =",
+            "x": 541.0,
+            "y": 284.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 620.0,
+            "y": 241.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "√3",
+            "x": 730.0,
+            "y": 241.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 840.0,
+            "y": 241.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 620.0,
+            "y": 327.7,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 730.0,
+            "y": 327.7,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−1/5",
+            "x": 840.0,
+            "y": 327.7,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                164.0,
+                143.0
+              ],
+              [
+                266.0,
+                143.0
+              ],
+              [
+                266.0,
+                397.0
+              ],
+              [
+                164.0,
+                397.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                567.0,
+                188.0
+              ],
+              [
+                893.0,
+                188.0
+              ],
+              [
+                893.0,
+                266.0
+              ],
+              [
+                567.0,
+                266.0
+              ]
+            ],
+            "fill": "#ffcc3322",
+            "stroke": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3 × 2",
+            "x": 270,
+            "y": 450,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "2 × 3",
+            "x": 730,
+            "y": 450,
+            "size": 34,
+            "color": "#b9c3ff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "column 1 → row 1",
+            "x": 730,
+            "y": 110,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "ये three by two matrix A लो। इसका पहला column है three, root three, zero, और दूसरा column है five, one, minus one fifth.",
+          "show": "A: 3 × 2"
+        },
+        {
+          "say": "Rows और columns आपस में बदलो: A का पहला column नई matrix की पहली row बनता है, और दूसरा column दूसरी row. ये नई matrix है transpose, A prime, या A T.",
+          "show": "Transpose *A′*",
+          "tone": "key"
+        },
+        {
+          "say": "तो m by n matrix का transpose n by m होता है। Symbols में, अगर A है a i j, तो A prime है a j i.",
+          "show": "m × n → *n × m*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rules of the transpose",
+      "data": {
+        "headers": [
+          "Rule",
+          "In words"
+        ],
+        "rows": [
+          [
+            "(A′)′ = A",
+            "flip twice: back to A"
+          ],
+          [
+            "(kA)′ = kA′",
+            "scalars come out"
+          ],
+          [
+            "(A + B)′ = A′ + B′",
+            "sum of transposes"
+          ],
+          [
+            "(AB)′ = B′A′",
+            "order reverses"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Transpose चार simple rules मानता है। दो बार पलटो, तो वापस वहीं: A prime prime, A है। Scalars बाहर आ जाते हैं: k A prime है k times A prime. और sum का transpose, transposes का sum है।",
+          "show": "(A′)′ = A",
+          "tone": "key"
+        },
+        {
+          "say": "Surprise है product rule में: A B का transpose है B prime A prime. Order उलट जाता है!",
+          "show": "(AB)′ = *B′A′*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Checking the product rule",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                95.0,
+                59.0
+              ],
+              [
+                79.0,
+                59.0
+              ],
+              [
+                79.0,
+                241.0
+              ],
+              [
+                95.0,
+                241.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                145.0,
+                59.0
+              ],
+              [
+                161.0,
+                59.0
+              ],
+              [
+                161.0,
+                241.0
+              ],
+              [
+                145.0,
+                241.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 61.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "−2",
+            "x": 120.0,
+            "y": 103.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 120.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 120.0,
+            "y": 219.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                341.0,
+                120.5
+              ],
+              [
+                325.0,
+                120.5
+              ],
+              [
+                325.0,
+                179.5
+              ],
+              [
+                341.0,
+                179.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                519.0,
+                120.5
+              ],
+              [
+                535.0,
+                120.5
+              ],
+              [
+                535.0,
+                179.5
+              ],
+              [
+                519.0,
+                179.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "B =",
+            "x": 307.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 364.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 430.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−6",
+            "x": 496.0,
+            "y": 161.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                184.0,
+                292.0
+              ],
+              [
+                168.0,
+                292.0
+              ],
+              [
+                168.0,
+                468.0
+              ],
+              [
+                184.0,
+                468.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                416.0,
+                292.0
+              ],
+              [
+                432.0,
+                292.0
+              ],
+              [
+                432.0,
+                468.0
+              ],
+              [
+                416.0,
+                468.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "AB =",
+            "x": 150.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "−2",
+            "x": 216.0,
+            "y": 335.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−6",
+            "x": 300.0,
+            "y": 335.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "12",
+            "x": 384.0,
+            "y": 335.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 216.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "12",
+            "x": 300.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−24",
+            "x": 384.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 216.0,
+            "y": 447.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "15",
+            "x": 300.0,
+            "y": 447.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−30",
+            "x": 384.0,
+            "y": 447.9,
+            "size": 34,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                644.0,
+                292.0
+              ],
+              [
+                628.0,
+                292.0
+              ],
+              [
+                628.0,
+                468.0
+              ],
+              [
+                644.0,
+                468.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                876.0,
+                292.0
+              ],
+              [
+                892.0,
+                292.0
+              ],
+              [
+                892.0,
+                468.0
+              ],
+              [
+                876.0,
+                468.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "B′A′ =",
+            "x": 610.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "−2",
+            "x": 676.0,
+            "y": 335.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 760.0,
+            "y": 335.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "5",
+            "x": 844.0,
+            "y": 335.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−6",
+            "x": 676.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "12",
+            "x": 760.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "15",
+            "x": 844.0,
+            "y": 391.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "12",
+            "x": 676.0,
+            "y": 447.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−24",
+            "x": 760.0,
+            "y": 447.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−30",
+            "x": 844.0,
+            "y": 447.9,
+            "size": 34,
+            "color": "#ffcc33",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "(AB)′ = B′A′",
+            "x": 790,
+            "y": 150,
+            "size": 40,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A को column minus two, four, five लो, और B को row one, three, minus six.",
+          "show": "A: 3 × 1,  B: 1 × 3"
+        },
+        {
+          "say": "इनका product A B, three by three है: हर entry, A की एक entry times B की एक entry. जैसे minus two times one है minus two, और five times minus six है minus thirty.",
+          "show": "AB: *3 × 3*"
+        },
+        {
+          "say": "अब B prime को A prime से multiply करो। हमें ठीक A B का transpose मिलता है: इसकी rows, A B के columns हैं। तो A B prime equals B prime A prime.",
+          "show": "(AB)′ = B′A′ ✓",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Symmetric matrices",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                184.0,
+                119.0
+              ],
+              [
+                296.0,
+                119.0
+              ],
+              [
+                296.0,
+                201.0
+              ],
+              [
+                184.0,
+                201.0
+              ]
+            ],
+            "fill": "#b9c3ff33",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                304.0,
+                209.0
+              ],
+              [
+                416.0,
+                209.0
+              ],
+              [
+                416.0,
+                291.0
+              ],
+              [
+                304.0,
+                291.0
+              ]
+            ],
+            "fill": "#b9c3ff33",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                424.0,
+                299.0
+              ],
+              [
+                536.0,
+                299.0
+              ],
+              [
+                536.0,
+                381.0
+              ],
+              [
+                424.0,
+                381.0
+              ]
+            ],
+            "fill": "#b9c3ff33",
+            "stroke": "#b9c3ff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                190.0,
+                111.0
+              ],
+              [
+                174.0,
+                111.0
+              ],
+              [
+                174.0,
+                389.0
+              ],
+              [
+                190.0,
+                389.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                530.0,
+                111.0
+              ],
+              [
+                546.0,
+                111.0
+              ],
+              [
+                546.0,
+                389.0
+              ],
+              [
+                530.0,
+                389.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "A =",
+            "x": 156.0,
+            "y": 264.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "√3",
+            "x": 240.0,
+            "y": 174.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 360.0,
+            "y": 174.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 480.0,
+            "y": 174.7,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 240.0,
+            "y": 264.7,
+            "size": 42,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−1.5",
+            "x": 360.0,
+            "y": 264.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 480.0,
+            "y": 264.7,
+            "size": 42,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 240.0,
+            "y": 354.7,
+            "size": 42,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 360.0,
+            "y": 354.7,
+            "size": 42,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 480.0,
+            "y": 354.7,
+            "size": 42,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "aᵢⱼ = aⱼᵢ",
+            "x": 800,
+            "y": 160,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "A′ = A",
+            "x": 800,
+            "y": 250,
+            "size": 52,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "mirror in the diagonal",
+            "x": 800,
+            "y": 330,
+            "size": 28,
+            "color": "#b9c3ff",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Square matrix symmetric है अगर उसका transpose खुद उसके बराबर हो। मतलब हर i और j के लिए a i j equals a j i.",
+          "show": "A′ = A",
+          "tone": "key"
+        },
+        {
+          "say": "Matching colours देखो: two और two, three और three, minus one और minus one. हर pair diagonal के आर-पार mirror है, तो पलटने से कुछ नहीं बदलता।",
+          "show": "Mirror pairs *match*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Skew symmetric matrices",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                205.0,
+                111.0
+              ],
+              [
+                189.0,
+                111.0
+              ],
+              [
+                189.0,
+                389.0
+              ],
+              [
+                205.0,
+                389.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                515.0,
+                111.0
+              ],
+              [
+                531.0,
+                111.0
+              ],
+              [
+                531.0,
+                389.0
+              ],
+              [
+                515.0,
+                389.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "B =",
+            "x": 171.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 250.0,
+            "y": 175.4,
+            "size": 44,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "e",
+            "x": 360.0,
+            "y": 175.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "f",
+            "x": 470.0,
+            "y": 175.4,
+            "size": 44,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−e",
+            "x": 250.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 360.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "g",
+            "x": 470.0,
+            "y": 265.4,
+            "size": 44,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−f",
+            "x": 250.0,
+            "y": 355.4,
+            "size": 44,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−g",
+            "x": 360.0,
+            "y": 355.4,
+            "size": 44,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 470.0,
+            "y": 355.4,
+            "size": 44,
+            "color": "#ff6b6b",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "aⱼᵢ = −aᵢⱼ",
+            "x": 800,
+            "y": 150,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "B′ = −B",
+            "x": 800,
+            "y": 230,
+            "size": 52,
+            "color": "#7ee787",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "i = j:  aᵢᵢ = −aᵢᵢ",
+            "x": 800,
+            "y": 330,
+            "size": 34,
+            "color": "#ff6b6b",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "so aᵢᵢ = 0",
+            "x": 800,
+            "y": 390,
+            "size": 40,
+            "color": "#ff6b6b",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Square matrix skew symmetric है अगर उसका transpose उसका negative हो: a j i equals minus a i j. Mirror pairs उल्टे होते हैं, जैसे e और minus e.",
+          "show": "B′ = −B",
+          "tone": "key"
+        },
+        {
+          "say": "अब i equals j रखो। तो a i i equals minus a i i, यानी two a i i zero है, और हर diagonal entry zero ही होनी चाहिए।",
+          "show": "Diagonal: *all zero*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Every square matrix splits",
+      "data": {
+        "formula": "A = ½(A + A′) + ½(A − A′)",
+        "size": 90,
+        "terms": [
+          [
+            "½(A + A′)",
+            "symmetric"
+          ],
+          [
+            "½(A − A′)",
+            "skew symmetric"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो बढ़िया results. किसी भी square matrix A के लिए, A plus A prime symmetric है, और A minus A prime skew symmetric.",
+          "show": "A + A′: symmetric"
+        },
+        {
+          "say": "अब A को लिखो half of A plus A prime, plus half of A minus A prime. पहला हिस्सा symmetric है और दूसरा skew symmetric.",
+          "show": "A = ½(A + A′) + ½(A − A′)",
+          "tone": "key"
+        },
+        {
+          "say": "तो कोई भी square matrix, एक symmetric और एक skew symmetric matrix के sum के रूप में लिखी जा सकती है।",
+          "show": "Symmetric + *skew symmetric*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Splitting a real matrix",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                460.0,
+                35.0
+              ],
+              [
+                444.0,
+                35.0
+              ],
+              [
+                444.0,
+                175.0
+              ],
+              [
+                460.0,
+                175.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620.0,
+                35.0
+              ],
+              [
+                636.0,
+                35.0
+              ],
+              [
+                636.0,
+                175.0
+              ],
+              [
+                620.0,
+                175.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "B =",
+            "x": 426.0,
+            "y": 115.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 480.0,
+            "y": 71.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−2",
+            "x": 540.0,
+            "y": 71.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−4",
+            "x": 600.0,
+            "y": 71.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−1",
+            "x": 480.0,
+            "y": 115.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 540.0,
+            "y": 115.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "4",
+            "x": 600.0,
+            "y": 115.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 480.0,
+            "y": 159.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−2",
+            "x": 540.0,
+            "y": 159.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 600.0,
+            "y": 159.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                167.0,
+                287.0
+              ],
+              [
+                151.0,
+                287.0
+              ],
+              [
+                151.0,
+                433.0
+              ],
+              [
+                167.0,
+                433.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                393.0,
+                287.0
+              ],
+              [
+                409.0,
+                287.0
+              ],
+              [
+                409.0,
+                433.0
+              ],
+              [
+                393.0,
+                433.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "P =",
+            "x": 133.0,
+            "y": 370.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "2",
+            "x": 198.0,
+            "y": 324.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3/2",
+            "x": 280.0,
+            "y": 324.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3/2",
+            "x": 362.0,
+            "y": 324.5,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3/2",
+            "x": 198.0,
+            "y": 370.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 280.0,
+            "y": 370.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 362.0,
+            "y": 370.5,
+            "size": 30,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3/2",
+            "x": 198.0,
+            "y": 416.5,
+            "size": 30,
+            "color": "#4fd1ff",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "1",
+            "x": 280.0,
+            "y": 416.5,
+            "size": 30,
+            "color": "#7ee787",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 362.0,
+            "y": 416.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                647.0,
+                287.0
+              ],
+              [
+                631.0,
+                287.0
+              ],
+              [
+                631.0,
+                433.0
+              ],
+              [
+                647.0,
+                433.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                873.0,
+                287.0
+              ],
+              [
+                889.0,
+                287.0
+              ],
+              [
+                889.0,
+                433.0
+              ],
+              [
+                873.0,
+                433.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "Q =",
+            "x": 613.0,
+            "y": 370.5,
+            "size": 30,
+            "color": "#ffcc33",
+            "line": 2,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 678.0,
+            "y": 324.5,
+            "size": 30,
+            "color": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−1/2",
+            "x": 760.0,
+            "y": 324.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−5/2",
+            "x": 842.0,
+            "y": 324.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "1/2",
+            "x": 678.0,
+            "y": 370.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 760.0,
+            "y": 370.5,
+            "size": 30,
+            "color": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "3",
+            "x": 842.0,
+            "y": 370.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "5/2",
+            "x": 678.0,
+            "y": 416.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "−3",
+            "x": 760.0,
+            "y": 416.5,
+            "size": 30,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "0",
+            "x": 842.0,
+            "y": 416.5,
+            "size": 30,
+            "color": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "+",
+            "x": 520,
+            "y": 372,
+            "size": 44,
+            "color": "#ffffff",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "½(B + B′): symmetric",
+            "x": 280,
+            "y": 480,
+            "size": 26,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "t": "½(B − B′): skew symmetric",
+            "x": 760,
+            "y": 480,
+            "size": 26,
+            "color": "#ff6b6b",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "t": "B = P + Q",
+            "x": 830,
+            "y": 115,
+            "size": 44,
+            "color": "#ffcc33",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो इस three by three matrix B को तोड़ें।",
+          "show": "Split *B*"
+        },
+        {
+          "say": "Half of B plus B prime से मिलता है P: पहली row में two, minus three by two, minus three by two, और ऐसे ही आगे। इसके mirror pairs match करते हैं, तो P symmetric है।",
+          "show": "P = ½(B + B′): *symmetric*"
+        },
+        {
+          "say": "Half of B minus B prime से मिलता है Q, diagonal पर zeros और उल्टे mirror pairs के साथ: skew symmetric. P और Q जोड़ो, और B वापस मिल जाता है।",
+          "show": "P + Q = *B*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "A′: rows ↔ columns",
+          "(AB)′ = B′A′",
+          "Symmetric: A′ = A;  skew: A′ = −A",
+          "A = ½(A + A′) + ½(A − A′)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Transpose rows और columns बदलता है, और products को उलट देता है: A B prime है B prime A prime. Symmetric यानी A prime equals A. Skew symmetric यानी A prime equals minus A, diagonal पर zeros के साथ। और हर square matrix एक symmetric हिस्सा plus एक skew symmetric हिस्सा है।",
+          "show": "Flip, mirror, *split*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "See you next time!",
+      "lines": [
+        {
+          "say": "अगली बार पूछेंगे कि matrix को undo कब किया जा सकता है: invertible matrices.",
+          "show": "Next: *invertible matrices*"
+        },
+        {
+          "say": "Comments में बताइए: आपको अगला कौन-सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-03-04-EN"
+}

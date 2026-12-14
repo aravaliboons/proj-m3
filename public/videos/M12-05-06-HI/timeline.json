@@ -1,0 +1,509 @@
+{
+  "id": "M12-05-06-HI",
+  "format": "long",
+  "title": "Base भी बदले, power भी! Logarithmic Differentiation",
+  "sources": [
+    "NCERT Mathematics Class XII Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): 5.5 logarithmic differentiation: y = [u(x)]^v(x); log y = v(x) log[u(x)]; (1/y) dy/dx = v(x) u'(x)/u(x) + v'(x) log[u(x)]; dy/dx = y[v u'/u + v' log u]; f(x) and u(x) must be positive, else their logarithms are not defined; Example 27: y = sqrt((x - 3)(x^2 + 4)/(3x^2 + 4x + 5)): log y = 1/2[log(x - 3) + log(x^2 + 4) - log(3x^2 + 4x + 5)]; dy/dx = (y/2)[1/(x - 3) + 2x/(x^2 + 4) - (6x + 4)/(3x^2 + 4x + 5)]; Example 28: a^x, a > 0: log y = x log a, dy/dx = a^x log a; alternatively a^x = e^(x log a); Example 29: x^(sin x), x > 0: log y = sin x log x, (1/y) dy/dx = sin x/x + cos x log x, dy/dx = x^(sin x)[sin x/x + cos x log x] = x^(sin x - 1) sin x + x^(sin x) cos x log x; Example 30: y^x + x^y + x^x = a^b, u = y^x, v = x^y, w = x^x: du/dx = y^x (x/y dy/dx + log y), dv/dx = x^y (y/x + log x dy/dx), dw/dx = x^x (1 + log x); dy/dx = -[y^x log y + y x^(y - 1) + x^x(1 + log x)] / [x y^(x - 1) + x^y log x]"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Neither rule fits",
+      "data": {
+        "emoji": "🪵"
+      },
+      "lines": [
+        {
+          "say": "x to the power sine x को differentiate करो। Power rule को fixed exponent चाहिए, और exponential rule को fixed base। यहाँ base और power दोनों बदल रहे हैं! अब क्या करें?",
+          "show": "xˢⁱⁿ ˣ: *no rule fits*?",
+          "tone": "question",
+          "audio": "videos/M12-05-06-HI/audio/s00_l00.mp3",
+          "seconds": 15.504
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। जवाब है एक बढ़िया trick: पहले logarithm लो, फिर differentiate करो। इसे logarithmic differentiation कहते हैं।",
+          "show": "Logs first, *then* differentiate",
+          "audio": "videos/M12-05-06-HI/audio/s00_l01.mp3",
+          "seconds": 14.208
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The method",
+      "data": {
+        "formula": "y = uᵛ  ⇒  log y = v log u",
+        "size": 90,
+        "terms": [
+          [
+            "Then",
+            "(1/y) dy/dx = v u′/u + v′ log u"
+          ],
+          [
+            "Valid when",
+            "u(x) > 0 and y > 0"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो y equals u of x, power v of x। दोनों sides पर base e का log लो: log y बराबर v into log u। Power नीचे आकर multiplier बन गई।",
+          "show": "log y = v log u",
+          "tone": "key",
+          "audio": "videos/M12-05-06-HI/audio/s01_l00.mp3",
+          "seconds": 15.264
+        },
+        {
+          "say": "Chain और product rules से differentiate करो: एक by y into d y by d x बराबर v into u dash by u, plus v dash into log u। फिर पूरे को y से multiply करो।",
+          "show": "dy/dx = y [v u′/u + v′ log u]",
+          "tone": "key",
+          "audio": "videos/M12-05-06-HI/audio/s01_l01.mp3",
+          "seconds": 15.024
+        },
+        {
+          "say": "एक शर्त: y और u positive होने चाहिए, क्योंकि नहीं तो logs defined नहीं हैं।",
+          "show": "Needs *u, y > 0*",
+          "tone": "emph",
+          "audio": "videos/M12-05-06-HI/audio/s01_l02.mp3",
+          "seconds": 7.392
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A messy quotient tamed",
+      "data": {
+        "view": [
+          1160,
+          360
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40,
+                60
+              ],
+              [
+                460,
+                60
+              ],
+              [
+                460,
+                210
+              ],
+              [
+                40,
+                210
+              ]
+            ],
+            "fill": "#ffcc3318",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 125,
+            "t": "√[(x − 3)(x² + 4)",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 175,
+            "t": "÷ (3x² + 4x + 5)]",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                475,
+                135
+              ],
+              [
+                582.0,
+                135.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                135
+              ],
+              [
+                582.0,
+                144.0
+              ],
+              [
+                582.0,
+                126.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 537,
+            "y": 110,
+            "t": "log",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                615,
+                30
+              ],
+              [
+                1115,
+                30
+              ],
+              [
+                1115,
+                240
+              ],
+              [
+                615,
+                240
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 865,
+            "y": 85,
+            "t": "½ [ log(x − 3)",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 865,
+            "y": 135,
+            "t": "+ log(x² + 4)",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 865,
+            "y": 185,
+            "t": "− log(3x² + 4x + 5) ]",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 578,
+            "y": 320,
+            "t": "product → sum,   quotient → difference,   root → ½",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Logs उलझे हुए products और quotients को भी काबू करते हैं। y लो, x minus three into x square plus four, by three x square plus four x plus five, इसका square root।",
+          "show": "A *messy* quotient",
+          "audio": "videos/M12-05-06-HI/audio/s02_l00.mp3",
+          "seconds": 14.04
+        },
+        {
+          "say": "Log लो: root बन जाता है half, product बन जाता है sum, और division बन जाता है subtraction। Log y बराबर half of, log x minus three, plus log x square plus four, minus log of three x square plus four x plus five।",
+          "show": "Logs turn it into a *sum*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-HI/audio/s02_l01.mp3",
+          "seconds": 19.416
+        },
+        {
+          "say": "अब हर टुकड़ा differentiate करना आसान है।",
+          "show": "Easy pieces",
+          "audio": "videos/M12-05-06-HI/audio/s02_l02.mp3",
+          "seconds": 4.2
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Finish the quotient",
+      "data": {
+        "bullets": [
+          "(1/y) dy/dx = ½ [1/(x − 3) + 2x/(x² + 4) − (6x + 4)/(3x² + 4x + 5)]",
+          "dy/dx = (y/2) [ same bracket ]"
+        ],
+        "bulletLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "हर log को differentiate करो: एक by x minus three, फिर two x by x square plus four, फिर minus six x plus four by three x square plus four x plus five। ये सब मिलकर एक by y into d y by d x है।",
+          "show": "Differentiate each *log*",
+          "audio": "videos/M12-05-06-HI/audio/s03_l00.mp3",
+          "seconds": 17.256
+        },
+        {
+          "say": "तो d y by d x है y by two, into वो bracket, जहाँ y असली square root है। Quotient rule की ज़रूरत ही नहीं!",
+          "show": "dy/dx = (y/2)[ … ]",
+          "tone": "key",
+          "audio": "videos/M12-05-06-HI/audio/s03_l01.mp3",
+          "seconds": 11.28
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "a to the power x",
+      "data": {
+        "steps": [
+          {
+            "text": "y = aˣ",
+            "line": 0
+          },
+          {
+            "text": "log y = x log a",
+            "via": "log",
+            "line": 0
+          },
+          {
+            "text": "(1/y) y′ = log a",
+            "via": "d/dx",
+            "line": 1
+          },
+          {
+            "text": "y′ = aˣ log a",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब constant base, a to the x, a positive। y equals a to the x लो। Log लेने पर, log y बराबर x log a।",
+          "show": "log y = x log a",
+          "audio": "videos/M12-05-06-HI/audio/s04_l00.mp3",
+          "seconds": 10.872
+        },
+        {
+          "say": "Differentiate करो: एक by y into d y by d x बराबर log a। तो d y by d x बराबर y log a, यानी a to the x into log a।",
+          "show": "(aˣ)′ = *aˣ log a*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-HI/audio/s04_l01.mp3",
+          "seconds": 13.584
+        },
+        {
+          "say": "दूसरे तरीके से भी check कर सकते हो: a to the x को e to the x log a लिखो, और chain rule लगाओ। वही result।",
+          "show": "Check: aˣ = eˣ ˡᵒᵍ ᵃ",
+          "audio": "videos/M12-05-06-HI/audio/s04_l02.mp3",
+          "seconds": 9.36
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Back to x to the sine x",
+      "data": {
+        "bullets": [
+          "y = xˢⁱⁿ ˣ,  x > 0",
+          "log y = sin x · log x",
+          "(1/y) dy/dx = (sin x)/x + cos x · log x",
+          "dy/dx = xˢⁱⁿ ˣ [(sin x)/x + cos x · log x]"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब हमारी शुरू वाली पहेली, x to the sine x, positive x के लिए। Logs से log y बराबर sine x into log x।",
+          "show": "log y = sin x · log x",
+          "audio": "videos/M12-05-06-HI/audio/s05_l00.mp3",
+          "seconds": 9.864
+        },
+        {
+          "say": "Product rule से: एक by y, d y by d x बराबर sine x into एक by x, plus log x into cos x।",
+          "show": "(1/y) y′ = sin x / x + cos x log x",
+          "audio": "videos/M12-05-06-HI/audio/s05_l01.mp3",
+          "seconds": 8.952
+        },
+        {
+          "say": "y से multiply करो: d y by d x बराबर x to the sine x, into sine x by x plus cos x log x। Expand करें तो, x to the sine x minus one into sine x, plus x to the sine x into cos x log x।",
+          "show": "Multiply back by *y*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-HI/audio/s05_l02.mp3",
+          "seconds": 19.08
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Who's the variable?",
+      "data": {
+        "headers": [
+          "Function",
+          "What varies?",
+          "Derivative"
+        ],
+        "rows": [
+          [
+            "xⁿ",
+            "base only",
+            "n xⁿ⁻¹"
+          ],
+          [
+            "aˣ",
+            "power only",
+            "aˣ log a"
+          ],
+          [
+            "xˣ",
+            "both",
+            "xˣ (1 + log x)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "पूरी picture ये है। जब सिर्फ़ base बदले, जैसे x to the n, तो power rule: n x to the n minus one। जब सिर्फ़ power बदले, जैसे a to the x, तो answer है a to the x log a।",
+          "show": "Base varies, or *power* varies",
+          "audio": "videos/M12-05-06-HI/audio/s06_l00.mp3",
+          "seconds": 16.2
+        },
+        {
+          "say": "जब दोनों बदलें, जैसे x to the x, तो log लो: log w बराबर x log x, तो एक by w into d w by d x है x into एक by x plus log x। इससे मिलता है x to the x, into एक plus log x।",
+          "show": "(xˣ)′ = *xˣ(1 + log x)*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-HI/audio/s06_l01.mp3",
+          "seconds": 18.624
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Three towers at once",
+      "data": {
+        "bullets": [
+          "u = yˣ:  u′ = yˣ (x/y · y′ + log y)",
+          "v = xʸ:  v′ = xʸ (y/x + log x · y′)",
+          "w = xˣ:  w′ = xˣ (1 + log x)",
+          "y′ = −[yˣ log y + y xʸ⁻¹ + xˣ(1 + log x)] ÷ [x yˣ⁻¹ + xʸ log x]"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Logs तो y to the x plus x to the y plus x to the x equals a to the b भी संभाल लेते हैं। तीनों terms को u, v और w कहो। इनके derivatives का जोड़ zero होना चाहिए, क्योंकि a to the b constant है।",
+          "show": "u + v + w = aᵇ  ⇒  u′ + v′ + w′ = 0",
+          "audio": "videos/M12-05-06-HI/audio/s07_l00.mp3",
+          "seconds": 17.592
+        },
+        {
+          "say": "Logs हर एक का derivative देते हैं: d u by d x है y to the x into, x by y d y by d x plus log y। d v by d x है x to the y into, y by x plus log x d y by d x। और d w by d x है x to the x into एक plus log x।",
+          "show": "Differentiate *each tower*",
+          "audio": "videos/M12-05-06-HI/audio/s07_l01.mp3",
+          "seconds": 22.008
+        },
+        {
+          "say": "इन्हें जोड़ो, d y by d x वाले terms इकट्ठे करो, और solve करो। Answer है minus, y to the x log y, plus y x to the y minus one, plus x to the x into एक plus log x, पूरा by, x y to the x minus one, plus x to the y log x।",
+          "show": "Collect dy/dx and *solve*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-HI/audio/s07_l02.mp3",
+          "seconds": 22.176
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "y = uᵛ:  log y = v log u",
+          "dy/dx = y [v u′/u + v′ log u]",
+          "(aˣ)′ = aˣ log a",
+          "(xˣ)′ = xˣ (1 + log x)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। जब function में variable की variable power हो, या products, quotients और roots का जाल हो, पहले log लो। Powers नीचे आती हैं, products sums बनते हैं, और quotients differences। Differentiate करो, फिर वापस y से multiply करो। याद रखो a to the x देता है a to the x log a, और x to the x देता है x to the x into एक plus log x।",
+          "show": "Take logs, *differentiate*, multiply by y",
+          "tone": "quick",
+          "audio": "videos/M12-05-06-HI/audio/s08_l00.mp3",
+          "seconds": 27.0
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: parameter से दिए गए curves, और second order derivatives।",
+          "show": "Next: *parametric* forms",
+          "audio": "videos/M12-05-06-HI/audio/s09_l00.mp3",
+          "seconds": 5.28
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-05-06-HI/audio/s09_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-05-06-EN"
+}

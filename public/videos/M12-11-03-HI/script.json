@@ -1,0 +1,986 @@
+{
+  "id": "M12-11-03-HI",
+  "format": "long",
+  "title": "न parallel, न कभी मिलें: ऐसी दो lines के बीच कितनी दूरी?",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Three Dimensional Geometry (lemh205, Reprint 2026-27): 11.4: lines L1, L2 through the origin with direction ratios a1, b1, c1 and a2, b2, c2; theta the acute angle: cos theta = |a1a2 + b1b2 + c1c2| / (sqrt(a1^2 + b1^2 + c1^2) sqrt(a2^2 + b2^2 + c2^2)); lines not through the origin: take parallel lines through the origin; with direction cosines cos theta = |l1l2 + m1m2 + n1n2|; perpendicular: a1a2 + b1b2 + c1c2 = 0; parallel: a1/a2 = b1/b2 = c1/c2; for r = a1 + lambda b1, r = a2 + mu b2: cos theta = |b1 . b2| / (|b1||b2|); Example 7: b1 = i + 2j + 2k, b2 = 3i + 2j + 6k: cos theta = (3 + 4 + 12)/(3 x 7) = 19/21, theta = cos^-1(19/21); Example 8: (x + 3)/3 = (y - 1)/5 = (z + 3)/4 and (x + 1)/1 = (y - 4)/1 = (z - 5)/2: ratios 3, 5, 4 and 1, 1, 2: cos theta = (3 + 5 + 8)/(sqrt50 sqrt6) = 16/(5 sqrt2 sqrt6) = 8 sqrt3/15",
+    "11.5: intersecting lines: shortest distance zero; parallel lines: the perpendicular distance; lines neither intersecting nor parallel are non coplanar: skew lines; room of size 1, 3, 2 units along x, y, z: the line diagonally across the ceiling and the line through the ceiling corner above A going diagonally down the wall are skew (not parallel, never meet); shortest distance = join of a point on one line with a point on the other with the smallest length; for skew lines the line of shortest distance is perpendicular to both; 11.5.1: l1: r = a1 + lambda b1, l2: r = a2 + mu b2; S on l1 (a1), T on l2 (a2); PQ the shortest distance vector, unit vector n = (b1 x b2)/|b1 x b2|; d = PQ = ST |cos theta|; d = |(b1 x b2) . (a2 - a1)| / |b1 x b2|; Cartesian form via the determinant of (x2-x1, y2-y1, z2-z1; a1, b1, c1; a2, b2, c2) over sqrt((b1c2 - b2c1)^2 + (c1a2 - c2a1)^2 + (a1b2 - a2b1)^2)",
+    "11.5.2 parallel lines r = a1 + lambda b, r = a2 + mu b: d = |b x (a2 - a1)| / |b|; Example 9: l1: r = i + j + lambda(2i - j + k), l2: r = 2i + j - k + mu(3i - 5j + 2k): a2 - a1 = i - k, b1 x b2 = 3i - j - 7k, |b1 x b2| = sqrt59, d = |3 - 0 + 7|/sqrt59 = 10/sqrt59; Example 10: r = i + 2j - 4k + lambda(2i + 3j + 6k), r = 3i + 3j - 5k + mu(2i + 3j + 6k): parallel, b = 2i + 3j + 6k, a2 - a1 = 2i + j - k, b x (a2 - a1) = -9i + 14j - 4k, d = sqrt293/sqrt49 = sqrt293/7"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Lines that never meet",
+      "data": {
+        "emoji": "✈️"
+      },
+      "lines": [
+        {
+          "say": "Space में दो lines parallel हुए बिना भी एक-दूसरे से पूरी तरह चूक सकती हैं। तो वो कितनी दूर हैं, और किस angle पर चलती हैं? चलो पता करें।",
+          "show": "Not parallel, *never meeting*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। इस बार: दो lines के बीच का angle, skew lines, और दो lines के बीच की shortest distance, चार solved examples के साथ।",
+          "show": "Angles and *shortest distance*"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Angle between two lines",
+      "data": {
+        "formula": "cos θ = |a₁a₂+b₁b₂+c₁c₂| / (√(a₁²+b₁²+c₁²)·√(a₂²+b₂²+c₂²))",
+        "size": 54,
+        "terms": [
+          [
+            "Vector form",
+            "|b₁ · b₂| / (|b₁| |b₂|)"
+          ],
+          [
+            "Direction cosines",
+            "|l₁l₂ + m₁m₂ + n₁n₂|"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो lines लो, direction ratios a one, b one, c one, और a two, b two, c two। अगर वो origin से नहीं गुज़रतीं, तो origin से जाने वाली parallel lines लो। इनकी directions इन components वाले vectors जैसी behave करती हैं।",
+          "show": "Use the *direction ratios*"
+        },
+        {
+          "say": "तो इनके बीच का acute angle theta: cos theta equals a one a two plus b one b two plus c one c two की absolute value, divided by root of a one square plus b one square plus c one square, गुणा root of a two square plus b two square plus c two square।",
+          "show": "cos θ = |a₁a₂ + b₁b₂ + c₁c₂| / (…)",
+          "tone": "key"
+        },
+        {
+          "say": "Vector form में, r equals a one plus lambda b one और r equals a two plus mu b two के लिए, cos theta है mod of b one dot b two, over mod b one गुणा mod b two। Direction cosines के साथ ये बस mod of l one l two plus m one m two plus n one n two है।",
+          "show": "cos θ = |b₁ · b₂| / (|b₁| |b₂|)"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Perpendicular or parallel?",
+      "data": {
+        "headers": [
+          "Lines are",
+          "Condition"
+        ],
+        "rows": [
+          [
+            "perpendicular",
+            "a₁a₂ + b₁b₂ + c₁c₂ = 0"
+          ],
+          [
+            "parallel",
+            "a₁/a₂ = b₁/b₂ = c₁/c₂"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "इससे दो special cases निकलते हैं। Lines perpendicular हैं जब theta ninety degree हो, यानी जब a one a two plus b one b two plus c one c two equals zero।",
+          "show": "⊥:  a₁a₂ + b₁b₂ + c₁c₂ = 0",
+          "tone": "key"
+        },
+        {
+          "say": "और parallel हैं जब theta zero हो, जो तब होता है जब direction ratios proportional हों: a one over a two equals b one over b two equals c one over c two।",
+          "show": "∥:  a₁/a₂ = b₁/b₂ = c₁/c₂",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: vector form",
+      "data": {
+        "bullets": [
+          "b₁ · b₂ = 3 + 4 + 12 = 19",
+          "|b₁| = √9 = 3,   |b₂| = √49 = 7",
+          "cos θ = 19/21",
+          "θ = cos⁻¹(19/21)"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "r equals three i plus two j minus four k plus lambda गुणा i plus two j plus two k, और r equals five i minus two j plus mu गुणा three i plus two j plus six k, के बीच का angle निकालो। Directions हैं b one, i plus two j plus two k, और b two, three i plus two j plus six k।",
+          "show": "b₁ = i + 2j + 2k,   b₂ = 3i + 2j + 6k"
+        },
+        {
+          "say": "b one dot b two है three plus four plus twelve, nineteen। इनकी lengths three और seven हैं। तो cos theta है nineteen over twenty one, और theta है cos inverse of nineteen over twenty one।",
+          "show": "cos θ = 19/21",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: Cartesian form",
+      "data": {
+        "bullets": [
+          "3·1 + 5·1 + 4·2 = 16",
+          "√(9 + 25 + 16) = √50,   √(1 + 1 + 4) = √6",
+          "cos θ = 16/(√50 √6) = 8√3/15",
+          "θ = cos⁻¹(8√3/15)"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब lines x plus three over three equals y minus one over five equals z plus three over four, और x plus one over one equals y minus four over one equals z minus five over two। Denominators से direction ratios पढ़ो: three, five, four और one, one, two।",
+          "show": "Ratios: 3, 5, 4  and  1, 1, 2"
+        },
+        {
+          "say": "तब cos theta है three plus five plus eight, sixteen, over root fifty गुणा root six। ये simplify होकर eight root three over fifteen बनता है।",
+          "show": "cos θ = 8√3/15",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Skew lines",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                395.0
+              ],
+              [
+                231.8,
+                452.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                219.6,
+                462.5
+              ],
+              [
+                226.7,
+                446.1
+              ],
+              [
+                237.0,
+                458.3
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 199.6,
+            "y": 488.5,
+            "t": "x",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                395.0
+              ],
+              [
+                734.0,
+                395.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                750.0,
+                395.0
+              ],
+              [
+                734.0,
+                403.0
+              ],
+              [
+                734.0,
+                387.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 772.0,
+            "y": 405.0,
+            "t": "y",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                395.0
+              ],
+              [
+                300.0,
+                73.5
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300.0,
+                57.5
+              ],
+              [
+                308.0,
+                73.5
+              ],
+              [
+                292.0,
+                73.5
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 318.0,
+            "y": 57.5,
+            "t": "z",
+            "color": "#b9c3ff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                395.0
+              ],
+              [
+                300.0,
+                145.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                395.0
+              ],
+              [
+                675.0,
+                395.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                395.0
+              ],
+              [
+                242.5,
+                443.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                145.0
+              ],
+              [
+                675.0,
+                145.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                145.0
+              ],
+              [
+                242.5,
+                193.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                675.0,
+                395.0
+              ],
+              [
+                675.0,
+                145.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                675.0,
+                395.0
+              ],
+              [
+                617.5,
+                443.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                675.0,
+                145.0
+              ],
+              [
+                617.5,
+                193.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                242.5,
+                443.2
+              ],
+              [
+                242.5,
+                193.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                242.5,
+                443.2
+              ],
+              [
+                617.5,
+                443.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                242.5,
+                193.2
+              ],
+              [
+                617.5,
+                193.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                617.5,
+                443.2
+              ],
+              [
+                617.5,
+                193.2
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 2,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                242.5,
+                193.2
+              ],
+              [
+                675.0,
+                145.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 6,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 687.0,
+            "y": 135.0,
+            "t": "across the ceiling",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                300.0,
+                145.0
+              ],
+              [
+                675.0,
+                395.0
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 473.5,
+            "y": 306.0,
+            "t": "down the wall",
+            "color": "#4fd1ff",
+            "size": 28,
+            "line": 2,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 300.0,
+            "y": 395.0,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 290.0,
+            "y": 419.0,
+            "t": "A",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 300.0,
+            "y": 145.0,
+            "color": "#4fd1ff",
+            "line": 2,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 250,
+            "t": "Not parallel,",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 295,
+            "t": "never meet:",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 780,
+            "y": 345,
+            "t": "skew lines",
+            "color": "#ff6b6b",
+            "size": 34,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर दो lines मिलती हैं, तो उनके बीच shortest distance zero है। अगर parallel हैं, तो ये एक के point से दूसरी तक की perpendicular distance है। पर space में lines दोनों में से कुछ भी नहीं हो सकतीं: न मिलें, न parallel हों।",
+          "show": "Meeting? Parallel? *Neither*"
+        },
+        {
+          "say": "एक कमरा सोचो, x, y और z axes के along one, three और two units। एक line ceiling के आर-पार तिरछी जाती है।",
+          "show": "Room: 1 × 3 × 2"
+        },
+        {
+          "say": "दूसरी A के ठीक ऊपर वाले ceiling corner से गुज़रती है और दीवार पर तिरछी नीचे आती है। ये दोनों parallel नहीं हैं, और कभी मिलती भी नहीं। ऐसी non coplanar lines को skew lines कहते हैं।",
+          "show": "*Skew* lines",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The shortest distance",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                90,
+                390
+              ],
+              [
+                910,
+                335
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 904,
+            "y": 375,
+            "t": "l₁",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                130,
+                120
+              ],
+              [
+                880,
+                235
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 886,
+            "y": 213,
+            "t": "l₂",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                520,
+                361.2
+              ],
+              [
+                520,
+                179.8
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1,
+            "dash": true
+          },
+          {
+            "k": "dot",
+            "x": 520,
+            "y": 361.2,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "dot",
+            "x": 520,
+            "y": 179.8,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 532,
+            "y": 399.2,
+            "t": "P",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 532,
+            "y": 165.8,
+            "t": "Q",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 506,
+            "y": 280.5,
+            "t": "d",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "dot",
+            "x": 230,
+            "y": 380.6,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 226,
+            "y": 420.6,
+            "t": "S (a₁)",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 760,
+            "y": 216.6,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 764,
+            "y": 194.6,
+            "t": "T (a₂)",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230,
+                380.6
+              ],
+              [
+                740.9,
+                222.5
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 4,
+            "line": 2
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                760,
+                216.6
+              ],
+              [
+                743.9,
+                232.1
+              ],
+              [
+                737.9,
+                213.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 2,
+            "op": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Unit vector along PQ:  (b₁ × b₂)/|b₁ × b₂|",
+            "line": 1
+          },
+          {
+            "t": "ST = a₂ − a₁",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "दो lines के बीच shortest distance, एक के point को दूसरी के point से जोड़ने वाले सबसे छोटे segment की length है।",
+          "show": "Shortest joining segment"
+        },
+        {
+          "say": "Skew lines के लिए वो segment, P Q, दोनों lines के perpendicular होता है। तो ये b one cross b two के along चलता है, जो दोनों directions के perpendicular vector है।",
+          "show": "PQ ⊥ both lines",
+          "tone": "key"
+        },
+        {
+          "say": "पहली line पर S लो, position vector a one, और दूसरी पर T, a two। तब shortest distance है S T, यानी a two minus a one, के उस perpendicular direction पर projection की length।",
+          "show": "d = projection of ST on PQ"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The skew-line formula",
+      "data": {
+        "formula": "d = |(b₁ × b₂) · (a₂ − a₁)| / |b₁ × b₂|",
+        "size": 66,
+        "terms": [
+          [
+            "l₁",
+            "r = a₁ + λb₁"
+          ],
+          [
+            "l₂",
+            "r = a₂ + μb₂"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "सब जोड़कर: shortest distance d equals b one cross b two, dot a two minus a one, की absolute value, सब over mod of b one cross b two।",
+          "show": "d = |(b₁ × b₂) · (a₂ − a₁)| / |b₁ × b₂|",
+          "tone": "key"
+        },
+        {
+          "say": "Cartesian form में ऊपर वाला हिस्सा coordinates के differences और direction ratios के दोनों sets का determinant बन जाता है, पर calculation वही है।",
+          "show": "Cartesian: *same idea*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: two skew lines",
+      "data": {
+        "bullets": [
+          "a₁ = i + j,   b₁ = 2i − j + k",
+          "a₂ = 2i + j − k,   b₂ = 3i − 5j + 2k",
+          "b₁ × b₂ = 3i − j − 7k",
+          "d = |3 − 0 + 7| / √59 = 10/√59"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "r equals i plus j plus lambda गुणा two i minus j plus k, और r equals two i plus j minus k plus mu गुणा three i minus five j plus two k के बीच shortest distance निकालो। यहाँ a two minus a one है i minus k।",
+          "show": "a₂ − a₁ = i − k"
+        },
+        {
+          "say": "b one cross b two, यानी two i minus j plus k cross three i minus five j plus two k, है three i minus j minus seven k। इसकी length है root of nine plus one plus forty nine, root fifty nine।",
+          "show": "b₁ × b₂ = 3i − j − 7k,  |…| = √59"
+        },
+        {
+          "say": "i minus k के साथ dot product है three minus zero plus seven, ten। तो shortest distance है ten over root fifty nine।",
+          "show": "d = 10/√59",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Parallel lines",
+      "data": {
+        "bullets": [
+          "d = |b × (a₂ − a₁)| / |b|",
+          "b = 2i + 3j + 6k,   a₂ − a₁ = 2i + j − k",
+          "b × (a₂ − a₁) = −9i + 14j − 4k",
+          "d = √293 / √49 = √293 / 7"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Parallel lines के लिए, r equals a one plus lambda b और r equals a two plus mu b, same b के साथ, distance है mod of b cross a two minus a one, over mod b।",
+          "show": "d = |b × (a₂ − a₁)| / |b|",
+          "tone": "key"
+        },
+        {
+          "say": "Example: r equals i plus two j minus four k plus lambda गुणा two i plus three j plus six k, और r equals three i plus three j minus five k plus mu गुणा वही direction। ये parallel हैं। यहाँ a two minus a one है two i plus j minus k।",
+          "show": "a₂ − a₁ = 2i + j − k"
+        },
+        {
+          "say": "b cross उसका है minus nine i plus fourteen j minus four k, length root two hundred ninety three। और mod b है root forty nine, seven। तो distance है root two hundred ninety three over seven।",
+          "show": "d = √293 / 7",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "cos θ = |b₁ · b₂| / (|b₁| |b₂|)",
+          "⊥: a₁a₂ + b₁b₂ + c₁c₂ = 0;   ∥: ratios proportional",
+          "Skew: not parallel, never meet",
+          "d = |(b₁ × b₂) · (a₂ − a₁)| / |b₁ × b₂|",
+          "Parallel: d = |b × (a₂ − a₁)| / |b|"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. दो lines के बीच का angle उनके direction ratios से आता है, vectors के बीच के angle की तरह। Zero dot product मतलब perpendicular; proportional ratios मतलब parallel। Skew lines न parallel होती हैं न मिलती हैं, और उनके बीच shortest distance b one cross b two से निकलती है। Parallel lines के लिए b cross a two minus a one, over mod b।",
+          "show": "Angle, skew lines, *distance*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे, एक नया topic: linear programming, और limits के अंदर सबसे अच्छा result कैसे पाएँ।",
+          "show": "Next: *linear programming*"
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-11-03-EN"
+}

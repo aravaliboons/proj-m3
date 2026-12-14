@@ -1,0 +1,647 @@
+{
+  "id": "M12-11-02-HI",
+  "format": "long",
+  "title": "एक point, एक direction, बस चलते जाओ: 3D line की equation",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Three Dimensional Geometry (lemh205, Reprint 2026-27): 11.3: a line is uniquely determined if (i) it passes through a given point and has a given direction, or (ii) it passes through two given points; 11.3.1: a = position vector of the given point A, line l through A parallel to b, r = position vector of an arbitrary point P on l; AP parallel to b: AP = lambda b, lambda real; AP = OP - OA: r - a = lambda b; conversely each lambda gives a point of the line; vector equation r = a + lambda b; if b = ai + bj + ck, a, b, c are direction ratios of the line (b not to be confused with |b|); with A(x1, y1, z1), P(x, y, z): r = xi + yj + zk, a = x1 i + y1 j + z1 k; equating coefficients: x = x1 + lambda a, y = y1 + lambda b, z = z1 + lambda c (parametric equations); eliminating lambda: (x - x1)/a = (y - y1)/b = (z - z1)/c (Cartesian equation); with direction cosines l, m, n: (x - x1)/l = (y - y1)/m = (z - z1)/n",
+    "Example 6: through (5, 2, -4) parallel to 3i + 2j - 8k: r = 5i + 2j - 4k + lambda(3i + 2j - 8k); xi + yj + zk = (5 + 3 lambda) i + (2 + 2 lambda) j + (-4 - 8 lambda) k; (x - 5)/3 = (y - 2)/2 = (z + 4)/(-8); 11.2.1 note: direction ratios of the segment joining P(x1, y1, z1) and Q(x2, y2, z2) may be taken as x2 - x1, y2 - y1, z2 - z1 (used with the point-direction form for the two-point case: combination of the text's two results)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "A point and a direction",
+      "data": {
+        "emoji": "📏"
+      },
+      "lines": [
+        {
+          "say": "एक point चुनो, एक direction चुनो, और आगे या पीछे चलते जाओ। जहाँ-जहाँ पहुँच सकते हो, वो सब एक straight line पर है। इसे equation में कैसे बदलें?",
+          "show": "Point + direction = *a line*",
+          "tone": "question",
+          "audio": "videos/M12-11-02-HI/audio/s00_l00.mp3",
+          "seconds": 13.344
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है। आज: space में line की equation, vector form और Cartesian form में, एक पूरे example के साथ।",
+          "show": "Equation of a *line in space*",
+          "audio": "videos/M12-11-02-HI/audio/s00_l01.mp3",
+          "seconds": 12.48
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "What fixes a line",
+      "data": {
+        "headers": [
+          "Given",
+          "Line"
+        ],
+        "rows": [
+          [
+            "a point and a direction",
+            "exactly one line"
+          ],
+          [
+            "two points",
+            "exactly one line"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Space में line दो में से किसी एक तरीके से पूरी तरह fix हो जाती है: वो किसी दिए गए point से गुज़रे और उसकी direction दी हो, या वो दो दिए गए points से गुज़रे।",
+          "show": "One point + direction,  or *two points*",
+          "tone": "key",
+          "audio": "videos/M12-11-02-HI/audio/s01_l00.mp3",
+          "seconds": 13.392
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A point plus multiples of a direction",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                90.0,
+                399.2
+              ],
+              [
+                885.0,
+                70.6
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 892.5,
+            "y": 49.5,
+            "t": "l",
+            "color": "#b9c3ff",
+            "size": 32,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 110,
+            "y": 440,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "text",
+            "x": 98,
+            "y": 448,
+            "t": "O",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                440
+              ],
+              [
+                313.1,
+                310.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                300
+              ],
+              [
+                318.5,
+                319.2
+              ],
+              [
+                307.8,
+                302.3
+              ]
+            ],
+            "fill": "#ffcc33",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 244.0,
+            "y": 414.0,
+            "t": "a",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 330,
+            "y": 300,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 324,
+            "y": 278,
+            "t": "A",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                350,
+                400
+              ],
+              [
+                481.5,
+                345.6
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                338
+              ],
+              [
+                485.3,
+                354.9
+              ],
+              [
+                477.7,
+                336.4
+              ]
+            ],
+            "fill": "#4fd1ff",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 435.0,
+            "y": 405.0,
+            "t": "b",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                110,
+                440
+              ],
+              [
+                612.2,
+                185.1
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                630,
+                176
+              ],
+              [
+                616.7,
+                194.0
+              ],
+              [
+                607.6,
+                176.1
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 400.0,
+            "y": 338.0,
+            "t": "r",
+            "color": "#7ee787",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 630,
+            "y": 176,
+            "color": "#7ee787",
+            "line": 1,
+            "r": 9
+          },
+          {
+            "k": "text",
+            "x": 646,
+            "y": 210,
+            "t": "P",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                300
+              ],
+              [
+                630,
+                176
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 474.0,
+            "y": 182.0,
+            "t": "AP = λb",
+            "color": "#ff6b6b",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 180,
+            "y": 362,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 166,
+            "y": 342,
+            "t": "λ = −1",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 480,
+            "y": 238,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 466,
+            "y": 218,
+            "t": "λ = 1",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 630,
+            "y": 176,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 616,
+            "y": 156,
+            "t": "λ = 2",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2
+          },
+          {
+            "k": "dot",
+            "x": 780,
+            "y": 114,
+            "color": "#e8ecff",
+            "line": 2,
+            "r": 6
+          },
+          {
+            "k": "text",
+            "x": 766,
+            "y": 94,
+            "t": "λ = 3",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "AP = OP − OA = r − a",
+            "line": 1
+          },
+          {
+            "t": "Vector equation:  r = a + λb",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "मान लो A दिया गया point है, position vector a, और line एक vector b के parallel है। Line पर कोई भी point P लो, position vector r।",
+          "show": "Point A (a),  direction b",
+          "audio": "videos/M12-11-02-HI/audio/s02_l00.mp3",
+          "seconds": 11.856
+        },
+        {
+          "say": "तब A P, b के parallel है, तो किसी real number lambda के लिए A P equals lambda b। पर A P है O P minus O A, यानी r minus a। तो r minus a equals lambda b।",
+          "show": "r − a = λb",
+          "audio": "videos/M12-11-02-HI/audio/s02_l01.mp3",
+          "seconds": 15.312
+        },
+        {
+          "say": "Lambda की हर value line का एक point देती है, और line का हर point किसी lambda से आता है। तो line की vector equation है r equals a plus lambda b।",
+          "show": "r = a + λb",
+          "tone": "key",
+          "audio": "videos/M12-11-02-HI/audio/s02_l02.mp3",
+          "seconds": 14.016
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "From vector to Cartesian",
+      "data": {
+        "bullets": [
+          "r = a + λb,   b = a i + b j + c k",
+          "x = x₁ + λa",
+          "y = y₁ + λb",
+          "z = z₁ + λc",
+          "Eliminate λ"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर b है a i plus b j plus c k, तो a, b और c line के direction ratios हैं। ध्यान दो: यहाँ b vector है, उसकी length नहीं।",
+          "show": "b = a i + b j + c k",
+          "audio": "videos/M12-11-02-HI/audio/s03_l00.mp3",
+          "seconds": 12.168
+        },
+        {
+          "say": "मान लो A है x one, y one, z one, और P है x, y, z। Vector equation में r equals x i plus y j plus z k रखो और i, j, k वाले हिस्से compare करो: x equals x one plus lambda a, y equals y one plus lambda b, z equals z one plus lambda c। ये parametric equations हैं।",
+          "show": "x = x₁ + λa,  y = y₁ + λb,  z = z₁ + λc",
+          "audio": "videos/M12-11-02-HI/audio/s03_l01.mp3",
+          "seconds": 27.264
+        },
+        {
+          "say": "हर एक से lambda मिलता है। इन्हें बराबर रखो, lambda हट जाता है: x minus x one over a equals y minus y one over b equals z minus z one over c। यही Cartesian equation है।",
+          "show": "(x − x₁)/a = (y − y₁)/b = (z − z₁)/c",
+          "tone": "key",
+          "audio": "videos/M12-11-02-HI/audio/s03_l02.mp3",
+          "seconds": 20.136
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The Cartesian form",
+      "data": {
+        "formula": "(x − x₁)/a = (y − y₁)/b = (z − z₁)/c",
+        "size": 72,
+        "terms": [
+          [
+            "With direction cosines",
+            "(x − x₁)/l = (y − y₁)/m = (z − z₁)/n"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "तो x one, y one, z one से जाने वाली, direction ratios a, b, c वाली line है: x minus x one over a, equals y minus y one over b, equals z minus z one over c।",
+          "show": "Cartesian form",
+          "tone": "key",
+          "audio": "videos/M12-11-02-HI/audio/s04_l00.mp3",
+          "seconds": 17.952
+        },
+        {
+          "say": "अगर इसकी जगह direction cosines l, m, n पता हों, तो denominators में l, m और n रखकर यही form चलता है।",
+          "show": "With l, m, n: *same form*",
+          "audio": "videos/M12-11-02-HI/audio/s04_l01.mp3",
+          "seconds": 9.528
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Example: both forms",
+      "data": {
+        "bullets": [
+          "Point (5, 2, −4),  direction 3i + 2j − 8k",
+          "r = 5i + 2j − 4k + λ(3i + 2j − 8k)",
+          "x = 5 + 3λ,  y = 2 + 2λ,  z = −4 − 8λ",
+          "(x − 5)/3 = (y − 2)/2 = (z + 4)/(−8)"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Five, two, minus four से जाने वाली, three i plus two j minus eight k के parallel line की vector और Cartesian equations निकालो। यहाँ a है five i plus two j minus four k, और b है three i plus two j minus eight k।",
+          "show": "a = 5i + 2j − 4k,   b = 3i + 2j − 8k",
+          "audio": "videos/M12-11-02-HI/audio/s05_l00.mp3",
+          "seconds": 17.376
+        },
+        {
+          "say": "Vector form: r equals five i plus two j minus four k, plus lambda गुणा three i plus two j minus eight k।",
+          "show": "r = 5i + 2j − 4k + λ(3i + 2j − 8k)",
+          "tone": "key",
+          "audio": "videos/M12-11-02-HI/audio/s05_l01.mp3",
+          "seconds": 9.936
+        },
+        {
+          "say": "r को x i plus y j plus z k लिखो: x है five plus three lambda, y है two plus two lambda, z है minus four minus eight lambda। Lambda हटाओ: x minus five over three equals y minus two over two equals z plus four over minus eight।",
+          "show": "(x − 5)/3 = (y − 2)/2 = (z + 4)/(−8)",
+          "tone": "key",
+          "audio": "videos/M12-11-02-HI/audio/s05_l02.mp3",
+          "seconds": 22.464
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Through two points",
+      "data": {
+        "bullets": [
+          "Point: (x₁, y₁, z₁)",
+          "Direction ratios: x₂ − x₁,  y₂ − y₁,  z₂ − z₁",
+          "(x − x₁)/(x₂ − x₁) = (y − y₁)/(y₂ − y₁) = (z − z₁)/(z₂ − z₁)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "अगर दो points दिए हों, x one, y one, z one और x two, y two, z two? उन्हें जोड़ने वाली line के direction ratios हम जानते हैं: x two minus x one, y two minus y one, z two minus z one।",
+          "show": "Ratios: x₂ − x₁,  y₂ − y₁,  z₂ − z₁",
+          "audio": "videos/M12-11-02-HI/audio/s06_l00.mp3",
+          "seconds": 16.8
+        },
+        {
+          "say": "तो किसी भी point को दिया गया point मानो, और उन differences को a, b और c की तरह उसी Cartesian form में रखो। Line fix करने का दूसरा तरीका पहले पर ही लौट आता है।",
+          "show": "Two points → *point + direction*",
+          "tone": "key",
+          "audio": "videos/M12-11-02-HI/audio/s06_l01.mp3",
+          "seconds": 15.408
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Vector and Cartesian, side by side",
+      "data": {
+        "headers": [
+          "Form",
+          "Equation"
+        ],
+        "rows": [
+          [
+            "Vector",
+            "r = a + λb"
+          ],
+          [
+            "Parametric",
+            "x = x₁ + λa,  y = y₁ + λb,  z = z₁ + λc"
+          ],
+          [
+            "Cartesian",
+            "(x − x₁)/a = (y − y₁)/b = (z − z₁)/c"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "चलो compare करें। Vector form सब कुछ r equals a plus lambda b में समेट लेता है। Cartesian form coordinates खोलकर लिखता है, denominators में direction ratios के साथ।",
+          "show": "Two forms, *one line*",
+          "audio": "videos/M12-11-02-HI/audio/s07_l00.mp3",
+          "seconds": 15.192
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Vector form: r = a + λb",
+          "a, b, c: direction ratios (from b)",
+          "Cartesian: (x − x₁)/a = (y − y₁)/b = (z − z₁)/c",
+          "Two points: ratios x₂ − x₁, y₂ − y₁, z₂ − z₁"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Position vector a वाले point से जाने वाली, b के parallel line है r equals a plus lambda b। Coordinates में ये बनती है x minus x one over a equals y minus y one over b equals z minus z one over c। दो points के लिए coordinates के differences direction ratios देते हैं।",
+          "show": "r = a + λb, *in coordinates too*",
+          "tone": "quick",
+          "audio": "videos/M12-11-02-HI/audio/s08_l00.mp3",
+          "seconds": 23.784
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "आगे: दो lines के बीच का angle, और कभी न मिलने वाली lines के बीच की shortest distance।",
+          "show": "Next: *angles and distances*",
+          "audio": "videos/M12-11-02-HI/audio/s09_l00.mp3",
+          "seconds": 7.104
+        },
+        {
+          "say": "Comment में बताओ: अगला topic कौन सा चाहिए? CollegeLancer dot com पर आओ, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-11-02-HI/audio/s09_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "M12-11-02-EN"
+}
