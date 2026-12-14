@@ -1,0 +1,2044 @@
+{
+ "id": "M12-05-01-EN",
+ "format": "long",
+ "title": "No Lifting the Pencil: What Continuity Means",
+ "sources": [
+  "NCERT Mathematics Class XII Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): 5.2 continuity: f(x) = 1 for x <= 0, 2 for x > 0: at -0.1, -0.01, -0.001 the value is 1, at 0.1, 0.01, 0.001 it is 2; left hand limit 1, right hand limit 2; the graph cannot be drawn without lifting the pen at 0, not continuous at 0; f(x) = 1 for x != 0, 2 at x = 0: both one-sided limits 1 but f(0) = 2, not continuous; naively continuous = graph drawn around the point without lifting the pen; Definition 1: f continuous at c if lim x->c f(x) = f(c) (left limit, right limit and value exist and are equal); otherwise discontinuous, c a point of discontinuity; Example 1: 2x + 3 at x = 1: limit 5 = f(1); Example 2: x^2 at 0; Example 3: |x| at 0: left limit 0, right limit 0, f(0) = 0, continuous; Example 4: x^3 + 3 (x != 0), 1 (x = 0): limit 3 != 1, not continuous at 0, the only point of discontinuity; Definition 2: continuous function = continuous at every point of its domain; on [a, b] continuity at a means the right hand limit equals f(a), at b the left hand limit equals f(b); Example 10: x + 2 (x <= 1), x - 2 (x > 1): left limit 3, right limit -1 at 1, only discontinuity x = 1; Example 12: x + 2 (x < 0), -x + 2 (x > 0): domain excludes 0, continuous at every point of its domain, the pen is lifted only where f is not defined; Example 15: greatest integer function [x] discontinuous at every integer: left limit c - 1, right limit c; continuous at non-integers; 5.2.1 Theorem 1: f + g, f - g, f.g, f/g (g(c) != 0) continuous at c; Example 14 every polynomial continuous; Example 16 every rational function continuous; Example 17 sine continuous (cosine similar); Example 18 tan x continuous wherever defined; Theorem 2: composite of continuous functions continuous; Example 19: sin(x^2)"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "One stroke or two?",
+   "data": {
+    "emoji": "✏️"
+   },
+   "lines": [
+    {
+     "say": "Some graphs you can draw in one smooth stroke. Others force you to lift your pencil off the paper. What does that lift tell us about the function?",
+     "show": "When must the pencil *lift*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. In this lesson we turn the pencil test into a precise idea: continuity.",
+     "show": "Meet *continuity*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "A jump at zero",
+   "data": {
+    "view": [
+     1000,
+     400
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        230.0,
+        290.0
+       ],
+       [
+        774.0,
+        290.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        790.0,
+        290.0
+       ],
+       [
+        774.0,
+        298.0
+       ],
+       [
+        774.0,
+        282.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        344.0
+       ],
+       [
+        500.0,
+        16.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500.0,
+        0.0
+       ],
+       [
+        508.0,
+        16.0
+       ],
+       [
+        492.0,
+        16.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 790.0,
+      "y": 330.0,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 486.0,
+      "y": 16.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        230.0,
+        200.0
+       ],
+       [
+        500.0,
+        200.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 500.0,
+      "y": 200.0,
+      "color": "#4fd1ff",
+      "line": 0,
+      "r": 10
+     },
+     {
+      "k": "text",
+      "x": 356.0,
+      "y": 184.0,
+      "t": "f(x) = 1",
+      "color": "#4fd1ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        500.0,
+        110.0
+       ],
+       [
+        770.0,
+        110.0
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 1,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 500.0,
+      "y": 110.0,
+      "color": "#131a3c",
+      "line": 1,
+      "r": 10
+     },
+     {
+      "k": "circle",
+      "cx": 500.0,
+      "cy": 110.0,
+      "r": 10,
+      "color": "#7ee787",
+      "line": 1,
+      "w": 3
+     },
+     {
+      "k": "text",
+      "x": 644.0,
+      "y": 94.0,
+      "t": "f(x) = 2",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        504.5,
+        191.0
+       ],
+       [
+        504.5,
+        123.5
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 4,
+      "line": 2,
+      "dash": true
+     },
+     {
+      "k": "text",
+      "x": 518.0,
+      "y": 155.0,
+      "t": "lift the pen!",
+      "color": "#ff6b6b",
+      "size": 26,
+      "line": 2,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 492.0,
+      "y": 322.0,
+      "t": "0",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0,
+      "anchor": "end"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take the function that equals one for x less than or equal to zero, and two for x greater than zero. Just left of zero, at minus point one, minus point zero one, the value is one.",
+     "show": "Left of 0:  f = *1*"
+    },
+    {
+     "say": "Just right of zero, at point one, point zero one, point zero zero one, the value is two. So the left hand limit at zero is one, but the right hand limit is two.",
+     "show": "Right of 0:  f = *2*"
+    },
+    {
+     "say": "Drawing this graph, you must lift the pen as you reach zero from the left. This function is not continuous at zero.",
+     "show": "Not continuous at *0*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "One stray point",
+   "data": {
+    "view": [
+     1000,
+     400
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        230.0,
+        290.0
+       ],
+       [
+        774.0,
+        290.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        790.0,
+        290.0
+       ],
+       [
+        774.0,
+        298.0
+       ],
+       [
+        774.0,
+        282.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        344.0
+       ],
+       [
+        500.0,
+        16.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500.0,
+        0.0
+       ],
+       [
+        508.0,
+        16.0
+       ],
+       [
+        492.0,
+        16.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 790.0,
+      "y": 330.0,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 486.0,
+      "y": 16.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        230.0,
+        200.0
+       ],
+       [
+        770.0,
+        200.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 500.0,
+      "y": 200.0,
+      "color": "#131a3c",
+      "line": 0,
+      "r": 10
+     },
+     {
+      "k": "circle",
+      "cx": 500.0,
+      "cy": 200.0,
+      "r": 10,
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "dot",
+      "x": 500.0,
+      "y": 110.0,
+      "color": "#ff6b6b",
+      "line": 1,
+      "r": 10
+     },
+     {
+      "k": "text",
+      "x": 516.0,
+      "y": 100.0,
+      "t": "f(0) = 2",
+      "color": "#ff6b6b",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 680.0,
+      "y": 182.0,
+      "t": "limits: 1",
+      "color": "#4fd1ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 492.0,
+      "y": 322.0,
+      "t": "0",
+      "color": "#b9c3ff",
+      "size": 26,
+      "line": 0,
+      "anchor": "end"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now a sneakier one: f of x is one everywhere, except at zero, where f of zero is two. Here the left and right hand limits at zero agree: both are one.",
+     "show": "Both limits = *1*"
+    },
+    {
+     "say": "But the value at zero is two, which doesn't match. Again the pen must leave the line to mark that one point. Not continuous at zero.",
+     "show": "Value ≠ limit → *broken*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "Continuity, precisely",
+   "data": {
+    "formula": "lim (x→c) f(x) = f(c)",
+    "size": 96,
+    "terms": [
+     [
+      "Needs",
+      "left limit = right limit = f(c)"
+     ],
+     [
+      "Otherwise",
+      "c is a point of discontinuity"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "So here is the precise idea. Let f be a real function and c a point in its domain. Then f is continuous at c if the limit of f of x, as x tends to c, equals f of c.",
+     "show": "lim x→c f(x) = f(c)",
+     "tone": "key"
+    },
+    {
+     "say": "In detail: the left hand limit, the right hand limit and the value at c must all exist and be equal. If not, f is discontinuous at c, and c is called a point of discontinuity.",
+     "show": "Three things, *all equal*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Test a few",
+   "data": {
+    "headers": [
+     "Function, point",
+     "Limit",
+     "Value",
+     "Continuous?"
+    ],
+    "rows": [
+     [
+      "2x + 3,  x = 1",
+      "5",
+      "5",
+      "Yes"
+     ],
+     [
+      "x²,  x = 0",
+      "0",
+      "0",
+      "Yes"
+     ],
+     [
+      "|x|,  x = 0",
+      "0",
+      "0",
+      "Yes"
+     ],
+     [
+      "x³ + 3 (x ≠ 0), 1 (x = 0)",
+      "3",
+      "1",
+      "No"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's test some. Two x plus three at x equals one: the function is defined there, with value five, and the limit is two times one plus three, also five. Continuous.",
+     "show": "2x + 3 at 1:  *5 = 5*"
+    },
+    {
+     "say": "x squared at zero: value zero, limit zero. Continuous.",
+     "show": "x² at 0: *continuous*"
+    },
+    {
+     "say": "Mod x at zero: from the left, minus x tends to zero; from the right, x tends to zero; and mod of zero is zero. All three agree, so it's continuous.",
+     "show": "|x| at 0: *continuous*"
+    },
+    {
+     "say": "Finally, take x cubed plus three for x not zero, but one at x equals zero. The limit at zero is three, the value is one. Not continuous, and zero is its only point of discontinuity.",
+     "show": "Limit 3, value 1: *broken*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Where does it break?",
+   "data": {
+    "view": [
+     1000,
+     420
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        260.0,
+        262.8
+       ],
+       [
+        744.0,
+        262.8
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        760.0,
+        262.8
+       ],
+       [
+        744.0,
+        270.8
+       ],
+       [
+        744.0,
+        254.8
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        444.6,
+        400.0
+       ],
+       [
+        444.6,
+        16.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        444.6,
+        0.0
+       ],
+       [
+        452.6,
+        16.0
+       ],
+       [
+        436.6,
+        16.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 760.0,
+      "y": 302.8,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 430.6,
+      "y": 16.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        260.0,
+        289.2
+       ],
+       [
+        266.5,
+        284.5
+       ],
+       [
+        272.9,
+        279.9
+       ],
+       [
+        279.4,
+        275.3
+       ],
+       [
+        285.8,
+        270.7
+       ],
+       [
+        292.3,
+        266.1
+       ],
+       [
+        298.8,
+        261.5
+       ],
+       [
+        305.2,
+        256.8
+       ],
+       [
+        311.7,
+        252.2
+       ],
+       [
+        318.2,
+        247.6
+       ],
+       [
+        324.6,
+        243.0
+       ],
+       [
+        331.1,
+        238.4
+       ],
+       [
+        337.5,
+        233.7
+       ],
+       [
+        344.0,
+        229.1
+       ],
+       [
+        350.5,
+        224.5
+       ],
+       [
+        356.9,
+        219.9
+       ],
+       [
+        363.4,
+        215.3
+       ],
+       [
+        369.8,
+        210.7
+       ],
+       [
+        376.3,
+        206.0
+       ],
+       [
+        382.8,
+        201.4
+       ],
+       [
+        389.2,
+        196.8
+       ],
+       [
+        395.7,
+        192.2
+       ],
+       [
+        402.2,
+        187.6
+       ],
+       [
+        408.6,
+        183.0
+       ],
+       [
+        415.1,
+        178.3
+       ],
+       [
+        421.5,
+        173.7
+       ],
+       [
+        428.0,
+        169.1
+       ],
+       [
+        434.5,
+        164.5
+       ],
+       [
+        440.9,
+        159.9
+       ],
+       [
+        447.4,
+        155.2
+       ],
+       [
+        453.8,
+        150.6
+       ],
+       [
+        460.3,
+        146.0
+       ],
+       [
+        466.8,
+        141.4
+       ],
+       [
+        473.2,
+        136.8
+       ],
+       [
+        479.7,
+        132.2
+       ],
+       [
+        486.2,
+        127.5
+       ],
+       [
+        492.6,
+        122.9
+       ],
+       [
+        499.1,
+        118.3
+       ],
+       [
+        505.5,
+        113.7
+       ],
+       [
+        512.0,
+        109.1
+       ],
+       [
+        518.5,
+        104.4
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 518.5,
+      "y": 104.4,
+      "color": "#4fd1ff",
+      "line": 0,
+      "r": 10
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        518.5,
+        315.6
+       ],
+       [
+        524.0,
+        311.6
+       ],
+       [
+        529.5,
+        307.6
+       ],
+       [
+        535.1,
+        303.7
+       ],
+       [
+        540.6,
+        299.7
+       ],
+       [
+        546.2,
+        295.8
+       ],
+       [
+        551.7,
+        291.8
+       ],
+       [
+        557.2,
+        287.8
+       ],
+       [
+        562.8,
+        283.9
+       ],
+       [
+        568.3,
+        279.9
+       ],
+       [
+        573.8,
+        276.0
+       ],
+       [
+        579.4,
+        272.0
+       ],
+       [
+        584.9,
+        268.1
+       ],
+       [
+        590.5,
+        264.1
+       ],
+       [
+        596.0,
+        260.1
+       ],
+       [
+        601.5,
+        256.2
+       ],
+       [
+        607.1,
+        252.2
+       ],
+       [
+        612.6,
+        248.3
+       ],
+       [
+        618.2,
+        244.3
+       ],
+       [
+        623.7,
+        240.3
+       ],
+       [
+        629.2,
+        236.4
+       ],
+       [
+        634.8,
+        232.4
+       ],
+       [
+        640.3,
+        228.5
+       ],
+       [
+        645.8,
+        224.5
+       ],
+       [
+        651.4,
+        220.6
+       ],
+       [
+        656.9,
+        216.6
+       ],
+       [
+        662.5,
+        212.6
+       ],
+       [
+        668.0,
+        208.7
+       ],
+       [
+        673.5,
+        204.7
+       ],
+       [
+        679.1,
+        200.8
+       ],
+       [
+        684.6,
+        196.8
+       ],
+       [
+        690.2,
+        192.8
+       ],
+       [
+        695.7,
+        188.9
+       ],
+       [
+        701.2,
+        184.9
+       ],
+       [
+        706.8,
+        181.0
+       ],
+       [
+        712.3,
+        177.0
+       ],
+       [
+        717.8,
+        173.1
+       ],
+       [
+        723.4,
+        169.1
+       ],
+       [
+        728.9,
+        165.1
+       ],
+       [
+        734.5,
+        161.2
+       ],
+       [
+        740.0,
+        157.2
+       ]
+      ],
+      "color": "#7ee787",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 518.5,
+      "y": 315.6,
+      "color": "#131a3c",
+      "line": 0,
+      "r": 10
+     },
+     {
+      "k": "circle",
+      "cx": 518.5,
+      "cy": 315.6,
+      "r": 10,
+      "color": "#7ee787",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "text",
+      "x": 502.5,
+      "y": 96.4,
+      "t": "left: 3",
+      "color": "#4fd1ff",
+      "size": 28,
+      "line": 1,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 536.5,
+      "y": 345.6,
+      "t": "right: −1",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        518.5,
+        255.8
+       ],
+       [
+        518.5,
+        269.8
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 518.5,
+      "y": 292.8,
+      "t": "1",
+      "color": "#b9c3ff",
+      "size": 24,
+      "line": 0,
+      "anchor": "middle"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here f of x is x plus two up to x equals one, and x minus two after that. Away from one, each piece is a straight line, so f is continuous there.",
+     "show": "Two straight pieces"
+    },
+    {
+     "say": "At x equals one, the left hand limit is one plus two, three, but the right hand limit is one minus two, minus one. They differ, so x equals one is the only point of discontinuity.",
+     "show": "Only break: *x = 1*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Stairs break at every step",
+   "data": {
+    "view": [
+     1000,
+     420
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        260.0,
+        235.3
+       ],
+       [
+        744.0,
+        235.3
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        760.0,
+        235.3
+       ],
+       [
+        744.0,
+        243.3
+       ],
+       [
+        744.0,
+        227.3
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        452.0,
+        400.0
+       ],
+       [
+        452.0,
+        16.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        452.0,
+        0.0
+       ],
+       [
+        460.0,
+        16.0
+       ],
+       [
+        444.0,
+        16.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 760.0,
+      "y": 275.3,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 438.0,
+      "y": 16.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        292.0,
+        362.0
+       ],
+       [
+        372.0,
+        362.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 292.0,
+      "y": 362.0,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 9
+     },
+     {
+      "k": "dot",
+      "x": 372.0,
+      "y": 362.0,
+      "color": "#131a3c",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "circle",
+      "cx": 372.0,
+      "cy": 362.0,
+      "r": 8,
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        372.0,
+        298.7
+       ],
+       [
+        452.0,
+        298.7
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 372.0,
+      "y": 298.7,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 9
+     },
+     {
+      "k": "dot",
+      "x": 452.0,
+      "y": 298.7,
+      "color": "#131a3c",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "circle",
+      "cx": 452.0,
+      "cy": 298.7,
+      "r": 8,
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        452.0,
+        235.3
+       ],
+       [
+        532.0,
+        235.3
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 452.0,
+      "y": 235.3,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 9
+     },
+     {
+      "k": "dot",
+      "x": 532.0,
+      "y": 235.3,
+      "color": "#131a3c",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "circle",
+      "cx": 532.0,
+      "cy": 235.3,
+      "r": 8,
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        532.0,
+        172.0
+       ],
+       [
+        612.0,
+        172.0
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 532.0,
+      "y": 172.0,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 9
+     },
+     {
+      "k": "dot",
+      "x": 612.0,
+      "y": 172.0,
+      "color": "#131a3c",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "circle",
+      "cx": 612.0,
+      "cy": 172.0,
+      "r": 8,
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        612.0,
+        108.7
+       ],
+       [
+        692.0,
+        108.7
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 612.0,
+      "y": 108.7,
+      "color": "#ffcc33",
+      "line": 0,
+      "r": 9
+     },
+     {
+      "k": "dot",
+      "x": 692.0,
+      "y": 108.7,
+      "color": "#131a3c",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "circle",
+      "cx": 692.0,
+      "cy": 108.7,
+      "r": 8,
+      "color": "#ffcc33",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "text",
+      "x": 572.0,
+      "y": 48.7,
+      "t": "left: c − 1,  right: c",
+      "color": "#e8ecff",
+      "size": 26,
+      "line": 1,
+      "anchor": "end"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        532.0,
+        228.3
+       ],
+       [
+        532.0,
+        242.3
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 532.0,
+      "y": 265.3,
+      "t": "1",
+      "color": "#b9c3ff",
+      "size": 24,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        612.0,
+        228.3
+       ],
+       [
+        612.0,
+        242.3
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 612.0,
+      "y": 265.3,
+      "t": "2",
+      "color": "#b9c3ff",
+      "size": 24,
+      "line": 0,
+      "anchor": "middle"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The greatest integer function, the greatest integer less than or equal to x, looks like a staircase. Between the integers it's flat, and continuous.",
+     "show": "Flat between integers"
+    },
+    {
+     "say": "At any integer c, the left hand limit is c minus one but the right hand limit is c. So this function is discontinuous at every integer.",
+     "show": "Breaks at *every integer*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "A gap is not a break",
+   "data": {
+    "view": [
+     1000,
+     400
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        240.0,
+        262.9
+       ],
+       [
+        764.0,
+        262.9
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        780.0,
+        262.9
+       ],
+       [
+        764.0,
+        270.9
+       ],
+       [
+        764.0,
+        254.9
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        360.0
+       ],
+       [
+        500.0,
+        16.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500.0,
+        0.0
+       ],
+       [
+        508.0,
+        16.0
+       ],
+       [
+        492.0,
+        16.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 780.0,
+      "y": 302.9,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 486.0,
+      "y": 16.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        240.0,
+        343.8
+       ],
+       [
+        246.4,
+        337.8
+       ],
+       [
+        252.9,
+        331.8
+       ],
+       [
+        259.3,
+        325.8
+       ],
+       [
+        265.7,
+        319.8
+       ],
+       [
+        272.2,
+        313.8
+       ],
+       [
+        278.6,
+        307.7
+       ],
+       [
+        285.0,
+        301.7
+       ],
+       [
+        291.5,
+        295.7
+       ],
+       [
+        297.9,
+        289.7
+       ],
+       [
+        304.4,
+        283.7
+       ],
+       [
+        310.8,
+        277.7
+       ],
+       [
+        317.2,
+        271.7
+       ],
+       [
+        323.7,
+        265.7
+       ],
+       [
+        330.1,
+        259.7
+       ],
+       [
+        336.5,
+        253.6
+       ],
+       [
+        343.0,
+        247.6
+       ],
+       [
+        349.4,
+        241.6
+       ],
+       [
+        355.8,
+        235.6
+       ],
+       [
+        362.3,
+        229.6
+       ],
+       [
+        368.7,
+        223.6
+       ],
+       [
+        375.1,
+        217.6
+       ],
+       [
+        381.6,
+        211.6
+       ],
+       [
+        388.0,
+        205.6
+       ],
+       [
+        394.4,
+        199.6
+       ],
+       [
+        400.9,
+        193.5
+       ],
+       [
+        407.3,
+        187.5
+       ],
+       [
+        413.7,
+        181.5
+       ],
+       [
+        420.2,
+        175.5
+       ],
+       [
+        426.6,
+        169.5
+       ],
+       [
+        433.1,
+        163.5
+       ],
+       [
+        439.5,
+        157.5
+       ],
+       [
+        445.9,
+        151.5
+       ],
+       [
+        452.4,
+        145.5
+       ],
+       [
+        458.8,
+        139.4
+       ],
+       [
+        465.2,
+        133.4
+       ],
+       [
+        471.7,
+        127.4
+       ],
+       [
+        478.1,
+        121.4
+       ],
+       [
+        484.5,
+        115.4
+       ],
+       [
+        491.0,
+        109.4
+       ],
+       [
+        497.4,
+        103.4
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        502.6,
+        103.4
+       ],
+       [
+        509.0,
+        109.4
+       ],
+       [
+        515.5,
+        115.4
+       ],
+       [
+        521.9,
+        121.4
+       ],
+       [
+        528.3,
+        127.4
+       ],
+       [
+        534.8,
+        133.4
+       ],
+       [
+        541.2,
+        139.4
+       ],
+       [
+        547.6,
+        145.5
+       ],
+       [
+        554.1,
+        151.5
+       ],
+       [
+        560.5,
+        157.5
+       ],
+       [
+        567.0,
+        163.5
+       ],
+       [
+        573.4,
+        169.5
+       ],
+       [
+        579.8,
+        175.5
+       ],
+       [
+        586.3,
+        181.5
+       ],
+       [
+        592.7,
+        187.5
+       ],
+       [
+        599.1,
+        193.5
+       ],
+       [
+        605.6,
+        199.6
+       ],
+       [
+        612.0,
+        205.6
+       ],
+       [
+        618.4,
+        211.6
+       ],
+       [
+        624.9,
+        217.6
+       ],
+       [
+        631.3,
+        223.6
+       ],
+       [
+        637.7,
+        229.6
+       ],
+       [
+        644.2,
+        235.6
+       ],
+       [
+        650.6,
+        241.6
+       ],
+       [
+        657.0,
+        247.6
+       ],
+       [
+        663.5,
+        253.6
+       ],
+       [
+        669.9,
+        259.7
+       ],
+       [
+        676.3,
+        265.7
+       ],
+       [
+        682.8,
+        271.7
+       ],
+       [
+        689.2,
+        277.7
+       ],
+       [
+        695.7,
+        283.7
+       ],
+       [
+        702.1,
+        289.7
+       ],
+       [
+        708.5,
+        295.7
+       ],
+       [
+        715.0,
+        301.7
+       ],
+       [
+        721.4,
+        307.7
+       ],
+       [
+        727.8,
+        313.8
+       ],
+       [
+        734.3,
+        319.8
+       ],
+       [
+        740.7,
+        325.8
+       ],
+       [
+        747.1,
+        331.8
+       ],
+       [
+        753.6,
+        337.8
+       ],
+       [
+        760.0,
+        343.8
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 500.0,
+      "y": 101.0,
+      "color": "#131a3c",
+      "line": 0,
+      "r": 10
+     },
+     {
+      "k": "circle",
+      "cx": 500.0,
+      "cy": 101.0,
+      "r": 10,
+      "color": "#e8ecff",
+      "line": 0,
+      "w": 3
+     },
+     {
+      "k": "text",
+      "x": 522.0,
+      "y": 89.0,
+      "t": "0 not in the domain",
+      "color": "#e8ecff",
+      "size": 26,
+      "line": 1,
+      "anchor": "start"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "A function is called continuous if it's continuous at every point of its domain. On a closed interval from a to b, at the end point a we use only the right hand limit, and at b only the left hand limit.",
+     "show": "Continuous = at *every point*",
+     "tone": "key"
+    },
+    {
+     "say": "Look at x plus two for x below zero, and minus x plus two for x above zero. Zero isn't in its domain at all. We lift the pen there, but only because f isn't defined. At every point of its domain it's continuous, so it is a continuous function.",
+     "show": "Lift only where *undefined*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Building continuous functions",
+   "data": {
+    "headers": [
+     "Built from continuous f, g",
+     "Continuous?"
+    ],
+    "rows": [
+     [
+      "f + g,  f − g,  f · g",
+      "Yes"
+     ],
+     [
+      "f / g",
+      "Yes, where g(c) ≠ 0"
+     ],
+     [
+      "Polynomials, rational functions",
+      "Yes"
+     ],
+     [
+      "sin x, cos x;  tan x (where defined)",
+      "Yes"
+     ],
+     [
+      "f(g(x))",
+      "Yes"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "If f and g are both continuous at c, then so are f plus g, f minus g, and f times g. And f over g is continuous too, provided g of c is not zero.",
+     "show": "Sum, difference, product, *quotient*",
+     "tone": "key"
+    },
+    {
+     "say": "That gives a lot for free: every polynomial and every rational function is continuous. Sine and cosine are continuous, and tan x is continuous wherever it's defined.",
+     "show": "Polynomials, rationals, *sin, cos*"
+    },
+    {
+     "say": "Composites too: if g is continuous at c and f is continuous at g of c, then f of g is continuous at c. So sine of x squared is continuous everywhere.",
+     "show": "sin(x²): *continuous*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Continuous at c:  lim x→c f(x) = f(c)",
+     "Jump or stray value → discontinuous",
+     "Check only points of the domain",
+     "f ± g,  f·g,  f/g,  f(g(x)) stay continuous"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. f is continuous at c when the limit at c equals the value at c: left limit, right limit and value all match. A jump or a stray point breaks continuity, but a gap in the domain doesn't count. And sums, products, quotients and composites of continuous functions stay continuous.",
+     "show": "Continuity in a *nutshell*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Keep drawing!",
+   "lines": [
+    {
+     "say": "Next we ask a sharper question: when does a continuous graph also have a slope at every point?",
+     "show": "Next: *differentiability*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

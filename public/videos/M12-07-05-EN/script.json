@@ -1,0 +1,322 @@
+{
+ "id": "M12-07-05-EN",
+ "format": "long",
+ "title": "Integration by Parts: The Product Rule in Reverse",
+ "sources": [
+  "NCERT Mathematics Class XII Part II, Integrals (lemh201, Reprint 2026-27): 7.6 integration by parts: d/dx(uv) = u dv/dx + v du/dx; integrating, uv = int u dv/dx dx + int v du/dx dx, so int u dv/dx dx = uv - int v du/dx dx; with u = f(x), dv/dx = g(x): int f g dx = f int g dx - int [f' int g dx] dx; 'integral of the product of two functions = (first function) x (integral of the second function) - integral of [(differential coefficient of the first function) x (integral of the second function)]'; Example 17: int x cos x dx = x sin x + cos x + C; taking cos x as first gives (cos x) x^2/2 + int sin x x^2/2 dx, more complicated, so the choice matters; remark (ii): no constant needed in the integral of the second function; remark (iii): usually a power of x or a polynomial is taken as the first function, but inverse trigonometric or logarithmic functions are taken as first; Example 18: int log x dx = x log x - x + C (second function 1); Example 19: int x e^x dx = x e^x - e^x + C; Example 20: int x sin^-1 x/sqrt(1 - x^2) dx with sin^-1 x as first function; Example 21: int e^x sin x dx: I = -e^x cos x + e^x sin x - I, I = e^x (sin x - cos x)/2 + C; 7.6.1: int e^x [f(x) + f'(x)] dx = e^x f(x) + C; Example 22: (i) int e^x (tan^-1 x + 1/(1 + x^2)) dx = e^x tan^-1 x + C; (ii) int (x^2 + 1) e^x/(x + 1)^2 dx = e^x [(x - 1)/(x + 1) + 2/(x + 1)^2], f = (x - 1)/(x + 1), f' = 2/(x + 1)^2, answer (x - 1)/(x + 1) e^x + C"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "A product to undo",
+   "data": {
+    "emoji": "🧮"
+   },
+   "lines": [
+    {
+     "say": "Try integrating x cos x. No substitution helps, and no formula card fits. But there's a rule for products of functions hiding inside the product rule of differentiation. How do we run it backwards?",
+     "show": "∫ x cos x dx: *how?*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today's technique is integration by parts.",
+     "show": "Integration *by parts*"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "From the product rule",
+   "data": {
+    "steps": [
+     {
+      "text": "(uv)′ = u v′ + v u′",
+      "line": 0
+     },
+     {
+      "text": "uv = ∫u v′ + ∫v u′",
+      "via": "integrate",
+      "line": 1
+     },
+     {
+      "text": "∫u v′ dx = uv − ∫v u′ dx",
+      "via": "rearrange",
+      "line": 2,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Start with the product rule: d by d x of u v equals u d v by d x plus v d u by d x, where u and v are differentiable functions of x.",
+     "show": "(uv)′ = u v′ + v u′"
+    },
+    {
+     "say": "Integrate both sides: u v equals the integral of u d v by d x, plus the integral of v d u by d x.",
+     "show": "uv = ∫u v′ dx + ∫v u′ dx"
+    },
+    {
+     "say": "Rearrange: the integral of u d v by d x equals u v minus the integral of v d u by d x. That's the formula.",
+     "show": "∫u v′ dx = uv − *∫v u′ dx*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "First and second function",
+   "data": {
+    "formula": "∫ f g dx = f ∫ g dx − ∫ [ f′ ∫ g dx ] dx",
+    "size": 72,
+    "terms": [
+     [
+      "f",
+      "first function"
+     ],
+     [
+      "g",
+      "second function"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Put u equals f of x and d v by d x equals g of x. Then the integral of f times g equals f times the integral of g, minus the integral of f dash times the integral of g.",
+     "show": "∫f g dx = f ∫g dx − ∫[f′ ∫g dx] dx",
+     "tone": "key"
+    },
+    {
+     "say": "In words: the integral of a product equals the first function, times the integral of the second, minus the integral of the derivative of the first, times the integral of the second.",
+     "show": "First × ∫second − ∫(first′ × ∫second)"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "x cos x, done right",
+   "data": {
+    "bullets": [
+     "first: x,   second: cos x",
+     "∫ x cos x dx = x sin x − ∫ 1 · sin x dx",
+     "= x sin x + cos x + C",
+     "Swap the roles → x²/2 appears: worse"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "For x cos x, take x as the first function and cos x as the second. The integral of the second is sine x. So we get x sine x, minus the integral of one times sine x.",
+     "show": "x sin x − ∫ sin x dx"
+    },
+    {
+     "say": "That's x sine x plus cos x, plus C.",
+     "show": "= *x sin x + cos x + C*",
+     "tone": "key"
+    },
+    {
+     "say": "What if we swap them, with cos x first? We'd get cos x times x squared over two, plus the integral of sine x times x squared over two: a harder integral, with a higher power of x. So the choice of first function really matters.",
+     "show": "Wrong choice: *harder*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Choosing the first function",
+   "data": {
+    "headers": [
+     "Product",
+     "Take as first"
+    ],
+    "rows": [
+     [
+      "x cos x",
+      "x (polynomial)"
+     ],
+     [
+      "x eˣ",
+      "x (polynomial)"
+     ],
+     [
+      "log x · 1",
+      "log x"
+     ],
+     [
+      "x sin⁻¹x / √(1 − x²)",
+      "sin⁻¹x"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "A useful guide: usually, a power of x or a polynomial is taken as the first function. But if the other function is an inverse trig function or a log, take that as the first.",
+     "show": "Polynomial first, unless *log / inverse trig*",
+     "tone": "key"
+    },
+    {
+     "say": "Also, when integrating the second function, we don't add a constant there. It would cancel out anyway, so it's unnecessary.",
+     "show": "No constant for ∫ second",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Log x and x e to the x",
+   "data": {
+    "headers": [
+     "Integral",
+     "First, second",
+     "Result (+ C)"
+    ],
+    "rows": [
+     [
+      "∫ log x dx",
+      "log x,  1",
+      "x log x − x"
+     ],
+     [
+      "∫ x eˣ dx",
+      "x,  eˣ",
+      "x eˣ − eˣ"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "The integral of log x? No function obviously has log x as its derivative. So write it as log x times one: log x first, one second. We get x log x minus the integral of one over x times x, which is x log x minus x, plus C.",
+     "show": "∫log x dx = *x log x − x + C*",
+     "tone": "key"
+    },
+    {
+     "say": "And x e to the x, with x first and e to the x second: x e to the x minus the integral of e to the x, which is x e to the x minus e to the x, plus C.",
+     "show": "∫x eˣ dx = *x eˣ − eˣ + C*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "When the integral comes back",
+   "data": {
+    "bullets": [
+     "I = ∫ eˣ sin x dx",
+     "I = −eˣ cos x + eˣ sin x − I",
+     "2I = eˣ (sin x − cos x)",
+     "I = eˣ (sin x − cos x)/2 + C"
+    ],
+    "bulletLines": [
+     0,
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now e to the x sine x. Call it I. With e to the x first, integrating by parts gives minus e to the x cos x, plus the integral of e to the x cos x.",
+     "show": "I = −eˣ cos x + ∫eˣ cos x dx"
+    },
+    {
+     "say": "Do it once more on that new integral: it equals e to the x sine x minus the integral of e to the x sine x, which is I again!",
+     "show": "The integral *returns*"
+    },
+    {
+     "say": "So I equals minus e to the x cos x plus e to the x sine x minus I. Bring I across: two I equals e to the x times sine x minus cos x. So I is e to the x over two, times sine x minus cos x, plus C.",
+     "show": "I = *eˣ(sin x − cos x)/2 + C*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "A handy pattern",
+   "data": {
+    "formula": "∫ eˣ [ f(x) + f′(x) ] dx = eˣ f(x) + C",
+    "size": 78,
+    "terms": [
+     [
+      "f = tan⁻¹x",
+      "f′ = 1/(1 + x²)"
+     ],
+     [
+      "f = (x − 1)/(x + 1)",
+      "f′ = 2/(x + 1)²"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here's a special pattern worth remembering. The integral of e to the x times f of x plus f dash of x equals e to the x f of x, plus C.",
+     "show": "∫eˣ[f + f′] dx = *eˣ f + C*",
+     "tone": "key"
+    },
+    {
+     "say": "For example, e to the x times tan inverse x plus one over one plus x squared. Here f is tan inverse x, and its derivative is exactly the second term. So the answer is e to the x tan inverse x, plus C.",
+     "show": "eˣ (tan⁻¹x + 1/(1 + x²)) → *eˣ tan⁻¹x*"
+    },
+    {
+     "say": "And x squared plus one, times e to the x, over x plus one squared, can be rewritten as e to the x times x minus one over x plus one, plus two over x plus one squared. That's f plus f dash, so the answer is x minus one over x plus one, times e to the x, plus C.",
+     "show": "→ *eˣ (x − 1)/(x + 1) + C*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "∫ f g dx = f ∫ g dx − ∫ [f′ ∫ g dx] dx",
+     "First: polynomial, or log / inverse trig",
+     "Integral returns? Solve for it",
+     "∫ eˣ [f + f′] dx = eˣ f + C"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Integration by parts comes from the product rule: the integral of f g is f times the integral of g, minus the integral of f dash times the integral of g. Pick the first function wisely: polynomials usually, but logs and inverse trig come first. If the original integral reappears, solve for it. And e to the x times f plus f dash integrates straight to e to the x f.",
+     "show": "First × ∫second, *minus the rest*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next: definite integrals, areas, and the fundamental theorem of calculus.",
+     "show": "Next: *definite integrals*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

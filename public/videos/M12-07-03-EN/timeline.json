@@ -1,0 +1,562 @@
+{
+  "id": "M12-07-03-EN",
+  "format": "long",
+  "title": "Special Integrals: Formulas Worth Remembering",
+  "sources": [
+    "NCERT Mathematics Class XII Part II, Integrals (lemh201, Reprint 2026-27): 7.4 integrals of some particular functions: (1) int dx/(x^2 - a^2) = 1/(2a) log|(x - a)/(x + a)| + C; (2) int dx/(a^2 - x^2) = 1/(2a) log|(a + x)/(a - x)| + C; (3) int dx/(x^2 + a^2) = (1/a) tan^-1(x/a) + C; (4) int dx/sqrt(x^2 - a^2) = log|x + sqrt(x^2 - a^2)| + C; (5) int dx/sqrt(a^2 - x^2) = sin^-1(x/a) + C; (6) int dx/sqrt(x^2 + a^2) = log|x + sqrt(x^2 + a^2)| + C; proofs: (1) 1/(x^2 - a^2) = 1/(2a)[1/(x - a) - 1/(x + a)]; (3) x = a tan theta; (4) x = a sec theta; (5) x = a sin theta; (6) x = a tan theta; (7) ax^2 + bx + c = a[(x + b/2a)^2 + (c/a - b^2/4a^2)], put x + b/2a = t; (9) px + q = A d/dx(ax^2 + bx + c) + B = A(2ax + b) + B, equate coefficients; Example 8: (i) int dx/(x^2 - 16) = 1/8 log|(x - 4)/(x + 4)| + C; (ii) int dx/sqrt(2x - x^2): x - 1 = t, sin^-1(x - 1) + C; Example 9: (i) x^2 - 6x + 13 = (x - 3)^2 + 2^2: 1/2 tan^-1((x - 3)/2) + C; (ii) int dx/(3x^2 + 13x - 10) = 1/17 log|(3x - 2)/(x + 5)| + C; Example 10(i): int (x + 2)/(2x^2 + 6x + 5) dx: x + 2 = A(4x + 6) + B, A = 1/4, B = 1/2: 1/4 log|2x^2 + 6x + 5| + 1/2 tan^-1(2x + 3) + C"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Six cards to keep",
+      "data": {
+        "emoji": "🃏"
+      },
+      "lines": [
+        {
+          "say": "Integrals like one over x squared minus sixteen, or one over the square root of two x minus x squared, pop up all the time. Six formula cards crack every one of them. Which six?",
+          "show": "Six cards, *many integrals*",
+          "tone": "question",
+          "audio": "videos/M12-07-03-EN/audio/s00_l00.mp3",
+          "seconds": 11.232
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Today: special integrals built on x squared plus or minus a squared, and how to steer other integrals into these forms.",
+          "show": "*Special* integrals",
+          "audio": "videos/M12-07-03-EN/audio/s00_l01.mp3",
+          "seconds": 10.08
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The six formula cards",
+      "data": {
+        "view": [
+          1120,
+          540
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                20
+              ],
+              [
+                540,
+                20
+              ],
+              [
+                540,
+                170
+              ],
+              [
+                20,
+                170
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 80,
+            "t": "∫ dx / (x² − a²)",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 135,
+            "t": "= (1/2a) log |(x − a)/(x + a)| + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                195
+              ],
+              [
+                540,
+                195
+              ],
+              [
+                540,
+                345
+              ],
+              [
+                20,
+                345
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 255,
+            "t": "∫ dx / (a² − x²)",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 310,
+            "t": "= (1/2a) log |(a + x)/(a − x)| + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                20,
+                370
+              ],
+              [
+                540,
+                370
+              ],
+              [
+                540,
+                520
+              ],
+              [
+                20,
+                520
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 430,
+            "t": "∫ dx / (x² + a²)",
+            "color": "#4fd1ff",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 280,
+            "y": 485,
+            "t": "= (1/a) tan⁻¹(x/a) + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                20
+              ],
+              [
+                1100,
+                20
+              ],
+              [
+                1100,
+                170
+              ],
+              [
+                580,
+                170
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 80,
+            "t": "∫ dx / √(x² − a²)",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 135,
+            "t": "= log |x + √(x² − a²)| + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                195
+              ],
+              [
+                1100,
+                195
+              ],
+              [
+                1100,
+                345
+              ],
+              [
+                580,
+                345
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 255,
+            "t": "∫ dx / √(a² − x²)",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 310,
+            "t": "= sin⁻¹(x/a) + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                580,
+                370
+              ],
+              [
+                1100,
+                370
+              ],
+              [
+                1100,
+                520
+              ],
+              [
+                580,
+                520
+              ]
+            ],
+            "fill": "#ffffff0d",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 430,
+            "t": "∫ dx / √(x² + a²)",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 840,
+            "y": 485,
+            "t": "= log |x + √(x² + a²)| + C",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Three without square roots: one over x squared minus a squared, one over a squared minus x squared, and one over x squared plus a squared. The first two give logs, and the third gives one over a, tan inverse x over a.",
+          "show": "No root: *logs* and *tan⁻¹*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-EN/audio/s01_l00.mp3",
+          "seconds": 15.24
+        },
+        {
+          "say": "Three with square roots: one over root x squared minus a squared, and one over root x squared plus a squared, both give logs of x plus the root. One over root a squared minus x squared gives sine inverse x over a.",
+          "show": "With roots: *logs* and *sin⁻¹*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-EN/audio/s01_l01.mp3",
+          "seconds": 15.072
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Where they come from",
+      "data": {
+        "bullets": [
+          "1/(x² − a²) = (1/2a) [1/(x − a) − 1/(x + a)]",
+          "x = a tan θ:  ∫ dx/(x² + a²) = θ/a + C",
+          "x = a sin θ:  sin⁻¹(x/a)",
+          "x = a sec θ, a tan θ:  the two root-log cards"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Why are they true? For the first, split the fraction: one over x squared minus a squared equals one over two a, times one over x minus a, minus one over x plus a. Each piece integrates to a log.",
+          "show": "Split into *two simple fractions*",
+          "audio": "videos/M12-07-03-EN/audio/s02_l00.mp3",
+          "seconds": 12.96
+        },
+        {
+          "say": "For the others, a trig substitution does it. Put x equals a tan theta in one over x squared plus a squared: d x is a sec squared theta d theta, the sec squared cancels, and we get theta over a, that is one over a, tan inverse x over a.",
+          "show": "x = a tan θ  ⇒  *(1/a) tan⁻¹(x/a)*",
+          "audio": "videos/M12-07-03-EN/audio/s02_l01.mp3",
+          "seconds": 15.936
+        },
+        {
+          "say": "Similarly, x equals a sine theta gives the sine inverse card, and x equals a sec theta or a tan theta gives the two root-log cards.",
+          "show": "x = a sin θ,  a sec θ",
+          "audio": "videos/M12-07-03-EN/audio/s02_l02.mp3",
+          "seconds": 8.112
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Straight onto a card",
+      "data": {
+        "headers": [
+          "Integral",
+          "Rewrite",
+          "Answer (+ C)"
+        ],
+        "rows": [
+          [
+            "∫ dx / (x² − 16)",
+            "x² − 4²",
+            "⅛ log |(x − 4)/(x + 4)|"
+          ],
+          [
+            "∫ dx / √(2x − x²)",
+            "1 − (x − 1)²",
+            "sin⁻¹(x − 1)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now use them. One over x squared minus sixteen is the first card with a equals four: one eighth log of mod x minus four over x plus four, plus C.",
+          "show": "a = 4:  *⅛ log|(x − 4)/(x + 4)|*",
+          "audio": "videos/M12-07-03-EN/audio/s03_l00.mp3",
+          "seconds": 9.984
+        },
+        {
+          "say": "One over root of two x minus x squared needs a little rewriting: two x minus x squared equals one minus x minus one, squared. Put t equals x minus one, and the sine inverse card gives sine inverse of x minus one, plus C.",
+          "show": "2x − x² = 1 − (x − 1)²",
+          "audio": "videos/M12-07-03-EN/audio/s03_l01.mp3",
+          "seconds": 14.856
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "Complete the square",
+      "data": {
+        "steps": [
+          {
+            "text": "x² − 6x + 13",
+            "line": 1
+          },
+          {
+            "text": "(x − 3)² + 2²",
+            "via": "complete",
+            "line": 1
+          },
+          {
+            "text": "t = x − 3",
+            "line": 2
+          },
+          {
+            "text": "½ tan⁻¹((x − 3)/2)",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "For a quadratic denominator, complete the square. In general, a x squared plus b x plus c equals a times x plus b over two a, squared, plus c over a minus b squared over four a squared. Then put t equals x plus b over two a.",
+          "show": "Complete the *square*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-EN/audio/s04_l00.mp3",
+          "seconds": 17.88
+        },
+        {
+          "say": "Try one over x squared minus six x plus thirteen. Here x squared minus six x plus thirteen equals x minus three, squared, plus two squared.",
+          "show": "(x − 3)² + 2²",
+          "audio": "videos/M12-07-03-EN/audio/s04_l01.mp3",
+          "seconds": 9.336
+        },
+        {
+          "say": "With t equals x minus three, the tan inverse card with a equals two gives: half tan inverse of x minus three over two, plus C.",
+          "show": "= *½ tan⁻¹((x − 3)/2) + C*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-EN/audio/s04_l02.mp3",
+          "seconds": 9.432
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "When the square gives a minus",
+      "data": {
+        "bullets": [
+          "3x² + 13x − 10 = 3[(x + 13/6)² − (17/6)²]",
+          "First card with a = 17/6",
+          "∫ dx/(3x² + 13x − 10) = (1/17) log|(3x − 2)/(x + 5)| + C"
+        ],
+        "bulletLines": [
+          0,
+          1,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Sometimes the completed square leaves a minus sign. For three x squared plus thirteen x minus ten, take out the three: x plus thirteen over six, squared, minus seventeen over six, squared.",
+          "show": "(x + 13/6)² − (17/6)²",
+          "audio": "videos/M12-07-03-EN/audio/s05_l00.mp3",
+          "seconds": 12.48
+        },
+        {
+          "say": "That matches the first card, and after simplifying, the integral of one over three x squared plus thirteen x minus ten is one seventeenth log of mod three x minus two over x plus five, plus C.",
+          "show": "= *(1/17) log|(3x − 2)/(x + 5)|*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-EN/audio/s05_l01.mp3",
+          "seconds": 14.136
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "A linear top",
+      "data": {
+        "bullets": [
+          "x + 2 = A(4x + 6) + B  ⇒  A = ¼,  B = ½",
+          "¼ ∫ (4x + 6)/(2x² + 6x + 5) dx = ¼ log|2x² + 6x + 5|",
+          "½ ∫ dx/(2x² + 6x + 5) = ½ tan⁻¹(2x + 3)"
+        ],
+        "bulletLines": [
+          0,
+          2,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "If the top is linear, like x plus two over two x squared plus six x plus five, write the top as A times the derivative of the bottom, plus B. Here x plus two equals A times four x plus six, plus B.",
+          "show": "x + 2 = A(4x + 6) + B",
+          "audio": "videos/M12-07-03-EN/audio/s06_l00.mp3",
+          "seconds": 12.648
+        },
+        {
+          "say": "Matching coefficients: four A equals one and six A plus B equals two, so A is a quarter and B is a half.",
+          "show": "A = ¼,  B = ½",
+          "audio": "videos/M12-07-03-EN/audio/s06_l01.mp3",
+          "seconds": 7.728
+        },
+        {
+          "say": "The A part integrates to a log, and the B part completes the square into a tan inverse card. The answer: a quarter log of mod two x squared plus six x plus five, plus half tan inverse of two x plus three, plus C.",
+          "show": "¼ log|…| + *½ tan⁻¹(2x + 3)*",
+          "tone": "key",
+          "audio": "videos/M12-07-03-EN/audio/s06_l02.mp3",
+          "seconds": 15.744
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "dx/(x² + a²) → (1/a) tan⁻¹(x/a)",
+          "dx/√(a² − x²) → sin⁻¹(x/a)",
+          "Quadratic: complete the square first",
+          "px + q = A·(derivative of bottom) + B"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. Six formula cards cover x squared plus or minus a squared, with and without a square root: logs, tan inverse and sine inverse. To use them, complete the square in a quadratic, substitute t, and match a card. If there's a linear term on top, split it into a multiple of the bottom's derivative plus a constant.",
+          "show": "Complete the square, *match a card*",
+          "tone": "quick",
+          "audio": "videos/M12-07-03-EN/audio/s07_l00.mp3",
+          "seconds": 19.128
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: breaking rational functions into simpler pieces with partial fractions.",
+          "show": "Next: *partial fractions*",
+          "audio": "videos/M12-07-03-EN/audio/s08_l00.mp3",
+          "seconds": 4.944
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-07-03-EN/audio/s08_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

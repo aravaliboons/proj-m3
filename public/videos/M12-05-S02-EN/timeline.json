@@ -1,0 +1,97 @@
+{
+  "id": "M12-05-S02-EN",
+  "format": "short",
+  "title": "Derivative of x to the Power x",
+  "sources": [
+    "NCERT Mathematics Class XII Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): 5.5 logarithmic differentiation (function and base must be positive); Example 30 part: w = x^x, log w = x log x, (1/w) dw/dx = x . (1/x) + log x . 1, dw/dx = w(1 + log x) = x^x (1 + log x)"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "x to the power x",
+      "data": {
+        "emoji": "🌀"
+      },
+      "lines": [
+        {
+          "say": "x to the power x: the base changes and the power changes. Neither the power rule nor the exponential rule works. So how do we differentiate it?",
+          "show": "d/dx (xˣ) = *?*",
+          "tone": "question",
+          "audio": "videos/M12-05-S02-EN/audio/s00_l00.mp3",
+          "seconds": 8.928
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "The log trick in three steps",
+      "data": {
+        "steps": [
+          {
+            "text": "y = xˣ",
+            "line": 0
+          },
+          {
+            "text": "log y = x log x",
+            "via": "take log",
+            "line": 0
+          },
+          {
+            "text": "(1/y) y′ = 1 + log x",
+            "via": "d/dx",
+            "line": 1
+          },
+          {
+            "text": "y′ = xˣ (1 + log x)",
+            "via": "× y",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Step one: call it y, with x positive, and take logs. Log y equals x log x. The power comes down.",
+          "show": "log y = *x log x*",
+          "audio": "videos/M12-05-S02-EN/audio/s01_l00.mp3",
+          "seconds": 7.92
+        },
+        {
+          "say": "Step two: differentiate both sides. On the left, one over y times d y by d x. On the right, the product rule: x times one over x, plus log x times one. That's one plus log x.",
+          "show": "(1/y) y′ = *1 + log x*",
+          "audio": "videos/M12-05-S02-EN/audio/s01_l01.mp3",
+          "seconds": 12.72
+        },
+        {
+          "say": "Step three: multiply by y. The derivative of x to the x is x to the x, times one plus log x.",
+          "show": "(xˣ)′ = *xˣ(1 + log x)*",
+          "tone": "key",
+          "audio": "videos/M12-05-S02-EN/audio/s01_l02.mp3",
+          "seconds": 8.304
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Logs to the rescue",
+      "lines": [
+        {
+          "say": "More log tricks, like x to the sine x: the full lesson is on our channel.",
+          "show": "Full lesson on *our channel*",
+          "audio": "videos/M12-05-S02-EN/audio/s02_l00.mp3",
+          "seconds": 4.536
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-05-S02-EN/audio/s02_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

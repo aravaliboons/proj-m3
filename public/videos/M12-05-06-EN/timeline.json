@@ -1,0 +1,508 @@
+{
+  "id": "M12-05-06-EN",
+  "format": "long",
+  "title": "Logarithmic Differentiation: Taking Logs to Simplify",
+  "sources": [
+    "NCERT Mathematics Class XII Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): 5.5 logarithmic differentiation: y = [u(x)]^v(x); log y = v(x) log[u(x)]; (1/y) dy/dx = v(x) u'(x)/u(x) + v'(x) log[u(x)]; dy/dx = y[v u'/u + v' log u]; f(x) and u(x) must be positive, else their logarithms are not defined; Example 27: y = sqrt((x - 3)(x^2 + 4)/(3x^2 + 4x + 5)): log y = 1/2[log(x - 3) + log(x^2 + 4) - log(3x^2 + 4x + 5)]; dy/dx = (y/2)[1/(x - 3) + 2x/(x^2 + 4) - (6x + 4)/(3x^2 + 4x + 5)]; Example 28: a^x, a > 0: log y = x log a, dy/dx = a^x log a; alternatively a^x = e^(x log a); Example 29: x^(sin x), x > 0: log y = sin x log x, (1/y) dy/dx = sin x/x + cos x log x, dy/dx = x^(sin x)[sin x/x + cos x log x] = x^(sin x - 1) sin x + x^(sin x) cos x log x; Example 30: y^x + x^y + x^x = a^b, u = y^x, v = x^y, w = x^x: du/dx = y^x (x/y dy/dx + log y), dv/dx = x^y (y/x + log x dy/dx), dw/dx = x^x (1 + log x); dy/dx = -[y^x log y + y x^(y - 1) + x^x(1 + log x)] / [x y^(x - 1) + x^y log x]"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Neither rule fits",
+      "data": {
+        "emoji": "🪵"
+      },
+      "lines": [
+        {
+          "say": "Differentiate x to the power sine x. The power rule needs a fixed exponent, and the exponential rule needs a fixed base. Here both the base and the power change! So what now?",
+          "show": "xˢⁱⁿ ˣ: *no rule fits*?",
+          "tone": "question",
+          "audio": "videos/M12-05-06-EN/audio/s00_l00.mp3",
+          "seconds": 10.944
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. The answer is a neat trick: take logarithms first, then differentiate. It's called logarithmic differentiation.",
+          "show": "Logs first, *then* differentiate",
+          "audio": "videos/M12-05-06-EN/audio/s00_l01.mp3",
+          "seconds": 10.08
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The method",
+      "data": {
+        "formula": "y = uᵛ  ⇒  log y = v log u",
+        "size": 90,
+        "terms": [
+          [
+            "Then",
+            "(1/y) dy/dx = v u′/u + v′ log u"
+          ],
+          [
+            "Valid when",
+            "u(x) > 0 and y > 0"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Suppose y equals u of x raised to the power v of x. Take log to base e on both sides: log y equals v times log u. The power has come down as a multiplier.",
+          "show": "log y = v log u",
+          "tone": "key",
+          "audio": "videos/M12-05-06-EN/audio/s01_l00.mp3",
+          "seconds": 11.928
+        },
+        {
+          "say": "Differentiate using the chain and product rules: one over y times d y by d x equals v times u dash over u, plus v dash times log u. Then multiply through by y.",
+          "show": "dy/dx = y [v u′/u + v′ log u]",
+          "tone": "key",
+          "audio": "videos/M12-05-06-EN/audio/s01_l01.mp3",
+          "seconds": 12.648
+        },
+        {
+          "say": "One condition: y and u must be positive, because logs aren't defined otherwise.",
+          "show": "Needs *u, y > 0*",
+          "tone": "emph",
+          "audio": "videos/M12-05-06-EN/audio/s01_l02.mp3",
+          "seconds": 5.4
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "A messy quotient tamed",
+      "data": {
+        "view": [
+          1160,
+          360
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40,
+                60
+              ],
+              [
+                460,
+                60
+              ],
+              [
+                460,
+                210
+              ],
+              [
+                40,
+                210
+              ]
+            ],
+            "fill": "#ffcc3318",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 125,
+            "t": "√[(x − 3)(x² + 4)",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 175,
+            "t": "÷ (3x² + 4x + 5)]",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                475,
+                135
+              ],
+              [
+                582.0,
+                135.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                135
+              ],
+              [
+                582.0,
+                144.0
+              ],
+              [
+                582.0,
+                126.0
+              ]
+            ],
+            "fill": "#b9c3ff",
+            "stroke": "#b9c3ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 537,
+            "y": 110,
+            "t": "log",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                615,
+                30
+              ],
+              [
+                1115,
+                30
+              ],
+              [
+                1115,
+                240
+              ],
+              [
+                615,
+                240
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 865,
+            "y": 85,
+            "t": "½ [ log(x − 3)",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 865,
+            "y": 135,
+            "t": "+ log(x² + 4)",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 865,
+            "y": 185,
+            "t": "− log(3x² + 4x + 5) ]",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 578,
+            "y": 320,
+            "t": "product → sum,   quotient → difference,   root → ½",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Logs also tame messy products and quotients. Take y equals the square root of x minus three times x squared plus four, over three x squared plus four x plus five.",
+          "show": "A *messy* quotient",
+          "audio": "videos/M12-05-06-EN/audio/s02_l00.mp3",
+          "seconds": 10.68
+        },
+        {
+          "say": "Take logs: the root becomes a half, the product becomes a sum, and the division becomes a subtraction. Log y equals half of log x minus three, plus log x squared plus four, minus log of three x squared plus four x plus five.",
+          "show": "Logs turn it into a *sum*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-EN/audio/s02_l01.mp3",
+          "seconds": 16.464
+        },
+        {
+          "say": "Each piece is now easy to differentiate.",
+          "show": "Easy pieces",
+          "audio": "videos/M12-05-06-EN/audio/s02_l02.mp3",
+          "seconds": 2.64
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Finish the quotient",
+      "data": {
+        "bullets": [
+          "(1/y) dy/dx = ½ [1/(x − 3) + 2x/(x² + 4) − (6x + 4)/(3x² + 4x + 5)]",
+          "dy/dx = (y/2) [ same bracket ]"
+        ],
+        "bulletLines": [
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Differentiate each log: one over x minus three, then two x over x squared plus four, then minus six x plus four over three x squared plus four x plus five. All of this is one over y times d y by d x.",
+          "show": "Differentiate each *log*",
+          "audio": "videos/M12-05-06-EN/audio/s03_l00.mp3",
+          "seconds": 13.752
+        },
+        {
+          "say": "So d y by d x is y over two, times that bracket, where y is the original square root. No quotient rule in sight!",
+          "show": "dy/dx = (y/2)[ … ]",
+          "tone": "key",
+          "audio": "videos/M12-05-06-EN/audio/s03_l01.mp3",
+          "seconds": 8.688
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "a to the power x",
+      "data": {
+        "steps": [
+          {
+            "text": "y = aˣ",
+            "line": 0
+          },
+          {
+            "text": "log y = x log a",
+            "via": "log",
+            "line": 0
+          },
+          {
+            "text": "(1/y) y′ = log a",
+            "via": "d/dx",
+            "line": 1
+          },
+          {
+            "text": "y′ = aˣ log a",
+            "line": 1,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now a constant base, a to the x, with a positive. Let y equal a to the x. Taking logs, log y equals x log a.",
+          "show": "log y = x log a",
+          "audio": "videos/M12-05-06-EN/audio/s04_l00.mp3",
+          "seconds": 8.04
+        },
+        {
+          "say": "Differentiate: one over y times d y by d x equals log a. So d y by d x equals y log a, that is, a to the x times log a.",
+          "show": "(aˣ)′ = *aˣ log a*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-EN/audio/s04_l01.mp3",
+          "seconds": 11.376
+        },
+        {
+          "say": "You can check it another way: write a to the x as e to the x log a, and use the chain rule. Same result.",
+          "show": "Check: aˣ = eˣ ˡᵒᵍ ᵃ",
+          "audio": "videos/M12-05-06-EN/audio/s04_l02.mp3",
+          "seconds": 6.696
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Back to x to the sine x",
+      "data": {
+        "bullets": [
+          "y = xˢⁱⁿ ˣ,  x > 0",
+          "log y = sin x · log x",
+          "(1/y) dy/dx = (sin x)/x + cos x · log x",
+          "dy/dx = xˢⁱⁿ ˣ [(sin x)/x + cos x · log x]"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now our opening puzzle, x to the sine x, for positive x. Logs give log y equals sine x times log x.",
+          "show": "log y = sin x · log x",
+          "audio": "videos/M12-05-06-EN/audio/s05_l00.mp3",
+          "seconds": 7.176
+        },
+        {
+          "say": "By the product rule: one over y d y by d x equals sine x times one over x, plus log x times cos x.",
+          "show": "(1/y) y′ = sin x / x + cos x log x",
+          "audio": "videos/M12-05-06-EN/audio/s05_l01.mp3",
+          "seconds": 7.752
+        },
+        {
+          "say": "Multiply by y: d y by d x equals x to the sine x, times sine x over x plus cos x log x. Expanded, that's x to the sine x minus one, times sine x, plus x to the sine x times cos x log x.",
+          "show": "Multiply back by *y*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-EN/audio/s05_l02.mp3",
+          "seconds": 15.792
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Who's the variable?",
+      "data": {
+        "headers": [
+          "Function",
+          "What varies?",
+          "Derivative"
+        ],
+        "rows": [
+          [
+            "xⁿ",
+            "base only",
+            "n xⁿ⁻¹"
+          ],
+          [
+            "aˣ",
+            "power only",
+            "aˣ log a"
+          ],
+          [
+            "xˣ",
+            "both",
+            "xˣ (1 + log x)"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "Here's the big picture. When only the base varies, like x to the n, use the power rule: n x to the n minus one. When only the power varies, like a to the x, the answer is a to the x log a.",
+          "show": "Base varies, or *power* varies",
+          "audio": "videos/M12-05-06-EN/audio/s06_l00.mp3",
+          "seconds": 11.52
+        },
+        {
+          "say": "When both vary, like x to the x, take logs: log w equals x log x, so one over w times d w by d x is x times one over x plus log x. That gives x to the x, times one plus log x.",
+          "show": "(xˣ)′ = *xˣ(1 + log x)*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-EN/audio/s06_l01.mp3",
+          "seconds": 15.624
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Three towers at once",
+      "data": {
+        "bullets": [
+          "u = yˣ:  u′ = yˣ (x/y · y′ + log y)",
+          "v = xʸ:  v′ = xʸ (y/x + log x · y′)",
+          "w = xˣ:  w′ = xˣ (1 + log x)",
+          "y′ = −[yˣ log y + y xʸ⁻¹ + xˣ(1 + log x)] ÷ [x yˣ⁻¹ + xʸ log x]"
+        ],
+        "bulletLines": [
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Logs even handle y to the x plus x to the y plus x to the x equals a to the b. Call the three terms u, v and w. Their derivatives must add up to zero, since a to the b is a constant.",
+          "show": "u + v + w = aᵇ  ⇒  u′ + v′ + w′ = 0",
+          "audio": "videos/M12-05-06-EN/audio/s07_l00.mp3",
+          "seconds": 12.312
+        },
+        {
+          "say": "Logs give each one: d u by d x is y to the x times x over y d y by d x plus log y. d v by d x is x to the y times y over x plus log x d y by d x. And d w by d x is x to the x times one plus log x.",
+          "show": "Differentiate *each tower*",
+          "audio": "videos/M12-05-06-EN/audio/s07_l01.mp3",
+          "seconds": 17.376
+        },
+        {
+          "say": "Add them, collect the d y by d x terms, and solve. The answer is minus y to the x log y, plus y x to the y minus one, plus x to the x times one plus log x, all over x y to the x minus one, plus x to the y log x.",
+          "show": "Collect dy/dx and *solve*",
+          "tone": "key",
+          "audio": "videos/M12-05-06-EN/audio/s07_l02.mp3",
+          "seconds": 16.608
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "y = uᵛ:  log y = v log u",
+          "dy/dx = y [v u′/u + v′ log u]",
+          "(aˣ)′ = aˣ log a",
+          "(xˣ)′ = xˣ (1 + log x)"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. When a function is a variable raised to a variable power, or a tangle of products, quotients and roots, take logs first. Powers come down, products become sums, and quotients become differences. Differentiate, then multiply back by y. Remember a to the x gives a to the x log a, and x to the x gives x to the x times one plus log x.",
+          "show": "Take logs, *differentiate*, multiply by y",
+          "tone": "quick",
+          "audio": "videos/M12-05-06-EN/audio/s08_l00.mp3",
+          "seconds": 21.12
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next up: curves given through a parameter, and second order derivatives.",
+          "show": "Next: *parametric* forms",
+          "audio": "videos/M12-05-06-EN/audio/s09_l00.mp3",
+          "seconds": 4.416
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-05-06-EN/audio/s09_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

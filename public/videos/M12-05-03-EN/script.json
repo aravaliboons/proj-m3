@@ -1,0 +1,712 @@
+{
+ "id": "M12-05-03-EN",
+ "format": "long",
+ "title": "Chain Rule: Derivatives of Functions Inside Functions",
+ "sources": [
+  "NCERT Mathematics Class XII Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): 5.3.1 derivatives of composite functions: f(x) = (2x + 1)^3: expanding, d/dx (8x^3 + 12x^2 + 6x + 1) = 24x^2 + 24x + 6 = 6(2x + 1)^2; f = h o g with g(x) = 2x + 1, h(x) = x^3; put t = 2x + 1, f = t^3, df/dx = 3(2x + 1)^2 . 2 = 3t^2 . 2 = dh/dt . dt/dx; this simplifies finding the derivative of, say, (2x + 1)^100; Theorem 4 (chain rule): f = v o u, t = u(x), if dt/dx and dv/dt exist, df/dx = dv/dt . dt/dx; extension: f = (w o u) o v, t = v(x), s = u(t): df/dx = dw/ds . ds/dt . dt/dx; Example 21: f(x) = sin(x^2): t = x^2, v(t) = sin t, dv/dt = cos t, dt/dx = 2x, df/dx = cos t . 2x = 2x cos x^2 (normal practice to express the final result in terms of x only); Exercise 5.2 functions sin(x^2 + 5), cos(sin x), sin(ax + b) differentiated by the chain rule; 5.2 Theorem 2: composite of continuous functions is continuous"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Functions inside functions",
+   "data": {
+    "emoji": "🪆"
+   },
+   "lines": [
+    {
+     "say": "What is the derivative of two x plus one, all raised to the power one hundred? Expanding that would take forever. Is there a shortcut?",
+     "show": "Expand (2x + 1)¹⁰⁰? *No way!*",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Today's tool handles one function sitting inside another: the chain rule.",
+     "show": "The *chain rule*"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "The long way first",
+   "data": {
+    "steps": [
+     {
+      "text": "(2x + 1)³",
+      "line": 0
+     },
+     {
+      "text": "8x³ + 12x² + 6x + 1",
+      "via": "expand",
+      "line": 0
+     },
+     {
+      "text": "24x² + 24x + 6",
+      "via": "d/dx",
+      "line": 1
+     },
+     {
+      "text": "6(2x + 1)²",
+      "line": 2,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Start smaller, with two x plus one, cubed. One way is to expand it with the binomial theorem: eight x cubed plus twelve x squared plus six x plus one.",
+     "show": "Expand: 8x³ + 12x² + 6x + 1"
+    },
+    {
+     "say": "Differentiate term by term: twenty four x squared plus twenty four x plus six.",
+     "show": "= 24x² + 24x + 6"
+    },
+    {
+     "say": "Now notice: that's exactly six times two x plus one, squared. Keep that pattern in mind.",
+     "show": "= *6(2x + 1)²*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Peel it like a doll",
+   "data": {
+    "view": [
+     1180,
+     520
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        160,
+        60
+       ],
+       [
+        840,
+        60
+       ],
+       [
+        840,
+        360
+       ],
+       [
+        160,
+        360
+       ]
+      ],
+      "fill": "#ffcc3314",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 110,
+      "t": "outer:  h(t) = t³",
+      "color": "#ffcc33",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        330,
+        170
+       ],
+       [
+        670,
+        170
+       ],
+       [
+        670,
+        300
+       ],
+       [
+        330,
+        300
+       ]
+      ],
+      "fill": "#4fd1ff22",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 250,
+      "t": "inner:  t = 2x + 1",
+      "color": "#4fd1ff",
+      "size": 34,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 420,
+      "t": "dh/dt = 3t²",
+      "color": "#ffcc33",
+      "size": 36,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 480,
+      "t": "dt/dx = 2",
+      "color": "#4fd1ff",
+      "size": 36,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 910,
+      "y": 250,
+      "t": "×",
+      "color": "#e8ecff",
+      "size": 50,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 1050,
+      "y": 230,
+      "t": "6(2x + 1)²",
+      "color": "#7ee787",
+      "size": 38,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 1050,
+      "y": 280,
+      "t": "= df/dx",
+      "color": "#7ee787",
+      "size": 30,
+      "line": 2
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Look at the function as two layers. The inner layer is t equals two x plus one. The outer layer cubes whatever is inside: h of t equals t cubed. So f is h of g of x.",
+     "show": "Outer *t³*, inner *2x + 1*"
+    },
+    {
+     "say": "Differentiate each layer on its own: d h by d t is three t squared, and d t by d x is two.",
+     "show": "3t²  and  2"
+    },
+    {
+     "say": "Multiply them: three t squared times two, which is three times two x plus one, squared, times two. That's six times two x plus one squared, the same answer, with no expanding!",
+     "show": "Same answer: *6(2x + 1)²*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The chain rule",
+   "data": {
+    "formula": "df/dx = (dv/dt) · (dt/dx)",
+    "size": 90,
+    "terms": [
+     [
+      "f",
+      "v ∘ u, with t = u(x)"
+     ],
+     [
+      "Needs",
+      "dt/dx and dv/dt to exist"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here's the rule in general. Let f be a composite of two functions u and v, so f is v of u. Put t equals u of x.",
+     "show": "f = v ∘ u,   t = u(x)"
+    },
+    {
+     "say": "If d t by d x and d v by d t both exist, then d f by d x equals d v by d t, times d t by d x.",
+     "show": "df/dx = dv/dt · dt/dx",
+     "tone": "key"
+    },
+    {
+     "say": "In words: derivative of the outer layer, with respect to the inner, times the derivative of the inner layer.",
+     "show": "Outer′ × *inner′*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Longer chains",
+   "data": {
+    "view": [
+     1100,
+     320
+    ],
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        20,
+        80
+       ],
+       [
+        220,
+        80
+       ],
+       [
+        220,
+        170
+       ],
+       [
+        20,
+        170
+       ]
+      ],
+      "fill": "#ffffff10",
+      "stroke": "#e8ecff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 120,
+      "y": 138,
+      "t": "x",
+      "color": "#e8ecff",
+      "size": 32,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        300,
+        80
+       ],
+       [
+        500,
+        80
+       ],
+       [
+        500,
+        170
+       ],
+       [
+        300,
+        170
+       ]
+      ],
+      "fill": "#ffffff10",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 400,
+      "y": 138,
+      "t": "t = v(x)",
+      "color": "#4fd1ff",
+      "size": 32,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        580,
+        80
+       ],
+       [
+        780,
+        80
+       ],
+       [
+        780,
+        170
+       ],
+       [
+        580,
+        170
+       ]
+      ],
+      "fill": "#ffffff10",
+      "stroke": "#b48cff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 680,
+      "y": 138,
+      "t": "s = u(t)",
+      "color": "#b48cff",
+      "size": 32,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        860,
+        80
+       ],
+       [
+        1060,
+        80
+       ],
+       [
+        1060,
+        170
+       ],
+       [
+        860,
+        170
+       ]
+      ],
+      "fill": "#ffffff10",
+      "stroke": "#ffcc33",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 960,
+      "y": 138,
+      "t": "f = w(s)",
+      "color": "#ffcc33",
+      "size": 32,
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        225,
+        125
+       ],
+       [
+        279.0,
+        125.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        295,
+        125
+       ],
+       [
+        279.0,
+        133.0
+       ],
+       [
+        279.0,
+        117.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 260.0,
+      "y": 75,
+      "t": "dt/dx",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        505,
+        125
+       ],
+       [
+        559.0,
+        125.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        575,
+        125
+       ],
+       [
+        559.0,
+        133.0
+       ],
+       [
+        559.0,
+        117.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 540.0,
+      "y": 75,
+      "t": "ds/dt",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        785,
+        125
+       ],
+       [
+        839.0,
+        125.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 4,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        855,
+        125
+       ],
+       [
+        839.0,
+        133.0
+       ],
+       [
+        839.0,
+        117.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 820.0,
+      "y": 75,
+      "t": "dw/ds",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 540,
+      "y": 270,
+      "t": "df/dx = dw/ds · ds/dt · dt/dx",
+      "color": "#ffcc33",
+      "size": 40,
+      "line": 1
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "The rule stretches to more layers. If t is v of x, s is u of t, and f is w of s, then...",
+     "show": "Three layers"
+    },
+    {
+     "say": "...d f by d x equals d w by d s, times d s by d t, times d t by d x, provided all these derivatives exist. One factor per link of the chain.",
+     "show": "One factor *per link*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Sine of x squared",
+   "data": {
+    "steps": [
+     {
+      "text": "sin(x²)",
+      "line": 0
+     },
+     {
+      "text": "t = x²",
+      "via": "inner",
+      "line": 0
+     },
+     {
+      "text": "cos t · 2x",
+      "via": "chain rule",
+      "line": 1
+     },
+     {
+      "text": "2x cos x²",
+      "line": 2,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Let's try one: differentiate sine of x squared. The inner function is t equals x squared, and the outer one is v of t equals sine t.",
+     "show": "t = x²,  v = sin t"
+    },
+    {
+     "say": "Then d v by d t is cos t, and d t by d x is two x. By the chain rule, d f by d x is cos t times two x.",
+     "show": "cos t · 2x"
+    },
+    {
+     "say": "It's normal practice to write the final answer in terms of x only. So the derivative of sine of x squared is two x cos of x squared.",
+     "show": "d/dx sin(x²) = *2x cos x²*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Back to the power hundred",
+   "data": {
+    "bullets": [
+     "f(x) = (2x + 1)¹⁰⁰",
+     "outer: t¹⁰⁰ → 100 t⁹⁹;   inner: 2x + 1 → 2",
+     "f′(x) = 200 (2x + 1)⁹⁹"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "And the scary one from the start? With t equals two x plus one, the outer layer is t to the hundred, with derivative a hundred t to the ninety nine, and the inner layer gives two.",
+     "show": "100 t⁹⁹  ×  2"
+    },
+    {
+     "say": "So the derivative is two hundred times two x plus one, to the power ninety nine. No expansion needed.",
+     "show": "= *200(2x + 1)⁹⁹*",
+     "tone": "key"
+    },
+    {
+     "say": "One more link with continuity: a composite of continuous functions is continuous too, which is why sine of x squared was continuous in the first place.",
+     "show": "Composites stay *continuous*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Spot the layers",
+   "data": {
+    "headers": [
+     "f(x)",
+     "Inner t",
+     "f′(x)"
+    ],
+    "rows": [
+     [
+      "sin(x² + 5)",
+      "x² + 5",
+      "2x cos(x² + 5)"
+     ],
+     [
+      "cos(sin x)",
+      "sin x",
+      "−sin(sin x) · cos x"
+     ],
+     [
+      "sin(ax + b)",
+      "ax + b",
+      "a cos(ax + b)"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Practice spotting layers. Sine of x squared plus five: the inner layer is x squared plus five, with derivative two x, so the answer is two x cos of x squared plus five.",
+     "show": "sin(x² + 5) → *2x cos(x² + 5)*"
+    },
+    {
+     "say": "Cos of sine x: the outer derivative is minus sine of sine x, and the inner derivative is cos x. Multiply them.",
+     "show": "cos(sin x) → *−sin(sin x) · cos x*"
+    },
+    {
+     "say": "Sine of a x plus b: the inner layer a x plus b gives just a, so the answer is a cos of a x plus b.",
+     "show": "sin(ax + b) → *a cos(ax + b)*"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "f = v(u(x)),  t = u(x)",
+     "df/dx = dv/dt · dt/dx",
+     "More layers: dw/ds · ds/dt · dt/dx",
+     "sin(x²) → 2x cos x²"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. A composite function has layers. Differentiate the outer layer with respect to the inner, then multiply by the derivative of the inner layer: d f by d x equals d v by d t times d t by d x. For longer chains, multiply one factor per link, and always finish in terms of x.",
+     "show": "Peel, differentiate, *multiply*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Great work!",
+   "lines": [
+    {
+     "say": "Next, we'll differentiate curves that never solve neatly for y, plus the inverse trig functions.",
+     "show": "Next: *implicit* functions"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

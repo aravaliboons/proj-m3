@@ -1,0 +1,1192 @@
+{
+ "id": "M12-05-04-EN",
+ "format": "long",
+ "title": "Implicit and Inverse Trig Derivatives",
+ "sources": [
+  "NCERT Mathematics Class XII Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): 5.3.2 derivatives of implicit functions: relations x - y - pi = 0 and x + sin xy - y = 0; the first can be solved, y = x - pi (explicit function); in the second there is no easy way to solve for y, the relation gives the function implicitly; Example 22: x - y = pi: y = x - pi gives dy/dx = 1; alternatively d/dx(x - y) = d/dx(pi) = 0 so dy/dx = dx/dx = 1; Example 23: y + sin y = cos x: dy/dx + cos y dy/dx = -sin x (chain rule), dy/dx = -sin x/(1 + cos y), y != (2n + 1) pi; 5.3.3 inverse trigonometric functions are continuous (not proved); Example 24: y = sin^-1 x, x = sin y, 1 = cos y dy/dx, dy/dx = 1/cos y = 1/cos(sin^-1 x), defined for cos y != 0, i.e. x in (-1, 1); cos^2 y = 1 - x^2 and cos y positive for y in (-pi/2, pi/2), so dy/dx = 1/sqrt(1 - x^2); table: sin^-1 x -> 1/sqrt(1 - x^2) on (-1, 1); cos^-1 x -> -1/sqrt(1 - x^2) on (-1, 1); tan^-1 x -> 1/(1 + x^2) on R"
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Can't solve for y?",
+   "data": {
+    "emoji": "🔗"
+   },
+   "lines": [
+    {
+     "say": "Try to solve x plus sine of x y minus y equals zero for y. There's no easy way! Yet y still depends on x. So how do we find d y by d x?",
+     "show": "Can't isolate y — *now what*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hello friends, and welcome to CollegeLancer. Two skills today: differentiating implicit functions, and the derivatives of sine inverse, cos inverse and tan inverse.",
+     "show": "Implicit and *inverse trig*"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Explicit or implicit?",
+   "data": {
+    "headers": [
+     "Relation",
+     "Solve for y?",
+     "Type"
+    ],
+    "rows": [
+     [
+      "x − y − π = 0",
+      "y = x − π",
+      "Explicit"
+     ],
+     [
+      "x + sin xy − y = 0",
+      "No easy way",
+      "Implicit"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Compare two relations. In x minus y minus pi equals zero, we can easily solve: y equals x minus pi. When y is written directly as a function of x like this, we call it an explicit function.",
+     "show": "y = x − π:  *explicit*"
+    },
+    {
+     "say": "In x plus sine of x y minus y equals zero, there's no easy way to solve for y. Still, y clearly depends on x. We say this relation gives y implicitly, as an implicit function.",
+     "show": "x + sin xy − y = 0:  *implicit*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Differentiate as it stands",
+   "data": {
+    "steps": [
+     {
+      "text": "x − y = π",
+      "line": 0
+     },
+     {
+      "text": "1 − dy/dx = 0",
+      "via": "d/dx",
+      "line": 1
+     },
+     {
+      "text": "dy/dx = 1",
+      "line": 2,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Take x minus y equals pi. The explicit way: y equals x minus pi, so d y by d x is one.",
+     "show": "y = x − π  ⇒  dy/dx = 1"
+    },
+    {
+     "say": "The implicit way: differentiate both sides directly with respect to x. Pi is a constant, so its derivative is zero: d x by d x minus d y by d x equals zero.",
+     "show": "d/dx(x) − d/dx(y) = 0"
+    },
+    {
+     "say": "So d y by d x equals d x by d x, which is one. Same answer, without solving first.",
+     "show": "dy/dx = *1*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "y plus sine y equals cos x",
+   "data": {
+    "bullets": [
+     "dy/dx + cos y · dy/dx = −sin x",
+     "dy/dx (1 + cos y) = −sin x",
+     "dy/dx = −sin x / (1 + cos y)",
+     "valid for y ≠ (2n + 1)π"
+    ],
+    "bulletLines": [
+     1,
+     2,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now a relation we can't solve: y plus sine y equals cos x. Differentiate every term with respect to x.",
+     "show": "Differentiate *each term*"
+    },
+    {
+     "say": "The derivative of y is d y by d x. For sine y, use the chain rule: cos y times d y by d x. And cos x gives minus sine x.",
+     "show": "sin y → *cos y · dy/dx*",
+     "tone": "key"
+    },
+    {
+     "say": "Collect the d y by d x terms: d y by d x times one plus cos y equals minus sine x. So d y by d x equals minus sine x over one plus cos y, valid when y is not an odd multiple of pi.",
+     "show": "dy/dx = −sin x / (1 + cos y)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "Derivative of sine inverse",
+   "data": {
+    "steps": [
+     {
+      "text": "x = sin y",
+      "line": 0
+     },
+     {
+      "text": "1 = cos y · dy/dx",
+      "via": "d/dx",
+      "line": 1
+     },
+     {
+      "text": "cos y = √(1 − x²)",
+      "line": 2
+     },
+     {
+      "text": "1/√(1 − x²)",
+      "line": 3,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Inverse trig functions are continuous, and the same trick finds their derivatives. Let y equal sine inverse x. Then x equals sine y.",
+     "show": "y = sin⁻¹x  ⇒  x = sin y"
+    },
+    {
+     "say": "Differentiate both sides with respect to x: one equals cos y times d y by d x. So d y by d x is one over cos y. This needs cos y not zero, which means x between minus one and one.",
+     "show": "dy/dx = 1 / cos y"
+    },
+    {
+     "say": "Now tidy it. Cos squared y is one minus sine squared y, which is one minus x squared. And y lies between minus pi by two and pi by two, where cos y is positive. So cos y is the square root of one minus x squared.",
+     "show": "cos y = √(1 − x²)"
+    },
+    {
+     "say": "The result: the derivative of sine inverse x is one over the square root of one minus x squared, for x between minus one and one.",
+     "show": "(sin⁻¹x)′ = *1/√(1 − x²)*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Why only inside minus one to one?",
+   "data": {
+    "view": [
+     1000,
+     460
+    ],
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        280.0,
+        230.0
+       ],
+       [
+        724.0,
+        230.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        740.0,
+        230.0
+       ],
+       [
+        724.0,
+        238.0
+       ],
+       [
+        724.0,
+        222.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500.0,
+        440.0
+       ],
+       [
+        500.0,
+        16.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        500.0,
+        0.0
+       ],
+       [
+        508.0,
+        16.0
+       ],
+       [
+        492.0,
+        16.0
+       ]
+      ],
+      "fill": "#b9c3ff",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 740.0,
+      "y": 270.0,
+      "t": "x",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "text",
+      "x": 486.0,
+      "y": 16.0,
+      "t": "y",
+      "color": "#b9c3ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        353.3,
+        403.6
+       ],
+       [
+        355.2,
+        386.1
+       ],
+       [
+        357.0,
+        378.8
+       ],
+       [
+        358.8,
+        373.3
+       ],
+       [
+        360.7,
+        368.5
+       ],
+       [
+        362.5,
+        364.3
+       ],
+       [
+        364.3,
+        360.5
+       ],
+       [
+        366.2,
+        357.0
+       ],
+       [
+        368.0,
+        353.8
+       ],
+       [
+        369.8,
+        350.7
+       ],
+       [
+        371.7,
+        347.8
+       ],
+       [
+        373.5,
+        345.0
+       ],
+       [
+        375.3,
+        342.3
+       ],
+       [
+        377.2,
+        339.7
+       ],
+       [
+        379.0,
+        337.2
+       ],
+       [
+        380.8,
+        334.8
+       ],
+       [
+        382.7,
+        332.5
+       ],
+       [
+        384.5,
+        330.2
+       ],
+       [
+        386.3,
+        328.0
+       ],
+       [
+        388.2,
+        325.8
+       ],
+       [
+        390.0,
+        323.7
+       ],
+       [
+        391.8,
+        321.7
+       ],
+       [
+        393.7,
+        319.6
+       ],
+       [
+        395.5,
+        317.7
+       ],
+       [
+        397.3,
+        315.7
+       ],
+       [
+        399.2,
+        313.8
+       ],
+       [
+        401.0,
+        311.9
+       ],
+       [
+        402.8,
+        310.0
+       ],
+       [
+        404.7,
+        308.2
+       ],
+       [
+        406.5,
+        306.4
+       ],
+       [
+        408.3,
+        304.6
+       ],
+       [
+        410.2,
+        302.9
+       ],
+       [
+        412.0,
+        301.1
+       ],
+       [
+        413.8,
+        299.4
+       ],
+       [
+        415.7,
+        297.7
+       ],
+       [
+        417.5,
+        296.0
+       ],
+       [
+        419.3,
+        294.4
+       ],
+       [
+        421.2,
+        292.7
+       ],
+       [
+        423.0,
+        291.1
+       ],
+       [
+        424.8,
+        289.5
+       ],
+       [
+        426.7,
+        287.9
+       ],
+       [
+        428.5,
+        286.3
+       ],
+       [
+        430.3,
+        284.7
+       ],
+       [
+        432.2,
+        283.1
+       ],
+       [
+        434.0,
+        281.6
+       ],
+       [
+        435.8,
+        280.0
+       ],
+       [
+        437.7,
+        278.5
+       ],
+       [
+        439.5,
+        277.0
+       ],
+       [
+        441.3,
+        275.5
+       ],
+       [
+        443.2,
+        274.0
+       ],
+       [
+        445.0,
+        272.5
+       ],
+       [
+        446.8,
+        271.0
+       ],
+       [
+        448.7,
+        269.5
+       ],
+       [
+        450.5,
+        268.0
+       ],
+       [
+        452.3,
+        266.6
+       ],
+       [
+        454.2,
+        265.1
+       ],
+       [
+        456.0,
+        263.7
+       ],
+       [
+        457.8,
+        262.2
+       ],
+       [
+        459.7,
+        260.8
+       ],
+       [
+        461.5,
+        259.4
+       ],
+       [
+        463.3,
+        257.9
+       ],
+       [
+        465.2,
+        256.5
+       ],
+       [
+        467.0,
+        255.1
+       ],
+       [
+        468.8,
+        253.7
+       ],
+       [
+        470.7,
+        252.3
+       ],
+       [
+        472.5,
+        250.8
+       ],
+       [
+        474.3,
+        249.4
+       ],
+       [
+        476.2,
+        248.0
+       ],
+       [
+        478.0,
+        246.6
+       ],
+       [
+        479.8,
+        245.2
+       ],
+       [
+        481.7,
+        243.9
+       ],
+       [
+        483.5,
+        242.5
+       ],
+       [
+        485.3,
+        241.1
+       ],
+       [
+        487.2,
+        239.7
+       ],
+       [
+        489.0,
+        238.3
+       ],
+       [
+        490.8,
+        236.9
+       ],
+       [
+        492.7,
+        235.5
+       ],
+       [
+        494.5,
+        234.1
+       ],
+       [
+        496.3,
+        232.8
+       ],
+       [
+        498.2,
+        231.4
+       ],
+       [
+        500.0,
+        230.0
+       ],
+       [
+        501.8,
+        228.6
+       ],
+       [
+        503.7,
+        227.2
+       ],
+       [
+        505.5,
+        225.9
+       ],
+       [
+        507.3,
+        224.5
+       ],
+       [
+        509.2,
+        223.1
+       ],
+       [
+        511.0,
+        221.7
+       ],
+       [
+        512.8,
+        220.3
+       ],
+       [
+        514.7,
+        218.9
+       ],
+       [
+        516.5,
+        217.5
+       ],
+       [
+        518.3,
+        216.1
+       ],
+       [
+        520.2,
+        214.8
+       ],
+       [
+        522.0,
+        213.4
+       ],
+       [
+        523.8,
+        212.0
+       ],
+       [
+        525.7,
+        210.6
+       ],
+       [
+        527.5,
+        209.2
+       ],
+       [
+        529.3,
+        207.7
+       ],
+       [
+        531.2,
+        206.3
+       ],
+       [
+        533.0,
+        204.9
+       ],
+       [
+        534.8,
+        203.5
+       ],
+       [
+        536.7,
+        202.1
+       ],
+       [
+        538.5,
+        200.6
+       ],
+       [
+        540.3,
+        199.2
+       ],
+       [
+        542.2,
+        197.8
+       ],
+       [
+        544.0,
+        196.3
+       ],
+       [
+        545.8,
+        194.9
+       ],
+       [
+        547.7,
+        193.4
+       ],
+       [
+        549.5,
+        192.0
+       ],
+       [
+        551.3,
+        190.5
+       ],
+       [
+        553.2,
+        189.0
+       ],
+       [
+        555.0,
+        187.5
+       ],
+       [
+        556.8,
+        186.0
+       ],
+       [
+        558.7,
+        184.5
+       ],
+       [
+        560.5,
+        183.0
+       ],
+       [
+        562.3,
+        181.5
+       ],
+       [
+        564.2,
+        180.0
+       ],
+       [
+        566.0,
+        178.4
+       ],
+       [
+        567.8,
+        176.9
+       ],
+       [
+        569.7,
+        175.3
+       ],
+       [
+        571.5,
+        173.7
+       ],
+       [
+        573.3,
+        172.1
+       ],
+       [
+        575.2,
+        170.5
+       ],
+       [
+        577.0,
+        168.9
+       ],
+       [
+        578.8,
+        167.3
+       ],
+       [
+        580.7,
+        165.6
+       ],
+       [
+        582.5,
+        164.0
+       ],
+       [
+        584.3,
+        162.3
+       ],
+       [
+        586.2,
+        160.6
+       ],
+       [
+        588.0,
+        158.9
+       ],
+       [
+        589.8,
+        157.1
+       ],
+       [
+        591.7,
+        155.4
+       ],
+       [
+        593.5,
+        153.6
+       ],
+       [
+        595.3,
+        151.8
+       ],
+       [
+        597.2,
+        150.0
+       ],
+       [
+        599.0,
+        148.1
+       ],
+       [
+        600.8,
+        146.2
+       ],
+       [
+        602.7,
+        144.3
+       ],
+       [
+        604.5,
+        142.3
+       ],
+       [
+        606.3,
+        140.4
+       ],
+       [
+        608.2,
+        138.3
+       ],
+       [
+        610.0,
+        136.3
+       ],
+       [
+        611.8,
+        134.2
+       ],
+       [
+        613.7,
+        132.0
+       ],
+       [
+        615.5,
+        129.8
+       ],
+       [
+        617.3,
+        127.5
+       ],
+       [
+        619.2,
+        125.2
+       ],
+       [
+        621.0,
+        122.8
+       ],
+       [
+        622.8,
+        120.3
+       ],
+       [
+        624.7,
+        117.7
+       ],
+       [
+        626.5,
+        115.0
+       ],
+       [
+        628.3,
+        112.2
+       ],
+       [
+        630.2,
+        109.3
+       ],
+       [
+        632.0,
+        106.2
+       ],
+       [
+        633.8,
+        103.0
+       ],
+       [
+        635.7,
+        99.5
+       ],
+       [
+        637.5,
+        95.7
+       ],
+       [
+        639.3,
+        91.5
+       ],
+       [
+        641.2,
+        86.7
+       ],
+       [
+        643.0,
+        81.2
+       ],
+       [
+        644.8,
+        73.9
+       ],
+       [
+        646.7,
+        56.4
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 6
+     },
+     {
+      "k": "dot",
+      "x": 353.3,
+      "y": 403.6,
+      "color": "#4fd1ff",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "dot",
+      "x": 646.7,
+      "y": 56.4,
+      "color": "#4fd1ff",
+      "line": 0,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 660.7,
+      "y": 64.4,
+      "t": "π/2",
+      "color": "#4fd1ff",
+      "size": 26,
+      "line": 0,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 339.3,
+      "y": 411.6,
+      "t": "−π/2",
+      "color": "#4fd1ff",
+      "size": 26,
+      "line": 0,
+      "anchor": "end"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        646.7,
+        223.0
+       ],
+       [
+        646.7,
+        237.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 646.7,
+      "y": 260.0,
+      "t": "1",
+      "color": "#b9c3ff",
+      "size": 24,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        353.3,
+        223.0
+       ],
+       [
+        353.3,
+        237.0
+       ]
+      ],
+      "color": "#b9c3ff",
+      "w": 3,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 353.3,
+      "y": 260.0,
+      "t": "−1",
+      "color": "#b9c3ff",
+      "size": 24,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        434.0,
+        279.7
+       ],
+       [
+        566.0,
+        180.3
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 4,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 572.0,
+      "y": 206.3,
+      "t": "slope 1",
+      "color": "#ffcc33",
+      "size": 26,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        588.0,
+        182.3
+       ],
+       [
+        676.0,
+        30.2
+       ]
+      ],
+      "color": "#ff6b6b",
+      "w": 4,
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 632.0,
+      "y": 106.2,
+      "color": "#ff6b6b",
+      "line": 2,
+      "r": 8
+     },
+     {
+      "k": "text",
+      "x": 606.0,
+      "y": 102.2,
+      "t": "steeper",
+      "color": "#ff6b6b",
+      "size": 26,
+      "line": 2,
+      "anchor": "end"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Here's the graph of sine inverse x, running from minus pi by two up to pi by two. At zero, the slope is one over the square root of one, which is one.",
+     "show": "At x = 0:  slope *1*"
+    },
+    {
+     "say": "Towards x equals one, the square root of one minus x squared shrinks towards zero, so the slope grows without bound. At the ends, minus one and one, the formula has no value, so the derivative is taken only on the open interval.",
+     "show": "Steeper near *±1*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The inverse trio",
+   "data": {
+    "headers": [
+     "f(x)",
+     "f′(x)",
+     "Domain of f′"
+    ],
+    "rows": [
+     [
+      "sin⁻¹x",
+      "1 / √(1 − x²)",
+      "(−1, 1)"
+     ],
+     [
+      "cos⁻¹x",
+      "−1 / √(1 − x²)",
+      "(−1, 1)"
+     ],
+     [
+      "tan⁻¹x",
+      "1 / (1 + x²)",
+      "R"
+     ]
+    ],
+    "rowLines": [
+     0,
+     1,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "The same method gives the whole family. Sine inverse x: one over root of one minus x squared, for x between minus one and one.",
+     "show": "sin⁻¹x → 1/√(1 − x²)",
+     "tone": "key"
+    },
+    {
+     "say": "Cos inverse x: the same expression with a minus sign, on the same interval.",
+     "show": "cos⁻¹x → *−*1/√(1 − x²)",
+     "tone": "key"
+    },
+    {
+     "say": "And tan inverse x: one over one plus x squared, for every real number x.",
+     "show": "tan⁻¹x → 1/(1 + x²)",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Implicit: differentiate each term, then solve for dy/dx",
+     "Terms in y pick up a factor dy/dx",
+     "(sin⁻¹x)′ = 1/√(1 − x²),  (cos⁻¹x)′ = −1/√(1 − x²)",
+     "(tan⁻¹x)′ = 1/(1 + x²)"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. When y is hidden inside a relation, differentiate every term with respect to x, and use the chain rule on terms in y, so sine y becomes cos y times d y by d x. Then solve for d y by d x. Writing y equals sine inverse x as x equals sine y gives one over root of one minus x squared; cos inverse is its negative, and tan inverse gives one over one plus x squared.",
+     "show": "Differentiate, then *solve*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "See you soon!",
+   "lines": [
+    {
+     "say": "Next: the exponential and logarithmic functions, and their wonderfully simple derivatives.",
+     "show": "Next: *eˣ and log x*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

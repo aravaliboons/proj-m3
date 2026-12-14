@@ -1,0 +1,850 @@
+{
+  "id": "M12-06-01-EN",
+  "format": "long",
+  "title": "How Fast Is It Changing? Rates of Change",
+  "sources": [
+    "NCERT Mathematics Class XII Part I, Application of Derivatives (lemh106, Reprint 2026-27): 6.2 rate of change of quantities: ds/dt rate of change of distance with time; y = f(x): dy/dx (or f'(x)) is the rate of change of y with respect to x, at x0 its value there; if x = f(t), y = g(t), dy/dx = (dy/dt)/(dx/dt), dx/dt != 0; Example 1: area of a circle A = pi r^2, dA/dr = 2 pi r, at r = 5 cm dA/dr = 10 pi; Example 2: volume of a cube increasing at 9 cm^3/s, V = x^3, S = 6x^2: 9 = 3x^2 dx/dt, dx/dt = 3/x^2, dS/dt = 12x . 3/x^2 = 36/x, at x = 10 cm dS/dt = 3.6 cm^2/s; Example 3: stone dropped into a quiet lake, waves move in circles at 4 cm/s; at radius 10 cm dA/dt = 2 pi r dr/dt = 2 pi (10)(4) = 80 pi cm^2/s; note: dy/dx positive if y increases as x increases, negative if y decreases; Example 4: rectangle length x decreasing at 3 cm/min, width y increasing at 2 cm/min, x = 10, y = 6: dP/dt = 2(-3 + 2) = -2 cm/min, dA/dt = -3(6) + 10(2) = 2 cm^2/min; Example 5: C(x) = 0.005x^3 - 0.02x^2 + 30x + 5000, marginal cost = dC/dx = 0.015x^2 - 0.04x + 30, at x = 3: 0.135 - 0.12 + 30 = 30.015, Rs 30.02 nearly; Example 6: R(x) = 3x^2 + 36x + 5, marginal revenue 6x + 36, at x = 5: 66"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Faster than the wave?",
+      "data": {
+        "emoji": "🌊"
+      },
+      "lines": [
+        {
+          "say": "Drop a stone into a quiet lake. The circular wave moves out at four centimetres per second. So how fast is the area inside the ring growing, at the moment the ring's radius is ten centimetres?",
+          "show": "How fast does the *area* grow?",
+          "tone": "question",
+          "audio": "videos/M12-06-01-EN/audio/s00_l00.mp3",
+          "seconds": 11.64
+        },
+        {
+          "say": "Hello friends, and welcome to CollegeLancer. Our first application of derivatives: measuring how fast one quantity changes compared with another.",
+          "show": "*Rates* of change",
+          "audio": "videos/M12-06-01-EN/audio/s00_l01.mp3",
+          "seconds": 8.736
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Derivative as a rate",
+      "data": {
+        "formula": "dy/dx = (dy/dt) ÷ (dx/dt)",
+        "size": 90,
+        "terms": [
+          [
+            "dy/dx at x₀",
+            "rate of change of y at x = x₀"
+          ],
+          [
+            "Sign",
+            "+ : y increases,   − : y decreases"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "You already know d s by d t: the rate of change of distance with time. In the same way, if y equals f of x, then d y by d x is the rate of change of y with respect to x. Its value at x nought is the rate at that point.",
+          "show": "dy/dx = rate of change of *y w.r.t. x*",
+          "tone": "key",
+          "audio": "videos/M12-06-01-EN/audio/s01_l00.mp3",
+          "seconds": 15.528
+        },
+        {
+          "say": "If x and y both depend on time t, the chain rule gives d y by d x as d y by d t over d x by d t, as long as d x by d t isn't zero.",
+          "show": "dy/dx = (dy/dt) ÷ (dx/dt)",
+          "audio": "videos/M12-06-01-EN/audio/s01_l01.mp3",
+          "seconds": 10.944
+        },
+        {
+          "say": "And the sign tells a story: d y by d x is positive if y increases as x increases, and negative if y decreases.",
+          "show": "Positive: *rising*.  Negative: *falling*",
+          "audio": "videos/M12-06-01-EN/audio/s01_l02.mp3",
+          "seconds": 7.728
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Area against radius",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 280,
+            "cy": 250,
+            "r": 190,
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                470.0,
+                250.0
+              ],
+              [
+                465.8,
+                289.5
+              ],
+              [
+                453.6,
+                327.3
+              ],
+              [
+                433.7,
+                361.7
+              ],
+              [
+                407.1,
+                391.2
+              ],
+              [
+                375.0,
+                414.5
+              ],
+              [
+                338.7,
+                430.7
+              ],
+              [
+                299.9,
+                439.0
+              ],
+              [
+                260.1,
+                439.0
+              ],
+              [
+                221.3,
+                430.7
+              ],
+              [
+                185.0,
+                414.5
+              ],
+              [
+                152.9,
+                391.2
+              ],
+              [
+                126.3,
+                361.7
+              ],
+              [
+                106.4,
+                327.3
+              ],
+              [
+                94.2,
+                289.5
+              ],
+              [
+                90.0,
+                250.0
+              ],
+              [
+                94.2,
+                210.5
+              ],
+              [
+                106.4,
+                172.7
+              ],
+              [
+                126.3,
+                138.3
+              ],
+              [
+                152.9,
+                108.8
+              ],
+              [
+                185.0,
+                85.5
+              ],
+              [
+                221.3,
+                69.3
+              ],
+              [
+                260.1,
+                61.0
+              ],
+              [
+                299.9,
+                61.0
+              ],
+              [
+                338.7,
+                69.3
+              ],
+              [
+                375.0,
+                85.5
+              ],
+              [
+                407.1,
+                108.8
+              ],
+              [
+                433.7,
+                138.3
+              ],
+              [
+                453.6,
+                172.7
+              ],
+              [
+                465.8,
+                210.5
+              ],
+              [
+                470.0,
+                250.0
+              ]
+            ],
+            "fill": "#4fd1ff22",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                280,
+                250
+              ],
+              [
+                470,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 280,
+            "y": 250,
+            "color": "#ffcc33",
+            "line": 0,
+            "r": 7
+          },
+          {
+            "k": "text",
+            "x": 375,
+            "y": 236,
+            "t": "r",
+            "color": "#ffcc33",
+            "size": 34,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 110,
+            "t": "A = πr²",
+            "color": "#e8ecff",
+            "size": 38,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 200,
+            "t": "dA/dr = 2πr",
+            "color": "#4fd1ff",
+            "size": 38,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 300,
+            "t": "r = 5 cm:",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 360,
+            "t": "dA/dr = 10π",
+            "color": "#7ee787",
+            "size": 40,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Start simple. The area of a circle is pi r squared.",
+          "show": "A = πr²",
+          "audio": "videos/M12-06-01-EN/audio/s02_l00.mp3",
+          "seconds": 3.888
+        },
+        {
+          "say": "So the rate of change of area with respect to the radius is d A by d r, which is two pi r.",
+          "show": "dA/dr = *2πr*",
+          "tone": "key",
+          "audio": "videos/M12-06-01-EN/audio/s02_l01.mp3",
+          "seconds": 6.72
+        },
+        {
+          "say": "At r equals five centimetres, that's ten pi. The bigger the circle, the faster its area responds to the radius.",
+          "show": "At r = 5:  *10π*",
+          "audio": "videos/M12-06-01-EN/audio/s02_l02.mp3",
+          "seconds": 7.296
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Back to the ripples",
+      "data": {
+        "view": [
+          1000,
+          460
+        ],
+        "items": [
+          {
+            "k": "dot",
+            "x": 280,
+            "y": 250,
+            "color": "#e8ecff",
+            "line": 0,
+            "r": 8
+          },
+          {
+            "k": "circle",
+            "cx": 280,
+            "cy": 250,
+            "r": 60,
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "circle",
+            "cx": 280,
+            "cy": 250,
+            "r": 120,
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "circle",
+            "cx": 280,
+            "cy": 250,
+            "r": 180,
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 3
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                280,
+                250
+              ],
+              [
+                460,
+                250
+              ]
+            ],
+            "color": "#ffcc33",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 370,
+            "y": 236,
+            "t": "r = 10 cm",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                470,
+                250
+              ],
+              [
+                524.0,
+                250.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540,
+                250
+              ],
+              [
+                524.0,
+                258.0
+              ],
+              [
+                524.0,
+                242.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 222,
+            "t": "4 cm/s",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 110,
+            "t": "dA/dt = 2πr · dr/dt",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 210,
+            "t": "= 2π (10)(4)",
+            "color": "#4fd1ff",
+            "size": 36,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 310,
+            "t": "= 80π cm²/s",
+            "color": "#7ee787",
+            "size": 42,
+            "line": 3,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Now the lake. This time the radius changes with time: d r by d t is four centimetres per second.",
+          "show": "dr/dt = 4 cm/s",
+          "audio": "videos/M12-06-01-EN/audio/s03_l00.mp3",
+          "seconds": 6.72
+        },
+        {
+          "say": "We want d A by d t. By the chain rule, it's d A by d r times d r by d t, that is two pi r times d r by d t.",
+          "show": "dA/dt = 2πr · dr/dt",
+          "tone": "key",
+          "audio": "videos/M12-06-01-EN/audio/s03_l01.mp3",
+          "seconds": 9.528
+        },
+        {
+          "say": "At radius ten centimetres: two pi times ten times four, which is eighty pi.",
+          "show": "2π × 10 × 4",
+          "audio": "videos/M12-06-01-EN/audio/s03_l02.mp3",
+          "seconds": 5.064
+        },
+        {
+          "say": "So the enclosed area is growing at eighty pi square centimetres per second at that instant.",
+          "show": "*80π cm²/s*",
+          "tone": "key",
+          "audio": "videos/M12-06-01-EN/audio/s03_l03.mp3",
+          "seconds": 5.88
+        }
+      ]
+    },
+    {
+      "type": "pathway",
+      "title": "A growing cube",
+      "data": {
+        "steps": [
+          {
+            "text": "dV/dt = 9",
+            "line": 0
+          },
+          {
+            "text": "3x² · dx/dt = 9",
+            "via": "chain rule",
+            "line": 1
+          },
+          {
+            "text": "dS/dt = 12x · 3/x² = 36/x",
+            "line": 2
+          },
+          {
+            "text": "x = 10:  3.6 cm²/s",
+            "line": 2,
+            "tone": "good"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A cube's volume grows at nine cubic centimetres per second. How fast is its surface area growing when an edge is ten centimetres? With edge x, the volume is x cubed and the surface area is six x squared.",
+          "show": "V = x³,  S = 6x²",
+          "audio": "videos/M12-06-01-EN/audio/s04_l00.mp3",
+          "seconds": 12.888
+        },
+        {
+          "say": "Differentiate the volume with time: nine equals three x squared times d x by d t. So d x by d t is three over x squared.",
+          "show": "dx/dt = 3/x²",
+          "audio": "videos/M12-06-01-EN/audio/s04_l01.mp3",
+          "seconds": 8.616
+        },
+        {
+          "say": "Then d S by d t is twelve x times d x by d t, which is twelve x times three over x squared: thirty six over x. At x equals ten, that's three point six square centimetres per second.",
+          "show": "dS/dt = 36/x = *3.6 cm²/s*",
+          "tone": "key",
+          "audio": "videos/M12-06-01-EN/audio/s04_l02.mp3",
+          "seconds": 14.232
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "One side shrinks, one grows",
+      "data": {
+        "view": [
+          1180,
+          440
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                120
+              ],
+              [
+                540,
+                120
+              ],
+              [
+                540,
+                370
+              ],
+              [
+                120,
+                370
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 405,
+            "t": "x = 10 cm",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 100,
+            "y": 250,
+            "t": "y = 6 cm",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                560,
+                245
+              ],
+              [
+                516.0,
+                245.0
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                245
+              ],
+              [
+                516.0,
+                237.0
+              ],
+              [
+                516.0,
+                253.0
+              ]
+            ],
+            "fill": "#ff6b6b",
+            "stroke": "#ff6b6b",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 240,
+            "t": "−3 cm/min",
+            "color": "#ff6b6b",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330,
+                100
+              ],
+              [
+                330.0,
+                66.0
+              ]
+            ],
+            "color": "#7ee787",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                50
+              ],
+              [
+                338.0,
+                66.0
+              ],
+              [
+                322.0,
+                66.0
+              ]
+            ],
+            "fill": "#7ee787",
+            "stroke": "#7ee787",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 350,
+            "y": 60,
+            "t": "+2 cm/min",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 170,
+            "t": "P = 2(x + y)",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 215,
+            "t": "dP/dt = 2(−3 + 2) = −2",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 1,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 320,
+            "t": "A = x y",
+            "color": "#e8ecff",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 760,
+            "y": 365,
+            "t": "dA/dt = −3(6) + 10(2) = 2",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 2,
+            "anchor": "start"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A rectangle's length x is decreasing at three centimetres per minute, and its width y is increasing at two centimetres per minute. Take the moment when x is ten and y is six.",
+          "show": "dx/dt = −3,   dy/dt = +2",
+          "audio": "videos/M12-06-01-EN/audio/s05_l00.mp3",
+          "seconds": 10.44
+        },
+        {
+          "say": "The perimeter is two times x plus y, so d P by d t is two times minus three plus two: minus two centimetres per minute. The perimeter is shrinking.",
+          "show": "dP/dt = *−2 cm/min*",
+          "audio": "videos/M12-06-01-EN/audio/s05_l01.mp3",
+          "seconds": 10.464
+        },
+        {
+          "say": "The area is x times y. By the product rule, d A by d t is minus three times six, plus ten times two: two square centimetres per minute. The area is still growing!",
+          "show": "dA/dt = *+2 cm²/min*",
+          "tone": "key",
+          "audio": "videos/M12-06-01-EN/audio/s05_l02.mp3",
+          "seconds": 12.864
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Rates in business",
+      "data": {
+        "headers": [
+          "Function (₹)",
+          "Rate",
+          "Value"
+        ],
+        "rows": [
+          [
+            "C(x) = 0.005x³ − 0.02x² + 30x + 5000",
+            "0.015x² − 0.04x + 30",
+            "x = 3:  ≈ 30.02"
+          ],
+          [
+            "R(x) = 3x² + 36x + 5",
+            "6x + 36",
+            "x = 5:  66"
+          ]
+        ],
+        "rowLines": [
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Rates of change matter in economics too. If C of x is the total cost of producing x units, the marginal cost is d C by d x: the instantaneous rate of change of total cost.",
+          "show": "Marginal cost = *dC/dx*",
+          "tone": "key",
+          "audio": "videos/M12-06-01-EN/audio/s06_l00.mp3",
+          "seconds": 12.384
+        },
+        {
+          "say": "With C of x equals point zero zero five x cubed minus point zero two x squared plus thirty x plus five thousand rupees, the marginal cost is point zero one five x squared minus point zero four x plus thirty. At three units: thirty point zero one five, about thirty rupees and two paise.",
+          "show": "MC at x = 3:  *₹30.02*",
+          "audio": "videos/M12-06-01-EN/audio/s06_l01.mp3",
+          "seconds": 19.416
+        },
+        {
+          "say": "Similarly, marginal revenue is the rate of change of revenue with units sold. For R of x equals three x squared plus thirty six x plus five, it's six x plus thirty six, which is sixty six rupees at five units.",
+          "show": "MR at x = 5:  *₹66*",
+          "audio": "videos/M12-06-01-EN/audio/s06_l02.mp3",
+          "seconds": 13.296
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "dy/dx: rate of change of y w.r.t. x",
+          "Linked rates: dA/dt = dA/dr · dr/dt",
+          "Ripple at r = 10:  80π cm²/s",
+          "Marginal cost dC/dx,  marginal revenue dR/dx"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap. d y by d x measures how fast y changes with x; its sign says whether y is rising or falling. When things change with time, link the rates with the chain rule, like d A by d t equals two pi r times d r by d t. The ripple's area grew at eighty pi square centimetres per second, and marginal cost and revenue are rates too.",
+          "show": "Rates, *linked by the chain rule*",
+          "tone": "quick",
+          "audio": "videos/M12-06-01-EN/audio/s07_l00.mp3",
+          "seconds": 19.56
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Next: using the sign of the derivative to see where a graph goes uphill or downhill.",
+          "show": "Next: *increasing & decreasing*",
+          "audio": "videos/M12-06-01-EN/audio/s08_l00.mp3",
+          "seconds": 4.944
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/M12-06-01-EN/audio/s08_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
