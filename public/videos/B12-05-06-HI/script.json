@@ -1,0 +1,2418 @@
+{
+  "id": "B12-05-06-HI",
+  "format": "long",
+  "title": "Lactose आते ही Gene On! Lac Operon का Switch",
+  "sources": [
+    "NCERT Biology Class 12, Molecular Basis of Inheritance (lebo105, Reprint 2026-27). Regulation of gene expression: broad term, several levels; in eukaryotes (i) transcriptional level (formation of primary transcript), (ii) processing level (regulation of splicing), (iii) transport of mRNA from nucleus to cytoplasm, (iv) translational level. Genes expressed to perform functions; e.g. beta-galactosidase made by E. coli catalyses hydrolysis of the disaccharide lactose into galactose and glucose, used as energy source; without lactose the enzyme is not required; metabolic, physiological or environmental conditions regulate expression; development and differentiation of embryo into adult result from coordinated regulation of several sets of genes. Prokaryotes: control of the rate of transcriptional initiation is the predominant site; activity of RNA polymerase at a promoter regulated by accessory proteins; activators (positive) and repressors (negative); accessibility of promoter regulated by interaction of proteins with operators; operator adjacent to promoter, mostly binds a repressor; each operon has its specific operator and specific repressor (lac operator only in lac operon, interacts only with lac repressor). Lac operon: Francois Jacob (geneticist) and Jacque Monod (biochemist), first to elucidate a transcriptionally regulated system; polycistronic structural gene regulated by a common promoter and regulatory genes = operon; examples lac, trp, ara, his, val operons; one regulatory gene (i, from inhibitor, not inducer) and three structural genes z, y, a; i codes for the repressor; z codes beta-galactosidase (hydrolysis of lactose into galactose and glucose); y codes permease (increases permeability of the cell to beta-galactosides); a encodes a transacetylase; all three needed for lactose metabolism; genes of an operon work together in the same or related pathway. Lactose is the substrate for beta-galactosidase and regulates switching on and off: the inducer; in absence of a preferred carbon source such as glucose, lactose in the medium is transported into cells by permease; a very low level of lac operon expression must be present all the time, otherwise lactose cannot enter; repressor synthesised all the time (constitutively) from the i gene; binds the operator and prevents RNA polymerase from transcribing the operon; in presence of an inducer such as lactose or allolactose the repressor is inactivated by interaction with the inducer, RNA polymerase gets access to the promoter and transcription proceeds; regulation of enzyme synthesis by its substrate; glucose or galactose cannot act as inducers; regulation by repressor = negative regulation; positive regulation also exists, beyond the scope."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Making enzymes on demand",
+      "data": {
+        "emoji": "💡"
+      },
+      "lines": [
+        {
+          "say": "एक bacterium अपना lactose पचाने वाला enzyme तभी बनाता है जब lactose मौजूद हो। Lactose नहीं, तो enzyme नहीं। इतनी छोटी cell को कैसे पता चलता है कि gene कब on करना है?",
+          "show": "Gene switch: *on or off*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज समझेंगे: genes कैसे regulate होते हैं, और उसका classic example, lac operon।",
+          "show": "Regulating genes: *the lac operon*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Where control can act",
+      "data": {
+        "headers": [
+          "Level",
+          "What is controlled"
+        ],
+        "rows": [
+          [
+            "Transcriptional",
+            "forming the primary transcript"
+          ],
+          [
+            "Processing",
+            "splicing"
+          ],
+          [
+            "Transport",
+            "mRNA, nucleus → cytoplasm"
+          ],
+          [
+            "Translational",
+            "making the protein"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "Gene expression का नतीजा एक polypeptide है, इसलिए इसे कई levels पर regulate किया जा सकता है। Eukaryotes में इसे transcriptional level पर control किया जा सकता है, जब primary transcript बनता है।",
+          "show": "1. *Transcription*"
+        },
+        {
+          "say": "इसे processing level पर भी, splicing को regulate करके, और nucleus से cytoplasm तक m R N A के transport के दौरान भी control किया जा सकता है।",
+          "show": "2. Processing, 3. *transport*"
+        },
+        {
+          "say": "और आख़िर में, translational level पर भी।",
+          "show": "4. *Translation*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Only when needed",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                160.0,
+                160.0
+              ],
+              [
+                194.6,
+                180.0
+              ],
+              [
+                194.6,
+                220.0
+              ],
+              [
+                160.0,
+                240.0
+              ],
+              [
+                125.4,
+                220.0
+              ],
+              [
+                125.4,
+                180.0
+              ]
+            ],
+            "fill": "#ffcc3388",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                246.0,
+                160.0
+              ],
+              [
+                280.6,
+                180.0
+              ],
+              [
+                280.6,
+                220.0
+              ],
+              [
+                246.0,
+                240.0
+              ],
+              [
+                211.4,
+                220.0
+              ],
+              [
+                211.4,
+                180.0
+              ]
+            ],
+            "fill": "#e8ecff66",
+            "stroke": "#e8ecff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                198,
+                200
+              ],
+              [
+                208,
+                200
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "dash": false,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 210,
+            "y": 300,
+            "t": "lactose",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                330,
+                200
+              ],
+              [
+                560,
+                200
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 445,
+            "y": 170,
+            "t": "β-galactosidase",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                680.0,
+                160.0
+              ],
+              [
+                714.6,
+                180.0
+              ],
+              [
+                714.6,
+                220.0
+              ],
+              [
+                680.0,
+                240.0
+              ],
+              [
+                645.4,
+                220.0
+              ],
+              [
+                645.4,
+                180.0
+              ]
+            ],
+            "fill": "#ffcc3388",
+            "stroke": "#ffcc33",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                850.0,
+                160.0
+              ],
+              [
+                884.6,
+                180.0
+              ],
+              [
+                884.6,
+                220.0
+              ],
+              [
+                850.0,
+                240.0
+              ],
+              [
+                815.4,
+                220.0
+              ],
+              [
+                815.4,
+                180.0
+              ]
+            ],
+            "fill": "#e8ecff66",
+            "stroke": "#e8ecff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 680,
+            "y": 300,
+            "t": "galactose",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 850,
+            "y": 300,
+            "t": "glucose",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 400,
+            "t": "no lactose → enzyme not needed",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "view": [
+          1000,
+          430
+        ]
+      },
+      "lines": [
+        {
+          "say": "Genes ख़ास काम करने के लिए express होते हैं। जैसे, E. coli, disaccharide lactose को तोड़ने के लिए beta-galactosidase enzyme बनाता है।",
+          "show": "E. coli uses *lactose*"
+        },
+        {
+          "say": "ये lactose को galactose और glucose में तोड़ता है, जिन्हें bacteria energy source की तरह इस्तेमाल करते हैं।",
+          "show": "→ galactose + *glucose*"
+        },
+        {
+          "say": "आस-पास lactose न हो, तो bacteria को enzyme की ज़रूरत नहीं रहती। यानी metabolic, physiological या environmental conditions gene expression को regulate करती हैं। Embryo का adult बनना भी genes के कई sets की coordinated regulation पर निर्भर है।",
+          "show": "Conditions *regulate* genes",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Control in bacteria",
+      "data": {
+        "headers": [
+          "Protein",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "Activator",
+            "positive: helps transcription"
+          ],
+          [
+            "Repressor",
+            "negative: blocks transcription"
+          ]
+        ],
+        "rowLines": [
+          1,
+          1
+        ],
+        "footer": "Operator: next to the promoter, binds the repressor",
+        "footerLine": 2
+      },
+      "lines": [
+        {
+          "say": "Prokaryotes में मुख्य control point है transcription शुरू होने की rate। Promoter पर R N A polymerase की activity, accessory proteins से regulate होती है।",
+          "show": "Control at *transcription start*",
+          "tone": "key"
+        },
+        {
+          "say": "ये regulatory proteins positively, यानी activators की तरह, या negatively, यानी repressors की तरह काम कर सकते हैं।",
+          "show": "*Activators* and *repressors*"
+        },
+        {
+          "say": "अक्सर proteins, operators नाम के sequences से bind करके promoter तक पहुँच को control करते हैं, जो promoter के पास होते हैं और आमतौर पर repressor से bind करते हैं। हर operon का अपना operator और repressor होता है: lac operator सिर्फ़ lac repressor से interact करता है।",
+          "show": "Operator binds *repressor*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Map of the lac operon",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                50,
+                230
+              ],
+              [
+                950,
+                230
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "dash": false,
+            "w": 4
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                80,
+                195.0
+              ],
+              [
+                170,
+                195.0
+              ],
+              [
+                170,
+                265.0
+              ],
+              [
+                80,
+                265.0
+              ]
+            ],
+            "fill": "#b48cff44",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 125.0,
+            "y": 242.24,
+            "t": "i",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                195.0
+              ],
+              [
+                260,
+                195.0
+              ],
+              [
+                260,
+                265.0
+              ],
+              [
+                170,
+                265.0
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 215.0,
+            "y": 242.24,
+            "t": "p",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                260,
+                195.0
+              ],
+              [
+                350,
+                195.0
+              ],
+              [
+                350,
+                265.0
+              ],
+              [
+                260,
+                265.0
+              ]
+            ],
+            "fill": "#ffa65744",
+            "stroke": "#ffa657",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 305.0,
+            "y": 242.24,
+            "t": "o",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                350,
+                195.0
+              ],
+              [
+                540,
+                195.0
+              ],
+              [
+                540,
+                265.0
+              ],
+              [
+                350,
+                265.0
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 445.0,
+            "y": 242.24,
+            "t": "z",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540,
+                195.0
+              ],
+              [
+                730,
+                195.0
+              ],
+              [
+                730,
+                265.0
+              ],
+              [
+                540,
+                265.0
+              ]
+            ],
+            "fill": "#7ee78744",
+            "stroke": "#7ee787",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 635.0,
+            "y": 242.24,
+            "t": "y",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                730,
+                195.0
+              ],
+              [
+                920,
+                195.0
+              ],
+              [
+                920,
+                265.0
+              ],
+              [
+                730,
+                265.0
+              ]
+            ],
+            "fill": "#ff8fc744",
+            "stroke": "#ff8fc7",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 825.0,
+            "y": 242.24,
+            "t": "a",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 125,
+            "y": 320,
+            "t": "regulator",
+            "color": "#b48cff",
+            "size": 22,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 215,
+            "y": 145,
+            "t": "promoter",
+            "color": "#ffcc33",
+            "size": 22,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 305,
+            "y": 320,
+            "t": "operator",
+            "color": "#ffa657",
+            "size": 22,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 635,
+            "y": 150,
+            "t": "structural genes",
+            "color": "#e8ecff",
+            "size": 28,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                350,
+                175
+              ],
+              [
+                920,
+                175
+              ]
+            ],
+            "color": "#e8ecff",
+            "line": 2,
+            "dash": false,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 420,
+            "t": "one promoter, three genes: polycistronic",
+            "color": "#7ee787",
+            "size": 26,
+            "line": 3,
+            "anchor": "middle"
+          }
+        ],
+        "view": [
+          1000,
+          440
+        ]
+      },
+      "lines": [
+        {
+          "say": "Lac operon को geneticist Francois Jacob और biochemist Jacques Monod ने समझाया, जिन्होंने पहली बार एक transcriptionally regulated system explain किया। Lac का मतलब है lactose। इसमें एक regulatory gene है, जिसे i कहते हैं। ये i, inhibitor से आता है, inducer से नहीं।",
+          "show": "Regulator gene *i*",
+          "tone": "key"
+        },
+        {
+          "say": "फिर आते हैं promoter, जहाँ R N A polymerase bind होता है, और operator, जहाँ repressor बैठ सकता है।",
+          "show": "*Promoter* and *operator*"
+        },
+        {
+          "say": "फिर तीन structural genes: z, y और a।",
+          "show": "Structural genes *z, y, a*"
+        },
+        {
+          "say": "ऐसा polycistronic structural gene, जिसे एक common promoter और regulatory genes control करते हैं, operon कहलाता है। ये bacteria में आम है: दूसरे examples हैं trp, ara, his और val operons।",
+          "show": "This is an *operon*"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Who makes what",
+      "data": {
+        "headers": [
+          "Gene",
+          "Product",
+          "Role"
+        ],
+        "rows": [
+          [
+            "i",
+            "repressor",
+            "blocks the operon"
+          ],
+          [
+            "z",
+            "β-galactosidase",
+            "lactose → galactose + glucose"
+          ],
+          [
+            "y",
+            "permease",
+            "lets β-galactosides in"
+          ],
+          [
+            "a",
+            "transacetylase",
+            "lactose metabolism"
+          ]
+        ],
+        "rowLines": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      "lines": [
+        {
+          "say": "i gene, lac operon के repressor के लिए code करता है।",
+          "show": "i → *repressor*"
+        },
+        {
+          "say": "z gene, beta-galactosidase के लिए code करता है, जो मुख्य रूप से lactose को galactose और glucose में hydrolyse करता है। y gene, permease के लिए code करता है, जो cell को beta-galactosides के लिए ज़्यादा permeable बनाता है।",
+          "show": "z → β-gal, y → *permease*"
+        },
+        {
+          "say": "a gene, एक transacetylase के लिए code करता है। Lactose के metabolism के लिए तीनों products चाहिए। ज़्यादातर operons में genes एक ही या जुड़े हुए pathways में मिलकर काम करते हैं।",
+          "show": "a → *transacetylase*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "No lactose: switched off",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                50,
+                260
+              ],
+              [
+                950,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "dash": false,
+            "w": 4
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                80,
+                225.0
+              ],
+              [
+                170,
+                225.0
+              ],
+              [
+                170,
+                295.0
+              ],
+              [
+                80,
+                295.0
+              ]
+            ],
+            "fill": "#b48cff44",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 125.0,
+            "y": 272.24,
+            "t": "i",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                225.0
+              ],
+              [
+                260,
+                225.0
+              ],
+              [
+                260,
+                295.0
+              ],
+              [
+                170,
+                295.0
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 215.0,
+            "y": 272.24,
+            "t": "p",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                260,
+                225.0
+              ],
+              [
+                350,
+                225.0
+              ],
+              [
+                350,
+                295.0
+              ],
+              [
+                260,
+                295.0
+              ]
+            ],
+            "fill": "#ffa65744",
+            "stroke": "#ffa657",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 305.0,
+            "y": 272.24,
+            "t": "o",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                350,
+                225.0
+              ],
+              [
+                540,
+                225.0
+              ],
+              [
+                540,
+                295.0
+              ],
+              [
+                350,
+                295.0
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 445.0,
+            "y": 272.24,
+            "t": "z",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540,
+                225.0
+              ],
+              [
+                730,
+                225.0
+              ],
+              [
+                730,
+                295.0
+              ],
+              [
+                540,
+                295.0
+              ]
+            ],
+            "fill": "#7ee78744",
+            "stroke": "#7ee787",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 635.0,
+            "y": 272.24,
+            "t": "y",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                730,
+                225.0
+              ],
+              [
+                920,
+                225.0
+              ],
+              [
+                920,
+                295.0
+              ],
+              [
+                730,
+                295.0
+              ]
+            ],
+            "fill": "#ff8fc744",
+            "stroke": "#ff8fc7",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 825.0,
+            "y": 272.24,
+            "t": "a",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                125,
+                220
+              ],
+              [
+                125,
+                160
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 4
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180.0,
+                120.0
+              ],
+              [
+                179.3,
+                125.5
+              ],
+              [
+                177.3,
+                130.8
+              ],
+              [
+                174.0,
+                135.9
+              ],
+              [
+                169.5,
+                140.6
+              ],
+              [
+                163.9,
+                144.7
+              ],
+              [
+                157.3,
+                148.3
+              ],
+              [
+                150.0,
+                151.2
+              ],
+              [
+                142.0,
+                153.3
+              ],
+              [
+                133.6,
+                154.6
+              ],
+              [
+                125.0,
+                155.0
+              ],
+              [
+                116.4,
+                154.6
+              ],
+              [
+                108.0,
+                153.3
+              ],
+              [
+                100.0,
+                151.2
+              ],
+              [
+                92.7,
+                148.3
+              ],
+              [
+                86.1,
+                144.7
+              ],
+              [
+                80.5,
+                140.6
+              ],
+              [
+                76.0,
+                135.9
+              ],
+              [
+                72.7,
+                130.8
+              ],
+              [
+                70.7,
+                125.5
+              ],
+              [
+                70.0,
+                120.0
+              ],
+              [
+                70.7,
+                114.5
+              ],
+              [
+                72.7,
+                109.2
+              ],
+              [
+                76.0,
+                104.1
+              ],
+              [
+                80.5,
+                99.4
+              ],
+              [
+                86.1,
+                95.3
+              ],
+              [
+                92.7,
+                91.7
+              ],
+              [
+                100.0,
+                88.8
+              ],
+              [
+                108.0,
+                86.7
+              ],
+              [
+                116.4,
+                85.4
+              ],
+              [
+                125.0,
+                85.0
+              ],
+              [
+                133.6,
+                85.4
+              ],
+              [
+                142.0,
+                86.7
+              ],
+              [
+                150.0,
+                88.8
+              ],
+              [
+                157.3,
+                91.7
+              ],
+              [
+                163.9,
+                95.3
+              ],
+              [
+                169.5,
+                99.4
+              ],
+              [
+                174.0,
+                104.1
+              ],
+              [
+                177.3,
+                109.2
+              ],
+              [
+                179.3,
+                114.5
+              ]
+            ],
+            "fill": "#b48cffcc",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 125,
+            "y": 70,
+            "t": "repressor",
+            "color": "#b48cff",
+            "size": 24,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                355.0,
+                212.0
+              ],
+              [
+                354.4,
+                216.7
+              ],
+              [
+                352.6,
+                221.3
+              ],
+              [
+                349.6,
+                225.6
+              ],
+              [
+                345.5,
+                229.6
+              ],
+              [
+                340.4,
+                233.2
+              ],
+              [
+                334.4,
+                236.3
+              ],
+              [
+                327.7,
+                238.7
+              ],
+              [
+                320.5,
+                240.5
+              ],
+              [
+                312.8,
+                241.6
+              ],
+              [
+                305.0,
+                242.0
+              ],
+              [
+                297.2,
+                241.6
+              ],
+              [
+                289.5,
+                240.5
+              ],
+              [
+                282.3,
+                238.7
+              ],
+              [
+                275.6,
+                236.3
+              ],
+              [
+                269.6,
+                233.2
+              ],
+              [
+                264.5,
+                229.6
+              ],
+              [
+                260.4,
+                225.6
+              ],
+              [
+                257.4,
+                221.3
+              ],
+              [
+                255.6,
+                216.7
+              ],
+              [
+                255.0,
+                212.0
+              ],
+              [
+                255.6,
+                207.3
+              ],
+              [
+                257.4,
+                202.7
+              ],
+              [
+                260.4,
+                198.4
+              ],
+              [
+                264.5,
+                194.4
+              ],
+              [
+                269.6,
+                190.8
+              ],
+              [
+                275.6,
+                187.7
+              ],
+              [
+                282.3,
+                185.3
+              ],
+              [
+                289.5,
+                183.5
+              ],
+              [
+                297.2,
+                182.4
+              ],
+              [
+                305.0,
+                182.0
+              ],
+              [
+                312.8,
+                182.4
+              ],
+              [
+                320.5,
+                183.5
+              ],
+              [
+                327.7,
+                185.3
+              ],
+              [
+                334.4,
+                187.7
+              ],
+              [
+                340.4,
+                190.8
+              ],
+              [
+                345.5,
+                194.4
+              ],
+              [
+                349.6,
+                198.4
+              ],
+              [
+                352.6,
+                202.7
+              ],
+              [
+                354.4,
+                207.3
+              ]
+            ],
+            "fill": "#b48cffcc",
+            "stroke": "#b48cff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                165,
+                135
+              ],
+              [
+                270,
+                195
+              ]
+            ],
+            "color": "#b48cff",
+            "line": 1,
+            "w": 4
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                285.0,
+                345.0
+              ],
+              [
+                284.1,
+                350.6
+              ],
+              [
+                281.6,
+                356.1
+              ],
+              [
+                277.4,
+                361.3
+              ],
+              [
+                271.6,
+                366.2
+              ],
+              [
+                264.5,
+                370.5
+              ],
+              [
+                256.1,
+                374.1
+              ],
+              [
+                246.8,
+                377.1
+              ],
+              [
+                236.6,
+                379.2
+              ],
+              [
+                226.0,
+                380.6
+              ],
+              [
+                215.0,
+                381.0
+              ],
+              [
+                204.0,
+                380.6
+              ],
+              [
+                193.4,
+                379.2
+              ],
+              [
+                183.2,
+                377.1
+              ],
+              [
+                173.9,
+                374.1
+              ],
+              [
+                165.5,
+                370.5
+              ],
+              [
+                158.4,
+                366.2
+              ],
+              [
+                152.6,
+                361.3
+              ],
+              [
+                148.4,
+                356.1
+              ],
+              [
+                145.9,
+                350.6
+              ],
+              [
+                145.0,
+                345.0
+              ],
+              [
+                145.9,
+                339.4
+              ],
+              [
+                148.4,
+                333.9
+              ],
+              [
+                152.6,
+                328.7
+              ],
+              [
+                158.4,
+                323.8
+              ],
+              [
+                165.5,
+                319.5
+              ],
+              [
+                173.9,
+                315.9
+              ],
+              [
+                183.2,
+                312.9
+              ],
+              [
+                193.4,
+                310.8
+              ],
+              [
+                204.0,
+                309.4
+              ],
+              [
+                215.0,
+                309.0
+              ],
+              [
+                226.0,
+                309.4
+              ],
+              [
+                236.6,
+                310.8
+              ],
+              [
+                246.8,
+                312.9
+              ],
+              [
+                256.1,
+                315.9
+              ],
+              [
+                264.5,
+                319.5
+              ],
+              [
+                271.6,
+                323.8
+              ],
+              [
+                277.4,
+                328.7
+              ],
+              [
+                281.6,
+                333.9
+              ],
+              [
+                284.1,
+                339.4
+              ]
+            ],
+            "fill": "#4fd1ff66",
+            "stroke": "#4fd1ff",
+            "line": 2,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 215,
+            "y": 420,
+            "t": "RNA polymerase",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 360,
+            "t": "✕",
+            "color": "#ff6b6b",
+            "size": 44,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 635,
+            "y": 190,
+            "t": "z, y, a switched off",
+            "color": "#8892b0",
+            "size": 28,
+            "line": 3,
+            "anchor": "middle"
+          }
+        ],
+        "view": [
+          1000,
+          440
+        ]
+      },
+      "lines": [
+        {
+          "say": "Repressor, i gene से हर समय, यानी constitutively, बनता रहता है।",
+          "show": "Repressor made *constantly*"
+        },
+        {
+          "say": "Inducer न हो, तो repressor, operator से bind हो जाता है।",
+          "show": "Repressor on *operator*"
+        },
+        {
+          "say": "इससे R N A polymerase, operon को transcribe नहीं कर पाता।",
+          "show": "Polymerase *blocked*",
+          "tone": "emph"
+        },
+        {
+          "say": "तो structural genes off रहते हैं, और lactose वाले enzymes नहीं बनते।",
+          "show": "Genes *off*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Lactose arrives: switched on",
+      "data": {
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                50,
+                260
+              ],
+              [
+                950,
+                260
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "dash": false,
+            "w": 4
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                80,
+                225.0
+              ],
+              [
+                170,
+                225.0
+              ],
+              [
+                170,
+                295.0
+              ],
+              [
+                80,
+                295.0
+              ]
+            ],
+            "fill": "#b48cff44",
+            "stroke": "#b48cff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 125.0,
+            "y": 272.24,
+            "t": "i",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                170,
+                225.0
+              ],
+              [
+                260,
+                225.0
+              ],
+              [
+                260,
+                295.0
+              ],
+              [
+                170,
+                295.0
+              ]
+            ],
+            "fill": "#ffcc3344",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 215.0,
+            "y": 272.24,
+            "t": "p",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                260,
+                225.0
+              ],
+              [
+                350,
+                225.0
+              ],
+              [
+                350,
+                295.0
+              ],
+              [
+                260,
+                295.0
+              ]
+            ],
+            "fill": "#ffa65744",
+            "stroke": "#ffa657",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 305.0,
+            "y": 272.24,
+            "t": "o",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                350,
+                225.0
+              ],
+              [
+                540,
+                225.0
+              ],
+              [
+                540,
+                295.0
+              ],
+              [
+                350,
+                295.0
+              ]
+            ],
+            "fill": "#4fd1ff44",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 445.0,
+            "y": 272.24,
+            "t": "z",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540,
+                225.0
+              ],
+              [
+                730,
+                225.0
+              ],
+              [
+                730,
+                295.0
+              ],
+              [
+                540,
+                295.0
+              ]
+            ],
+            "fill": "#7ee78744",
+            "stroke": "#7ee787",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 635.0,
+            "y": 272.24,
+            "t": "y",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                730,
+                225.0
+              ],
+              [
+                920,
+                225.0
+              ],
+              [
+                920,
+                295.0
+              ],
+              [
+                730,
+                295.0
+              ]
+            ],
+            "fill": "#ff8fc744",
+            "stroke": "#ff8fc7",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 825.0,
+            "y": 272.24,
+            "t": "a",
+            "color": "#e8ecff",
+            "size": 34,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180.0,
+                120.0
+              ],
+              [
+                179.3,
+                125.5
+              ],
+              [
+                177.3,
+                130.8
+              ],
+              [
+                174.0,
+                135.9
+              ],
+              [
+                169.5,
+                140.6
+              ],
+              [
+                163.9,
+                144.7
+              ],
+              [
+                157.3,
+                148.3
+              ],
+              [
+                150.0,
+                151.2
+              ],
+              [
+                142.0,
+                153.3
+              ],
+              [
+                133.6,
+                154.6
+              ],
+              [
+                125.0,
+                155.0
+              ],
+              [
+                116.4,
+                154.6
+              ],
+              [
+                108.0,
+                153.3
+              ],
+              [
+                100.0,
+                151.2
+              ],
+              [
+                92.7,
+                148.3
+              ],
+              [
+                86.1,
+                144.7
+              ],
+              [
+                80.5,
+                140.6
+              ],
+              [
+                76.0,
+                135.9
+              ],
+              [
+                72.7,
+                130.8
+              ],
+              [
+                70.7,
+                125.5
+              ],
+              [
+                70.0,
+                120.0
+              ],
+              [
+                70.7,
+                114.5
+              ],
+              [
+                72.7,
+                109.2
+              ],
+              [
+                76.0,
+                104.1
+              ],
+              [
+                80.5,
+                99.4
+              ],
+              [
+                86.1,
+                95.3
+              ],
+              [
+                92.7,
+                91.7
+              ],
+              [
+                100.0,
+                88.8
+              ],
+              [
+                108.0,
+                86.7
+              ],
+              [
+                116.4,
+                85.4
+              ],
+              [
+                125.0,
+                85.0
+              ],
+              [
+                133.6,
+                85.4
+              ],
+              [
+                142.0,
+                86.7
+              ],
+              [
+                150.0,
+                88.8
+              ],
+              [
+                157.3,
+                91.7
+              ],
+              [
+                163.9,
+                95.3
+              ],
+              [
+                169.5,
+                99.4
+              ],
+              [
+                174.0,
+                104.1
+              ],
+              [
+                177.3,
+                109.2
+              ],
+              [
+                179.3,
+                114.5
+              ]
+            ],
+            "fill": "#8892b088",
+            "stroke": "#8892b0",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 125,
+            "y": 70,
+            "t": "inactive repressor",
+            "color": "#8892b0",
+            "size": 24,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                146.0,
+                96.0
+              ],
+              [
+                158.1,
+                103.0
+              ],
+              [
+                158.1,
+                117.0
+              ],
+              [
+                146.0,
+                124.0
+              ],
+              [
+                133.9,
+                117.0
+              ],
+              [
+                133.9,
+                103.0
+              ]
+            ],
+            "fill": "#ffcc3388",
+            "stroke": "#ffcc33",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                180.0,
+                96.0
+              ],
+              [
+                192.1,
+                103.0
+              ],
+              [
+                192.1,
+                117.0
+              ],
+              [
+                180.0,
+                124.0
+              ],
+              [
+                167.9,
+                117.0
+              ],
+              [
+                167.9,
+                103.0
+              ]
+            ],
+            "fill": "#e8ecff66",
+            "stroke": "#e8ecff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                158,
+                110
+              ],
+              [
+                168,
+                110
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "dash": false,
+            "w": 3
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                285.0,
+                345.0
+              ],
+              [
+                284.1,
+                350.6
+              ],
+              [
+                281.6,
+                356.1
+              ],
+              [
+                277.4,
+                361.3
+              ],
+              [
+                271.6,
+                366.2
+              ],
+              [
+                264.5,
+                370.5
+              ],
+              [
+                256.1,
+                374.1
+              ],
+              [
+                246.8,
+                377.1
+              ],
+              [
+                236.6,
+                379.2
+              ],
+              [
+                226.0,
+                380.6
+              ],
+              [
+                215.0,
+                381.0
+              ],
+              [
+                204.0,
+                380.6
+              ],
+              [
+                193.4,
+                379.2
+              ],
+              [
+                183.2,
+                377.1
+              ],
+              [
+                173.9,
+                374.1
+              ],
+              [
+                165.5,
+                370.5
+              ],
+              [
+                158.4,
+                366.2
+              ],
+              [
+                152.6,
+                361.3
+              ],
+              [
+                148.4,
+                356.1
+              ],
+              [
+                145.9,
+                350.6
+              ],
+              [
+                145.0,
+                345.0
+              ],
+              [
+                145.9,
+                339.4
+              ],
+              [
+                148.4,
+                333.9
+              ],
+              [
+                152.6,
+                328.7
+              ],
+              [
+                158.4,
+                323.8
+              ],
+              [
+                165.5,
+                319.5
+              ],
+              [
+                173.9,
+                315.9
+              ],
+              [
+                183.2,
+                312.9
+              ],
+              [
+                193.4,
+                310.8
+              ],
+              [
+                204.0,
+                309.4
+              ],
+              [
+                215.0,
+                309.0
+              ],
+              [
+                226.0,
+                309.4
+              ],
+              [
+                236.6,
+                310.8
+              ],
+              [
+                246.8,
+                312.9
+              ],
+              [
+                256.1,
+                315.9
+              ],
+              [
+                264.5,
+                319.5
+              ],
+              [
+                271.6,
+                323.8
+              ],
+              [
+                277.4,
+                328.7
+              ],
+              [
+                281.6,
+                333.9
+              ],
+              [
+                284.1,
+                339.4
+              ]
+            ],
+            "fill": "#4fd1ff66",
+            "stroke": "#4fd1ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                290,
+                345
+              ],
+              [
+                900,
+                345
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 2,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 400,
+            "t": "transcription proceeds",
+            "color": "#4fd1ff",
+            "size": 26,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                355,
+                185
+              ],
+              [
+                500,
+                170
+              ],
+              [
+                650,
+                185
+              ],
+              [
+                800,
+                170
+              ],
+              [
+                915,
+                185
+              ]
+            ],
+            "color": "#ffa657",
+            "line": 3,
+            "w": 6,
+            "dash": false
+          },
+          {
+            "k": "text",
+            "x": 445,
+            "y": 140,
+            "t": "β-galactosidase",
+            "color": "#4fd1ff",
+            "size": 24,
+            "line": 3,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 635,
+            "y": 140,
+            "t": "permease",
+            "color": "#7ee787",
+            "size": 24,
+            "line": 3,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 825,
+            "y": 140,
+            "t": "transacetylase",
+            "color": "#ff8fc7",
+            "size": 24,
+            "line": 3,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Lactose: the inducer",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Repressor off the operator",
+            "line": 1,
+            "color": "#8892b0"
+          },
+          {
+            "t": "One mRNA, three enzymes",
+            "line": 3,
+            "color": "#ffa657"
+          }
+        ],
+        "view": [
+          1000,
+          440
+        ]
+      },
+      "lines": [
+        {
+          "say": "Lactose, beta-galactosidase का substrate है, और यही operon को on और off करता है। इसीलिए इसे inducer कहते हैं। जब पसंदीदा carbon source, glucose, नहीं होता और lactose दिया जाता है, तो permease, lactose को cell के अंदर ले जाता है। इसलिए lac operon का बहुत कम level का expression हर समय रहना ज़रूरी है, वरना lactose अंदर जा ही नहीं पाता।",
+          "show": "Lactose = *inducer*",
+          "tone": "key"
+        },
+        {
+          "say": "अंदर inducer, यानी lactose या allolactose, repressor से interact करके उसे inactive कर देता है। Repressor अब operator को पकड़ नहीं पाता।",
+          "show": "Repressor *inactivated*"
+        },
+        {
+          "say": "अब R N A polymerase को promoter तक पहुँच मिलती है, और transcription चलता है।",
+          "show": "Transcription *proceeds*"
+        },
+        {
+          "say": "z, y और a genes transcribe होते हैं, और cell तीनों enzymes बनाती है। यानी substrate ख़ुद अपने enzyme के synthesis को regulate करता है।",
+          "show": "Substrate controls *its enzyme*",
+          "tone": "key"
+        },
+        {
+          "say": "याद रखो, glucose या galactose, lac operon के लिए inducer नहीं बन सकते। और क्योंकि इसे repressor control करता है, इसे negative regulation कहते हैं। Lac operon positive regulation में भी है, लेकिन वो यहाँ हमारे scope से बाहर है।",
+          "show": "Repressor = *negative regulation*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "Bacteria: control at transcription start",
+          "Operon: i, p, o, z, y, a",
+          "No lactose: repressor on operator",
+          "Lactose inactivates repressor",
+          "Negative regulation"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "समेटते हैं: bacteria में genes मुख्य रूप से transcription शुरू होते समय control होते हैं। Lac operon में एक regulator gene i, एक promoter, एक operator और तीन structural genes, z, y और a, होते हैं। Lactose न हो, तो repressor operator पर बैठकर transcription रोकता है। Inducer lactose, repressor को inactive करता है, और enzymes बनते हैं।",
+          "show": "Lac operon, *summed up*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "See you next time!",
+      "lines": [
+        {
+          "say": "आगे पूरे human genome को देखेंगे, और जानेंगे कि D N A fingerprints लोगों को कैसे पहचानते हैं।",
+          "show": "Next: *genome and fingerprints*"
+        },
+        {
+          "say": "Comments में बताओ: अगला कौन सा topic चाहिए? CollegeLancer dot com visit करो, और subscribe करना मत भूलना!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "B12-05-06-EN"
+}
