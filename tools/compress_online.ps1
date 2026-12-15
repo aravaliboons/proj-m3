@@ -39,15 +39,20 @@ foreach ($id in $Ids) {
   if (-not (Test-Path "$src\$id.mp4")) { New-Item -ItemType HardLink -Path "$src\$id.mp4" -Target $f.FullName | Out-Null }
 }
 $files = @($Ids | ForEach-Object { "$src\$_.mp4" })  # always an array, so @files passes whole paths
-& $gh release create tmp-src --repo $repo --title tmp --notes tmp --prerelease
+$tag = "tmp-src-$PID-" + (Get-Random -Maximum 100000)
+& $gh release create $tag --repo $repo --title tmp --notes tmp --prerelease
 if ($LASTEXITCODE -ne 0) { "RELEASE CREATE FAILED"; exit 1 }
-& $gh release upload tmp-src --repo $repo @files --clobber
-if ($LASTEXITCODE -ne 0) { "RELEASE UPLOAD FAILED"; & $gh release delete tmp-src --repo $repo --yes --cleanup-tag; exit 1 }
-& $gh workflow run compress.yml --repo $repo -f "ids=$($Ids -join ' ')" -f "height=$Height"
-Start-Sleep 8
-$runId = & $gh run list --repo $repo --workflow compress.yml --limit 1 --json databaseId --jq '.[0].databaseId'
+& $gh release upload $tag --repo $repo @files --clobber
+if ($LASTEXITCODE -ne 0) { "RELEASE UPLOAD FAILED"; & $gh release delete $tag --repo $repo --yes --cleanup-tag; exit 1 }
+& $gh workflow run compress.yml --repo $repo -f "ids=$($Ids -join ' ')" -f "height=$Height" -f "tag=$tag"
+$runId = $null
+for ($i = 0; $i -lt 20 -and -not $runId; $i++) {
+  Start-Sleep 6
+  $runId = & $gh run list --repo $repo --workflow compress.yml --limit 10 --json databaseId,displayTitle --jq '.[] | select(.displayTitle == $ENV.CTAG) | .databaseId'
+}
+if (-not $runId) { "RUN NOT FOUND"; & $gh release delete $tag --repo $repo --yes --cleanup-tag; exit 1 }
 & $gh run watch $runId --repo $repo --interval 20 *> $null
-& $gh release delete tmp-src --repo $repo --yes --cleanup-tag *> $null
+& $gh release delete $tag --repo $repo --yes --cleanup-tag *> $null
 Remove-Item $src -Recurse -Force   # removes only the links; the 06_Upload files stay
 
 foreach ($id in $Ids) {

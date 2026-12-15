@@ -3,6 +3,7 @@
 # each video is encoded on its own computer, the small copy becomes an artifact "small-<id>",
 # and the temporary release is deleted at the end. We download the artifacts and delete them straight away.
 name: Compress videos
+run-name: Compress ${{ inputs.tag || 'tmp-src' }}
 
 on:
   workflow_dispatch:
@@ -13,6 +14,9 @@ on:
       height:
         description: Output height (blank = keep the original size)
         default: ''
+      tag:
+        description: Tag of the temporary source release (unique per run, so runs can overlap)
+        default: tmp-src
 
 permissions:
   contents: write # lets the last job delete the temporary release
@@ -47,7 +51,7 @@ jobs:
       - name: Get source video
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release download tmp-src --repo "$GITHUB_REPOSITORY" --pattern "${{ matrix.id }}.mp4" --dir src
+        run: gh release download "${{ inputs.tag || 'tmp-src' }}" --repo "$GITHUB_REPOSITORY" --pattern "${{ matrix.id }}.mp4" --dir src
       - name: Encode ${{ matrix.id }}
         env:
           HEIGHT: ${{ inputs.height }}
@@ -69,4 +73,4 @@ jobs:
     steps:
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release delete tmp-src --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag || true
+        run: gh release delete "${{ inputs.tag || 'tmp-src' }}" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag || true
