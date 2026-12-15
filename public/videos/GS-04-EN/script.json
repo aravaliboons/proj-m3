@@ -1,0 +1,736 @@
+{
+ "id": "GS-04-EN",
+ "format": "long",
+ "title": "Why Does Water Look Shallower Than It Really Is?",
+ "sources": [
+  "NCERT Class 12 Physics Part 2, Ray Optics and Optical Instruments (leph201, Reprint 2026-27): refraction; a ray going from a denser to a rarer medium bends away from the normal; the bottom of a tank filled with water appears to be raised (Fig. 9.10); for viewing near the normal direction, apparent depth = real depth / refractive index of the medium (water); Table 9.1 refractive index of water 1.33; exercises: tank filled with water to 12.5 cm, apparent depth of a needle at the bottom measured with a microscope 9.4 cm (n = 12.5/9.4 = 1.33), same height of a liquid of refractive index 1.63; bulb at the bottom of a tank with water 80 cm deep (n 1.33); pin on a table viewed from above through a 15 cm glass slab of refractive index 1.5",
+  "Arithmetic from those numbers: 1/1.33 = about 0.75 (three quarters); 12.5/1.63 = about 7.7 cm; 80/1.33 = about 60 cm; 15/1.5 = 10 cm, so the pin looks raised by 5 cm.",
+  "Not in the source, so left out: swimming-pool safety advice, what happens when viewing at a slant (only a figure caption mentions it)."
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Deeper than it looks",
+   "data": {
+    "emoji": "🏊"
+   },
+   "lines": [
+    {
+     "say": "Look down into a clear tank or a swimming pool, and the bottom seems closer than it really is. The water is deeper than your eyes tell you. How can clear water fool us like that?",
+     "show": "Water is *deeper* than it looks",
+     "tone": "question"
+    },
+    {
+     "say": "Hello and welcome to CollegeLancer. In this video we catch light in the act of bending, and work out exactly how much shallower water appears.",
+     "show": "How much *shallower*?"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Light bends as it leaves water",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        40,
+        230
+       ],
+       [
+        960,
+        230
+       ],
+       [
+        960,
+        490
+       ],
+       [
+        40,
+        490
+       ]
+      ],
+      "fill": "#4fa8ff33",
+      "stroke": "#4fa8ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 60,
+      "y": 210,
+      "t": "air",
+      "color": "#b9c3ff",
+      "size": 30,
+      "anchor": "start",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 60,
+      "y": 275,
+      "t": "water",
+      "color": "#4fd1ff",
+      "size": 30,
+      "anchor": "start",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        30
+       ],
+       [
+        500,
+        470
+       ]
+      ],
+      "color": "#b9c3ff",
+      "dash": true,
+      "w": 2,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 515,
+      "y": 470,
+      "t": "normal",
+      "color": "#b9c3ff",
+      "size": 26,
+      "anchor": "start",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        380.0,
+        437.8
+       ],
+       [
+        500,
+        230
+       ],
+       [
+        639.6,
+        73.2
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        230
+       ],
+       [
+        605.0,
+        48.1
+       ]
+      ],
+      "color": "#7ee787",
+      "dash": true,
+      "w": 3,
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 700,
+      "y": 90,
+      "t": "bends away",
+      "color": "#ffcc33",
+      "size": 28,
+      "anchor": "start",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 640,
+      "y": 40,
+      "t": "straight on (no bending)",
+      "color": "#7ee787",
+      "size": 24,
+      "anchor": "start",
+      "line": 1
+     }
+    ],
+    "tags": [
+     {
+      "t": "From denser to rarer: away from the normal",
+      "line": 0,
+      "color": "#ffcc33"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "It all starts at the surface. Light from the bottom travels up through the water and out into the air. Water is optically denser than air, so as the ray crosses the surface, it bends away from the normal.",
+     "show": "Water → air: bends *away*",
+     "tone": "key"
+    },
+    {
+     "say": "The dashed green line shows where the ray would have gone without bending. Instead, it leaves at a flatter slant.",
+     "show": "A *flatter* path out"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Why the bottom looks raised",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        150,
+        140
+       ],
+       [
+        760,
+        140
+       ],
+       [
+        760,
+        465
+       ],
+       [
+        150,
+        465
+       ]
+      ],
+      "fill": "#4fa8ff33",
+      "stroke": "#4fa8ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 170,
+      "y": 185,
+      "t": "water",
+      "color": "#4fd1ff",
+      "size": 30,
+      "anchor": "start",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 430,
+      "y": 440,
+      "r": 12,
+      "color": "#ffcc33",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        360,
+        80
+       ],
+       [
+        360,
+        200
+       ]
+      ],
+      "color": "#b9c3ff",
+      "dash": true,
+      "w": 2,
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        430,
+        440
+       ],
+       [
+        360,
+        140
+       ],
+       [
+        323.7,
+        25.6
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        360,
+        140
+       ],
+       [
+        430,
+        360.8
+       ]
+      ],
+      "color": "#b48cff",
+      "dash": true,
+      "line": 2
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        500,
+        80
+       ],
+       [
+        500,
+        200
+       ]
+      ],
+      "color": "#b9c3ff",
+      "dash": true,
+      "w": 2,
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        430,
+        440
+       ],
+       [
+        500,
+        140
+       ],
+       [
+        536.3,
+        25.6
+       ]
+      ],
+      "color": "#ffcc33",
+      "line": 1
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        500,
+        140
+       ],
+       [
+        430,
+        360.8
+       ]
+      ],
+      "color": "#b48cff",
+      "dash": true,
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 430,
+      "y": 360.8,
+      "r": 12,
+      "color": "#b48cff",
+      "line": 2
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        800,
+        140
+       ],
+       [
+        800,
+        440
+       ]
+      ],
+      "color": "#ffcc33",
+      "w": 5,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 820,
+      "y": 300.0,
+      "t": "real depth",
+      "color": "#ffcc33",
+      "size": 28,
+      "anchor": "start",
+      "line": 0
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        880,
+        140
+       ],
+       [
+        880,
+        360.8
+       ]
+      ],
+      "color": "#b48cff",
+      "w": 5,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 880,
+      "y": 400.8,
+      "t": "looks this deep",
+      "color": "#b48cff",
+      "size": 26,
+      "line": 2
+     }
+    ],
+    "tags": [
+     {
+      "t": "Seen from above: the bottom appears raised",
+      "line": 2,
+      "color": "#b48cff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Now put an object at the bottom of a tank of water.",
+     "show": "An object on the *bottom*"
+    },
+    {
+     "say": "Rays from it bend away from the normal as they come out of the surface, so they spread out a little more than before.",
+     "show": "Rays bend at the *surface*"
+    },
+    {
+     "say": "Your eye doesn't know about the bending. It traces the rays straight back, and they seem to come from a point higher up. So the bottom appears raised, and the water looks shallower.",
+     "show": "Eye traces back: *raised image*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "How much shallower?",
+   "data": {
+    "formula": "apparent depth = real depth ÷ n",
+    "size": 70,
+    "terms": [
+     [
+      "Water",
+      "n = 1.33"
+     ],
+     [
+      "1 ÷ 1.33",
+      "≈ 0.75"
+     ],
+     [
+      "Viewing",
+      "nearly straight down"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "For viewing nearly straight down, there's a neat rule. The apparent depth equals the real depth divided by the refractive index of the water.",
+     "show": "Apparent = real ÷ *n*",
+     "tone": "key"
+    },
+    {
+     "say": "Water's refractive index is one point three three. Divide by that, and you get about three quarters. So water looks only about three quarters as deep as it really is.",
+     "show": "Water: looks *¾* as deep",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "A tank 12.5 cm deep",
+   "data": {
+    "bars": [
+     {
+      "label": "Real depth",
+      "value": 12.5,
+      "line": 0,
+      "color": "#ffcc33"
+     },
+     {
+      "label": "Looks (water)",
+      "value": 9.4,
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "label": "Looks (n = 1.63)",
+      "value": 7.7,
+      "line": 1,
+      "color": "#b48cff"
+     }
+    ],
+    "unit": " cm",
+    "decimals": 1
+   },
+   "lines": [
+    {
+     "say": "Let's test it. A tank is filled with water to a height of twelve point five centimetres. Looking down with a microscope at a needle on the bottom, the needle appears to be only nine point four centimetres down.",
+     "show": "12.5 cm looks like *9.4 cm*"
+    },
+    {
+     "say": "Divide twelve point five by nine point four, and you get one point three three: exactly the refractive index of water. Fill the same tank with a liquid of refractive index one point six three instead, and the needle would seem only about seven point seven centimetres down.",
+     "show": "n = 1.63: about *7.7 cm*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Real versus seen",
+   "data": {
+    "headers": [
+     "What",
+     "n",
+     "Real",
+     "Looks"
+    ],
+    "rows": [
+     [
+      "Needle in a water tank",
+      "1.33",
+      "12.5 cm",
+      "9.4 cm"
+     ],
+     [
+      "Bulb under water",
+      "1.33",
+      "80 cm",
+      "≈ 60 cm"
+     ],
+     [
+      "Glass slab",
+      "1.5",
+      "15 cm",
+      "10 cm"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1
+    ],
+    "footer": "Looks = real ÷ n (viewed nearly straight down)"
+   },
+   "lines": [
+    {
+     "say": "A few more cases with the same rule. A small bulb at the bottom of water eighty centimetres deep looks only about sixty centimetres down.",
+     "show": "80 cm looks like *60 cm*"
+    },
+    {
+     "say": "And it is not just water. A glass slab fifteen centimetres thick, with refractive index one point five, looks only ten centimetres thick from above.",
+     "show": "Glass slab: 15 cm → *10 cm*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "A pin under glass",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        120,
+        440
+       ],
+       [
+        880,
+        440
+       ]
+      ],
+      "color": "#d9a066",
+      "w": 6,
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 140,
+      "y": 480,
+      "t": "table top",
+      "color": "#d9a066",
+      "size": 28,
+      "anchor": "start",
+      "line": 0
+     },
+     {
+      "k": "obj",
+      "x": 500,
+      "y0": 440,
+      "y1": 395,
+      "color": "#ffcc33",
+      "label": "",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 470,
+      "y": 425,
+      "t": "pin",
+      "color": "#ffcc33",
+      "size": 30,
+      "anchor": "end",
+      "line": 0
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        500,
+        30
+       ],
+       [
+        500,
+        110
+       ]
+      ],
+      "color": "#e8ecff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 520,
+      "y": 70,
+      "t": "viewed from above",
+      "color": "#e8ecff",
+      "size": 28,
+      "anchor": "start",
+      "line": 0
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        250,
+        290
+       ],
+       [
+        750,
+        290
+       ],
+       [
+        750,
+        438
+       ],
+       [
+        250,
+        438
+       ]
+      ],
+      "fill": "#b9e6ff33",
+      "stroke": "#e8ecff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 730,
+      "y": 335,
+      "t": "glass slab",
+      "color": "#e8ecff",
+      "size": 28,
+      "anchor": "end",
+      "line": 1
+     },
+     {
+      "k": "obj",
+      "x": 570,
+      "y0": 390.0,
+      "y1": 345.0,
+      "color": "#b48cff",
+      "label": "",
+      "dash": true,
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 600,
+      "y": 380.0,
+      "t": "looks raised",
+      "color": "#b48cff",
+      "size": 28,
+      "anchor": "start",
+      "line": 2
+     }
+    ],
+    "tags": [
+     {
+      "t": "15 cm of glass looks 10 cm thick: pin raised by 5 cm",
+      "line": 2,
+      "color": "#b48cff"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Picture a small pin on a table top, viewed from above.",
+     "show": "A pin, *seen from above*"
+    },
+    {
+     "say": "Now hold that fifteen-centimetre glass slab over it, parallel to the table.",
+     "show": "Add a *glass slab*"
+    },
+    {
+     "say": "The glass looks only ten centimetres thick, so the pin seems to jump up by five centimetres. Same trick, different material.",
+     "show": "Pin looks raised by *5 cm*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Light bends leaving the water",
+     "Eye traces rays straight back",
+     "Bottom appears raised",
+     "Apparent depth = real depth ÷ n"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "Quick recap. Light leaving water bends away from the normal. Our eyes trace it back in a straight line, so the bottom appears raised. Seen from straight above, water looks its real depth divided by one point three three: about three quarters as deep.",
+     "show": "Real ÷ 1.33 = *what you see*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Thanks for watching!",
+   "lines": [
+    {
+     "say": "Next time you look into clear water, remember: it is deeper than it looks.",
+     "show": "Deeper than *it looks*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}
