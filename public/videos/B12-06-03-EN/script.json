@@ -1,0 +1,3531 @@
+{
+ "id": "B12-06-03-EN",
+ "format": "long",
+ "title": "Hardy-Weinberg Balance and What Breaks It",
+ "sources": [
+  "NCERT Biology Class 12, Evolution (lebo106, Reprint 2026-27). Biological evolution: evolution by natural selection started when cellular forms with differences in metabolic capability originated; rate of appearance of new forms linked to life cycle or life span; microbes divide fast, millions within hours; a bacterial colony A on a medium has built-in variation in ability to use a feed component; change in medium brings out only part B that survives the new conditions; this variant population outgrows others and appears as new species, within days; for fish or fowl would take millions of years; fitness of B better than A under new conditions; nature selects for fitness; fitness based on inherited characteristics, genetic basis; adaptive ability inherited; branching descent and natural selection are the two key concepts of Darwinian theory. Lamarck (French naturalist): evolution driven by use and disuse of organs; giraffes elongating necks to forage leaves on tall trees, passing on acquired character; nobody believes this any more. Thomas Malthus on populations may have influenced Darwin; natural resources limited, populations stable except seasonal fluctuation, members vary (no two alike), most variations inherited; exponential growth in theory vs limited sizes in reality means competition; heritable variations making resource use better let only those reproduce and leave more progeny; change in population characteristics, new forms appear to arise. Mechanism of evolution: Mendel's factors, Darwin ignored or kept silent; Hugo de Vries, evening primrose, mutations: large differences arising suddenly; mutation causes evolution, not minor heritable variations; mutations random and directionless, Darwinian variations small and directional; Darwin gradual, de Vries saltation (single step large mutation); population genetics brought clarity. Hardy-Weinberg principle: allele frequencies in a population stable and constant from generation to generation; gene pool (total genes and alleles) constant: genetic equilibrium; sum of allelic frequencies is 1; p and q are frequencies of alleles A and a; AA = p2, aa = q2, Aa = 2pq; p2 + 2pq + q2 = 1, binomial expansion of (p+q)2; measured frequency differing from expected indicates the extent of evolutionary change; disturbance of equilibrium = evolution. Five factors: gene migration or gene flow, genetic drift, mutation, genetic recombination, natural selection; migration changes gene frequencies in original and new population; gene flow if migration happens multiple times; same change by chance = genetic drift; new sample may become a different species; original drifted population becomes founders: founder effect. Microbial experiments: pre-existing advantageous mutations selected give new phenotypes, over few generations speciation; variation due to mutation, recombination during gametogenesis, gene flow or genetic drift changes gene and allele frequencies; natural selection: stabilisation (more individuals acquire mean character value), directional change (more acquire a value other than the mean), disruption (more acquire peripheral values at both ends of the distribution curve)."
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Balanced, until it isn't",
+   "data": {
+    "emoji": "⚖️"
+   },
+   "lines": [
+    {
+     "say": "Left undisturbed, a population would carry the same mix of alleles, generation after generation. So what tips that balance and drives evolution forward?",
+     "show": "What *tips the balance*?",
+     "tone": "question"
+    },
+    {
+     "say": "Hey there, and welcome to CollegeLancer! This time we look at how evolution works: fitness, mutation, the Hardy-Weinberg principle, and the forces that change a gene pool.",
+     "show": "The *mechanism* of evolution"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Fast lives, fast change",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        390.0,
+        220.0
+       ],
+       [
+        387.9,
+        238.8
+       ],
+       [
+        381.7,
+        257.1
+       ],
+       [
+        371.5,
+        274.5
+       ],
+       [
+        357.5,
+        290.5
+       ],
+       [
+        340.2,
+        304.9
+       ],
+       [
+        319.9,
+        317.1
+       ],
+       [
+        297.2,
+        326.9
+       ],
+       [
+        272.5,
+        334.1
+       ],
+       [
+        246.6,
+        338.5
+       ],
+       [
+        220.0,
+        340.0
+       ],
+       [
+        193.4,
+        338.5
+       ],
+       [
+        167.5,
+        334.1
+       ],
+       [
+        142.8,
+        326.9
+       ],
+       [
+        120.1,
+        317.1
+       ],
+       [
+        99.8,
+        304.9
+       ],
+       [
+        82.5,
+        290.5
+       ],
+       [
+        68.5,
+        274.5
+       ],
+       [
+        58.3,
+        257.1
+       ],
+       [
+        52.1,
+        238.8
+       ],
+       [
+        50.0,
+        220.0
+       ],
+       [
+        52.1,
+        201.2
+       ],
+       [
+        58.3,
+        182.9
+       ],
+       [
+        68.5,
+        165.5
+       ],
+       [
+        82.5,
+        149.5
+       ],
+       [
+        99.8,
+        135.1
+       ],
+       [
+        120.1,
+        122.9
+       ],
+       [
+        142.8,
+        113.1
+       ],
+       [
+        167.5,
+        105.9
+       ],
+       [
+        193.4,
+        101.5
+       ],
+       [
+        220.0,
+        100.0
+       ],
+       [
+        246.6,
+        101.5
+       ],
+       [
+        272.5,
+        105.9
+       ],
+       [
+        297.2,
+        113.1
+       ],
+       [
+        319.9,
+        122.9
+       ],
+       [
+        340.2,
+        135.1
+       ],
+       [
+        357.5,
+        149.5
+       ],
+       [
+        371.5,
+        165.5
+       ],
+       [
+        381.7,
+        182.9
+       ],
+       [
+        387.9,
+        201.2
+       ]
+      ],
+      "fill": "#b9c3ff11",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "dot",
+      "x": 130,
+      "y": 180,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 180,
+      "y": 150,
+      "r": 14,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 240,
+      "y": 170,
+      "r": 14,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 300,
+      "y": 190,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 150,
+      "y": 250,
+      "r": 14,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 210,
+      "y": 230,
+      "r": 14,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 270,
+      "y": 260,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 320,
+      "y": 240,
+      "r": 14,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 190,
+      "y": 300,
+      "r": 14,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 250,
+      "y": 310,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 110,
+      "y": 220,
+      "r": 14,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 330,
+      "y": 150,
+      "r": 14,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 220,
+      "y": 390,
+      "t": "colony A: variation",
+      "color": "#e8ecff",
+      "size": 26,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        420,
+        220
+       ],
+       [
+        580,
+        220
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 1,
+      "w": 5
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 180,
+      "t": "medium changed",
+      "color": "#ffcc33",
+      "size": 24,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        950.0,
+        220.0
+       ],
+       [
+        947.9,
+        238.8
+       ],
+       [
+        941.7,
+        257.1
+       ],
+       [
+        931.5,
+        274.5
+       ],
+       [
+        917.5,
+        290.5
+       ],
+       [
+        900.2,
+        304.9
+       ],
+       [
+        879.9,
+        317.1
+       ],
+       [
+        857.2,
+        326.9
+       ],
+       [
+        832.5,
+        334.1
+       ],
+       [
+        806.6,
+        338.5
+       ],
+       [
+        780.0,
+        340.0
+       ],
+       [
+        753.4,
+        338.5
+       ],
+       [
+        727.5,
+        334.1
+       ],
+       [
+        702.8,
+        326.9
+       ],
+       [
+        680.1,
+        317.1
+       ],
+       [
+        659.8,
+        304.9
+       ],
+       [
+        642.5,
+        290.5
+       ],
+       [
+        628.5,
+        274.5
+       ],
+       [
+        618.3,
+        257.1
+       ],
+       [
+        612.1,
+        238.8
+       ],
+       [
+        610.0,
+        220.0
+       ],
+       [
+        612.1,
+        201.2
+       ],
+       [
+        618.3,
+        182.9
+       ],
+       [
+        628.5,
+        165.5
+       ],
+       [
+        642.5,
+        149.5
+       ],
+       [
+        659.8,
+        135.1
+       ],
+       [
+        680.1,
+        122.9
+       ],
+       [
+        702.8,
+        113.1
+       ],
+       [
+        727.5,
+        105.9
+       ],
+       [
+        753.4,
+        101.5
+       ],
+       [
+        780.0,
+        100.0
+       ],
+       [
+        806.6,
+        101.5
+       ],
+       [
+        832.5,
+        105.9
+       ],
+       [
+        857.2,
+        113.1
+       ],
+       [
+        879.9,
+        122.9
+       ],
+       [
+        900.2,
+        135.1
+       ],
+       [
+        917.5,
+        149.5
+       ],
+       [
+        931.5,
+        165.5
+       ],
+       [
+        941.7,
+        182.9
+       ],
+       [
+        947.9,
+        201.2
+       ]
+      ],
+      "fill": "#b9c3ff11",
+      "stroke": "#b9c3ff",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "dot",
+      "x": 690,
+      "y": 180,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 740,
+      "y": 150,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 800,
+      "y": 170,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 860,
+      "y": 190,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 710,
+      "y": 250,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 770,
+      "y": 230,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 830,
+      "y": 260,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 880,
+      "y": 240,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 750,
+      "y": 300,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 810,
+      "y": 310,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 670,
+      "y": 220,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "dot",
+      "x": 890,
+      "y": 150,
+      "r": 14,
+      "color": "#ffa657",
+      "line": 2
+     },
+     {
+      "k": "text",
+      "x": 780,
+      "y": 390,
+      "t": "variant B takes over",
+      "color": "#ffa657",
+      "size": 26,
+      "line": 2,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Bacteria: within days",
+      "line": 2,
+      "color": "#ffa657"
+     },
+     {
+      "t": "Fish or fowl: millions of years",
+      "line": 3,
+      "color": "#4fd1ff"
+     }
+    ],
+    "view": [
+     1000,
+     430
+    ]
+   },
+   "lines": [
+    {
+     "say": "Evolution by natural selection really began when cells with different metabolic abilities appeared. How fast new forms arise depends on the life cycle, or life span. Microbes divide fast and reach millions within hours.",
+     "show": "Speed depends on *life span*"
+    },
+    {
+     "say": "Picture a colony of bacteria, call it A, with built-in variation in using a food component. Now the medium is changed.",
+     "show": "Change the *medium*"
+    },
+    {
+     "say": "Only the part that can survive the new conditions, call it B, grows. In time, it outgrows the rest and appears as a new species, within days. Its fitness is better under the new conditions, and nature selects for fitness.",
+     "show": "Variant *B wins*",
+     "tone": "key"
+    },
+    {
+     "say": "In fish or fowl, with life spans in years, the same thing would take millions of years. And remember, fitness rests on inherited characteristics, so selection needs a genetic basis.",
+     "show": "Fitness is *inherited*",
+     "tone": "emph"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Lamarck versus Darwin",
+   "data": {
+    "headers": [
+     "",
+     "Lamarck",
+     "Darwin"
+    ],
+    "rows": [
+     [
+      "Driver",
+      "use and disuse of organs",
+      "natural selection"
+     ],
+     [
+      "Example",
+      "giraffe's long neck",
+      "branching descent"
+     ],
+     [
+      "Accepted?",
+      "no",
+      "yes"
+     ]
+    ],
+    "rowLines": [
+     0,
+     0,
+     1
+    ]
+   },
+   "lines": [
+    {
+     "say": "Even before Darwin, the French naturalist Lamarck said life forms evolved, but through the use and disuse of organs. His example: giraffes stretching to reach leaves on tall trees got longer necks, and passed this acquired character to their young.",
+     "show": "Lamarck: *use and disuse*"
+    },
+    {
+     "say": "Nobody believes this idea any more. Darwin's theory rests on two key concepts instead: branching descent and natural selection.",
+     "show": "Darwin: *branching descent*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "pathway",
+   "title": "How Darwin reasoned",
+   "data": {
+    "steps": [
+     {
+      "text": "Limited resources",
+      "line": 0
+     },
+     {
+      "text": "Heritable variation",
+      "line": 1
+     },
+     {
+      "text": "Competition",
+      "line": 2
+     },
+     {
+      "text": "More progeny",
+      "line": 3,
+      "tone": "good"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "say": "Thomas Malthus's work on populations may have influenced Darwin. Some facts are clear: natural resources are limited, and population sizes stay roughly stable, apart from seasonal changes.",
+     "show": "Limited *resources*"
+    },
+    {
+     "say": "Yet members of a population vary, no two are alike, and most variations are inherited.",
+     "show": "*Heritable* variation"
+    },
+    {
+     "say": "If everyone reproduced as much as possible, populations would grow exponentially, as a growing bacterial population shows. Since real sizes stay limited, there must be competition for resources.",
+     "show": "So: *competition*"
+    },
+    {
+     "say": "Darwin's insight: heritable variations that make resource use better let those few reproduce and leave more progeny. Over many generations, the population's characteristics change, and new forms seem to arise.",
+     "show": "Better fit, *more progeny*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Small steps or big jumps?",
+   "data": {
+    "headers": [
+     "",
+     "Darwin",
+     "de Vries"
+    ],
+    "rows": [
+     [
+      "Change",
+      "small variations",
+      "large mutations"
+     ],
+     [
+      "Direction",
+      "directional",
+      "random, directionless"
+     ],
+     [
+      "Pace",
+      "gradual",
+      "saltation"
+     ]
+    ],
+    "rowLines": [
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Where does variation come from? Mendel had spoken of inheritable factors, but Darwin ignored them or kept silent.",
+     "show": "Where does *variation* come from?"
+    },
+    {
+     "say": "In the early twentieth century, Hugo de Vries, working on the evening primrose, proposed mutations: large differences that appear suddenly in a population. He believed mutations, not small variations, cause evolution.",
+     "show": "De Vries: *mutations*"
+    },
+    {
+     "say": "Mutations are random and directionless, while Darwin's variations are small and directional. Darwin saw evolution as gradual; de Vries called a single-step large mutation saltation. Later, population genetics brought some clarity.",
+     "show": "*Saltation*: one big step",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "formula",
+   "title": "The Hardy-Weinberg principle",
+   "data": {
+    "formula": "p² + 2pq + q² = 1",
+    "size": 92,
+    "terms": [
+     [
+      "p",
+      "frequency of allele A"
+     ],
+     [
+      "q",
+      "frequency of allele a"
+     ],
+     [
+      "p²",
+      "AA individuals"
+     ],
+     [
+      "2pq",
+      "Aa individuals"
+     ],
+     [
+      "q²",
+      "aa individuals"
+     ]
+    ]
+   },
+   "lines": [
+    {
+     "say": "Population genetics gives us the Hardy-Weinberg principle. It says allele frequencies in a population are stable, constant from generation to generation. The gene pool, all the genes and their alleles in a population, stays constant. This is genetic equilibrium.",
+     "show": "*Genetic equilibrium*",
+     "tone": "key"
+    },
+    {
+     "say": "Let p be the frequency of allele A, and q the frequency of allele a. All allele frequencies add up to one.",
+     "show": "p + q = *1*"
+    },
+    {
+     "say": "The chance that allele A sits on both chromosomes of a diploid is p times p, so p squared gives the A A individuals. Likewise q squared gives a a, and two p q gives the heterozygotes, A a.",
+     "show": "AA = *p²*, Aa = *2pq*"
+    },
+    {
+     "say": "So p squared plus two p q plus q squared equals one. This is simply the binomial expansion of p plus q, the whole squared.",
+     "show": "p² + 2pq + q² = *1*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "When the balance shifts",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        90,
+        400
+       ],
+       [
+        830,
+        400
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 0,
+      "dash": false,
+      "w": 3
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        120,
+        220.0
+       ],
+       [
+        210,
+        220.0
+       ],
+       [
+        210,
+        400.0
+       ],
+       [
+        120,
+        400.0
+       ]
+      ],
+      "fill": "#4fd1ff99",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        120,
+        100
+       ],
+       [
+        210,
+        100
+       ],
+       [
+        210,
+        220.0
+       ],
+       [
+        120,
+        220.0
+       ]
+      ],
+      "fill": "#ffa65799",
+      "stroke": "#ffa657",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 165,
+      "y": 440,
+      "t": "gen 1",
+      "color": "#e8ecff",
+      "size": 24,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        270,
+        220.0
+       ],
+       [
+        360,
+        220.0
+       ],
+       [
+        360,
+        400.0
+       ],
+       [
+        270,
+        400.0
+       ]
+      ],
+      "fill": "#4fd1ff99",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        270,
+        100
+       ],
+       [
+        360,
+        100
+       ],
+       [
+        360,
+        220.0
+       ],
+       [
+        270,
+        220.0
+       ]
+      ],
+      "fill": "#ffa65799",
+      "stroke": "#ffa657",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 315,
+      "y": 440,
+      "t": "gen 2",
+      "color": "#e8ecff",
+      "size": 24,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        420,
+        220.0
+       ],
+       [
+        510,
+        220.0
+       ],
+       [
+        510,
+        400.0
+       ],
+       [
+        420,
+        400.0
+       ]
+      ],
+      "fill": "#4fd1ff99",
+      "stroke": "#4fd1ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        420,
+        100
+       ],
+       [
+        510,
+        100
+       ],
+       [
+        510,
+        220.0
+       ],
+       [
+        420,
+        220.0
+       ]
+      ],
+      "fill": "#ffa65799",
+      "stroke": "#ffa657",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 465,
+      "y": 440,
+      "t": "gen 3",
+      "color": "#e8ecff",
+      "size": 24,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        570,
+        265.0
+       ],
+       [
+        660,
+        265.0
+       ],
+       [
+        660,
+        400.0
+       ],
+       [
+        570,
+        400.0
+       ]
+      ],
+      "fill": "#4fd1ff99",
+      "stroke": "#4fd1ff",
+      "line": 2,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        570,
+        100
+       ],
+       [
+        660,
+        100
+       ],
+       [
+        660,
+        265.0
+       ],
+       [
+        570,
+        265.0
+       ]
+      ],
+      "fill": "#ffa65799",
+      "stroke": "#ffa657",
+      "line": 2,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 615,
+      "y": 440,
+      "t": "gen 4",
+      "color": "#e8ecff",
+      "size": 24,
+      "line": 2,
+      "anchor": "middle"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        720,
+        310.0
+       ],
+       [
+        810,
+        310.0
+       ],
+       [
+        810,
+        400.0
+       ],
+       [
+        720,
+        400.0
+       ]
+      ],
+      "fill": "#4fd1ff99",
+      "stroke": "#4fd1ff",
+      "line": 2,
+      "op": 1
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        720,
+        100
+       ],
+       [
+        810,
+        100
+       ],
+       [
+        810,
+        310.0
+       ],
+       [
+        720,
+        310.0
+       ]
+      ],
+      "fill": "#ffa65799",
+      "stroke": "#ffa657",
+      "line": 2,
+      "op": 1
+     },
+     {
+      "k": "text",
+      "x": 765,
+      "y": 440,
+      "t": "gen 5",
+      "color": "#e8ecff",
+      "size": 24,
+      "line": 2,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 845,
+      "y": 360,
+      "t": "p: A",
+      "color": "#4fd1ff",
+      "size": 26,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 845,
+      "y": 140,
+      "t": "q: a",
+      "color": "#ffa657",
+      "size": 26,
+      "line": 1,
+      "anchor": "start"
+     },
+     {
+      "k": "text",
+      "x": 345,
+      "y": 70,
+      "t": "equilibrium",
+      "color": "#7ee787",
+      "size": 26,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 720,
+      "y": 70,
+      "t": "frequencies shift",
+      "color": "#ff6b6b",
+      "size": 26,
+      "line": 2,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "p + q = 1",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "Shift = evolution",
+      "line": 2,
+      "color": "#ff6b6b"
+     }
+    ],
+    "view": [
+     1000,
+     460
+    ]
+   },
+   "lines": [
+    {
+     "say": "In equilibrium, the allele frequencies stay the same in every generation.",
+     "show": "Frequencies *stay put*"
+    },
+    {
+     "say": "Here, p and q together always make one whole.",
+     "show": "p and q make *one*"
+    },
+    {
+     "say": "When the measured frequencies differ from the expected values, the difference shows the extent of evolutionary change. A disturbed Hardy-Weinberg equilibrium, a change in allele frequencies, is read as evolution.",
+     "show": "Change = *evolution*",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Five forces on the gene pool",
+   "data": {
+    "headers": [
+     "Factor",
+     "What happens"
+    ],
+    "rows": [
+     [
+      "Gene flow",
+      "alleles move with migrants"
+     ],
+     [
+      "Genetic drift",
+      "frequencies change by chance"
+     ],
+     [
+      "Mutation",
+      "new alleles arise"
+     ],
+     [
+      "Recombination",
+      "new mixes in gametogenesis"
+     ],
+     [
+      "Natural selection",
+      "fitter leave more progeny"
+     ]
+    ],
+    "rowLines": [
+     1,
+     1,
+     1,
+     2,
+     2
+    ]
+   },
+   "lines": [
+    {
+     "say": "Five factors are known to affect Hardy-Weinberg equilibrium.",
+     "show": "Five *factors*",
+     "tone": "key"
+    },
+    {
+     "say": "They are gene migration, or gene flow; genetic drift; and mutation.",
+     "show": "Flow, drift, *mutation*"
+    },
+    {
+     "say": "The last two are genetic recombination and natural selection. Variation from mutation, from recombination during gametogenesis, from gene flow or from genetic drift changes allele frequencies in future generations.",
+     "show": "Recombination, *selection*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Migrants and founders",
+   "data": {
+    "items": [
+     {
+      "k": "poly",
+      "pts": [
+       [
+        450.0,
+        230.0
+       ],
+       [
+        447.5,
+        251.9
+       ],
+       [
+        440.2,
+        273.3
+       ],
+       [
+        428.2,
+        293.6
+       ],
+       [
+        411.8,
+        312.3
+       ],
+       [
+        391.4,
+        329.0
+       ],
+       [
+        367.6,
+        343.3
+       ],
+       [
+        340.8,
+        354.7
+       ],
+       [
+        311.8,
+        363.1
+       ],
+       [
+        281.3,
+        368.3
+       ],
+       [
+        250.0,
+        370.0
+       ],
+       [
+        218.7,
+        368.3
+       ],
+       [
+        188.2,
+        363.1
+       ],
+       [
+        159.2,
+        354.7
+       ],
+       [
+        132.4,
+        343.3
+       ],
+       [
+        108.6,
+        329.0
+       ],
+       [
+        88.2,
+        312.3
+       ],
+       [
+        71.8,
+        293.6
+       ],
+       [
+        59.8,
+        273.3
+       ],
+       [
+        52.5,
+        251.9
+       ],
+       [
+        50.0,
+        230.0
+       ],
+       [
+        52.5,
+        208.1
+       ],
+       [
+        59.8,
+        186.7
+       ],
+       [
+        71.8,
+        166.4
+       ],
+       [
+        88.2,
+        147.7
+       ],
+       [
+        108.6,
+        131.0
+       ],
+       [
+        132.4,
+        116.7
+       ],
+       [
+        159.2,
+        105.3
+       ],
+       [
+        188.2,
+        96.9
+       ],
+       [
+        218.7,
+        91.7
+       ],
+       [
+        250.0,
+        90.0
+       ],
+       [
+        281.3,
+        91.7
+       ],
+       [
+        311.8,
+        96.9
+       ],
+       [
+        340.8,
+        105.3
+       ],
+       [
+        367.6,
+        116.7
+       ],
+       [
+        391.4,
+        131.0
+       ],
+       [
+        411.8,
+        147.7
+       ],
+       [
+        428.2,
+        166.4
+       ],
+       [
+        440.2,
+        186.7
+       ],
+       [
+        447.5,
+        208.1
+       ]
+      ],
+      "fill": "#b9c3ff11",
+      "stroke": "#b9c3ff",
+      "line": 0,
+      "op": 1
+     },
+     {
+      "k": "dot",
+      "x": 140,
+      "y": 170,
+      "r": 13,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 200,
+      "y": 140,
+      "r": 13,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 260,
+      "y": 160,
+      "r": 13,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 330,
+      "y": 180,
+      "r": 13,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 380,
+      "y": 220,
+      "r": 13,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 120,
+      "y": 240,
+      "r": 13,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 190,
+      "y": 220,
+      "r": 13,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 250,
+      "y": 250,
+      "r": 13,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 320,
+      "y": 260,
+      "r": 13,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 170,
+      "y": 300,
+      "r": 13,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 240,
+      "y": 320,
+      "r": 13,
+      "color": "#ffa657",
+      "line": 0
+     },
+     {
+      "k": "dot",
+      "x": 300,
+      "y": 310,
+      "r": 13,
+      "color": "#4fd1ff",
+      "line": 0
+     },
+     {
+      "k": "text",
+      "x": 250,
+      "y": 410,
+      "t": "original population",
+      "color": "#e8ecff",
+      "size": 26,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "ray",
+      "pts": [
+       [
+        470,
+        230
+       ],
+       [
+        620,
+        230
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 1,
+      "w": 5
+     },
+     {
+      "k": "text",
+      "x": 545,
+      "y": 190,
+      "t": "a few move",
+      "color": "#ffcc33",
+      "size": 24,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "poly",
+      "pts": [
+       [
+        890.0,
+        230.0
+       ],
+       [
+        888.6,
+        244.1
+       ],
+       [
+        884.6,
+        257.8
+       ],
+       [
+        878.0,
+        270.9
+       ],
+       [
+        869.0,
+        282.9
+       ],
+       [
+        857.8,
+        293.6
+       ],
+       [
+        844.7,
+        302.8
+       ],
+       [
+        829.9,
+        310.2
+       ],
+       [
+        814.0,
+        315.6
+       ],
+       [
+        797.2,
+        318.9
+       ],
+       [
+        780.0,
+        320.0
+       ],
+       [
+        762.8,
+        318.9
+       ],
+       [
+        746.0,
+        315.6
+       ],
+       [
+        730.1,
+        310.2
+       ],
+       [
+        715.3,
+        302.8
+       ],
+       [
+        702.2,
+        293.6
+       ],
+       [
+        691.0,
+        282.9
+       ],
+       [
+        682.0,
+        270.9
+       ],
+       [
+        675.4,
+        257.8
+       ],
+       [
+        671.4,
+        244.1
+       ],
+       [
+        670.0,
+        230.0
+       ],
+       [
+        671.4,
+        215.9
+       ],
+       [
+        675.4,
+        202.2
+       ],
+       [
+        682.0,
+        189.1
+       ],
+       [
+        691.0,
+        177.1
+       ],
+       [
+        702.2,
+        166.4
+       ],
+       [
+        715.3,
+        157.2
+       ],
+       [
+        730.1,
+        149.8
+       ],
+       [
+        746.0,
+        144.4
+       ],
+       [
+        762.8,
+        141.1
+       ],
+       [
+        780.0,
+        140.0
+       ],
+       [
+        797.2,
+        141.1
+       ],
+       [
+        814.0,
+        144.4
+       ],
+       [
+        829.9,
+        149.8
+       ],
+       [
+        844.7,
+        157.2
+       ],
+       [
+        857.8,
+        166.4
+       ],
+       [
+        869.0,
+        177.1
+       ],
+       [
+        878.0,
+        189.1
+       ],
+       [
+        884.6,
+        202.2
+       ],
+       [
+        888.6,
+        215.9
+       ]
+      ],
+      "fill": "#7ee78711",
+      "stroke": "#7ee787",
+      "line": 1,
+      "op": 1
+     },
+     {
+      "k": "dot",
+      "x": 740,
+      "y": 200,
+      "r": 13,
+      "color": "#ffa657",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 800,
+      "y": 190,
+      "r": 13,
+      "color": "#ffa657",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 760,
+      "y": 260,
+      "r": 13,
+      "color": "#ffa657",
+      "line": 1
+     },
+     {
+      "k": "dot",
+      "x": 830,
+      "y": 245,
+      "r": 13,
+      "color": "#4fd1ff",
+      "line": 1
+     },
+     {
+      "k": "text",
+      "x": 780,
+      "y": 360,
+      "t": "founders",
+      "color": "#7ee787",
+      "size": 28,
+      "line": 2,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 780,
+      "y": 405,
+      "t": "new allele frequencies",
+      "color": "#b9c3ff",
+      "size": 24,
+      "line": 2,
+      "anchor": "middle"
+     }
+    ],
+    "tags": [
+     {
+      "t": "Gene flow: migration again and again",
+      "line": 0,
+      "color": "#4fd1ff"
+     },
+     {
+      "t": "Chance change: genetic drift",
+      "line": 1,
+      "color": "#ffcc33"
+     },
+     {
+      "t": "Founder effect",
+      "line": 2,
+      "color": "#7ee787"
+     }
+    ],
+    "view": [
+     1000,
+     440
+    ]
+   },
+   "lines": [
+    {
+     "say": "When a section of a population migrates to another place and population, gene frequencies change in both the original and the new population. New alleles are added to one and lost from the other. If such migration happens many times, there is gene flow.",
+     "show": "Migration: *gene flow*"
+    },
+    {
+     "say": "If the same kind of change happens by chance, it is called genetic drift.",
+     "show": "By chance: *genetic drift*",
+     "tone": "key"
+    },
+    {
+     "say": "Sometimes the allele frequencies in the new sample are so different that it becomes a different species. The drifted group become the founders, and this is called the founder effect.",
+     "show": "*Founder effect*"
+    }
+   ]
+  },
+  {
+   "type": "optics",
+   "title": "Three ways selection acts",
+   "data": {
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        40,
+        330
+       ],
+       [
+        320,
+        330
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 0,
+      "dash": false,
+      "w": 3
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        40.0,
+        327.4
+       ],
+       [
+        44.7,
+        326.5
+       ],
+       [
+        49.3,
+        325.4
+       ],
+       [
+        54.0,
+        324.0
+       ],
+       [
+        58.7,
+        322.2
+       ],
+       [
+        63.3,
+        320.1
+       ],
+       [
+        68.0,
+        317.4
+       ],
+       [
+        72.7,
+        314.3
+       ],
+       [
+        77.3,
+        310.5
+       ],
+       [
+        82.0,
+        306.0
+       ],
+       [
+        86.7,
+        300.7
+       ],
+       [
+        91.3,
+        294.7
+       ],
+       [
+        96.0,
+        287.9
+       ],
+       [
+        100.7,
+        280.1
+       ],
+       [
+        105.3,
+        271.6
+       ],
+       [
+        110.0,
+        262.2
+       ],
+       [
+        114.7,
+        252.0
+       ],
+       [
+        119.3,
+        241.2
+       ],
+       [
+        124.0,
+        229.9
+       ],
+       [
+        128.7,
+        218.2
+       ],
+       [
+        133.3,
+        206.3
+       ],
+       [
+        138.0,
+        194.5
+       ],
+       [
+        142.7,
+        183.0
+       ],
+       [
+        147.3,
+        172.0
+       ],
+       [
+        152.0,
+        161.8
+       ],
+       [
+        156.7,
+        152.6
+       ],
+       [
+        161.3,
+        144.8
+       ],
+       [
+        166.0,
+        138.5
+       ],
+       [
+        170.7,
+        133.8
+       ],
+       [
+        175.3,
+        131.0
+       ],
+       [
+        180.0,
+        130.0
+       ],
+       [
+        184.7,
+        131.0
+       ],
+       [
+        189.3,
+        133.8
+       ],
+       [
+        194.0,
+        138.5
+       ],
+       [
+        198.7,
+        144.8
+       ],
+       [
+        203.3,
+        152.6
+       ],
+       [
+        208.0,
+        161.8
+       ],
+       [
+        212.7,
+        172.0
+       ],
+       [
+        217.3,
+        183.0
+       ],
+       [
+        222.0,
+        194.5
+       ],
+       [
+        226.7,
+        206.3
+       ],
+       [
+        231.3,
+        218.2
+       ],
+       [
+        236.0,
+        229.9
+       ],
+       [
+        240.7,
+        241.2
+       ],
+       [
+        245.3,
+        252.0
+       ],
+       [
+        250.0,
+        262.2
+       ],
+       [
+        254.7,
+        271.6
+       ],
+       [
+        259.3,
+        280.1
+       ],
+       [
+        264.0,
+        287.9
+       ],
+       [
+        268.7,
+        294.7
+       ],
+       [
+        273.3,
+        300.7
+       ],
+       [
+        278.0,
+        306.0
+       ],
+       [
+        282.7,
+        310.5
+       ],
+       [
+        287.3,
+        314.3
+       ],
+       [
+        292.0,
+        317.4
+       ],
+       [
+        296.7,
+        320.1
+       ],
+       [
+        301.3,
+        322.2
+       ],
+       [
+        306.0,
+        324.0
+       ],
+       [
+        310.7,
+        325.4
+       ],
+       [
+        315.3,
+        326.5
+       ],
+       [
+        320.0,
+        327.4
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 0,
+      "w": 3,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        40.0,
+        330.0
+       ],
+       [
+        44.7,
+        330.0
+       ],
+       [
+        49.3,
+        330.0
+       ],
+       [
+        54.0,
+        330.0
+       ],
+       [
+        58.7,
+        330.0
+       ],
+       [
+        63.3,
+        330.0
+       ],
+       [
+        68.0,
+        330.0
+       ],
+       [
+        72.7,
+        330.0
+       ],
+       [
+        77.3,
+        329.9
+       ],
+       [
+        82.0,
+        329.9
+       ],
+       [
+        86.7,
+        329.8
+       ],
+       [
+        91.3,
+        329.5
+       ],
+       [
+        96.0,
+        329.1
+       ],
+       [
+        100.7,
+        328.4
+       ],
+       [
+        105.3,
+        327.1
+       ],
+       [
+        110.0,
+        325.1
+       ],
+       [
+        114.7,
+        322.0
+       ],
+       [
+        119.3,
+        317.3
+       ],
+       [
+        124.0,
+        310.5
+       ],
+       [
+        128.7,
+        301.1
+       ],
+       [
+        133.3,
+        288.6
+       ],
+       [
+        138.0,
+        272.6
+       ],
+       [
+        142.7,
+        253.2
+       ],
+       [
+        147.3,
+        230.7
+       ],
+       [
+        152.0,
+        205.9
+       ],
+       [
+        156.7,
+        180.2
+       ],
+       [
+        161.3,
+        155.2
+       ],
+       [
+        166.0,
+        132.9
+       ],
+       [
+        170.7,
+        115.2
+       ],
+       [
+        175.3,
+        103.9
+       ],
+       [
+        180.0,
+        100.0
+       ],
+       [
+        184.7,
+        103.9
+       ],
+       [
+        189.3,
+        115.2
+       ],
+       [
+        194.0,
+        132.9
+       ],
+       [
+        198.7,
+        155.2
+       ],
+       [
+        203.3,
+        180.2
+       ],
+       [
+        208.0,
+        205.9
+       ],
+       [
+        212.7,
+        230.7
+       ],
+       [
+        217.3,
+        253.2
+       ],
+       [
+        222.0,
+        272.6
+       ],
+       [
+        226.7,
+        288.6
+       ],
+       [
+        231.3,
+        301.1
+       ],
+       [
+        236.0,
+        310.5
+       ],
+       [
+        240.7,
+        317.3
+       ],
+       [
+        245.3,
+        322.0
+       ],
+       [
+        250.0,
+        325.1
+       ],
+       [
+        254.7,
+        327.1
+       ],
+       [
+        259.3,
+        328.4
+       ],
+       [
+        264.0,
+        329.1
+       ],
+       [
+        268.7,
+        329.5
+       ],
+       [
+        273.3,
+        329.8
+       ],
+       [
+        278.0,
+        329.9
+       ],
+       [
+        282.7,
+        329.9
+       ],
+       [
+        287.3,
+        330.0
+       ],
+       [
+        292.0,
+        330.0
+       ],
+       [
+        296.7,
+        330.0
+       ],
+       [
+        301.3,
+        330.0
+       ],
+       [
+        306.0,
+        330.0
+       ],
+       [
+        310.7,
+        330.0
+       ],
+       [
+        315.3,
+        330.0
+       ],
+       [
+        320.0,
+        330.0
+       ]
+      ],
+      "color": "#4fd1ff",
+      "line": 0,
+      "w": 5,
+      "dash": false
+     },
+     {
+      "k": "text",
+      "x": 180.0,
+      "y": 390,
+      "t": "stabilising",
+      "color": "#4fd1ff",
+      "size": 28,
+      "line": 0,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        360,
+        330
+       ],
+       [
+        640,
+        330
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 1,
+      "dash": false,
+      "w": 3
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        360.0,
+        327.4
+       ],
+       [
+        364.7,
+        326.5
+       ],
+       [
+        369.3,
+        325.4
+       ],
+       [
+        374.0,
+        324.0
+       ],
+       [
+        378.7,
+        322.2
+       ],
+       [
+        383.3,
+        320.1
+       ],
+       [
+        388.0,
+        317.4
+       ],
+       [
+        392.7,
+        314.3
+       ],
+       [
+        397.3,
+        310.5
+       ],
+       [
+        402.0,
+        306.0
+       ],
+       [
+        406.7,
+        300.7
+       ],
+       [
+        411.3,
+        294.7
+       ],
+       [
+        416.0,
+        287.9
+       ],
+       [
+        420.7,
+        280.1
+       ],
+       [
+        425.3,
+        271.6
+       ],
+       [
+        430.0,
+        262.2
+       ],
+       [
+        434.7,
+        252.0
+       ],
+       [
+        439.3,
+        241.2
+       ],
+       [
+        444.0,
+        229.9
+       ],
+       [
+        448.7,
+        218.2
+       ],
+       [
+        453.3,
+        206.3
+       ],
+       [
+        458.0,
+        194.5
+       ],
+       [
+        462.7,
+        183.0
+       ],
+       [
+        467.3,
+        172.0
+       ],
+       [
+        472.0,
+        161.8
+       ],
+       [
+        476.7,
+        152.6
+       ],
+       [
+        481.3,
+        144.8
+       ],
+       [
+        486.0,
+        138.5
+       ],
+       [
+        490.7,
+        133.8
+       ],
+       [
+        495.3,
+        131.0
+       ],
+       [
+        500.0,
+        130.0
+       ],
+       [
+        504.7,
+        131.0
+       ],
+       [
+        509.3,
+        133.8
+       ],
+       [
+        514.0,
+        138.5
+       ],
+       [
+        518.7,
+        144.8
+       ],
+       [
+        523.3,
+        152.6
+       ],
+       [
+        528.0,
+        161.8
+       ],
+       [
+        532.7,
+        172.0
+       ],
+       [
+        537.3,
+        183.0
+       ],
+       [
+        542.0,
+        194.5
+       ],
+       [
+        546.7,
+        206.3
+       ],
+       [
+        551.3,
+        218.2
+       ],
+       [
+        556.0,
+        229.9
+       ],
+       [
+        560.7,
+        241.2
+       ],
+       [
+        565.3,
+        252.0
+       ],
+       [
+        570.0,
+        262.2
+       ],
+       [
+        574.7,
+        271.6
+       ],
+       [
+        579.3,
+        280.1
+       ],
+       [
+        584.0,
+        287.9
+       ],
+       [
+        588.7,
+        294.7
+       ],
+       [
+        593.3,
+        300.7
+       ],
+       [
+        598.0,
+        306.0
+       ],
+       [
+        602.7,
+        310.5
+       ],
+       [
+        607.3,
+        314.3
+       ],
+       [
+        612.0,
+        317.4
+       ],
+       [
+        616.7,
+        320.1
+       ],
+       [
+        621.3,
+        322.2
+       ],
+       [
+        626.0,
+        324.0
+       ],
+       [
+        630.7,
+        325.4
+       ],
+       [
+        635.3,
+        326.5
+       ],
+       [
+        640.0,
+        327.4
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 1,
+      "w": 3,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        360.0,
+        330.0
+       ],
+       [
+        364.7,
+        330.0
+       ],
+       [
+        369.3,
+        330.0
+       ],
+       [
+        374.0,
+        330.0
+       ],
+       [
+        378.7,
+        329.9
+       ],
+       [
+        383.3,
+        329.9
+       ],
+       [
+        388.0,
+        329.9
+       ],
+       [
+        392.7,
+        329.8
+       ],
+       [
+        397.3,
+        329.7
+       ],
+       [
+        402.0,
+        329.6
+       ],
+       [
+        406.7,
+        329.3
+       ],
+       [
+        411.3,
+        329.0
+       ],
+       [
+        416.0,
+        328.6
+       ],
+       [
+        420.7,
+        328.1
+       ],
+       [
+        425.3,
+        327.3
+       ],
+       [
+        430.0,
+        326.2
+       ],
+       [
+        434.7,
+        324.8
+       ],
+       [
+        439.3,
+        323.0
+       ],
+       [
+        444.0,
+        320.7
+       ],
+       [
+        448.7,
+        317.8
+       ],
+       [
+        453.3,
+        314.1
+       ],
+       [
+        458.0,
+        309.5
+       ],
+       [
+        462.7,
+        304.0
+       ],
+       [
+        467.3,
+        297.5
+       ],
+       [
+        472.0,
+        289.7
+       ],
+       [
+        476.7,
+        280.7
+       ],
+       [
+        481.3,
+        270.5
+       ],
+       [
+        486.0,
+        259.0
+       ],
+       [
+        490.7,
+        246.3
+       ],
+       [
+        495.3,
+        232.6
+       ],
+       [
+        500.0,
+        218.0
+       ],
+       [
+        504.7,
+        202.8
+       ],
+       [
+        509.3,
+        187.4
+       ],
+       [
+        514.0,
+        172.0
+       ],
+       [
+        518.7,
+        157.1
+       ],
+       [
+        523.3,
+        143.1
+       ],
+       [
+        528.0,
+        130.4
+       ],
+       [
+        532.7,
+        119.6
+       ],
+       [
+        537.3,
+        110.8
+       ],
+       [
+        542.0,
+        104.5
+       ],
+       [
+        546.7,
+        100.9
+       ],
+       [
+        551.3,
+        100.0
+       ],
+       [
+        556.0,
+        102.0
+       ],
+       [
+        560.7,
+        106.7
+       ],
+       [
+        565.3,
+        114.0
+       ],
+       [
+        570.0,
+        123.7
+       ],
+       [
+        574.7,
+        135.3
+       ],
+       [
+        579.3,
+        148.5
+       ],
+       [
+        584.0,
+        162.9
+       ],
+       [
+        588.7,
+        178.1
+       ],
+       [
+        593.3,
+        193.6
+       ],
+       [
+        598.0,
+        209.0
+       ],
+       [
+        602.7,
+        223.9
+       ],
+       [
+        607.3,
+        238.2
+       ],
+       [
+        612.0,
+        251.5
+       ],
+       [
+        616.7,
+        263.7
+       ],
+       [
+        621.3,
+        274.7
+       ],
+       [
+        626.0,
+        284.5
+       ],
+       [
+        630.7,
+        293.0
+       ],
+       [
+        635.3,
+        300.2
+       ],
+       [
+        640.0,
+        306.4
+       ]
+      ],
+      "color": "#ffa657",
+      "line": 1,
+      "w": 5,
+      "dash": false
+     },
+     {
+      "k": "text",
+      "x": 500.0,
+      "y": 390,
+      "t": "directional",
+      "color": "#ffa657",
+      "size": 28,
+      "line": 1,
+      "anchor": "middle"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        680,
+        330
+       ],
+       [
+        960,
+        330
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 2,
+      "dash": false,
+      "w": 3
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        680.0,
+        327.4
+       ],
+       [
+        684.7,
+        326.5
+       ],
+       [
+        689.3,
+        325.4
+       ],
+       [
+        694.0,
+        324.0
+       ],
+       [
+        698.7,
+        322.2
+       ],
+       [
+        703.3,
+        320.1
+       ],
+       [
+        708.0,
+        317.4
+       ],
+       [
+        712.7,
+        314.3
+       ],
+       [
+        717.3,
+        310.5
+       ],
+       [
+        722.0,
+        306.0
+       ],
+       [
+        726.7,
+        300.7
+       ],
+       [
+        731.3,
+        294.7
+       ],
+       [
+        736.0,
+        287.9
+       ],
+       [
+        740.7,
+        280.1
+       ],
+       [
+        745.3,
+        271.6
+       ],
+       [
+        750.0,
+        262.2
+       ],
+       [
+        754.7,
+        252.0
+       ],
+       [
+        759.3,
+        241.2
+       ],
+       [
+        764.0,
+        229.9
+       ],
+       [
+        768.7,
+        218.2
+       ],
+       [
+        773.3,
+        206.3
+       ],
+       [
+        778.0,
+        194.5
+       ],
+       [
+        782.7,
+        183.0
+       ],
+       [
+        787.3,
+        172.0
+       ],
+       [
+        792.0,
+        161.8
+       ],
+       [
+        796.7,
+        152.6
+       ],
+       [
+        801.3,
+        144.8
+       ],
+       [
+        806.0,
+        138.5
+       ],
+       [
+        810.7,
+        133.8
+       ],
+       [
+        815.3,
+        131.0
+       ],
+       [
+        820.0,
+        130.0
+       ],
+       [
+        824.7,
+        131.0
+       ],
+       [
+        829.3,
+        133.8
+       ],
+       [
+        834.0,
+        138.5
+       ],
+       [
+        838.7,
+        144.8
+       ],
+       [
+        843.3,
+        152.6
+       ],
+       [
+        848.0,
+        161.8
+       ],
+       [
+        852.7,
+        172.0
+       ],
+       [
+        857.3,
+        183.0
+       ],
+       [
+        862.0,
+        194.5
+       ],
+       [
+        866.7,
+        206.3
+       ],
+       [
+        871.3,
+        218.2
+       ],
+       [
+        876.0,
+        229.9
+       ],
+       [
+        880.7,
+        241.2
+       ],
+       [
+        885.3,
+        252.0
+       ],
+       [
+        890.0,
+        262.2
+       ],
+       [
+        894.7,
+        271.6
+       ],
+       [
+        899.3,
+        280.1
+       ],
+       [
+        904.0,
+        287.9
+       ],
+       [
+        908.7,
+        294.7
+       ],
+       [
+        913.3,
+        300.7
+       ],
+       [
+        918.0,
+        306.0
+       ],
+       [
+        922.7,
+        310.5
+       ],
+       [
+        927.3,
+        314.3
+       ],
+       [
+        932.0,
+        317.4
+       ],
+       [
+        936.7,
+        320.1
+       ],
+       [
+        941.3,
+        322.2
+       ],
+       [
+        946.0,
+        324.0
+       ],
+       [
+        950.7,
+        325.4
+       ],
+       [
+        955.3,
+        326.5
+       ],
+       [
+        960.0,
+        327.4
+       ]
+      ],
+      "color": "#b9c3ff",
+      "line": 2,
+      "w": 3,
+      "dash": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        680.0,
+        310.5
+       ],
+       [
+        684.7,
+        301.1
+       ],
+       [
+        689.3,
+        288.6
+       ],
+       [
+        694.0,
+        272.6
+       ],
+       [
+        698.7,
+        253.2
+       ],
+       [
+        703.3,
+        230.7
+       ],
+       [
+        708.0,
+        205.9
+       ],
+       [
+        712.7,
+        180.2
+       ],
+       [
+        717.3,
+        155.2
+       ],
+       [
+        722.0,
+        132.9
+       ],
+       [
+        726.7,
+        115.2
+       ],
+       [
+        731.3,
+        103.9
+       ],
+       [
+        736.0,
+        100.0
+       ],
+       [
+        740.7,
+        103.9
+       ],
+       [
+        745.3,
+        115.2
+       ],
+       [
+        750.0,
+        132.9
+       ],
+       [
+        754.7,
+        155.2
+       ],
+       [
+        759.3,
+        180.2
+       ],
+       [
+        764.0,
+        205.9
+       ],
+       [
+        768.7,
+        230.7
+       ],
+       [
+        773.3,
+        253.2
+       ],
+       [
+        778.0,
+        272.6
+       ],
+       [
+        782.7,
+        288.6
+       ],
+       [
+        787.3,
+        301.1
+       ],
+       [
+        792.0,
+        310.5
+       ],
+       [
+        796.7,
+        317.3
+       ],
+       [
+        801.3,
+        322.0
+       ],
+       [
+        806.0,
+        325.0
+       ],
+       [
+        810.7,
+        326.9
+       ],
+       [
+        815.3,
+        327.9
+       ],
+       [
+        820.0,
+        328.2
+       ],
+       [
+        824.7,
+        327.9
+       ],
+       [
+        829.3,
+        326.9
+       ],
+       [
+        834.0,
+        325.0
+       ],
+       [
+        838.7,
+        322.0
+       ],
+       [
+        843.3,
+        317.3
+       ],
+       [
+        848.0,
+        310.5
+       ],
+       [
+        852.7,
+        301.1
+       ],
+       [
+        857.3,
+        288.6
+       ],
+       [
+        862.0,
+        272.6
+       ],
+       [
+        866.7,
+        253.2
+       ],
+       [
+        871.3,
+        230.7
+       ],
+       [
+        876.0,
+        205.9
+       ],
+       [
+        880.7,
+        180.2
+       ],
+       [
+        885.3,
+        155.2
+       ],
+       [
+        890.0,
+        132.9
+       ],
+       [
+        894.7,
+        115.2
+       ],
+       [
+        899.3,
+        103.9
+       ],
+       [
+        904.0,
+        100.0
+       ],
+       [
+        908.7,
+        103.9
+       ],
+       [
+        913.3,
+        115.2
+       ],
+       [
+        918.0,
+        132.9
+       ],
+       [
+        922.7,
+        155.2
+       ],
+       [
+        927.3,
+        180.2
+       ],
+       [
+        932.0,
+        205.9
+       ],
+       [
+        936.7,
+        230.7
+       ],
+       [
+        941.3,
+        253.2
+       ],
+       [
+        946.0,
+        272.6
+       ],
+       [
+        950.7,
+        288.6
+       ],
+       [
+        955.3,
+        301.1
+       ],
+       [
+        960.0,
+        310.5
+       ]
+      ],
+      "color": "#b48cff",
+      "line": 2,
+      "w": 5,
+      "dash": false
+     },
+     {
+      "k": "text",
+      "x": 820.0,
+      "y": 390,
+      "t": "disruptive",
+      "color": "#b48cff",
+      "size": 28,
+      "line": 2,
+      "anchor": "middle"
+     },
+     {
+      "k": "text",
+      "x": 500,
+      "y": 450,
+      "t": "dashed: before selection",
+      "color": "#b9c3ff",
+      "size": 24,
+      "line": 0,
+      "anchor": "middle"
+     }
+    ],
+    "view": [
+     1000,
+     470
+    ]
+   },
+   "lines": [
+    {
+     "say": "Microbial experiments show that when pre-existing advantageous mutations are selected, new phenotypes appear, and over a few generations, new species. Natural selection can act in three ways. Stabilising selection: more individuals take the mean character value.",
+     "show": "*Stabilising*: the mean"
+    },
+    {
+     "say": "Directional selection: more individuals take a value other than the mean, so the curve moves.",
+     "show": "*Directional*: curve moves"
+    },
+    {
+     "say": "Disruptive selection: more individuals take the extreme values at both ends of the curve.",
+     "show": "*Disruptive*: both ends",
+     "tone": "key"
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Quick recap",
+   "data": {
+    "bullets": [
+     "Fitness is inherited",
+     "De Vries: mutation, saltation",
+     "p² + 2pq + q² = 1",
+     "Five factors disturb the balance",
+     "Stabilising, directional, disruptive"
+    ],
+    "bulletLines": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "lines": [
+    {
+     "say": "In short: fitness is inherited, and nature selects the fitter. De Vries added mutation and saltation. The Hardy-Weinberg principle, p squared plus two p q plus q squared equals one, describes a population that is not evolving. Gene flow, genetic drift, mutation, recombination and natural selection disturb it, and selection may be stabilising, directional or disruptive.",
+     "show": "Mechanism, *in a nutshell*",
+     "tone": "quick"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Until next time!",
+   "lines": [
+    {
+     "say": "Next, we travel through geological time, and follow the story of human evolution.",
+     "show": "Next: *human evolution*"
+    },
+    {
+     "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+     "show": "Next topic? *Comment below!*",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}
