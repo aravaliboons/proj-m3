@@ -45,6 +45,7 @@ if ($LASTEXITCODE -ne 0) { "RELEASE CREATE FAILED"; exit 1 }
 & $gh release upload $tag --repo $repo @files --clobber
 if ($LASTEXITCODE -ne 0) { "RELEASE UPLOAD FAILED"; & $gh release delete $tag --repo $repo --yes --cleanup-tag; exit 1 }
 & $gh workflow run compress.yml --repo $repo -f "ids=$($Ids -join ' ')" -f "height=$Height" -f "tag=$tag"
+$env:CTAG = "Compress $tag"
 $runId = $null
 for ($i = 0; $i -lt 20 -and -not $runId; $i++) {
   Start-Sleep 6
