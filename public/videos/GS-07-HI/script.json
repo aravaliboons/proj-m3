@@ -1,0 +1,866 @@
+{
+  "id": "GS-07-HI",
+  "format": "long",
+  "title": "घूमती dancer हाथ समेटते ही तेज़ क्यों घूमने लगती है?",
+  "sources": [
+    "NCERT Class 11 Physics Part 1, Systems of Particles and Rotational Motion (keph106, Reprint 2026-27), Moment of inertia: I = sum of m r^2; rotational analogue of mass; measure of rotational inertia, resists change in rotational motion; depends on the distribution of mass about the axis (not fixed like mass); pair of masses M/2 at l/2 on a light rod: I = M l^2 / 4 (so doubling the distance gives four times I); flywheel in steam and automobile engines has a large moment of inertia, resists sudden increase or decrease of speed, allows gradual change, smooth ride",
+    "Same chapter, Conservation of angular momentum (rotation about a fixed axis): if the external torque is zero, L = I omega = constant; swivel chair activity: arms folded, feet off the ground, friend spins the chair; stretching the arms horizontally reduces the angular speed; bringing the arms closer increases it again (stretching arms increases I, so omega decreases); a circus acrobat and a diver take advantage of this principle; skaters and classical Indian or western dancers performing a pirouette on the toes of one foot display mastery over it",
+    "Same chapter, end exercises: child at the centre of a frictionless turntable with arms outstretched at 40 rev/min folds his hands, reducing his moment of inertia to 2/5 of the initial value: new angular speed = 40 x 5/2 = 100 rev/min (simple arithmetic from I omega = constant)"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "The spinning secret",
+      "data": {
+        "emoji": "💃"
+      },
+      "lines": [
+        {
+          "say": "एक dancer एक पैर के पंजों पर घूम रही है, बाँहें फैलाए, धीरे-धीरे। वो बाँहें अंदर खींचती है, और अचानक बहुत तेज़ घूमने लगती है। किसी ने उसे छुआ तक नहीं। तो ये extra घुमाव आया कहाँ से?",
+          "show": "Arms in… *suddenly faster!*",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! आज हम घूमने का ये राज़ खोलेंगे, और आप इसे ख़ुद swivel chair पर test भी कर सकते हो।",
+          "show": "Test it *on a chair*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Try it on a swivel chair",
+      "data": {
+        "view": [
+          1000,
+          500
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 270,
+            "cy": 250,
+            "r": 45,
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 270,
+            "cy": 250,
+            "r": 20.2,
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                204.2,
+                273.9
+              ],
+              [
+                335.8,
+                226.1
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 7,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 204.2,
+            "y": 273.9,
+            "r": 11,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 335.8,
+            "y": 226.1,
+            "r": 11,
+            "color": "#e8ecff",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                129.0,
+                198.7
+              ],
+              [
+                202.7,
+                116.0
+              ],
+              [
+                313.0,
+                106.3
+              ],
+              [
+                399.9,
+                175.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                411.0,
+                301.3
+              ],
+              [
+                337.3,
+                384.0
+              ],
+              [
+                227.0,
+                393.7
+              ],
+              [
+                140.1,
+                325.0
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 470,
+            "t": "arms folded: fast",
+            "color": "#ffcc33",
+            "size": 32,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "circle",
+            "cx": 730,
+            "cy": 250,
+            "r": 45,
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "circle",
+            "cx": 730,
+            "cy": 250,
+            "r": 20.2,
+            "color": "#e8ecff",
+            "w": 4,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                551.5,
+                315.0
+              ],
+              [
+                908.5,
+                185.0
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 7,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 551.5,
+            "y": 315.0,
+            "r": 11,
+            "color": "#e8ecff",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 908.5,
+            "y": 185.0,
+            "r": 11,
+            "color": "#e8ecff",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                591.8,
+                85.3
+              ],
+              [
+                668.3,
+                44.0
+              ],
+              [
+                755.0,
+                36.5
+              ],
+              [
+                837.5,
+                63.8
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 730,
+            "y": 470,
+            "t": "arms out: slower",
+            "color": "#4fd1ff",
+            "size": 32,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 270,
+            "y": 40,
+            "t": "arms in again: faster!",
+            "color": "#ffcc33",
+            "size": 32,
+            "anchor": "middle",
+            "line": 2
+          }
+        ],
+        "tags": [
+          {
+            "t": "Seen from above",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "Same spinner, arms stretched: slower",
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Arms back in: faster again",
+            "line": 2
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक swivel chair पर बैठो, यानी ऐसी chair जिसकी seat आराम से घूमती है, बाँहें मोड़कर और पैर ज़मीन से ऊपर। किसी दोस्त से कहो कि आपको तेज़ घुमा दे।",
+          "show": "Arms folded, feet up, *spin!*"
+        },
+        {
+          "say": "घूमते-घूमते अपनी बाँहें दोनों तरफ़ फैला दो। आपका घूमना धीमा हो जाता है!",
+          "show": "Arms out → *slower*"
+        },
+        {
+          "say": "बाँहें वापस अंदर, शरीर के पास लाओ, और आप फिर तेज़ हो जाते हो। Chair को कोई extra धक्का नहीं मिला। तो बदला क्या?",
+          "show": "Arms in → *faster again*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Moment of inertia",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "line",
+            "pts": [
+              [
+                500,
+                30
+              ],
+              [
+                500,
+                450
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 3,
+            "line": 0,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 515,
+            "y": 465,
+            "t": "axis",
+            "color": "#b9c3ff",
+            "size": 28,
+            "anchor": "start",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                380,
+                150
+              ],
+              [
+                620,
+                150
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 380,
+            "y": 150,
+            "r": 22,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "dot",
+            "x": 620,
+            "y": 150,
+            "r": 22,
+            "color": "#4fd1ff",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 560,
+            "y": 125,
+            "t": "r",
+            "color": "#b9c3ff",
+            "size": 30,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 160,
+            "t": "I",
+            "color": "#4fd1ff",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                340
+              ],
+              [
+                740,
+                340
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 260,
+            "y": 340,
+            "r": 22,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "dot",
+            "x": 740,
+            "y": 340,
+            "r": 22,
+            "color": "#ffcc33",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 620,
+            "y": 315,
+            "t": "2r",
+            "color": "#b9c3ff",
+            "size": 30,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 820,
+            "y": 350,
+            "t": "4 × I",
+            "color": "#ffcc33",
+            "size": 40,
+            "anchor": "middle",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "I = sum of (mass × distance²)",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Mass far from the axis counts much more",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "जवाब के लिए एक idea चाहिए: moment of inertia। घूमने में ये वही role निभाता है, जो सीधी line की motion में mass निभाता है। ये बताता है कि कोई body अपने rotation में बदलाव का कितना विरोध करती है।",
+          "show": "Moment of inertia = *spin's 'mass'*",
+          "tone": "key"
+        },
+        {
+          "say": "लेकिन mass की तरह ये fixed नहीं है। ये इस पर निर्भर करता है कि mass, axis के चारों ओर कैसे फैला है। Mass का हर हिस्सा, axis से अपनी दूरी के square जितना गिना जाता है। वही दो masses दुगुनी दूरी पर रखो, तो moment of inertia चार गुना हो जाता है!",
+          "show": "Twice as far → *four times* I",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The law of the spin",
+      "data": {
+        "formula": "I × ω = constant",
+        "terms": [
+          [
+            "I",
+            "moment of inertia"
+          ],
+          [
+            "ω",
+            "angular speed"
+          ],
+          [
+            "Condition",
+            "no external torque"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "अब असली law। जब घूमती body पर कोई बाहरी twist, यानी कोई external torque न लगे, तो उसका angular momentum वही रहता है। Fixed axis पर घूमती body के लिए, angular momentum है moment of inertia गुणा angular speed।",
+          "show": "No torque → *angular momentum fixed*",
+          "tone": "key"
+        },
+        {
+          "say": "तो अगर moment of inertia घटे, तो घुमाव तेज़ होना ही चाहिए। और अगर बढ़े, तो घुमाव धीमा होना चाहिए। यही है conservation of angular momentum।",
+          "show": "I down → *spin up*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Fold your arms, spin faster",
+      "data": {
+        "bars": [
+          {
+            "label": "Arms out",
+            "value": 40,
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "Arms folded",
+            "value": 100,
+            "line": 1,
+            "color": "#ffcc33"
+          }
+        ],
+        "unit": " rev/min",
+        "decimals": 0,
+        "max": 135
+      },
+      "lines": [
+        {
+          "say": "Numbers डालते हैं। एक बच्चा frictionless turntable के बीच में खड़ा है, बाँहें फैलाए, चालीस चक्कर per minute से घूम रहा है।",
+          "show": "Arms out: *40 rev/min*"
+        },
+        {
+          "say": "वो बाँहें मोड़ता है, और उसका moment of inertia पहले का दो-बटा-पाँच रह जाता है। Product वही रहना चाहिए, इसलिए उसका घुमाव सौ चक्कर per minute हो जाता है, ढाई गुना तेज़!",
+          "show": "Arms folded: *100 rev/min*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The dancer's secret",
+      "data": {
+        "view": [
+          1000,
+          480
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 260,
+            "cy": 133.1,
+            "r": 29.7,
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                162.8
+              ],
+              [
+                260,
+                281.6
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                281.6
+              ],
+              [
+                260,
+                440
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                260,
+                281.6
+              ],
+              [
+                312.8,
+                341.0
+              ],
+              [
+                266.6,
+                360.8
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                111.5,
+                182.6
+              ],
+              [
+                260,
+                176.0
+              ],
+              [
+                408.5,
+                182.6
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                100.3,
+                231.9
+              ],
+              [
+                192.7,
+                133.9
+              ],
+              [
+                327.3,
+                133.9
+              ],
+              [
+                419.7,
+                231.9
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 260,
+            "y": 40,
+            "t": "arms out: slower",
+            "color": "#4fd1ff",
+            "size": 32,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "circle",
+            "cx": 740,
+            "cy": 133.1,
+            "r": 29.7,
+            "color": "#e8ecff",
+            "w": 5,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                740,
+                162.8
+              ],
+              [
+                740,
+                281.6
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                740,
+                281.6
+              ],
+              [
+                740,
+                440
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                740,
+                281.6
+              ],
+              [
+                792.8,
+                341.0
+              ],
+              [
+                746.6,
+                360.8
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                713.6,
+                222.2
+              ],
+              [
+                740,
+                176.0
+              ],
+              [
+                766.4,
+                222.2
+              ]
+            ],
+            "color": "#e8ecff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                646.4,
+                273.5
+              ],
+              [
+                697.4,
+                205.1
+              ],
+              [
+                782.6,
+                205.1
+              ],
+              [
+                833.6,
+                273.5
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                863.1,
+                311.7
+              ],
+              [
+                796.1,
+                401.7
+              ],
+              [
+                683.9,
+                401.7
+              ],
+              [
+                616.9,
+                311.7
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 740,
+            "y": 40,
+            "t": "arms in: faster",
+            "color": "#ffcc33",
+            "size": 32,
+            "anchor": "middle",
+            "line": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "Spinning on the toes of one foot",
+            "line": 0,
+            "color": "#b9c3ff"
+          },
+          {
+            "t": "I × ω stays the same",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "बिल्कुल यही है dancer का राज़। Skaters, और classical dancers, Indian हों या western, एक पैर के पंजों पर घूमते हुए, इस principle पर असली महारत दिखाते हैं।",
+          "show": "Pirouette: *mastery of the spin*"
+        },
+        {
+          "say": "बाँहें बाहर: बड़ा moment of inertia, और धीमा घुमाव। बाँहें अंदर: छोटा moment of inertia, और तेज़ घुमाव।",
+          "show": "Arms in → small I → *fast*",
+          "tone": "key"
+        },
+        {
+          "say": "Circus के acrobats और divers भी अपने performances में इसी principle का फ़ायदा उठाते हैं।",
+          "show": "Acrobats and divers *too*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Bonus: the flywheel",
+      "data": {
+        "bullets": [
+          "Flywheel: a disc with a large moment of inertia",
+          "Resists sudden changes in speed",
+          "Gives a smooth, jerk-free ride"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "और एक जगह, जहाँ बड़ा moment of inertia जानबूझकर चाहिए: engines। Steam engines और car engines में बड़े moment of inertia वाली एक disc होती है, जिसे flywheel कहते हैं। ये अचानक तेज़ या धीमा होने का विरोध करती है, ताकि सफ़र smooth रहे, बिना झटकों के।",
+          "show": "Flywheel: *smooth ride*"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "No external torque: I × ω stays constant",
+          "Arms in: mass closer to the axis, smaller I",
+          "Smaller I → faster spin",
+          "Swivel chair, dancers, skaters, divers"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Quick recap। बाहरी torque न हो, तो moment of inertia गुणा घूमने की speed constant रहता है। बाँहें अंदर खींचने से mass, axis के पास आता है, moment of inertia घटता है, और घुमाव तेज़ हो जाता है। इसी तरह dancers और skaters और तेज़ घूमते हैं।",
+          "show": "Mass in → *spin up*",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Thanks for watching!",
+      "lines": [
+        {
+          "say": "Swivel chair वाली trick ख़ुद try करो, ध्यान से, और conservation of angular momentum को काम करते हुए महसूस करो।",
+          "show": "Try the *chair trick*"
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "GS-07-EN"
+}
