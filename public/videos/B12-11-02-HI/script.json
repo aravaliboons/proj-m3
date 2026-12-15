@@ -1,0 +1,2056 @@
+{
+  "id": "B12-11-02-HI",
+  "format": "long",
+  "title": "शतरंज के दानों से Paramecium तक: Growth के J और S Curves",
+  "sources": [
+    "NCERT Biology Class 12, Organisms and Populations (lebo111, Reprint 2026-27), Population Growth: size of a population is not static, changes with time depending on food availability, predation pressure and adverse weather; density fluctuates due to four basic processes: natality and immigration increase density, mortality and emigration decrease it; natality = number of births during a given period added to the initial density; mortality = number of deaths in a given period; immigration = number of individuals of the same species that have come into the habitat from elsewhere during the period; emigration = number of individuals who left the habitat and gone elsewhere; Nt+1 = Nt + [(B + I) - (D + E)]; density increases if B + I is more than D + E; under normal conditions births and deaths are the most important factors, the other two important only under special conditions, e.g. a new habitat being colonised, where immigration may contribute more than birth rates. Growth models: (i) exponential growth: resource (food and space) availability essential; when resources are unlimited each species can realise fully its innate potential to grow in number, as Darwin observed; population grows in an exponential or geometric fashion; per capita birth rate b, per capita death rate d, dN/dt = (b - d) x N; (b - d) = r, dN/dt = rN; r = intrinsic rate of natural increase, a very important parameter for assessing impacts of any biotic or abiotic factor on population growth; r for Norway rat 0.015, flour beetle 0.12; in 1981 r for human population in India 0.0205; to calculate it you need birth and death rates; J-shaped curve when N is plotted against time; integral form Nt = N0 e^rt (Nt density after time t, N0 density at time zero, e base of natural logarithms 2.71828); any species growing exponentially under unlimited resources can reach enormous densities in a short time; Darwin showed even a slow growing animal like elephant could reach enormous numbers in the absence of checks; anecdote: king and minister chess game, one grain on square 1, two on square 2, four on square 3, eight on square 4, doubling until all 64 squares; by half the board the king realised all the wheat of his kingdom would be inadequate; Paramecium starting with one individual, binary fission, doubling every day, 64 days (provided food and space remain unlimited). (ii) Logistic growth: no population in nature has unlimited resources; leads to competition between individuals for limited resources; eventually the 'fittest' individual will survive and reproduce; a habitat has resources to support a maximum possible number beyond which no further growth is possible: nature's carrying capacity (K) for that species in that habitat; a population in a habitat with limited resources shows initially a lag phase, then acceleration and deceleration and finally an asymptote when density reaches the carrying capacity; plot of N against time is a sigmoid curve; Verhulst-Pearl Logistic Growth; dN/dt = rN (K - N)/K; since resources for most animal populations are finite and become limiting sooner or later, the logistic model is considered more realistic (Figure 11.3: a, exponential, when responses are not limiting growth; b, logistic, when responses are limiting; K carrying capacity). Summary: populations grow through births and immigration and decline through deaths and emigration; growth exponential when resources unlimited, logistic when they become progressively limiting; r measures the inherent potential to grow."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Why growth can't go on forever",
+      "data": {
+        "emoji": "📈"
+      },
+      "lines": [
+        {
+          "say": "अगर एक छोटा सा Paramecium हर दिन दोगुना हो, तो चौंसठ दिन बाद कितने होंगे? और प्रकृति में असल में ऐसा कभी क्यों नहीं होता?",
+          "show": "Doubling *forever*?",
+          "tone": "question"
+        },
+        {
+          "say": "Namaste दोस्तों, CollegeLancer में आपका स्वागत है! चलिए देखें populations कैसे बढ़ती हैं: J आकार के curve पर जब कुछ नहीं रोकता, और S आकार के curve पर जब resources खत्म होने लगते हैं।",
+          "show": "*J-curve* vs *S-curve*"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Four ways numbers change",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                330,
+                140
+              ],
+              [
+                670,
+                140
+              ],
+              [
+                670,
+                340
+              ],
+              [
+                330,
+                340
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 232,
+            "t": "Population",
+            "color": "#4fd1ff",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 274,
+            "t": "density N",
+            "color": "#4fd1ff",
+            "size": 30,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                60,
+                190
+              ],
+              [
+                320,
+                190
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 190,
+            "y": 165,
+            "t": "Natality (B)",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                60,
+                300
+              ],
+              [
+                320,
+                300
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 190,
+            "y": 275,
+            "t": "Immigration (I)",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                680,
+                190
+              ],
+              [
+                940,
+                190
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 2,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 810,
+            "y": 165,
+            "t": "Mortality (D)",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                680,
+                300
+              ],
+              [
+                940,
+                300
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 2,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 810,
+            "y": 275,
+            "t": "Emigration (E)",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 190,
+            "y": 380,
+            "t": "adds",
+            "color": "#7ee787",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 810,
+            "y": 380,
+            "t": "removes",
+            "color": "#ff6b6b",
+            "size": 28,
+            "line": 2,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Density keeps changing",
+            "line": 0,
+            "color": "#4fd1ff"
+          },
+          {
+            "t": "Births and arrivals add",
+            "line": 1,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Deaths and departures remove",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ],
+        "view": [
+          1000,
+          420
+        ]
+      },
+      "lines": [
+        {
+          "say": "Population का size कभी स्थिर नहीं रहता। ये भोजन की उपलब्धता, predation के दबाव और खराब मौसम के साथ बदलता रहता है, चार basic processes के ज़रिए।",
+          "show": "Four *basic processes*",
+          "tone": "key"
+        },
+        {
+          "say": "Natality है एक तय समय में होने वाले जन्मों की संख्या, जो population में जुड़ती है। Immigration है उसी species के उन जीवों की संख्या जो कहीं और से habitat में आते हैं। दोनों density बढ़ाते हैं।",
+          "show": "*Natality* and *immigration* add"
+        },
+        {
+          "say": "Mortality है उस समय में होने वाली मौतों की संख्या, और emigration है habitat छोड़कर जाने वाले जीवों की संख्या। ये दोनों density घटाते हैं।",
+          "show": "*Mortality* and *emigration* remove"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The density balance",
+      "data": {
+        "formula": "Nₜ₊₁ = Nₜ + [(B + I) − (D + E)]",
+        "size": 76,
+        "terms": [
+          [
+            "B",
+            "births"
+          ],
+          [
+            "I",
+            "immigrants"
+          ],
+          [
+            "D",
+            "deaths"
+          ],
+          [
+            "E",
+            "emigrants"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "चारों को एक साथ रखो। अगर समय t पर population density N है, तो एक time step बाद उसकी density होगी:",
+          "show": "Density at the next step"
+        },
+        {
+          "say": "N at t plus one बराबर N at t, plus births और immigrants, minus deaths और emigrants। Density तभी बढ़ती है जब B plus I, D plus E से ज़्यादा हो।",
+          "show": "Rises if *B + I > D + E*",
+          "tone": "key"
+        },
+        {
+          "say": "Normal conditions में, births और deaths सबसे ज़्यादा मायने रखते हैं। Immigration खास मामलों में अहम हो जाता है: जब कोई नया habitat अभी बसाया जा रहा हो, तो ये births से भी ज़्यादा जोड़ सकता है।",
+          "show": "New habitat: *immigration* matters"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Growth with no limits",
+      "data": {
+        "formula": "dN/dt = (b − d) × N = rN",
+        "size": 84,
+        "terms": [
+          [
+            "b, d",
+            "per capita birth and death rates"
+          ],
+          [
+            "r",
+            "intrinsic rate of natural increase"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "बिना रुकावट growth के लिए भोजन और जगह ज़रूरी हैं। जब ये असीमित हों, तो कोई species बढ़ने की अपनी पूरी innate क्षमता दिखा सकती है, जैसा Darwin ने देखा था। तब population exponential, या geometric, तरीके से बढ़ती है।",
+          "show": "Unlimited food and space"
+        },
+        {
+          "say": "अगर b, per capita birth rate है और d, per capita death rate, तो N में प्रति unit time बदलाव है b minus d, गुणा N। b minus d को letter r कहें, तो मिलता है: d N by d t बराबर r N।",
+          "show": "*dN/dt = rN*",
+          "tone": "key"
+        },
+        {
+          "say": "इस r को intrinsic rate of natural increase कहते हैं। कोई भी biotic या abiotic factor, population growth पर कैसे असर करता है, ये परखने के लिए ये बहुत अहम parameter है।",
+          "show": "r: *intrinsic rate* of increase",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "How big is r?",
+      "data": {
+        "headers": [
+          "Population",
+          "r"
+        ],
+        "rows": [
+          [
+            "Norway rat",
+            "0.015"
+          ],
+          [
+            "Flour beetle",
+            "0.12"
+          ],
+          [
+            "Humans in India, 1981",
+            "0.0205"
+          ]
+        ],
+        "rowLines": [
+          0,
+          0,
+          1
+        ],
+        "footer": "r comes from birth rates and death rates"
+      },
+      "lines": [
+        {
+          "say": "r की कुछ values: Norway rat के लिए ये zero point zero one five है, और flour beetle के लिए zero point one two।",
+          "show": "Rat *0.015*, beetle *0.12*"
+        },
+        {
+          "say": "उन्नीस सौ इक्यासी में, India की human population की r value थी zero point zero two zero five। किसी भी population का r निकालने के लिए, उसके birth rates और death rates चाहिए।",
+          "show": "India, 1981: *0.0205*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "The J-shaped rise",
+      "data": {
+        "items": [
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                420
+              ],
+              [
+                900,
+                420
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                420
+              ],
+              [
+                120,
+                40
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 458,
+            "t": "Time (t)",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 110,
+            "y": 26,
+            "t": "Population (N)",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140.0,
+                420.0
+              ],
+              [
+                154.5,
+                419.4
+              ],
+              [
+                169.0,
+                418.6
+              ],
+              [
+                183.5,
+                417.8
+              ],
+              [
+                198.0,
+                417.0
+              ],
+              [
+                212.5,
+                416.0
+              ],
+              [
+                227.0,
+                414.9
+              ],
+              [
+                241.5,
+                413.8
+              ],
+              [
+                256.0,
+                412.5
+              ],
+              [
+                270.5,
+                411.0
+              ],
+              [
+                285.0,
+                409.4
+              ],
+              [
+                299.5,
+                407.7
+              ],
+              [
+                314.0,
+                405.7
+              ],
+              [
+                328.5,
+                403.6
+              ],
+              [
+                343.0,
+                401.2
+              ],
+              [
+                357.5,
+                398.6
+              ],
+              [
+                372.0,
+                395.7
+              ],
+              [
+                386.5,
+                392.5
+              ],
+              [
+                401.0,
+                388.9
+              ],
+              [
+                415.5,
+                385.0
+              ],
+              [
+                430.0,
+                380.7
+              ],
+              [
+                444.5,
+                375.9
+              ],
+              [
+                459.0,
+                370.6
+              ],
+              [
+                473.5,
+                364.7
+              ],
+              [
+                488.0,
+                358.3
+              ],
+              [
+                502.5,
+                351.2
+              ],
+              [
+                517.0,
+                343.3
+              ],
+              [
+                531.5,
+                334.5
+              ],
+              [
+                546.0,
+                324.9
+              ],
+              [
+                560.5,
+                314.3
+              ],
+              [
+                575.0,
+                302.5
+              ],
+              [
+                589.5,
+                289.5
+              ],
+              [
+                604.0,
+                275.1
+              ],
+              [
+                618.5,
+                259.2
+              ],
+              [
+                633.0,
+                241.7
+              ],
+              [
+                647.5,
+                222.3
+              ],
+              [
+                662.0,
+                200.8
+              ],
+              [
+                676.5,
+                177.1
+              ],
+              [
+                691.0,
+                150.9
+              ],
+              [
+                705.5,
+                122.0
+              ],
+              [
+                720.0,
+                90.0
+              ]
+            ],
+            "color": "#ffa657",
+            "line": 0,
+            "w": 6,
+            "dash": false
+          },
+          {
+            "k": "text",
+            "x": 745,
+            "y": 110,
+            "t": "J-shaped curve",
+            "color": "#ffa657",
+            "size": 28,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 400,
+            "y": 170,
+            "t": "Nₜ = N₀ eʳᵗ",
+            "color": "#ffcc33",
+            "size": 44,
+            "line": 1,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Unlimited resources: exponential",
+            "line": 0,
+            "color": "#ffa657"
+          },
+          {
+            "t": "Integral form of dN/dt = rN",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Enormous numbers, fast",
+            "line": 2,
+            "color": "#ff6b6b"
+          }
+        ],
+        "view": [
+          1000,
+          470
+        ]
+      },
+      "lines": [
+        {
+          "say": "Exponential growth में N को time के against plot करो, तो J आकार का curve मिलता है।",
+          "show": "A *J-shaped* curve",
+          "tone": "key"
+        },
+        {
+          "say": "Basic calculus से, integral form है: समय t पर N बराबर N zero, गुणा e to the power r t। N zero, समय zero पर density है, और e, natural logarithms का base है, लगभग two point seven one eight।",
+          "show": "*Nₜ = N₀ eʳᵗ*"
+        },
+        {
+          "say": "असीमित resources के साथ ऐसे बढ़ने वाली कोई भी species, कम समय में बहुत ज़्यादा density तक पहुँच सकती है। Darwin ने दिखाया कि हाथी जैसा धीरे बढ़ने वाला जानवर भी, रोक-टोक न हो तो, विशाल संख्या तक पहुँच सकता है।",
+          "show": "Even *elephants* would boom",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Wheat on a chessboard",
+      "data": {
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                100,
+                130
+              ],
+              [
+                200,
+                130
+              ],
+              [
+                200,
+                230
+              ],
+              [
+                100,
+                230
+              ]
+            ],
+            "fill": "#e8ecff33",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 192,
+            "t": "1",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                200,
+                130
+              ],
+              [
+                300,
+                130
+              ],
+              [
+                300,
+                230
+              ],
+              [
+                200,
+                230
+              ]
+            ],
+            "fill": "#3a3f4b88",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 250,
+            "y": 192,
+            "t": "2",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                130
+              ],
+              [
+                400,
+                130
+              ],
+              [
+                400,
+                230
+              ],
+              [
+                300,
+                230
+              ]
+            ],
+            "fill": "#e8ecff33",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 350,
+            "y": 192,
+            "t": "4",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                400,
+                130
+              ],
+              [
+                500,
+                130
+              ],
+              [
+                500,
+                230
+              ],
+              [
+                400,
+                230
+              ]
+            ],
+            "fill": "#3a3f4b88",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 450,
+            "y": 192,
+            "t": "8",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                500,
+                130
+              ],
+              [
+                600,
+                130
+              ],
+              [
+                600,
+                230
+              ],
+              [
+                500,
+                230
+              ]
+            ],
+            "fill": "#e8ecff33",
+            "stroke": "#b9c3ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 550,
+            "y": 192,
+            "t": "16",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                600,
+                130
+              ],
+              [
+                700,
+                130
+              ],
+              [
+                700,
+                230
+              ],
+              [
+                600,
+                230
+              ]
+            ],
+            "fill": "#3a3f4b88",
+            "stroke": "#b9c3ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 650,
+            "y": 192,
+            "t": "32",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                700,
+                130
+              ],
+              [
+                800,
+                130
+              ],
+              [
+                800,
+                230
+              ],
+              [
+                700,
+                230
+              ]
+            ],
+            "fill": "#e8ecff33",
+            "stroke": "#b9c3ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 750,
+            "y": 192,
+            "t": "64",
+            "color": "#ffcc33",
+            "size": 32,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                800,
+                130
+              ],
+              [
+                900,
+                130
+              ],
+              [
+                900,
+                230
+              ],
+              [
+                800,
+                230
+              ]
+            ],
+            "fill": "#3a3f4b88",
+            "stroke": "#b9c3ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 850,
+            "y": 192,
+            "t": "128",
+            "color": "#ffcc33",
+            "size": 28,
+            "line": 1,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 280,
+            "t": "square 1",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 0,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 320,
+            "t": "doubling ... up to square 64",
+            "color": "#ffcc33",
+            "size": 30,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                420.0,
+                420.0
+              ],
+              [
+                419.1,
+                423.3
+              ],
+              [
+                416.5,
+                426.5
+              ],
+              [
+                412.4,
+                429.4
+              ],
+              [
+                406.8,
+                431.9
+              ],
+              [
+                400.0,
+                433.9
+              ],
+              [
+                392.4,
+                435.2
+              ],
+              [
+                384.2,
+                435.9
+              ],
+              [
+                375.8,
+                435.9
+              ],
+              [
+                367.6,
+                435.2
+              ],
+              [
+                360.0,
+                433.9
+              ],
+              [
+                353.2,
+                431.9
+              ],
+              [
+                347.6,
+                429.4
+              ],
+              [
+                343.5,
+                426.5
+              ],
+              [
+                340.9,
+                423.3
+              ],
+              [
+                340.0,
+                420.0
+              ],
+              [
+                340.9,
+                416.7
+              ],
+              [
+                343.5,
+                413.5
+              ],
+              [
+                347.6,
+                410.6
+              ],
+              [
+                353.2,
+                408.1
+              ],
+              [
+                360.0,
+                406.1
+              ],
+              [
+                367.6,
+                404.8
+              ],
+              [
+                375.8,
+                404.1
+              ],
+              [
+                384.2,
+                404.1
+              ],
+              [
+                392.4,
+                404.8
+              ],
+              [
+                400.0,
+                406.1
+              ],
+              [
+                406.8,
+                408.1
+              ],
+              [
+                412.4,
+                410.6
+              ],
+              [
+                416.5,
+                413.5
+              ],
+              [
+                419.1,
+                416.7
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 3,
+            "op": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                440,
+                420
+              ],
+              [
+                520,
+                420
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 3,
+            "w": 4
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620.0,
+                402.0
+              ],
+              [
+                619.1,
+                404.9
+              ],
+              [
+                616.5,
+                407.7
+              ],
+              [
+                612.4,
+                410.2
+              ],
+              [
+                606.8,
+                412.4
+              ],
+              [
+                600.0,
+                414.1
+              ],
+              [
+                592.4,
+                415.3
+              ],
+              [
+                584.2,
+                415.9
+              ],
+              [
+                575.8,
+                415.9
+              ],
+              [
+                567.6,
+                415.3
+              ],
+              [
+                560.0,
+                414.1
+              ],
+              [
+                553.2,
+                412.4
+              ],
+              [
+                547.6,
+                410.2
+              ],
+              [
+                543.5,
+                407.7
+              ],
+              [
+                540.9,
+                404.9
+              ],
+              [
+                540.0,
+                402.0
+              ],
+              [
+                540.9,
+                399.1
+              ],
+              [
+                543.5,
+                396.3
+              ],
+              [
+                547.6,
+                393.8
+              ],
+              [
+                553.2,
+                391.6
+              ],
+              [
+                560.0,
+                389.9
+              ],
+              [
+                567.6,
+                388.7
+              ],
+              [
+                575.8,
+                388.1
+              ],
+              [
+                584.2,
+                388.1
+              ],
+              [
+                592.4,
+                388.7
+              ],
+              [
+                600.0,
+                389.9
+              ],
+              [
+                606.8,
+                391.6
+              ],
+              [
+                612.4,
+                393.8
+              ],
+              [
+                616.5,
+                396.3
+              ],
+              [
+                619.1,
+                399.1
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 3,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620.0,
+                440.0
+              ],
+              [
+                619.1,
+                442.9
+              ],
+              [
+                616.5,
+                445.7
+              ],
+              [
+                612.4,
+                448.2
+              ],
+              [
+                606.8,
+                450.4
+              ],
+              [
+                600.0,
+                452.1
+              ],
+              [
+                592.4,
+                453.3
+              ],
+              [
+                584.2,
+                453.9
+              ],
+              [
+                575.8,
+                453.9
+              ],
+              [
+                567.6,
+                453.3
+              ],
+              [
+                560.0,
+                452.1
+              ],
+              [
+                553.2,
+                450.4
+              ],
+              [
+                547.6,
+                448.2
+              ],
+              [
+                543.5,
+                445.7
+              ],
+              [
+                540.9,
+                442.9
+              ],
+              [
+                540.0,
+                440.0
+              ],
+              [
+                540.9,
+                437.1
+              ],
+              [
+                543.5,
+                434.3
+              ],
+              [
+                547.6,
+                431.8
+              ],
+              [
+                553.2,
+                429.6
+              ],
+              [
+                560.0,
+                427.9
+              ],
+              [
+                567.6,
+                426.7
+              ],
+              [
+                575.8,
+                426.1
+              ],
+              [
+                584.2,
+                426.1
+              ],
+              [
+                592.4,
+                426.7
+              ],
+              [
+                600.0,
+                427.9
+              ],
+              [
+                606.8,
+                429.6
+              ],
+              [
+                612.4,
+                431.8
+              ],
+              [
+                616.5,
+                434.3
+              ],
+              [
+                619.1,
+                437.1
+              ]
+            ],
+            "fill": "#7ee78733",
+            "stroke": "#7ee787",
+            "line": 3,
+            "op": 1
+          }
+        ],
+        "tags": [
+          {
+            "t": "One grain, then double each square",
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "The numbers race ahead",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Half the board: the kingdom's wheat runs short",
+            "line": 2,
+            "color": "#ff6b6b"
+          },
+          {
+            "t": "Paramecium: doubling every day",
+            "line": 3,
+            "color": "#7ee787"
+          }
+        ],
+        "view": [
+          1000,
+          470
+        ]
+      },
+      "lines": [
+        {
+          "say": "एक मशहूर कहानी सुनो। एक राजा अपने मंत्री से शतरंज की बाज़ी हार गया, और मंत्री ने सिर्फ़ गेहूँ माँगा: पहले खाने पर एक दाना, दूसरे पर दो, तीसरे पर चार, चौथे पर आठ।",
+          "show": "One, two, four, *eight*..."
+        },
+        {
+          "say": "हर खाने पर मात्रा दोगुनी होती गई, जब तक सारे चौंसठ खाने न भर जाएँ। राजा को ये शर्त बेवकूफ़ी भरी और चुकाने में आसान लगी।",
+          "show": "*Doubling* on every square"
+        },
+        {
+          "say": "लेकिन जब तक उसने आधी बिसात भरी, उसे एहसास हुआ कि उसके पूरे राज्य में पैदा हुआ सारा गेहूँ भी काफ़ी नहीं होगा।",
+          "show": "The kingdom's wheat *ran short*",
+          "tone": "emph"
+        },
+        {
+          "say": "अब सोचो एक अकेला Paramecium, binary fission से हर दिन दोगुना होता हुआ, चौंसठ दिन तक, बशर्ते भोजन और जगह असीमित रहें। दिमाग चकरा देने वाली संख्या!",
+          "show": "*Paramecium*: 64 days of doubling"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Hitting the ceiling",
+      "data": {
+        "items": [
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                430
+              ],
+              [
+                920,
+                430
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                430
+              ],
+              [
+                120,
+                40
+              ]
+            ],
+            "color": "#b9c3ff",
+            "line": 0,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 920,
+            "y": 468,
+            "t": "Time (t)",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "end"
+          },
+          {
+            "k": "text",
+            "x": 110,
+            "y": 26,
+            "t": "Population (N)",
+            "color": "#b9c3ff",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140.0,
+                425.0
+              ],
+              [
+                149.5,
+                424.3
+              ],
+              [
+                159.0,
+                423.5
+              ],
+              [
+                168.5,
+                422.6
+              ],
+              [
+                178.0,
+                421.7
+              ],
+              [
+                187.5,
+                420.6
+              ],
+              [
+                197.0,
+                419.4
+              ],
+              [
+                206.5,
+                418.1
+              ],
+              [
+                216.0,
+                416.7
+              ],
+              [
+                225.5,
+                415.1
+              ],
+              [
+                235.0,
+                413.3
+              ],
+              [
+                244.5,
+                411.4
+              ],
+              [
+                254.0,
+                409.2
+              ],
+              [
+                263.5,
+                406.8
+              ],
+              [
+                273.0,
+                404.2
+              ],
+              [
+                282.5,
+                401.3
+              ],
+              [
+                292.0,
+                398.1
+              ],
+              [
+                301.5,
+                394.5
+              ],
+              [
+                311.0,
+                390.6
+              ],
+              [
+                320.5,
+                386.3
+              ],
+              [
+                330.0,
+                381.5
+              ],
+              [
+                339.5,
+                376.2
+              ],
+              [
+                349.0,
+                370.4
+              ],
+              [
+                358.5,
+                363.9
+              ],
+              [
+                368.0,
+                356.7
+              ],
+              [
+                377.5,
+                348.8
+              ],
+              [
+                387.0,
+                340.1
+              ],
+              [
+                396.5,
+                330.5
+              ],
+              [
+                406.0,
+                319.8
+              ],
+              [
+                415.5,
+                308.0
+              ],
+              [
+                425.0,
+                295.0
+              ],
+              [
+                434.5,
+                280.6
+              ],
+              [
+                444.0,
+                264.7
+              ],
+              [
+                453.5,
+                247.2
+              ],
+              [
+                463.0,
+                227.8
+              ],
+              [
+                472.5,
+                206.3
+              ],
+              [
+                482.0,
+                182.6
+              ],
+              [
+                491.5,
+                156.4
+              ],
+              [
+                501.0,
+                127.4
+              ],
+              [
+                510.5,
+                95.4
+              ],
+              [
+                520.0,
+                60.0
+              ]
+            ],
+            "color": "#ffa657",
+            "line": 0,
+            "w": 4,
+            "dash": true
+          },
+          {
+            "k": "text",
+            "x": 532,
+            "y": 66,
+            "t": "J-curve",
+            "color": "#ffa657",
+            "size": 26,
+            "line": 0,
+            "anchor": "start"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                120,
+                130
+              ],
+              [
+                920,
+                130
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "dash": true,
+            "w": 3
+          },
+          {
+            "k": "text",
+            "x": 890,
+            "y": 112,
+            "t": "Carrying capacity (K)",
+            "color": "#ffcc33",
+            "size": 26,
+            "line": 1,
+            "anchor": "end"
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                140.0,
+                425.0
+              ],
+              [
+                155.8,
+                424.0
+              ],
+              [
+                171.7,
+                422.8
+              ],
+              [
+                187.5,
+                421.4
+              ],
+              [
+                203.3,
+                419.6
+              ],
+              [
+                219.2,
+                417.4
+              ],
+              [
+                235.0,
+                414.8
+              ],
+              [
+                250.8,
+                411.6
+              ],
+              [
+                266.7,
+                407.8
+              ],
+              [
+                282.5,
+                403.3
+              ],
+              [
+                298.3,
+                397.9
+              ],
+              [
+                314.2,
+                391.6
+              ],
+              [
+                330.0,
+                384.2
+              ],
+              [
+                345.8,
+                375.6
+              ],
+              [
+                361.7,
+                365.9
+              ],
+              [
+                377.5,
+                355.0
+              ],
+              [
+                393.3,
+                342.8
+              ],
+              [
+                409.2,
+                329.6
+              ],
+              [
+                425.0,
+                315.5
+              ],
+              [
+                440.8,
+                300.8
+              ],
+              [
+                456.7,
+                285.7
+              ],
+              [
+                472.5,
+                270.5
+              ],
+              [
+                488.3,
+                255.6
+              ],
+              [
+                504.2,
+                241.2
+              ],
+              [
+                520.0,
+                227.7
+              ],
+              [
+                535.8,
+                215.2
+              ],
+              [
+                551.7,
+                203.9
+              ],
+              [
+                567.5,
+                193.8
+              ],
+              [
+                583.3,
+                184.9
+              ],
+              [
+                599.2,
+                177.1
+              ],
+              [
+                615.0,
+                170.4
+              ],
+              [
+                630.8,
+                164.8
+              ],
+              [
+                646.7,
+                160.0
+              ],
+              [
+                662.5,
+                156.0
+              ],
+              [
+                678.3,
+                152.6
+              ],
+              [
+                694.2,
+                149.8
+              ],
+              [
+                710.0,
+                147.5
+              ],
+              [
+                725.8,
+                145.6
+              ],
+              [
+                741.7,
+                144.1
+              ],
+              [
+                757.5,
+                142.8
+              ],
+              [
+                773.3,
+                141.7
+              ],
+              [
+                789.2,
+                140.9
+              ],
+              [
+                805.0,
+                140.2
+              ],
+              [
+                820.8,
+                139.6
+              ],
+              [
+                836.7,
+                139.1
+              ],
+              [
+                852.5,
+                138.8
+              ],
+              [
+                868.3,
+                138.5
+              ],
+              [
+                884.2,
+                138.2
+              ],
+              [
+                900.0,
+                138.0
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 2,
+            "w": 6,
+            "dash": false
+          },
+          {
+            "k": "text",
+            "x": 240,
+            "y": 385,
+            "t": "lag",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 478,
+            "y": 330,
+            "t": "acceleration",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 625,
+            "y": 250,
+            "t": "deceleration",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2,
+            "anchor": "start"
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 190,
+            "t": "asymptote",
+            "color": "#b9c3ff",
+            "size": 24,
+            "line": 2,
+            "anchor": "middle"
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 400,
+            "t": "S-shaped (sigmoid)",
+            "color": "#7ee787",
+            "size": 30,
+            "line": 3,
+            "anchor": "middle"
+          }
+        ],
+        "tags": [
+          {
+            "t": "Unlimited resources: the J-curve",
+            "line": 0,
+            "color": "#ffa657"
+          },
+          {
+            "t": "K: the most the habitat can support",
+            "line": 1,
+            "color": "#ffcc33"
+          },
+          {
+            "t": "Lag → acceleration → deceleration → asymptote",
+            "line": 2,
+            "color": "#7ee787"
+          },
+          {
+            "t": "Verhulst-Pearl logistic growth",
+            "line": 3,
+            "color": "#7ee787"
+          }
+        ],
+        "view": [
+          1000,
+          480
+        ]
+      },
+      "lines": [
+        {
+          "say": "लेकिन प्रकृति में किसी भी population के पास असीमित resources नहीं होते। इससे सीमित resources के लिए जीवों में competition होता है, और आखिर में सबसे fit जीव ही बचता है और reproduce करता है।",
+          "show": "Resources are *limited*"
+        },
+        {
+          "say": "किसी habitat में एक अधिकतम संख्या को सहारा देने लायक resources होते हैं, जिसके आगे growth मुमकिन नहीं। ये सीमा उस habitat में उस species के लिए प्रकृति की carrying capacity, K, है।",
+          "show": "*Carrying capacity*, K",
+          "tone": "key"
+        },
+        {
+          "say": "सीमित resources के साथ, population पहले lag phase दिखाती है, फिर acceleration और deceleration की phases, और आखिर में एक asymptote, जब उसकी density carrying capacity तक पहुँचती है। Time के against plot करने पर, ये sigmoid, या S आकार का curve देता है।",
+          "show": "A *sigmoid* curve",
+          "tone": "key"
+        },
+        {
+          "say": "इस तरह की growth को Verhulst-Pearl logistic growth कहते हैं।",
+          "show": "*Verhulst-Pearl* logistic growth"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "The logistic equation",
+      "data": {
+        "formula": "dN/dt = rN (K − N) / K",
+        "size": 84,
+        "terms": [
+          [
+            "N",
+            "population density at time t"
+          ],
+          [
+            "r",
+            "intrinsic rate of natural increase"
+          ],
+          [
+            "K",
+            "carrying capacity"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "Logistic growth को ये equation बताती है।",
+          "show": "*Logistic* growth"
+        },
+        {
+          "say": "d N by d t बराबर r N, गुणा K minus N, over K। यहाँ N, समय t पर population density है, r, intrinsic rate of natural increase है, और K, carrying capacity है।",
+          "show": "*dN/dt = rN (K − N)/K*",
+          "tone": "key"
+        },
+        {
+          "say": "क्योंकि ज़्यादातर animal populations के resources सीमित होते हैं और देर-सवेर कम पड़ते हैं, इसलिए logistic model को ज़्यादा realistic माना जाता है।",
+          "show": "The *more realistic* model",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Quick recap",
+      "data": {
+        "bullets": [
+          "B + I add; D + E remove",
+          "Exponential: dN/dt = rN → J-curve",
+          "r = intrinsic rate of natural increase",
+          "Logistic: levels off at K → S-curve"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "जल्दी से recap: births और immigration, population में जोड़ते हैं, deaths और emigration घटाते हैं। असीमित resources के साथ, growth exponential होती है और J-curve बनाती है। सीमित resources के साथ, ये logistic होती है और carrying capacity, K, पर रुककर S-curve बनाती है।",
+          "show": "*J* for unlimited, *S* for limited",
+          "tone": "quick"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Growth curves, done!",
+      "lines": [
+        {
+          "say": "आगे: जब दो species शिकारी और शिकार, या प्रतिद्वंद्वी बनकर मिलती हैं, तब क्या होता है।",
+          "show": "Next: *predation and competition*"
+        },
+        {
+          "say": "Comments में बताइए: अगला कौन सा topic चाहिए? CollegeLancer dot com पर आइए, और subscribe करना मत भूलिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "B12-11-02-EN"
+}
