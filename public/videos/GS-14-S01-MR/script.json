@@ -1,0 +1,824 @@
+{
+  "id": "GS-14-S01-MR",
+  "format": "short",
+  "title": "थंड रात्र Data Centre ची लाडकी का असते?",
+  "sources": [
+    "US Department of Energy, Federal Energy Management Program, 'Best Practices Guide for Energy-Efficient Data Center Design' (NREL, O. Van Geet and D. Sickinger, revised July 2024), energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf: sec. 1.1 'Use free cooling to reduce or eliminate compressor-based cooling (chiller, DX)'; sec. 5.4.1 Air-Side Economizer: the cooling load of a data center is independent of the outdoor air temperature; maximum recommended inlet temperature for most IT equipment is 80 degF (about 27 degC), allowing many more economizer hours than an office building; most nights and in mild winter the lowest-cost option is an air-side economizer; with MERV 13 filters the negative effects of outside air pollutants are small; many data centers in cool climates use only economizer (air and/or water) cooling; sec. 5.4.2 a water-side economizer gives free cooling through the evaporative cooling of a cooling tower"
+  ],
+  "voice": "mr-IN-ManoharNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Open the windows?",
+      "data": {
+        "emoji": "🌬️"
+      },
+      "lines": [
+        {
+          "say": "तुमचा room cooler उन्हाळ्यात जास्त मेहनत करतो. पण data centre जुलै आणि जानेवारीत सारखीच उष्णता तयार करतं. मग थंड रात्री cooling साठी पैसे का मोजायचे?",
+          "show": "Cold night, *why pay* to cool?",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Free cooling",
+      "data": {
+        "view": [
+          1000,
+          700
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                300,
+                140
+              ],
+              [
+                900,
+                140
+              ],
+              [
+                900,
+                580
+              ],
+              [
+                300,
+                580
+              ]
+            ],
+            "fill": "#202a5c",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 600.0,
+            "y": 624,
+            "t": "data centre",
+            "color": "#b9c3ff",
+            "size": 36,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                380,
+                230
+              ],
+              [
+                490,
+                230
+              ],
+              [
+                490,
+                530
+              ],
+              [
+                380,
+                530
+              ]
+            ],
+            "fill": "#1b2350",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                390,
+                238.0
+              ],
+              [
+                480,
+                238.0
+              ],
+              [
+                480,
+                282.0
+              ],
+              [
+                390,
+                282.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 468,
+            "cy": 260.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                390,
+                298.0
+              ],
+              [
+                480,
+                298.0
+              ],
+              [
+                480,
+                342.0
+              ],
+              [
+                390,
+                342.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 468,
+            "cy": 320.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                390,
+                358.0
+              ],
+              [
+                480,
+                358.0
+              ],
+              [
+                480,
+                402.0
+              ],
+              [
+                390,
+                402.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 468,
+            "cy": 380.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                390,
+                418.0
+              ],
+              [
+                480,
+                418.0
+              ],
+              [
+                480,
+                462.0
+              ],
+              [
+                390,
+                462.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 468,
+            "cy": 440.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                390,
+                478.0
+              ],
+              [
+                480,
+                478.0
+              ],
+              [
+                480,
+                522.0
+              ],
+              [
+                390,
+                522.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 468,
+            "cy": 500.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                540,
+                230
+              ],
+              [
+                650,
+                230
+              ],
+              [
+                650,
+                530
+              ],
+              [
+                540,
+                530
+              ]
+            ],
+            "fill": "#1b2350",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                550,
+                238.0
+              ],
+              [
+                640,
+                238.0
+              ],
+              [
+                640,
+                282.0
+              ],
+              [
+                550,
+                282.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 628,
+            "cy": 260.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                550,
+                298.0
+              ],
+              [
+                640,
+                298.0
+              ],
+              [
+                640,
+                342.0
+              ],
+              [
+                550,
+                342.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 628,
+            "cy": 320.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                550,
+                358.0
+              ],
+              [
+                640,
+                358.0
+              ],
+              [
+                640,
+                402.0
+              ],
+              [
+                550,
+                402.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 628,
+            "cy": 380.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                550,
+                418.0
+              ],
+              [
+                640,
+                418.0
+              ],
+              [
+                640,
+                462.0
+              ],
+              [
+                550,
+                462.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 628,
+            "cy": 440.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                550,
+                478.0
+              ],
+              [
+                640,
+                478.0
+              ],
+              [
+                640,
+                522.0
+              ],
+              [
+                550,
+                522.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 628,
+            "cy": 500.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                700,
+                230
+              ],
+              [
+                810,
+                230
+              ],
+              [
+                810,
+                530
+              ],
+              [
+                700,
+                530
+              ]
+            ],
+            "fill": "#1b2350",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                710,
+                238.0
+              ],
+              [
+                800,
+                238.0
+              ],
+              [
+                800,
+                282.0
+              ],
+              [
+                710,
+                282.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 788,
+            "cy": 260.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                710,
+                298.0
+              ],
+              [
+                800,
+                298.0
+              ],
+              [
+                800,
+                342.0
+              ],
+              [
+                710,
+                342.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 788,
+            "cy": 320.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                710,
+                358.0
+              ],
+              [
+                800,
+                358.0
+              ],
+              [
+                800,
+                402.0
+              ],
+              [
+                710,
+                402.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 788,
+            "cy": 380.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                710,
+                418.0
+              ],
+              [
+                800,
+                418.0
+              ],
+              [
+                800,
+                462.0
+              ],
+              [
+                710,
+                462.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 788,
+            "cy": 440.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                710,
+                478.0
+              ],
+              [
+                800,
+                478.0
+              ],
+              [
+                800,
+                522.0
+              ],
+              [
+                710,
+                522.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 788,
+            "cy": 500.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 140,
+            "y": 110,
+            "t": "outside air",
+            "color": "#4fd1ff",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 140,
+            "y": 150,
+            "t": "cool night or winter",
+            "color": "#b9c3ff",
+            "size": 36,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                260
+              ],
+              [
+                290,
+                260
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                380
+              ],
+              [
+                290,
+                380
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                40,
+                500
+              ],
+              [
+                290,
+                500
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                850,
+                300
+              ],
+              [
+                980,
+                220
+              ]
+            ],
+            "color": "#ffa64d",
+            "line": 2,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 900,
+            "y": 170,
+            "t": "hot air out",
+            "color": "#ffa64d",
+            "size": 36,
+            "anchor": "middle",
+            "line": 2
+          },
+          {
+            "k": "text",
+            "x": 600,
+            "y": 110,
+            "t": "filters",
+            "color": "#b9c3ff",
+            "size": 36,
+            "anchor": "middle",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Data centre ला जी उष्णता बाहेर काढायची असते, ती बाहेरच्या हवामानावर अवलंबून नसते.",
+          "show": "Same heat, *any weather*",
+          "tone": "key"
+        },
+        {
+          "say": "Servers ना साधारण सत्तावीस डिग्रीपर्यंतची हवा चालते. म्हणून बहुतेक रात्री आणि सौम्य हिवाळ्यात, filter केलेली बाहेरची हवाच हे काम करू शकते.",
+          "show": "Up to *27 °C* is fine"
+        },
+        {
+          "say": "Filters मधून थंड हवा आत घ्या, गरम हवा बाहेर ढकला, आणि मोठ्या compressors ना आराम मिळतो. Engineers याला economizer, किंवा free cooling म्हणतात.",
+          "show": "*Free cooling*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Two ways to cool for free",
+      "data": {
+        "bullets": [
+          "Air-side: filtered outside air",
+          "Water-side: cooling-tower water",
+          "Good filters keep out pollution",
+          "Cool climates: no compressors needed"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "याचे दोन प्रकार आहेत. Air-side economizer बाहेरची हवा थेट वापरतो. Water-side economizer cooling tower मध्ये बाष्पीभवनाने पाणी थंड करतो.",
+          "show": "Air-side · *water-side*",
+          "tone": "key"
+        },
+        {
+          "say": "थंड हवामानात अनेक data centres फक्त free cooling वापरतात, compressor cooling अजिबात नाही.",
+          "show": "Cool climates: *only* free cooling"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Let the weather help",
+      "lines": [
+        {
+          "say": "म्हणूनच थंड हवामानातली data centres cooling वर इतकी बचत करू शकतात.",
+          "show": "Cool climate, *cheaper cooling*"
+        },
+        {
+          "say": "कमेंटमध्ये नक्की सांगा, पुढचा video तुम्हाला कोणत्या topic वर हवा आहे? CollegeLancer डॉट कॉम ला भेट द्या, आणि subscribe करायला विसरू नका!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "MR",
+  "dub_of": "GS-14-S01-EN"
+}

@@ -1,0 +1,228 @@
+{
+  "id": "GS-21-S01-TA",
+  "format": "short",
+  "title": "ஒரு கிலோமீட்டர் உயரத்திலிருந்து மழை! ஏன் வலிப்பதில்லை?",
+  "sources": [
+    "NCERT Physics XI, Mechanical Properties of Fluids (keph202) Stokes' law sec.: raindrop accelerates initially, retarding force grows with velocity; when viscous force plus buoyant force equals gravity the net force is zero and it falls at constant terminal velocity; vt depends on square of radius. Work, Energy and Power (keph105) worked example: 1.00 g drop from 1.00 km hits the ground at 50.0 m/s; gravity does 10 J, resistive force -8.75 J. Without air: v = sqrt(2gh) = sqrt(2*10*1000) ~ 141 m/s (derived, g = 10)."
+  ],
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Rain that does not hurt",
+      "data": {
+        "emoji": "🌧️"
+      },
+      "lines": [
+        {
+          "say": "ஒரு மழைத்துளி ஒரு கிலோமீட்டர் உயரத்திலிருந்து விழலாம். அப்படியென்றால் அது பயங்கர வேகத்தில் வர வேண்டுமே. பிறகு மழை ஏன் நம்மை வலிக்கச் செய்வதில்லை?",
+          "show": "Why doesn't rain *hurt*?",
+          "tone": "question",
+          "audio": "videos/GS-21-S01-TA/audio/s00_l00.mp3",
+          "seconds": 11.592
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Air fights back",
+      "data": {
+        "view": [
+          1000,
+          780
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 360,
+            "r": 70,
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 372,
+            "t": "drop",
+            "color": "#e8ecff",
+            "size": 44,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                440
+              ],
+              [
+                500,
+                640
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 600,
+            "t": "weight",
+            "color": "#ff6b6b",
+            "size": 52,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                280
+              ],
+              [
+                500,
+                130
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 170,
+            "t": "air drag",
+            "color": "#7ee787",
+            "size": 52,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                420,
+                290
+              ],
+              [
+                420,
+                200
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "t": "buoyancy",
+            "color": "#ffcc33",
+            "size": 48,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 720,
+            "t": "drag + buoyancy = weight",
+            "color": "#e8ecff",
+            "size": 52,
+            "anchor": "middle",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "விழும் மழைத்துளி முதலில் ஈர்ப்பு விசையால் வேகமெடுக்கிறது. ஆனால் காற்று அதை எதிர்த்துத் தள்ளுகிறது, துளி வேகமாக ஆக ஆக அந்தத் தள்ளலும் அதிகரிக்கிறது.",
+          "show": "Faster drop → *more drag*",
+          "tone": "key",
+          "audio": "videos/GS-21-S01-TA/audio/s01_l00.mp3",
+          "seconds": 12.624
+        },
+        {
+          "say": "விரைவிலேயே காற்றின் தள்ளலும் மேல்நோக்கிய மிதப்பு விசையும் சேர்ந்து துளியின் எடைக்குச் சமமாகிவிடுகின்றன. நிகர விசை பூஜ்ஜியம், அதனால் அது மேலும் வேகமெடுப்பதில்லை.",
+          "show": "Forces *balance*",
+          "audio": "videos/GS-21-S01-TA/audio/s01_l01.mp3",
+          "seconds": 11.664
+        },
+        {
+          "say": "இப்போது அது ஒரு நிலையான வேகத்தில் விழுகிறது, அதற்கு terminal velocity என்று பெயர். பெரிய துளிகள் வேகமாக விழுகின்றன: இந்த வேகம் ஆரத்தின் வர்க்கத்தைப் பொறுத்து மாறுகிறது.",
+          "show": "*Terminal velocity*",
+          "tone": "key",
+          "audio": "videos/GS-21-S01-TA/audio/s01_l02.mp3",
+          "seconds": 13.968
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "One gram, one kilometre",
+      "data": {
+        "bars": [
+          {
+            "label": "No air",
+            "value": 141,
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "label": "Real air",
+            "value": 50,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 160,
+        "unit": " m/s",
+        "decimals": 0
+      },
+      "lines": [
+        {
+          "say": "ஒரு கிலோமீட்டர் விழும் ஒரு கிராம் எடையுள்ள துளியை எடுத்துக்கொள்வோம். காற்றே இல்லையென்றால், அது வினாடிக்கு சுமார் நூற்று நாற்பது மீட்டர் வேகத்தில் மோதும்.",
+          "show": "No air: *~140 m/s*",
+          "audio": "videos/GS-21-S01-TA/audio/s02_l00.mp3",
+          "seconds": 10.68
+        },
+        {
+          "say": "உண்மையான காற்றில், அது வினாடிக்கு சுமார் ஐம்பது மீட்டர் வேகத்தில் தரையைத் தொடுகிறது. கீழே வரும் வழியில் அதன் energy-யின் பெரும்பகுதியைக் காற்று எடுத்துக்கொள்கிறது.",
+          "show": "Real air: *50 m/s*",
+          "tone": "emph",
+          "audio": "videos/GS-21-S01-TA/audio/s02_l01.mp3",
+          "seconds": 11.448
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Air sets the speed limit",
+      "lines": [
+        {
+          "say": "ஆக ஒவ்வொரு மழைத்துளிக்கும் காற்றே ஒரு வேக வரம்பை வைக்கிறது.",
+          "show": "Air sets a *speed limit*",
+          "audio": "videos/GS-21-S01-TA/audio/s03_l00.mp3",
+          "seconds": 4.392
+        },
+        {
+          "say": "அடுத்து எந்த topic பற்றி video வேண்டும்? Comment-ல் சொல்லுங்கள்! CollegeLancer டாட் காம்-ஐ visit செய்யுங்கள், subscribe செய்ய மறக்காதீர்கள்!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/GS-21-S01-TA/audio/s03_l01.mp3",
+          "seconds": 10.08
+        }
+      ]
+    }
+  ],
+  "language": "TA",
+  "dub_of": "GS-21-S01-EN"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "GS-15-S01-TA",
+  "format": "short",
+  "title": "PUE என்ற ஒரே எண்: Data Centre எவ்வளவு வீணாக்குகிறது?",
+  "sources": [
+    "US Department of Energy, Federal Energy Management Program, 'Best Practices Guide for Energy-Efficient Data Center Design' (NREL, O. Van Geet and D. Sickinger, revised July 2024), energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf: sec. 8.1 Power Usage Effectiveness: PUE = total annual facility energy / total annual IT equipment energy; an average data center has a PUE of 1.6, several recent super-efficient data centers achieve below 1.1 (Uptime Institute 2022 survey: large data centers averaged 1.55); table Standard 1.6, Good 1.4, Better 1.1; a PUE of 1.0 means 100% of the power goes to IT equipment and none to cooling, lighting or other non-IT loads; PUE only measures the efficiency of the supporting infrastructure; originally defined by The Green Grid, now an ISO/IEC standard"
+  ],
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One number, big secret",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "Data centres ஒரு எண்ணைப் பற்றிப் பெருமை பேச விரும்புகின்றன: P U E. அதன் அர்த்தம் என்ன? ஒன்று புள்ளி ஒன்று, ஒன்று புள்ளி ஆறைவிட ஏன் இவ்வளவு சிறந்தது?",
+          "show": "1.1 vs 1.6: *why care*?",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Power Usage Effectiveness",
+      "data": {
+        "formula": "PUE = Total facility energy ÷ IT energy",
+        "size": 60,
+        "terms": [
+          [
+            "1.0",
+            "all power reaches the computers"
+          ],
+          [
+            "Cooling, lights, losses",
+            "push PUE above 1"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "P U E என்றால் power usage effectiveness. கட்டிடம் ஒரு வருடத்தில் பயன்படுத்தும் மொத்த energy-ஐ எடுத்து, computers மட்டும் பயன்படுத்தும் energy-ஆல் வகுக்க வேண்டும்.",
+          "show": "Total ÷ *computers*",
+          "tone": "key"
+        },
+        {
+          "say": "P U E சரியாக ஒன்று என்றால், ஒவ்வொரு unit-உம் computers-க்கே போகிறது, cooling-க்கோ விளக்குகளுக்கோ எதுவும் இல்லை. அதுதான் perfect score.",
+          "show": "PUE 1.0 = *perfect*"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Standard, good, better",
+      "data": {
+        "bars": [
+          {
+            "label": "Standard",
+            "value": 1.6,
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "Good",
+            "value": 1.4,
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "Better",
+            "value": 1.1,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 2,
+        "unit": "",
+        "decimals": 1
+      },
+      "lines": [
+        {
+          "say": "ஒரு சராசரி data centre-இன் score சுமார் ஒன்று புள்ளி ஆறு: computers பயன்படுத்தும் ஒவ்வொரு unit-க்கும், சுமார் பூஜ்ஜியம் புள்ளி ஆறு கூடுதலாக cooling-க்கும் மற்ற எல்லாவற்றுக்கும் போகிறது.",
+          "show": "Average: *1.6*"
+        },
+        {
+          "say": "மிகத் திறமையானவை ஒன்று புள்ளி ஒன்றுக்கும் கீழே வருகின்றன. ஆக P U E எவ்வளவு குறைவோ, computers-ஐச் சுற்றி அவ்வளவு குறைவான energy வீணாகிறது.",
+          "show": "Best: *below 1.1*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Lower is better",
+      "lines": [
+        {
+          "say": "ஒன்றை மட்டும் நினைவில் வையுங்கள்: P U E, computers-ஐச் சுற்றியுள்ள கட்டிடத்தை மட்டுமே அளக்கிறது, computers எவ்வளவு நன்றாக வேலை செய்கின்றன என்பதை அல்ல.",
+          "show": "PUE: *lower is better*"
+        },
+        {
+          "say": "அடுத்து எந்த topic பற்றி video வேண்டும்? Comment-ல் சொல்லுங்கள்! CollegeLancer டாட் காம்-ஐ visit செய்யுங்கள், subscribe செய்ய மறக்காதீர்கள்!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "TA",
+  "dub_of": "GS-15-S01-EN"
+}

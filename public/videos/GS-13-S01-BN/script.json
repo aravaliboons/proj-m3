@@ -1,0 +1,923 @@
+{
+  "id": "GS-13-S01-BN",
+  "format": "short",
+  "title": "সার্ভার র‍্যাক কেন পিঠে পিঠ দিয়ে দাঁড়িয়ে থাকে?",
+  "sources": [
+    "US Department of Energy, Federal Energy Management Program, 'Best Practices Guide for Energy-Efficient Data Center Design' (NREL, O. Van Geet and D. Sickinger, revised July 2024), energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf: sec. 4.2 Aisle Separation and Containment: racks laid out in rows with alternating cold (air intake) and hot (exhaust) aisles; front-to-back airflow draws conditioned air from cold aisles in front and rejects heat to hot aisles behind; rows placed back-to-back; vacant slots blocked on the intake side; prevents mixing of hot exhaust and cool supply; air temperature rise across a server 10 degF to more than 40 degF (about 6 to over 22 degC); rack return air can exceed 100 degF (about 38 degC); plastic strip curtains like supermarket refrigeration covers can seal the space above racks; hot aisle air can be used as a heat source"
+  ],
+  "voice": "bn-IN-BashkarNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Back to back on purpose",
+      "data": {
+        "emoji": "🗄️"
+      },
+      "lines": [
+        {
+          "say": "ডেটা সেন্টারে ঢুকলে দেখবেন, সার্ভার র‍্যাকের সারিগুলো পিঠে পিঠ দিয়ে দাঁড়িয়ে, যেন দুজন মানুষ রাগ করে মুখ ফিরিয়ে আছে। কেন?",
+          "show": "Why *back to back*?",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Cold in front, hot behind",
+      "data": {
+        "view": [
+          1000,
+          700
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                40,
+                80
+              ],
+              [
+                260,
+                80
+              ],
+              [
+                260,
+                600
+              ],
+              [
+                40,
+                600
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 650,
+            "t": "cold aisle",
+            "color": "#4fd1ff",
+            "size": 34,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                740,
+                80
+              ],
+              [
+                960,
+                80
+              ],
+              [
+                960,
+                600
+              ],
+              [
+                740,
+                600
+              ]
+            ],
+            "fill": "#4fd1ff18",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 850,
+            "y": 650,
+            "t": "cold aisle",
+            "color": "#4fd1ff",
+            "size": 34,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                400,
+                80
+              ],
+              [
+                600,
+                80
+              ],
+              [
+                600,
+                600
+              ],
+              [
+                400,
+                600
+              ]
+            ],
+            "fill": "#ff6b6b18",
+            "stroke": "#ff6b6b",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 650,
+            "t": "hot aisle",
+            "color": "#ff6b6b",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                270,
+                80
+              ],
+              [
+                390,
+                80
+              ],
+              [
+                390,
+                600
+              ],
+              [
+                270,
+                600
+              ]
+            ],
+            "fill": "#1b2350",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                88.0
+              ],
+              [
+                380,
+                88.0
+              ],
+              [
+                380,
+                146.3
+              ],
+              [
+                280,
+                146.3
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 368,
+            "cy": 117.1,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                162.3
+              ],
+              [
+                380,
+                162.3
+              ],
+              [
+                380,
+                220.6
+              ],
+              [
+                280,
+                220.6
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 368,
+            "cy": 191.4,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                236.6
+              ],
+              [
+                380,
+                236.6
+              ],
+              [
+                380,
+                294.9
+              ],
+              [
+                280,
+                294.9
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 368,
+            "cy": 265.7,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                310.9
+              ],
+              [
+                380,
+                310.9
+              ],
+              [
+                380,
+                369.1
+              ],
+              [
+                280,
+                369.1
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 368,
+            "cy": 340.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                385.1
+              ],
+              [
+                380,
+                385.1
+              ],
+              [
+                380,
+                443.4
+              ],
+              [
+                280,
+                443.4
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 368,
+            "cy": 414.3,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                459.4
+              ],
+              [
+                380,
+                459.4
+              ],
+              [
+                380,
+                517.7
+              ],
+              [
+                280,
+                517.7
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 368,
+            "cy": 488.6,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                280,
+                533.7
+              ],
+              [
+                380,
+                533.7
+              ],
+              [
+                380,
+                592.0
+              ],
+              [
+                280,
+                592.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 368,
+            "cy": 562.9,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                610,
+                80
+              ],
+              [
+                730,
+                80
+              ],
+              [
+                730,
+                600
+              ],
+              [
+                610,
+                600
+              ]
+            ],
+            "fill": "#1b2350",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                88.0
+              ],
+              [
+                720,
+                88.0
+              ],
+              [
+                720,
+                146.3
+              ],
+              [
+                620,
+                146.3
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 708,
+            "cy": 117.1,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                162.3
+              ],
+              [
+                720,
+                162.3
+              ],
+              [
+                720,
+                220.6
+              ],
+              [
+                620,
+                220.6
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 708,
+            "cy": 191.4,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                236.6
+              ],
+              [
+                720,
+                236.6
+              ],
+              [
+                720,
+                294.9
+              ],
+              [
+                620,
+                294.9
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 708,
+            "cy": 265.7,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                310.9
+              ],
+              [
+                720,
+                310.9
+              ],
+              [
+                720,
+                369.1
+              ],
+              [
+                620,
+                369.1
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 708,
+            "cy": 340.0,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                385.1
+              ],
+              [
+                720,
+                385.1
+              ],
+              [
+                720,
+                443.4
+              ],
+              [
+                620,
+                443.4
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 708,
+            "cy": 414.3,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                459.4
+              ],
+              [
+                720,
+                459.4
+              ],
+              [
+                720,
+                517.7
+              ],
+              [
+                620,
+                517.7
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 708,
+            "cy": 488.6,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                533.7
+              ],
+              [
+                720,
+                533.7
+              ],
+              [
+                720,
+                592.0
+              ],
+              [
+                620,
+                592.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 708,
+            "cy": 562.9,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                180
+              ],
+              [
+                285,
+                180
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                880,
+                180
+              ],
+              [
+                715,
+                180
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                380,
+                180
+              ],
+              [
+                470,
+                180
+              ]
+            ],
+            "color": "#ffa64d",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                620,
+                180
+              ],
+              [
+                530,
+                180
+              ]
+            ],
+            "color": "#ffa64d",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                340
+              ],
+              [
+                285,
+                340
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                880,
+                340
+              ],
+              [
+                715,
+                340
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                380,
+                340
+              ],
+              [
+                470,
+                340
+              ]
+            ],
+            "color": "#ffa64d",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                620,
+                340
+              ],
+              [
+                530,
+                340
+              ]
+            ],
+            "color": "#ffa64d",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                120,
+                500
+              ],
+              [
+                285,
+                500
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                880,
+                500
+              ],
+              [
+                715,
+                500
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 0,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                380,
+                500
+              ],
+              [
+                470,
+                500
+              ]
+            ],
+            "color": "#ffa64d",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                620,
+                500
+              ],
+              [
+                530,
+                500
+              ]
+            ],
+            "color": "#ffa64d",
+            "line": 1,
+            "w": 5
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "প্রতিটা সার্ভার সামনে দিয়ে ঠান্ডা হাওয়া টানে, আর পেছন দিয়ে গরম হাওয়া বের করে দেয়।",
+          "show": "Front in, *back out*",
+          "tone": "key"
+        },
+        {
+          "say": "তাই দুই সারির সামনের দিক থাকে একটা কোল্ড আইলের দিকে, আর তাদের পিঠ মুখোমুখি থাকে একটা হট আইলের দুই পাশে।",
+          "show": "Cold aisle · *hot aisle*"
+        },
+        {
+          "say": "ব্যস্ত সার্ভারের ভেতরে হাওয়া কুড়ি ডিগ্রিরও বেশি গরম হতে পারে, আর হট আইল আটত্রিশ ডিগ্রি ছাড়িয়ে যেতে পারে।",
+          "show": "Hot aisle: *over 38 °C*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Don't let the air mix",
+      "data": {
+        "bullets": [
+          "Cool air only into the cold aisles",
+          "Hot air pulled only from the hot aisles",
+          "Blank panels in empty slots",
+          "Strip curtains or doors to seal aisles"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "lines": [
+        {
+          "say": "আসল কৌশল হলো, গরম এগজস্ট হাওয়া যেন ঠান্ডা সাপ্লাই হাওয়ার সঙ্গে না মেশে। র‍্যাকের খালি জায়গাগুলোও একই কারণে বন্ধ করে রাখা হয়।",
+          "show": "Keep hot and cold *apart*",
+          "tone": "key"
+        },
+        {
+          "say": "কিছু ডেটা সেন্টার তো সুপারমার্কেটের ফ্রিজের মতো প্লাস্টিকের স্ট্রিপ পর্দাও ঝোলায়, হট আইলটা আলাদা করে রাখতে।",
+          "show": "Supermarket-style *curtains*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Simple, and it saves energy",
+      "lines": [
+        {
+          "say": "গরম আর ঠান্ডা হাওয়া আলাদা রাখলে একই কুলিং সিস্টেম আরও বেশি তাপ সামলাতে পারে, আর বিদ্যুৎও কম লাগে।",
+          "show": "Same cooling, *more capacity*"
+        },
+        {
+          "say": "কমেন্টে জানান, এরপর কোন টপিক চান? CollegeLancer ডট কম ভিজিট করুন, আর সাবস্ক্রাইব করতে ভুলবেন না!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "BN",
+  "dub_of": "GS-13-S01-EN"
+}

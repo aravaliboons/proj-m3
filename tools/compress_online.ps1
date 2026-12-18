@@ -21,7 +21,7 @@ New-Item -ItemType Directory -Force $out, $src | Out-Null
 # class and subject from the ID (C12- -> 'Class 12\Chemistry', P11- -> 'Class 11\Physics', M12- -> 'Class 12\Maths',
 # anything without a class such as GS- -> 'General Science'), language Hindi, or English for <id>-EN.
 $subjects = @{ 'C' = 'Chemistry'; 'P' = 'Physics'; 'M' = 'Maths'; 'B' = 'Biology' }
-$langDirs = @{ 'EN' = 'English'; 'ES' = 'Spanish' }
+$langDirs = @{ 'EN' = 'English'; 'ES' = 'Spanish'; 'BN' = 'Bengali'; 'MR' = 'Marathi'; 'TE' = 'Telugu'; 'GU' = 'Gujarati'; 'TA' = 'Tamil' }
 function Get-LangDir($id) {
   $l = ($id -split '-')[-1]; $lang = if ($langDirs.ContainsKey($l)) { $langDirs[$l] } else { 'Hindi' }
   $cls = if ($id -match '^([A-Z]+)(11|12)-') {

@@ -15,7 +15,9 @@ import json
 import sys
 from pathlib import Path
 
-VOICES = {"EN": ("en-US-AndrewNeural", "+0%"), "HI": ("hi-IN-MadhurNeural", "+5%"), "ES": ("es-ES-AlvaroNeural", "+0%")}
+VOICES = {"EN": ("en-US-AndrewNeural", "+0%"), "HI": ("hi-IN-MadhurNeural", "+5%"), "ES": ("es-ES-AlvaroNeural", "+0%"),
+          "BN": ("bn-IN-BashkarNeural", "+0%"), "MR": ("mr-IN-ManoharNeural", "+0%"), "TE": ("te-IN-MohanNeural", "+0%"),
+          "GU": ("gu-IN-NiranjanNeural", "+0%"), "TA": ("ta-IN-ValluvarNeural", "+0%")}
 SUBSCRIBE = {"ES": "SUSCRÍBETE"}  # outro button text for languages with translated on-screen text
 ROOT = Path(__file__).resolve().parent.parent / "public" / "videos"
 DUBS = Path(__file__).resolve().parents[2] / "01_Video_Plan" / "dubs"

@@ -1,0 +1,126 @@
+{
+  "id": "GS-15-S01-TE",
+  "format": "short",
+  "title": "PUE చెప్పే రహస్యం: డేటా సెంటర్ ఎంత ఎనర్జీ వృథా చేస్తుంది?",
+  "sources": [
+    "US Department of Energy, Federal Energy Management Program, 'Best Practices Guide for Energy-Efficient Data Center Design' (NREL, O. Van Geet and D. Sickinger, revised July 2024), energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf: sec. 8.1 Power Usage Effectiveness: PUE = total annual facility energy / total annual IT equipment energy; an average data center has a PUE of 1.6, several recent super-efficient data centers achieve below 1.1 (Uptime Institute 2022 survey: large data centers averaged 1.55); table Standard 1.6, Good 1.4, Better 1.1; a PUE of 1.0 means 100% of the power goes to IT equipment and none to cooling, lighting or other non-IT loads; PUE only measures the efficiency of the supporting infrastructure; originally defined by The Green Grid, now an ISO/IEC standard"
+  ],
+  "voice": "te-IN-MohanNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One number, big secret",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "డేటా సెంటర్లు ఒక నంబర్ గురించి గొప్పగా చెప్పుకుంటాయి: P U E. దాని అర్థం ఏంటి, ఒకటి పాయింట్ ఒకటి అనేది ఒకటి పాయింట్ ఆరు కంటే ఎందుకంత మెరుగు?",
+          "show": "1.1 vs 1.6: *why care*?",
+          "tone": "question",
+          "audio": "videos/GS-15-S01-TE/audio/s00_l00.mp3",
+          "seconds": 10.608
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Power Usage Effectiveness",
+      "data": {
+        "formula": "PUE = Total facility energy ÷ IT energy",
+        "size": 60,
+        "terms": [
+          [
+            "1.0",
+            "all power reaches the computers"
+          ],
+          [
+            "Cooling, lights, losses",
+            "push PUE above 1"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "P U E అంటే పవర్ యూసేజ్ ఎఫెక్టివ్‌నెస్. బిల్డింగ్ ఒక సంవత్సరంలో వాడిన మొత్తం ఎనర్జీని తీసుకుని, కేవలం కంప్యూటర్లు వాడిన ఎనర్జీతో భాగించండి.",
+          "show": "Total ÷ *computers*",
+          "tone": "key",
+          "audio": "videos/GS-15-S01-TE/audio/s01_l00.mp3",
+          "seconds": 12.168
+        },
+        {
+          "say": "P U E సరిగ్గా ఒకటి అయితే, ప్రతి యూనిట్ కంప్యూటర్లకే వెళ్తుంది, కూలింగ్‌కి గానీ లైట్లకి గానీ ఏమీ వెళ్లదు. అదే పర్ఫెక్ట్ స్కోర్.",
+          "show": "PUE 1.0 = *perfect*",
+          "audio": "videos/GS-15-S01-TE/audio/s01_l01.mp3",
+          "seconds": 9.576
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Standard, good, better",
+      "data": {
+        "bars": [
+          {
+            "label": "Standard",
+            "value": 1.6,
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "Good",
+            "value": 1.4,
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "Better",
+            "value": 1.1,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 2,
+        "unit": "",
+        "decimals": 1
+      },
+      "lines": [
+        {
+          "say": "ఒక సగటు డేటా సెంటర్ స్కోర్ సుమారు ఒకటి పాయింట్ ఆరు: కంప్యూటర్లు వాడే ప్రతి యూనిట్‌కి, ఇంకా సుమారు సున్నా పాయింట్ ఆరు యూనిట్ కూలింగ్‌కి, మిగతా అన్నింటికీ వెళ్తుంది.",
+          "show": "Average: *1.6*",
+          "audio": "videos/GS-15-S01-TE/audio/s02_l00.mp3",
+          "seconds": 11.16
+        },
+        {
+          "say": "చాలా ఎఫిషియెంట్ డేటా సెంటర్లు ఒకటి పాయింట్ ఒకటి కంటే తక్కువకు వస్తాయి. కాబట్టి P U E ఎంత తక్కువైతే, కంప్యూటర్ల చుట్టూ అంత తక్కువ ఎనర్జీ వృథా అవుతుంది.",
+          "show": "Best: *below 1.1*",
+          "tone": "emph",
+          "audio": "videos/GS-15-S01-TE/audio/s02_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Lower is better",
+      "lines": [
+        {
+          "say": "ఒక్కటి గుర్తుంచుకోండి, P U E కంప్యూటర్ల చుట్టూ ఉన్న బిల్డింగ్‌ని మాత్రమే కొలుస్తుంది, కంప్యూటర్లు స్వయంగా ఎంత బాగా పనిచేస్తాయో కాదు.",
+          "show": "PUE: *lower is better*",
+          "audio": "videos/GS-15-S01-TE/audio/s03_l00.mp3",
+          "seconds": 8.88
+        },
+        {
+          "say": "కామెంట్స్‌లో చెప్పండి: తర్వాత మీకు ఏ టాపిక్ కావాలి? CollegeLancer డాట్ కామ్ చూడండి, సబ్‌స్క్రైబ్ చేయడం మర్చిపోకండి!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/GS-15-S01-TE/audio/s03_l01.mp3",
+          "seconds": 8.76
+        }
+      ]
+    }
+  ],
+  "language": "TE",
+  "dub_of": "GS-15-S01-EN"
+}

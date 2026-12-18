@@ -1,0 +1,212 @@
+{
+  "id": "GS-21-S01-MR",
+  "format": "short",
+  "title": "पावसाच्या थेंबावर हवेचा Speed Limit! कसा?",
+  "sources": [
+    "NCERT Physics XI, Mechanical Properties of Fluids (keph202) Stokes' law sec.: raindrop accelerates initially, retarding force grows with velocity; when viscous force plus buoyant force equals gravity the net force is zero and it falls at constant terminal velocity; vt depends on square of radius. Work, Energy and Power (keph105) worked example: 1.00 g drop from 1.00 km hits the ground at 50.0 m/s; gravity does 10 J, resistive force -8.75 J. Without air: v = sqrt(2gh) = sqrt(2*10*1000) ~ 141 m/s (derived, g = 10)."
+  ],
+  "voice": "mr-IN-ManoharNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Rain that does not hurt",
+      "data": {
+        "emoji": "🌧️"
+      },
+      "lines": [
+        {
+          "say": "पावसाचा थेंब एक किलोमीटर उंचीवरून पडू शकतो. त्यामुळे तो भयंकर वेगाने यायला हवा. मग पाऊस लागत का नाही?",
+          "show": "Why doesn't rain *hurt*?",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Air fights back",
+      "data": {
+        "view": [
+          1000,
+          780
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 360,
+            "r": 70,
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 372,
+            "t": "drop",
+            "color": "#e8ecff",
+            "size": 44,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                440
+              ],
+              [
+                500,
+                640
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 600,
+            "t": "weight",
+            "color": "#ff6b6b",
+            "size": 52,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                280
+              ],
+              [
+                500,
+                130
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 170,
+            "t": "air drag",
+            "color": "#7ee787",
+            "size": 52,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                420,
+                290
+              ],
+              [
+                420,
+                200
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "t": "buoyancy",
+            "color": "#ffcc33",
+            "size": 48,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 720,
+            "t": "drag + buoyancy = weight",
+            "color": "#e8ecff",
+            "size": 52,
+            "anchor": "middle",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "पडणारा थेंब आधी gravity मुळे वेग घेतो. पण हवा उलट ढकलते, आणि थेंब जसजसा वेगवान होतो, तसतसा तो धक्का वाढतो.",
+          "show": "Faster drop → *more drag*",
+          "tone": "key"
+        },
+        {
+          "say": "लवकरच हवेचा धक्का आणि वरच्या दिशेने लागणारा buoyant धक्का मिळून थेंबाच्या वजनाएवढे होतात. Net force शून्य, म्हणून त्याचा वेग वाढणं थांबतं.",
+          "show": "Forces *balance*"
+        },
+        {
+          "say": "आता तो एका स्थिर वेगाने पडतो, ज्याला terminal velocity म्हणतात. मोठे थेंब जास्त वेगाने पडतात: हा वेग radius च्या square प्रमाणे बदलतो.",
+          "show": "*Terminal velocity*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "One gram, one kilometre",
+      "data": {
+        "bars": [
+          {
+            "label": "No air",
+            "value": 141,
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "label": "Real air",
+            "value": 50,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 160,
+        "unit": " m/s",
+        "decimals": 0
+      },
+      "lines": [
+        {
+          "say": "एक ग्रॅमचा थेंब घ्या, जो एक किलोमीटर खाली पडतो. हवा अजिबात नसती, तर तो साधारण एकशे चाळीस मीटर प्रति सेकंद वेगाने आदळला असता.",
+          "show": "No air: *~140 m/s*"
+        },
+        {
+          "say": "खऱ्या हवेत तो साधारण पन्नास मीटर प्रति सेकंद वेगाने जमिनीवर आदळतो. खाली येताना हवा त्याची बहुतेक ऊर्जा काढून घेते.",
+          "show": "Real air: *50 m/s*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Air sets the speed limit",
+      "lines": [
+        {
+          "say": "म्हणजे प्रत्येक पावसाच्या थेंबावर हवाच speed limit घालते.",
+          "show": "Air sets a *speed limit*"
+        },
+        {
+          "say": "कमेंटमध्ये नक्की सांगा, पुढचा video तुम्हाला कोणत्या topic वर हवा आहे? CollegeLancer डॉट कॉम ला भेट द्या, आणि subscribe करायला विसरू नका!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "MR",
+  "dub_of": "GS-21-S01-EN"
+}

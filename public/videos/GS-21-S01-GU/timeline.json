@@ -1,0 +1,228 @@
+{
+  "id": "GS-21-S01-GU",
+  "format": "short",
+  "title": "વરસાદ એક કિલોમીટરથી પડે, છતાં વાગે કેમ નહીં?",
+  "sources": [
+    "NCERT Physics XI, Mechanical Properties of Fluids (keph202) Stokes' law sec.: raindrop accelerates initially, retarding force grows with velocity; when viscous force plus buoyant force equals gravity the net force is zero and it falls at constant terminal velocity; vt depends on square of radius. Work, Energy and Power (keph105) worked example: 1.00 g drop from 1.00 km hits the ground at 50.0 m/s; gravity does 10 J, resistive force -8.75 J. Without air: v = sqrt(2gh) = sqrt(2*10*1000) ~ 141 m/s (derived, g = 10)."
+  ],
+  "voice": "gu-IN-NiranjanNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Rain that does not hurt",
+      "data": {
+        "emoji": "🌧️"
+      },
+      "lines": [
+        {
+          "say": "વરસાદનું ટીપું એક કિલોમીટર ઊંચેથી પડી શકે છે. એ હિસાબે તો તે ભયંકર ઝડપી હોવું જોઈએ. તો વરસાદ વાગતો કેમ નથી?",
+          "show": "Why doesn't rain *hurt*?",
+          "tone": "question",
+          "audio": "videos/GS-21-S01-GU/audio/s00_l00.mp3",
+          "seconds": 12.36
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Air fights back",
+      "data": {
+        "view": [
+          1000,
+          780
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 360,
+            "r": 70,
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 372,
+            "t": "drop",
+            "color": "#e8ecff",
+            "size": 44,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                440
+              ],
+              [
+                500,
+                640
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 600,
+            "t": "weight",
+            "color": "#ff6b6b",
+            "size": 52,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                280
+              ],
+              [
+                500,
+                130
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 170,
+            "t": "air drag",
+            "color": "#7ee787",
+            "size": 52,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                420,
+                290
+              ],
+              [
+                420,
+                200
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "t": "buoyancy",
+            "color": "#ffcc33",
+            "size": 48,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 720,
+            "t": "drag + buoyancy = weight",
+            "color": "#e8ecff",
+            "size": 52,
+            "anchor": "middle",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "પડતું ટીપું પહેલાં gravity ને કારણે ઝડપ પકડે છે. પણ હવા પાછો ધક્કો મારે છે, અને ટીપું જેમ ઝડપી થાય તેમ એ ધક્કો વધતો જાય છે.",
+          "show": "Faster drop → *more drag*",
+          "tone": "key",
+          "audio": "videos/GS-21-S01-GU/audio/s01_l00.mp3",
+          "seconds": 13.968
+        },
+        {
+          "say": "થોડી વારમાં હવાનો ધક્કો અને ઉપર તરફનું buoyant બળ મળીને ટીપાના વજન જેટલા થઈ જાય છે. કુલ બળ શૂન્ય, એટલે તેની ઝડપ વધતી અટકી જાય છે.",
+          "show": "Forces *balance*",
+          "audio": "videos/GS-21-S01-GU/audio/s01_l01.mp3",
+          "seconds": 13.464
+        },
+        {
+          "say": "હવે તે એક સ્થિર ઝડપે પડે છે, જેને terminal velocity કહે છે. મોટાં ટીપાં વધુ ઝડપથી પડે છે: આ ઝડપ ત્રિજ્યાના વર્ગ પ્રમાણે વધે છે.",
+          "show": "*Terminal velocity*",
+          "tone": "key",
+          "audio": "videos/GS-21-S01-GU/audio/s01_l02.mp3",
+          "seconds": 14.496
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "One gram, one kilometre",
+      "data": {
+        "bars": [
+          {
+            "label": "No air",
+            "value": 141,
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "label": "Real air",
+            "value": 50,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 160,
+        "unit": " m/s",
+        "decimals": 0
+      },
+      "lines": [
+        {
+          "say": "એક ગ્રામનું ટીપું લો, જે એક કિલોમીટર નીચે પડે. જો હવા જ ન હોત, તો તે આશરે એકસો ચાલીસ મીટર પ્રતિ સેકન્ડની ઝડપે અથડાત.",
+          "show": "No air: *~140 m/s*",
+          "audio": "videos/GS-21-S01-GU/audio/s02_l00.mp3",
+          "seconds": 11.88
+        },
+        {
+          "say": "ખરેખરી હવામાં, તે આશરે પચાસ મીટર પ્રતિ સેકન્ડે જમીન પર પડે છે. નીચે આવતાં રસ્તામાં હવા તેની મોટાભાગની ઊર્જા લઈ લે છે.",
+          "show": "Real air: *50 m/s*",
+          "tone": "emph",
+          "audio": "videos/GS-21-S01-GU/audio/s02_l01.mp3",
+          "seconds": 13.248
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Air sets the speed limit",
+      "lines": [
+        {
+          "say": "એટલે હવા પોતે જ દરેક ટીપા પર speed limit મૂકી દે છે.",
+          "show": "Air sets a *speed limit*",
+          "audio": "videos/GS-21-S01-GU/audio/s03_l00.mp3",
+          "seconds": 5.472
+        },
+        {
+          "say": "Comment માં જરૂર લખજો, તમને આગળનો વીડિયો કયા topic પર જોઈએ છે? CollegeLancer ડોટ કોમ ની મુલાકાત લો, અને subscribe કરવાનું ભૂલશો નહીં!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/GS-21-S01-GU/audio/s03_l01.mp3",
+          "seconds": 12.72
+        }
+      ]
+    }
+  ],
+  "language": "GU",
+  "dub_of": "GS-21-S01-EN"
+}

@@ -1,0 +1,694 @@
+{
+  "id": "GS-17-S01-BN",
+  "format": "short",
+  "title": "ডেটা সেন্টারের তাপে কি আপনার অফিস গরম হতে পারে?",
+  "sources": [
+    "US Department of Energy, Federal Energy Management Program, 'Best Practices Guide for Energy-Efficient Data Center Design' (NREL, O. Van Geet and D. Sickinger, revised July 2024), energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf: sec. 1.1 key steps: reuse heat (ERE metric) right after energy efficiency; sec. 4.2 hot aisle air can be used as a heat source; sec. 7.1 Use of Waste Heat: the higher the air or water temperature leaving the server, the greater the opportunity; direct use for low-temperature heating such as preheating ventilation air for buildings or heating water gives the greatest savings; heat recovery chillers can reuse it for comfort heating of offices; recommended: a heat host nearby or a district loop, a temperature level that works for the host, ideally the same owner, a champion and supportive policies; heat reuse can reduce or eliminate chillers and cooling towers that evaporate water, saves water and offsets fossil fuel used for heating"
+  ],
+  "voice": "bn-IN-BashkarNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Heat for free?",
+      "data": {
+        "emoji": "♨️"
+      },
+      "lines": [
+        {
+          "say": "একটা ডেটা সেন্টার দিনরাত তাপ বের করে, আর সাধারণত সেটা ফেলে দিতে টাকা খরচ করে। যদি সেই তাপ দিয়ে পাশের অফিসটা গরম করা যায়?",
+          "show": "Waste heat → *warm offices*?",
+          "tone": "question",
+          "audio": "videos/GS-17-S01-BN/audio/s00_l00.mp3",
+          "seconds": 10.08
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Don't waste the warmth",
+      "data": {
+        "view": [
+          1000,
+          700
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                60,
+                180
+              ],
+              [
+                420,
+                180
+              ],
+              [
+                420,
+                560
+              ],
+              [
+                60,
+                560
+              ]
+            ],
+            "fill": "#202a5c",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 240.0,
+            "y": 604,
+            "t": "data centre",
+            "color": "#b9c3ff",
+            "size": 36,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                110,
+                260
+              ],
+              [
+                220,
+                260
+              ],
+              [
+                220,
+                520
+              ],
+              [
+                110,
+                520
+              ]
+            ],
+            "fill": "#1b2350",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                268.0
+              ],
+              [
+                210,
+                268.0
+              ],
+              [
+                210,
+                317.0
+              ],
+              [
+                120,
+                317.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 198,
+            "cy": 292.5,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                333.0
+              ],
+              [
+                210,
+                333.0
+              ],
+              [
+                210,
+                382.0
+              ],
+              [
+                120,
+                382.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 198,
+            "cy": 357.5,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                398.0
+              ],
+              [
+                210,
+                398.0
+              ],
+              [
+                210,
+                447.0
+              ],
+              [
+                120,
+                447.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 198,
+            "cy": 422.5,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                120,
+                463.0
+              ],
+              [
+                210,
+                463.0
+              ],
+              [
+                210,
+                512.0
+              ],
+              [
+                120,
+                512.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 198,
+            "cy": 487.5,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                260,
+                260
+              ],
+              [
+                370,
+                260
+              ],
+              [
+                370,
+                520
+              ],
+              [
+                260,
+                520
+              ]
+            ],
+            "fill": "#1b2350",
+            "stroke": "#b9c3ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                270,
+                268.0
+              ],
+              [
+                360,
+                268.0
+              ],
+              [
+                360,
+                317.0
+              ],
+              [
+                270,
+                317.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 348,
+            "cy": 292.5,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                270,
+                333.0
+              ],
+              [
+                360,
+                333.0
+              ],
+              [
+                360,
+                382.0
+              ],
+              [
+                270,
+                382.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 348,
+            "cy": 357.5,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                270,
+                398.0
+              ],
+              [
+                360,
+                398.0
+              ],
+              [
+                360,
+                447.0
+              ],
+              [
+                270,
+                447.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 348,
+            "cy": 422.5,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                270,
+                463.0
+              ],
+              [
+                360,
+                463.0
+              ],
+              [
+                360,
+                512.0
+              ],
+              [
+                270,
+                512.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#5a66a8",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "circle",
+            "cx": 348,
+            "cy": 487.5,
+            "r": 5,
+            "color": "#7ee787",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                202.0,
+                170.0
+              ],
+              [
+                218.0,
+                155.0
+              ],
+              [
+                202.0,
+                140.0
+              ],
+              [
+                218.0,
+                125.0
+              ],
+              [
+                202.0,
+                110.0
+              ],
+              [
+                218.0,
+                95.0
+              ],
+              [
+                202.0,
+                80.0
+              ]
+            ],
+            "color": "#ffa64d",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                232.0,
+                170.0
+              ],
+              [
+                248.0,
+                155.0
+              ],
+              [
+                232.0,
+                140.0
+              ],
+              [
+                248.0,
+                125.0
+              ],
+              [
+                232.0,
+                110.0
+              ],
+              [
+                248.0,
+                95.0
+              ],
+              [
+                232.0,
+                80.0
+              ]
+            ],
+            "color": "#ffa64d",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                262.0,
+                170.0
+              ],
+              [
+                278.0,
+                155.0
+              ],
+              [
+                262.0,
+                140.0
+              ],
+              [
+                278.0,
+                125.0
+              ],
+              [
+                262.0,
+                110.0
+              ],
+              [
+                278.0,
+                95.0
+              ],
+              [
+                262.0,
+                80.0
+              ]
+            ],
+            "color": "#ffa64d",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                620,
+                230
+              ],
+              [
+                940,
+                230
+              ],
+              [
+                940,
+                560
+              ],
+              [
+                620,
+                560
+              ]
+            ],
+            "fill": "#202a5c",
+            "stroke": "#b9c3ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 780.0,
+            "y": 604,
+            "t": "offices, water heating",
+            "color": "#b9c3ff",
+            "size": 36,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                420,
+                330
+              ],
+              [
+                620,
+                330
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 14,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620,
+                470
+              ],
+              [
+                420,
+                470
+              ]
+            ],
+            "color": "#4fd1ff",
+            "w": 14,
+            "line": 1
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                450,
+                300
+              ],
+              [
+                590,
+                300
+              ]
+            ],
+            "color": "#ffa64d",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                590,
+                500
+              ],
+              [
+                450,
+                500
+              ]
+            ],
+            "color": "#4fd1ff",
+            "line": 1,
+            "w": 5
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 270,
+            "t": "warm",
+            "color": "#ffa64d",
+            "size": 36,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 520,
+            "y": 545,
+            "t": "cooled",
+            "color": "#4fd1ff",
+            "size": 36,
+            "anchor": "middle",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "সার্ভার থেকে বেরোনো হাওয়া বা জল গরম থাকে। যত বেশি গরম, সেই তাপ তত বেশি কাজের।",
+          "show": "Warmer exhaust, *more useful*",
+          "tone": "key",
+          "audio": "videos/GS-17-S01-BN/audio/s01_l00.mp3",
+          "seconds": 8.28
+        },
+        {
+          "say": "এটা দিয়ে বিল্ডিংয়ের তাজা হাওয়া আগে থেকে গরম করা যায়, জল গরম করা যায়, বা হিট রিকভারি চিলার দিয়ে অফিস আরামদায়ক রাখা যায়।",
+          "show": "Heat air, water, *offices*",
+          "audio": "videos/GS-17-S01-BN/audio/s01_l01.mp3",
+          "seconds": 9.072
+        },
+        {
+          "say": "আর যতটুকু তাপ আবার কাজে লাগে, ততটুকু কুলিং প্ল্যান্টকে আর ফেলে দিতে হয় না, এতে জলও বাঁচতে পারে।",
+          "show": "Less cooling, *less water*",
+          "tone": "emph",
+          "audio": "videos/GS-17-S01-BN/audio/s01_l02.mp3",
+          "seconds": 7.728
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "What makes it work",
+      "data": {
+        "bullets": [
+          "A heat user nearby, or a district loop",
+          "The right temperature for that user",
+          "Ideally the same owner",
+          "A champion and supportive policies"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "এটা সবচেয়ে ভালো কাজ করে যখন কাছেই কারও ঠিক সেই তাপমাত্রার তাপ দরকার, মালিক একই হলে আরও ভালো, আর সঙ্গে এমন মানুষ ও নীতি থাকে যারা আইডিয়াটার পাশে দাঁড়ায়।",
+          "show": "A *neighbour* who needs heat",
+          "tone": "key",
+          "audio": "videos/GS-17-S01-BN/audio/s02_l00.mp3",
+          "seconds": 12.432
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "From waste to warmth",
+      "lines": [
+        {
+          "say": "তাপ আবার ব্যবহার করলে, গরম করার জন্য যে ফসিল ফুয়েল পোড়াতে হতো, তার জায়গাও নেওয়া যায়।",
+          "show": "Waste heat, *put to work*",
+          "audio": "videos/GS-17-S01-BN/audio/s03_l00.mp3",
+          "seconds": 7.056
+        },
+        {
+          "say": "কমেন্টে জানান, এরপর কোন টপিক চান? CollegeLancer ডট কম ভিজিট করুন, আর সাবস্ক্রাইব করতে ভুলবেন না!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/GS-17-S01-BN/audio/s03_l01.mp3",
+          "seconds": 8.568
+        }
+      ]
+    }
+  ],
+  "language": "BN",
+  "dub_of": "GS-17-S01-EN"
+}

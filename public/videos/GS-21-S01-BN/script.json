@@ -1,0 +1,212 @@
+{
+  "id": "GS-21-S01-BN",
+  "format": "short",
+  "title": "এক কিলোমিটার ওপর থেকে বৃষ্টি পড়ে, তবু ব্যথা লাগে না কেন?",
+  "sources": [
+    "NCERT Physics XI, Mechanical Properties of Fluids (keph202) Stokes' law sec.: raindrop accelerates initially, retarding force grows with velocity; when viscous force plus buoyant force equals gravity the net force is zero and it falls at constant terminal velocity; vt depends on square of radius. Work, Energy and Power (keph105) worked example: 1.00 g drop from 1.00 km hits the ground at 50.0 m/s; gravity does 10 J, resistive force -8.75 J. Without air: v = sqrt(2gh) = sqrt(2*10*1000) ~ 141 m/s (derived, g = 10)."
+  ],
+  "voice": "bn-IN-BashkarNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Rain that does not hurt",
+      "data": {
+        "emoji": "🌧️"
+      },
+      "lines": [
+        {
+          "say": "একটা বৃষ্টির ফোঁটা এক কিলোমিটার ওপর থেকে পড়তে পারে। তাহলে তো সেটা ভয়ানক জোরে আসার কথা। তবু বৃষ্টিতে ব্যথা লাগে না কেন?",
+          "show": "Why doesn't rain *hurt*?",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Air fights back",
+      "data": {
+        "view": [
+          1000,
+          780
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 360,
+            "r": 70,
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 372,
+            "t": "drop",
+            "color": "#e8ecff",
+            "size": 44,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                440
+              ],
+              [
+                500,
+                640
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 600,
+            "t": "weight",
+            "color": "#ff6b6b",
+            "size": 52,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                280
+              ],
+              [
+                500,
+                130
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 170,
+            "t": "air drag",
+            "color": "#7ee787",
+            "size": 52,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                420,
+                290
+              ],
+              [
+                420,
+                200
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "t": "buoyancy",
+            "color": "#ffcc33",
+            "size": 48,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 720,
+            "t": "drag + buoyancy = weight",
+            "color": "#e8ecff",
+            "size": 52,
+            "anchor": "middle",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "পড়ন্ত বৃষ্টির ফোঁটা প্রথমে গ্র্যাভিটির টানে জোর বাড়ায়। কিন্তু হাওয়া উল্টো দিকে ঠেলে, আর ফোঁটা যত জোরে যায়, সেই ঠেলাও তত বাড়ে।",
+          "show": "Faster drop → *more drag*",
+          "tone": "key"
+        },
+        {
+          "say": "একটু পরেই হাওয়ার ঠেলা আর ওপরের দিকে প্লবতার ঠেলা মিলে ফোঁটার ওজনের সমান হয়ে যায়। নেট ফোর্স শূন্য, তাই তার গতি আর বাড়ে না।",
+          "show": "Forces *balance*"
+        },
+        {
+          "say": "এবার সে একটা স্থির গতিতে পড়ে, যাকে বলে টার্মিনাল ভেলোসিটি। বড় ফোঁটা আরও জোরে পড়ে: এই গতি ব্যাসার্ধের বর্গের সমানুপাতিক।",
+          "show": "*Terminal velocity*",
+          "tone": "key"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "One gram, one kilometre",
+      "data": {
+        "bars": [
+          {
+            "label": "No air",
+            "value": 141,
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "label": "Real air",
+            "value": 50,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 160,
+        "unit": " m/s",
+        "decimals": 0
+      },
+      "lines": [
+        {
+          "say": "ধরুন এক গ্রামের একটা ফোঁটা এক কিলোমিটার পড়ছে। হাওয়া একদম না থাকলে, সেটা প্রায় সেকেন্ডে একশো চল্লিশ মিটার গতিতে আঘাত করত।",
+          "show": "No air: *~140 m/s*"
+        },
+        {
+          "say": "আসল হাওয়ায় সেটা মাটিতে পড়ে প্রায় সেকেন্ডে পঞ্চাশ মিটার গতিতে। নামার পথে হাওয়াই তার বেশিরভাগ এনার্জি কেড়ে নেয়।",
+          "show": "Real air: *50 m/s*",
+          "tone": "emph"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Air sets the speed limit",
+      "lines": [
+        {
+          "say": "তাই হাওয়া নিজেই প্রতিটা বৃষ্টির ফোঁটার একটা স্পিড লিমিট বেঁধে দেয়।",
+          "show": "Air sets a *speed limit*"
+        },
+        {
+          "say": "কমেন্টে জানান, এরপর কোন টপিক চান? CollegeLancer ডট কম ভিজিট করুন, আর সাবস্ক্রাইব করতে ভুলবেন না!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "BN",
+  "dub_of": "GS-21-S01-EN"
+}
