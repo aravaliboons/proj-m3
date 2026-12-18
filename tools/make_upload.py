@@ -29,7 +29,7 @@ def safe(name: str) -> str:
 
 # Videos go into <class>/<subject>/<language> folders: 06_Upload/Class 12/Chemistry/Hindi,
 # 06_Upload/Class 12/Physics/English (<id>-EN), 06_Upload/Class 11/..., and 06_Upload/General Science/<language>
-# for IDs without a class (GS-...).
+# for IDs without a class (GS-...). Shorts (IDs with -Snn) go under Shorts/ first: 06_Upload/Shorts/Class 12/Chemistry/Hindi.
 LANG_DIRS = {"EN": "English", "ES": "Spanish", "BN": "Bengali", "MR": "Marathi", "TE": "Telugu", "GU": "Gujarati", "TA": "Tamil"}  # anything else is an original Hindi video
 SUBJECTS = {"C": "Chemistry", "P": "Physics", "M": "Maths", "B": "Biology"}
 
@@ -37,7 +37,8 @@ SUBJECTS = {"C": "Chemistry", "P": "Physics", "M": "Maths", "B": "Biology"}
 def lang_dir(vid: str) -> str:
     m = re.match(r"^([A-Z]+)(11|12)-", vid)
     cls = f"Class {m.group(2)}/{SUBJECTS.get(m.group(1), m.group(1))}" if m else "General Science"
-    return f"{cls}/{LANG_DIRS.get(vid.rsplit('-', 1)[-1], 'Hindi')}"
+    short = "Shorts/" if re.search(r"-S\d\d(-|$)", vid) else ""   # Shorts get their own top folder (user, 2026-12-18)
+    return f"{short}{cls}/{LANG_DIRS.get(vid.rsplit('-', 1)[-1], 'Hindi')}"
 
 
 def make(vid: str) -> None:

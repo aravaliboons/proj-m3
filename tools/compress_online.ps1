@@ -28,7 +28,9 @@ function Get-LangDir($id) {
     $s = if ($subjects.ContainsKey($Matches[1])) { $subjects[$Matches[1]] } else { $Matches[1] }
     Join-Path "Class $($Matches[2])" $s
   } else { 'General Science' }
-  Join-Path $cls $lang
+  $p = Join-Path $cls $lang
+  if ($id -match '-S\d\d(-|$)') { $p = Join-Path 'Shorts' $p }   # Shorts get their own top folder (user, 2026-12-18)
+  $p
 }
 function Get-UpFile($id) { $d = Get-LangDir $id; Get-ChildItem (Join-Path $up $d) -Filter "$id - *.mp4" | Select-Object -First 1 }
 
