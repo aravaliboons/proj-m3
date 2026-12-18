@@ -15,7 +15,7 @@ for (const vid of ids) {
   let c = 0;
   t.scenes.forEach((s, i) => {
     const starts = []; let local = 0;
-    for (const l of s.lines) { starts.push(local); local += Math.ceil(((l.seconds ?? 2) + GAP) * FPS); }
+    for (const l of s.lines) { starts.push(local); local += Math.ceil(((l.seconds ?? 2) + (l.hold ?? 0) + GAP) * FPS); }
     const dur = local + Math.ceil(TAIL * FPS);
     const f = c + Math.min(starts[starts.length - 1] + 75, dur - 5);
     const out = `${outDir}/${vid}_${String(i).padStart(2, '0')}.png`;

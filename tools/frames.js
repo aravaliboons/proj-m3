@@ -8,7 +8,7 @@ const FPS = 30, LINE_GAP_SEC = 0.35, SCENE_TAIL_SEC = 0.4;
 const t = JSON.parse(fs.readFileSync(`public/videos/${videoId}/timeline.json`, 'utf8').replace(/^﻿/, ''));
 let total = 0;
 for (const s of t.scenes) {
-  for (const l of s.lines) total += Math.ceil(((l.seconds ?? 2) + LINE_GAP_SEC) * FPS);
+  for (const l of s.lines) total += Math.ceil(((l.seconds ?? 2) + (l.hold ?? 0) + LINE_GAP_SEC) * FPS);
   total += Math.ceil(SCENE_TAIL_SEC * FPS);
 }
 total = Math.max(total, 1);

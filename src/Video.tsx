@@ -7,7 +7,8 @@ import {SCENES} from './scenes';
 import {FPS, LINE_GAP_SEC, SCENE_TAIL_SEC} from './theme';
 import {Timeline, VideoProps} from './types';
 
-const lineFrames = (seconds = 2) => Math.ceil((seconds + LINE_GAP_SEC) * FPS);
+// `hold`: optional extra silence (seconds) after a line, e.g. the think-time pause of an MCQ.
+const lineFrames = (seconds = 2, hold = 0) => Math.ceil((seconds + hold + LINE_GAP_SEC) * FPS);
 
 // Frame layout of a whole video, worked out from the voice-over lengths.
 export const layout = (t: Timeline) => {
@@ -17,7 +18,7 @@ export const layout = (t: Timeline) => {
     let local = 0;
     for (const line of scene.lines) {
       lineStarts.push(local);
-      local += lineFrames(line.seconds);
+      local += lineFrames(line.seconds, line.hold);
     }
     const duration = local + Math.ceil(SCENE_TAIL_SEC * FPS);
     const entry = {scene, from: cursor, duration, lineStarts};

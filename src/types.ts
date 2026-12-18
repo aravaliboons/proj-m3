@@ -3,6 +3,7 @@ export type Line = {
   show: string; // caption on screen
   audio?: string; // set by tools/tts.py
   seconds?: number; // set by tools/tts.py
+  hold?: number; // extra silence after the line (seconds), e.g. MCQ think time
 };
 
 export type Scene = {
