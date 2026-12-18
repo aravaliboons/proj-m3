@@ -30,7 +30,7 @@ def safe(name: str) -> str:
 # Videos go into <class>/<subject>/<language> folders: 06_Upload/Class 12/Chemistry/Hindi,
 # 06_Upload/Class 12/Physics/English (<id>-EN), 06_Upload/Class 11/..., and 06_Upload/General Science/<language>
 # for IDs without a class (GS-...).
-LANG_DIRS = {"EN": "English"}  # anything else is an original Hindi video
+LANG_DIRS = {"EN": "English", "ES": "Spanish"}  # anything else is an original Hindi video
 SUBJECTS = {"C": "Chemistry", "P": "Physics", "M": "Maths", "B": "Biology"}
 
 
