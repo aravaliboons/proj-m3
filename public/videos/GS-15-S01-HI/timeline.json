@@ -1,0 +1,126 @@
+{
+  "id": "GS-15-S01-HI",
+  "format": "short",
+  "title": "PUE क्या है? Data Centre की बिजली कहाँ जाती है",
+  "sources": [
+    "US Department of Energy, Federal Energy Management Program, 'Best Practices Guide for Energy-Efficient Data Center Design' (NREL, O. Van Geet and D. Sickinger, revised July 2024), energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf: sec. 8.1 Power Usage Effectiveness: PUE = total annual facility energy / total annual IT equipment energy; an average data center has a PUE of 1.6, several recent super-efficient data centers achieve below 1.1 (Uptime Institute 2022 survey: large data centers averaged 1.55); table Standard 1.6, Good 1.4, Better 1.1; a PUE of 1.0 means 100% of the power goes to IT equipment and none to cooling, lighting or other non-IT loads; PUE only measures the efficiency of the supporting infrastructure; originally defined by The Green Grid, now an ISO/IEC standard"
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One number, big secret",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "Data centres एक number पर बड़ा गर्व करते हैं: P U E। इसका मतलब क्या है, और एक दशमलव एक, एक दशमलव छह से इतना बेहतर क्यों है?",
+          "show": "1.1 vs 1.6: *why care*?",
+          "tone": "question",
+          "audio": "videos/GS-15-S01-HI/audio/s00_l00.mp3",
+          "seconds": 11.808
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Power Usage Effectiveness",
+      "data": {
+        "formula": "PUE = Total facility energy ÷ IT energy",
+        "size": 60,
+        "terms": [
+          [
+            "1.0",
+            "all power reaches the computers"
+          ],
+          [
+            "Cooling, lights, losses",
+            "push PUE above 1"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "P U E यानी power usage effectiveness। साल भर में पूरी building की energy लीजिए, और उसे सिर्फ़ computers की energy से भाग दीजिए।",
+          "show": "Total ÷ *computers*",
+          "tone": "key",
+          "audio": "videos/GS-15-S01-HI/audio/s01_l00.mp3",
+          "seconds": 12.24
+        },
+        {
+          "say": "P U E ठीक एक हो, तो हर unit computers तक पहुँची, cooling या lights पर कुछ नहीं गया। यही perfect score है।",
+          "show": "PUE 1.0 = *perfect*",
+          "audio": "videos/GS-15-S01-HI/audio/s01_l01.mp3",
+          "seconds": 9.648
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Standard, good, better",
+      "data": {
+        "bars": [
+          {
+            "label": "Standard",
+            "value": 1.6,
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "Good",
+            "value": 1.4,
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "Better",
+            "value": 1.1,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 2,
+        "unit": "",
+        "decimals": 1
+      },
+      "lines": [
+        {
+          "say": "एक औसत data centre का score लगभग एक दशमलव छह है: computers की हर एक unit पर करीब शून्य दशमलव छह unit और cooling वग़ैरह पर जाती है।",
+          "show": "Average: *1.6*",
+          "audio": "videos/GS-15-S01-HI/audio/s02_l00.mp3",
+          "seconds": 11.616
+        },
+        {
+          "say": "बहुत efficient data centres एक दशमलव एक से भी नीचे पहुँचते हैं। यानी P U E जितना कम, computers के आस-पास उतनी कम energy बर्बाद।",
+          "show": "Best: *below 1.1*",
+          "tone": "emph",
+          "audio": "videos/GS-15-S01-HI/audio/s02_l01.mp3",
+          "seconds": 12.792
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Lower is better",
+      "lines": [
+        {
+          "say": "बस याद रखिए, P U E सिर्फ़ computers के आस-पास की building को मापता है, ख़ुद computers कितना अच्छा काम करते हैं, यह नहीं।",
+          "show": "PUE: *lower is better*",
+          "audio": "videos/GS-15-S01-HI/audio/s03_l00.mp3",
+          "seconds": 9.696
+        },
+        {
+          "say": "और बताइए, आप अगली video किस topic पर चाहते हैं? Comment में ज़रूर लिखिए। CollegeLancer dot com पर visit कीजिए, और subscribe ज़रूर कीजिए!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/GS-15-S01-HI/audio/s03_l01.mp3",
+          "seconds": 12.696
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "GS-15-S01-EN"
+}
