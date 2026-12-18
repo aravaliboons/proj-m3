@@ -1,0 +1,145 @@
+{
+  "id": "Q12-PHY-03-S01-HI",
+  "format": "short",
+  "title": "60 W या 100 W: किस Bulb का Resistance ज़्यादा?",
+  "sources": [
+    "Past paper: CBSE Physics sample question paper 2026-27, Q2 (two 1000 W, 220 V heaters in parallel across 220 V: total power 2000 W).",
+    "Past paper: CBSE Physics board exam 2024, set 55/2/1, Q2 (drift speed vd at potential difference V; V halved: vd/2).",
+    "Past paper: CBSE Physics sample question paper 2026-27, Q10 (bulbs 200 V 60 W and 200 V 100 W: R1/R2 = 5:3).",
+    "NCERT Physics Class 12 Part I, Current Electricity (leph103, Reprint 2026-27): power P = I V (3.32), P = I^2 R = V^2/R (3.33); drift velocity vd = e E tau / m, and the field in a conductor of length l is E = V/l, so vd is proportional to V.",
+    "Checks: each heater across its rated 220 V gives 1000 W, total 2000 W; R = V^2/P so R1/R2 = P2/P1 = 100/60 = 5/3."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Current electricity",
+      "data": {
+        "emoji": "💡"
+      },
+      "lines": [
+        {
+          "say": "साथ-साथ लगे दो heaters, धीमे पड़ते electrons, और अलग rating वाले दो bulbs। तीन सवाल: timer से पहले जवाब दीजिए!",
+          "show": "Current: *3 questions*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "PHYSICS · Q1/3",
+        "q": "Two identical heaters, each *1000 W, 220 V*, in *parallel* across 220 V. Total power:",
+        "options": [
+          "200 W",
+          "250 W",
+          "2000 W",
+          "2500 W"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। दो एक जैसे heaters, हर एक की rating एक हज़ार watt और दो सौ बीस volt, दो सौ बीस volt पर parallel में जुड़े हैं। कुल power कितनी है?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option C: दो हज़ार watt।",
+          "show": "Answer: *C*",
+          "tone": "key"
+        },
+        {
+          "say": "Parallel में हर heater को उसकी पूरी rated voltage मिलती है, इसलिए हर एक हज़ार watt देता है। दोनों मिलकर दो हज़ार watt।",
+          "show": "Each at rated V → *1000 + 1000 W*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "PHYSICS · Q2/3",
+        "q": "Electrons drift with speed v_d at voltage V. If V is *halved*, the drift speed becomes:",
+        "options": [
+          "v_d/2",
+          "v_d",
+          "2v_d",
+          "4v_d"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। Voltage V पर electrons एक drift speed से चलते हैं। Voltage आधा कर दें, तो drift speed कितनी होगी?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: आधी।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "Drift speed, electric field के proportional है, और field बराबर voltage बटा length। आधा voltage, तो आधी drift speed।",
+          "show": "v_d ∝ E = V/l → *halves*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "PHYSICS · Q3/3",
+        "q": "Bulb 1: *200 V, 60 W*. Bulb 2: *200 V, 100 W*. Ratio of resistances R₁ : R₂ =",
+        "options": [
+          "5 : 3",
+          "3 : 5",
+          "3 : 4",
+          "4 : 3"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। पहला bulb दो सौ volt, साठ watt का है और दूसरा दो सौ volt, सौ watt का। इनके resistances का ratio क्या है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: पाँच अनुपात तीन।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "Resistance बराबर V square बटा P। Voltage एक जैसा हो तो resistance, power के उल्टे अनुपात में: सौ बटा साठ, यानी पाँच अनुपात तीन।",
+          "show": "R = V²/P → *dimmer bulb, more R*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Current electricity",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-PHY-03-S01-EN"
+}
