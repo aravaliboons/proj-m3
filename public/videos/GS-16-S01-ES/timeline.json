@@ -1,0 +1,675 @@
+{
+  "id": "GS-16-S01-ES",
+  "format": "short",
+  "title": "¿Por qué los centros de datos llevan agua hasta los chips?",
+  "sources": [
+    "US Department of Energy, Federal Energy Management Program, 'Best Practices Guide for Energy-Efficient Data Center Design' (NREL, O. Van Geet and D. Sickinger, revised July 2024), energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf: sec. 3: ASHRAE class H1 for high-density servers with high-powered CPUs, GPUs and memory needing increased cooling; operators should consider direct liquid cooling of high-density servers; sec. 5.6 Direct Liquid Cooling: transfers waste heat to a fluid at or very near the point the heat is generated rather than to room air; can serve higher heat densities and be much more efficient than air cooling, as water flow is a much more efficient method of transporting heat; fluids range from treated water to glycol to dielectric (nonconductive) fluids; classes: rear-door heat exchangers, cold plates, immersion; some capture practically all the heat without fans; warmer water allows pairing with a water-side economizer; ASHRAE: liquid cooling becoming more mainstream due to increasing socket power"
+  ],
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Los ventiladores no bastan",
+      "data": {
+        "emoji": "💧"
+      },
+      "lines": [
+        {
+          "say": "Los servidores más nuevos, llenos de procesadores y chips gráficos potentes, se calientan tanto que los ventiladores y el aire frío no dan abasto. ¡Por eso los ingenieros llevan agua hasta los chips!",
+          "show": "¿Agua *junto a* los chips?",
+          "tone": "question",
+          "audio": "videos/GS-16-S01-ES/audio/s00_l00.mp3",
+          "seconds": 12.432
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Atrapar el calor en origen",
+      "data": {
+        "view": [
+          1000,
+          700
+        ],
+        "items": [
+          {
+            "k": "poly",
+            "pts": [
+              [
+                230.0,
+                280.0
+              ],
+              [
+                430.0,
+                280.0
+              ],
+              [
+                430.0,
+                480.0
+              ],
+              [
+                230.0,
+                480.0
+              ]
+            ],
+            "fill": "#2a3470",
+            "stroke": "#4fd1ff",
+            "line": 0,
+            "op": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250.0,
+                280.0
+              ],
+              [
+                250.0,
+                258.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                250.0,
+                480.0
+              ],
+              [
+                250.0,
+                502.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230.0,
+                300.0
+              ],
+              [
+                208.0,
+                300.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430.0,
+                300.0
+              ],
+              [
+                452.0,
+                300.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                290.0,
+                280.0
+              ],
+              [
+                290.0,
+                258.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                290.0,
+                480.0
+              ],
+              [
+                290.0,
+                502.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230.0,
+                340.0
+              ],
+              [
+                208.0,
+                340.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430.0,
+                340.0
+              ],
+              [
+                452.0,
+                340.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                280.0
+              ],
+              [
+                330.0,
+                258.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                330.0,
+                480.0
+              ],
+              [
+                330.0,
+                502.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230.0,
+                380.0
+              ],
+              [
+                208.0,
+                380.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430.0,
+                380.0
+              ],
+              [
+                452.0,
+                380.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                370.0,
+                280.0
+              ],
+              [
+                370.0,
+                258.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                370.0,
+                480.0
+              ],
+              [
+                370.0,
+                502.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230.0,
+                420.0
+              ],
+              [
+                208.0,
+                420.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430.0,
+                420.0
+              ],
+              [
+                452.0,
+                420.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                410.0,
+                280.0
+              ],
+              [
+                410.0,
+                258.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                410.0,
+                480.0
+              ],
+              [
+                410.0,
+                502.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                230.0,
+                460.0
+              ],
+              [
+                208.0,
+                460.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                430.0,
+                460.0
+              ],
+              [
+                452.0,
+                460.0
+              ]
+            ],
+            "color": "#b9c3ff",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 330,
+            "y": 392,
+            "t": "GPU",
+            "color": "#e8ecff",
+            "size": 32,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                292.0,
+                250.0
+              ],
+              [
+                308.0,
+                233.3
+              ],
+              [
+                292.0,
+                216.7
+              ],
+              [
+                308.0,
+                200.0
+              ],
+              [
+                292.0,
+                183.3
+              ],
+              [
+                308.0,
+                166.7
+              ],
+              [
+                292.0,
+                150.0
+              ]
+            ],
+            "color": "#ffa64d",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                322.0,
+                250.0
+              ],
+              [
+                338.0,
+                233.3
+              ],
+              [
+                322.0,
+                216.7
+              ],
+              [
+                338.0,
+                200.0
+              ],
+              [
+                322.0,
+                183.3
+              ],
+              [
+                338.0,
+                166.7
+              ],
+              [
+                322.0,
+                150.0
+              ]
+            ],
+            "color": "#ffa64d",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                352.0,
+                250.0
+              ],
+              [
+                368.0,
+                233.3
+              ],
+              [
+                352.0,
+                216.7
+              ],
+              [
+                368.0,
+                200.0
+              ],
+              [
+                352.0,
+                183.3
+              ],
+              [
+                368.0,
+                166.7
+              ],
+              [
+                352.0,
+                150.0
+              ]
+            ],
+            "color": "#ffa64d",
+            "w": 4,
+            "line": 0
+          },
+          {
+            "k": "poly",
+            "pts": [
+              [
+                560,
+                300
+              ],
+              [
+                900,
+                300
+              ],
+              [
+                900,
+                460
+              ],
+              [
+                560,
+                460
+              ]
+            ],
+            "fill": "#4fa8ff33",
+            "stroke": "#4fa8ff",
+            "line": 1,
+            "op": 1
+          },
+          {
+            "k": "text",
+            "x": 730,
+            "y": 395,
+            "t": "placa fría",
+            "color": "#4fa8ff",
+            "size": 34,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                620,
+                300
+              ],
+              [
+                620,
+                160
+              ],
+              [
+                960,
+                160
+              ]
+            ],
+            "color": "#4fa8ff",
+            "w": 14,
+            "line": 1
+          },
+          {
+            "k": "line",
+            "pts": [
+              [
+                840,
+                460
+              ],
+              [
+                840,
+                600
+              ],
+              [
+                960,
+                600
+              ]
+            ],
+            "color": "#ff6b6b",
+            "w": 14,
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 130,
+            "t": "entra agua fría",
+            "color": "#4fd1ff",
+            "size": 36,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 800,
+            "y": 650,
+            "t": "sale agua tibia",
+            "color": "#ffa64d",
+            "size": 36,
+            "anchor": "middle",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "Con refrigeración por aire, los chips calientan el aire de la sala, y luego hay que enfriar toda la sala.",
+          "show": "Aire: calentar la sala *y luego* enfriarla",
+          "audio": "videos/GS-16-S01-ES/audio/s01_l00.mp3",
+          "seconds": 6.432
+        },
+        {
+          "say": "La refrigeración líquida directa pasa el calor a un líquido justo donde se produce, por ejemplo con una placa fría de metal apoyada sobre el chip.",
+          "show": "Líquido: calor atrapado *en el chip*",
+          "tone": "key",
+          "audio": "videos/GS-16-S01-ES/audio/s01_l01.mp3",
+          "seconds": 9.288
+        },
+        {
+          "say": "El agua en movimiento se lleva el calor mucho mejor que el aire, así que un solo armario puede tener mucha más potencia.",
+          "show": "El agua lleva el calor *mucho mejor*",
+          "tone": "emph",
+          "audio": "videos/GS-16-S01-ES/audio/s01_l02.mp3",
+          "seconds": 7.728
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "title": "Tres formas de usar líquido",
+      "data": {
+        "bullets": [
+          "Intercambiador en la puerta trasera",
+          "Placa fría sobre el chip",
+          "Inmersión en líquido no conductor"
+        ],
+        "bulletLines": [
+          0,
+          0,
+          0
+        ]
+      },
+      "lines": [
+        {
+          "say": "Hay tres estilos principales. Una puerta enfriada por agua detrás del armario, placas frías sobre los chips, o sumergir todo el servidor en un líquido especial que no conduce la electricidad.",
+          "show": "Puerta · placa · *inmersión*",
+          "tone": "key",
+          "audio": "videos/GS-16-S01-ES/audio/s02_l00.mp3",
+          "seconds": 13.224
+        },
+        {
+          "say": "Algunos de estos sistemas capturan casi todo el calor sin ningún ventilador.",
+          "show": "Casi *sin ventiladores*",
+          "audio": "videos/GS-16-S01-ES/audio/s02_l01.mp3",
+          "seconds": 5.04
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Chips más calientes, servidores más mojados",
+      "lines": [
+        {
+          "say": "A medida que los chips se vuelven más potentes, la refrigeración líquida es cada vez más común en los centros de datos.",
+          "show": "La refrigeración líquida *crece*",
+          "audio": "videos/GS-16-S01-ES/audio/s03_l00.mp3",
+          "seconds": 7.248
+        },
+        {
+          "say": "Cuéntanos en los comentarios: ¿qué tema quieres para el próximo vídeo? Visita CollegeLancer punto com, ¡y no olvides suscribirte!",
+          "show": "¿Próximo tema? *¡Coméntalo!*",
+          "tone": "question",
+          "audio": "videos/GS-16-S01-ES/audio/s03_l01.mp3",
+          "seconds": 8.784
+        }
+      ],
+      "data": {
+        "subscribe": "SUSCRÍBETE"
+      }
+    }
+  ],
+  "language": "ES",
+  "dub_of": "GS-16-S01-EN"
+}

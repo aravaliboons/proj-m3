@@ -16,6 +16,7 @@ import sys
 from pathlib import Path
 
 VOICES = {"EN": ("en-US-AndrewNeural", "+0%"), "HI": ("hi-IN-MadhurNeural", "+5%"), "ES": ("es-ES-AlvaroNeural", "+0%")}
+SUBSCRIBE = {"ES": "SUSCRÍBETE"}  # outro button text for languages with translated on-screen text
 ROOT = Path(__file__).resolve().parent.parent / "public" / "videos"
 DUBS = Path(__file__).resolve().parents[2] / "01_Video_Plan" / "dubs"
 
@@ -64,6 +65,10 @@ def build(vid, lines_path, lang="EN"):
     for k, _, line in keys(s):
         line["say"] = tr[k].strip()
     s["scenes"] = remap(s["scenes"], screen_map(lang))
+    if lang in SUBSCRIBE:
+        for sc in s["scenes"]:
+            if sc.get("type") == "outro":
+                sc.setdefault("data", {})["subscribe"] = SUBSCRIBE[lang]
     # An English master (<base>-EN) dubs to <base>-<LANG>; a Hindi master <ID> dubs to <ID>-<LANG>.
     base = vid[:-3] if vid.endswith("-EN") and lang != "EN" else vid
     new_id = f"{base}-{lang}"

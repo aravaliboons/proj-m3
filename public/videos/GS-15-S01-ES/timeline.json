@@ -1,0 +1,129 @@
+{
+  "id": "GS-15-S01-ES",
+  "format": "short",
+  "title": "PUE: ¿cuánta energía desperdicia un centro de datos?",
+  "sources": [
+    "US Department of Energy, Federal Energy Management Program, 'Best Practices Guide for Energy-Efficient Data Center Design' (NREL, O. Van Geet and D. Sickinger, revised July 2024), energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf: sec. 8.1 Power Usage Effectiveness: PUE = total annual facility energy / total annual IT equipment energy; an average data center has a PUE of 1.6, several recent super-efficient data centers achieve below 1.1 (Uptime Institute 2022 survey: large data centers averaged 1.55); table Standard 1.6, Good 1.4, Better 1.1; a PUE of 1.0 means 100% of the power goes to IT equipment and none to cooling, lighting or other non-IT loads; PUE only measures the efficiency of the supporting infrastructure; originally defined by The Green Grid, now an ISO/IEC standard"
+  ],
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Un número, un gran secreto",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "A los centros de datos les encanta presumir de un número: el P U E. ¿Qué significa, y por qué uno coma uno es mucho mejor que uno coma seis?",
+          "show": "1,1 vs 1,6: ¿*qué importa*?",
+          "tone": "question",
+          "audio": "videos/GS-15-S01-ES/audio/s00_l00.mp3",
+          "seconds": 8.544
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Eficacia en el uso de la energía",
+      "data": {
+        "formula": "PUE = Energía total ÷ energía de TI",
+        "size": 60,
+        "terms": [
+          [
+            "1.0",
+            "toda la energía llega a los ordenadores"
+          ],
+          [
+            "Frío, luces, pérdidas",
+            "suben el PUE por encima de 1"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "P U E significa eficacia en el uso de la energía. Toma toda la energía que usa el edificio en un año y divídela entre la energía que usan solo los ordenadores.",
+          "show": "Total ÷ *ordenadores*",
+          "tone": "key",
+          "audio": "videos/GS-15-S01-ES/audio/s01_l00.mp3",
+          "seconds": 10.464
+        },
+        {
+          "say": "Un P U E de exactamente uno significaría que toda la energía va a los ordenadores, y nada a la refrigeración o a las luces. Esa es la puntuación perfecta.",
+          "show": "PUE 1,0 = *perfecto*",
+          "audio": "videos/GS-15-S01-ES/audio/s01_l01.mp3",
+          "seconds": 10.392
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Estándar, bueno, mejor",
+      "data": {
+        "bars": [
+          {
+            "label": "Estándar",
+            "value": 1.6,
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "Bueno",
+            "value": 1.4,
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "Mejor",
+            "value": 1.1,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 2,
+        "unit": "",
+        "decimals": 1
+      },
+      "lines": [
+        {
+          "say": "Un centro de datos medio saca alrededor de uno coma seis: por cada unidad que usan los ordenadores, unas cero coma seis más van a refrigeración y todo lo demás.",
+          "show": "Media: *1,6*",
+          "audio": "videos/GS-15-S01-ES/audio/s02_l00.mp3",
+          "seconds": 9.792
+        },
+        {
+          "say": "Los más eficientes bajan de uno coma uno. Así que cuanto más bajo el P U E, menos energía se desperdicia alrededor de los ordenadores.",
+          "show": "Los mejores: *menos de 1,1*",
+          "tone": "emph",
+          "audio": "videos/GS-15-S01-ES/audio/s02_l01.mp3",
+          "seconds": 10.056
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Cuanto más bajo, mejor",
+      "lines": [
+        {
+          "say": "Eso sí, el P U E solo mide el edificio que rodea a los ordenadores, no lo bien que trabajan los propios ordenadores.",
+          "show": "PUE: *más bajo, mejor*",
+          "audio": "videos/GS-15-S01-ES/audio/s03_l00.mp3",
+          "seconds": 7.656
+        },
+        {
+          "say": "Cuéntanos en los comentarios: ¿qué tema quieres para el próximo vídeo? Visita CollegeLancer punto com, ¡y no olvides suscribirte!",
+          "show": "¿Próximo tema? *¡Coméntalo!*",
+          "tone": "question",
+          "audio": "videos/GS-15-S01-ES/audio/s03_l01.mp3",
+          "seconds": 8.784
+        }
+      ],
+      "data": {
+        "subscribe": "SUSCRÍBETE"
+      }
+    }
+  ],
+  "language": "ES",
+  "dub_of": "GS-15-S01-EN"
+}

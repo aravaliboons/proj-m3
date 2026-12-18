@@ -171,7 +171,7 @@ export const Outro: React.FC<SceneProps> = ({scene}) => {
           opacity: interpolate(frame, [15, 30], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}),
         }}
       >
-        SUBSCRIBE <span style={{display: 'inline-block', transform: `rotate(${bell}deg)`}}>🔔</span>
+        {(scene.data?.subscribe as string) ?? 'SUBSCRIBE'} <span style={{display: 'inline-block', transform: `rotate(${bell}deg)`}}>🔔</span>
       </div>
     </Centered>
   );
