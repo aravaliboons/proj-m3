@@ -1,0 +1,173 @@
+{
+  "id": "Q12-MAT-04-S02-HI",
+  "format": "short",
+  "title": "कौन सा Matrix अपने Adjoint के बराबर होता है?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2024, set 65/3/1, Q3 (A = [a b; c d] with adj A = A: a + b + c + d = 2a).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/4/1, Q4 (3 x 3 matrix A, value of |A (adj A)|: 1000, as |A| = 10).",
+    "Past paper: CBSE Mathematics sample question paper 2025-26, Q4 (determinant of a matrix built from A, |A| given; topic for question 3).",
+    "NCERT Mathematics Class 12 Part I, Determinants (lemh104, Reprint 2026-27): adjoint of [a11 a12; a21 a22] is [a22 -a12; -a21 a11]; A (adj A) = (adj A) A = |A| I; 'In general, if A is a square matrix of order n, then | adj (A) | = | A |^(n - 1).'",
+    "Checks: [d -b; -c a] = [a b; c d] gives d = a, b = 0, c = 0, so a + b + c + d = 2a; |A (adj A)| = | |A| I | = |A|^3 = 1000 for |A| = 10, n = 3; |adj A| = 4^2 = 16."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Determinants",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "अपने adjoint के बराबर matrix, एक determinant जो matrix नहीं बल्कि number है, और एक power वाला rule। तीन सवाल!",
+          "show": "Adjoint *traps*: 3 Qs",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s00_l00.mp3",
+          "seconds": 9.72
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "A = [a  b ; c  d] satisfies *adj A = A*. Then a + b + c + d =",
+        "options": [
+          "2a",
+          "2b",
+          "2c",
+          "0"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। a, b, c, d entries वाला दो बटा दो matrix A, adjoint A बराबर A को satisfy करता है। a प्लस b प्लस c प्लस d कितना है?",
+          "show": "Question *1 of 3*",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s01_l00.mp3",
+          "seconds": 13.824
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s01_l01.mp3",
+          "seconds": 2.592
+        },
+        {
+          "say": "सही जवाब है option A: दो a।",
+          "show": "Answer: *A*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s01_l02.mp3",
+          "seconds": 3.84
+        },
+        {
+          "say": "Adjoint होता है d, माइनस b, माइनस c, a। इसे A के बराबर रखने पर d बराबर a, और b और c दोनों शून्य। जोड़ दो a।",
+          "show": "adj A = [d −b ; −c a] → *2a*",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s01_l03.mp3",
+          "seconds": 12.048
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "A is a *3 × 3* matrix with *|A| = 10*. Then *|A (adj A)|* =",
+        "options": [
+          "100 I",
+          "10 I",
+          "10",
+          "1000"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। A एक तीन बटा तीन matrix है जिसका determinant दस है। A गुणा adjoint A का determinant कितना है?",
+          "show": "Question *2 of 3*",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s02_l00.mp3",
+          "seconds": 11.304
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s02_l01.mp3",
+          "seconds": 2.592
+        },
+        {
+          "say": "सही जवाब है option D: एक हज़ार।",
+          "show": "Answer: *D*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s02_l02.mp3",
+          "seconds": 3.984
+        },
+        {
+          "say": "A गुणा adjoint A, दस गुणा identity है। उसका determinant दस का cube, यानी एक हज़ार: एक number, matrix नहीं।",
+          "show": "|10 I₃| = 10³ = *1000*",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s02_l03.mp3",
+          "seconds": 10.656
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "A is a *3 × 3* matrix with *|A| = 4*. Then *|adj A|* =",
+        "options": [
+          "4",
+          "8",
+          "16",
+          "64"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। A एक तीन बटा तीन matrix है जिसका determinant चार है। उसके adjoint का determinant कितना है?",
+          "show": "Question *3 of 3*",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s03_l00.mp3",
+          "seconds": 11.064
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s03_l01.mp3",
+          "seconds": 2.592
+        },
+        {
+          "say": "सही जवाब है option C: सोलह।",
+          "show": "Answer: *C*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s03_l02.mp3",
+          "seconds": 3.768
+        },
+        {
+          "say": "Order n के लिए adjoint का determinant, determinant की घात n माइनस एक होता है। चार का square सोलह।",
+          "show": "|adj A| = |A|ⁿ⁻¹ = 4² = *16*",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s03_l03.mp3",
+          "seconds": 9.048
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Determinants",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-04-S02-HI/audio/s04_l00.mp3",
+          "seconds": 11.064
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-04-S02-EN"
+}
