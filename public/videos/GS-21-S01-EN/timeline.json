@@ -1,0 +1,227 @@
+{
+  "id": "GS-21-S01-EN",
+  "format": "short",
+  "title": "Rain Falls a Kilometre. Why Doesn't It Hurt?",
+  "sources": [
+    "NCERT Physics XI, Mechanical Properties of Fluids (keph202) Stokes' law sec.: raindrop accelerates initially, retarding force grows with velocity; when viscous force plus buoyant force equals gravity the net force is zero and it falls at constant terminal velocity; vt depends on square of radius. Work, Energy and Power (keph105) worked example: 1.00 g drop from 1.00 km hits the ground at 50.0 m/s; gravity does 10 J, resistive force -8.75 J. Without air: v = sqrt(2gh) = sqrt(2*10*1000) ~ 141 m/s (derived, g = 10)."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Rain that does not hurt",
+      "data": {
+        "emoji": "🌧️"
+      },
+      "lines": [
+        {
+          "say": "A raindrop can fall from a kilometre up. That should make it terribly fast. So why does rain not hurt?",
+          "show": "Why doesn't rain *hurt*?",
+          "tone": "question",
+          "audio": "videos/GS-21-S01-EN/audio/s00_l00.mp3",
+          "seconds": 6.552
+        }
+      ]
+    },
+    {
+      "type": "optics",
+      "title": "Air fights back",
+      "data": {
+        "view": [
+          1000,
+          780
+        ],
+        "items": [
+          {
+            "k": "circle",
+            "cx": 500,
+            "cy": 360,
+            "r": 70,
+            "color": "#4fd1ff",
+            "w": 6,
+            "line": 0
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 372,
+            "t": "drop",
+            "color": "#e8ecff",
+            "size": 34,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                440
+              ],
+              [
+                500,
+                640
+              ]
+            ],
+            "color": "#ff6b6b",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 640,
+            "y": 600,
+            "t": "weight",
+            "color": "#ff6b6b",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                500,
+                280
+              ],
+              [
+                500,
+                130
+              ]
+            ],
+            "color": "#7ee787",
+            "line": 0,
+            "w": 8
+          },
+          {
+            "k": "text",
+            "x": 660,
+            "y": 170,
+            "t": "air drag",
+            "color": "#7ee787",
+            "size": 40,
+            "anchor": "middle",
+            "line": 0
+          },
+          {
+            "k": "ray",
+            "pts": [
+              [
+                420,
+                290
+              ],
+              [
+                420,
+                200
+              ]
+            ],
+            "color": "#ffcc33",
+            "line": 1,
+            "w": 6
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "t": "buoyancy",
+            "color": "#ffcc33",
+            "size": 36,
+            "anchor": "middle",
+            "line": 1
+          },
+          {
+            "k": "text",
+            "x": 500,
+            "y": 720,
+            "t": "drag + buoyancy = weight",
+            "color": "#e8ecff",
+            "size": 40,
+            "anchor": "middle",
+            "line": 1
+          }
+        ]
+      },
+      "lines": [
+        {
+          "say": "A falling raindrop first speeds up under gravity. But air pushes back, and that push grows as the drop gets faster.",
+          "show": "Faster drop → *more drag*",
+          "tone": "key",
+          "audio": "videos/GS-21-S01-EN/audio/s01_l00.mp3",
+          "seconds": 8.016
+        },
+        {
+          "say": "Soon the air's push plus the upward buoyant push equals the drop's weight. Net force zero, so it stops speeding up.",
+          "show": "Forces *balance*",
+          "audio": "videos/GS-21-S01-EN/audio/s01_l01.mp3",
+          "seconds": 6.888
+        },
+        {
+          "say": "Now it falls at a steady speed, called terminal velocity. Bigger drops fall faster: this speed goes with the square of the radius.",
+          "show": "*Terminal velocity*",
+          "tone": "key",
+          "audio": "videos/GS-21-S01-EN/audio/s01_l02.mp3",
+          "seconds": 8.904
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "One gram, one kilometre",
+      "data": {
+        "bars": [
+          {
+            "label": "No air",
+            "value": 141,
+            "line": 0,
+            "color": "#ff6b6b"
+          },
+          {
+            "label": "Real air",
+            "value": 50,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 160,
+        "unit": " m/s",
+        "decimals": 0
+      },
+      "lines": [
+        {
+          "say": "Take a one-gram drop falling one kilometre. With no air at all, it would hit at about one hundred and forty metres per second.",
+          "show": "No air: *~140 m/s*",
+          "audio": "videos/GS-21-S01-EN/audio/s02_l00.mp3",
+          "seconds": 6.936
+        },
+        {
+          "say": "In real air, it hits the ground at about fifty metres per second. Air takes away most of its energy on the way down.",
+          "show": "Real air: *50 m/s*",
+          "tone": "emph",
+          "audio": "videos/GS-21-S01-EN/audio/s02_l01.mp3",
+          "seconds": 6.936
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Air sets the speed limit",
+      "lines": [
+        {
+          "say": "So the air itself puts a speed limit on every raindrop.",
+          "show": "Air sets a *speed limit*",
+          "audio": "videos/GS-21-S01-EN/audio/s03_l00.mp3",
+          "seconds": 3.312
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/GS-21-S01-EN/audio/s03_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
