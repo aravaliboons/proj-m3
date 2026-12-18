@@ -1,0 +1,125 @@
+{
+  "id": "GS-15-S01-EN",
+  "format": "short",
+  "title": "PUE 1.6 or 1.1: How Wasteful Is a Data Centre?",
+  "sources": [
+    "US Department of Energy, Federal Energy Management Program, 'Best Practices Guide for Energy-Efficient Data Center Design' (NREL, O. Van Geet and D. Sickinger, revised July 2024), energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf: sec. 8.1 Power Usage Effectiveness: PUE = total annual facility energy / total annual IT equipment energy; an average data center has a PUE of 1.6, several recent super-efficient data centers achieve below 1.1 (Uptime Institute 2022 survey: large data centers averaged 1.55); table Standard 1.6, Good 1.4, Better 1.1; a PUE of 1.0 means 100% of the power goes to IT equipment and none to cooling, lighting or other non-IT loads; PUE only measures the efficiency of the supporting infrastructure; originally defined by The Green Grid, now an ISO/IEC standard"
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "One number, big secret",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "Data centres love to boast about one number: P U E. What does it mean, and why is one point one so much better than one point six?",
+          "show": "1.1 vs 1.6: *why care*?",
+          "tone": "question",
+          "audio": "videos/GS-15-S01-EN/audio/s00_l00.mp3",
+          "seconds": 7.68
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Power Usage Effectiveness",
+      "data": {
+        "formula": "PUE = Total facility energy ÷ IT energy",
+        "size": 60,
+        "terms": [
+          [
+            "1.0",
+            "all power reaches the computers"
+          ],
+          [
+            "Cooling, lights, losses",
+            "push PUE above 1"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "say": "P U E means power usage effectiveness. Take all the energy the building uses in a year, and divide it by the energy used by the computers alone.",
+          "show": "Total ÷ *computers*",
+          "tone": "key",
+          "audio": "videos/GS-15-S01-EN/audio/s01_l00.mp3",
+          "seconds": 9.096
+        },
+        {
+          "say": "A P U E of exactly one would mean every unit goes to the computers, and nothing to cooling or lights. That is the perfect score.",
+          "show": "PUE 1.0 = *perfect*",
+          "audio": "videos/GS-15-S01-EN/audio/s01_l01.mp3",
+          "seconds": 7.368
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Standard, good, better",
+      "data": {
+        "bars": [
+          {
+            "label": "Standard",
+            "value": 1.6,
+            "line": 0,
+            "color": "#ffcc33"
+          },
+          {
+            "label": "Good",
+            "value": 1.4,
+            "line": 1,
+            "color": "#4fd1ff"
+          },
+          {
+            "label": "Better",
+            "value": 1.1,
+            "line": 1,
+            "color": "#7ee787"
+          }
+        ],
+        "max": 2,
+        "unit": "",
+        "decimals": 1
+      },
+      "lines": [
+        {
+          "say": "An average data centre scores about one point six: for every unit the computers use, about zero point six more goes to cooling and everything else.",
+          "show": "Average: *1.6*",
+          "audio": "videos/GS-15-S01-EN/audio/s02_l00.mp3",
+          "seconds": 8.664
+        },
+        {
+          "say": "Super-efficient ones get below one point one. So the lower the P U E, the less energy is wasted around the computers.",
+          "show": "Best: *below 1.1*",
+          "tone": "emph",
+          "audio": "videos/GS-15-S01-EN/audio/s02_l01.mp3",
+          "seconds": 7.296
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Lower is better",
+      "lines": [
+        {
+          "say": "Just remember, P U E only measures the building around the computers, not how well the computers themselves work.",
+          "show": "PUE: *lower is better*",
+          "audio": "videos/GS-15-S01-EN/audio/s03_l00.mp3",
+          "seconds": 6.6
+        },
+        {
+          "say": "Tell us in the comments: which topic do you want next? Visit CollegeLancer dot com, and don't forget to subscribe!",
+          "show": "Next topic? *Comment below!*",
+          "tone": "question",
+          "audio": "videos/GS-15-S01-EN/audio/s03_l01.mp3",
+          "seconds": 6.72
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}
