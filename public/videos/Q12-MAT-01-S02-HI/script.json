@@ -1,0 +1,146 @@
+{
+  "id": "Q12-MAT-01-S02-HI",
+  "format": "short",
+  "title": "Domain बदला, जवाब बदला: 4x + 3 कब Onto नहीं होता?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2024, set 65/1/1, Q1 (f: R+ -> R, f(x) = 4x + 3, R+ = non-negative reals: one-one but not onto).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/1/3, Q7 (R = {(x, y): x is 5 cm shorter than y} on human beings: neither transitive, nor symmetric, nor reflexive).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/3/3, Q8 (f: Z -> Z, f(x) = x^3 - 1: one-one but not onto).",
+    "NCERT Mathematics Class 12 Part I, Relations and Functions (lemh101, Reprint 2026-27), definitions: reflexive if (a, a) in R for every a; symmetric if (a1, a2) in R implies (a2, a1) in R; transitive if (a1, a2), (a2, a3) in R implies (a1, a3) in R.",
+    "Same chapter, Definitions 5-7: one-one (injective) if f(x1) = f(x2) implies x1 = x2; onto (surjective) if every element of Y is the image of some element of X; 'f : X -> Y is onto if and only if Range of f = Y'; bijective if both.",
+    "Checks: 4x + 3 >= 3 on non-negative x, so 0 has no preimage; x^3 - 1 = 1 needs x^3 = 2, no integer solution; x 5 cm shorter than y and y 5 cm shorter than z gives x 10 cm shorter than z."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Relations and functions",
+      "data": {
+        "emoji": "🎯"
+      },
+      "lines": [
+        {
+          "say": "एक ही rule, सिर्फ़ domain बदलने से onto भी हो सकता है और नहीं भी। Functions के तीन सवाल: timer से पहले जवाब दीजिए!",
+          "show": "Domain *changes everything*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "f : [0, ∞) → R, *f(x) = 4x + 3*. Then f is:",
+        "options": [
+          "One-one but not onto",
+          "Onto but not one-one",
+          "Both one-one and onto",
+          "Neither one-one nor onto"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। f, non-negative real numbers से सभी real numbers पर है, और f of x बराबर चार x प्लस तीन। तो f है:",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: one-one है पर onto नहीं।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "अलग-अलग x से अलग values मिलती हैं, इसलिए one-one है। पर हर value कम से कम तीन है, तो शून्य जैसी value कभी नहीं मिलती: onto नहीं।",
+          "show": "Range [3, ∞) ≠ R → *not onto*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "On a set of people, R = {(x, y) : x is *5 cm shorter* than y}. R is:",
+        "options": [
+          "Reflexive only",
+          "Reflexive and transitive",
+          "Symmetric and transitive",
+          "Neither reflexive, symmetric nor transitive"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। लोगों के एक set पर x का y से relation है, अगर x, y से पाँच centimetre छोटा है। यह relation है:",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option D: न reflexive, न symmetric, न transitive।",
+          "show": "Answer: *D*",
+          "tone": "key"
+        },
+        {
+          "say": "कोई अपने आप से छोटा नहीं होता। अगर x, y से छोटा है, तो y, x से छोटा नहीं। और दो कदम मिलकर दस centimetre होते हैं, पाँच नहीं।",
+          "show": "Fails *all three* tests"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "f : Z → Z, *f(x) = x³ − 1*. Then f is:",
+        "options": [
+          "Both one-one and onto",
+          "One-one but not onto",
+          "Onto but not one-one",
+          "Neither one-one nor onto"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। f, integers से integers पर है, और f of x बराबर x cube माइनस एक। तो f है:",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option B: one-one है पर onto नहीं।",
+          "show": "Answer: *B*",
+          "tone": "key"
+        },
+        {
+          "say": "अलग integers के cube अलग होते हैं, इसलिए one-one है। पर एक तक पहुँचने के लिए x cube को दो होना होगा, और ऐसा कोई integer नहीं: onto नहीं।",
+          "show": "x³ = 2 has *no integer* x"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Relations and functions",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-01-S02-EN"
+}
