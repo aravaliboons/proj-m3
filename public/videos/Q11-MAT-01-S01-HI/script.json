@@ -1,0 +1,144 @@
+{
+  "id": "Q11-MAT-01-S01-HI",
+  "format": "short",
+  "title": "{−1, 0, 1} के अंदर कितने Subsets छिपे हैं?",
+  "sources": [
+    "NCERT Mathematics Class 11, Sets (kemh101, Reprint 2026-27), Example 24: 'List all the subsets of the set { -1, 0, 1 }.' ... 'So, all the subsets of A are [empty set], {-1}, {0}, {1}, {-1, 0}, {-1, 1}, {0, 1} and {-1, 0, 1}.'",
+    "NCERT Mathematics Class 11, Sets (kemh101): 'Let A = {x : 1 < x < 2, x is a natural number}. Then A is the empty set, because there is no natural number between 1 and 2.'; 'C = {x : x is an even prime number greater than 2}. Then C is the empty set'.",
+    "NCERT Mathematics Class 11, Sets (kemh101): 'The complement of the union of two sets is the intersection of their complements and the complement of the intersection of two sets is the union of their complements. These are called De Morgan's laws.'",
+    "Checks: subsets of {-1, 0, 1}: 1 + 3 + 3 + 1 = 8; {0} and {1} have one element each, {x : x is an even prime} = {2} is not empty; (A u B)' = A' n B'."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Sets",
+      "data": {
+        "emoji": "🧺"
+      },
+      "lines": [
+        {
+          "say": "एक set जो भरा दिखता है पर खाली है, छिपे subsets की गिनती, और complement का एक law। तीनों हल कर पाएँगे?",
+          "show": "Sets: *spot the trap*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "How many *subsets* does the set *{−1, 0, 1}* have?",
+        "options": [
+          "3",
+          "6",
+          "8",
+          "9"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। माइनस एक, शून्य और एक वाले set के कितने subsets हैं?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option C: आठ।",
+          "show": "Answer: *C*",
+          "tone": "key"
+        },
+        {
+          "say": "Empty set, एक-एक element वाले तीन sets, दो-दो element वाले तीन sets, और खुद पूरा set। कुल आठ।",
+          "show": "1 + 3 + 3 + 1 = *8*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "Which of these is the *empty set*?",
+        "options": [
+          "{0}",
+          "{x : x ∈ N, 1 < x < 2}",
+          "{x : x is an even prime}",
+          "{1}"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। इनमें से empty set कौन सा है?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option B: एक और दो के बीच की natural numbers।",
+          "show": "Answer: *B*",
+          "tone": "key"
+        },
+        {
+          "say": "एक और दो के बीच कोई natural number नहीं है, इसलिए उस set में कोई element नहीं। शून्य वाले set में तो एक element है।",
+          "show": "No natural number between 1 and 2 → *∅*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "By De Morgan's law, the complement *(A ∪ B)′* equals:",
+        "options": [
+          "A′ ∩ B′",
+          "A′ ∪ B′",
+          "A ∩ B",
+          "A ∪ B′"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। De Morgan's law के अनुसार, A union B का complement किसके बराबर है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: A complement intersection B complement।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "दो sets के union का complement, उनके complements का intersection होता है।",
+          "show": "(A ∪ B)′ = *A′ ∩ B′*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "sets",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q11-MAT-01-S01-EN"
+}

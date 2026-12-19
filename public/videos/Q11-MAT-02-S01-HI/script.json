@@ -1,0 +1,144 @@
+{
+  "id": "Q11-MAT-02-S01-HI",
+  "format": "short",
+  "title": "A से B तक कितनी Relations बन सकती हैं?",
+  "sources": [
+    "NCERT Mathematics Class 11, Relations and Functions (kemh102, Reprint 2026-27): 'If there are p elements in A and q elements in B, then there will be pq elements in A x B, i.e., if n(A) = p and n(B) = q, then n(A x B) = pq.'",
+    "NCERT Mathematics Class 11, Relations and Functions (kemh102): 'The total number of relations that can be defined from a set A to a set B is the number of possible subsets of A x B. If n(A) = p and n(B) = q, then n(A x B) = pq and the total number of relations is 2^pq.'",
+    "NCERT Mathematics Class 11, Relations and Functions (kemh102): signum function f(x) = 1 if x > 0, 0 if x = 0, -1 if x < 0; 'is called the signum function. The domain of the signum function is R and the range is the set {-1, 0, 1}.'",
+    "Checks: n(A x B) = 3 x 2 = 6; relations from a 2-element set to a 2-element set: 2^(2x2) = 2^4 = 16; range of signum = {-1, 0, 1}."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Relations and functions",
+      "data": {
+        "emoji": "🔗"
+      },
+      "lines": [
+        {
+          "say": "Pairs गिनिए, relations गिनिए, फिर एक ऐसे function की range बताइए जो सिर्फ़ तीन values जानता है। चलिए!",
+          "show": "Pairs, relations, *signum*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "If *n(A) = 3* and *n(B) = 2*, how many elements does *A × B* have?",
+        "options": [
+          "5",
+          "6",
+          "8",
+          "9"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। Set A में तीन elements हैं और set B में दो। A cross B में कितने elements होंगे?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option B: छह।",
+          "show": "Answer: *B*",
+          "tone": "key"
+        },
+        {
+          "say": "Ordered pairs की संख्या दोनों sizes का गुणा है। तीन गुणा दो, छह।",
+          "show": "n(A × B) = pq = *6*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "A has 2 elements and B has 2 elements. Number of *relations* from A to B:",
+        "options": [
+          "4",
+          "8",
+          "12",
+          "16"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। Set A में दो elements हैं और set B में भी दो। A से B तक कितनी relations बन सकती हैं?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option D: सोलह।",
+          "show": "Answer: *D*",
+          "tone": "key"
+        },
+        {
+          "say": "A cross B में चार pairs हैं, और उसका हर subset एक relation है। दो की power चार, यानी सोलह।",
+          "show": "Subsets of A × B: 2⁴ = *16*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "The *range* of the *signum function* is:",
+        "options": [
+          "{−1, 0, 1}",
+          "{0, 1}",
+          "{−1, 1}",
+          "All real numbers"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। Signum function की range क्या है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: माइनस एक, शून्य और एक वाला set।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "Positive x पर signum एक देता है, negative x पर माइनस एक, और शून्य पर शून्य। इसलिए range में बस ये तीन values हैं।",
+          "show": "1, 0, −1 → *{−1, 0, 1}*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "relations and functions",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q11-MAT-02-S01-EN"
+}
