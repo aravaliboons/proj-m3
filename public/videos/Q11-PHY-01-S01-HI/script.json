@@ -1,0 +1,145 @@
+{
+  "id": "Q11-PHY-01-S01-HI",
+  "format": "short",
+  "title": "आख़िरी Zeros गिने जाएँ या नहीं?",
+  "sources": [
+    "NCERT Physics Class 11 Part I, Units and Measurement (keph101, Reprint 2026-27): 'The trailing zero(s) in a number with a decimal point are significant. [The numbers 3.500 or 0.06900 have four significant figures each.]'",
+    "Same chapter: 'If the number is less than 1, the zero(s) on the right of decimal point but to the left of the first non-zero digit are not significant.'",
+    "Same chapter: 'The dimensions of force are [M] [L]/[T]2 = [M L T–2].'",
+    "Same chapter, Table 1.1: 'The candela is the SI unit of luminous intensity in given direction.' (kelvin, mole and ampere are the base units of temperature, amount of substance and electric current in the same table).",
+    "Checks: 0.06900 -> digits 6, 9, 0, 0 -> 4 significant figures."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Units and measurement",
+      "data": {
+        "emoji": "📏"
+      },
+      "lines": [
+        {
+          "say": "कुछ zeros गिने जाते हैं, कुछ नहीं; force की बुनियादी dimensions; और रोशनी की एक base unit। तैयार हैं?",
+          "show": "Zeros & units: *ready?*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "PHYSICS · Q1/3",
+        "q": "How many *significant figures* does *0.06900* have?",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। शून्य दशमलव शून्य छह नौ शून्य शून्य में कितने significant figures हैं?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option C: चार।",
+          "show": "Answer: *C*",
+          "tone": "key"
+        },
+        {
+          "say": "छह से पहले वाले zeros नहीं गिने जाते, पर decimal के बाद आख़िर में आए zeros गिने जाते हैं। छह, नौ और आख़िरी दो zeros मिलाकर चार।",
+          "show": "Leading 0s ✗, trailing 0s ✓ → *4*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "PHYSICS · Q2/3",
+        "q": "The *dimensions of force* are:",
+        "options": [
+          "[M L T⁻²]",
+          "[M L T⁻¹]",
+          "[M L² T⁻²]",
+          "[M L⁻¹ T⁻²]"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। Force की dimensions क्या हैं?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: M L T की power माइनस दो।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "Force बराबर mass गुणा acceleration, और acceleration है length बटा time का square। इसलिए M L T की power माइनस दो।",
+          "show": "F = m × L/T² → *[M L T⁻²]*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "PHYSICS · Q3/3",
+        "q": "The SI base unit of *luminous intensity* is the:",
+        "options": [
+          "kelvin",
+          "candela",
+          "mole",
+          "ampere"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। Luminous intensity की SI base unit कौन सी है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option B: candela।",
+          "show": "Answer: *B*",
+          "tone": "key"
+        },
+        {
+          "say": "Candela luminous intensity की SI unit है। Kelvin, mole और ampere तो temperature, amount of substance और current की units हैं।",
+          "show": "Light's base unit: *candela*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Units and measurement",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q11-PHY-01-S01-EN"
+}
