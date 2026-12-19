@@ -1,0 +1,146 @@
+{
+  "id": "Q12-MAT-05-S02-HI",
+  "format": "short",
+  "title": "एक Function का दूसरे Function के Respect में Derivative",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2024, set 65/2/2, Q7 (d/dx cos(log x + e^x) at x = 1: -(1 + e) sin e).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/3/1, Q4 (f(x) = |1 - x + |x||: continuous everywhere).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/3/2, Q2 (derivative of 5^x with respect to e^x: (5/e)^x log 5).",
+    "NCERT Mathematics Class 12 Part I, Continuity and Differentiability (lemh105, Reprint 2026-27): d/dx (log x) = 1/x; d/dx e^x = e^x; d/dx (a^x) = a^x log a; chain rule; derivative in parametric form dy/dx = (dy/dt)/(dx/dt).",
+    "Same chapter, worked example: f(x) = |1 - x + |x||: 'g being a sum of a polynomial function and the modulus function is continuous. But then f being a composite of two continuous functions is continuous.'",
+    "Checks: d/dx cos(log x + e^x) = -sin(log x + e^x)(1/x + e^x); at x = 1: -sin(e)(1 + e). d(5^x)/d(e^x) = 5^x log 5 / e^x = (5/e)^x log 5."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Continuity and differentiability",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "Cosine के अंदर log, modulus के अंदर modulus, और दूसरे function के respect में derivative। तीन सवाल!",
+          "show": "Chain rule *traps*: 3 Qs",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "d/dx of *cos(log x + eˣ)* at *x = 1* is:",
+        "options": [
+          "−sin e",
+          "sin e",
+          "−(1 + e) sin e",
+          "(1 + e) sin e"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। Cos of log x प्लस e की घात x का derivative, x बराबर एक पर, क्या है?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option C: माइनस, एक प्लस e, गुणा sine e।",
+          "show": "Answer: *C*",
+          "tone": "key"
+        },
+        {
+          "say": "Derivative है माइनस sine of अंदर वाला हिस्सा, गुणा एक बटा x प्लस e की घात x। x बराबर एक पर, माइनस, एक प्लस e, गुणा sine e।",
+          "show": "−sin(e) · (1 + e)"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "The function *f(x) = |1 − x + |x||* is:",
+        "options": [
+          "Discontinuous at x = 1 only",
+          "Discontinuous at x = 0 only",
+          "Discontinuous at x = 0 and 1",
+          "Continuous everywhere"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। f of x बराबर modulus of, एक माइनस x प्लस modulus x। यह function कहाँ continuous है?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option D: हर जगह continuous।",
+          "show": "Answer: *D*",
+          "tone": "key"
+        },
+        {
+          "say": "एक माइनस x प्लस modulus x, polynomial और modulus function का जोड़ है, इसलिए continuous है। उसका modulus, continuous functions का composite है: हर जगह continuous।",
+          "show": "Composite of continuous → *continuous*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "The derivative of *5ˣ* with respect to *eˣ* is:",
+        "options": [
+          "(5/e)ˣ log 5",
+          "(e/5)ˣ log 5",
+          "(5/e)ˣ",
+          "5ˣ log 5"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। पाँच की घात x का, e की घात x के respect में derivative क्या है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: पाँच बटा e की घात x, गुणा log पाँच।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "दोनों derivatives का भाग कीजिए: पाँच की घात x गुणा log पाँच, बटा e की घात x। यानी पाँच बटा e की घात x, गुणा log पाँच।",
+          "show": "(5ˣ log 5) / eˣ = *(5/e)ˣ log 5*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Continuity and differentiability",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-05-S02-EN"
+}
