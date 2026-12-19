@@ -1,0 +1,170 @@
+{
+  "id": "Q12-MAT-08-S02-EN",
+  "format": "short",
+  "title": "Area Under a Parabola: Which Integral Is Right?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2026, set 65-2-1, Q10 (expression for the area bounded by y = x^2 and the line y = 16: 2 * integral from 0 to 16 of sqrt(y) dy).",
+    "NCERT Mathematics Class 12 Part II, Application of Integrals (lemh202, Reprint 2026-27): 'The area A of the region bounded by the curve x = g (y), y-axis and the lines y = c, y = d is given by'; 'Example 1 Find the area enclosed by the circle x2 + y2 = a2.' (worked result pi a^2); 'EXERCISE 8.1' ... '3. Area lying in the first quadrant and bounded by the circle x2 + y2 = 4 and the lines x = 0 and x = 2 is' (options pi, pi/2, pi/3, pi/4); '4. Area of the region bounded by the curve y2 = 4x, y-axis and the line y = 3 is' (options 2, 9/4, 9/3, 9/2).",
+    "Checks: y = x^2 gives x = +-sqrt(y); region between parabola and y = 16 has area 2 * integral from 0 to 16 of sqrt(y) dy = (4/3)*64 = 256/3; cross-check 2*(4*16 - integral from 0 to 4 of x^2 dx) = 2*(64 - 64/3) = 256/3. Option 2 * integral from 0 to 4 of x^2 dx = 128/3 is the region under the parabola, not this one. Quarter of circle radius 2: pi*4/4 = pi. x = y^2/4: integral from 0 to 3 of y^2/4 dy = 27/12 = 9/4."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Area of regions",
+      "data": {
+        "emoji": "⭕"
+      },
+      "lines": [
+        {
+          "say": "A parabola cut by a line, a quarter circle, and a region against the y axis. Pick the right area!",
+          "show": "Area: *strips the right way*",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s00_l00.mp3",
+          "seconds": 6.6
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "Which integral gives the area of the region bounded by *y = x²* and the line *y = 16*?",
+        "options": [
+          "∫₀⁴ x² dx",
+          "2 ∫₀⁴ x² dx",
+          "∫₀¹⁶ √y dy",
+          "2 ∫₀¹⁶ √y dy"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "Question one. Which integral gives the area of the region bounded by the parabola y equals x squared and the line y equals sixteen?",
+          "show": "Question *1 of 3*",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s01_l00.mp3",
+          "seconds": 7.464
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s01_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option D: two times the integral from zero to sixteen of root y, d y.",
+          "show": "Answer: *D*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s01_l02.mp3",
+          "seconds": 6.36
+        },
+        {
+          "say": "Use horizontal strips: for each y, x runs from minus root y to root y. So the area is two times the integral of root y from zero to sixteen.",
+          "show": "x = ±√y → *2 ∫₀¹⁶ √y dy*",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s01_l03.mp3",
+          "seconds": 9.336
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "Area in the first quadrant bounded by the circle *x² + y² = 4* and the lines x = 0 and x = 2:",
+        "options": [
+          "π",
+          "π/2",
+          "π/3",
+          "π/4"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "Question two. What is the area in the first quadrant bounded by the circle x squared plus y squared equals four, and the lines x equals zero and x equals two?",
+          "show": "Question *2 of 3*",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s02_l00.mp3",
+          "seconds": 9.984
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s02_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option A: pi.",
+          "show": "Answer: *A*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s02_l02.mp3",
+          "seconds": 2.4
+        },
+        {
+          "say": "This is one quarter of a circle of radius two. The full circle has area four pi, so a quarter is pi.",
+          "show": "¼ · π · 2² = *π*",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s02_l03.mp3",
+          "seconds": 7.032
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "Area bounded by the curve *y² = 4x*, the y-axis and the line y = 3:",
+        "options": [
+          "2",
+          "9/4",
+          "9/3",
+          "9/2"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "Question three. What is the area bounded by y squared equals four x, the y axis, and the line y equals three?",
+          "show": "Question *3 of 3*",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s03_l00.mp3",
+          "seconds": 7.296
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s03_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option B: nine by four.",
+          "show": "Answer: *B*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s03_l02.mp3",
+          "seconds": 3.384
+        },
+        {
+          "say": "Use horizontal strips with x equal to y squared over four. The integral from zero to three gives twenty seven by twelve, which is nine by four.",
+          "show": "∫₀³ y²/4 dy = 27/12 = *9/4*",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s03_l03.mp3",
+          "seconds": 9.0
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Area of regions",
+      "lines": [
+        {
+          "say": "How many did you get right? Comment your score, and tell us which topic you want next. Subscribe for more!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-08-S02-EN/audio/s04_l00.mp3",
+          "seconds": 6.264
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

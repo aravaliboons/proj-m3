@@ -1,0 +1,144 @@
+{
+  "id": "Q12-MAT-13-S01-HI",
+  "format": "short",
+  "title": "लाल गेंद निकली: वो किस थैले से आई थी?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2024, set 65/1/2, Q5 (if P(A|B) = P(A'|B), then P(A intersection B) = (1/2) P(B)).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/3/1, Q11 (P(E) = 0.1, P(F) = 0.3, P(E union F) = 0.4: P(F|E) = 0).",
+    "NCERT Mathematics Class 12 Part II, Probability (lemh207, Reprint 2026-27): 'Example 16 Bag I contains 3 red and 4 black balls while another Bag II contains 5 red and 6 black balls. One ball is drawn at random from one of the bags and it is found to be red. Find the probability that it was drawn from Bag II.' (answer 35/68); 'Property 3 P (E|F) = 1 - P (E|F)' (E' given F; complement sign lost in text); conditional probability 'P(E|F) =' P(E intersection F)/P(F) 'provided P(F)  0'; '= P(A) + P(B) - P(A  B)' (addition rule; set symbols lost in text).",
+    "Checks: P(E2|A) = (1/2)(5/11) / [(1/2)(3/7) + (1/2)(5/11)] = (5/11)/((33 + 35)/77) = (5/11)(77/68) = 35/68. P(A|B) + P(A'|B) = 1 and they are equal, so P(A|B) = 1/2, P(A intersection B) = P(B)/2. P(E intersection F) = 0.1 + 0.3 - 0.4 = 0, so P(F|E) = 0/0.1 = 0."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Conditional probability",
+      "data": {
+        "emoji": "🎲"
+      },
+      "lines": [
+        {
+          "say": "अनजान थैले से निकली लाल गेंद, आधे में बँटती probability, और एक जो शून्य हो जाती है। तैयार?",
+          "show": "Probability: *which bag?*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "Bag I: 3 red, 4 black. Bag II: 5 red, 6 black. A ball from a random bag is *red*. P(it came from Bag II)?",
+        "options": [
+          "35/68",
+          "33/68",
+          "5/11",
+          "1/2"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। पहले थैले में तीन लाल और चार काली गेंदें हैं। दूसरे में पाँच लाल और छह काली। Random चुने गए थैले से निकली गेंद लाल है। इसके दूसरे थैले से आने की probability क्या है?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: पैंतीस बटा अड़सठ।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "Bayes' theorem से, आधा गुणा पाँच बटा ग्यारह, भाग आधा गुणा तीन बटा सात प्लस आधा गुणा पाँच बटा ग्यारह। इसका जवाब पैंतीस बटा अड़सठ आता है।",
+          "show": "(½·5/11) ÷ (½·3/7 + ½·5/11) = *35/68*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "If *P(A|B) = P(A′|B)*, then which is true?",
+        "options": [
+          "P(A) = P(A′)",
+          "P(A) = 2P(B)",
+          "P(A ∩ B) = ½ P(B)",
+          "P(A ∩ B) = 2P(B)"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। अगर B दिया होने पर A की probability, B दिया होने पर not A की probability के बराबर है, तो कौन सी बात सही है?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option C: A और B की probability, B की probability का आधा है।",
+          "show": "Answer: *C*",
+          "tone": "key"
+        },
+        {
+          "say": "ये दोनों conditional probabilities जुड़कर एक होती हैं, तो हर एक आधी है। इसलिए A और B की probability बटा B की probability, आधा है।",
+          "show": "P(A|B) = ½ → *P(A ∩ B) = ½ P(B)*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "P(E) = 0.1, P(F) = 0.3 and P(E ∪ F) = 0.4. Then *P(F|E)* is:",
+        "options": [
+          "0.6",
+          "0.4",
+          "0.5",
+          "0"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। E की probability शून्य दशमलव एक, F की शून्य दशमलव तीन, और E या F की शून्य दशमलव चार है। E दिया होने पर F की probability क्या है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option D: शून्य।",
+          "show": "Answer: *D*",
+          "tone": "key"
+        },
+        {
+          "say": "E और F की probability है शून्य दशमलव एक प्लस शून्य दशमलव तीन माइनस शून्य दशमलव चार, यानी शून्य। तो E दिया होने पर F की probability भी शून्य है।",
+          "show": "P(E ∩ F) = 0.1 + 0.3 − 0.4 = *0*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Conditional probability",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-13-S01-EN"
+}

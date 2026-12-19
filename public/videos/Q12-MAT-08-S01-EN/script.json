@@ -1,0 +1,143 @@
+{
+ "id": "Q12-MAT-08-S01-EN",
+ "format": "short",
+ "title": "How Much Area Does an Ant's Straight Path Enclose?",
+ "sources": [
+  "Past paper: CBSE Mathematics board exam 2026, set 65-1-1, Q10 (area bounded by y = x|x|, x-axis and ordinates x = -1 and x = 1: 2/3).",
+  "Past paper: CBSE Mathematics board exam 2026, set 65-5-1, Q12 (ant crawling along y = 2x - 4; area bounded by y-axis, x-axis and x = 1: 3 sq. units).",
+  "NCERT Mathematics Class 12 Part II, Application of Integrals (lemh202, Reprint 2026-27): Remark: 'If the position of the curve under consideration is below the x-axis, then since f (x) < 0 from x = a to x = b' ... 'it is only the numerical value of the area which is taken into consideration. Thus, if the area is negative, we take its absolute value'; 'Example 2 Find the area enclosed by the ellipse' x^2/a^2 + y^2/b^2 = 1 (worked result pi a b); 'EXERCISE 8.1 1. Find the area of the region bounded by the ellipse' x^2/16 + y^2/9 = 1.",
+  "Checks: y = x|x| = -x^2 for x < 0, x^2 for x >= 0; area = 2 * integral from 0 to 1 of x^2 dx = 2/3 (the signed integral is 0, a trap). Line 2x - 4 < 0 on [0, 1]: integral from 0 to 1 of (2x - 4) dx = 1 - 4 = -3, area 3. Ellipse a = 4, b = 3: pi*4*3 = 12 pi."
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Area under curves",
+   "data": {
+    "emoji": "🐜"
+   },
+   "lines": [
+    {
+     "say": "A curve that dips below the axis, an ant on a straight path, and an ellipse. How much area each time?",
+     "show": "Area is *never negative*",
+     "tone": "question"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "data": {
+    "tag": "MATHS · Q1/3",
+    "q": "Area bounded by *y = x|x|*, the x-axis and the lines x = −1 and x = 1:",
+    "options": [
+     "0",
+     "1/3",
+     "2/3",
+     "4/3"
+    ],
+    "answer": 2
+   },
+   "lines": [
+    {
+     "say": "Question one. What is the area bounded by y equals x mod x, the x axis, and the lines x equals minus one and x equals one?",
+     "show": "Question *1 of 3*"
+    },
+    {
+     "say": "Pause and think!",
+     "show": "Pause and *think*...",
+     "hold": 3.5
+    },
+    {
+     "say": "The answer is option C: two thirds.",
+     "show": "Answer: *C*",
+     "tone": "key"
+    },
+    {
+     "say": "Each half encloses one third, because area is always counted as a positive number. So the total is two thirds, not zero.",
+     "show": "2 × ∫₀¹ x² dx = *2/3*"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "data": {
+    "tag": "MATHS · Q2/3",
+    "q": "An ant crawls along *y = 2x − 4*. Area bounded by this line, both axes and x = 1:",
+    "options": [
+     "1 sq. unit",
+     "3 sq. units",
+     "2 sq. units",
+     "4 sq. units"
+    ],
+    "answer": 1
+   },
+   "lines": [
+    {
+     "say": "Question two. An ant crawls along the line y equals two x minus four. What is the area bounded by this line, the x axis, the y axis and x equals one?",
+     "show": "Question *2 of 3*"
+    },
+    {
+     "say": "Pause and think!",
+     "show": "Pause and *think*...",
+     "hold": 3.5
+    },
+    {
+     "say": "The answer is option B: three square units.",
+     "show": "Answer: *B*",
+     "tone": "key"
+    },
+    {
+     "say": "Between zero and one the line is below the x axis, so the integral comes out as minus three. Area takes its absolute value: three square units.",
+     "show": "|∫₀¹ (2x − 4) dx| = |−3| = *3*"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "data": {
+    "tag": "MATHS · Q3/3",
+    "q": "Area enclosed by the ellipse *x²/16 + y²/9 = 1*:",
+    "options": [
+     "12π",
+     "7π",
+     "24π",
+     "144π"
+    ],
+    "answer": 0
+   },
+   "lines": [
+    {
+     "say": "Question three. What is the area enclosed by the ellipse x squared over sixteen plus y squared over nine equals one?",
+     "show": "Question *3 of 3*"
+    },
+    {
+     "say": "Pause and think!",
+     "show": "Pause and *think*...",
+     "hold": 3.5
+    },
+    {
+     "say": "The answer is option A: twelve pi.",
+     "show": "Answer: *A*",
+     "tone": "key"
+    },
+    {
+     "say": "An ellipse with semi axes a and b encloses pi a b. Here a is four and b is three, so the area is twelve pi.",
+     "show": "πab = π · 4 · 3 = *12π*"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Area under curves",
+   "lines": [
+    {
+     "say": "How many did you get right? Comment your score, and tell us which topic you want next. Subscribe for more!",
+     "show": "Your score? *Next topic?* Comment!",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

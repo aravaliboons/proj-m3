@@ -1,0 +1,173 @@
+{
+  "id": "Q12-MAT-09-S02-HI",
+  "format": "short",
+  "title": "कौन सी Differential Equation Linear नहीं है? पहचानिए",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2026, set 65-2-1, Q12 (integrating factor of 2x dy/dx - y = 3: 1/sqrt(x)).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-5-2, Q12 (general solution of dy/dx = e^(3x - y): 3e^y = e^(3x) + C).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-4-1, Q13 (which is not a linear differential equation: x(1 + y^2) dx - y(1 + x^2) dy = 0).",
+    "NCERT Mathematics Class 12 Part II, Differential Equations (lemh203, Reprint 2026-27): 'A differential equation of the from dy + Py = Q dx where, P and Q are constants or functions of x only, is known as a first order linear differential equation'; 'Another form of first order linear differential equation is dx + P1x = Q1 dy where, P1 and Q1 are constants or functions of y only'; 'This function g(x) = eP dx is called Integrating Factor (I.F.)'; '9.4.1 Differential equations with variables separable'.",
+    "Checks: dy/dx - y/(2x) = 3/(2x), P = -1/(2x), integral = -(1/2) log x, IF = x^(-1/2) = 1/sqrt(x). dy/dx = e^(3x) e^(-y): e^y dy = e^(3x) dx, e^y = e^(3x)/3 + C', 3e^y = e^(3x) + C. (A) dy/dx + 2x/(1 + x^2) y = cot x/(1 + x^2) linear; (B) y + x dy/dx + y = x(sin x + log x) linear; (D) dx/dy - x/y = 3y linear in x; (C) dy/dx = x(1 + y^2)/(y(1 + x^2)) has y^2 and 1/y, and dx/dy has x^2 and 1/x: not linear."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Solving differential equations",
+      "data": {
+        "emoji": "🔍"
+      },
+      "lines": [
+        {
+          "say": "Square root वाला integrating factor, टूटने वाली power, और एक equation जो linear नहीं है। ढूँढिए!",
+          "show": "Linear or not? *Check!*",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s00_l00.mp3",
+          "seconds": 9.24
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "Integrating factor of *2x dy/dx − y = 3* (x > 0):",
+        "options": [
+          "√x",
+          "1/√x",
+          "eˣ",
+          "e⁻ˣ"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। दो x d y बटा d x माइनस y बराबर तीन का integrating factor क्या है, positive x के लिए?",
+          "show": "Question *1 of 3*",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s01_l00.mp3",
+          "seconds": 9.552
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s01_l01.mp3",
+          "seconds": 2.592
+        },
+        {
+          "say": "सही जवाब है option B: एक बटा root x।",
+          "show": "Answer: *B*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s01_l02.mp3",
+          "seconds": 4.536
+        },
+        {
+          "say": "दो x से भाग दीजिए, तो P है माइनस एक बटा दो x। फिर e to the integral of P, यानी e to the माइनस आधा log x, एक बटा root x बनता है।",
+          "show": "P = −1/(2x) → *1/√x*",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s01_l03.mp3",
+          "seconds": 12.6
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "General solution of *dy/dx = e³ˣ⁻ʸ*:",
+        "options": [
+          "log(3x − y) = C",
+          "e³ˣ⁻ʸ = C",
+          "−eʸ + 3e³ˣ = C",
+          "3eʸ = e³ˣ + C"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। d y बटा d x बराबर e to the power तीन x माइनस y का general solution क्या है?",
+          "show": "Question *2 of 3*",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s02_l00.mp3",
+          "seconds": 8.784
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s02_l01.mp3",
+          "seconds": 2.592
+        },
+        {
+          "say": "सही जवाब है option D: तीन e to the y बराबर e to the तीन x प्लस C।",
+          "show": "Answer: *D*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s02_l02.mp3",
+          "seconds": 6.96
+        },
+        {
+          "say": "इसे e to the तीन x गुणा e to the माइनस y लिखिए, फिर variables अलग कीजिए: e to the y d y बराबर e to the तीन x d x। Integrate करने पर e to the y बराबर एक तिहाई e to the तीन x प्लस constant।",
+          "show": "eʸ dy = e³ˣ dx → *3eʸ = e³ˣ + C*",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s02_l03.mp3",
+          "seconds": 16.152
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "Which of these is *not* a linear differential equation?",
+        "options": [
+          "(1 + x²) dy + 2xy dx = cot x dx",
+          "y + d(xy)/dx = x(sin x + log x)",
+          "x(1 + y²) dx − y(1 + x²) dy = 0",
+          "y dx − (x + 3y²) dy = 0"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। इनमें से कौन सी linear differential equation नहीं है?",
+          "show": "Question *3 of 3*",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s03_l00.mp3",
+          "seconds": 6.432
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s03_l01.mp3",
+          "seconds": 2.592
+        },
+        {
+          "say": "सही जवाब है option C: x गुणा एक प्लस y squared d x, माइनस y गुणा एक प्लस x squared d y, बराबर शून्य।",
+          "show": "Answer: *C*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s03_l02.mp3",
+          "seconds": 11.064
+        },
+        {
+          "say": "Option C में y squared है, और d x बटा d y के रूप में x squared आता है, इसलिए यह किसी में भी linear नहीं है। Option D, d x बटा d y के रूप में x में linear है।",
+          "show": "y² and x² terms → *not linear*",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s03_l03.mp3",
+          "seconds": 15.312
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Solving differential equations",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-09-S02-HI/audio/s04_l00.mp3",
+          "seconds": 11.064
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-09-S02-EN"
+}

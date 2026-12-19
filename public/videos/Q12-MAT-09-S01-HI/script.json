@@ -1,0 +1,145 @@
+{
+  "id": "Q12-MAT-09-S01-HI",
+  "format": "short",
+  "title": "Differential Equation की Degree कब Defined नहीं होती?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2024, set 65/1/1, Q8 (integrating factor of (1 - x^2) dy/dx + xy = ax, -1 < x < 1: 1/sqrt(1 - x^2)).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/2/1, Q14 (degree of (y'')^2 + (y')^3 = x sin(y'): not defined).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/4/1, Q9 (general solution of x dy + y dx = 0: xy = c).",
+    "NCERT Mathematics Class 12 Part II, Differential Equations (lemh203, Reprint 2026-27): 'A differential equation of the from dy + Py = Q dx where, P and Q are constants or functions of x only, is known as a first order linear differential equation'; 'This function g(x) = eP dx is called Integrating Factor (I.F.)'; 'By the degree of a differential equation, when it is a polynomial equation in derivatives, we mean the highest power (positive integral index) of the highest order derivative'; 'The given differential equation is not a polynomial equation in its derivatives and so its degree is not defined.'; '9.4.1 Differential equations with variables separable'.",
+    "Checks: dy/dx + [x/(1 - x^2)] y = ax/(1 - x^2); integral of x/(1 - x^2) dx = -(1/2) log(1 - x^2); IF = (1 - x^2)^(-1/2). sin(y') is not a polynomial in y', so degree not defined. x dy + y dx = 0: dy/y = -dx/x, log y = -log x + log c, xy = c."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Differential equations",
+      "data": {
+        "emoji": "📈"
+      },
+      "lines": [
+        {
+          "say": "Square root वाला integrating factor, एक degree जो exist ही नहीं करती, और एक line का solution। चलिए!",
+          "show": "Differential equations: *3 checks*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "Integrating factor of (1 − x²) dy/dx + xy = ax, for −1 < x < 1:",
+        "options": [
+          "1/√(1 − x²)",
+          "1/(x² − 1)",
+          "1/√(x² − 1)",
+          "1/(1 − x²)"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। एक माइनस x squared गुणा d y बटा d x, प्लस x y बराबर a x का integrating factor क्या है, जब x माइनस एक और एक के बीच है?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: एक बटा root of एक माइनस x squared।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "एक माइनस x squared से भाग दीजिए, तो P बनता है x बटा एक माइनस x squared। इसका integral माइनस आधा log of एक माइनस x squared है, जिससे एक बटा root of एक माइनस x squared मिलता है।",
+          "show": "e^(∫P dx) = *1/√(1 − x²)*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "Degree of the differential equation (y″)² + (y′)³ = x sin(y′):",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "Not defined"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। Differential equation, y double dash squared प्लस y dash cube बराबर x sine of y dash, की degree क्या है?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option D: defined नहीं है।",
+          "show": "Answer: *D*",
+          "tone": "key"
+        },
+        {
+          "say": "Degree तभी defined होती है जब equation अपने derivatives में polynomial हो। Sine of y dash polynomial नहीं है, इसलिए degree defined नहीं है।",
+          "show": "sin(y′) → *not a polynomial*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "General solution of *x dy + y dx = 0*:",
+        "options": [
+          "x + y = c",
+          "xy = c",
+          "x² + y² = c²",
+          "log y = log x + c"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। x d y प्लस y d x बराबर शून्य का general solution क्या है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option B: x y बराबर c।",
+          "show": "Answer: *B*",
+          "tone": "key"
+        },
+        {
+          "say": "Variables अलग कीजिए: d y बटा y बराबर माइनस d x बटा x। तो log y बराबर माइनस log x प्लस constant, यानी x y बराबर c।",
+          "show": "log y + log x = log c → *xy = c*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Differential equations",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-09-S01-EN"
+}

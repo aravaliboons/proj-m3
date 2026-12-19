@@ -1,0 +1,172 @@
+{
+  "id": "Q12-MAT-07-S02-EN",
+  "format": "short",
+  "title": "Why Does This Definite Integral Give Minus Log 5?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2026, set 65-4-1, Q10 (integral from 0 to 1 of dx/(e^x + e^-x) = tan^-1 e + k: k = -pi/4).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-5-1, Q11 (integral from -5 to -1 of (1/x) dx = -log 5).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-5-3, Q11 (integral from 0 to 1 of (6x^2 - 4x + k) dx = 0: k = 0).",
+    "NCERT Mathematics Class 12 Part II, Integrals (lemh201, Reprint 2026-27): '1 dx = log | x | +C' (integral of (1/x) dx); standard integral '(3) dx = 1 tan- 1 x + C' over 'x2 + a2 a a'; Second fundamental theorem: 'Let f be continuous function defined on the closed interval [a, b] and F be an anti derivative of f. Then' ... '= F (b) - F(a).'",
+    "Checks: 1/(e^x + e^-x) = e^x/(e^2x + 1); with t = e^x the antiderivative is tan^-1(e^x); value = tan^-1 e - tan^-1 1 = tan^-1 e - pi/4, so k = -pi/4. [log|x|] from -5 to -1 = log 1 - log 5 = -log 5. [2x^3 - 2x^2 + kx] from 0 to 1 = 2 - 2 + k = k = 0."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Definite integrals",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "A definite integral that comes out negative, a hidden constant, and a tan inverse puzzle. Try all three!",
+          "show": "Definite integrals: *find the value*",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s00_l00.mp3",
+          "seconds": 6.576
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "If ∫ from 0 to 1 of dx/(eˣ + e⁻ˣ) = tan⁻¹e + k, then *k* is:",
+        "options": [
+          "e",
+          "π/4",
+          "0",
+          "−π/4"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "Question one. If the integral from zero to one of d x over e to the x plus e to the minus x equals tan inverse e plus k, what is k?",
+          "show": "Question *1 of 3*",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s01_l00.mp3",
+          "seconds": 8.904
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s01_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option D: minus pi by four.",
+          "show": "Answer: *D*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s01_l02.mp3",
+          "seconds": 3.696
+        },
+        {
+          "say": "Multiply top and bottom by e to the x, and the antiderivative is tan inverse of e to the x. So the value is tan inverse e minus tan inverse one, and k is minus pi by four.",
+          "show": "[tan⁻¹eˣ] from 0 to 1 = tan⁻¹e *− π/4*",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s01_l03.mp3",
+          "seconds": 11.736
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "∫ from −5 to −1 of (1/x) dx equals:",
+        "options": [
+          "−log 5",
+          "log 5",
+          "log(−5)",
+          "0"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "Question two. What is the integral of one over x, from minus five to minus one?",
+          "show": "Question *2 of 3*",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s02_l00.mp3",
+          "seconds": 4.752
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s02_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option A: minus log five.",
+          "show": "Answer: *A*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s02_l02.mp3",
+          "seconds": 3.336
+        },
+        {
+          "say": "The antiderivative is log of mod x. So we get log one minus log five, which is minus log five.",
+          "show": "log|−1| − log|−5| = *−log 5*",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s02_l03.mp3",
+          "seconds": 6.912
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "If ∫ from 0 to 1 of (6x² − 4x + k) dx = 0, then *k* is:",
+        "options": [
+          "1",
+          "0",
+          "2",
+          "−1"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "Question three. If the integral from zero to one of six x squared minus four x plus k equals zero, what is k?",
+          "show": "Question *3 of 3*",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s03_l00.mp3",
+          "seconds": 7.2
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s03_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option B: zero.",
+          "show": "Answer: *B*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s03_l02.mp3",
+          "seconds": 2.904
+        },
+        {
+          "say": "The antiderivative is two x cubed minus two x squared plus k x. From zero to one that gives two minus two plus k, so k is zero.",
+          "show": "2 − 2 + k = 0 → *k = 0*",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s03_l03.mp3",
+          "seconds": 9.336
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Definite integrals",
+      "lines": [
+        {
+          "say": "How many did you get right? Comment your score, and tell us which topic you want next. Subscribe for more!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-07-S02-EN/audio/s04_l00.mp3",
+          "seconds": 6.264
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

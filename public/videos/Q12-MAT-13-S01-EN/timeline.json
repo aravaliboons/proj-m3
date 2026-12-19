@@ -1,0 +1,171 @@
+{
+  "id": "Q12-MAT-13-S01-EN",
+  "format": "short",
+  "title": "A Red Ball Is Drawn: Which Bag Did It Come From?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2024, set 65/1/2, Q5 (if P(A|B) = P(A'|B), then P(A intersection B) = (1/2) P(B)).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/3/1, Q11 (P(E) = 0.1, P(F) = 0.3, P(E union F) = 0.4: P(F|E) = 0).",
+    "NCERT Mathematics Class 12 Part II, Probability (lemh207, Reprint 2026-27): 'Example 16 Bag I contains 3 red and 4 black balls while another Bag II contains 5 red and 6 black balls. One ball is drawn at random from one of the bags and it is found to be red. Find the probability that it was drawn from Bag II.' (answer 35/68); 'Property 3 P (E|F) = 1 - P (E|F)' (E' given F; complement sign lost in text); conditional probability 'P(E|F) =' P(E intersection F)/P(F) 'provided P(F)  0'; '= P(A) + P(B) - P(A  B)' (addition rule; set symbols lost in text).",
+    "Checks: P(E2|A) = (1/2)(5/11) / [(1/2)(3/7) + (1/2)(5/11)] = (5/11)/((33 + 35)/77) = (5/11)(77/68) = 35/68. P(A|B) + P(A'|B) = 1 and they are equal, so P(A|B) = 1/2, P(A intersection B) = P(B)/2. P(E intersection F) = 0.1 + 0.3 - 0.4 = 0, so P(F|E) = 0/0.1 = 0."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Conditional probability",
+      "data": {
+        "emoji": "🎲"
+      },
+      "lines": [
+        {
+          "say": "A red ball from an unknown bag, a probability that splits in half, and one that drops to zero. Ready?",
+          "show": "Probability: *which bag?*",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s00_l00.mp3",
+          "seconds": 6.936
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "Bag I: 3 red, 4 black. Bag II: 5 red, 6 black. A ball from a random bag is *red*. P(it came from Bag II)?",
+        "options": [
+          "35/68",
+          "33/68",
+          "5/11",
+          "1/2"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "Question one. Bag one has three red and four black balls. Bag two has five red and six black. A ball drawn from a bag chosen at random is red. What is the probability it came from bag two?",
+          "show": "Question *1 of 3*",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s01_l00.mp3",
+          "seconds": 12.408
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s01_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option A: thirty five by sixty eight.",
+          "show": "Answer: *A*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s01_l02.mp3",
+          "seconds": 3.912
+        },
+        {
+          "say": "By Bayes' theorem it is half times five elevenths, divided by half times three sevenths plus half times five elevenths. That works out to thirty five by sixty eight.",
+          "show": "(½·5/11) ÷ (½·3/7 + ½·5/11) = *35/68*",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s01_l03.mp3",
+          "seconds": 9.84
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "If *P(A|B) = P(A′|B)*, then which is true?",
+        "options": [
+          "P(A) = P(A′)",
+          "P(A) = 2P(B)",
+          "P(A ∩ B) = ½ P(B)",
+          "P(A ∩ B) = 2P(B)"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "Question two. If the probability of A given B equals the probability of not A given B, which statement is true?",
+          "show": "Question *2 of 3*",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s02_l00.mp3",
+          "seconds": 7.32
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s02_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option C: probability of A and B is half the probability of B.",
+          "show": "Answer: *C*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s02_l02.mp3",
+          "seconds": 5.976
+        },
+        {
+          "say": "These two conditional probabilities add up to one, so each is one half. Then probability of A and B, over probability of B, is one half.",
+          "show": "P(A|B) = ½ → *P(A ∩ B) = ½ P(B)*",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s02_l03.mp3",
+          "seconds": 9.216
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "P(E) = 0.1, P(F) = 0.3 and P(E ∪ F) = 0.4. Then *P(F|E)* is:",
+        "options": [
+          "0.6",
+          "0.4",
+          "0.5",
+          "0"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "Question three. Probability of E is zero point one, of F is zero point three, and of E or F is zero point four. What is the probability of F given E?",
+          "show": "Question *3 of 3*",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s03_l00.mp3",
+          "seconds": 10.704
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s03_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option D: zero.",
+          "show": "Answer: *D*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s03_l02.mp3",
+          "seconds": 3.0
+        },
+        {
+          "say": "Probability of E and F is zero point one plus zero point three minus zero point four, which is zero. So F given E is also zero.",
+          "show": "P(E ∩ F) = 0.1 + 0.3 − 0.4 = *0*",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s03_l03.mp3",
+          "seconds": 9.432
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Conditional probability",
+      "lines": [
+        {
+          "say": "How many did you get right? Comment your score, and tell us which topic you want next. Subscribe for more!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-13-S01-EN/audio/s04_l00.mp3",
+          "seconds": 6.264
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

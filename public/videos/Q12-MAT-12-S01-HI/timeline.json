@@ -1,0 +1,173 @@
+{
+  "id": "Q12-MAT-12-S01-HI",
+  "format": "short",
+  "title": "Linear Programming में Maximum कहाँ छिपा होता है?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2026, set 65-5-1, Q15 (corner points (0, 0), (0, 40), (20, 40), (60, 20), (60, 0); Z = 4x + 3y: maximum 300).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/3/1, Q10 (restrictions imposed on decision variables are called constraints).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-1-2, Q11 (degree of an objective function of a linear programming problem: 1).",
+    "NCERT Mathematics Class 12 Part II, Linear Programming (lemh206, Reprint 2026-27): 'Objective function Linear function Z = ax + by, where a, b are constants, which has to be maximised or minimized is called a linear objective function.'; 'Variables x and y are called decision variables.'; 'Constraints The linear inequalities or equations or restrictions on the variables of a linear programming problem are called constraints. The conditions x  0, y  0 are called non-negative restrictions.'; 'Theorem 2 Let R be the feasible region for a linear programming problem, and let Z = ax + by be the objective function. If R is bounded**, then the objective function Z has both a maximum and a minimum value on R and each of these occurs at a corner point (vertex) of R.'",
+    "Checks: Z = 4x + 3y at (0,0) = 0, (0,40) = 120, (20,40) = 80 + 120 = 200, (60,20) = 240 + 60 = 300, (60,0) = 240; max 300 at (60, 20). Z = ax + by is linear: degree 1."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Linear programming",
+      "data": {
+        "emoji": "📊"
+      },
+      "lines": [
+        {
+          "say": "पाँच corner points और एक maximum। साथ में दो terms जो हर linear programming जवाब में चाहिए। Try कीजिए!",
+          "show": "LPP: *corners decide*",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s00_l00.mp3",
+          "seconds": 10.032
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "Corner points of a feasible region: (0, 0), (0, 40), (20, 40), (60, 20), (60, 0). Max of *Z = 4x + 3y*?",
+        "options": [
+          "200",
+          "300",
+          "240",
+          "120"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। एक feasible region के corner points हैं शून्य शून्य, शून्य चालीस, बीस चालीस, साठ बीस, और साठ शून्य। Z बराबर चार x प्लस तीन y का maximum क्या है?",
+          "show": "Question *1 of 3*",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s01_l00.mp3",
+          "seconds": 15.024
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s01_l01.mp3",
+          "seconds": 2.592
+        },
+        {
+          "say": "सही जवाब है option B: तीन सौ।",
+          "show": "Answer: *B*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s01_l02.mp3",
+          "seconds": 3.864
+        },
+        {
+          "say": "हर corner पर Z निकालिए: शून्य, एक सौ बीस, दो सौ, तीन सौ और दो सौ चालीस। सबसे बड़ा तीन सौ है, साठ, बीस पर।",
+          "show": "Z(60, 20) = 240 + 60 = *300*",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s01_l03.mp3",
+          "seconds": 10.704
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "The restrictions on the *decision variables* of a linear programming problem are called:",
+        "options": [
+          "Constraints",
+          "Feasible solutions",
+          "Optimal solutions",
+          "Infeasible solutions"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। Linear programming problem में decision variables पर लगी restrictions को क्या कहते हैं?",
+          "show": "Question *2 of 3*",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s02_l00.mp3",
+          "seconds": 8.376
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s02_l01.mp3",
+          "seconds": 2.592
+        },
+        {
+          "say": "सही जवाब है option A: constraints।",
+          "show": "Answer: *A*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s02_l02.mp3",
+          "seconds": 4.128
+        },
+        {
+          "say": "Variables पर लगी linear inequalities या restrictions को constraints कहते हैं। x और y का शून्य या उससे ज़्यादा होना non negative restrictions हैं।",
+          "show": "Restrictions = *constraints*",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s02_l03.mp3",
+          "seconds": 12.696
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "The *degree* of the objective function of a linear programming problem is:",
+        "options": [
+          "0",
+          "2",
+          "1",
+          "Any natural number"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। Linear programming problem के objective function की degree क्या होती है?",
+          "show": "Question *3 of 3*",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s03_l00.mp3",
+          "seconds": 7.272
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s03_l01.mp3",
+          "seconds": 2.592
+        },
+        {
+          "say": "सही जवाब है option C: एक।",
+          "show": "Answer: *C*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s03_l02.mp3",
+          "seconds": 3.6
+        },
+        {
+          "say": "Objective function linear होता है, Z बराबर a x प्लस b y। Linear function की degree एक होती है।",
+          "show": "Z = ax + by → degree *1*",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s03_l03.mp3",
+          "seconds": 9.336
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Linear programming",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-12-S01-HI/audio/s04_l00.mp3",
+          "seconds": 11.064
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-12-S01-EN"
+}

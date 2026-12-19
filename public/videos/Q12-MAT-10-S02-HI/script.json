@@ -1,0 +1,145 @@
+{
+  "id": "Q12-MAT-10-S02-HI",
+  "format": "short",
+  "title": "तीन Points एक Line पर कब आते हैं? Vectors से जानिए",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2026, set 65-1-1, Q14 (points with position vectors -i - j + 2k, 2i + mj + 5k, 3i + 11j + 6k collinear: m = 8).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-4-1, Q16 ((3i - 2j + 5k) x (4i + pj + qk) = 0: p = -8/3, q = 20/3).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-3-2, Q8 ((a + b) . (a - b) = 198 and |a| = 10|b|: |b| = sqrt 2).",
+    "NCERT Mathematics Class 12 Part II, Vector Algebra (lemh204, Reprint 2026-27): 'two vectors' ... 'are collinear if and only if there exists a nonzero scalar' lambda such that b = lambda a; vector product observation '2. Let' a, b 'be two nonzero vectors. Then' a x b = 0 'if and only if' a, b 'are parallel (or collinear) to each other'; 'Definition 2 The scalar product of two nonzero vectors' (a . a = |a|^2).",
+    "Checks: AB = (2+1, m+1, 5-2) = (3, m+1, 3), AC = (3+1, 11+1, 6-2) = (4, 12, 4); ratio 3/4 so m + 1 = 9, m = 8. Parallel: 4/3 = p/(-2) = q/5, p = -8/3, q = 20/3. (a + b).(a - b) = |a|^2 - |b|^2 = 100|b|^2 - |b|^2 = 99|b|^2 = 198, |b|^2 = 2, |b| = sqrt 2 (|a| = 10 sqrt 2)."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Vectors",
+      "data": {
+        "emoji": "🧭"
+      },
+      "lines": [
+        {
+          "say": "एक line पर तीन points, गायब होता cross product, और dot product में छिपी लंबाई। कोशिश कीजिए!",
+          "show": "Vectors: *parallel or not?*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "Points −î − ĵ + 2k̂, 2î + mĵ + 5k̂ and 3î + 11ĵ + 6k̂ are *collinear*. Then m is:",
+        "options": [
+          "8",
+          "−8",
+          "2",
+          "5/2"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। Position vectors माइनस i माइनस j प्लस दो k, दो i प्लस m j प्लस पाँच k, और तीन i प्लस ग्यारह j प्लस छह k वाले points collinear हैं। m क्या है?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: आठ।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "पहले point से बाकी दो तक के vectors हैं तीन, m प्लस एक, तीन और चार, बारह, चार। ये proportional होने चाहिए, तो m प्लस एक बराबर नौ और m बराबर आठ।",
+          "show": "(3, m+1, 3) ∥ (4, 12, 4) → *m = 8*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "If (3î − 2ĵ + 5k̂) × (4î + pĵ + qk̂) is the *zero vector*, then:",
+        "options": [
+          "p = −2/3, q = 5/3",
+          "p = −8/3, q = 20/3",
+          "p = 20/3, q = −8/3",
+          "p = 0, q = 0"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। अगर तीन i माइनस दो j प्लस पाँच k, cross चार i प्लस p j प्लस q k, zero vector है, तो p और q क्या हैं?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option B: p माइनस आठ बटा तीन, q बीस बटा तीन।",
+          "show": "Answer: *B*",
+          "tone": "key"
+        },
+        {
+          "say": "Zero cross product का मतलब vectors parallel हैं, तो components proportional होंगे। चार बटा तीन बराबर p बटा माइनस दो बराबर q बटा पाँच।",
+          "show": "4/3 = p/(−2) = q/5 → *p = −8/3, q = 20/3*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "Vectors a, b: (a + b) · (a − b) = 198 and |a| = 10|b|. Then:",
+        "options": [
+          "|a| = 2",
+          "|a| = 10",
+          "|b| = 2",
+          "|b| = √2"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। Vectors a और b के लिए, a प्लस b dot a माइनस b बराबर एक सौ अट्ठानवे है, और a का magnitude, b के magnitude का दस गुना है। क्या सही है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option D: b का magnitude root दो है।",
+          "show": "Answer: *D*",
+          "tone": "key"
+        },
+        {
+          "say": "यह dot product, a squared माइनस b squared है, यानी निन्यानवे b squared। तो b squared दो है, और b का magnitude root दो।",
+          "show": "99|b|² = 198 → *|b| = √2*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Vectors",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-10-S02-EN"
+}

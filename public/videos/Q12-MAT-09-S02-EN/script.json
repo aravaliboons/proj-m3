@@ -1,0 +1,144 @@
+{
+ "id": "Q12-MAT-09-S02-EN",
+ "format": "short",
+ "title": "Spot the Differential Equation That Is Not Linear",
+ "sources": [
+  "Past paper: CBSE Mathematics board exam 2026, set 65-2-1, Q12 (integrating factor of 2x dy/dx - y = 3: 1/sqrt(x)).",
+  "Past paper: CBSE Mathematics board exam 2026, set 65-5-2, Q12 (general solution of dy/dx = e^(3x - y): 3e^y = e^(3x) + C).",
+  "Past paper: CBSE Mathematics board exam 2026, set 65-4-1, Q13 (which is not a linear differential equation: x(1 + y^2) dx - y(1 + x^2) dy = 0).",
+  "NCERT Mathematics Class 12 Part II, Differential Equations (lemh203, Reprint 2026-27): 'A differential equation of the from dy + Py = Q dx where, P and Q are constants or functions of x only, is known as a first order linear differential equation'; 'Another form of first order linear differential equation is dx + P1x = Q1 dy where, P1 and Q1 are constants or functions of y only'; 'This function g(x) = eP dx is called Integrating Factor (I.F.)'; '9.4.1 Differential equations with variables separable'.",
+  "Checks: dy/dx - y/(2x) = 3/(2x), P = -1/(2x), integral = -(1/2) log x, IF = x^(-1/2) = 1/sqrt(x). dy/dx = e^(3x) e^(-y): e^y dy = e^(3x) dx, e^y = e^(3x)/3 + C', 3e^y = e^(3x) + C. (A) dy/dx + 2x/(1 + x^2) y = cot x/(1 + x^2) linear; (B) y + x dy/dx + y = x(sin x + log x) linear; (D) dx/dy - x/y = 3y linear in x; (C) dy/dx = x(1 + y^2)/(y(1 + x^2)) has y^2 and 1/y, and dx/dy has x^2 and 1/x: not linear."
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Solving differential equations",
+   "data": {
+    "emoji": "🔍"
+   },
+   "lines": [
+    {
+     "say": "A square root integrating factor, an exponent that splits, and one equation that is not linear. Find it!",
+     "show": "Linear or not? *Check!*",
+     "tone": "question"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "data": {
+    "tag": "MATHS · Q1/3",
+    "q": "Integrating factor of *2x dy/dx − y = 3* (x > 0):",
+    "options": [
+     "√x",
+     "1/√x",
+     "eˣ",
+     "e⁻ˣ"
+    ],
+    "answer": 1
+   },
+   "lines": [
+    {
+     "say": "Question one. What is the integrating factor of two x d y by d x minus y equals three, for positive x?",
+     "show": "Question *1 of 3*"
+    },
+    {
+     "say": "Pause and think!",
+     "show": "Pause and *think*...",
+     "hold": 3.5
+    },
+    {
+     "say": "The answer is option B: one over root x.",
+     "show": "Answer: *B*",
+     "tone": "key"
+    },
+    {
+     "say": "Divide by two x, so P is minus one over two x. Then e to the integral of P is e to the minus half log x, which is one over root x.",
+     "show": "P = −1/(2x) → *1/√x*"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "data": {
+    "tag": "MATHS · Q2/3",
+    "q": "General solution of *dy/dx = e³ˣ⁻ʸ*:",
+    "options": [
+     "log(3x − y) = C",
+     "e³ˣ⁻ʸ = C",
+     "−eʸ + 3e³ˣ = C",
+     "3eʸ = e³ˣ + C"
+    ],
+    "answer": 3
+   },
+   "lines": [
+    {
+     "say": "Question two. What is the general solution of d y by d x equals e to the power three x minus y?",
+     "show": "Question *2 of 3*"
+    },
+    {
+     "say": "Pause and think!",
+     "show": "Pause and *think*...",
+     "hold": 3.5
+    },
+    {
+     "say": "The answer is option D: three e to the y equals e to the three x plus C.",
+     "show": "Answer: *D*",
+     "tone": "key"
+    },
+    {
+     "say": "Split it as e to the three x times e to the minus y, then separate: e to the y d y equals e to the three x d x. Integrating gives e to the y equals one third e to the three x plus a constant.",
+     "show": "eʸ dy = e³ˣ dx → *3eʸ = e³ˣ + C*"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "data": {
+    "tag": "MATHS · Q3/3",
+    "q": "Which of these is *not* a linear differential equation?",
+    "options": [
+     "(1 + x²) dy + 2xy dx = cot x dx",
+     "y + d(xy)/dx = x(sin x + log x)",
+     "x(1 + y²) dx − y(1 + x²) dy = 0",
+     "y dx − (x + 3y²) dy = 0"
+    ],
+    "answer": 2
+   },
+   "lines": [
+    {
+     "say": "Question three. Which of these is not a linear differential equation?",
+     "show": "Question *3 of 3*"
+    },
+    {
+     "say": "Pause and think!",
+     "show": "Pause and *think*...",
+     "hold": 3.5
+    },
+    {
+     "say": "The answer is option C: x times one plus y squared d x minus y times one plus x squared d y equals zero.",
+     "show": "Answer: *C*",
+     "tone": "key"
+    },
+    {
+     "say": "Option C has y squared, and written for d x by d y it has x squared, so it is linear in neither. Option D is linear in x when written as d x by d y.",
+     "show": "y² and x² terms → *not linear*"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Solving differential equations",
+   "lines": [
+    {
+     "say": "How many did you get right? Comment your score, and tell us which topic you want next. Subscribe for more!",
+     "show": "Your score? *Next topic?* Comment!",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

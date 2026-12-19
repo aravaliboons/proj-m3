@@ -1,0 +1,143 @@
+{
+  "id": "Q12-MAT-08-S02-HI",
+  "format": "short",
+  "title": "Parabola के नीचे का Area: कौन सा Integral सही?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2026, set 65-2-1, Q10 (expression for the area bounded by y = x^2 and the line y = 16: 2 * integral from 0 to 16 of sqrt(y) dy).",
+    "NCERT Mathematics Class 12 Part II, Application of Integrals (lemh202, Reprint 2026-27): 'The area A of the region bounded by the curve x = g (y), y-axis and the lines y = c, y = d is given by'; 'Example 1 Find the area enclosed by the circle x2 + y2 = a2.' (worked result pi a^2); 'EXERCISE 8.1' ... '3. Area lying in the first quadrant and bounded by the circle x2 + y2 = 4 and the lines x = 0 and x = 2 is' (options pi, pi/2, pi/3, pi/4); '4. Area of the region bounded by the curve y2 = 4x, y-axis and the line y = 3 is' (options 2, 9/4, 9/3, 9/2).",
+    "Checks: y = x^2 gives x = +-sqrt(y); region between parabola and y = 16 has area 2 * integral from 0 to 16 of sqrt(y) dy = (4/3)*64 = 256/3; cross-check 2*(4*16 - integral from 0 to 4 of x^2 dx) = 2*(64 - 64/3) = 256/3. Option 2 * integral from 0 to 4 of x^2 dx = 128/3 is the region under the parabola, not this one. Quarter of circle radius 2: pi*4/4 = pi. x = y^2/4: integral from 0 to 3 of y^2/4 dy = 27/12 = 9/4."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Area of regions",
+      "data": {
+        "emoji": "⭕"
+      },
+      "lines": [
+        {
+          "say": "Line से कटा parabola, circle का एक चौथाई हिस्सा, और y axis से सटा एक region। सही area चुनिए!",
+          "show": "Area: *strips the right way*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "Which integral gives the area of the region bounded by *y = x²* and the line *y = 16*?",
+        "options": [
+          "∫₀⁴ x² dx",
+          "2 ∫₀⁴ x² dx",
+          "∫₀¹⁶ √y dy",
+          "2 ∫₀¹⁶ √y dy"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। Parabola y बराबर x squared और line y बराबर सोलह से घिरे region का area कौन सा integral देता है?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option D: शून्य से सोलह तक root y d y के integral का दो गुना।",
+          "show": "Answer: *D*",
+          "tone": "key"
+        },
+        {
+          "say": "Horizontal strips लीजिए: हर y के लिए x, माइनस root y से root y तक जाता है। इसलिए area है शून्य से सोलह तक root y के integral का दो गुना।",
+          "show": "x = ±√y → *2 ∫₀¹⁶ √y dy*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "Area in the first quadrant bounded by the circle *x² + y² = 4* and the lines x = 0 and x = 2:",
+        "options": [
+          "π",
+          "π/2",
+          "π/3",
+          "π/4"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। पहले quadrant में circle x squared प्लस y squared बराबर चार, और lines x बराबर शून्य और x बराबर दो से घिरा area कितना है?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: pi।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "यह radius दो वाले circle का एक चौथाई हिस्सा है। पूरे circle का area चार pi है, तो एक चौथाई pi हुआ।",
+          "show": "¼ · π · 2² = *π*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "Area bounded by the curve *y² = 4x*, the y-axis and the line y = 3:",
+        "options": [
+          "2",
+          "9/4",
+          "9/3",
+          "9/2"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। Curve y squared बराबर चार x, y axis और line y बराबर तीन से घिरा area कितना है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option B: नौ बटा चार।",
+          "show": "Answer: *B*",
+          "tone": "key"
+        },
+        {
+          "say": "Horizontal strips लीजिए, जहाँ x बराबर y squared बटा चार है। शून्य से तीन तक integral सत्ताईस बटा बारह देता है, यानी नौ बटा चार।",
+          "show": "∫₀³ y²/4 dy = 27/12 = *9/4*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Area of regions",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-08-S02-EN"
+}

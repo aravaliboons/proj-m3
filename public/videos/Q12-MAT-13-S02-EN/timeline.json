@@ -1,0 +1,171 @@
+{
+  "id": "Q12-MAT-13-S02-EN",
+  "format": "short",
+  "title": "Can Mutually Exclusive Events Ever Be Independent?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2024, set 65/2/1, Q11 (E an event of sample space S: P(S|E) = 1).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-3-2, Q11 (E, F independent, P(E) = 3/10, P(E union F) = 1/2: P(E|F) - P(F|E) = 1/70).",
+    "NCERT Mathematics Class 12 Part II, Probability (lemh207, Reprint 2026-27): 'Property 1 P (S|F) = P(F|F) = 1'; 'Definition 2 Two events E and F are said to be independent, if P (F|E) = P (F) provided P (E)  0 and P (E|F) = P (E) provided P (F)  0'; 'P (E  F) = P(E) . P (F)' (independence; symbol lost in text); 'two mutually exclusive events having nonzero probabilities of occurrence can not be independent.'; '= P(A) + P(B) - P(A  B)' (addition rule).",
+    "Checks: P(S|E) = P(S intersection E)/P(E) = P(E)/P(E) = 1. Independent: 1/2 = 3/10 + P(F) - (3/10)P(F) = 3/10 + (7/10)P(F), P(F) = (2/10)(10/7) = 2/7; P(E|F) - P(F|E) = P(E) - P(F) = 3/10 - 2/7 = 21/70 - 20/70 = 1/70. Mutually exclusive: P(E intersection F) = 0 but P(E)P(F) > 0."
+  ],
+  "voice": "en-US-AndrewNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Independent events",
+      "data": {
+        "emoji": "🎯"
+      },
+      "lines": [
+        {
+          "say": "A sure event, an independence puzzle, and a pair that can never be independent. Three probability checks!",
+          "show": "Probability: *independent or not?*",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s00_l00.mp3",
+          "seconds": 6.36
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "E is an event of the sample space S of an experiment. Then *P(S|E)* is:",
+        "options": [
+          "P(S ∩ E)",
+          "P(E)",
+          "1",
+          "0"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "Question one. E is an event of the sample space S of an experiment. What is the probability of S given E?",
+          "show": "Question *1 of 3*",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s01_l00.mp3",
+          "seconds": 6.504
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s01_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option C: one.",
+          "show": "Answer: *C*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s01_l02.mp3",
+          "seconds": 2.64
+        },
+        {
+          "say": "Probability of S and E is just probability of E. Dividing it by probability of E gives one.",
+          "show": "P(S ∩ E) ÷ P(E) = P(E) ÷ P(E) = *1*",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s01_l03.mp3",
+          "seconds": 5.952
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "E, F are *independent*, P(E) = 3/10 and P(E ∪ F) = 1/2. Then P(E|F) − P(F|E) is:",
+        "options": [
+          "1/70",
+          "2/7",
+          "3/35",
+          "1/7"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "Question two. E and F are independent, probability of E is three by ten, and probability of E or F is one half. What is probability of E given F minus probability of F given E?",
+          "show": "Question *2 of 3*",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s02_l00.mp3",
+          "seconds": 12.312
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s02_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option A: one by seventy.",
+          "show": "Answer: *A*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s02_l02.mp3",
+          "seconds": 3.24
+        },
+        {
+          "say": "Independence gives P of F as two sevenths, and makes the difference P of E minus P of F. Three tenths minus two sevenths is one by seventy.",
+          "show": "P(F) = 2/7 → 3/10 − 2/7 = *1/70*",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s02_l03.mp3",
+          "seconds": 8.52
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "E and F are *mutually exclusive*, with P(E) > 0 and P(F) > 0. Then E and F:",
+        "options": [
+          "Are always independent",
+          "Can never be independent",
+          "Are independent if P(E) = P(F)",
+          "Are independent if P(E) + P(F) = 1"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "Question three. E and F are mutually exclusive, and both have non zero probability. What can we say about their independence?",
+          "show": "Question *3 of 3*",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s03_l00.mp3",
+          "seconds": 7.92
+        },
+        {
+          "say": "Pause and think!",
+          "show": "Pause and *think*...",
+          "hold": 3.5,
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s03_l01.mp3",
+          "seconds": 1.872
+        },
+        {
+          "say": "The answer is option B: they can never be independent.",
+          "show": "Answer: *B*",
+          "tone": "key",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s03_l02.mp3",
+          "seconds": 3.72
+        },
+        {
+          "say": "Mutually exclusive means the probability of E and F is zero. But the product of two non zero probabilities is not zero, so they can never be independent.",
+          "show": "P(E ∩ F) = 0 ≠ P(E) · P(F)",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s03_l03.mp3",
+          "seconds": 9.528
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Independent events",
+      "lines": [
+        {
+          "say": "How many did you get right? Comment your score, and tell us which topic you want next. Subscribe for more!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question",
+          "audio": "videos/Q12-MAT-13-S02-EN/audio/s04_l00.mp3",
+          "seconds": 6.264
+        }
+      ]
+    }
+  ],
+  "language": "EN"
+}

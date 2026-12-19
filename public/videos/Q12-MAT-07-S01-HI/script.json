@@ -1,0 +1,145 @@
+{
+  "id": "Q12-MAT-07-S01-HI",
+  "format": "short",
+  "title": "Integration के तीन जाल: log, sine inverse और शून्य",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2026, set 65-1-1, Q8 (integral of 3ax/(b^2 + c^2 x^2) dx = A log|b^2 + c^2 x^2| + K: A = 3a/(2c^2)).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-4-1, Q9 (integral of dx/sqrt(25 - 16x^2) = (1/4) sin^-1(4x/5) + C).",
+    "Past paper: CBSE Mathematics board exam 2024, set 65/3/1, Q6 (integral from -a to a of f(x) dx = 0 if f(-x) = -f(x)).",
+    "NCERT Mathematics Class 12 Part II, Integrals (lemh201, Reprint 2026-27): 'Usually, we make a substitution for a function whose derivative also occurs in the integrand'; standard integral '(5) dx = sin-1 x + C' over 'a2 - x2' and 'a' (integral of dx/sqrt(a^2 - x^2) = sin^-1(x/a) + C); property P7: '(ii) If f is an odd function, then f (-x) = - f (x) and so (1) becomes' ... '= 0'.",
+    "Checks: t = b^2 + c^2 x^2, dt = 2c^2 x dx, so integral = (3a/(2c^2)) log|t| + K, A = 3a/(2c^2); u = 4x, du = 4 dx: (1/4) integral du/sqrt(25 - u^2) = (1/4) sin^-1(u/5) = (1/4) sin^-1(4x/5) + C; odd f: integral from -a to 0 = -(integral from 0 to a), sum 0."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Integrals",
+      "data": {
+        "emoji": "🧮"
+      },
+      "lines": [
+        {
+          "say": "एक integral में substitution लगेगा, एक में sine inverse, और एक बिना किसी मेहनत के शून्य है। तैयार?",
+          "show": "Integrals: *3 quick traps*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "If ∫ 3ax/(b² + c²x²) dx = A log|b² + c²x²| + K, then *A* is:",
+        "options": [
+          "3a",
+          "3a/(2b²)",
+          "3a/(b²c²)",
+          "3a/(2c²)"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। अगर तीन a x बटा b squared प्लस c squared x squared का integral, A log of b squared प्लस c squared x squared, प्लस K के बराबर है, तो A क्या है?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option D: तीन a बटा दो c squared।",
+          "show": "Answer: *D*",
+          "tone": "key"
+        },
+        {
+          "say": "t को b squared प्लस c squared x squared मानिए। तब d t बराबर दो c squared x d x, इसलिए A है तीन a बटा दो c squared।",
+          "show": "t = b² + c²x², dt = 2c²x dx → *3a/(2c²)*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "∫ dx / √(25 − 16x²) equals:",
+        "options": [
+          "(1/5) sin⁻¹(4x/5) + C",
+          "(1/25) sin⁻¹(16x/25) + C",
+          "(1/4) sin⁻¹(4x/5) + C",
+          "(1/16) sin⁻¹(4x/5) + C"
+        ],
+        "answer": 2
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। d x बटा root of पच्चीस माइनस सोलह x squared का integral क्या है?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option C: एक बटा चार sine inverse of चार x बटा पाँच, प्लस C।",
+          "show": "Answer: *C*",
+          "tone": "key"
+        },
+        {
+          "say": "सोलह x squared को चार x का square लिखिए। Standard form से sine inverse of चार x बटा पाँच मिलता है, और d x की वजह से आगे एक बटा चार आता है।",
+          "show": "u = 4x → (1/4) sin⁻¹(u/5) → *1/4*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "The integral of f(x) from −a to a is *zero* when:",
+        "options": [
+          "f(−x) = f(x)",
+          "f(−x) = −f(x)",
+          "f(a − x) = f(x)",
+          "f(a − x) = −f(x)"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। माइनस a से a तक f of x का integral शून्य कब होता है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option B: जब f of माइनस x बराबर माइनस f of x हो।",
+          "show": "Answer: *B*",
+          "tone": "key"
+        },
+        {
+          "say": "तब f एक odd function है। माइनस a से शून्य वाला हिस्सा, शून्य से a वाले हिस्से का बिल्कुल उल्टा होता है, इसलिए दोनों cancel हो जाते हैं।",
+          "show": "f(−x) = −f(x) → *0*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Integrals",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-07-S01-EN"
+}

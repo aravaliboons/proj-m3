@@ -1,0 +1,144 @@
+{
+ "id": "Q12-MAT-09-S01-EN",
+ "format": "short",
+ "title": "When Is a Differential Equation's Degree Undefined?",
+ "sources": [
+  "Past paper: CBSE Mathematics board exam 2024, set 65/1/1, Q8 (integrating factor of (1 - x^2) dy/dx + xy = ax, -1 < x < 1: 1/sqrt(1 - x^2)).",
+  "Past paper: CBSE Mathematics board exam 2024, set 65/2/1, Q14 (degree of (y'')^2 + (y')^3 = x sin(y'): not defined).",
+  "Past paper: CBSE Mathematics board exam 2024, set 65/4/1, Q9 (general solution of x dy + y dx = 0: xy = c).",
+  "NCERT Mathematics Class 12 Part II, Differential Equations (lemh203, Reprint 2026-27): 'A differential equation of the from dy + Py = Q dx where, P and Q are constants or functions of x only, is known as a first order linear differential equation'; 'This function g(x) = eP dx is called Integrating Factor (I.F.)'; 'By the degree of a differential equation, when it is a polynomial equation in derivatives, we mean the highest power (positive integral index) of the highest order derivative'; 'The given differential equation is not a polynomial equation in its derivatives and so its degree is not defined.'; '9.4.1 Differential equations with variables separable'.",
+  "Checks: dy/dx + [x/(1 - x^2)] y = ax/(1 - x^2); integral of x/(1 - x^2) dx = -(1/2) log(1 - x^2); IF = (1 - x^2)^(-1/2). sin(y') is not a polynomial in y', so degree not defined. x dy + y dx = 0: dy/y = -dx/x, log y = -log x + log c, xy = c."
+ ],
+ "voice": "en-US-AndrewNeural",
+ "rate": "+0%",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Differential equations",
+   "data": {
+    "emoji": "📈"
+   },
+   "lines": [
+    {
+     "say": "An integrating factor with a square root, a degree that does not exist, and a one line solution. Go!",
+     "show": "Differential equations: *3 checks*",
+     "tone": "question"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "data": {
+    "tag": "MATHS · Q1/3",
+    "q": "Integrating factor of (1 − x²) dy/dx + xy = ax, for −1 < x < 1:",
+    "options": [
+     "1/√(1 − x²)",
+     "1/(x² − 1)",
+     "1/√(x² − 1)",
+     "1/(1 − x²)"
+    ],
+    "answer": 0
+   },
+   "lines": [
+    {
+     "say": "Question one. What is the integrating factor of one minus x squared, times d y by d x, plus x y equals a x, for x between minus one and one?",
+     "show": "Question *1 of 3*"
+    },
+    {
+     "say": "Pause and think!",
+     "show": "Pause and *think*...",
+     "hold": 3.5
+    },
+    {
+     "say": "The answer is option A: one over root of one minus x squared.",
+     "show": "Answer: *A*",
+     "tone": "key"
+    },
+    {
+     "say": "Divide by one minus x squared, so P is x over one minus x squared. Its integral is minus half log of one minus x squared, which gives one over root of one minus x squared.",
+     "show": "e^(∫P dx) = *1/√(1 − x²)*"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "data": {
+    "tag": "MATHS · Q2/3",
+    "q": "Degree of the differential equation (y″)² + (y′)³ = x sin(y′):",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "Not defined"
+    ],
+    "answer": 3
+   },
+   "lines": [
+    {
+     "say": "Question two. What is the degree of the differential equation, y double dash squared plus y dash cubed equals x sine of y dash?",
+     "show": "Question *2 of 3*"
+    },
+    {
+     "say": "Pause and think!",
+     "show": "Pause and *think*...",
+     "hold": 3.5
+    },
+    {
+     "say": "The answer is option D: not defined.",
+     "show": "Answer: *D*",
+     "tone": "key"
+    },
+    {
+     "say": "Degree is defined only when the equation is a polynomial in its derivatives. Sine of y dash is not a polynomial, so the degree is not defined.",
+     "show": "sin(y′) → *not a polynomial*"
+    }
+   ]
+  },
+  {
+   "type": "mcq",
+   "data": {
+    "tag": "MATHS · Q3/3",
+    "q": "General solution of *x dy + y dx = 0*:",
+    "options": [
+     "x + y = c",
+     "xy = c",
+     "x² + y² = c²",
+     "log y = log x + c"
+    ],
+    "answer": 1
+   },
+   "lines": [
+    {
+     "say": "Question three. What is the general solution of x d y plus y d x equals zero?",
+     "show": "Question *3 of 3*"
+    },
+    {
+     "say": "Pause and think!",
+     "show": "Pause and *think*...",
+     "hold": 3.5
+    },
+    {
+     "say": "The answer is option B: x y equals c.",
+     "show": "Answer: *B*",
+     "tone": "key"
+    },
+    {
+     "say": "Separate the variables: d y over y equals minus d x over x. So log y equals minus log x plus a constant, which means x y equals c.",
+     "show": "log y + log x = log c → *xy = c*"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Differential equations",
+   "lines": [
+    {
+     "say": "How many did you get right? Comment your score, and tell us which topic you want next. Subscribe for more!",
+     "show": "Your score? *Next topic?* Comment!",
+     "tone": "question"
+    }
+   ]
+  }
+ ],
+ "language": "EN"
+}

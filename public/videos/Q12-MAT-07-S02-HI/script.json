@@ -1,0 +1,145 @@
+{
+  "id": "Q12-MAT-07-S02-HI",
+  "format": "short",
+  "title": "Definite Integral का जवाब माइनस log पाँच क्यों?",
+  "sources": [
+    "Past paper: CBSE Mathematics board exam 2026, set 65-4-1, Q10 (integral from 0 to 1 of dx/(e^x + e^-x) = tan^-1 e + k: k = -pi/4).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-5-1, Q11 (integral from -5 to -1 of (1/x) dx = -log 5).",
+    "Past paper: CBSE Mathematics board exam 2026, set 65-5-3, Q11 (integral from 0 to 1 of (6x^2 - 4x + k) dx = 0: k = 0).",
+    "NCERT Mathematics Class 12 Part II, Integrals (lemh201, Reprint 2026-27): '1 dx = log | x | +C' (integral of (1/x) dx); standard integral '(3) dx = 1 tan- 1 x + C' over 'x2 + a2 a a'; Second fundamental theorem: 'Let f be continuous function defined on the closed interval [a, b] and F be an anti derivative of f. Then' ... '= F (b) - F(a).'",
+    "Checks: 1/(e^x + e^-x) = e^x/(e^2x + 1); with t = e^x the antiderivative is tan^-1(e^x); value = tan^-1 e - tan^-1 1 = tan^-1 e - pi/4, so k = -pi/4. [log|x|] from -5 to -1 = log 1 - log 5 = -log 5. [2x^3 - 2x^2 + kx] from 0 to 1 = 2 - 2 + k = k = 0."
+  ],
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "type": "hook",
+      "title": "Definite integrals",
+      "data": {
+        "emoji": "🔢"
+      },
+      "lines": [
+        {
+          "say": "एक definite integral जो negative निकलता है, एक छिपा हुआ constant, और tan inverse की एक पहेली। तीनों try कीजिए!",
+          "show": "Definite integrals: *find the value*",
+          "tone": "question"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q1/3",
+        "q": "If ∫ from 0 to 1 of dx/(eˣ + e⁻ˣ) = tan⁻¹e + k, then *k* is:",
+        "options": [
+          "e",
+          "π/4",
+          "0",
+          "−π/4"
+        ],
+        "answer": 3
+      },
+      "lines": [
+        {
+          "say": "सवाल एक। अगर शून्य से एक तक, d x बटा e to the x प्लस e to the माइनस x का integral, tan inverse e प्लस k के बराबर है, तो k क्या है?",
+          "show": "Question *1 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option D: माइनस pi बटा चार।",
+          "show": "Answer: *D*",
+          "tone": "key"
+        },
+        {
+          "say": "ऊपर और नीचे e to the x से गुणा कीजिए, तो antiderivative tan inverse of e to the x बनता है। Value है tan inverse e माइनस tan inverse एक, इसलिए k है माइनस pi बटा चार।",
+          "show": "[tan⁻¹eˣ] from 0 to 1 = tan⁻¹e *− π/4*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q2/3",
+        "q": "∫ from −5 to −1 of (1/x) dx equals:",
+        "options": [
+          "−log 5",
+          "log 5",
+          "log(−5)",
+          "0"
+        ],
+        "answer": 0
+      },
+      "lines": [
+        {
+          "say": "सवाल दो। माइनस पाँच से माइनस एक तक, एक बटा x का integral क्या है?",
+          "show": "Question *2 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option A: माइनस log पाँच।",
+          "show": "Answer: *A*",
+          "tone": "key"
+        },
+        {
+          "say": "Antiderivative है log of mod x। तो log एक माइनस log पाँच मिलता है, यानी माइनस log पाँच।",
+          "show": "log|−1| − log|−5| = *−log 5*"
+        }
+      ]
+    },
+    {
+      "type": "mcq",
+      "data": {
+        "tag": "MATHS · Q3/3",
+        "q": "If ∫ from 0 to 1 of (6x² − 4x + k) dx = 0, then *k* is:",
+        "options": [
+          "1",
+          "0",
+          "2",
+          "−1"
+        ],
+        "answer": 1
+      },
+      "lines": [
+        {
+          "say": "सवाल तीन। अगर शून्य से एक तक, छह x squared माइनस चार x प्लस k का integral शून्य है, तो k क्या है?",
+          "show": "Question *3 of 3*"
+        },
+        {
+          "say": "ज़रा रुकिए और सोचिए!",
+          "show": "Pause and *think*...",
+          "hold": 3.5
+        },
+        {
+          "say": "सही जवाब है option B: शून्य।",
+          "show": "Answer: *B*",
+          "tone": "key"
+        },
+        {
+          "say": "Antiderivative है दो x cube माइनस दो x squared प्लस k x। शून्य से एक तक यह दो माइनस दो प्लस k देता है, इसलिए k शून्य है।",
+          "show": "2 − 2 + k = 0 → *k = 0*"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "title": "Definite integrals",
+      "lines": [
+        {
+          "say": "कितने सही हुए? अपना score comment कीजिए, और बताइए अगला topic कौन सा चाहिए। ऐसे और सवालों के लिए subscribe कीजिए!",
+          "show": "Your score? *Next topic?* Comment!",
+          "tone": "question"
+        }
+      ]
+    }
+  ],
+  "language": "HI",
+  "dub_of": "Q12-MAT-07-S02-EN"
+}
